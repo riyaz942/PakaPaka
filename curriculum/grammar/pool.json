@@ -1506,11 +1506,12 @@
         "alternates": []
       },
       {
-        "japanese": "どれがいいですか。",
-        "english": "Which one is good?",
+        "japanese": "今日は誰が話しますか。",
+        "english": "Who is speaking today?",
         "vocabulary_slugs": [
-          "dore",
-          "ii"
+          "kyou",
+          "dare",
+          "hanasu-v"
         ],
         "alternates": []
       },
@@ -1615,11 +1616,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ni-direction": {
@@ -3946,20 +3943,20 @@
     ],
     "sentences": [
       {
-        "japanese": "このかばんは大きいですね。",
-        "english": "This bag is big, isn't it?",
+        "japanese": "このかばんはお母さんのですね。",
+        "english": "This bag is your mom's, isn't it?",
         "vocabulary_slugs": [
           "kono",
           "kaban",
-          "ookii"
+          "okaasan"
         ],
         "alternates": [
           {
-            "japanese": "このかばんは大きいですねえ。",
+            "japanese": "このかばんはお母さんのですねえ。",
             "kind": "valid"
           },
           {
-            "japanese": "このかばんは大きいですか。",
+            "japanese": "このかばんはお母さんのですか。",
             "kind": "other_grammar"
           }
         ]
@@ -4197,11 +4194,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "yo-emphasis": {
@@ -5174,16 +5167,16 @@
     ],
     "sentences": [
       {
-        "japanese": "彼はパンを食べています。",
-        "english": "He is eating bread.",
+        "japanese": "兄はパンを食べています。",
+        "english": "My older brother is eating bread.",
         "vocabulary_slugs": [
-          "kare",
+          "ani",
           "pan",
           "taberu"
         ],
         "alternates": [
           {
-            "japanese": "彼がパンを食べています。",
+            "japanese": "兄がパンを食べています。",
             "kind": "valid"
           }
         ]
@@ -5354,11 +5347,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "te-mo-ii": {
@@ -7801,23 +7790,23 @@
     ],
     "sentences": [
       {
-        "japanese": "日本へ行きたいです。",
-        "english": "I want to go to Japan.",
+        "japanese": "デパートへ行きたいです。",
+        "english": "I want to go to the department store.",
         "vocabulary_slugs": [
-          "nihon",
+          "depaato",
           "iku-v"
         ],
         "alternates": [
           {
-            "japanese": "日本に行きたいです。",
+            "japanese": "デパートに行きたいです。",
             "kind": "valid"
           },
           {
-            "japanese": "私は日本へ行きたいです。",
+            "japanese": "私はデパートへ行きたいです。",
             "kind": "valid"
           },
           {
-            "japanese": "私は日本に行きたいです。",
+            "japanese": "私はデパートに行きたいです。",
             "kind": "valid"
           }
         ]
@@ -8030,11 +8019,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ni-iku": {
@@ -9489,20 +9474,20 @@
     ],
     "sentences": [
       {
-        "japanese": "今日は昨日より暑いです。",
-        "english": "Today is hotter than yesterday.",
+        "japanese": "今日は昨日より楽しいです。",
+        "english": "Today is more fun than yesterday.",
         "vocabulary_slugs": [
           "kyou",
           "kinou",
-          "atsui-hot"
+          "tanoshii"
         ],
         "alternates": [
           {
-            "japanese": "昨日より今日は暑いです。",
+            "japanese": "昨日より今日は楽しいです。",
             "kind": "valid"
           },
           {
-            "japanese": "今日が昨日より暑いです。",
+            "japanese": "今日が昨日より楽しいです。",
             "kind": "valid"
           }
         ]
@@ -9676,11 +9661,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "superlative-ichiban": {
@@ -10740,11 +10721,12 @@
         ]
       },
       {
-        "japanese": "今日は暑すぎますね。",
-        "english": "It's too hot today, isn't it?",
+        "japanese": "この部屋は明るすぎますね。",
+        "english": "This room is too bright, isn't it?",
         "vocabulary_slugs": [
-          "kyou",
-          "atsui-hot"
+          "kono",
+          "heya",
+          "akarui"
         ]
       },
       {
@@ -10802,11 +10784,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hou-ga-ii": {
@@ -10983,11 +10961,11 @@
     ],
     "sentences": [
       {
-        "japanese": "明日は暑いでしょう。",
-        "english": "It will probably be hot tomorrow.",
+        "japanese": "明日は楽しいでしょう。",
+        "english": "Tomorrow will probably be fun.",
         "vocabulary_slugs": [
           "ashita",
-          "atsui-hot"
+          "tanoshii"
         ]
       },
       {
@@ -11093,11 +11071,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mada-teinai": {
@@ -15047,21 +15021,17 @@
         ]
       },
       {
-        "japanese": "この服はまだ着られる？",
-        "english": "Can I still wear these clothes?",
+        "japanese": "この本は図書館で借りられる？",
+        "english": "Can you borrow this book at the library?",
         "vocabulary_slugs": [
           "kono",
-          "fuku",
-          "mada",
-          "kiru-wear"
+          "hon",
+          "toshokan",
+          "kariru"
         ],
         "alternates": [
           {
-            "japanese": "まだこの服は着られる？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "この服、まだ着られる？",
+            "japanese": "図書館でこの本は借りられる？",
             "kind": "valid"
           }
         ]
@@ -15135,11 +15105,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "passive": {
@@ -16637,16 +16603,16 @@
         ]
       },
       {
-        "japanese": "誰も家にいないようだ。",
-        "english": "Looks like nobody's home.",
+        "japanese": "母は家にいないようだ。",
+        "english": "Looks like Mom isn't home.",
         "vocabulary_slugs": [
-          "dare-mo",
+          "haha",
           "ie",
           "iru-exist"
         ],
         "alternates": [
           {
-            "japanese": "家に誰もいないようだ。",
+            "japanese": "家に母はいないようだ。",
             "kind": "valid"
           }
         ]
@@ -16742,11 +16708,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mitai": {
@@ -24671,16 +24633,17 @@
         ]
       },
       {
-        "japanese": "外国人にとって、漢字は覚えにくい。",
-        "english": "For foreigners, kanji are hard to memorize.",
+        "japanese": "外国人にとって、日本語の名前は覚えにくい。",
+        "english": "For foreigners, Japanese names are hard to remember.",
         "vocabulary_slugs": [
           "gaikokujin",
-          "kanji-word",
+          "nihongo",
+          "namae",
           "oboeru"
         ],
         "alternates": [
           {
-            "japanese": "漢字は外国人にとって覚えにくい。",
+            "japanese": "日本語の名前は外国人にとって覚えにくい。",
             "kind": "valid"
           }
         ]
@@ -24689,11 +24652,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nikanshite": {
