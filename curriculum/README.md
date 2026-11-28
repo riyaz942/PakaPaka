@@ -69,12 +69,23 @@ check. CI runs the last two commands and fails when they change a committed file
 
 ### Authoring queue
 
-A mnemonic is owed when a learner *reaches* an item, never because it exists, so only the
-N5+N4 bands are in the queue: **2 radicals and 25 kanji** without prose. It lives in
-[`_build/reports/kanji-priority.md`](_build/reports/kanji-priority.md) — regenerate with
-`python3 curriculum/_build/reports/kanji_priority.py`. Radicals outside the hand-authored
-datasets have no art and render as text. See
-[docs/content/kanji-coverage-and-dependency-order-plan.md](../docs/content/kanji-coverage-and-dependency-order-plan.md).
+A mnemonic or an example is owed when a learner *reaches* an item, so the queue is the
+ladder's work lists, not a JLPT band. [`_build/reports/ladder-report.md`](_build/reports/ladder-report.md)
+("Content breaks" and "Work lists") counts what is left; the full lists are in
+`_build/reports/ladder-worklist.json`. Regenerate both with
+`curriculum/_build/.venv/bin/python curriculum/_build/reports/ladder_report.py`.
+
+Measured 2026-11-28 (60 levels: 817 radicals, 2,000 kanji, 9,749 words, 161 grammar points,
+60 passages on levels 2–20):
+
+- **Before release: 0 items.** Every kanji and radical in levels 1–20 has a mnemonic, no
+  grammar sentence or link uses a word above its level, and levels 2–20 have 3 passages each.
+- **Later phase:** 1,333 vocabulary example sentences use a word above the word's level (763
+  words, `vocab_examples_above_level`), and 378 vocabulary mnemonics do not name every kanji of
+  the word (`vocab_mnemonics_pending`, listed in `_build/regen_vocab_mnemonics.json`).
+- Three radicals are unused and sit on level 60.
+
+See [docs/superpowers/specs/2026-11-18-level-ladder-design.md](../docs/superpowers/specs/2026-11-18-level-ladder-design.md).
 
 ## Commands (repo root)
 

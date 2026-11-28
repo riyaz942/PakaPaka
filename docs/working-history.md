@@ -14,7 +14,7 @@ Last verified against the codebase: **2026-09-02**
 | Area | Done | Partial | Not started |
 | --- | ---: | ---: | ---: |
 | Product plans (`docs/feedback/`) | 14 | 4 | 0 |
-| Content plans (`docs/content/`) | 2 | 6 | 0 |
+| Content plans (`docs/content/`) | 2 | 7 | 0 |
 | Design & platform (`docs/design/`) | 4 | 0 | 5 |
 | BMAD stories (`_bmad-output/`) | 52 | 1 | 3 |
 
@@ -53,6 +53,7 @@ Last verified against the codebase: **2026-09-02**
 
 | Plan | Status |
 | --- | --- |
+| [Level ladder — 60 numbered levels (spec + plan, 2026-11-18)](./superpowers/plans/2026-11-18-level-ladder.md) | **Partial** — before-release work done 2026-11-28 (plan Tasks 1–18; commits on `docs/level-ladder-plan`). Phase 1 build (levels, `ladder.json`, report, generate, schema and compile, content tools, work lists), grammar content, 60 passages, and the app (data layer, level rules, preferences and sync, gate, planner, Home and Levels, onboarding, placement, Browse, Talk) are done. Open items in [What's left](#level-ladder-60-levels) |
 | [Content quality pipeline](./content/content-pipeline-plan.md) | **Partial** — leftovers in [What's left](#content-quality-pipeline) |
 | [Content audit plan](./content/content-audit-plan.md) | **Partial** |
 | [Furigana support plan](./content/furigana-support-plan.md) | **Partial** |
@@ -123,6 +124,16 @@ except [3-3 Bunpro import](../_bmad-output/implementation-artifacts/3-3-bunpro-i
 ---
 
 ## What's left
+
+### Level ladder (60 levels)
+
+Measured 2026-11-28 from `curriculum/_build/reports/ladder-report.md`: 60 levels, 817 radicals, 2,000 kanji (18 / 24 / 28, then 30 per level to level 20), 9,749 words, 161 grammar points, 60 passages (3 per level, levels 2–20); JLPT table N5 = levels 1–16, N4 = 17–22, later levels "Beyond N4"; 0 ladder breaches; every before-release content count is 0.
+
+Pace check (Task 17, `scripts/simulate-lessons.ts --ladder`, perfect learner, `relaxed` preset, real FSRS scheduler, level tests passed on the day they open): days per level for levels 1–10 are 10, 9, 11, 11, 10, 11, 10, 10, 10, 10; **mean 10.20** (plan target 8–9, stop limit 14).
+
+- **Operator review of the Task 8 mnemonics** — the new radical and kanji mnemonics stay `review_status: draft` until the operator marks them.
+- **Operator review of the Task 9 passage answers** — `curriculum/_build/reports/passage-answers.md` (accepted answers of the 60 passage questions).
+- **Task 19 (after release)** — 1,333 vocabulary example sentences above level (763 words) and 378 vocabulary mnemonics that do not name every kanji; `vocab_sentences_above_level` and `vocab_mnemonics_without_kanji` must reach 0.
 
 ### Grammar Read + Build SRS
 - Simulator check (spec §6, manual list) not yet run by the maintainer.

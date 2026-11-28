@@ -59,16 +59,16 @@
   - `place()` and `LEVEL_ORDER` / `KIND_LEVELS` are removed.
   - `jlpt_reference.json`: `{"N5": {"kanji": [...], "vocabulary": [...], "grammar": [...]}, "N4": {...same...}, "N3": {"grammar": [...]}}` — slugs; grammar lists in today's generated `sort_order`. Build input for Task 2 (grammar tiers and teaching order, the display table) only.
 
-- [ ] **Step 0: Snapshot `jlpt_reference.json` before changing anything**, with a throwaway command (do not keep a script): kanji from KANJIDIC2 old-JLPT tag 4 (N5) and 3 (N4), read as `reports/kanji_bands.py` reads it; vocabulary from `n5_vocab.py` / `n4_vocab.py`; grammar from today's `curriculum/grammar/n5.json`, `n4.json`, `n3.json` (these already include the `levels.json` grammar moves, which Step 3 deletes).
-- [ ] **Step 1: Write failing tests** in `test_levels.py` (patch `LEVELS_PATH` / the ladder path to temp files):
+- [x] **Step 0: Snapshot `jlpt_reference.json` before changing anything**, with a throwaway command (do not keep a script): kanji from KANJIDIC2 old-JLPT tag 4 (N5) and 3 (N4), read as `reports/kanji_bands.py` reads it; vocabulary from `n5_vocab.py` / `n4_vocab.py`; grammar from today's `curriculum/grammar/n5.json`, `n4.json`, `n3.json` (these already include the `levels.json` grammar moves, which Step 3 deletes).
+- [x] **Step 1: Write failing tests** in `test_levels.py` (patch `LEVELS_PATH` / the ladder path to temp files):
   - `test_override_int_level_loads`: `{"kanji:one": 3}` → `load_overrides("kanji") == {"one": 3}`.
   - `test_override_rejects_string_level`: `{"kanji:one": "n5"}` → `ValueError`.
   - `test_override_rejects_level_61` and `test_override_rejects_level_0` → `ValueError`.
   - `test_slugs_at_or_below_keeps_sort_order`: ladder `{"vocabulary": {"b": {"level": 1, "sort_order": 2}, "a": {"level": 1, "sort_order": 1}, "c": {"level": 2, "sort_order": 1}}}` → `slugs_at_or_below("vocabulary", 1) == ["a", "b"]`.
-- [ ] **Step 2: Run** `curriculum/_build/.venv/bin/python -m unittest curriculum/_build/test_levels.py` → FAIL.
-- [ ] **Step 3: Implement** the interfaces above. Remove the JLPT entries from `levels.json`; the grammar order they encoded is kept by the grammar teaching order in Task 2 (spec §7.2 rule 7).
-- [ ] **Step 4: Run** the same command → PASS.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task). `generate.py` still imports `place`; it is fixed in Task 4, so do not run the full build yet.
+- [x] **Step 2: Run** `curriculum/_build/.venv/bin/python -m unittest curriculum/_build/test_levels.py` → FAIL.
+- [x] **Step 3: Implement** the interfaces above. Remove the JLPT entries from `levels.json`; the grammar order they encoded is kept by the grammar teaching order in Task 2 (spec §7.2 rule 7).
+- [x] **Step 4: Run** the same command → PASS.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task). `generate.py` still imports `place`; it is fixed in Task 4, so do not run the full build yet.
 
 ### Task 2: `ladder.py` — assign every item a level
 
@@ -101,7 +101,7 @@ Rules (spec §7.2):
 8. `sort_order` inside a level, simpler first (operator decision 2026-11-22): radicals and kanji by stroke count (KANJIDIC2, else the KanjiVG glyph, else a table in `ladder.py`), ties in pick order; words by the position, in the level's new kanji order, of their last kanji at that level (0 when none is: kana-only words, or kanji from earlier levels), then frequency order; grammar in teaching order; passages in dataset order. Levels do not change.
 9. `jlpt_equivalence`: for N5 then N4, `last_level` = the first level at which ≥ 90% of that JLPT list's kanji, words and grammar (each separately) sit at or below it; `first_level` = 1 for N5, N5's `last_level + 1` for N4.
 
-- [ ] **Step 1: Write failing tests** with a tiny fixture (5 kanji, 3 radicals, 8 words, 4 grammar points) and a patched `KANJI_PER_LEVEL = [2, 2, 1, ...]`:
+- [x] **Step 1: Write failing tests** with a tiny fixture (5 kanji, 3 radicals, 8 words, 4 grammar points) and a patched `KANJI_PER_LEVEL = [2, 2, 1, ...]`:
   - `test_kanji_that_completes_most_words_goes_first`
   - `test_radical_level_is_first_kanji_level`
   - `test_word_waits_for_last_kanji` (word with kanji at levels 1 and 2 → level ≥ 2)
@@ -111,10 +111,10 @@ Rules (spec §7.2):
   - `test_override_wins_and_breach_is_reported` (`{"vocabulary": {"w1": 1}}` where `w1`'s kanji is level 2 → `breaches` has one entry naming `w1`)
   - `test_every_level_has_a_kanji` (on `KANJI_PER_LEVEL` itself: 60 entries, all ≥ 1, `KANJI_PER_LEVEL[:3] == [18, 24, 28]`, `KANJI_PER_LEVEL[3:20] == [30] * 17`)
   - `test_jlpt_equivalence_last_level_at_90_percent`
-- [ ] **Step 2: Run** `curriculum/_build/.venv/bin/python -m unittest curriculum/_build/test_ladder.py` → FAIL.
-- [ ] **Step 3: Implement** `build_ladder` and `main()`. `main()` reads kanji and radical edges from `skeleton.json` + `decomposition.json` + the hand-authored kanji datasets (as `generate_bands()` does), words from `_vocab_sources()` order, grammar from `jlpt_reference.json` (`core` = N5 list then N4 list, `n3` = N3 list, each in its stored order), passages from `n5_readings.py` / `n4_readings.py`.
-- [ ] **Step 4: Run** the tests → PASS. Run `curriculum/_build/.venv/bin/python curriculum/_build/ladder.py` → writes `ladder.json`, exit 0, prints per-level kanji counts matching `KANJI_PER_LEVEL`.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 2: Run** `curriculum/_build/.venv/bin/python -m unittest curriculum/_build/test_ladder.py` → FAIL.
+- [x] **Step 3: Implement** `build_ladder` and `main()`. `main()` reads kanji and radical edges from `skeleton.json` + `decomposition.json` + the hand-authored kanji datasets (as `generate_bands()` does), words from `_vocab_sources()` order, grammar from `jlpt_reference.json` (`core` = N5 list then N4 list, `n3` = N3 list, each in its stored order), passages from `n5_readings.py` / `n4_readings.py`.
+- [x] **Step 4: Run** the tests → PASS. Run `curriculum/_build/.venv/bin/python curriculum/_build/ladder.py` → writes `ladder.json`, exit 0, prints per-level kanji counts matching `KANJI_PER_LEVEL`.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
 
 ### Task 3: Ladder report (replaces the band and level reports) — operator checkpoint
 
@@ -133,12 +133,12 @@ Rules (spec §7.2):
 
 The report prints: the per-level table (radicals, kanji, words, grammar, passages, items with no mnemonic), the `jlpt_equivalence` rows, `breaches`, and the `content_breaks` table with the spec §7.6 columns.
 
-- [ ] **Step 1: Write failing tests**: `test_sentence_with_later_word_counts`, `test_point_with_one_readable_example_counts`, `test_kanji_without_mnemonic_only_counts_levels_1_to_20`.
-- [ ] **Step 2: Run** `.venv/bin/python -m unittest curriculum/_build/reports/test_ladder_report.py` → FAIL.
-- [ ] **Step 3: Implement** and run `curriculum/_build/.venv/bin/python curriculum/_build/reports/ladder_report.py`.
-- [ ] **Step 4: Run** the tests → PASS.
-- [ ] **Step 5: Replace the estimate table in spec §7.6** with the report's numbers (one-line note: "Measured from the build, <date>").
-- [ ] **Step 6: Operator checkpoint.** Stop and show the operator `ladder-report.md`: level 1 radicals/kanji, levels 1–20 sizes, the JLPT rows, the break counts. Continue only after the operator accepts the ladder. Moves the operator asks for go into `levels.json`; re-run Tasks 2–3.
+- [x] **Step 1: Write failing tests**: `test_sentence_with_later_word_counts`, `test_point_with_one_readable_example_counts`, `test_kanji_without_mnemonic_only_counts_levels_1_to_20`.
+- [x] **Step 2: Run** `.venv/bin/python -m unittest curriculum/_build/reports/test_ladder_report.py` → FAIL.
+- [x] **Step 3: Implement** and run `curriculum/_build/.venv/bin/python curriculum/_build/reports/ladder_report.py`.
+- [x] **Step 4: Run** the tests → PASS.
+- [x] **Step 5: Replace the estimate table in spec §7.6** with the report's numbers (one-line note: "Measured from the build, <date>").
+- [x] **Step 6: Operator checkpoint.** Stop and show the operator `ladder-report.md`: level 1 radicals/kanji, levels 1–20 sizes, the JLPT rows, the break counts. Continue only after the operator accepts the ladder. Moves the operator asks for go into `levels.json`; re-run Tasks 2–3.
 
 ### Task 4: `generate.py` and `generate_deps.py` write the ladder
 
@@ -159,11 +159,11 @@ The report prints: the per-level table (radicals, kanji, words, grammar, passage
   - `generate_deps.py`: every kanji → word edge is `requires`; radical → kanji stays `builds_on`; `reinforces` unchanged.
   - Grammar pool gate: `generate.py --report-pool` prints pool failures and continues; without the flag a failure exits 1 (today's behaviour). The flag exists only until Task 7, which removes it.
 
-- [ ] **Step 1: Write failing tests** in `test_generate_ladder.py`: `test_items_file_has_level_on_every_item` (run the writer on a 3-item fixture ladder), `test_sort_order_follows_level_then_ladder_order`, `test_all_kanji_word_edges_are_requires` (run `generate_deps` edge builder on a fixture).
-- [ ] **Step 2: Run** → FAIL.
-- [ ] **Step 3: Implement.** Update the existing generator tests for the new signatures.
-- [ ] **Step 4: Run** the full Python suite → PASS. Run `generate.py --report-pool` and `generate_deps.py` → exit 0.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task). CI regenerate step: `python curriculum/_build/ladder.py && python curriculum/_build/generate.py && python curriculum/_build/generate_deps.py` (until Task 7, CI uses `--report-pool`).
+- [x] **Step 1: Write failing tests** in `test_generate_ladder.py`: `test_items_file_has_level_on_every_item` (run the writer on a 3-item fixture ladder), `test_sort_order_follows_level_then_ladder_order`, `test_all_kanji_word_edges_are_requires` (run `generate_deps` edge builder on a fixture).
+- [x] **Step 2: Run** → FAIL.
+- [x] **Step 3: Implement.** Update the existing generator tests for the new signatures.
+- [x] **Step 4: Run** the full Python suite → PASS. Run `generate.py --report-pool` and `generate_deps.py` → exit 0.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task). CI regenerate step: `python curriculum/_build/ladder.py && python curriculum/_build/generate.py && python curriculum/_build/generate_deps.py` (until Task 7, CI uses `--report-pool`).
 
 ### Task 5: Schema, validation and compile
 
@@ -181,11 +181,11 @@ The report prints: the per-level table (radicals, kanji, words, grammar, passage
 - `assignItemIds` sorts new keys by `level` (number), then type, then slug.
 - `CURRICULUM_SCHEMA_VERSION` and `REQUIRED_CURRICULUM_SCHEMA_VERSION` go from 1 to 2 together (the root test `scripts/curriculum-schema-sync.test.ts` checks they match). The `s1` release path keeps working; `release-curriculum.ts` still accepts schema 1 for old-app fixes. Update `docs/curriculum-releases.md` and `mobile/assets/curriculum-manifest/README.md` for the second schema, and swap the bundled seed manifest to schema 2.
 
-- [ ] **Step 1: Write failing tests**: validate rejects an item without `level`, a `level` of 0 or 61, and a file with a `jlpt_level` key; compile writes `items.level` as an integer and two `level_jlpt_equivalence` rows; ids of existing keys do not change after a level move (fixture registry).
-- [ ] **Step 2: Run** `npm test -- scripts/validate-schema.test.ts scripts/compile-curriculum.test.ts` → FAIL.
-- [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run** the tests → PASS. Run `npm run validate-schema && npm run compile-curriculum` → exit 0, no `--update-registry` needed (no key added or removed). `sqlite3 mobile/assets/curriculum-seed/curriculum.db "SELECT MIN(level), MAX(level), COUNT(*) FROM items"` → `1|60|12726`.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task). The app is broken against this database until Task 10; do not run the app in between.
+- [x] **Step 1: Write failing tests**: validate rejects an item without `level`, a `level` of 0 or 61, and a file with a `jlpt_level` key; compile writes `items.level` as an integer and two `level_jlpt_equivalence` rows; ids of existing keys do not change after a level move (fixture registry).
+- [x] **Step 2: Run** `npm test -- scripts/validate-schema.test.ts scripts/compile-curriculum.test.ts` → FAIL.
+- [x] **Step 3: Implement.**
+- [x] **Step 4: Run** the tests → PASS. Run `npm run validate-schema && npm run compile-curriculum` → exit 0, no `--update-registry` needed (no key added or removed). `sqlite3 mobile/assets/curriculum-seed/curriculum.db "SELECT MIN(level), MAX(level), COUNT(*) FROM items"` → `1|60|12726`.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task). The app is broken against this database until Task 10; do not run the app in between.
 
 ## Phase 2 — Content tools and content
 
@@ -202,13 +202,13 @@ The report prints: the per-level table (radicals, kanji, words, grammar, passage
   - `context.allowed_vocab_for(slug: str) -> list[dict]` for a grammar point: every word at or below the point's level, plus the point's own linked words that are at or below its level. The proportional same-level cutoff and `CORE_SEED_SLUGS` per JLPT level go away.
   - The CLIs take a slug or `--level <int>` (a range `--levels 1-20` where a lane batches) instead of `n5` / `n4`.
   - `mnemonic_context.vocab_context(slug)`: the kanji a word's story may name are its kanji at or below the word's level (with rule 2 that is all of them). `taught_levels` goes away.
-- [ ] **Step 0: Delete the Task 4 bridge.** `curriculum/_build/jlpt_groups.json` and `jlpt_groups.py` (a temporary map of the old JLPT groups to slugs, so the content tools, audits and import scripts kept working after the `n*.json` files went) must be gone at the end of this task: move every caller (`grep -rn jlpt_groups curriculum`) to ladder levels. Also move `build_answers.gate_context` (its known readings must use the same ladder words as `build_grammar_point`) and `web/server/curriculum/grammarMnemonicStatus.test.ts` (reads `grammar/n5.json`) if Task 4 did not.
-- [ ] **Step 0b: Studio server.** `web/server/curriculum/` (`loader.ts` needs the top-level `jlpt_level` key; `writer.ts` `filePathFor` writes `<dir>/<level>.json`) and its test `grammarMnemonicStatus.test.ts` still use the per-JLPT files, which no longer exist. Move them to `items.json` and integer levels (found by the Task 4 review; no earlier task owns it). Run `cd web && npm test` (check the command) → PASS.
-- [ ] **Step 1: Update the tests** to integer-level fixtures; add `test_allowed_vocab_is_words_at_or_below_point_level` in `test_check_grammar_pool.py`.
-- [ ] **Step 2: Run** the full Python suite → the updated tests FAIL.
-- [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run** the full Python suite → PASS. `grep -rn "\"n5\"\|'n5'\|LEVEL_ORDER\|ALL_LEVELS" curriculum/_build --include='*.py' | grep -v test_ | grep -v jlpt_reference` → only dataset file names (`n5_vocab.py` imports) remain.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 0: Delete the Task 4 bridge.** `curriculum/_build/jlpt_groups.json` and `jlpt_groups.py` (a temporary map of the old JLPT groups to slugs, so the content tools, audits and import scripts kept working after the `n*.json` files went) must be gone at the end of this task: move every caller (`grep -rn jlpt_groups curriculum`) to ladder levels. Also move `build_answers.gate_context` (its known readings must use the same ladder words as `build_grammar_point`) and `web/server/curriculum/grammarMnemonicStatus.test.ts` (reads `grammar/n5.json`) if Task 4 did not.
+- [x] **Step 0b: Studio server.** `web/server/curriculum/` (`loader.ts` needs the top-level `jlpt_level` key; `writer.ts` `filePathFor` writes `<dir>/<level>.json`) and its test `grammarMnemonicStatus.test.ts` still use the per-JLPT files, which no longer exist. Move them to `items.json` and integer levels (found by the Task 4 review; no earlier task owns it). Run `cd web && npm test` (check the command) → PASS.
+- [x] **Step 1: Update the tests** to integer-level fixtures; add `test_allowed_vocab_is_words_at_or_below_point_level` in `test_check_grammar_pool.py`.
+- [x] **Step 2: Run** the full Python suite → the updated tests FAIL.
+- [x] **Step 3: Implement.**
+- [x] **Step 4: Run** the full Python suite → PASS. `grep -rn "\"n5\"\|'n5'\|LEVEL_ORDER\|ALL_LEVELS" curriculum/_build --include='*.py' | grep -v test_ | grep -v jlpt_reference` → only dataset file names (`n5_vocab.py` imports) remain.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
 
 ### Task 6c: Content workflow runbooks use ladder levels
 
@@ -222,8 +222,8 @@ The operator writes ladder content (Tasks 7, 8, 9, 19) with the runbooks in `doc
 - Consumes: the Task 6 CLIs (`--level N`, `--levels 1-20`, `--slugs`), the `level-NN/` draft and staging folders, `reports/ladder-report.md`, spec §7.4 and §7.6, Task 9 in this plan.
 - Produces: runbooks whose every command runs as written.
 
-- [ ] **Step 1: Inventory.** `grep -rnE "JLPT|\bN[1-5]\b|\bn[1-5]\b|--level n|level = n" docs/workflows curriculum/_build/generate_content/prompts` → list every hit. Decide each: change, or keep because it is history or a plain grammar fact.
-- [ ] **Step 2: Rewrite the runbooks.**
+- [x] **Step 1: Inventory.** `grep -rnE "JLPT|\bN[1-5]\b|\bn[1-5]\b|--level n|level = n" docs/workflows curriculum/_build/generate_content/prompts` → list every hit. Decide each: change, or keep because it is history or a plain grammar fact.
+- [x] **Step 2: Rewrite the runbooks.**
   - The unit of work is a ladder level: a number 1–60 (content before release is levels 1–20). Replace `--level n5`, `<level = n4>` and "one JLPT level per run" with the real flags and `<level = 1>` / `<levels = 1-20>`.
   - Paths use `level-NN/` (`drafts/.../level-NN/<kind>/`, `web/.../level-NN/<kind>/`).
   - Remove statements that only fit the old two-level state ("N5 and N4 each have seeds", "N3+ have none", "N5's 30 and N4's 30 are authored"). Say what is true now: the 60 shipped passages are rewritten with new ids (Task 9).
@@ -231,9 +231,9 @@ The operator writes ladder content (Tasks 7, 8, 9, 19) with the runbooks in `doc
   - Reading passages runbooks: a passage is the level test (spec §7.6). Levels 2–20, at least 3 per level, level 1 none; every word at or below the passage's level; accepted answers widened (kana and kanji form, with or without です); the operator reviews the answers. Where a gate does not check one of these by script yet, say "not checked by script" — do not claim it is checked.
   - Grammar runbooks: a sentence may use only words at or below the point's level, a point needs at least 2 such sentences, linked `vocabulary_slugs` are at or below the point's level.
   - `docs/workflows/README.md`: add a short "Ladder work list" section: the content areas before release (kanji mnemonics, radical mnemonics, grammar sentences / links / mnemonics, reading passages), the later areas (vocab examples, vocab mnemonics), and where the live counts are (`reports/ladder-report.md`, regenerate with `ladder_report.py`). Do not copy counts into the docs.
-- [ ] **Step 3: Fix the prompts.** `grammar-lesson.md` ("JLPT {{LEVEL}}" while `generate_grammar_lessons.py` fills "level N") and `persona.md` (N5 sentence). Do not change `PROMPT_VERSION` or stamp drafts (memory: no mass regeneration of reviewed mnemonics).
-- [ ] **Step 4: Verify every command.** For each command line in the runbooks, run it with `--help` (or its dry-run form) from `curriculum/_build` and check each flag exists. `grep -rnE "--level n|level = n|JLPT level" docs/workflows` → no hit that is not history. Run the full Python suite → PASS (prompt files are read by tests).
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 3: Fix the prompts.** `grammar-lesson.md` ("JLPT {{LEVEL}}" while `generate_grammar_lessons.py` fills "level N") and `persona.md` (N5 sentence). Do not change `PROMPT_VERSION` or stamp drafts (memory: no mass regeneration of reviewed mnemonics).
+- [x] **Step 4: Verify every command.** For each command line in the runbooks, run it with `--help` (or its dry-run form) from `curriculum/_build` and check each flag exists. `grep -rnE "--level n|level = n|JLPT level" docs/workflows` → no hit that is not history. Run the full Python suite → PASS (prompt files are read by tests).
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
 
 ### Task 6d: Work lists — the lanes target exactly what needs content
 
@@ -251,11 +251,11 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - `generate_pool select --failing [--levels 1-20]` lists the points in `grammar_pool_points`, using the same function (one source, no copy of the rule).
   - A grammar-mnemonic selector (flag on the existing mnemonic lane, or `--slugs` fed from the work list; choose the smaller change) so the runbook can say exactly which command runs on which slugs.
 
-- [ ] **Step 1: Tests first**: worklist counts equal report counts; `select --failing` equals the work list; the grammar example check flags a mnemonic whose example has a later word and passes one that has none.
-- [ ] **Step 2: Run** → FAIL. **Step 3: Implement.** **Step 4: Run** the full Python suite → PASS.
-- [ ] **Step 5: Run** `ladder_report.py`; the new `grammar_mnemonics_above_level` count goes into `ladder-report.md`; commit `ladder-worklist.json`.
-- [ ] **Step 6: Runbooks.** In `docs/workflows/README.md` "Ladder work list" and in each runbook that names a selector, say which list or selector feeds which command. Do not copy counts into the docs.
-- [ ] **Step 7: Checkpoint** (tests green, then commit the task).
+- [x] **Step 1: Tests first**: worklist counts equal report counts; `select --failing` equals the work list; the grammar example check flags a mnemonic whose example has a later word and passes one that has none.
+- [x] **Step 2: Run** → FAIL. **Step 3: Implement.** **Step 4: Run** the full Python suite → PASS.
+- [x] **Step 5: Run** `ladder_report.py`; the new `grammar_mnemonics_above_level` count goes into `ladder-report.md`; commit `ladder-worklist.json`.
+- [x] **Step 6: Runbooks.** In `docs/workflows/README.md` "Ladder work list" and in each runbook that names a selector, say which list or selector feeds which command. Do not copy counts into the docs.
+- [x] **Step 7: Checkpoint** (tests green, then commit the task).
 
 ### Task 7: Grammar content (before release)
 
@@ -323,11 +323,11 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - `listItemsByLevelAndType(db, level: number, itemType): CurriculumListItem[]`
   - `listLessonCandidatePool(db, activeLevel: number): CurriculumListItem[]` — every item with `level <= activeLevel`.
   - `levelRepository.ts`: `getMaxLevel(db): number`; `listKanjiIdsByLevel(db, level: number): string[]`; `countItemsByLevel(db): Map<number, Record<ItemType, number>>`; `getJlptEquivalence(db): JlptEquivalenceRow[]` with `type JlptEquivalenceRow = { jlpt: 'N5' | 'N4'; firstLevel: number; lastLevel: number }` (a display type, never used in a condition outside `core/level/jlptLabel.ts`).
-- [ ] **Step 1: Write failing tests**: `listLessonCandidatePool(db, 2)` returns level 1 and 2 items and no level 3 item; `getJlptEquivalence` returns the two rows in N5, N4 order; `listKanjiIdsByLevel` returns only kanji.
-- [ ] **Step 2: Run** `cd mobile && npx jest src/data/curriculum` → FAIL.
-- [ ] **Step 3: Implement.** `npx tsc --noEmit` now lists every caller that still uses JLPT types; Tasks 11–16 fix them.
-- [ ] **Step 4: Run** the tests → PASS.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 1: Write failing tests**: `listLessonCandidatePool(db, 2)` returns level 1 and 2 items and no level 3 item; `getJlptEquivalence` returns the two rows in N5, N4 order; `listKanjiIdsByLevel` returns only kanji.
+- [x] **Step 2: Run** `cd mobile && npx jest src/data/curriculum` → FAIL.
+- [x] **Step 3: Implement.** `npx tsc --noEmit` now lists every caller that still uses JLPT types; Tasks 11–16 fix them.
+- [x] **Step 4: Run** the tests → PASS.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
 
 ### Task 11: Pure level rules
 
@@ -347,7 +347,7 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - `LEVEL_TEST_PASSAGES = 2`; `levelNeedsTest(level: number): boolean` — true for levels 2–20 only (`LEVEL_TEST_FIRST = 2`, `LEVEL_TEST_LAST = 20`).
   - `isLevelTestPassed(passedPassageCount: number): boolean` — `>= LEVEL_TEST_PASSAGES`.
   - `canTakePassageAsTest(kanjiGatePassed: boolean, passageWordIds: readonly string[], isLearned: (id: string) => boolean): boolean` — gate passed AND every word learned (started or known, any stage); a passage with no words is takeable only when the gate passed.
-- [ ] **Step 1: Write failing tests**:
+- [x] **Step 1: Write failing tests**:
   - `isLevelComplete`: 27 of 30 passed → true; 26 of 30 → false; 0 kanji → false.
   - `nextActiveLevel(5, {6, 7}, 60) === 8`; `nextActiveLevel(60, {}, 60) === 60`.
   - `canPickLevel(4, {4}, 60) === false`; `canPickLevel(3, {4}, 60) === true`; `canPickLevel(61, {}, 60) === false`.
@@ -356,10 +356,10 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - Level test: `levelNeedsTest(1) === false`, `levelNeedsTest(2) === true`, `levelNeedsTest(20) === true`, `levelNeedsTest(21) === false`; `isLevelTestPassed(1) === false`, `isLevelTestPassed(2) === true`.
   - `canTakePassageAsTest(true, ['a','b'], id => id === 'a') === false` (a word not learned); `canTakePassageAsTest(false, ['a'], () => true) === false` (gate not passed); both true → `true`.
   - `jlptLabelForLevel([{jlpt:'N5',firstLevel:1,lastLevel:12},{jlpt:'N4',firstLevel:13,lastLevel:21}], 22) === 'Beyond N4'`.
-- [ ] **Step 2: Run** `npx jest src/core/level` → FAIL.
-- [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run** → PASS.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 2: Run** `npx jest src/core/level` → FAIL.
+- [x] **Step 3: Implement.**
+- [x] **Step 4: Run** → PASS.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
 
 ### Task 12: Level preferences, one-time conversion and sync
 

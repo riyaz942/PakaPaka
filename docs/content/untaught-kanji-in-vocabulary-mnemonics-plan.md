@@ -1,5 +1,7 @@
 # Untaught kanji in vocabulary mnemonics — plan
 
+> Superseded 2026-11-18 by docs/superpowers/specs/2026-11-18-level-ladder-design.md
+
 Design date: **2026-09-05**. Not started. Written from a codebase audit in a
 session that diagnosed the defect; every number below was computed from the
 repo at that date and is reproducible (see [Reproducing the
