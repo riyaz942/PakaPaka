@@ -14,7 +14,7 @@ Last verified against the codebase: **2026-09-02**
 | Area | Done | Partial | Not started |
 | --- | ---: | ---: | ---: |
 | Product plans (`docs/feedback/`) | 14 | 4 | 0 |
-| Content plans (`docs/content/`) | 2 | 7 | 0 |
+| Content plans (`docs/content/`) | 3 | 7 | 0 |
 | Design & platform (`docs/design/`) | 4 | 0 | 5 |
 | BMAD stories (`_bmad-output/`) | 52 | 1 | 3 |
 
@@ -54,6 +54,7 @@ Last verified against the codebase: **2026-09-02**
 | Plan | Status |
 | --- | --- |
 | [Level ladder — 60 numbered levels (spec + plan, 2026-11-18)](./superpowers/plans/2026-11-18-level-ladder.md) | **Partial** — before-release work done 2026-11-28 (plan Tasks 1–18; commits on `docs/level-ladder-plan`). Phase 1 build (levels, `ladder.json`, report, generate, schema and compile, content tools, work lists), grammar content, 60 passages, and the app (data layer, level rules, preferences and sync, gate, planner, Home and Levels, onboarding, placement, Browse, Talk) are done. Open items in [What's left](#level-ladder-60-levels) |
+| [Level-change notice for returning learners (spec + plan, 2026-11-29)](./superpowers/plans/2026-11-29-level-change-notice.md) | **Done 2026-11-29** — a converted JLPT learner sees one "Levels have changed" modal on Home (device-only `level_change_notice` key, written in `convertJlptPreference` only after onboarding); item headers show "Level 7 · N5 range". Code and tests only; in-app check not yet run. |
 | [Content quality pipeline](./content/content-pipeline-plan.md) | **Partial** — leftovers in [What's left](#content-quality-pipeline) |
 | [Content audit plan](./content/content-audit-plan.md) | **Partial** |
 | [Furigana support plan](./content/furigana-support-plan.md) | **Partial** |

@@ -26,6 +26,11 @@ export const PREFERENCE_KEYS = {
   completedLevels: 'completed_levels',
   /** The last level whose level-up card was shown. Device only (never synced). */
   lastLevelCardShown: 'last_level_card_shown',
+  /**
+   * Returning-learner notice: 'pending' until the Home modal is dismissed, then 'seen'. Device only
+   * (never synced).
+   */
+  levelChangeNotice: 'level_change_notice',
   sessionIntensity: 'session_intensity',
   lessonItemCount: 'lesson_item_count',
   onboardingCompleted: 'onboarding_completed',

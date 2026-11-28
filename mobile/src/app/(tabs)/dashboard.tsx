@@ -14,6 +14,7 @@ import {
   BackupNudgeCard,
   GoalRing,
   ImportNudgeCard,
+  LevelChangeNotice,
   LevelProgressBar,
   LevelTestCard,
   LevelUpCard,
@@ -36,6 +37,7 @@ import {
   type DailyAllowance,
 } from '@/core/lesson/lessonAllowance';
 import { jlptLabelForLevel } from '@/core/level/jlptLabel';
+import { jlptRangeLines } from '@/core/level/jlptRangeLines';
 import {
   allLevelsComplete,
   isLevelTestPassed,
@@ -117,6 +119,13 @@ type LevelUp = {
   passedRanges: JlptEquivalenceRow['jlpt'][];
 };
 
+/** The one-time notice for a learner converted from the JLPT levels (`level_change_notice`). */
+type LevelNotice = {
+  maxLevel: number;
+  startLevel: number;
+  rangeLines: string[];
+};
+
 /**
  * The level-up card to show, if any: the highest completed level, when it is above the last
  * card shown (`last_level_card_shown`, device only). JLPT rows whose last level lies between the
@@ -154,6 +163,7 @@ export default function HomeScreen() {
   // Nothing startable and the level test is open: the test card replaces Learn.
   const [testBlocksLessons, setTestBlocksLessons] = useState(false);
   const [levelUp, setLevelUp] = useState<LevelUp | null>(null);
+  const [levelNotice, setLevelNotice] = useState<LevelNotice | null>(null);
   // Cards, not items: the unit the review session header counts.
   const [dueCount, setDueCount] = useState(0);
   const [dueCountLoading, setDueCountLoading] = useState(true);
@@ -295,9 +305,19 @@ export default function HomeScreen() {
         }
         setHomeLevel(nextHome);
         setLevelUp(readLevelUp(curriculumDb, userDb, nextHome, completed));
+        setLevelNotice(
+          getPreference(userDb, PREFERENCE_KEYS.levelChangeNotice) === 'pending'
+            ? {
+                maxLevel,
+                startLevel: active,
+                rangeLines: jlptRangeLines(nextHome.jlptRows, maxLevel),
+              }
+            : null,
+        );
       } catch {
         setHomeLevel(null);
         setLevelUp(null);
+        setLevelNotice(null);
       }
       refetchLoad();
       refetchProgress();
@@ -398,6 +418,15 @@ export default function HomeScreen() {
     }
     setLevelUp(null);
   }, [levelUp, userDb]);
+
+  const dismissLevelNotice = useCallback(() => {
+    try {
+      setPreference(userDb, PREFERENCE_KEYS.levelChangeNotice, 'seen');
+    } catch {
+      // Not stored: the notice shows once more on the next Home visit.
+    }
+    setLevelNotice(null);
+  }, [userDb]);
 
   const isLoading = loadLoading || progressLoading || dueCountLoading;
 
@@ -598,7 +627,15 @@ export default function HomeScreen() {
 
   return (
     <View className="flex-1 bg-background">
-      {levelUp ? (
+      {levelNotice ? (
+        <LevelChangeNotice
+          maxLevel={levelNotice.maxLevel}
+          startLevel={levelNotice.startLevel}
+          rangeLines={levelNotice.rangeLines}
+          onDismiss={dismissLevelNotice}
+        />
+      ) : null}
+      {levelUp && !levelNotice ? (
         <LevelUpCard
           level={levelUp.level}
           nextLevel={levelUp.nextLevel}

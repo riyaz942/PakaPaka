@@ -18,6 +18,7 @@ import {
   getPreference,
   PREFERENCE_KEYS,
   setActiveLevel,
+  setOnboardingCompleted,
   setPreference,
 } from '@/data/user/preferencesRepository';
 
@@ -211,6 +212,44 @@ describe('convertJlptPreference', () => {
 
     expect(getCompletedLevels(userDb)).toEqual([1, 2, 3]);
     expect(getActiveLevel(userDb)).toBe(4);
+  });
+
+  it('marks the notice pending for a returning learner (onboarding completed, no active level)', async () => {
+    const { curriculumDb, userDb } = await setup();
+    setOnboardingCompleted(userDb);
+    setPreference(userDb, PREFERENCE_KEYS.startingJlptLevel, 'N5');
+
+    expect(convertJlptPreference(curriculumDb, userDb).ok).toBe(true);
+
+    expect(getPreference(userDb, PREFERENCE_KEYS.levelChangeNotice)).toBe('pending');
+  });
+
+  it('writes no notice for a new install (onboarding not completed)', async () => {
+    const { curriculumDb, userDb } = await setup();
+
+    expect(convertJlptPreference(curriculumDb, userDb).ok).toBe(true);
+
+    expect(getPreference(userDb, PREFERENCE_KEYS.levelChangeNotice)).toBeNull();
+  });
+
+  it('writes no notice when active_level is already set', async () => {
+    const { curriculumDb, userDb } = await setup();
+    setActiveLevel(userDb, 3);
+    setOnboardingCompleted(userDb);
+
+    expect(convertJlptPreference(curriculumDb, userDb).ok).toBe(true);
+
+    expect(getPreference(userDb, PREFERENCE_KEYS.levelChangeNotice)).toBeNull();
+  });
+
+  it('does not set the notice pending again once it is seen', async () => {
+    const { curriculumDb, userDb } = await setup();
+    setOnboardingCompleted(userDb);
+    setPreference(userDb, PREFERENCE_KEYS.levelChangeNotice, 'seen');
+
+    expect(convertJlptPreference(curriculumDb, userDb).ok).toBe(true);
+
+    expect(getPreference(userDb, PREFERENCE_KEYS.levelChangeNotice)).toBe('seen');
   });
 
   it('returns an error instead of throwing when a read fails', async () => {

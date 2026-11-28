@@ -15,8 +15,10 @@ import {
   getActiveLevel,
   getCompletedLevels,
   getPreference,
+  isOnboardingCompleted,
   PREFERENCE_KEYS,
   setActiveLevel,
+  setPreference,
 } from '@/data/user/preferencesRepository';
 import { getSrsStatesForItems } from '@/data/user/srsStateRepository';
 import type { AppError, Result } from '@/types/result.types';
@@ -71,11 +73,14 @@ function levelsPassingGate(
  *
  * - `active_level` missing: `completed_levels` gets every level whose kanji gate passes now;
  *   `active_level` = the old start level, or the next level that is not completed;
- *   `starting_jlpt_level` is deleted.
+ *   `starting_jlpt_level` is deleted. A returning learner (onboarding already completed) also gets
+ *   `level_change_notice` = 'pending', unless it is already 'seen'. A new install takes this branch
+ *   too, with onboarding not completed, and gets no notice.
  * - `active_level` set but completed (for example after a sync merge): it moves forward.
  *
  * It opens no transaction, so a restore can run it inside its own. The writes come in an order
- * that a later call repairs: `active_level` is written after `completed_levels`.
+ * that a later call repairs: `active_level` is written after `completed_levels` and after the
+ * notice.
  */
 export function convertJlptPreference(
   curriculumDb: SQLiteDatabase,
@@ -98,6 +103,12 @@ export function convertJlptPreference(
       getPreference(userDb, PREFERENCE_KEYS.startingJlptLevel),
       getJlptEquivalence(curriculumDb),
     );
+    if (
+      isOnboardingCompleted(userDb) &&
+      getPreference(userDb, PREFERENCE_KEYS.levelChangeNotice) !== 'seen'
+    ) {
+      setPreference(userDb, PREFERENCE_KEYS.levelChangeNotice, 'pending');
+    }
     setActiveLevel(userDb, completed.has(start) ? nextActiveLevel(start, completed, maxLevel) : start);
     clearPreference(userDb, PREFERENCE_KEYS.startingJlptLevel);
     return { ok: true, value: undefined };

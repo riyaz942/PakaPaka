@@ -1124,6 +1124,61 @@ describe('HomeScreen — level ladder (spec §7.4)', () => {
     expect(screen.queryByTestId('level-up-card')).toBeNull();
   });
 
+  it('shows the level-change notice once; after dismiss it does not show again', () => {
+    mockPreferences.set('level_change_notice', 'pending');
+    mockActiveLevel = 5;
+    const first = render(<HomeScreen />);
+
+    expect(screen.getByText('Levels have changed')).toBeTruthy();
+    expect(screen.getByText('Your progress is kept. You start at Level 5.')).toBeTruthy();
+    expect(screen.getByText('Levels 17–60: beyond N4')).toBeTruthy();
+
+    fireEvent.press(screen.getByRole('button', { name: 'Close the levels have changed notice' }));
+    expect(mockSetPreference).toHaveBeenCalledWith(
+      mockDatabaseContext.userDb,
+      'level_change_notice',
+      'seen',
+    );
+    expect(screen.queryByTestId('level-change-notice')).toBeNull();
+    first.unmount();
+
+    // The next Home visit.
+    render(<HomeScreen />);
+    expect(screen.queryByTestId('level-change-notice')).toBeNull();
+  });
+
+  it('shows no level-change notice when the key is missing (a new learner)', () => {
+    render(<HomeScreen />);
+    expect(screen.queryByTestId('level-change-notice')).toBeNull();
+  });
+
+  it('shows the level-change notice before the level-up card, never both', () => {
+    mockPreferences.set('level_change_notice', 'pending');
+    mockPreferences.set('last_level_card_shown', '0');
+    mockCompletedLevels = [1, 2, 3];
+    render(<HomeScreen />);
+
+    expect(screen.getByTestId('level-change-notice')).toBeTruthy();
+    expect(screen.queryByTestId('level-up-card')).toBeNull();
+
+    fireEvent.press(screen.getByRole('button', { name: 'Close the levels have changed notice' }));
+
+    expect(screen.queryByTestId('level-change-notice')).toBeNull();
+    expect(screen.getByTestId('level-up-card')).toBeTruthy();
+  });
+
+  it('closes the level-change notice even when the dismiss write fails', () => {
+    mockPreferences.set('level_change_notice', 'pending');
+    mockSetPreference.mockImplementationOnce(() => {
+      throw new Error('disk full');
+    });
+    render(<HomeScreen />);
+
+    fireEvent.press(screen.getByRole('button', { name: 'Close the levels have changed notice' }));
+
+    expect(screen.queryByTestId('level-change-notice')).toBeNull();
+  });
+
   it('shows no level-up card when no level is completed', () => {
     render(<HomeScreen />);
     expect(screen.queryByTestId('level-up-card')).toBeNull();
