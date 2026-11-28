@@ -23557,17 +23557,17 @@
         ]
       },
       {
-        "japanese": "この仕事は彼にとって簡単だ。",
-        "english": "This job is easy for him.",
+        "japanese": "この宿題は彼にとって易しい。",
+        "english": "This homework is easy for him.",
         "vocabulary_slugs": [
           "kono",
-          "shigoto",
+          "shukudai",
           "kare",
-          "kantan-n4"
+          "yasashii"
         ],
         "alternates": [
           {
-            "japanese": "彼にとって、この仕事は簡単だ。",
+            "japanese": "彼にとって、この宿題は易しい。",
             "kind": "valid"
           }
         ]
@@ -23655,11 +23655,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nikanshite": {
@@ -23672,17 +23668,17 @@
     ],
     "sentences": [
       {
-        "japanese": "環境に関して、色々な意見があります。",
-        "english": "There are various opinions regarding the environment.",
+        "japanese": "交通に関して、色々な意見があります。",
+        "english": "There are various opinions regarding traffic.",
         "vocabulary_slugs": [
-          "kankyou",
+          "v-koutsuu",
           "iroiro",
           "iken",
           "aru"
         ],
         "alternates": [
           {
-            "japanese": "環境について、色々な意見があります。",
+            "japanese": "交通について、色々な意見があります。",
             "kind": "other_grammar"
           }
         ]
@@ -23844,10 +23840,10 @@
         ]
       },
       {
-        "japanese": "歴史に関する話は、あまり面白くない。",
-        "english": "Talk about history isn't very interesting.",
+        "japanese": "スポーツに関する話は、あまり面白くない。",
+        "english": "Talk about sports isn't very interesting.",
         "vocabulary_slugs": [
-          "rekishi",
+          "supootsu",
           "hanashi",
           "amari",
           "omoshiroi"
@@ -23858,11 +23854,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tte": {
@@ -25139,15 +25131,16 @@
     ],
     "sentences": [
       {
-        "japanese": "試験は簡単だと思った。ところが、とても難しかった。",
+        "japanese": "試験は易しいと思った。ところが、とても難しかった。",
         "english": "I thought the exam would be easy. However, it was really hard.",
         "vocabulary_slugs": [
           "shiken",
-          "kantan-n4",
+          "yasashii",
           "omou",
           "totemo",
           "muzukashii"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "新しい靴を買った。とても安かった。ところが、すぐに壊れた。",
@@ -25160,7 +25153,8 @@
           "yasui-adj",
           "sugu",
           "kowareru"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "新しいレストランに行った。ところが、料理はおいしくなかった。",
@@ -25212,7 +25206,8 @@
           "kibishii",
           "kyou",
           "yasashii-n4"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "手紙を送った。ところが、届かなかった。",
@@ -25221,7 +25216,8 @@
           "tegami",
           "okuru",
           "todoku-v"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "店に行った。ところが、財布を忘れた。",
@@ -25279,18 +25275,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "新しいレストランに行った。料理はおいしかった。ところが、値段がとても高かった。",
-          "new": "新しいレストランに行った。ところが、料理はおいしくなかった。",
-          "reason": "hand fix: checker marked it unfixable"
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "soredemo": {
