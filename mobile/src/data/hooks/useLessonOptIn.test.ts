@@ -1,11 +1,10 @@
 import { act, renderHook } from '@testing-library/react-native';
 
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
 import type { OptInPoolItem } from '@/data/curriculum/itemRepository';
 import { useLessonOptIn } from '@/data/hooks/useLessonOptIn';
 import type { StudyStatus } from '@/data/user/studyStatus.types';
 
-let mockLevel: JLPTLevel | null = 'N5';
+let mockLevel: number | null = 1;
 let mockPools = new Map<string, OptInPoolItem[]>();
 let mockStatuses = new Map<string, StudyStatus>();
 let mockSrsIds: string[] = [];
@@ -29,7 +28,7 @@ jest.mock('@/data/user/srsStateRepository', () => ({
 }));
 
 jest.mock('@/data/user/preferencesRepository', () => ({
-  getStartingJlptLevel: () => mockLevel,
+  getActiveLevel: () => mockLevel,
 }));
 
 jest.mock('@/data/user/lessonOptInRepository', () => ({
@@ -42,7 +41,7 @@ jest.mock('@/data/user/lessonOptInRepository', () => ({
   },
 }));
 
-function item(id: string, jlptLevel: JLPTLevel): OptInPoolItem {
+function item(id: string, level: number): OptInPoolItem {
   return {
     id,
     slug: `slug-${id}`,
@@ -50,26 +49,26 @@ function item(id: string, jlptLevel: JLPTLevel): OptInPoolItem {
     meaning: `meaning-${id}`,
     itemType: 'kanji',
     sortOrder: Number(id),
-    jlptLevel,
+    level,
   };
 }
 
-/** N5's 昨日: opting into 昨 (N3) also takes its N4 radical 乍, but not 日 (N5). */
-const KINOU_CLOSURE = [item('35', 'N5'), item('2552', 'N3'), item('1091', 'N4')];
+/** Level 1's 昨日: opting into 昨 (level 9) also takes its level-7 radical 乍, but not 日 (level 1). */
+const KINOU_CLOSURE = [item('35', 1), item('2552', 9), item('1091', 7)];
 
 describe('useLessonOptIn', () => {
   beforeEach(() => {
-    mockLevel = 'N5';
+    mockLevel = 1;
     mockPools = new Map([['2552', KINOU_CLOSURE]]);
     mockStatuses = new Map();
     mockSrsIds = [];
     mockOptInIds = [];
   });
 
-  it('prices the offer as only the components above the learner level', () => {
+  it('prices the offer as only the components above the active level', () => {
     const { result } = renderHook(() => useLessonOptIn(['2552']));
 
-    // 昨 + 乍. 日 is N5, which this learner is already being taught.
+    // 昨 + 乍. 日 is level 1, which this learner is already being taught.
     expect(result.current.offers.get('2552')?.extraItemCount).toBe(2);
     expect(result.current.offers.get('2552')?.isOptedIn).toBe(false);
   });
@@ -90,8 +89,25 @@ describe('useLessonOptIn', () => {
     expect(result.current.offers.get('2552')?.extraItemCount).toBe(1);
   });
 
+  it('counts a component above the active level and not one at it', () => {
+    mockLevel = 7;
+
+    const { result } = renderHook(() => useLessonOptIn(['2552']));
+
+    // 昨 only: 乍 is at the active level 7.
+    expect(result.current.offers.get('2552')?.extraItemCount).toBe(1);
+  });
+
+  it('reads a missing active level as level 1', () => {
+    mockLevel = null;
+
+    const { result } = renderHook(() => useLessonOptIn(['2552']));
+
+    expect(result.current.offers.get('2552')?.extraItemCount).toBe(2);
+  });
+
   it('offers nothing when the learner has caught up to the whole closure', () => {
-    mockLevel = 'N2';
+    mockLevel = 9;
 
     const { result } = renderHook(() => useLessonOptIn(['2552']));
 
@@ -99,7 +115,7 @@ describe('useLessonOptIn', () => {
   });
 
   it('still reports an existing opt-in that would now add nothing', () => {
-    mockLevel = 'N2';
+    mockLevel = 9;
     mockOptInIds = ['2552'];
 
     const { result } = renderHook(() => useLessonOptIn(['2552']));

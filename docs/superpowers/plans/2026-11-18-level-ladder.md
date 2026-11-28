@@ -438,17 +438,19 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - The JLPT loop and D11 ("advance when nothing startable") are removed; grammar comes from the same `≤ activeLevel` pool, paced by the existing grammar pace rules (D17 track resolution removed).
   - `computeDailyAllowance` gains `startableCount: number`; `total` and `remaining` are capped at it, so the goal ring's lesson part counts only lessons available today (spec §7.4).
   - Lower-level parts (D3) and opt-ins keep working unchanged; `useLessonOptIn` compares item `level` with the active level.
-- [ ] **Step 1: Write failing tests**:
+- [x] **Step 1: Write failing tests**:
   - Active level 2 → plan items all have level ≤ 2.
   - All level ≤ 2 items started, level 2 not complete → `gateBlocked === true`, `items.length === 0`.
   - An opted-in level-9 word and its kanji and radicals are in the plan while active is 2.
   - Allowance: `dailyLessonItems 15, startableCount 4` → `total 4`.
   - `gateBlocked` is accompanied by `gateReason: 'kanji' | 'test'`: `'test'` when the level's kanji gate passes and the level test is not passed (next level's lessons stay closed; level's own lessons continue while startable).
   - **Real ladder data** (uses the compiled `curriculum.db`, not a fixture): simulate a learner who starts every lesson offered, with a stage rule that only lets an item reach Guru when asked; a kanji never appears in a lesson plan while one of its radicals is below Guru, and a word never appears while one of its kanji is below Guru. Check levels 1–5.
-- [ ] **Step 2: Run** `npx jest src/data/lessonPlan.test.ts src/core/lesson` → FAIL.
-- [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run** → PASS.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 2: Run** `npx jest src/data/lessonPlan.test.ts src/core/lesson` → FAIL.
+- [x] **Step 3: Implement.**
+- [x] **Step 4: Run** → PASS.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
+
+**Done 2026-11-28:** `buildLessonPlan` reads `getActiveLevel` (missing = 1) and plans from `listLessonCandidatePool(db, activeLevel)`, grammar included (paced by the grammar pace rules; a passed read-once card is hidden). The JLPT loop, D11 and the D17 grammar track are gone. `gateBlocked` is true when the full plan is empty, no radical/kanji/word is startable, and the active level is not in `completed_levels`; `gateReason` is `'kanji'` while `getLevelGateProgress(...).needed > 0` (or the read fails), else `'test'` for levels 2–20. A level with no test whose kanji gate passes is not blocked (the next refresh completes it). D3 lower-level parts are already in the pool; they keep the `lowerLevelPart` flag, so they still come first. `computeDailyAllowance` takes an optional `startableCount`: `remaining ≤ startableCount`, `total ≤ itemsStartedToday + startableCount` (the goal ring keeps its own cap in `goalRingRepository.ts`, so it does not pass it). The planner counts ready radicals/kanji/words plus 1 grammar when its slot is open. `useLessonOptIn` counts components with `level > activeLevel`. The real-data test is `src/data/lessonPlan.ladder.test.ts` (it cannot sit in `lessonPlan.test.ts`, which mocks the repositories): it opens `mobile/assets/curriculum-seed/curriculum.db` with sql.js (`openTestCurriculumDb` in `test-support/sqliteTestDb.ts`), simulates levels 1–5, and finds no kanji before its radicals, no word before its kanji, no item above the active level, and every radical, kanji and word of levels 1–5 offered. Full jest 13 failed suites / 87 failed tests (was 16 / 111), no new failure: all are callers in Task 15–16 files, except `core/content/conjugation.corpus.test.ts` (red since Task 4). tsc 94 (was 106): the 5 known converse errors, and the rest are callers of removed JLPT helpers and old `jlptLevel` test fixtures that the Task 15–16 work owns (first clean tsc is Task 16 Step 4); none in Task 14 files.
 
 ### Task 15: Home, level-up card and Levels screen
 
