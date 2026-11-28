@@ -34,6 +34,7 @@ import {
   PREVIEW_FORECAST,
   PREVIEW_GOAL_RING_PERCENT,
   PREVIEW_LEVEL,
+  PREVIEW_LEVEL_JLPT_LABEL,
   PREVIEW_LEVEL_OVERALL_PERCENT,
   PREVIEW_LEVEL_PER_TYPE,
   PREVIEW_READING_TARGET,
@@ -87,6 +88,7 @@ function renderSectionPreview(id: HomeSectionId) {
       return (
         <LevelProgressBar
           level={PREVIEW_LEVEL}
+          jlptLabel={PREVIEW_LEVEL_JLPT_LABEL}
           perType={PREVIEW_LEVEL_PER_TYPE}
           overallPercent={PREVIEW_LEVEL_OVERALL_PERCENT}
         />

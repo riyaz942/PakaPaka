@@ -4,6 +4,7 @@ import {
   openDatabaseAsync,
   __mockResetSqlite,
   __mockSetItems,
+  __mockSetLevelJlptEquivalence,
   __mockSetReadingPassages,
   __mockSetSrsStates,
   __mockSetPassagePracticeResults,
@@ -11,7 +12,7 @@ import {
 import React from 'react';
 
 import { useAllLevelsProgress } from '@/data/hooks/useAllLevelsProgress';
-import { setStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { addCompletedLevels, setActiveLevel } from '@/data/user/preferencesRepository';
 import { DatabaseContext, type DatabaseContextValue } from '@/providers/DatabaseContext';
 
 describe('useAllLevelsProgress', () => {
@@ -32,32 +33,34 @@ describe('useAllLevelsProgress', () => {
     };
   }
 
-  it('summarizes progress for all five levels, marking N3-N1 as limited content', async () => {
+  it('summarizes every level 1..max with the active level, completed levels and JLPT rows', async () => {
     const curriculumDb = (await openDatabaseAsync('curriculum.db')) as unknown as SQLiteDatabase;
     const userDb = (await openDatabaseAsync('user.db')) as unknown as SQLiteDatabase;
 
     __mockSetItems('curriculum.db', [
-      { id: 1, slug: 'r1', primary_form: '人', meaning: 'person', item_type: 'radical', jlpt_level: 'N5', sort_order: 1 },
-      { id: 2, slug: 'k1', primary_form: '一', meaning: 'one', item_type: 'kanji', jlpt_level: 'N5', sort_order: 2 },
-      { id: 3, slug: 'v1', primary_form: '食べる', meaning: 'eat', item_type: 'vocabulary', jlpt_level: 'N5', sort_order: 3 },
-      { id: 4, slug: 'g1', primary_form: 'です', meaning: 'to be', item_type: 'grammar', jlpt_level: 'N5', sort_order: 4 },
-      { id: 5, slug: 'k2', primary_form: '三', meaning: 'three', item_type: 'kanji', jlpt_level: 'N3', sort_order: 1 },
+      { id: 1, slug: 'r1', primary_form: '人', meaning: 'person', item_type: 'radical', level: 1, sort_order: 1 },
+      { id: 2, slug: 'k1', primary_form: '一', meaning: 'one', item_type: 'kanji', level: 1, sort_order: 2 },
+      { id: 3, slug: 'v1', primary_form: '食べる', meaning: 'eat', item_type: 'vocabulary', level: 1, sort_order: 3 },
+      { id: 4, slug: 'g1', primary_form: 'です', meaning: 'to be', item_type: 'grammar', level: 1, sort_order: 4 },
+      { id: 5, slug: 'k2', primary_form: '三', meaning: 'three', item_type: 'kanji', level: 3, sort_order: 1 },
     ]);
+    __mockSetLevelJlptEquivalence('curriculum.db', [{ jlpt: 'N5', first_level: 1, last_level: 2 }]);
 
     __mockSetSrsStates('user.db', [
       { item_id: 2, stability: 5, difficulty: 5, due_date: '2026-06-01', fsrs_state: 'review', reps: 1, lapses: 0, is_burned: 0, srs_stage_label: 'apprentice', updated_at: '2026-06-01' },
     ]);
 
     __mockSetReadingPassages('curriculum.db', [
-      { id: 100, title: '自己紹介', jlpt_level: 'N5', sort_order: 1 },
-      { id: 101, title: '休みの日', jlpt_level: 'N5', sort_order: 2 },
+      { id: 100, title: '自己紹介', level: 1, sort_order: 1 },
+      { id: 101, title: '休みの日', level: 1, sort_order: 2 },
     ]);
 
     __mockSetPassagePracticeResults('user.db', [
       { passage_id: 100, question_id: 1, is_correct: 1, user_answer: 'x', answered_at: '2026-06-01' },
     ]);
 
-    setStartingJlptLevel(userDb, 'N4');
+    addCompletedLevels(userDb, [1]);
+    setActiveLevel(userDb, 3);
 
     const wrapper = await createWrapper(curriculumDb, userDb);
     const { result } = renderHook(() => useAllLevelsProgress(), { wrapper });
@@ -66,25 +69,38 @@ describe('useAllLevelsProgress', () => {
       expect(result.current.isLoading).toBe(false);
     });
 
-    expect(result.current.activeLevel).toBe('N4');
-    expect(result.current.levels.map((summary) => summary.level)).toEqual(['N5', 'N4', 'N3', 'N2', 'N1']);
+    expect(result.current.activeLevel).toBe(3);
+    expect([...result.current.completedLevels]).toEqual([1]);
+    expect(result.current.jlptRows).toEqual([{ jlpt: 'N5', firstLevel: 1, lastLevel: 2 }]);
+    expect(result.current.levels.map((summary) => summary.level)).toEqual([1, 2, 3]);
 
-    const n5 = result.current.levels[0];
-    expect(n5.hasFullContent).toBe(true);
-    expect(n5.perCategory.radical).toEqual({ started: 0, total: 1 });
-    expect(n5.perCategory.kanji).toEqual({ started: 1, total: 1 });
-    expect(n5.perCategory.vocabulary).toEqual({ started: 0, total: 1 });
-    expect(n5.perCategory.grammar).toEqual({ started: 0, total: 1 });
-    expect(n5.perCategory.passage).toEqual({ started: 1, total: 2 });
-    expect(n5.overallPercent).toBe(Math.round((100 * 2) / 6));
+    const level1 = result.current.levels[0];
+    expect(level1.perCategory.radical).toEqual({ started: 0, total: 1 });
+    expect(level1.perCategory.kanji).toEqual({ started: 1, total: 1 });
+    expect(level1.perCategory.vocabulary).toEqual({ started: 0, total: 1 });
+    expect(level1.perCategory.grammar).toEqual({ started: 0, total: 1 });
+    expect(level1.perCategory.passage).toEqual({ started: 1, total: 2 });
+    expect(level1.overallPercent).toBe(Math.round((100 * 2) / 6));
 
-    const n3 = result.current.levels[2];
-    expect(n3.hasFullContent).toBe(false);
-    expect(n3.perCategory.grammar).toEqual({ started: 0, total: 0 });
-    expect(n3.perCategory.passage).toEqual({ started: 0, total: 0 });
-    expect(n3.perCategory.kanji).toEqual({ started: 0, total: 1 });
+    const level2 = result.current.levels[1];
+    expect(level2.perCategory.kanji).toEqual({ started: 0, total: 0 });
+    expect(level2.overallPercent).toBe(0);
 
     expect(result.current.error).toBeNull();
+  });
+
+  it('reads a missing active level as 1', async () => {
+    const curriculumDb = (await openDatabaseAsync('curriculum.db')) as unknown as SQLiteDatabase;
+    const userDb = (await openDatabaseAsync('user.db')) as unknown as SQLiteDatabase;
+    __mockSetItems('curriculum.db', [
+      { id: 1, slug: 'k1', primary_form: '一', meaning: 'one', item_type: 'kanji', level: 1, sort_order: 1 },
+    ]);
+
+    const wrapper = await createWrapper(curriculumDb, userDb);
+    const { result } = renderHook(() => useAllLevelsProgress(), { wrapper });
+
+    await waitFor(() => expect(result.current.isLoading).toBe(false));
+    expect(result.current.activeLevel).toBe(1);
   });
 
   it('surfaces error state on read failure', async () => {

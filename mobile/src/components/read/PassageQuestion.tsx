@@ -7,10 +7,12 @@ import { FuriganaText } from '@/components/common/FuriganaText';
 import { Icon } from '@/components/common/Icon';
 import { getSemanticColors } from '@/constants/semantic-colors';
 import { evaluatePassageAnswer } from '@/core/answer/evaluatePassageAnswer';
+import { isAcceptedAnswer } from '@/core/level/testAnswer';
 import type { PassageQuestion as PassageQuestionType } from '@/data/curriculum/passageRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import { useFuriganaPreference } from '@/data/hooks/useFuriganaPreference';
 import { useHaptics } from '@/data/hooks/useHaptics';
+import { recordTestAnswer } from '@/data/level/levelGate';
 import { usePaintedColorScheme } from '@/hooks/use-painted-color-scheme';
 import { useFeedbackMotion } from '@/hooks/useFeedbackMotion';
 import {
@@ -27,7 +29,24 @@ type PassageQuestionProps = {
   total: number;
   savedResult: PassagePracticeResult | null;
   onAnswerSubmitted: (result: PassagePracticeResult) => void;
+  /**
+   * Level test (spec §7.4): tolerant matching; a wrong answer shows only "Not correct. Try
+   * again." and is never stored or revealed; only a correct answer is stored.
+   */
+  testMode?: boolean;
 };
+
+const TEST_WRONG_ANSWER = 'Not correct. Try again.';
+
+/** In test mode only a correct saved row counts; an old practice miss starts fresh. */
+function initialResult(
+  savedResult: PassagePracticeResult | null,
+  testMode: boolean,
+): 'correct' | 'incorrect' | null {
+  if (!savedResult) return null;
+  if (savedResult.isCorrect) return 'correct';
+  return testMode ? null : 'incorrect';
+}
 
 function formatAcceptedAnswers(acceptedAnswers: string[]): string {
   return acceptedAnswers.filter((answer) => answer.trim().length > 0).join(' / ');
@@ -40,15 +59,18 @@ export function PassageQuestion({
   total,
   savedResult,
   onAnswerSubmitted,
+  testMode = false,
 }: PassageQuestionProps) {
   const { userDb } = useDatabase();
   const { mode: furiganaMode, knownKanji } = useFuriganaPreference();
   const colors = getSemanticColors(usePaintedColorScheme());
   const { play: playHaptic } = useHaptics();
-  const [userAnswer, setUserAnswer] = useState(savedResult?.userAnswer ?? '');
+  const [userAnswer, setUserAnswer] = useState(
+    initialResult(savedResult, testMode) ? (savedResult?.userAnswer ?? '') : '',
+  );
   const [focused, setFocused] = useState(false);
   const [result, setResult] = useState<'correct' | 'incorrect' | null>(
-    savedResult ? (savedResult.isCorrect ? 'correct' : 'incorrect') : null,
+    initialResult(savedResult, testMode),
   );
   // Counts submits so a second wrong try plays the motion again. A saved
   // result shown on open stays still (0 = nothing submitted here).
@@ -59,10 +81,11 @@ export function PassageQuestion({
   );
 
   useEffect(() => {
-    setUserAnswer(savedResult?.userAnswer ?? '');
-    setResult(savedResult ? (savedResult.isCorrect ? 'correct' : 'incorrect') : null);
+    const saved = initialResult(savedResult, testMode);
+    setUserAnswer(saved ? (savedResult?.userAnswer ?? '') : '');
+    setResult(saved);
     setAttempt(0);
-  }, [savedResult, question.id]);
+  }, [savedResult, question.id, testMode]);
 
   const trimmedAnswer = userAnswer.trim();
   const isCorrect = result === 'correct';
@@ -76,7 +99,11 @@ export function PassageQuestion({
       return;
     }
 
-    const evaluation = evaluatePassageAnswer(userAnswer, question.acceptedAnswers);
+    const evaluation = testMode
+      ? isAcceptedAnswer(userAnswer, question.acceptedAnswers)
+        ? 'correct'
+        : 'incorrect'
+      : evaluatePassageAnswer(userAnswer, question.acceptedAnswers);
     setResult(evaluation);
     setAttempt((value) => value + 1);
     playHaptic(evaluation === 'correct' ? 'light' : 'error');
@@ -89,19 +116,33 @@ export function PassageQuestion({
       answeredAt: new Date().toISOString(),
     };
 
-    upsertPassagePracticeResult(userDb, practiceResult);
+    if (testMode) {
+      // A wrong answer is never stored. A failed write leaves the passage not passed; the level
+      // test screen re-reads the stored rows, so it never claims a pass that was not saved.
+      if (practiceResult.isCorrect) {
+        recordTestAnswer(userDb, passageId, question.id, practiceResult.userAnswer, true);
+      }
+    } else {
+      upsertPassagePracticeResult(userDb, practiceResult);
+    }
     onAnswerSubmitted(practiceResult);
   };
 
   const acceptedAnswersLabel = formatAcceptedAnswers(question.acceptedAnswers);
   // Reveal accepted answers only after a correct submit so "Try again" is not
   // just copy-paste from the feedback line.
+  // Test mode never shows an accepted answer, not even after a correct one.
   const feedbackMessage =
     result === 'correct'
-      ? `Correct. Accepted answer: ${acceptedAnswersLabel}`
+      ? testMode
+        ? 'Correct'
+        : `Correct. Accepted answer: ${acceptedAnswersLabel}`
       : result === 'incorrect'
-        ? 'Incorrect'
+        ? testMode
+          ? TEST_WRONG_ANSWER
+          : 'Incorrect'
         : null;
+  const retryLabel = result === 'incorrect' && !testMode;
 
   // Field chrome follows the kit's answer-input states: jade while focused,
   // then the feedback hue once the answer has been graded.
@@ -153,8 +194,8 @@ export function PassageQuestion({
 
       {isCorrect ? null : (
         <Button
-          label={result === 'incorrect' ? 'Try again' : 'Submit'}
-          accessibilityLabel={result === 'incorrect' ? 'Try again' : 'Submit answer'}
+          label={retryLabel ? 'Try again' : 'Submit'}
+          accessibilityLabel={retryLabel ? 'Try again' : 'Submit answer'}
           disabled={!canSubmit}
           onPress={handleSubmit}
           testID={`passage-question-submit-${question.id}`}
@@ -187,9 +228,9 @@ export function PassageQuestion({
                   ? 'text-feedback-correct-deep'
                   : 'text-feedback-incorrect-deep',
               )}>
-              {result === 'correct' ? 'Correct' : 'Incorrect'}
+              {result === 'correct' ? 'Correct' : testMode ? TEST_WRONG_ANSWER : 'Incorrect'}
             </Text>
-            {result === 'correct' ? (
+            {result === 'correct' && !testMode ? (
               <Text className="mt-space-xs text-body-sm font-ui-medium text-feedback-correct-deep">
                 Accepted answer: {acceptedAnswersLabel}
               </Text>

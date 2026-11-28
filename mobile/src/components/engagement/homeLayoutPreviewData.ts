@@ -1,6 +1,5 @@
 import type { ReviewForecast as ReviewForecastData } from '@/core/engagement/reviewForecast';
 import type { HomeSectionId } from '@/core/engagement/homeLayout';
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
 import type { AtRiskListItem } from '@/data/hooks/useAtRiskItems';
 import type { ReadingReadinessTarget } from '@/data/hooks/useReadingReadiness';
 
@@ -29,7 +28,9 @@ export const HOME_SECTION_CAPTIONS: Partial<Record<HomeSectionId, string>> = {
 
 export const PREVIEW_GOAL_RING_PERCENT = 62;
 
-export const PREVIEW_LEVEL: JLPTLevel = 'N5';
+export const PREVIEW_LEVEL = 4;
+
+export const PREVIEW_LEVEL_JLPT_LABEL = 'N5 range';
 
 export const PREVIEW_LEVEL_PER_TYPE = {
   kanji: { started: 40, total: 103 },

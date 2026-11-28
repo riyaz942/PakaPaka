@@ -56,8 +56,30 @@ const mockRefreshLevelProgress = jest.fn((..._args: unknown[]) => ({
   value: { newlyCompleted: [] as number[], activeLevel: 1 },
 }));
 
+let mockGateProgress = { passed: 0, total: 18, needed: 17 };
+let mockTestProgress = {
+  passed: 0,
+  needed: 2,
+  kanjiGatePassed: false,
+  passages: [] as { passageId: string; passed: boolean; canTake: boolean }[],
+};
+
 jest.mock('@/data/level/levelGate', () => ({
   refreshLevelProgress: (...args: unknown[]) => mockRefreshLevelProgress(...args),
+  getLevelGateProgress: () => ({ ok: true, value: mockGateProgress }),
+  getLevelTestProgress: () => ({ ok: true, value: mockTestProgress }),
+}));
+
+let mockMaxLevel = 60;
+
+jest.mock('@/data/curriculum/levelRepository', () => ({
+  getMaxLevel: () => mockMaxLevel,
+  getJlptEquivalence: () => [
+    { jlpt: 'N5', firstLevel: 1, lastLevel: 8 },
+    { jlpt: 'N4', firstLevel: 9, lastLevel: 16 },
+  ],
+  countItemsByLevel: () =>
+    new Map([[9, { radical: 3, kanji: 30, vocabulary: 48, grammar: 5 }]]),
 }));
 
 let mockAccountStatus: 'signed_out' | 'loading' | 'signed_in' = 'signed_out';
@@ -160,10 +182,22 @@ function mockLessonSetting(key: 'daily' | 'size'): number {
   return mockLessonSettings[key];
 }
 
+let mockActiveLevel: number | null = 4;
+let mockCompletedLevels: number[] = [];
+// Device-only preference rows (`last_level_card_shown`), written by the level-up card.
+const mockPreferences = new Map<string, string>();
+const mockSetPreference = jest.fn((_db: unknown, key: string, value: string) => {
+  mockPreferences.set(key, value);
+});
+
 jest.mock('@/data/user/preferencesRepository', () => ({
+  PREFERENCE_KEYS: jest.requireActual('@/data/user/preferencesRepository').PREFERENCE_KEYS,
   getDailyLessonItems: () => mockLessonSetting('daily'),
   getLessonItemCount: () => mockLessonSetting('size'),
-  getStartingJlptLevel: () => 'N5',
+  getActiveLevel: () => mockActiveLevel,
+  getCompletedLevels: () => mockCompletedLevels,
+  getPreference: (_db: unknown, key: string) => mockPreferences.get(key) ?? null,
+  setPreference: (db: unknown, key: string, value: string) => mockSetPreference(db, key, value),
   getReducedMotionEnabled: () => null,
   setReducedMotionEnabled: jest.fn(),
   isOnboardingCompleted: () => mockOnboardingCompleted,
@@ -180,7 +214,14 @@ jest.mock('@/data/user/lessonProgressRepository', () => ({
   getLessonItemsStartedOn: () => 5,
 }));
 
-let mockLessonPlan: { items: unknown[]; waiting: boolean } = { items: [], waiting: false };
+type MockLessonPlan = {
+  items: unknown[];
+  waiting: boolean;
+  gateBlocked?: boolean;
+  gateReason?: 'kanji' | 'test' | null;
+};
+
+let mockLessonPlan: MockLessonPlan = { items: [], waiting: false };
 
 jest.mock('@/data/lessonPlan', () => ({
   buildLessonPlan: () => mockLessonPlan,
@@ -269,6 +310,15 @@ jest.mock('@/data/hooks/useShadowMode', () => ({
   }),
 }));
 
+function resetLevelMocks() {
+  mockActiveLevel = 4;
+  mockCompletedLevels = [];
+  mockPreferences.clear();
+  mockMaxLevel = 60;
+  mockGateProgress = { passed: 0, total: 18, needed: 17 };
+  mockTestProgress = { passed: 0, needed: 2, kanjiGatePassed: false, passages: [] };
+}
+
 describe('HomeScreen', () => {
   beforeEach(() => {
     jest.clearAllMocks();
@@ -294,6 +344,7 @@ describe('HomeScreen', () => {
     clearReviewPriority();
     mockLessonSettings = null;
     mockLessonPlan = { items: [], waiting: false };
+    resetLevelMocks();
   });
 
   function seedBigBacklog(count = 45) {
@@ -474,16 +525,17 @@ describe('HomeScreen', () => {
     expect(screen.queryByTestId('home-streak-counter')).toBeNull();
     expect(screen.queryByText(/day streak/)).toBeNull();
     expect(screen.getByTestId('home-level-progress-button')).toBeTruthy();
-    expect(JSON.stringify(screen.toJSON())).toContain('N5 Progress');
+    // The bar is hidden from accessibility inside its button, so read the rendered tree.
+    expect(JSON.stringify(screen.toJSON())).toContain('Level 4 · N5 range');
   });
 
   it('navigates to the all-levels overview when the level progress bar is pressed', () => {
     render(<HomeScreen />);
 
-    const button = screen.getByRole('button', { name: /N5 progress.*View all JLPT levels/ });
+    const button = screen.getByRole('button', { name: /Level 4 progress.*View all levels\./ });
     fireEvent.press(button);
 
-    expect(mockRouterPush).toHaveBeenCalledWith({ pathname: '/levels', params: { level: 'N5' } });
+    expect(mockRouterPush).toHaveBeenCalledWith({ pathname: '/levels', params: { level: '4' } });
   });
 
   it('renders Review above Learn (UX-DR3: review-first hierarchy)', () => {
@@ -647,6 +699,7 @@ describe('HomeScreen — goal overshoot guidance (Epic 7)', () => {
     mockIsOvershoot = false;
     mockSeenGuidanceCards.clear();
     clearReviewPriority();
+    resetLevelMocks();
   });
 
   it('explains the ring the first time it goes past 100%', () => {
@@ -821,6 +874,7 @@ describe('HomeScreen — customizable layout (Step 4)', () => {
     mockIsOvershoot = false;
     mockSeenGuidanceCards.clear();
     clearReviewPriority();
+    resetLevelMocks();
   });
 
   it('renders a stored non-default order in that order', () => {
@@ -858,7 +912,7 @@ describe('HomeScreen — customizable layout (Step 4)', () => {
       'home-review-button',
       'home-learn-button',
       'reading-readiness',
-      'N5 Progress',
+      'Level 4 · N5 range',
       'review-forecast',
       'Goal 42 percent',
     ];
@@ -914,5 +968,164 @@ describe('HomeScreen — customizable layout (Step 4)', () => {
     render(<HomeScreen />);
 
     expect(screen.getByText('10 of 15 lesson items remaining today')).toBeTruthy();
+  });
+});
+
+describe('HomeScreen — level ladder (spec §7.4)', () => {
+  beforeEach(() => {
+    jest.clearAllMocks();
+    mockCountServableDueItems.mockReturnValue(0);
+    mockShouldShowSwitchPrompt = false;
+    mockAccountStatus = 'signed_out';
+    mockCountServableDueCards.mockReset();
+    mockForecast = null;
+    mockReadingTarget = null;
+    mockAtRisk = { totalCount: 0, topItems: [], allItems: [], rankedItemIds: [] };
+    mockOnboardingCompleted = true;
+    mockLastActiveDate = null;
+    mockImportCount = 1;
+    mockShowCurriculumBanner = false;
+    mockLastBackedUpAt = null;
+    mockHomeLayoutStored = null;
+    setPlatform('ios');
+    mockOnVacation = false;
+    mockVacationReadThrows = false;
+    mockLoadPercent = 42;
+    mockIsOvershoot = false;
+    mockSeenGuidanceCards.clear();
+    clearReviewPriority();
+    mockLessonSettings = { daily: 15, size: 5 };
+    mockLessonPlan = { items: [{ id: '1' }], waiting: false, gateBlocked: false, gateReason: null };
+    resetLevelMocks();
+  });
+
+  it('shows the kanji gate copy instead of the lesson button when the gate blocks', () => {
+    mockLessonPlan = { items: [], waiting: false, gateBlocked: true, gateReason: 'kanji' };
+    mockGateProgress = { passed: 22, total: 30, needed: 5 };
+    render(<HomeScreen />);
+
+    expect(screen.getByText('Level 4 — 22 of 30 kanji at Guru. 5 more to level up.')).toBeTruthy();
+    expect(screen.queryByTestId('home-learn-button')).toBeNull();
+  });
+
+  it('keeps the lesson button and shows no gate copy when lessons are open', () => {
+    mockGateProgress = { passed: 22, total: 30, needed: 5 };
+    render(<HomeScreen />);
+
+    expect(screen.getByTestId('home-learn-button')).toBeTruthy();
+    expect(screen.queryByText(/kanji at Guru/)).toBeNull();
+  });
+
+  it('Review Focus 6: gate passes, test not passed → the test card shows next to Learn', () => {
+    mockTestProgress = {
+      passed: 1,
+      needed: 2,
+      kanjiGatePassed: true,
+      passages: [
+        { passageId: '1', passed: true, canTake: true },
+        { passageId: '2', passed: false, canTake: true },
+        { passageId: '3', passed: false, canTake: false },
+      ],
+    };
+    render(<HomeScreen />);
+
+    expect(screen.getByTestId('home-learn-button')).toBeTruthy();
+    const card = screen.getByRole('button', {
+      name: 'Level 4 test — pass 2 of these 3 passages. 1 passed.',
+    });
+    expect(screen.getByText('Level 4 test — pass 2 of these 3 passages. 1 passed.')).toBeTruthy();
+    expect(screen.queryByText(/kanji at Guru/)).toBeNull();
+
+    // Next to Learn: the card follows the lesson button.
+    const buttons = screen.getAllByRole('button');
+    const learnIndex = buttons.findIndex((b) => b.props.testID === 'home-learn-button');
+    const testIndex = buttons.findIndex((b) => b.props.testID === 'home-level-test-card');
+    expect(testIndex).toBe(learnIndex + 1);
+
+    fireEvent.press(card);
+    expect(mockRouterPush).toHaveBeenCalledWith('/level-test/4');
+  });
+
+  it('Review Focus 6: nothing startable and the test is open → the test card replaces Learn', () => {
+    mockLessonPlan = { items: [], waiting: false, gateBlocked: true, gateReason: 'test' };
+    mockTestProgress = {
+      passed: 0,
+      needed: 2,
+      kanjiGatePassed: true,
+      passages: [
+        { passageId: '1', passed: false, canTake: true },
+        { passageId: '2', passed: false, canTake: true },
+        { passageId: '3', passed: false, canTake: true },
+      ],
+    };
+    render(<HomeScreen />);
+
+    expect(screen.queryByTestId('home-learn-button')).toBeNull();
+    expect(screen.getByText('Level 4 test — pass 2 of these 3 passages. 0 passed.')).toBeTruthy();
+    expect(screen.queryByText(/kanji at Guru/)).toBeNull();
+  });
+
+  it('shows no test card while the kanji gate has not passed', () => {
+    mockTestProgress = { passed: 0, needed: 2, kanjiGatePassed: false, passages: [] };
+    render(<HomeScreen />);
+    expect(screen.queryByTestId('home-level-test-card')).toBeNull();
+  });
+
+  it('shows no test card on a level without a test (level 1, levels 21–60)', () => {
+    mockActiveLevel = 21;
+    mockTestProgress = {
+      passed: 0,
+      needed: 2,
+      kanjiGatePassed: true,
+      passages: [{ passageId: '1', passed: false, canTake: true }],
+    };
+    render(<HomeScreen />);
+    expect(screen.queryByTestId('home-level-test-card')).toBeNull();
+  });
+
+  it('Review Focus 4: all 60 levels complete → "Every level is complete." and no gate card', () => {
+    mockActiveLevel = 60;
+    mockCompletedLevels = Array.from({ length: 60 }, (_, index) => index + 1);
+    mockPreferences.set('last_level_card_shown', '60');
+    mockLessonPlan = { items: [], waiting: false, gateBlocked: false, gateReason: null };
+    mockGateProgress = { passed: 30, total: 30, needed: 0 };
+    render(<HomeScreen />);
+
+    expect(screen.getByText('Every level is complete.')).toBeTruthy();
+    expect(screen.queryByText(/kanji at Guru/)).toBeNull();
+    expect(screen.queryByTestId('home-level-gate-card')).toBeNull();
+    expect(screen.queryByTestId('home-level-test-card')).toBeNull();
+    expect(screen.queryByTestId('level-up-card')).toBeNull();
+  });
+
+  it('shows the level-up card once; after dismiss it does not show again', () => {
+    mockActiveLevel = 9;
+    mockCompletedLevels = [1, 2, 3, 4, 5, 6, 7, 8];
+    mockPreferences.set('last_level_card_shown', '7');
+    const first = render(<HomeScreen />);
+
+    expect(screen.getByText('Level 8 complete')).toBeTruthy();
+    expect(screen.getByText('You have passed the N5 range')).toBeTruthy();
+    expect(screen.getByText('Level 9 brings')).toBeTruthy();
+    expect(screen.getByText('30 kanji')).toBeTruthy();
+
+    fireEvent.press(screen.getByRole('button', { name: 'Close the level 8 complete card' }));
+    expect(mockSetPreference).toHaveBeenCalledWith(
+      mockDatabaseContext.userDb,
+      'last_level_card_shown',
+      '8',
+    );
+    expect(screen.queryByText('Level 8 complete')).toBeNull();
+    first.unmount();
+
+    // The next Home visit.
+    render(<HomeScreen />);
+    expect(screen.queryByText('Level 8 complete')).toBeNull();
+    expect(screen.queryByTestId('level-up-card')).toBeNull();
+  });
+
+  it('shows no level-up card when no level is completed', () => {
+    render(<HomeScreen />);
+    expect(screen.queryByTestId('level-up-card')).toBeNull();
   });
 });

@@ -1,14 +1,11 @@
 import { useEffect, useState } from 'react';
 
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
-import {
-  countItemsByLevel,
-  type ItemType,
-} from '@/data/curriculum/itemRepository';
+import type { ItemType } from '@/data/curriculum/itemRepository';
+import { countItemsByLevel } from '@/data/curriculum/levelRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
 
 export function useItemCountsByLevel(
-  jlptLevel: JLPTLevel | null,
+  level: number | null,
 ): { counts: Record<ItemType, number>; loading: boolean } {
   const { curriculumDb } = useDatabase();
   const [counts, setCounts] = useState<Record<ItemType, number>>({
@@ -20,17 +17,23 @@ export function useItemCountsByLevel(
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    if (!jlptLevel) {
+    if (level === null) {
       setCounts({ radical: 0, kanji: 0, vocabulary: 0, grammar: 0 });
       setLoading(false);
       return;
     }
 
     setLoading(true);
-    const nextCounts = countItemsByLevel(curriculumDb, jlptLevel);
-    setCounts(nextCounts);
+    setCounts(
+      countItemsByLevel(curriculumDb).get(level) ?? {
+        radical: 0,
+        kanji: 0,
+        vocabulary: 0,
+        grammar: 0,
+      },
+    );
     setLoading(false);
-  }, [curriculumDb, jlptLevel]);
+  }, [curriculumDb, level]);
 
   return { counts, loading };
 }

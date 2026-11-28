@@ -8,6 +8,8 @@ export { GoalRing } from './GoalRing';
 export { ImportNudgeCard } from './ImportNudgeCard';
 export { LevelProgressBar, accessibilitySummary } from './LevelProgressBar';
 export { LevelOverviewCard } from './LevelOverviewCard';
+export { LevelTestCard } from './LevelTestCard';
+export { LevelUpCard } from './LevelUpCard';
 export { WelcomeBackCard } from './WelcomeBackCard';
 export { ShadowModeComparison } from './ShadowModeComparison';
 export { ShadowModeSwitchPrompt } from './ShadowModeSwitchPrompt';
