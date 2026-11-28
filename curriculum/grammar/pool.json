@@ -14817,6 +14817,12 @@
           "kono",
           "hon",
           "ii"
+        ],
+        "alternates": [
+          {
+            "japanese": "日本語なら、この本がいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14825,6 +14831,12 @@
         "vocabulary_slugs": [
           "iku-v",
           "boku"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたが行くなら、僕も行きたいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14851,6 +14863,12 @@
           "ano",
           "kissaten",
           "oishii"
+        ],
+        "alternates": [
+          {
+            "japanese": "コーヒーなら、あの喫茶店がおいしいですよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14861,6 +14879,12 @@
           "itai",
           "kyou",
           "yasumu"
+        ],
+        "alternates": [
+          {
+            "japanese": "お腹が痛いなら、今日休みましょう。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14870,6 +14894,20 @@
           "benkyou-suru",
           "toshokan",
           "ii"
+        ],
+        "alternates": [
+          {
+            "japanese": "勉強をするなら、図書館がいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "勉強するなら、図書館がいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "勉強をするなら、図書館がいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14880,6 +14918,12 @@
           "ano",
           "suupaa",
           "yasui-adj"
+        ],
+        "alternates": [
+          {
+            "japanese": "パンなら、あのスーパーが安いですよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14890,6 +14934,12 @@
           "kau-v",
           "asoko",
           "mise"
+        ],
+        "alternates": [
+          {
+            "japanese": "お茶を買うなら、あそこの店ですよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14899,6 +14949,12 @@
           "ryokou-suru",
           "doko",
           "ii"
+        ],
+        "alternates": [
+          {
+            "japanese": "旅行をするなら、どこがいいですか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -14909,13 +14965,23 @@
           "nigate",
           "niku",
           "dou"
+        ],
+        "alternates": [
+          {
+            "japanese": "魚が苦手なら、肉はどうでしょうか。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "potential": {
@@ -15069,7 +15135,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "passive": {
@@ -15174,6 +15244,10 @@
           {
             "japanese": "みんなに読まれる本が書きたい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私はみんなに読まれる本を書きたい。",
+            "kind": "valid"
           }
         ]
       },
@@ -15225,7 +15299,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "causative": {
@@ -15333,6 +15411,10 @@
           {
             "japanese": "娘を電車に一人で乗らせる？",
             "kind": "valid"
+          },
+          {
+            "japanese": "一人で娘を電車に乗らせる？",
+            "kind": "valid"
           }
         ]
       },
@@ -15348,6 +15430,10 @@
         "alternates": [
           {
             "japanese": "夫に服を洗わせるのが大変です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "服を夫に洗わせるのは大変です。",
             "kind": "valid"
           }
         ]
@@ -15405,7 +15491,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "causative-passive": {
@@ -15450,6 +15540,10 @@
           {
             "japanese": "会議で日本語を話させられる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "会議で私は日本語を話させられる。",
+            "kind": "valid"
           }
         ]
       },
@@ -15464,6 +15558,10 @@
         "alternates": [
           {
             "japanese": "また今日も仕事をさせられる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日もまた仕事させられる？",
             "kind": "valid"
           }
         ]
@@ -15491,6 +15589,12 @@
           "maiasa",
           "inu",
           "hashiru"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は毎朝、犬に走らせられる。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15510,6 +15614,10 @@
           {
             "japanese": "重い箱を兄に運ばせられる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は兄に重い箱を運ばせられる。",
+            "kind": "valid"
           }
         ]
       },
@@ -15521,6 +15629,12 @@
           "nagai-adj",
           "jikan",
           "matasareru"
+        ],
+        "alternates": [
+          {
+            "japanese": "病院で長い時間待たせられる？",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15568,6 +15682,10 @@
           {
             "japanese": "どうして私がいつも謝らせられるのですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "どうしていつも私が謝らせられるんですか。",
+            "kind": "valid"
           }
         ]
       }
@@ -15575,7 +15693,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "youni": {
@@ -15701,7 +15823,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "youninaru": {
@@ -15774,6 +15900,12 @@
         "vocabulary_slugs": [
           "watashi",
           "oyogeru"
+        ],
+        "alternates": [
+          {
+            "japanese": "泳げるようになりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15852,6 +15984,10 @@
           {
             "japanese": "父が毎晩早く家に帰るようになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "父は毎晩家に早く帰るようになりました。",
+            "kind": "valid"
           }
         ]
       }
@@ -15859,7 +15995,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "younaru": {
@@ -15933,6 +16073,12 @@
           "itai",
           "niku",
           "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "歯が痛くて、肉を食べられなくなりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15943,6 +16089,12 @@
           "ane",
           "tegami",
           "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "姉は引っ越してから、手紙を書かなくなりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16001,7 +16153,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hazu": {
@@ -16143,13 +16299,23 @@
           "basu",
           "eki",
           "tomaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "このバスは駅で止まるはずです。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hazuganai": {
@@ -16214,6 +16380,12 @@
         "vocabulary_slugs": [
           "kare",
           "gakusei"
+        ],
+        "alternates": [
+          {
+            "japanese": "彼が学生であるはずがない。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16265,7 +16437,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "rashii": {
