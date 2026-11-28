@@ -267,11 +267,13 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
 - Produces: `grammar_sentences_above_level == 0`, `grammar_points_under_2_readable == 0`, `grammar_points_linked_above_level == 0` in `ladder-report.md`.
 
 - [x] **Step 1: Relink** each point's `vocabulary_slugs` to words at or below its level (drop a later word; add a same-meaning word at or below the level if the point had only one link).
-- [ ] **Step 2: Regenerate pool sentences** that are above level, in batches of 10 levels, with the `grammar-pool.md` prompt and `allowed_vocab_for` (Task 6). Dry-run `check_point` on every draft before ingest (memory: grammar pool span pitfalls). Keep sentences that already pass.
-- [ ] **Step 3: Check the 159 grammar mnemonics** by script (tokenize the Japanese example, compare with `slugs_at_or_below`), regenerate only those that fail, with `grammar-mnemonic.md`.
+- [x] **Step 2: Regenerate pool sentences** that are above level, in batches of 10 levels, with the `grammar-pool.md` prompt and `allowed_vocab_for` (Task 6). Dry-run `check_point` on every draft before ingest (memory: grammar pool span pitfalls). Keep sentences that already pass.
+- [x] **Step 3: Check the 159 grammar mnemonics** by script (tokenize the Japanese example, compare with `slugs_at_or_below`), regenerate only those that fail, with `grammar-mnemonic.md`.
 - [x] **Step 4: Remove `--report-pool`** from `generate.py` and CI. Run `generate.py` → exit 0 (pool gate strict again).
 - [x] **Step 5: Run** `ladder_report.py` → the three counts are 0. Run the full Python suite → PASS.
-- [ ] **Step 6: Checkpoint** (tests green, then commit the task).
+- [x] **Step 6: Checkpoint** (tests green, then commit the task).
+
+**Done 2026-11-28 (checked, not rewritten):** the pool and mnemonic content was already at level in earlier commits (`02f96050`, `3a67bbc7`). `ladder_report.py` gives `grammar_sentences_above_level`, `grammar_points_under_2_readable`, `grammar_points_failing_pool`, `grammar_points_linked_above_level` and `grammar_mnemonics_above_level` all 0; `generate.py` exits 0; the Python suite passes (287 tests).
 
 ### Task 8: New kanji and radical mnemonics (before release)
 
