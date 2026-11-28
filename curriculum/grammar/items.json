@@ -10361,37 +10361,58 @@
           ]
         },
         {
-          "japanese": "どれがいいですか。",
-          "english": "Which one is good?",
+          "japanese": "今日は誰が話しますか。",
+          "english": "Who is speaking today?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "dore",
-            "ii"
+            "kyou",
+            "dare",
+            "hanasu-v"
           ],
-          "furigana": "どれがいいですか。",
+          "furigana": "今日[きょう]は誰[だれ]が話[はな]しますか。",
           "word_spans": [
             {
-              "vocabulary_slug": "dore",
+              "vocabulary_slug": "kyou",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "ii",
+              "vocabulary_slug": "dare",
               "start": 3,
-              "end": 5
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 5,
+              "end": 9,
+              "surface_form": "話します",
+              "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 2,
-            "end": 3
+            "start": 4,
+            "end": 5
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "どれ",
-              "reading": "どれ",
+              "surface": "今日",
+              "reading": "きょう",
               "role": "word",
-              "vocabulary_slug": "dore",
+              "vocabulary_slug": "kyou",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "role": "word",
+              "vocabulary_slug": "dare",
               "in_grammar": false
             },
             {
@@ -10401,10 +10422,10 @@
               "in_grammar": true
             },
             {
-              "surface": "いいです",
-              "reading": "いいです",
+              "surface": "話します",
+              "reading": "はなします",
               "role": "word",
-              "vocabulary_slug": "ii",
+              "vocabulary_slug": "hanasu-v",
               "in_grammar": false
             },
             {
@@ -10412,6 +10433,86 @@
               "reading": "か",
               "role": "particle",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "今日[きょう]、誰[だれ]が話[はな]しますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "誰",
+                  "reading": "だれ",
+                  "role": "word",
+                  "vocabulary_slug": "dare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "話します",
+                  "reading": "はなします",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "誰[だれ]が今日[きょう]話[はな]しますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "誰",
+                  "reading": "だれ",
+                  "role": "word",
+                  "vocabulary_slug": "dare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話します",
+                  "reading": "はなします",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -27740,15 +27841,15 @@
       ],
       "example_sentences": [
         {
-          "japanese": "このかばんは大きいですね。",
-          "english": "This bag is big, isn't it?",
+          "japanese": "このかばんはお母さんのですね。",
+          "english": "This bag is your mom's, isn't it?",
           "sort_order": 0,
           "vocabulary_slugs": [
             "kono",
             "kaban",
-            "ookii"
+            "okaasan"
           ],
-          "furigana": "このかばんは大[おお]きいですね。",
+          "furigana": "このかばんはお母[かあ]さんのですね。",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -27761,14 +27862,14 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "ookii",
+              "vocabulary_slug": "okaasan",
               "start": 6,
-              "end": 9
+              "end": 10
             }
           ],
           "grammar_span": {
-            "start": 11,
-            "end": 12
+            "start": 13,
+            "end": 14
           },
           "register": "polite",
           "answer_units": [
@@ -27793,10 +27894,16 @@
               "in_grammar": false
             },
             {
-              "surface": "大きいです",
-              "reading": "おおきいです",
+              "surface": "お母さん",
+              "reading": "おかあさん",
               "role": "word",
-              "vocabulary_slug": "ookii",
+              "vocabulary_slug": "okaasan",
+              "in_grammar": false
+            },
+            {
+              "surface": "のです",
+              "reading": "のです",
+              "role": "particle",
               "in_grammar": false
             },
             {
@@ -27808,7 +27915,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "このかばんは大[おお]きいですねえ。",
+              "furigana": "このかばんはお母[かあ]さんのですねえ。",
               "kind": "valid",
               "units": [
                 {
@@ -27832,10 +27939,16 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "大きいです",
-                  "reading": "おおきいです",
+                  "surface": "お母さん",
+                  "reading": "おかあさん",
                   "role": "word",
-                  "vocabulary_slug": "ookii",
+                  "vocabulary_slug": "okaasan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "のです",
+                  "reading": "のです",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -27847,7 +27960,68 @@
               ]
             },
             {
-              "furigana": "このかばんは大[おお]きいですか。",
+              "furigana": "このかばんはお母[かあ]さんのですか。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "このかばんはあなたのお母[かあ]さんのですね。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "かばん",
+                  "reading": "かばん",
+                  "role": "word",
+                  "vocabulary_slug": "kaban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "お母さん",
+                  "reading": "おかあさん",
+                  "role": "word",
+                  "vocabulary_slug": "okaasan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "のです",
+                  "reading": "のです",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ね",
+                  "reading": "ね",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "このかばんはあなたのお母[かあ]さんのですか。",
               "kind": "other_grammar"
             }
           ]
@@ -33887,18 +34061,18 @@
       ],
       "example_sentences": [
         {
-          "japanese": "彼はパンを食べています。",
-          "english": "He is eating bread.",
+          "japanese": "兄はパンを食べています。",
+          "english": "My older brother is eating bread.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kare",
+            "ani",
             "pan",
             "taberu"
           ],
-          "furigana": "彼[かれ]はパンを食[た]べています。",
+          "furigana": "兄[あに]はパンを食[た]べています。",
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "ani",
               "start": 0,
               "end": 1
             },
@@ -33922,10 +34096,10 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "彼",
-              "reading": "かれ",
+              "surface": "兄",
+              "reading": "あに",
               "role": "word",
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "ani",
               "in_grammar": false
             },
             {
@@ -33963,14 +34137,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "彼[かれ]がパンを食[た]べています。",
+              "furigana": "兄[あに]がパンを食[た]べています。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "彼",
-                  "reading": "かれ",
+                  "surface": "兄",
+                  "reading": "あに",
                   "role": "word",
-                  "vocabulary_slug": "kare",
+                  "vocabulary_slug": "ani",
                   "in_grammar": false
                 },
                 {
@@ -34463,6 +34637,56 @@
                   "reading": "なに",
                   "role": "word",
                   "vocabulary_slug": "nani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "して",
+                  "reading": "して",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "あなたは何[なに]をしていますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "何",
+                  "reading": "なに",
+                  "role": "word",
+                  "vocabulary_slug": "nani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -49754,39 +49978,39 @@
       ],
       "example_sentences": [
         {
-          "japanese": "日本へ行きたいです。",
-          "english": "I want to go to Japan.",
+          "japanese": "デパートへ行きたいです。",
+          "english": "I want to go to the department store.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "nihon",
+            "depaato",
             "iku-v"
           ],
-          "furigana": "日本[にっぽん]へ行[い]きたいです。",
+          "furigana": "デパートへ行[い]きたいです。",
           "word_spans": [
             {
-              "vocabulary_slug": "nihon",
+              "vocabulary_slug": "depaato",
               "start": 0,
-              "end": 2
+              "end": 4
             },
             {
               "vocabulary_slug": "iku-v",
-              "start": 3,
-              "end": 5,
+              "start": 5,
+              "end": 7,
               "surface_form": "行き",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 5,
-            "end": 7
+            "start": 7,
+            "end": 9
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "日本",
-              "reading": "にっぽん",
+              "surface": "デパート",
+              "reading": "デパート",
               "role": "word",
-              "vocabulary_slug": "nihon",
+              "vocabulary_slug": "depaato",
               "in_grammar": false
             },
             {
@@ -49805,14 +50029,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "日本[にっぽん]に行[い]きたいです。",
+              "furigana": "デパートに行[い]きたいです。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "日本",
-                  "reading": "にっぽん",
+                  "surface": "デパート",
+                  "reading": "デパート",
                   "role": "word",
-                  "vocabulary_slug": "nihon",
+                  "vocabulary_slug": "depaato",
                   "in_grammar": false
                 },
                 {
@@ -49831,7 +50055,7 @@
               ]
             },
             {
-              "furigana": "私[わたし]は日本[にっぽん]へ行[い]きたいです。",
+              "furigana": "私[わたし]はデパートへ行[い]きたいです。",
               "kind": "valid",
               "units": [
                 {
@@ -49847,10 +50071,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "日本",
-                  "reading": "にっぽん",
+                  "surface": "デパート",
+                  "reading": "デパート",
                   "role": "word",
-                  "vocabulary_slug": "nihon",
+                  "vocabulary_slug": "depaato",
                   "in_grammar": false
                 },
                 {
@@ -49869,7 +50093,7 @@
               ]
             },
             {
-              "furigana": "私[わたし]は日本[にっぽん]に行[い]きたいです。",
+              "furigana": "私[わたし]はデパートに行[い]きたいです。",
               "kind": "valid",
               "units": [
                 {
@@ -49885,10 +50109,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "日本",
-                  "reading": "にっぽん",
+                  "surface": "デパート",
+                  "reading": "デパート",
                   "role": "word",
-                  "vocabulary_slug": "nihon",
+                  "vocabulary_slug": "depaato",
                   "in_grammar": false
                 },
                 {
@@ -71778,15 +72002,15 @@
       ],
       "example_sentences": [
         {
-          "japanese": "今日は昨日より暑いです。",
-          "english": "Today is hotter than yesterday.",
+          "japanese": "今日は昨日より楽しいです。",
+          "english": "Today is more fun than yesterday.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "kyou",
             "kinou",
-            "atsui-hot"
+            "tanoshii"
           ],
-          "furigana": "今日[きょう]は昨日[きのう]より暑[あつ]いです。",
+          "furigana": "今日[きょう]は昨日[きのう]より楽[たの]しいです。",
           "word_spans": [
             {
               "vocabulary_slug": "kyou",
@@ -71799,9 +72023,9 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "atsui-hot",
+              "vocabulary_slug": "tanoshii",
               "start": 7,
-              "end": 9
+              "end": 10
             }
           ],
           "grammar_span": {
@@ -71837,16 +72061,16 @@
               "in_grammar": true
             },
             {
-              "surface": "暑いです",
-              "reading": "あついです",
+              "surface": "楽しいです",
+              "reading": "たのしいです",
               "role": "word",
-              "vocabulary_slug": "atsui-hot",
+              "vocabulary_slug": "tanoshii",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "昨日[きのう]より今日[きょう]は暑[あつ]いです。",
+              "furigana": "昨日[きのう]より今日[きょう]は楽[たの]しいです。",
               "kind": "valid",
               "units": [
                 {
@@ -71876,16 +72100,16 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "暑いです",
-                  "reading": "あついです",
+                  "surface": "楽しいです",
+                  "reading": "たのしいです",
                   "role": "word",
-                  "vocabulary_slug": "atsui-hot",
+                  "vocabulary_slug": "tanoshii",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "今日[きょう]が昨日[きのう]より暑[あつ]いです。",
+              "furigana": "今日[きょう]が昨日[きのう]より楽[たの]しいです。",
               "kind": "valid",
               "units": [
                 {
@@ -71915,10 +72139,49 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "暑いです",
-                  "reading": "あついです",
+                  "surface": "楽しいです",
+                  "reading": "たのしいです",
                   "role": "word",
-                  "vocabulary_slug": "atsui-hot",
+                  "vocabulary_slug": "tanoshii",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "昨日[きのう]より今日[きょう]が楽[たの]しいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "昨日",
+                  "reading": "きのう",
+                  "role": "word",
+                  "vocabulary_slug": "kinou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "より",
+                  "reading": "より",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "楽しいです",
+                  "reading": "たのしいです",
+                  "role": "word",
+                  "vocabulary_slug": "tanoshii",
                   "in_grammar": false
                 }
               ]
@@ -80951,14 +81214,14 @@
       ],
       "example_sentences": [
         {
-          "japanese": "明日は暑いでしょう。",
-          "english": "It will probably be hot tomorrow.",
+          "japanese": "明日は楽しいでしょう。",
+          "english": "Tomorrow will probably be fun.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "ashita",
-            "atsui-hot"
+            "tanoshii"
           ],
-          "furigana": "明日[あした]は暑[あつ]いでしょう。",
+          "furigana": "明日[あした]は楽[たの]しいでしょう。",
           "word_spans": [
             {
               "vocabulary_slug": "ashita",
@@ -80966,14 +81229,14 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "atsui-hot",
+              "vocabulary_slug": "tanoshii",
               "start": 3,
-              "end": 5
+              "end": 6
             }
           ],
           "grammar_span": {
-            "start": 5,
-            "end": 9
+            "start": 6,
+            "end": 10
           },
           "register": "polite",
           "answer_units": [
@@ -80991,10 +81254,10 @@
               "in_grammar": false
             },
             {
-              "surface": "暑いでしょう",
-              "reading": "あついでしょう",
+              "surface": "楽しいでしょう",
+              "reading": "たのしいでしょう",
               "role": "word",
-              "vocabulary_slug": "atsui-hot",
+              "vocabulary_slug": "tanoshii",
               "in_grammar": true
             }
           ]
@@ -99022,39 +99285,52 @@
           ]
         },
         {
-          "japanese": "今日は暑すぎますね。",
-          "english": "It's too hot today, isn't it?",
+          "japanese": "この部屋は明るすぎますね。",
+          "english": "This room is too bright, isn't it?",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "kyou",
-            "atsui-hot"
+            "kono",
+            "heya",
+            "akarui"
           ],
-          "furigana": "今日[きょう]は暑[あつ]すぎますね。",
+          "furigana": "この部屋[へや]は明[あか]るすぎますね。",
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "atsui-hot",
-              "start": 3,
-              "end": 4,
-              "surface_form": "暑",
+              "vocabulary_slug": "heya",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "akarui",
+              "start": 5,
+              "end": 7,
+              "surface_form": "明る",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 8
+            "start": 7,
+            "end": 11
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "今日",
-              "reading": "きょう",
+              "surface": "この",
+              "reading": "この",
               "role": "word",
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "kono",
+              "in_grammar": false
+            },
+            {
+              "surface": "部屋",
+              "reading": "へや",
+              "role": "word",
+              "vocabulary_slug": "heya",
               "in_grammar": false
             },
             {
@@ -99064,10 +99340,10 @@
               "in_grammar": false
             },
             {
-              "surface": "暑",
-              "reading": "あつ",
+              "surface": "明る",
+              "reading": "あかる",
               "role": "word",
-              "vocabulary_slug": "atsui-hot",
+              "vocabulary_slug": "akarui",
               "in_grammar": false
             },
             {
@@ -99081,6 +99357,47 @@
               "reading": "ね",
               "role": "particle",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "この部屋[へや]、明[あか]るすぎますね。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "明る",
+                  "reading": "あかる",
+                  "role": "word",
+                  "vocabulary_slug": "akarui",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "すぎます",
+                  "reading": "すぎます",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ね",
+                  "reading": "ね",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -114343,16 +114660,16 @@
           ]
         },
         {
-          "japanese": "この服はまだ着られる？",
-          "english": "Can I still wear these clothes?",
+          "japanese": "この本は図書館で借りられる？",
+          "english": "Can you borrow this book at the library?",
           "sort_order": 4,
           "vocabulary_slugs": [
             "kono",
-            "fuku",
-            "mada",
-            "kiru-wear"
+            "hon",
+            "toshokan",
+            "kariru"
           ],
-          "furigana": "この服[ふく]はまだ着[き]られる？",
+          "furigana": "この本[ほん]は図[と]書[しょ]館[かん]で借[か]りられる？",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -114360,26 +114677,26 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "fuku",
+              "vocabulary_slug": "hon",
               "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "mada",
+              "vocabulary_slug": "toshokan",
               "start": 4,
-              "end": 6
+              "end": 7
             },
             {
-              "vocabulary_slug": "kiru-wear",
-              "start": 6,
-              "end": 7,
-              "surface_form": "着",
+              "vocabulary_slug": "kariru",
+              "start": 8,
+              "end": 10,
+              "surface_form": "借り",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 7,
-            "end": 10
+            "start": 10,
+            "end": 13
           },
           "register": "plain",
           "answer_units": [
@@ -114391,10 +114708,10 @@
               "in_grammar": false
             },
             {
-              "surface": "服",
-              "reading": "ふく",
+              "surface": "本",
+              "reading": "ほん",
               "role": "word",
-              "vocabulary_slug": "fuku",
+              "vocabulary_slug": "hon",
               "in_grammar": false
             },
             {
@@ -114404,30 +114721,42 @@
               "in_grammar": false
             },
             {
-              "surface": "まだ",
-              "reading": "まだ",
+              "surface": "図書館",
+              "reading": "としょかん",
               "role": "word",
-              "vocabulary_slug": "mada",
+              "vocabulary_slug": "toshokan",
               "in_grammar": false
             },
             {
-              "surface": "着られる",
-              "reading": "きられる",
+              "surface": "で",
+              "reading": "で",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "借りられる",
+              "reading": "かりられる",
               "role": "word",
-              "vocabulary_slug": "kiru-wear",
+              "vocabulary_slug": "kariru",
               "in_grammar": true
             }
           ],
           "build_alternates": [
             {
-              "furigana": "まだこの服[ふく]は着[き]られる？",
+              "furigana": "図[と]書[しょ]館[かん]でこの本[ほん]は借[か]りられる？",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "まだ",
-                  "reading": "まだ",
+                  "surface": "図書館",
+                  "reading": "としょかん",
                   "role": "word",
-                  "vocabulary_slug": "mada",
+                  "vocabulary_slug": "toshokan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -114438,10 +114767,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "服",
-                  "reading": "ふく",
+                  "surface": "本",
+                  "reading": "ほん",
                   "role": "word",
-                  "vocabulary_slug": "fuku",
+                  "vocabulary_slug": "hon",
                   "in_grammar": false
                 },
                 {
@@ -114451,16 +114780,62 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "着られる",
-                  "reading": "きられる",
+                  "surface": "借りられる",
+                  "reading": "かりられる",
                   "role": "word",
-                  "vocabulary_slug": "kiru-wear",
+                  "vocabulary_slug": "kariru",
                   "in_grammar": true
                 }
               ]
             },
             {
-              "furigana": "この服[ふく]、まだ着[き]られる？",
+              "furigana": "図[と]書[しょ]館[かん]でこの本[ほん]が借[か]りられる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "図書館",
+                  "reading": "としょかん",
+                  "role": "word",
+                  "vocabulary_slug": "toshokan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "本",
+                  "reading": "ほん",
+                  "role": "word",
+                  "vocabulary_slug": "hon",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "借りられる",
+                  "reading": "かりられる",
+                  "role": "word",
+                  "vocabulary_slug": "kariru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "この本[ほん]、図[と]書[しょ]館[かん]で借[か]りられる？",
               "kind": "valid",
               "units": [
                 {
@@ -114471,24 +114846,30 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "服",
-                  "reading": "ふく",
+                  "surface": "本",
+                  "reading": "ほん",
                   "role": "word",
-                  "vocabulary_slug": "fuku",
+                  "vocabulary_slug": "hon",
                   "in_grammar": false
                 },
                 {
-                  "surface": "まだ",
-                  "reading": "まだ",
+                  "surface": "図書館",
+                  "reading": "としょかん",
                   "role": "word",
-                  "vocabulary_slug": "mada",
+                  "vocabulary_slug": "toshokan",
                   "in_grammar": false
                 },
                 {
-                  "surface": "着られる",
-                  "reading": "きられる",
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "借りられる",
+                  "reading": "かりられる",
                   "role": "word",
-                  "vocabulary_slug": "kiru-wear",
+                  "vocabulary_slug": "kariru",
                   "in_grammar": true
                 }
               ]
@@ -126752,20 +127133,20 @@
           ]
         },
         {
-          "japanese": "誰も家にいないようだ。",
-          "english": "Looks like nobody's home.",
+          "japanese": "母は家にいないようだ。",
+          "english": "Looks like Mom isn't home.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "dare-mo",
+            "haha",
             "ie",
             "iru-exist"
           ],
-          "furigana": "誰[だれ]も家[いえ]にいないようだ。",
+          "furigana": "母[はは]は家[いえ]にいないようだ。",
           "word_spans": [
             {
-              "vocabulary_slug": "dare-mo",
+              "vocabulary_slug": "haha",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
               "vocabulary_slug": "ie",
@@ -126787,10 +127168,16 @@
           "register": "plain",
           "answer_units": [
             {
-              "surface": "誰も",
-              "reading": "だれも",
+              "surface": "母",
+              "reading": "はは",
               "role": "word",
-              "vocabulary_slug": "dare-mo",
+              "vocabulary_slug": "haha",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
               "in_grammar": false
             },
             {
@@ -126822,7 +127209,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "家[いえ]に誰[だれ]もいないようだ。",
+              "furigana": "家[いえ]に母[はは]はいないようだ。",
               "kind": "valid",
               "units": [
                 {
@@ -126839,10 +127226,16 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "誰も",
-                  "reading": "だれも",
+                  "surface": "母",
+                  "reading": "はは",
                   "role": "word",
-                  "vocabulary_slug": "dare-mo",
+                  "vocabulary_slug": "haha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -212327,15 +212720,16 @@
           ]
         },
         {
-          "japanese": "外国人にとって、漢字は覚えにくい。",
-          "english": "For foreigners, kanji are hard to memorize.",
+          "japanese": "外国人にとって、日本語の名前は覚えにくい。",
+          "english": "For foreigners, Japanese names are hard to remember.",
           "sort_order": 8,
           "vocabulary_slugs": [
             "gaikokujin",
-            "kanji-word",
+            "nihongo",
+            "namae",
             "oboeru"
           ],
-          "furigana": "外[がい]国[こく]人[じん]にとって、漢[かん]字[じ]は覚[おぼ]えにくい。",
+          "furigana": "外[がい]国[こく]人[じん]にとって、日本[にほん]語[ご]の名[な]前[まえ]は覚[おぼ]えにくい。",
           "word_spans": [
             {
               "vocabulary_slug": "gaikokujin",
@@ -212343,14 +212737,19 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "kanji-word",
+              "vocabulary_slug": "nihongo",
               "start": 8,
-              "end": 10
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "namae",
+              "start": 12,
+              "end": 14
             },
             {
               "vocabulary_slug": "oboeru",
-              "start": 11,
-              "end": 13,
+              "start": 15,
+              "end": 17,
               "surface_form": "覚え",
               "inflection": "stem"
             }
@@ -212375,10 +212774,23 @@
               "in_grammar": true
             },
             {
-              "surface": "漢字",
-              "reading": "かんじ",
+              "surface": "日本語",
+              "reading": "にほんご",
               "role": "word",
-              "vocabulary_slug": "kanji-word",
+              "vocabulary_slug": "nihongo",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "role": "word",
+              "vocabulary_slug": "namae",
               "in_grammar": false
             },
             {
@@ -212397,14 +212809,27 @@
           ],
           "build_alternates": [
             {
-              "furigana": "漢[かん]字[じ]は外[がい]国[こく]人[じん]にとって覚[おぼ]えにくい。",
+              "furigana": "日本[にほん]語[ご]の名[な]前[まえ]は外[がい]国[こく]人[じん]にとって覚[おぼ]えにくい。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "漢字",
-                  "reading": "かんじ",
+                  "surface": "日本語",
+                  "reading": "にほんご",
                   "role": "word",
-                  "vocabulary_slug": "kanji-word",
+                  "vocabulary_slug": "nihongo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "名前",
+                  "reading": "なまえ",
+                  "role": "word",
+                  "vocabulary_slug": "namae",
                   "in_grammar": false
                 },
                 {
@@ -212425,6 +212850,64 @@
                   "reading": "にとって",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "覚えにくい",
+                  "reading": "おぼえにくい",
+                  "role": "word",
+                  "vocabulary_slug": "oboeru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "外[がい]国[こく]人[じん]にとっては、日本[にほん]語[ご]の名[な]前[まえ]は覚[おぼ]えにくい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "外国人",
+                  "reading": "がいこくじん",
+                  "role": "word",
+                  "vocabulary_slug": "gaikokujin",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "にとって",
+                  "reading": "にとって",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "日本語",
+                  "reading": "にほんご",
+                  "role": "word",
+                  "vocabulary_slug": "nihongo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "名前",
+                  "reading": "なまえ",
+                  "role": "word",
+                  "vocabulary_slug": "namae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
                 },
                 {
                   "surface": "覚えにくい",

@@ -1513,7 +1513,16 @@
           "dare",
           "hanasu-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "今日、誰が話しますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "誰が今日話しますか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "あそこに何がありますか。",
@@ -1616,7 +1625,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ni-direction": {
@@ -3958,6 +3971,14 @@
           {
             "japanese": "このかばんはお母さんのですか。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "このかばんはあなたのお母さんのですね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "このかばんはあなたのお母さんのですか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -4194,7 +4215,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "yo-emphasis": {
@@ -5241,6 +5266,10 @@
           {
             "japanese": "何していますか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは何をしていますか。",
+            "kind": "valid"
           }
         ]
       },
@@ -5347,7 +5376,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "te-mo-ii": {
@@ -8019,7 +8052,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ni-iku": {
@@ -9489,6 +9526,10 @@
           {
             "japanese": "今日が昨日より楽しいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "昨日より今日が楽しいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -9661,7 +9702,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "superlative-ichiban": {
@@ -10727,6 +10772,12 @@
           "kono",
           "heya",
           "akarui"
+        ],
+        "alternates": [
+          {
+            "japanese": "この部屋、明るすぎますね。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10784,7 +10835,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hou-ga-ii": {
@@ -11071,7 +11126,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mada-teinai": {
@@ -15033,6 +15092,14 @@
           {
             "japanese": "図書館でこの本は借りられる？",
             "kind": "valid"
+          },
+          {
+            "japanese": "図書館でこの本が借りられる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この本、図書館で借りられる？",
+            "kind": "valid"
           }
         ]
       },
@@ -15105,7 +15172,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "passive": {
@@ -16708,7 +16779,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mitai": {
@@ -24645,6 +24720,10 @@
           {
             "japanese": "日本語の名前は外国人にとって覚えにくい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "外国人にとっては、日本語の名前は覚えにくい。",
+            "kind": "valid"
           }
         ]
       }
@@ -24652,7 +24731,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nikanshite": {
