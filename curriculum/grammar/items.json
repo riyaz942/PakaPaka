@@ -186060,16 +186060,16 @@
       ],
       "example_sentences": [
         {
-          "japanese": "この試験は難しいというより面倒くさい。",
-          "english": "This exam isn't so much difficult as it is annoying.",
+          "japanese": "この仕事は難しいというより面倒くさい。",
+          "english": "This job isn't so much difficult as it is a hassle.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "kono",
-            "shiken",
+            "shigoto",
             "muzukashii",
             "mendokusai"
           ],
-          "furigana": "この試[し]験[けん]は難[むずか]しいというより面[めん]倒[どう]くさい。",
+          "furigana": "この仕[し]事[ごと]は難[むずか]しいというより面[めん]倒[どう]くさい。",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -186077,7 +186077,7 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "shiken",
+              "vocabulary_slug": "shigoto",
               "start": 2,
               "end": 4
             },
@@ -186106,10 +186106,10 @@
               "in_grammar": false
             },
             {
-              "surface": "試験",
-              "reading": "しけん",
+              "surface": "仕事",
+              "reading": "しごと",
               "role": "word",
-              "vocabulary_slug": "shiken",
+              "vocabulary_slug": "shigoto",
               "in_grammar": false
             },
             {
@@ -190945,16 +190945,17 @@
           ]
         },
         {
-          "japanese": "たとえ試験が難しくても、私は頑張ります。",
-          "english": "Even if the exam is difficult, I will do my best.",
+          "japanese": "たとえ試験が難しくても、私は毎日勉強します。",
+          "english": "Even if the exam is difficult, I study every day.",
           "sort_order": 3,
           "vocabulary_slugs": [
             "shiken",
             "muzukashii",
             "watashi",
-            "ganbaru"
+            "mainichi",
+            "benkyou-suru"
           ],
-          "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、私[わたし]は頑[がん]張[ば]ります。",
+          "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、私[わたし]は毎[まい]日[にち]勉[べん]強[きょう]します。",
           "word_spans": [
             {
               "vocabulary_slug": "shiken",
@@ -190974,10 +190975,15 @@
               "end": 13
             },
             {
-              "vocabulary_slug": "ganbaru",
+              "vocabulary_slug": "mainichi",
               "start": 14,
-              "end": 19,
-              "surface_form": "頑張ります",
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "benkyou-suru",
+              "start": 16,
+              "end": 21,
+              "surface_form": "勉強します",
               "inflection": "masu"
             }
           ],
@@ -191033,16 +191039,23 @@
               "in_grammar": false
             },
             {
-              "surface": "頑張ります",
-              "reading": "がんばります",
+              "surface": "毎日",
+              "reading": "まいにち",
               "role": "word",
-              "vocabulary_slug": "ganbaru",
+              "vocabulary_slug": "mainichi",
+              "in_grammar": false
+            },
+            {
+              "surface": "勉強します",
+              "reading": "べんきょうします",
+              "role": "word",
+              "vocabulary_slug": "benkyou-suru",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、頑[がん]張[ば]ります。",
+              "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、毎[まい]日[にち]勉[べん]強[きょう]します。",
               "kind": "valid",
               "units": [
                 {
@@ -191078,16 +191091,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "頑張ります",
-                  "reading": "がんばります",
+                  "surface": "毎日",
+                  "reading": "まいにち",
                   "role": "word",
-                  "vocabulary_slug": "ganbaru",
+                  "vocabulary_slug": "mainichi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "勉強します",
+                  "reading": "べんきょうします",
+                  "role": "word",
+                  "vocabulary_slug": "benkyou-suru",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "私[わたし]はたとえ試[し]験[けん]が難[むずか]しくても、頑[がん]張[ば]ります。",
+              "furigana": "私[わたし]はたとえ試[し]験[けん]が難[むずか]しくても、毎[まい]日[にち]勉[べん]強[きょう]します。",
               "kind": "valid",
               "units": [
                 {
@@ -191136,10 +191156,17 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "頑張ります",
-                  "reading": "がんばります",
+                  "surface": "毎日",
+                  "reading": "まいにち",
                   "role": "word",
-                  "vocabulary_slug": "ganbaru",
+                  "vocabulary_slug": "mainichi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "勉強します",
+                  "reading": "べんきょうします",
+                  "role": "word",
+                  "vocabulary_slug": "benkyou-suru",
                   "in_grammar": false
                 }
               ]
@@ -192132,6 +192159,195 @@
                   "surface": "か",
                   "reading": "か",
                   "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "たとえ仕事が忙しくても、毎晩料理を作ります。",
+          "english": "Even if work is busy, I cook every night.",
+          "sort_order": 8,
+          "vocabulary_slugs": [
+            "shigoto",
+            "isogashii",
+            "maiban",
+            "ryouri",
+            "tsukuru"
+          ],
+          "furigana": "たとえ仕[し]事[ごと]が忙[いそが]しくても、毎[まい]晩[ばん]料[りょう]理[り]を作[つく]ります。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "shigoto",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "isogashii",
+              "start": 6,
+              "end": 10,
+              "surface_form": "忙しくて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "maiban",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "ryouri",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 17,
+              "end": 21,
+              "surface_form": "作ります",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 0,
+            "end": 3
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "たとえ",
+              "reading": "たとえ",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "role": "word",
+              "vocabulary_slug": "shigoto",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "忙しくて",
+              "reading": "いそがしくて",
+              "role": "word",
+              "vocabulary_slug": "isogashii",
+              "in_grammar": false
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "毎晩",
+              "reading": "まいばん",
+              "role": "word",
+              "vocabulary_slug": "maiban",
+              "in_grammar": false
+            },
+            {
+              "surface": "料理",
+              "reading": "りょうり",
+              "role": "word",
+              "vocabulary_slug": "ryouri",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "作ります",
+              "reading": "つくります",
+              "role": "word",
+              "vocabulary_slug": "tsukuru",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "たとえ仕[し]事[ごと]が忙[いそが]しくても、私[わたし]は毎[まい]晩[ばん]料[りょう]理[り]を作[つく]ります。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "たとえ",
+                  "reading": "たとえ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "仕事",
+                  "reading": "しごと",
+                  "role": "word",
+                  "vocabulary_slug": "shigoto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "忙しくて",
+                  "reading": "いそがしくて",
+                  "role": "word",
+                  "vocabulary_slug": "isogashii",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "も",
+                  "reading": "も",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "毎晩",
+                  "reading": "まいばん",
+                  "role": "word",
+                  "vocabulary_slug": "maiban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "料理",
+                  "reading": "りょうり",
+                  "role": "word",
+                  "vocabulary_slug": "ryouri",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "作ります",
+                  "reading": "つくります",
+                  "role": "word",
+                  "vocabulary_slug": "tsukuru",
                   "in_grammar": false
                 }
               ]
@@ -194942,59 +195158,59 @@
       ],
       "example_sentences": [
         {
-          "japanese": "財布を長い時間探したあげくに、見つかりませんでした。",
-          "english": "After searching for my wallet for a long time, in the end I couldn't find it.",
+          "japanese": "鍵を長い時間探したあげく、見つかりませんでした。",
+          "english": "After searching for my key for a long time, in the end I couldn't find it.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "saifu",
+            "kagi",
             "nagai-adj",
             "jikan",
             "sagasu",
             "mitsukaru"
           ],
-          "furigana": "財[さい]布[ふ]を長[なが]い時[じ]間[かん]探[さが]したあげくに、見[み]つかりませんでした。",
+          "furigana": "鍵[かぎ]を長[なが]い時[じ]間[かん]探[さが]したあげく、見[み]つかりませんでした。",
           "word_spans": [
             {
-              "vocabulary_slug": "saifu",
+              "vocabulary_slug": "kagi",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
               "vocabulary_slug": "nagai-adj",
-              "start": 3,
-              "end": 5
+              "start": 2,
+              "end": 4
             },
             {
               "vocabulary_slug": "jikan",
-              "start": 5,
-              "end": 7
+              "start": 4,
+              "end": 6
             },
             {
               "vocabulary_slug": "sagasu",
-              "start": 7,
-              "end": 10,
+              "start": 6,
+              "end": 9,
               "surface_form": "探した",
               "inflection": "ta"
             },
             {
               "vocabulary_slug": "mitsukaru",
-              "start": 15,
-              "end": 25,
+              "start": 13,
+              "end": 23,
               "surface_form": "見つかりませんでした",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 10,
-            "end": 14
+            "start": 9,
+            "end": 12
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "財布",
-              "reading": "さいふ",
+              "surface": "鍵",
+              "reading": "かぎ",
               "role": "word",
-              "vocabulary_slug": "saifu",
+              "vocabulary_slug": "kagi",
               "in_grammar": false
             },
             {
@@ -195025,8 +195241,8 @@
               "in_grammar": false
             },
             {
-              "surface": "あげくに",
-              "reading": "あげくに",
+              "surface": "あげく",
+              "reading": "あげく",
               "role": "other",
               "in_grammar": true
             },
@@ -195040,14 +195256,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "財[さい]布[ふ]を長[なが]い時[じ]間[かん]探[さが]したあげく、見[み]つかりませんでした。",
+              "furigana": "鍵[かぎ]を長[なが]い時[じ]間[かん]探[さが]したあげくに、見[み]つかりませんでした。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "財布",
-                  "reading": "さいふ",
+                  "surface": "鍵",
+                  "reading": "かぎ",
                   "role": "word",
-                  "vocabulary_slug": "saifu",
+                  "vocabulary_slug": "kagi",
                   "in_grammar": false
                 },
                 {
@@ -195068,59 +195284,6 @@
                   "reading": "じかん",
                   "role": "word",
                   "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "探した",
-                  "reading": "さがした",
-                  "role": "word",
-                  "vocabulary_slug": "sagasu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あげく",
-                  "reading": "あげく",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "見つかりませんでした",
-                  "reading": "みつかりませんでした",
-                  "role": "word",
-                  "vocabulary_slug": "mitsukaru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "長[なが]い時[じ]間[かん]財[さい]布[ふ]を探[さが]したあげくに、見[み]つかりませんでした。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "長い",
-                  "reading": "ながい",
-                  "role": "word",
-                  "vocabulary_slug": "nagai-adj",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "財布",
-                  "reading": "さいふ",
-                  "role": "word",
-                  "vocabulary_slug": "saifu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -195146,7 +195309,7 @@
               ]
             },
             {
-              "furigana": "長[なが]い時[じ]間[かん]財[さい]布[ふ]を探[さが]したあげく、見[み]つかりませんでした。",
+              "furigana": "長[なが]い時[じ]間[かん]鍵[かぎ]を探[さが]したあげく、見[み]つかりませんでした。",
               "kind": "valid",
               "units": [
                 {
@@ -195164,10 +195327,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "財布",
-                  "reading": "さいふ",
+                  "surface": "鍵",
+                  "reading": "かぎ",
                   "role": "word",
-                  "vocabulary_slug": "saifu",
+                  "vocabulary_slug": "kagi",
                   "in_grammar": false
                 },
                 {
@@ -195201,65 +195364,59 @@
           ]
         },
         {
-          "japanese": "財布を探したあげくに、犬のかばんの中から見つかりました。",
-          "english": "After searching for my wallet, in the end it turned up inside the dog's bag.",
+          "japanese": "傘を探したあげく、車の中から見つかりました。",
+          "english": "After all that searching for my umbrella, in the end it turned up inside the car.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "saifu",
+            "kasa",
             "sagasu",
-            "inu",
-            "kaban",
+            "kuruma",
             "naka",
             "mitsukaru"
           ],
-          "furigana": "財[さい]布[ふ]を探[さが]したあげくに、犬[いぬ]のかばんの中[なか]から見[み]つかりました。",
+          "furigana": "傘[かさ]を探[さが]したあげく、車[くるま]の中[なか]から見[み]つかりました。",
           "word_spans": [
             {
-              "vocabulary_slug": "saifu",
+              "vocabulary_slug": "kasa",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
               "vocabulary_slug": "sagasu",
-              "start": 3,
-              "end": 6,
+              "start": 2,
+              "end": 5,
               "surface_form": "探した",
               "inflection": "ta"
             },
             {
-              "vocabulary_slug": "inu",
+              "vocabulary_slug": "kuruma",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "naka",
               "start": 11,
               "end": 12
             },
             {
-              "vocabulary_slug": "kaban",
-              "start": 13,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "naka",
-              "start": 17,
-              "end": 18
-            },
-            {
               "vocabulary_slug": "mitsukaru",
-              "start": 20,
-              "end": 27,
+              "start": 14,
+              "end": 21,
               "surface_form": "見つかりました",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 10
+            "start": 5,
+            "end": 8
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "財布",
-              "reading": "さいふ",
+              "surface": "傘",
+              "reading": "かさ",
               "role": "word",
-              "vocabulary_slug": "saifu",
+              "vocabulary_slug": "kasa",
               "in_grammar": false
             },
             {
@@ -195276,29 +195433,16 @@
               "in_grammar": false
             },
             {
-              "surface": "あげくに",
-              "reading": "あげくに",
+              "surface": "あげく",
+              "reading": "あげく",
               "role": "other",
               "in_grammar": true
             },
             {
-              "surface": "犬",
-              "reading": "いぬ",
+              "surface": "車",
+              "reading": "くるま",
               "role": "word",
-              "vocabulary_slug": "inu",
-              "in_grammar": false
-            },
-            {
-              "surface": "の",
-              "reading": "の",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "かばん",
-              "reading": "かばん",
-              "role": "word",
-              "vocabulary_slug": "kaban",
+              "vocabulary_slug": "kuruma",
               "in_grammar": false
             },
             {
@@ -195330,14 +195474,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "財[さい]布[ふ]を探[さが]したあげく、犬[いぬ]のかばんの中[なか]から見[み]つかりました。",
+              "furigana": "傘[かさ]を探[さが]したあげくに、車[くるま]の中[なか]から見[み]つかりました。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "財布",
-                  "reading": "さいふ",
+                  "surface": "傘",
+                  "reading": "かさ",
                   "role": "word",
-                  "vocabulary_slug": "saifu",
+                  "vocabulary_slug": "kasa",
                   "in_grammar": false
                 },
                 {
@@ -195354,29 +195498,16 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "あげく",
-                  "reading": "あげく",
+                  "surface": "あげくに",
+                  "reading": "あげくに",
                   "role": "other",
                   "in_grammar": true
                 },
                 {
-                  "surface": "犬",
-                  "reading": "いぬ",
+                  "surface": "車",
+                  "reading": "くるま",
                   "role": "word",
-                  "vocabulary_slug": "inu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "かばん",
-                  "reading": "かばん",
-                  "role": "word",
-                  "vocabulary_slug": "kaban",
+                  "vocabulary_slug": "kuruma",
                   "in_grammar": false
                 },
                 {
@@ -195408,92 +195539,14 @@
               ]
             },
             {
-              "furigana": "財[さい]布[ふ]を探[さが]したあげくに、犬[いぬ]のかばんの中[なか]で見[み]つかりました。",
+              "furigana": "傘[かさ]を探[さが]したあげく、車[くるま]の中[なか]で見[み]つかりました。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "財布",
-                  "reading": "さいふ",
+                  "surface": "傘",
+                  "reading": "かさ",
                   "role": "word",
-                  "vocabulary_slug": "saifu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "探した",
-                  "reading": "さがした",
-                  "role": "word",
-                  "vocabulary_slug": "sagasu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あげくに",
-                  "reading": "あげくに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "犬",
-                  "reading": "いぬ",
-                  "role": "word",
-                  "vocabulary_slug": "inu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "かばん",
-                  "reading": "かばん",
-                  "role": "word",
-                  "vocabulary_slug": "kaban",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "中",
-                  "reading": "なか",
-                  "role": "word",
-                  "vocabulary_slug": "naka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見つかりました",
-                  "reading": "みつかりました",
-                  "role": "word",
-                  "vocabulary_slug": "mitsukaru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "財[さい]布[ふ]を探[さが]したあげく、犬[いぬ]のかばんの中[なか]で見[み]つかりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "財布",
-                  "reading": "さいふ",
-                  "role": "word",
-                  "vocabulary_slug": "saifu",
+                  "vocabulary_slug": "kasa",
                   "in_grammar": false
                 },
                 {
@@ -195516,23 +195569,10 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "犬",
-                  "reading": "いぬ",
+                  "surface": "車",
+                  "reading": "くるま",
                   "role": "word",
-                  "vocabulary_slug": "inu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "かばん",
-                  "reading": "かばん",
-                  "role": "word",
-                  "vocabulary_slug": "kaban",
+                  "vocabulary_slug": "kuruma",
                   "in_grammar": false
                 },
                 {
@@ -195566,41 +195606,66 @@
           ]
         },
         {
-          "japanese": "頑張ったあげく、困りました。",
-          "english": "After trying so hard, in the end I was in trouble.",
+          "japanese": "みんなで話し合ったあげく、何も決まりませんでした。",
+          "english": "After all that discussing together, in the end nothing was decided.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "ganbaru",
-            "komaru"
+            "minna",
+            "hanashiau",
+            "nani",
+            "kimaru"
           ],
-          "furigana": "頑張[がんば]ったあげく、困[こま]りました。",
+          "furigana": "みんなで話[はな]し合[あ]ったあげく、何[なに]も決[き]まりませんでした。",
           "word_spans": [
             {
-              "vocabulary_slug": "ganbaru",
+              "vocabulary_slug": "minna",
               "start": 0,
-              "end": 4,
-              "surface_form": "頑張った",
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "hanashiau",
+              "start": 4,
+              "end": 9,
+              "surface_form": "話し合った",
               "inflection": "ta"
             },
             {
-              "vocabulary_slug": "komaru",
-              "start": 8,
-              "end": 13,
-              "surface_form": "困りました",
+              "vocabulary_slug": "nani",
+              "start": 13,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "kimaru",
+              "start": 15,
+              "end": 24,
+              "surface_form": "決まりませんでした",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 7
+            "start": 9,
+            "end": 12
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "頑張った",
-              "reading": "がんばった",
+              "surface": "みんな",
+              "reading": "みんな",
               "role": "word",
-              "vocabulary_slug": "ganbaru",
+              "vocabulary_slug": "minna",
+              "in_grammar": false
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "話し合った",
+              "reading": "はなしあった",
+              "role": "word",
+              "vocabulary_slug": "hanashiau",
               "in_grammar": false
             },
             {
@@ -195610,23 +195675,49 @@
               "in_grammar": true
             },
             {
-              "surface": "困りました",
-              "reading": "こまりました",
+              "surface": "何",
+              "reading": "なに",
               "role": "word",
-              "vocabulary_slug": "komaru",
+              "vocabulary_slug": "nani",
+              "in_grammar": false
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "決まりませんでした",
+              "reading": "きまりませんでした",
+              "role": "word",
+              "vocabulary_slug": "kimaru",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "頑張[がんば]ったあげくに、困[こま]りました。",
+              "furigana": "みんなで話[はな]し合[あ]ったあげくに、何[なに]も決[き]まりませんでした。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "頑張った",
-                  "reading": "がんばった",
+                  "surface": "みんな",
+                  "reading": "みんな",
                   "role": "word",
-                  "vocabulary_slug": "ganbaru",
+                  "vocabulary_slug": "minna",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話し合った",
+                  "reading": "はなしあった",
+                  "role": "word",
+                  "vocabulary_slug": "hanashiau",
                   "in_grammar": false
                 },
                 {
@@ -195636,48 +195727,23 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "困りました",
-                  "reading": "こまりました",
+                  "surface": "何",
+                  "reading": "なに",
                   "role": "word",
-                  "vocabulary_slug": "komaru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は頑張[がんば]ったあげく、困[こま]りました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
+                  "vocabulary_slug": "nani",
                   "in_grammar": false
                 },
                 {
-                  "surface": "は",
-                  "reading": "は",
+                  "surface": "も",
+                  "reading": "も",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "頑張った",
-                  "reading": "がんばった",
+                  "surface": "決まりませんでした",
+                  "reading": "きまりませんでした",
                   "role": "word",
-                  "vocabulary_slug": "ganbaru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あげく",
-                  "reading": "あげく",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "困りました",
-                  "reading": "こまりました",
-                  "role": "word",
-                  "vocabulary_slug": "komaru",
+                  "vocabulary_slug": "kimaru",
                   "in_grammar": false
                 }
               ]
@@ -198485,16 +198551,16 @@
           ]
         },
         {
-          "japanese": "こんなに簡単な問題が分からないわけがない。",
+          "japanese": "こんなに易しい問題が分からないわけがない。",
           "english": "There's no way you wouldn't understand such an easy problem.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "konna",
-            "kantan-n4",
+            "yasashii",
             "mondai",
             "wakaru"
           ],
-          "furigana": "こんなに簡[かん]単[たん]な問[もん]題[だい]が分[わ]からないわけがない。",
+          "furigana": "こんなに易[やさ]しい問[もん]題[だい]が分[わ]からないわけがない。",
           "word_spans": [
             {
               "vocabulary_slug": "konna",
@@ -198502,9 +198568,9 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "kantan-n4",
+              "vocabulary_slug": "yasashii",
               "start": 4,
-              "end": 6
+              "end": 7
             },
             {
               "vocabulary_slug": "mondai",
@@ -198533,10 +198599,10 @@
               "in_grammar": false
             },
             {
-              "surface": "簡単な",
-              "reading": "かんたんな",
+              "surface": "易しい",
+              "reading": "やさしい",
               "role": "word",
-              "vocabulary_slug": "kantan-n4",
+              "vocabulary_slug": "yasashii",
               "in_grammar": false
             },
             {
@@ -198565,19 +198631,26 @@
               "role": "other",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "こんなに易[やさ]しい問[もん]題[だい]が分[わ]からないはずがない。",
+              "kind": "other_grammar"
+            }
           ]
         },
         {
-          "japanese": "弟が自分で部屋を掃除したわけがない。",
-          "english": "There's no way my little brother cleaned his room by himself.",
+          "japanese": "弟が自分で部屋をきれいにしたわけがない。",
+          "english": "There's no way my little brother tidied his room by himself.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "otouto",
             "jibun",
             "heya",
-            "souji-suru"
+            "kirei",
+            "suru"
           ],
-          "furigana": "弟[おとうと]が自[じ]分[ぶん]で部屋[へや]を掃[そう]除[じ]したわけがない。",
+          "furigana": "弟[おとうと]が自[じ]分[ぶん]で部屋[へや]をきれいにしたわけがない。",
           "word_spans": [
             {
               "vocabulary_slug": "otouto",
@@ -198595,16 +198668,21 @@
               "end": 7
             },
             {
-              "vocabulary_slug": "souji-suru",
+              "vocabulary_slug": "kirei",
               "start": 8,
-              "end": 12,
-              "surface_form": "掃除した",
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 12,
+              "end": 14,
+              "surface_form": "した",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 12,
-            "end": 17
+            "start": 14,
+            "end": 19
           },
           "register": "plain",
           "answer_units": [
@@ -198648,10 +198726,17 @@
               "in_grammar": false
             },
             {
-              "surface": "掃除した",
-              "reading": "そうじした",
+              "surface": "きれいに",
+              "reading": "きれいに",
               "role": "word",
-              "vocabulary_slug": "souji-suru",
+              "vocabulary_slug": "kirei",
+              "in_grammar": false
+            },
+            {
+              "surface": "した",
+              "reading": "した",
+              "role": "word",
+              "vocabulary_slug": "suru",
               "in_grammar": false
             },
             {
@@ -198663,7 +198748,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "弟[おとうと]は自[じ]分[ぶん]で部屋[へや]を掃[そう]除[じ]したわけがない。",
+              "furigana": "弟[おとうと]は自[じ]分[ぶん]で部屋[へや]をきれいにしたわけがない。",
               "kind": "valid",
               "units": [
                 {
@@ -198706,10 +198791,17 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "掃除した",
-                  "reading": "そうじした",
+                  "surface": "きれいに",
+                  "reading": "きれいに",
                   "role": "word",
-                  "vocabulary_slug": "souji-suru",
+                  "vocabulary_slug": "kirei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "した",
+                  "reading": "した",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
                   "in_grammar": false
                 },
                 {
@@ -198721,7 +198813,7 @@
               ]
             },
             {
-              "furigana": "弟[おとうと]が部屋[へや]を自[じ]分[ぶん]で掃[そう]除[じ]したわけがない。",
+              "furigana": "弟[おとうと]が部屋[へや]を自[じ]分[ぶん]できれいにしたわけがない。",
               "kind": "valid",
               "units": [
                 {
@@ -198764,10 +198856,17 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "掃除した",
-                  "reading": "そうじした",
+                  "surface": "きれいに",
+                  "reading": "きれいに",
                   "role": "word",
-                  "vocabulary_slug": "souji-suru",
+                  "vocabulary_slug": "kirei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "した",
+                  "reading": "した",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
                   "in_grammar": false
                 },
                 {
@@ -199622,17 +199721,17 @@
       ],
       "example_sentences": [
         {
-          "japanese": "日本に限らず、世界の人も寿司が好きです。",
-          "english": "Not just in Japan — people all over the world like sushi.",
+          "japanese": "日本に限らず、世界の人もラーメンが好きです。",
+          "english": "Not just in Japan — people all over the world like ramen.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "nihon",
             "sekai",
             "hito",
-            "sushi",
+            "raamen",
             "suki"
           ],
-          "furigana": "日本[にほん]に限[かぎ]らず、世[せ]界[かい]の人[ひと]も寿[す]司[し]が好[す]きです。",
+          "furigana": "日本[にほん]に限[かぎ]らず、世[せ]界[かい]の人[ひと]もラーメンが好[す]きです。",
           "word_spans": [
             {
               "vocabulary_slug": "nihon",
@@ -199650,14 +199749,14 @@
               "end": 11
             },
             {
-              "vocabulary_slug": "sushi",
+              "vocabulary_slug": "raamen",
               "start": 12,
-              "end": 14
+              "end": 16
             },
             {
               "vocabulary_slug": "suki",
-              "start": 15,
-              "end": 17
+              "start": 17,
+              "end": 19
             }
           ],
           "grammar_span": {
@@ -199706,10 +199805,10 @@
               "in_grammar": false
             },
             {
-              "surface": "寿司",
-              "reading": "すし",
+              "surface": "ラーメン",
+              "reading": "ラーメン",
               "role": "word",
-              "vocabulary_slug": "sushi",
+              "vocabulary_slug": "raamen",
               "in_grammar": false
             },
             {
@@ -200026,19 +200125,19 @@
           ]
         },
         {
-          "japanese": "環境問題は日本に限らず、世界の問題です。",
-          "english": "Environmental problems aren't limited to Japan — they're a global issue.",
+          "japanese": "この問題は日本に限らず、世界の問題です。",
+          "english": "This problem isn't limited to Japan — it's a problem for the whole world.",
           "sort_order": 4,
           "vocabulary_slugs": [
-            "kankyou",
+            "kono",
             "mondai",
             "nihon",
             "sekai"
           ],
-          "furigana": "環[かん]境[きょう]問[もん]題[だい]は日本[にほん]に限[かぎ]らず、世[せ]界[かい]の問[もん]題[だい]です。",
+          "furigana": "この問[もん]題[だい]は日本[にほん]に限[かぎ]らず、世[せ]界[かい]の問[もん]題[だい]です。",
           "word_spans": [
             {
-              "vocabulary_slug": "kankyou",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
@@ -200070,10 +200169,10 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "環境",
-              "reading": "かんきょう",
+              "surface": "この",
+              "reading": "この",
               "role": "word",
-              "vocabulary_slug": "kankyou",
+              "vocabulary_slug": "kono",
               "in_grammar": false
             },
             {
@@ -200121,73 +200220,6 @@
               "role": "word",
               "vocabulary_slug": "mondai",
               "in_grammar": false
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "環[かん]境[きょう]の問[もん]題[だい]は日本[にほん]に限[かぎ]らず、世[せ]界[かい]の問[もん]題[だい]です。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "環境",
-                  "reading": "かんきょう",
-                  "role": "word",
-                  "vocabulary_slug": "kankyou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "問題",
-                  "reading": "もんだい",
-                  "role": "word",
-                  "vocabulary_slug": "mondai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "日本",
-                  "reading": "にほん",
-                  "role": "word",
-                  "vocabulary_slug": "nihon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に限らず",
-                  "reading": "にかぎらず",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "世界",
-                  "reading": "せかい",
-                  "role": "word",
-                  "vocabulary_slug": "sekai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "問題です",
-                  "reading": "もんだいです",
-                  "role": "word",
-                  "vocabulary_slug": "mondai",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },

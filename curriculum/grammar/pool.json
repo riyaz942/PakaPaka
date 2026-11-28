@@ -20098,11 +20098,11 @@
     ],
     "sentences": [
       {
-        "japanese": "この試験は難しいというより面倒くさい。",
-        "english": "This exam isn't so much difficult as it is annoying.",
+        "japanese": "この仕事は難しいというより面倒くさい。",
+        "english": "This job isn't so much difficult as it is a hassle.",
         "vocabulary_slugs": [
           "kono",
-          "shiken",
+          "shigoto",
           "muzukashii",
           "mendokusai"
         ],
@@ -20210,18 +20210,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "彼は下手というより練習しない。",
-          "new": "彼は下手というより練習しないのだ。",
-          "reason": "The refined description is an explanation ('it's that he doesn't practice'), so the bare verb sounds cut off; のだ completes it in plain register."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "toshite": {
@@ -21269,21 +21258,22 @@
         ]
       },
       {
-        "japanese": "たとえ試験が難しくても、私は頑張ります。",
-        "english": "Even if the exam is difficult, I will do my best.",
+        "japanese": "たとえ試験が難しくても、私は毎日勉強します。",
+        "english": "Even if the exam is difficult, I study every day.",
         "vocabulary_slugs": [
           "shiken",
           "muzukashii",
           "watashi",
-          "ganbaru"
+          "mainichi",
+          "benkyou-suru"
         ],
         "alternates": [
           {
-            "japanese": "たとえ試験が難しくても、頑張ります。",
+            "japanese": "たとえ試験が難しくても、毎日勉強します。",
             "kind": "valid"
           },
           {
-            "japanese": "私はたとえ試験が難しくても、頑張ります。",
+            "japanese": "私はたとえ試験が難しくても、毎日勉強します。",
             "kind": "valid"
           }
         ]
@@ -21375,16 +21365,29 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "たとえ仕事が忙しくても、毎晩料理を作ります。",
+        "english": "Even if work is busy, I cook every night.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "isogashii",
+          "maiban",
+          "ryouri",
+          "tsukuru"
+        ],
+        "alternates": [
+          {
+            "japanese": "たとえ仕事が忙しくても、私は毎晩料理を作ります。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "kke": {
@@ -22102,10 +22105,10 @@
     ],
     "sentences": [
       {
-        "japanese": "財布を長い時間探したあげくに、見つかりませんでした。",
-        "english": "After searching for my wallet for a long time, in the end I couldn't find it.",
+        "japanese": "鍵を長い時間探したあげく、見つかりませんでした。",
+        "english": "After searching for my key for a long time, in the end I couldn't find it.",
         "vocabulary_slugs": [
-          "saifu",
+          "kagi",
           "nagai-adj",
           "jikan",
           "sagasu",
@@ -22113,59 +22116,48 @@
         ],
         "alternates": [
           {
-            "japanese": "財布を長い時間探したあげく、見つかりませんでした。",
+            "japanese": "鍵を長い時間探したあげくに、見つかりませんでした。",
             "kind": "valid"
           },
           {
-            "japanese": "長い時間財布を探したあげくに、見つかりませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "長い時間財布を探したあげく、見つかりませんでした。",
+            "japanese": "長い時間鍵を探したあげく、見つかりませんでした。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "財布を探したあげくに、犬のかばんの中から見つかりました。",
-        "english": "After searching for my wallet, in the end it turned up inside the dog's bag.",
+        "japanese": "傘を探したあげく、車の中から見つかりました。",
+        "english": "After all that searching for my umbrella, in the end it turned up inside the car.",
         "vocabulary_slugs": [
-          "saifu",
+          "kasa",
           "sagasu",
-          "inu",
-          "kaban",
+          "kuruma",
           "naka",
           "mitsukaru"
         ],
         "alternates": [
           {
-            "japanese": "財布を探したあげく、犬のかばんの中から見つかりました。",
+            "japanese": "傘を探したあげくに、車の中から見つかりました。",
             "kind": "valid"
           },
           {
-            "japanese": "財布を探したあげくに、犬のかばんの中で見つかりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "財布を探したあげく、犬のかばんの中で見つかりました。",
+            "japanese": "傘を探したあげく、車の中で見つかりました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "頑張ったあげく、困りました。",
-        "english": "After trying so hard, in the end I was in trouble.",
+        "japanese": "みんなで話し合ったあげく、何も決まりませんでした。",
+        "english": "After all that discussing together, in the end nothing was decided.",
         "vocabulary_slugs": [
-          "ganbaru",
-          "komaru"
+          "minna",
+          "hanashiau",
+          "nani",
+          "kimaru"
         ],
         "alternates": [
           {
-            "japanese": "頑張ったあげくに、困りました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は頑張ったあげく、困りました。",
+            "japanese": "みんなで話し合ったあげくに、何も決まりませんでした。",
             "kind": "valid"
           }
         ]
@@ -22290,11 +22282,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wake": {
@@ -22489,31 +22477,38 @@
         ]
       },
       {
-        "japanese": "こんなに簡単な問題が分からないわけがない。",
+        "japanese": "こんなに易しい問題が分からないわけがない。",
         "english": "There's no way you wouldn't understand such an easy problem.",
         "vocabulary_slugs": [
           "konna",
-          "kantan-n4",
+          "yasashii",
           "mondai",
           "wakaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "こんなに易しい問題が分からないはずがない。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
-        "japanese": "弟が自分で部屋を掃除したわけがない。",
-        "english": "There's no way my little brother cleaned his room by himself.",
+        "japanese": "弟が自分で部屋をきれいにしたわけがない。",
+        "english": "There's no way my little brother tidied his room by himself.",
         "vocabulary_slugs": [
           "otouto",
           "jibun",
           "heya",
-          "souji-suru"
+          "kirei",
+          "suru"
         ],
         "alternates": [
           {
-            "japanese": "弟は自分で部屋を掃除したわけがない。",
+            "japanese": "弟は自分で部屋をきれいにしたわけがない。",
             "kind": "valid"
           },
           {
-            "japanese": "弟が部屋を自分で掃除したわけがない。",
+            "japanese": "弟が部屋を自分できれいにしたわけがない。",
             "kind": "valid"
           }
         ]
@@ -22636,11 +22631,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hodo": {
@@ -23206,13 +23197,13 @@
     ],
     "sentences": [
       {
-        "japanese": "日本に限らず、世界の人も寿司が好きです。",
-        "english": "Not just in Japan — people all over the world like sushi.",
+        "japanese": "日本に限らず、世界の人もラーメンが好きです。",
+        "english": "Not just in Japan — people all over the world like ramen.",
         "vocabulary_slugs": [
           "nihon",
           "sekai",
           "hito",
-          "sushi",
+          "raamen",
           "suki"
         ],
         "alternates": []
@@ -23255,20 +23246,15 @@
         "alternates": []
       },
       {
-        "japanese": "環境問題は日本に限らず、世界の問題です。",
-        "english": "Environmental problems aren't limited to Japan — they're a global issue.",
+        "japanese": "この問題は日本に限らず、世界の問題です。",
+        "english": "This problem isn't limited to Japan — it's a problem for the whole world.",
         "vocabulary_slugs": [
-          "kankyou",
+          "kono",
           "mondai",
           "nihon",
           "sekai"
         ],
-        "alternates": [
-          {
-            "japanese": "環境の問題は日本に限らず、世界の問題です。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       },
       {
         "japanese": "夏に限らず、冬もこの海に来る人が多い。",
@@ -23354,33 +23340,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "日本に限らず、世界の人は寿司が好きです。",
-          "new": "日本に限らず、世界の人も寿司が好きです。",
-          "reason": "Contrastive は leaves the widening hanging; も names what else is included."
-        },
-        {
-          "old": "動物が好きなのは女の子に限らず、男の子も好きです。",
-          "new": "女の子に限らず、男の子も動物が好きです。",
-          "reason": "〜のは topic with a verb predicate repeating 好き is a twisted (ねじれ) sentence."
-        },
-        {
-          "old": "忙しいのは会社員に限らず、学生も忙しいです。",
-          "new": "会社員に限らず、学生も忙しいです。",
-          "reason": "〜のは topic followed by a repeated 忙しい predicate is a twisted (ねじれ) sentence."
-        },
-        {
-          "old": "病気になるのは大人に限らず、子供もなります。",
-          "new": "大人に限らず、子供も病気になります。",
-          "reason": "Twisted 〜のは structure; bare 子供もなります drops what they become."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ippou-de": {
