@@ -10181,6 +10181,14 @@
           {
             "japanese": "明日休むかもしれません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は明日休むかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は明日は休むかもしれません。",
+            "kind": "valid"
           }
         ]
       },
@@ -10191,6 +10199,20 @@
           "densha",
           "mou",
           "deru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "電車がもう出たかもしれない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう電車は出たかもしれない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう電車が出たかもしれない。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10200,6 +10222,12 @@
           "musume",
           "isha",
           "naru-become"
+        ],
+        "alternates": [
+          {
+            "japanese": "私の娘は医者になるかもしれません。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10208,6 +10236,12 @@
         "vocabulary_slugs": [
           "shuumatsu",
           "hima"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は週末は暇かもしれません。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10221,6 +10255,18 @@
         "alternates": [
           {
             "japanese": "教室にペンを落としたかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ペンを教室で落としたかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "教室でペンを落としたかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はペンを教室に落としたかもしれません。",
             "kind": "valid"
           }
         ]
@@ -10253,6 +10299,14 @@
           {
             "japanese": "息子は今、図書館にいるかもしれません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今息子は図書館にいるかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の息子は今図書館にいるかもしれません。",
+            "kind": "valid"
           }
         ]
       }
@@ -10260,7 +10314,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "to-iu": {
@@ -10732,13 +10790,23 @@
           "otouto",
           "terebi",
           "miru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私の弟はテレビを見すぎます。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hou-ga-ii": {
@@ -12993,6 +13061,10 @@
           {
             "japanese": "私は音楽を聞きながら勉強します。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は音楽を聞きながら勉強をします。",
+            "kind": "valid"
           }
         ]
       },
@@ -13043,6 +13115,10 @@
           {
             "japanese": "私は運転しながら電話をかけません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "運転をしながら電話をかけません。",
+            "kind": "valid"
           }
         ]
       },
@@ -13054,6 +13130,12 @@
           "nomu-v",
           "shinbun",
           "yomu"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたはコーヒーを飲みながら新聞を読みますか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -13088,6 +13170,10 @@
           {
             "japanese": "母はラジオを聞きながら料理をします。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の母はラジオを聞きながら料理します。",
+            "kind": "valid"
           }
         ]
       }
@@ -13095,7 +13181,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "janai-desu-ka": {
@@ -13264,7 +13354,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tame-ni": {
@@ -13315,6 +13409,14 @@
           },
           {
             "japanese": "私は日本語を勉強するために、日本へ来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語を勉強するため、日本に来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語を勉強するために、日本に来ました。",
             "kind": "valid"
           }
         ]
@@ -13484,7 +13586,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "naru-become": {
@@ -13546,6 +13652,16 @@
         "vocabulary_slugs": [
           "ha-tooth",
           "itai"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は歯が痛くなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の歯が痛くなりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -13555,6 +13671,12 @@
           "kodomo-v",
           "sugu",
           "otona"
+        ],
+        "alternates": [
+          {
+            "japanese": "子供はすぐに大人になる。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -13577,6 +13699,10 @@
           {
             "japanese": "来年、弟は会社員になる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の弟は来年会社員になる。",
+            "kind": "valid"
           }
         ]
       },
@@ -13595,13 +13721,27 @@
           "shigoto",
           "dandan",
           "tanoshii"
+        ],
+        "alternates": [
+          {
+            "japanese": "だんだん仕事が楽しくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は仕事がだんだん楽しくなりました。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "moraru-ageru-kureru": {
