@@ -15566,15 +15566,6 @@
         ]
       },
       {
-        "japanese": "彼が宿題をしたはずがない。",
-        "english": "There's no way he did his homework.",
-        "vocabulary_slugs": [
-          "kare",
-          "shukudai",
-          "suru"
-        ]
-      },
-      {
         "japanese": "彼が今日休むはずがない。",
         "english": "There's no way he's taking today off.",
         "vocabulary_slugs": [
@@ -15616,42 +15607,55 @@
         ]
       },
       {
-        "japanese": "この問題がこんなに難しいはずがありません。",
-        "english": "There's no way this problem is this hard.",
-        "vocabulary_slugs": [
-          "kono",
-          "mondai",
-          "konna",
-          "muzukashii"
-        ]
-      },
-      {
-        "japanese": "母が約束を忘れるはずがありません。",
-        "english": "There's no way my mother would forget a promise.",
+        "japanese": "母が鍵を忘れたはずがありません。",
+        "english": "There's no way my mother forgot the key.",
         "vocabulary_slugs": [
           "haha",
-          "yakusoku",
+          "kagi",
           "wasureru"
         ]
       },
       {
-        "japanese": "猫が冷蔵庫を開けるはずがない。",
-        "english": "There's no way the cat opens the fridge.",
+        "japanese": "猫が窓を開けたはずがない。",
+        "english": "There's no way the cat opened the window.",
         "vocabulary_slugs": [
           "neko",
-          "reizouko",
+          "mado",
           "akeru"
+        ]
+      },
+      {
+        "japanese": "彼女がこの答えを間違えたはずがない。",
+        "english": "There's no way she got this answer wrong.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "kono",
+          "kotae",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "弟が一人でこの箱を運んだはずがない。",
+        "english": "There's no way my little brother carried this box by himself.",
+        "vocabulary_slugs": [
+          "otouto",
+          "hitori-de",
+          "kono",
+          "hako",
+          "hakobu"
+        ],
+        "alternates": [
+          {
+            "japanese": "弟がこの箱を一人で運んだはずがない。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "rashii": {
@@ -15664,11 +15668,12 @@
     ],
     "sentences": [
       {
-        "japanese": "試験は難しいらしいです。",
-        "english": "The exam seems difficult.",
+        "japanese": "次のテストは易しいらしいです。",
+        "english": "Apparently the next test is easy.",
         "vocabulary_slugs": [
-          "shiken",
-          "muzukashii"
+          "tsugi",
+          "tesuto",
+          "yasashii"
         ]
       },
       {
@@ -15765,12 +15770,14 @@
         ]
       },
       {
-        "japanese": "彼はもう結婚したらしいです。",
-        "english": "It seems he already got married.",
+        "japanese": "彼女はもう新しい家に引っ越したらしいです。",
+        "english": "Apparently she has already moved to a new house.",
         "vocabulary_slugs": [
-          "kare",
+          "kanojo",
           "mou",
-          "kekkon-suru"
+          "atarashii-adj",
+          "ie",
+          "hikkosu"
         ]
       },
       {
@@ -15801,11 +15808,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youda": {
@@ -15873,12 +15876,12 @@
         ]
       },
       {
-        "japanese": "弟は宿題をしているようです。",
-        "english": "My younger brother seems to be doing his homework.",
+        "japanese": "弟は部屋で寝ているようです。",
+        "english": "My younger brother seems to be sleeping in his room.",
         "vocabulary_slugs": [
           "otouto",
-          "shukudai",
-          "suru",
+          "heya",
+          "neru",
           "iru-exist"
         ]
       },
@@ -15915,11 +15918,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mitai": {
@@ -16104,10 +16103,10 @@
         "alternates": []
       },
       {
-        "japanese": "授業はもう始まっている。",
-        "english": "Class has already started.",
+        "japanese": "映画はもう始まっている。",
+        "english": "The movie has already started.",
         "vocabulary_slugs": [
-          "jugyou",
+          "eiga",
           "mou",
           "hajimaru"
         ],
@@ -16139,14 +16138,19 @@
         "alternates": []
       },
       {
-        "japanese": "お兄さんはもう結婚している？",
-        "english": "Is your older brother married yet?",
+        "japanese": "手紙はもう届いている？",
+        "english": "Has the letter arrived already?",
         "vocabulary_slugs": [
-          "oniisan",
+          "tegami",
           "mou",
-          "kekkon-suru"
+          "todoku-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "もう手紙は届いている？",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "電車が止まっているので、今日は会社に行かない。",
@@ -16186,11 +16190,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tearu": {
@@ -16221,17 +16221,16 @@
         "alternates": []
       },
       {
-        "japanese": "机の上に手紙が置いてある。",
-        "english": "There's a letter placed on the desk.",
+        "japanese": "コップに水が入れてある。",
+        "english": "Water has been poured into the glass.",
         "vocabulary_slugs": [
-          "tsukue",
-          "ue",
-          "tegami",
-          "oku"
+          "koppu",
+          "mizu",
+          "ireru-v"
         ],
         "alternates": [
           {
-            "japanese": "手紙が机の上に置いてある。",
+            "japanese": "水がコップに入れてある。",
             "kind": "valid"
           }
         ]
@@ -16246,57 +16245,47 @@
         "alternates": []
       },
       {
-        "japanese": "ビールは冷蔵庫に入れてある。",
-        "english": "The beer has been put in the fridge.",
+        "japanese": "ドアに鍵が掛けてある。",
+        "english": "The door has been locked.",
         "vocabulary_slugs": [
-          "biiru",
-          "reizouko",
-          "ireru-v"
+          "doa",
+          "kagi",
+          "kakeru-hang"
         ],
-        "alternates": [
-          {
-            "japanese": "冷蔵庫にビールが入れてある。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ビールが冷蔵庫に入れてある。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       },
       {
-        "japanese": "会議の部屋はもう予約してある。",
-        "english": "The meeting room has already been booked.",
+        "japanese": "会議の時間はもう決めてある。",
+        "english": "The meeting time has already been set.",
         "vocabulary_slugs": [
           "kaigi",
-          "heya",
+          "jikan",
           "mou",
-          "yoyaku-suru"
+          "kimeru-v"
         ],
         "alternates": []
       },
       {
-        "japanese": "テーブルに並べてある皿を使いました。",
-        "english": "I used the plates that had been laid out on the table.",
+        "japanese": "洗ってあるシャツを着ました。",
+        "english": "I put on the shirt that had been washed.",
         "vocabulary_slugs": [
-          "teeburu",
-          "naraberu",
-          "sara",
-          "tsukau"
+          "arau",
+          "shatsu",
+          "kiru-wear"
         ],
         "alternates": []
       },
       {
-        "japanese": "切符はもう買ってある？",
-        "english": "Have the tickets been bought already?",
+        "japanese": "弁当はもう買ってある？",
+        "english": "Has the boxed lunch been bought already?",
         "vocabulary_slugs": [
-          "kippu",
+          "bentou",
           "mou",
           "kau-v"
         ],
         "alternates": [
           {
-            "japanese": "もう切符は買ってある？",
+            "japanese": "もう弁当は買ってある？",
             "kind": "valid"
           }
         ]
@@ -16331,11 +16320,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "teoku": {
