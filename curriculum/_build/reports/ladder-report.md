@@ -62,8 +62,8 @@ Kanji (18):
 | 7 | 25 | 30 | 32 | 8 | 0 | 0 |
 | 8 | 18 | 30 | 43 | 6 | 0 | 0 |
 | 9 | 19 | 30 | 58 | 6 | 0 | 0 |
-| 10 | 17 | 30 | 56 | 6 | 0 | 0 |
-| 11 | 17 | 30 | 71 | 7 | 0 | 0 |
+| 10 | 17 | 30 | 58 | 6 | 0 | 0 |
+| 11 | 17 | 30 | 69 | 7 | 0 | 0 |
 | 12 | 13 | 30 | 62 | 6 | 0 | 0 |
 | 13 | 23 | 30 | 61 | 6 | 2 | 0 |
 | 14 | 19 | 30 | 76 | 7 | 1 | 0 |
@@ -135,10 +135,10 @@ None.
 
 | Type | What breaks | Count | When |
 | --- | --- | ---: | --- |
-| Grammar | Example sentences that use a word above the point's level (`grammar/pool.json`) (`grammar_sentences_above_level`) | 203 | Before release |
-| Grammar | Points with fewer than 2 example sentences that use only words at or below the point's level (`grammar_points_under_2_readable`) | 3 | Before release |
-| Grammar | Points that fail the sentence pool gate (`check_grammar_pool`) (`grammar_points_failing_pool`) | 51 | Before release |
-| Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 1 | Before release |
+| Grammar | Example sentences that use a word above the point's level (`grammar/pool.json`) (`grammar_sentences_above_level`) | 20 | Before release |
+| Grammar | Points with fewer than 2 example sentences that use only words at or below the point's level (`grammar_points_under_2_readable`) | 0 | Before release |
+| Grammar | Points that fail the sentence pool gate (`check_grammar_pool`) (`grammar_points_failing_pool`) | 0 | Before release |
+| Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 0 | Before release |
 | Grammar | Mnemonics whose Japanese example uses a word above the point's level (`grammar/mnemonics.json`) (`grammar_mnemonics_above_level`) | 0 | Before release |
 | Vocabulary | Example sentences that use a word above the word's level (`vocabulary/examples.json`) (`vocab_sentences_above_level`) | 1333 | Later phase |
 | Vocabulary | Mnemonics that do not name every kanji of the word (`vocab_mnemonics_without_kanji`) | 378 | Later phase |
@@ -159,50 +159,38 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 | `kanji_mnemonics` | 0 |
 | `radical_mnemonics_part_later` | 0 |
 | `kanji_mnemonics_radical_mismatch` | 0 |
-| `grammar_pool_points` | 51 |
-| `grammar_links_above_level` | 1 |
+| `grammar_pool_points` | 0 |
+| `grammar_links_above_level` | 0 |
 | `grammar_mnemonics_above_level` | 0 |
 | `reading_passages` | 16 |
 | `vocab_examples_above_level` | 763 |
 | `vocab_mnemonics_pending` | 378 |
 
-### `grammar_sentences_above_level` (203)
+### `grammar_sentences_above_level` (20)
 
 - level 2: ga: どれがいいですか。 — ii (5)
 - level 4: ne-tag: このかばんは大きいですね。 — ookii (5)
 - level 5: te-iru: 彼はパンを食べています。 — kare (6)
 - level 7: tai: 日本へ行きたいです。 — nihon (8)
 - level 9: comparative-yori: 今日は昨日より暑いです。 — atsui-hot (14)
-- level 9: to-iu: 「暇」という言葉の意味が分かりません。 — hima (11), kotoba (16)
-- level 9: to-iu: 「猫」という映画を見ました。 — neko (14)
-- level 9: to-iu: 「雪」という歌を知っていますか。 — yuki (14)
-- level 9: to-iu: これは何という花ですか。 — hana-v (10)
-- level 9: to-iu: 明日海に行くという約束があります。 — umi (11), yakusoku (22)
-- … and 193 more
+- level 10: deshou: 明日は暑いでしょう。 — atsui-hot (14)
+- level 12: sugiru: 今日は暑すぎますね。 — atsui-hot (14)
+- level 13: potential: この服はまだ着られる？ — kiru-wear (15)
+- level 13: potential: 傘が買える。 — kaeru-potential (15)
+- level 13: potential: 友達に会える。 — aeru-potential (15)
+- … and 10 more
 
-### `grammar_points_under_2_readable` (3)
+### `grammar_points_under_2_readable` (0)
 
-- level 10: mada-teinai: 0 of 9 readable
-- level 13: potential: 1 of 10 readable
-- level 14: youninaru: 0 of 10 readable
+None.
 
-### `grammar_points_failing_pool` (51)
+### `grammar_points_failing_pool` (0)
 
-- level 9: to-iu
-- level 10: dake
-- level 10: deshou
-- level 10: hou-ga-ii
-- level 10: mada-teinai
-- level 10: mou-past
-- level 10: shika-nai
-- level 11: amari-nai
-- level 11: demo-suggestion
-- level 11: goro
-- … and 41 more
+None.
 
-### `grammar_points_linked_above_level` (1)
+### `grammar_points_linked_above_level` (0)
 
-- level 1: ka-question: gakusei (4), iku-v (2)
+None.
 
 ### `grammar_mnemonics_above_level` (0)
 

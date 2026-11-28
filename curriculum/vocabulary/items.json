@@ -49210,13 +49210,245 @@
       "level": 10
     },
     {
+      "slug": "mou",
+      "primary_form": "もう",
+      "meaning": "already / soon",
+      "word_type": "adverb",
+      "reading_composition": "Kana only — the word is written exactly as it is read.",
+      "mnemonic_text": "It's already so: mou.",
+      "sort_order": 415,
+      "accepted_answers": [
+        {
+          "answer_type": "meaning",
+          "answer_text": "already / soon",
+          "is_primary": true
+        },
+        {
+          "answer_type": "reading",
+          "answer_text": "もう"
+        }
+      ],
+      "furigana": "もう",
+      "meaning_mnemonic": "The cow at the riverbank drags out one long <reading>moo</reading> that sounds exactly like <reading>もう</reading>. She means the milking should have happened <vocabulary>already / soon</vocabulary>.",
+      "_meta": {
+        "generator_model": "claude-sonnet-5",
+        "prompt_version": "6",
+        "review_status": "reviewed"
+      },
+      "example_sentences": [
+        {
+          "japanese": "もう晩ご飯を食べました。",
+          "english": "I already ate dinner.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "mou",
+            "bangohan",
+            "taberu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "mou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "bangohan",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 6,
+              "end": 11,
+              "surface_form": "食べました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "もう晩[ばん]ご飯[はん]を食[た]べました。"
+        },
+        {
+          "japanese": "電車はもう出ました。",
+          "english": "The train has already left.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "mou",
+            "densha",
+            "deru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "densha",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mou",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "deru-v",
+              "start": 5,
+              "end": 9,
+              "surface_form": "出ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "電[でん]車[しゃ]はもう出[で]ました。"
+        },
+        {
+          "japanese": "もう寝ますか。",
+          "english": "Are you going to sleep already?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "mou",
+            "neru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "mou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "neru",
+              "start": 2,
+              "end": 5,
+              "surface_form": "寝ます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "もう寝[ね]ますか。"
+        }
+      ],
+      "level": 10
+    },
+    {
+      "slug": "mada",
+      "primary_form": "まだ",
+      "meaning": "still / not yet",
+      "word_type": "adverb",
+      "reading_composition": "Kana only — the word is written exactly as it is read.",
+      "mnemonic_text": "Not there yet: mada.",
+      "sort_order": 416,
+      "accepted_answers": [
+        {
+          "answer_type": "meaning",
+          "answer_text": "still / not yet",
+          "is_primary": true
+        },
+        {
+          "answer_type": "reading",
+          "answer_text": "まだ"
+        }
+      ],
+      "furigana": "まだ",
+      "meaning_mnemonic": "Ask the teenager if his homework is finished and he groans <reading>まだ</reading>. That groan is his flat <reading>'Ma, duh'</reading> for <vocabulary>still / not yet</vocabulary>.",
+      "_meta": {
+        "generator_model": "claude-sonnet-5",
+        "prompt_version": "6",
+        "review_status": "reviewed"
+      },
+      "example_sentences": [
+        {
+          "japanese": "宿題がまだ終わっていません。",
+          "english": "I haven't finished my homework yet.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "shukudai",
+            "mada",
+            "owaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "shukudai",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mada",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "owaru",
+              "start": 5,
+              "end": 9,
+              "surface_form": "終わって",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "宿[しゅく]題[だい]がまだ終[お]わっていません。"
+        },
+        {
+          "japanese": "彼はまだ寝ています。",
+          "english": "He's still sleeping.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kare",
+            "mada",
+            "neru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kare",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "mada",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "neru",
+              "start": 4,
+              "end": 6,
+              "surface_form": "寝て",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "彼[かれ]はまだ寝[ね]ています。"
+        },
+        {
+          "japanese": "お茶はまだ熱いです。",
+          "english": "The tea is still hot.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ocha",
+            "mada",
+            "atsui-obj"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ocha",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mada",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "atsui-obj",
+              "start": 5,
+              "end": 7
+            }
+          ],
+          "furigana": "お茶[ちゃ]はまだ熱[あつ]いです。"
+        }
+      ],
+      "level": 10
+    },
+    {
       "slug": "chikara-v",
       "primary_form": "力",
       "meaning": "power / strength",
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 力（ちから）.",
       "mnemonic_text": "The flexed arm: chikara.",
-      "sort_order": 415,
+      "sort_order": 417,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -49335,7 +49567,7 @@
       "word_type": "adverb, noun",
       "reading_composition": "Mixed — 火（か）on'yomi ＋ 曜（よう）on'yomi ＋ 日（び）kun'yomi.",
       "mnemonic_text": "Fire day: kayoubi.",
-      "sort_order": 416,
+      "sort_order": 418,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -49453,7 +49685,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — ご＋主（しゅ）＋人（じん）, each kanji read with its on'yomi.",
       "mnemonic_text": "The master of the house: goshujin.",
-      "sort_order": 417,
+      "sort_order": 419,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -49577,7 +49809,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 名（な）＋前（まえ）.",
       "mnemonic_text": "What you're called: namae.",
-      "sort_order": 418,
+      "sort_order": 420,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -49687,7 +49919,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 耳（みみ）.",
       "mnemonic_text": "The dangling listener: mimi.",
-      "sort_order": 419,
+      "sort_order": 421,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -49803,7 +50035,7 @@
       "conjugation_class": "adj-na",
       "reading_composition": "Jukugo — 便（べん）＋利（り）, each kanji read with its on'yomi.",
       "mnemonic_text": "Handy and useful: benri.",
-      "sort_order": 420,
+      "sort_order": 422,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -49926,7 +50158,7 @@
       "conjugation_class": "godan",
       "reading_composition": "Kun'yomi — 返（かえ）＋す.",
       "mnemonic_text": "Hand it back: kaesu.",
-      "sort_order": 421,
+      "sort_order": 423,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50047,7 +50279,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 花（はな）.",
       "mnemonic_text": "The blooming grass: hana.",
-      "sort_order": 422,
+      "sort_order": 424,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50167,7 +50399,7 @@
       "conjugation_class": "godan",
       "reading_composition": "Kun'yomi — 飛（と）＋ぶ.",
       "mnemonic_text": "Leap into the air: tobu.",
-      "sort_order": 423,
+      "sort_order": 425,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50300,7 +50532,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 音（おん）＋楽（がく）, each kanji read with its on'yomi.",
       "mnemonic_text": "Comfortable sound: ongaku.",
-      "sort_order": 424,
+      "sort_order": 426,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50424,7 +50656,7 @@
       "transitivity_partner": "v-nokosu",
       "reading_composition": "Kun'yomi — 残（のこ）＋る.",
       "mnemonic_text": "It stays behind: nokoru.",
-      "sort_order": 425,
+      "sort_order": 427,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50546,7 +50778,7 @@
       "conjugation_class": "godan",
       "reading_composition": "Kun'yomi — 習（なら）＋う.",
       "mnemonic_text": "Practice under a teacher: narau.",
-      "sort_order": 426,
+      "sort_order": 428,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50664,7 +50896,7 @@
       "conjugation_class": "adj-i",
       "reading_composition": "Kun'yomi — 遠（とお）＋い.",
       "mnemonic_text": "Way over there: tooi.",
-      "sort_order": 427,
+      "sort_order": 429,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50787,7 +51019,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 飛（ひ）＋行（こう）＋機（き）, each kanji read with its on'yomi.",
       "mnemonic_text": "The flying machine: hikouki.",
-      "sort_order": 428,
+      "sort_order": 430,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -50926,7 +51158,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 会（かい）＋議（ぎ）, each kanji read with its on'yomi.",
       "mnemonic_text": "A gathering to discuss: kaigi.",
-      "sort_order": 429,
+      "sort_order": 431,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51046,7 +51278,7 @@
       "word_type": "noun",
       "reading_composition": "Mixed — 場（ば）kun'yomi ＋ 所（しょ）on'yomi.",
       "mnemonic_text": "The set spot: basho.",
-      "sort_order": 430,
+      "sort_order": 432,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51168,7 +51400,7 @@
       "word_type": "noun, の adjective",
       "reading_composition": "Jukugo — 地（ち）＋下（か）, each kanji read with its on'yomi.",
       "mnemonic_text": "Below the earth: chika.",
-      "sort_order": 431,
+      "sort_order": 433,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51304,7 +51536,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 真（ま）＋ん＋中（なか）.",
       "mnemonic_text": "The very middle: mannaka.",
-      "sort_order": 432,
+      "sort_order": 434,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51448,7 +51680,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: erebeetaa.",
-      "sort_order": 433,
+      "sort_order": 435,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51570,7 +51802,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: esukareetaa.",
-      "sort_order": 434,
+      "sort_order": 436,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51686,7 +51918,7 @@
       "word_type": "noun",
       "reading_composition": "Irregular — いりぐち cannot be assembled from the dictionary readings of 入口.",
       "mnemonic_text": "The way in: iriguchi.",
-      "sort_order": 435,
+      "sort_order": 437,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51805,7 +52037,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 出（で）＋口（ぐち）. Rendaku: 口 くち → ぐち.",
       "mnemonic_text": "The way out: deguchi.",
-      "sort_order": 436,
+      "sort_order": 438,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -51911,7 +52143,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 窓（まど）＋口（ぐち）. Rendaku: 口 くち → ぐち.",
       "mnemonic_text": "The counter window: madoguchi.",
-      "sort_order": 437,
+      "sort_order": 439,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52033,7 +52265,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 引（ひ）＋き＋出（だ）＋し.",
       "mnemonic_text": "The pull-out box: hikidashi.",
-      "sort_order": 438,
+      "sort_order": 440,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52173,7 +52405,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: koppu.",
-      "sort_order": 439,
+      "sort_order": 441,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52297,7 +52529,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: supuun.",
-      "sort_order": 440,
+      "sort_order": 442,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52411,7 +52643,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: fooku.",
-      "sort_order": 441,
+      "sort_order": 443,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52515,7 +52747,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: naifu.",
-      "sort_order": 442,
+      "sort_order": 444,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52639,7 +52871,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: taoru.",
-      "sort_order": 443,
+      "sort_order": 445,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52767,7 +52999,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 歯（は）＋ブラシ.",
       "mnemonic_text": "The tooth brush: haburashi.",
-      "sort_order": 444,
+      "sort_order": 446,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -52884,7 +53116,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 医（い）＋院（いん）, each kanji read with its on'yomi.",
       "mnemonic_text": "The small hospital: iin.",
-      "sort_order": 445,
+      "sort_order": 447,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53008,7 +53240,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 書（しょ）＋類（るい）, each kanji read with its on'yomi.",
       "mnemonic_text": "Written papers: shorui.",
-      "sort_order": 446,
+      "sort_order": 448,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53164,7 +53396,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 続（つづ）＋き.",
       "mnemonic_text": "What comes next: tsuzuki.",
-      "sort_order": 447,
+      "sort_order": 449,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53271,7 +53503,7 @@
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 終（お）＋わり.",
       "mnemonic_text": "The finishing point: owari.",
-      "sort_order": 448,
+      "sort_order": 450,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53378,7 +53610,7 @@
       "word_type": "adverb, noun",
       "reading_composition": "Kun'yomi — 初（はじ）＋め.",
       "mnemonic_text": "The starting point: hajime.",
-      "sort_order": 449,
+      "sort_order": 451,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53499,7 +53731,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 科（か）＋学（がく）, each kanji read with its on'yomi.",
       "mnemonic_text": "The study of nature: kagaku.",
-      "sort_order": 450,
+      "sort_order": 452,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53615,7 +53847,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 地（ち）＋理（り）, each kanji read with its on'yomi.",
       "mnemonic_text": "The logic of the land: chiri.",
-      "sort_order": 451,
+      "sort_order": 453,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53737,7 +53969,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 文（ぶん）＋学（がく）, each kanji read with its on'yomi.",
       "mnemonic_text": "The study of writing: bungaku.",
-      "sort_order": 452,
+      "sort_order": 454,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53873,7 +54105,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 体（たい）＋育（いく）, each kanji read with its on'yomi.",
       "mnemonic_text": "The body's training: taiiku.",
-      "sort_order": 453,
+      "sort_order": 455,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -53985,7 +54217,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 音（おん）＋楽（がく）＋室（しつ）, each kanji read with its on'yomi.",
       "mnemonic_text": "The music room: ongakushitsu.",
-      "sort_order": 454,
+      "sort_order": 456,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54091,7 +54323,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 教（きょう）＋室（しつ）, each kanji read with its on'yomi.",
       "mnemonic_text": "The teaching room: kyoushitsu.",
-      "sort_order": 455,
+      "sort_order": 457,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54209,7 +54441,7 @@
       "word_type": "noun",
       "reading_composition": "Jukugo — 教（きょう）＋科（か）＋書（しょ）, each kanji read with its on'yomi.",
       "mnemonic_text": "The teaching book: kyoukasho.",
-      "sort_order": 456,
+      "sort_order": 458,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54321,7 +54553,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: chooku.",
-      "sort_order": 457,
+      "sort_order": 459,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54465,7 +54697,7 @@
       "word_type": "adverb",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "To a great degree: totemo.",
-      "sort_order": 458,
+      "sort_order": 460,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54593,7 +54825,7 @@
       "word_type": "noun, の adjective",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Not too much: amari.",
-      "sort_order": 459,
+      "sort_order": 461,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54719,7 +54951,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Done well and often: yoku.",
-      "sort_order": 460,
+      "sort_order": 462,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54844,7 +55076,7 @@
       "word_type": "adverb",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Every single time: itsumo.",
-      "sort_order": 461,
+      "sort_order": 463,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -54982,7 +55214,7 @@
       "word_type": "adverb, の adjective",
       "reading_composition": "Irregular — ときどき cannot be assembled from the dictionary readings of 時々.",
       "mnemonic_text": "Now and then: tokidoki.",
-      "sort_order": 462,
+      "sort_order": 464,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -55127,7 +55359,7 @@
       "word_type": "adverb",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Once in a while: tama ni.",
-      "sort_order": 463,
+      "sort_order": 465,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -55254,238 +55486,6 @@
             }
           ],
           "furigana": "彼[かれ]はたまに手[て]紙[がみ]を書[か]きます。"
-        }
-      ],
-      "level": 11
-    },
-    {
-      "slug": "mou",
-      "primary_form": "もう",
-      "meaning": "already / soon",
-      "word_type": "adverb",
-      "reading_composition": "Kana only — the word is written exactly as it is read.",
-      "mnemonic_text": "It's already so: mou.",
-      "sort_order": 464,
-      "accepted_answers": [
-        {
-          "answer_type": "meaning",
-          "answer_text": "already / soon",
-          "is_primary": true
-        },
-        {
-          "answer_type": "reading",
-          "answer_text": "もう"
-        }
-      ],
-      "furigana": "もう",
-      "meaning_mnemonic": "The cow at the riverbank drags out one long <reading>moo</reading> that sounds exactly like <reading>もう</reading>. She means the milking should have happened <vocabulary>already / soon</vocabulary>.",
-      "_meta": {
-        "generator_model": "claude-sonnet-5",
-        "prompt_version": "6",
-        "review_status": "reviewed"
-      },
-      "example_sentences": [
-        {
-          "japanese": "もう晩ご飯を食べました。",
-          "english": "I already ate dinner.",
-          "sort_order": 0,
-          "vocabulary_slugs": [
-            "mou",
-            "bangohan",
-            "taberu"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "mou",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "bangohan",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 6,
-              "end": 11,
-              "surface_form": "食べました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "もう晩[ばん]ご飯[はん]を食[た]べました。"
-        },
-        {
-          "japanese": "電車はもう出ました。",
-          "english": "The train has already left.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "mou",
-            "densha",
-            "deru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "densha",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "mou",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "deru-v",
-              "start": 5,
-              "end": 9,
-              "surface_form": "出ました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "電[でん]車[しゃ]はもう出[で]ました。"
-        },
-        {
-          "japanese": "もう寝ますか。",
-          "english": "Are you going to sleep already?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "mou",
-            "neru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "mou",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "neru",
-              "start": 2,
-              "end": 5,
-              "surface_form": "寝ます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "もう寝[ね]ますか。"
-        }
-      ],
-      "level": 11
-    },
-    {
-      "slug": "mada",
-      "primary_form": "まだ",
-      "meaning": "still / not yet",
-      "word_type": "adverb",
-      "reading_composition": "Kana only — the word is written exactly as it is read.",
-      "mnemonic_text": "Not there yet: mada.",
-      "sort_order": 465,
-      "accepted_answers": [
-        {
-          "answer_type": "meaning",
-          "answer_text": "still / not yet",
-          "is_primary": true
-        },
-        {
-          "answer_type": "reading",
-          "answer_text": "まだ"
-        }
-      ],
-      "furigana": "まだ",
-      "meaning_mnemonic": "Ask the teenager if his homework is finished and he groans <reading>まだ</reading>. That groan is his flat <reading>'Ma, duh'</reading> for <vocabulary>still / not yet</vocabulary>.",
-      "_meta": {
-        "generator_model": "claude-sonnet-5",
-        "prompt_version": "6",
-        "review_status": "reviewed"
-      },
-      "example_sentences": [
-        {
-          "japanese": "宿題がまだ終わっていません。",
-          "english": "I haven't finished my homework yet.",
-          "sort_order": 0,
-          "vocabulary_slugs": [
-            "shukudai",
-            "mada",
-            "owaru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "shukudai",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "mada",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "owaru",
-              "start": 5,
-              "end": 9,
-              "surface_form": "終わって",
-              "inflection": "te"
-            }
-          ],
-          "furigana": "宿[しゅく]題[だい]がまだ終[お]わっていません。"
-        },
-        {
-          "japanese": "彼はまだ寝ています。",
-          "english": "He's still sleeping.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "kare",
-            "mada",
-            "neru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kare",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "mada",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "neru",
-              "start": 4,
-              "end": 6,
-              "surface_form": "寝て",
-              "inflection": "te"
-            }
-          ],
-          "furigana": "彼[かれ]はまだ寝[ね]ています。"
-        },
-        {
-          "japanese": "お茶はまだ熱いです。",
-          "english": "The tea is still hot.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "ocha",
-            "mada",
-            "atsui-obj"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "ocha",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "mada",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "atsui-obj",
-              "start": 5,
-              "end": 7
-            }
-          ],
-          "furigana": "お茶[ちゃ]はまだ熱[あつ]いです。"
         }
       ],
       "level": 11
