@@ -101,7 +101,7 @@ const baseItem: CurriculumItemDetail = {
   id: '20',
   slug: 'watashi',
   itemType: 'vocabulary',
-  jlptLevel: 'N5',
+  level: 1,
   primaryForm: '私',
   furigana: null,
   meaning: 'I, me',

@@ -21,7 +21,7 @@ function defaultLabel(level: number): string {
   return `Level ${level}`;
 }
 
-/** Replaces the two JLPT level pickers: options are ladder levels (spec §7.8). */
+/** Picks a ladder level (or a level range by its first level); spec §7.8. */
 export function LevelPicker({
   levels,
   selectedLevel,

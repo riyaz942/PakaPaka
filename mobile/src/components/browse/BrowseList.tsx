@@ -23,7 +23,7 @@ type BrowseListProps = {
 
 /**
  * The flat Browse list (FR62): one virtualized surface holding items and
- * reading passages together, with JLPT level as a filter rather than a level of
+ * reading passages together, with the level range as a filter rather than a level of
  * navigation.
  *
  * RN's `FlatList` with explicit paging is the deliberate choice for this story —

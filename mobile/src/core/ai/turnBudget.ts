@@ -1,5 +1,3 @@
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
-
 /**
  * Turn budget (FR94, open item **OA4**).
  *
@@ -20,14 +18,23 @@ const BASE_TURNS = 8;
 /** OA4 placeholder: extra turns granted at full completion of the level. */
 const COMPLETION_BONUS_TURNS = 6;
 
-/** OA4 placeholder: extra turns per level above N5. */
+/** OA4 placeholder: extra turns per band above the first. */
 const LEVEL_BONUS_TURNS = 2;
 
 /** OA4 placeholder: hard bounds so a malformed stat can't produce a silly prompt. */
 const MIN_TURNS = 4;
 const MAX_TURNS = 30;
 
-const LEVEL_ORDER: readonly JLPTLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
+/**
+ * Last ladder level of each band, lowest band first: levels 1-10, 11-20, 21-35, 36-45 and 46-60 keep
+ * the five budgets the app gave before the ladder. A level above the last band gets the last band.
+ */
+const BAND_LAST_LEVELS: readonly number[] = [10, 20, 35, 45, 60];
+
+function bandIndex(level: number): number {
+  const index = BAND_LAST_LEVELS.findIndex((last) => level <= last);
+  return index === -1 ? BAND_LAST_LEVELS.length - 1 : index;
+}
 
 export type CompletionStats = {
   /** Items the learner has studied at the active level. */
@@ -40,8 +47,8 @@ export type CompletionStats = {
  * How many exchanges to steer the scene toward. Pure — takes stats, returns a
  * number, reads nothing.
  */
-export function computeTurnBudget(level: JLPTLevel, stats: CompletionStats): number {
-  const levelIndex = Math.max(0, LEVEL_ORDER.indexOf(level));
+export function computeTurnBudget(activeLevel: number, stats: CompletionStats): number {
+  const levelIndex = bandIndex(activeLevel);
 
   const completion =
     stats.totalItems > 0

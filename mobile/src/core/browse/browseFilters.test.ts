@@ -1,13 +1,44 @@
 import {
   BROWSE_FACET_KEYS,
   EMPTY_BROWSE_FILTERS,
+  browseLevelOptions,
   clearFacet,
   countActiveFacetValues,
+  facetValueLabel,
   isBrowseFiltersEmpty,
+  levelRangeValueForLevel,
   listFilterPills,
+  parseLevelRangeValue,
   summarizeFacet,
   toggleFacetValue,
 } from '@/core/browse/browseFilters';
+
+describe('level range facet values', () => {
+  it('offers one value per range of 10 levels', () => {
+    expect(browseLevelOptions(60)).toEqual(['1-10', '11-20', '21-30', '31-40', '41-50', '51-60']);
+    expect(browseLevelOptions(25)).toEqual(['1-10', '11-20', '21-25']);
+  });
+
+  it('labels a range value', () => {
+    expect(facetValueLabel('levels', '11-20')).toBe('Levels 11–20');
+  });
+
+  it('parses a range value and nothing else', () => {
+    expect(parseLevelRangeValue('11-20')).toEqual({ firstLevel: 11, lastLevel: 20 });
+    expect(parseLevelRangeValue('N5')).toBeNull();
+    expect(parseLevelRangeValue('20-11')).toBeNull();
+    expect(parseLevelRangeValue('0-10')).toBeNull();
+    expect(parseLevelRangeValue('1-10x')).toBeNull();
+  });
+
+  it('finds the range value that holds a level', () => {
+    expect(levelRangeValueForLevel(7, 60)).toBe('1-10');
+    expect(levelRangeValueForLevel(12, 60)).toBe('11-20');
+    expect(levelRangeValueForLevel(60, 60)).toBe('51-60');
+    expect(levelRangeValueForLevel(61, 60)).toBeNull();
+    expect(levelRangeValueForLevel(0, 60)).toBeNull();
+  });
+});
 
 describe('EMPTY_BROWSE_FILTERS', () => {
   it('constrains nothing', () => {
@@ -24,13 +55,13 @@ describe('EMPTY_BROWSE_FILTERS', () => {
 
 describe('toggleFacetValue', () => {
   it('adds a value that is not selected', () => {
-    const next = toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', 'N5');
-    expect(next.levels).toEqual(['N5']);
+    const next = toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', '1-10');
+    expect(next.levels).toEqual(['1-10']);
   });
 
   it('removes a value that is already selected', () => {
-    const selected = toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', 'N5');
-    expect(toggleFacetValue(selected, 'levels', 'N5').levels).toEqual([]);
+    const selected = toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', '1-10');
+    expect(toggleFacetValue(selected, 'levels', '1-10').levels).toEqual([]);
   });
 
   it('does not mutate the input filters', () => {
@@ -41,11 +72,11 @@ describe('toggleFacetValue', () => {
 
   it('keeps facets independent', () => {
     const next = toggleFacetValue(
-      toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', 'N5'),
+      toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', '1-10'),
       'types',
       'kanji',
     );
-    expect(next.levels).toEqual(['N5']);
+    expect(next.levels).toEqual(['1-10']);
     expect(next.types).toEqual(['kanji']);
   });
 });
@@ -53,7 +84,7 @@ describe('toggleFacetValue', () => {
 describe('clearFacet', () => {
   it('empties only the named facet', () => {
     const filters = toggleFacetValue(
-      toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', 'N5'),
+      toggleFacetValue(EMPTY_BROWSE_FILTERS, 'levels', '1-10'),
       'types',
       'kanji',
     );
@@ -66,7 +97,7 @@ describe('clearFacet', () => {
 
 describe('summarizeFacet', () => {
   it('names a single selection', () => {
-    expect(summarizeFacet('levels', ['N5'])).toBe('N5');
+    expect(summarizeFacet('levels', ['1-10'])).toBe('Levels 1–10');
     expect(summarizeFacet('lock', ['locked'])).toBe('Locked');
   });
 
@@ -75,7 +106,7 @@ describe('summarizeFacet', () => {
   });
 
   it('collapses three or more selections to a count', () => {
-    expect(summarizeFacet('levels', ['N5', 'N4', 'N3'])).toBe('3 levels');
+    expect(summarizeFacet('levels', ['1-10', '11-20', '21-30'])).toBe('3 level ranges');
     expect(summarizeFacet('srsStages', ['guru', 'master', 'burned'])).toBe('3 stages');
   });
 
@@ -93,12 +124,12 @@ describe('listFilterPills', () => {
   it('emits one self-summarizing pill per active facet', () => {
     const filters = {
       ...EMPTY_BROWSE_FILTERS,
-      levels: ['N5' as const],
+      levels: ['1-10' as const],
       types: ['vocabulary' as const, 'grammar' as const],
     };
 
     expect(listFilterPills(filters)).toEqual([
-      { facet: 'levels', label: 'N5' },
+      { facet: 'levels', label: 'Levels 1–10' },
       { facet: 'types', label: 'Vocab + Grammar' },
     ]);
   });

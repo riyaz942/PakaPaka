@@ -14,7 +14,7 @@ jest.mock('@/data/hooks/useDatabase', () => {
       getFirstSync: jest.fn((sql: string) =>
         /SELECT conjugation_class/i.test(sql)
           ? { conjugation_class: mockConjugationClass }
-          : { jlpt_level: 'N5' },
+          : { level: 1 },
       ),
       getAllSync: jest.fn(() => mockSamePatternRows),
     },
@@ -32,7 +32,7 @@ const item = (overrides: Partial<CurriculumItemDetail>): CurriculumItemDetail =>
   id: '1',
   slug: 'shiru',
   itemType: 'vocabulary',
-  jlptLevel: 'N5',
+  level: 1,
   primaryForm: '知る',
   furigana: '知[し]る',
   meaning: 'to know',

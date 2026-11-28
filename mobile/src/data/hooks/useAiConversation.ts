@@ -18,7 +18,7 @@ import {
   getAiSession,
   listAiMessages,
 } from '@/data/user/aiSessionRepository';
-import { getStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { getActiveLevel } from '@/data/user/preferencesRepository';
 import type { AppError } from '@/types/result.types';
 
 const MAX_REPLY_TOKENS = 1024;
@@ -164,7 +164,7 @@ export function useAiConversation(
       }
 
       const config = configResult.value;
-      const level = getStartingJlptLevel(userDb) ?? 'N5';
+      const level = getActiveLevel(userDb) ?? 1;
       const systemPrompt = buildConversationSystemPrompt({
         mode: currentSession.mode,
         turnBudget: computeTurnBudget(level, { studiedItems: 0, totalItems: 0 }),

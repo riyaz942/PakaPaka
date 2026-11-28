@@ -9,7 +9,6 @@ import {
 import {
   getOnboardingPath,
   getSessionIntensity,
-  getStartingJlptLevel,
   isOnboardingCompleted,
 } from '@/data/user/preferencesRepository';
 import { isWeb } from '@/platform/capabilities';
@@ -59,11 +58,13 @@ export function useOnboardingRedirect(appliedVersion = 0, hold = false): void {
       return;
     }
 
-    const level = getStartingJlptLevel(userDb);
-    const intensity = getSessionIntensity(userDb);
+    // The welcome answer is the onboarding path (or an import already made). `active_level` cannot
+    // say it: start-up writes it for every learner (the one-time level conversion).
     const importPath = isImportOnboardingPath(userDb);
+    const startChosen = getOnboardingPath(userDb) !== null || importPath;
+    const intensity = getSessionIntensity(userDb);
 
-    if (!level) {
+    if (!startChosen) {
       // The phone's first screen is the start page; the web has its own landing page.
       router.replace(isWeb() ? '/onboarding/welcome' : '/start');
       return;
@@ -83,7 +84,7 @@ export function useOnboardingRedirect(appliedVersion = 0, hold = false): void {
       return;
     }
 
-    // Beginner path skips placement — there is nothing below N5 to calibrate.
+    // Beginner path skips placement — it starts at level 1, so there is nothing to calibrate.
     const manualPath = getOnboardingPath(userDb) === 'manual';
     router.replace(manualPath ? '/onboarding/placement' : '/onboarding/complete');
   }, [userDb, segments, navigationState?.key, appliedVersion, hold]);

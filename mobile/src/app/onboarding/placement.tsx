@@ -1,36 +1,33 @@
 import { router } from 'expo-router';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { ScrollView, Text, View } from 'react-native';
 
 import { GlyphText } from '@/components/common/GlyphText';
 import { Button } from '@/components/common/Button';
 import { ContentTypeBadge } from '@/components/common/ContentTypeBadge';
 import { FadeSlideIn } from '@/components/common/FadeSlideIn';
+import { LevelPicker } from '@/components/common/LevelPicker';
 import { ProgressFill } from '@/components/common/ProgressFill';
-import { JlptLevelPicker } from '@/components/common/JlptLevelPicker';
 import { OnboardingStep } from '@/components/common/OnboardingStep';
 import { StepperRow } from '@/components/common/StepperRow';
 import { CONTENT_TYPE_ACCENT, CONTENT_TYPE_LABEL } from '@/constants/contentType';
+import { jlptLabelForLevel } from '@/core/level/jlptLabel';
+import { levelRanges, type LevelRange } from '@/core/level/levelRanges';
 import {
   resolvePlacementOutcomes,
   samplePlacementItems,
+  suggestPlacementStartLevel,
   type PlacementAnswer,
   type PlacementCellOutcome,
   type PlacementSampleItem,
 } from '@/core/placement/placementEngine';
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
-import {
-  ITEM_TYPES,
-  listItemsByLevelAndType,
-  listLevelsWithContent,
-} from '@/data/curriculum/itemRepository';
+import { ITEM_TYPES, listItemsByLevelAndType } from '@/data/curriculum/itemRepository';
+import { getJlptEquivalence, getMaxLevel } from '@/data/curriculum/levelRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
-import {
-  applyPlacement,
-  levelsBelow,
-  listItemIdsForLevels,
-} from '@/data/user/placementRepository';
-import { getStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { markLevelsKnown } from '@/data/level/levelGate';
+import { bulkSetStudyStatusKnown } from '@/data/user/itemStudyStatusRepository';
+import { listItemIdsForLevelRange } from '@/data/user/placementRepository';
+import { setActiveLevel } from '@/data/user/preferencesRepository';
 import { cn } from '@/utils/cn';
 import { heroFontClassForWeight } from '@/utils/heroGlyphFont';
 
@@ -39,130 +36,166 @@ function knownIdsForCount(outcome: PlacementCellOutcome, count: number): string[
   return [...outcome.knownIds, ...outcome.extraIds].slice(0, count);
 }
 
-/** Adjustments are keyed per cell — one stepper per level *and* item type. */
+/** Adjustments are keyed per cell — one stepper per level range *and* item type. */
 function cellKey(outcome: PlacementCellOutcome): string {
-  return `${outcome.level}:${outcome.itemType}`;
+  return `${outcome.rangeStart}:${outcome.itemType}`;
+}
+
+function rangeText(range: LevelRange): string {
+  return `${range.firstLevel}–${range.lastLevel}`;
 }
 
 export default function PlacementScreen() {
   const { curriculumDb, userDb } = useDatabase();
-  const startingLevel = getStartingJlptLevel(userDb);
 
-  // Untouched endpoints track the chosen starting level — today's single-level default.
-  const [fromOverride, setFromOverride] = useState<JLPTLevel | null>(null);
-  const [toOverride, setToOverride] = useState<JLPTLevel | null>(null);
-  const fromLevel = fromOverride ?? startingLevel;
+  const ladder = useMemo(() => {
+    const maxLevel = getMaxLevel(curriculumDb);
+    return { maxLevel, ranges: levelRanges(maxLevel), jlptRows: getJlptEquivalence(curriculumDb) };
+  }, [curriculumDb]);
+  const rangeByStart = useMemo(
+    () => new Map(ladder.ranges.map((range) => [range.firstLevel, range])),
+    [ladder.ranges],
+  );
+  const rangeStarts = useMemo(() => ladder.ranges.map((range) => range.firstLevel), [ladder.ranges]);
+  const labelForRange = (rangeStart: number) => {
+    const range = rangeByStart.get(rangeStart);
+    return range ? `Levels ${rangeText(range)}` : `Level ${rangeStart}`;
+  };
+
+  // Ranges are picked by their first level; untouched endpoints start at levels 1–10.
+  const [fromLevel, setFromLevel] = useState(1);
+  const [toOverride, setToOverride] = useState<number | null>(null);
   const toLevel = toOverride ?? fromLevel;
 
   const [started, setStarted] = useState(false);
   const [answers, setAnswers] = useState<PlacementAnswer[]>([]);
   const [adjustedCounts, setAdjustedCounts] = useState<Record<string, number>>({});
+  const [applyError, setApplyError] = useState<string | null>(null);
 
-  // Levels with no authored content are shown but not selectable — picking one
-  // would leave nothing to test and silently end onboarding.
-  const emptyLevels = useMemo(() => {
-    const withContent = new Set(listLevelsWithContent(curriculumDb));
-    return JLPT_LEVELS.filter((level) => !withContent.has(level));
-  }, [curriculumDb]);
+  const testedRanges = useMemo(
+    () =>
+      ladder.ranges.filter(
+        (range) => range.firstLevel >= fromLevel && range.firstLevel <= Math.max(fromLevel, toLevel),
+      ),
+    [fromLevel, ladder.ranges, toLevel],
+  );
 
-  const range = useMemo<JLPTLevel[]>(() => {
-    if (!fromLevel || !toLevel) {
-      return [];
-    }
-    const start = JLPT_LEVELS.indexOf(fromLevel);
-    const end = JLPT_LEVELS.indexOf(toLevel);
-    return [...JLPT_LEVELS.slice(start, Math.max(start, end) + 1)];
-  }, [fromLevel, toLevel]);
-
-  const itemsByLevel = useMemo(() => {
-    const byLevel = new Map<JLPTLevel, PlacementSampleItem[]>();
-    for (const level of range) {
-      const levelItems: PlacementSampleItem[] = [];
-      for (const itemType of ITEM_TYPES) {
-        for (const item of listItemsByLevelAndType(curriculumDb, level, itemType)) {
-          levelItems.push({
-            id: item.id,
-            itemType: item.itemType,
-            level,
-            primaryForm: item.primaryForm,
-            meaning: item.meaning,
-            sortOrder: item.sortOrder,
-          });
+  const itemsByRange = useMemo(() => {
+    const byRange = new Map<number, PlacementSampleItem[]>();
+    for (const range of testedRanges) {
+      const rangeItems: PlacementSampleItem[] = [];
+      for (let level = range.firstLevel; level <= range.lastLevel; level++) {
+        for (const itemType of ITEM_TYPES) {
+          for (const item of listItemsByLevelAndType(curriculumDb, level, itemType)) {
+            rangeItems.push({
+              id: item.id,
+              itemType: item.itemType,
+              rangeStart: range.firstLevel,
+              primaryForm: item.primaryForm,
+              meaning: item.meaning,
+              sortOrder: item.sortOrder,
+            });
+          }
         }
       }
-      byLevel.set(level, levelItems);
+      byRange.set(range.firstLevel, rangeItems);
     }
-    return byLevel;
-  }, [curriculumDb, range]);
+    return byRange;
+  }, [curriculumDb, testedRanges]);
 
-  const sample = useMemo(() => samplePlacementItems(itemsByLevel), [itemsByLevel]);
+  const sample = useMemo(() => samplePlacementItems(itemsByRange), [itemsByRange]);
 
-  const lowestLevel = range[0] ?? null;
-  const rangeLabel = range.length > 1 ? `${range[0]}–${range[range.length - 1]}` : range[0];
-
-  const lowerLevelCount = useMemo(
-    () =>
-      lowestLevel
-        ? listItemIdsForLevels(curriculumDb, levelsBelow(lowestLevel)).length
-        : 0,
-    [curriculumDb, lowestLevel],
-  );
+  const firstTested = testedRanges[0] ?? null;
+  const lastTested = testedRanges[testedRanges.length - 1] ?? null;
+  const testedSpan =
+    firstTested && lastTested ? `${firstTested.firstLevel}–${lastTested.lastLevel}` : '';
 
   const finished = sample.length > 0 && answers.length >= sample.length;
   const current = finished ? null : sample[answers.length] ?? null;
 
   const outcomes = useMemo(
-    () => (finished ? resolvePlacementOutcomes(itemsByLevel, answers) : []),
-    [answers, finished, itemsByLevel],
+    () => (finished ? resolvePlacementOutcomes(itemsByRange, answers) : []),
+    [answers, finished, itemsByRange],
   );
 
-  // Cells grouped under their level for display; the engine already returns them
-  // in level then item-type order, so insertion order is the render order.
-  const outcomesByLevel = useMemo(() => {
-    const grouped = new Map<JLPTLevel, PlacementCellOutcome[]>();
+  const startLevel = useMemo(
+    () =>
+      finished
+        ? suggestPlacementStartLevel([...itemsByRange.keys()], answers, ladder.maxLevel)
+        : fromLevel,
+    [answers, finished, fromLevel, itemsByRange, ladder.maxLevel],
+  );
+
+  // Cells grouped under their range for display. Ranges below the start level are marked known
+  // whole, so only the ranges from the start level up keep their steppers.
+  const outcomesByRange = useMemo(() => {
+    const grouped = new Map<number, PlacementCellOutcome[]>();
     for (const outcome of outcomes) {
-      const bucket = grouped.get(outcome.level);
+      if (outcome.rangeStart < startLevel) continue;
+      const bucket = grouped.get(outcome.rangeStart);
       if (bucket) {
         bucket.push(outcome);
       } else {
-        grouped.set(outcome.level, [outcome]);
+        grouped.set(outcome.rangeStart, [outcome]);
       }
     }
     return [...grouped];
-  }, [outcomes]);
+  }, [outcomes, startLevel]);
+
+  const lowerLevelCount = useMemo(
+    () =>
+      startLevel > 1
+        ? listItemIdsForLevelRange(curriculumDb, 1, Math.min(startLevel, ladder.maxLevel + 1) - 1)
+            .length
+        : 0,
+    [curriculumDb, ladder.maxLevel, startLevel],
+  );
 
   const countFor = (outcome: PlacementCellOutcome): number =>
     adjustedCounts[cellKey(outcome)] ?? outcome.knownIds.length;
 
-  // No items to check (empty range) — apply the lower-level placement and move on.
+  /**
+   * Levels below `start` complete with no level test (spec §7.4), the ids the learner kept in the
+   * ranges from `start` up become known, and lessons start at `start`.
+   */
+  const applyStart = useCallback(
+    (start: number, knownIds: string[]): boolean => {
+      const lastKnown = Math.min(start, ladder.maxLevel + 1) - 1;
+      if (lastKnown >= 1) {
+        const marked = markLevelsKnown(curriculumDb, userDb, 1, lastKnown);
+        if (!marked.ok) {
+          setApplyError('Could not save your starting point. Try again.');
+          return false;
+        }
+      }
+      bulkSetStudyStatusKnown(userDb, knownIds);
+      if (start <= ladder.maxLevel) {
+        setActiveLevel(userDb, start);
+      }
+      return true;
+    },
+    [curriculumDb, ladder.maxLevel, userDb],
+  );
+
+  // No items to check (empty range) — mark the levels below it and move on.
   useEffect(() => {
-    if (range.length > 0 && sample.length === 0) {
-      applyPlacement(
-        userDb,
-        curriculumDb,
-        range.map((level) => ({ level, knownIds: [] })),
-      );
+    if (testedRanges.length > 0 && sample.length === 0 && applyStart(fromLevel, [])) {
       router.replace('/onboarding/complete');
     }
-  }, [curriculumDb, range, sample.length, userDb]);
+  }, [applyStart, fromLevel, testedRanges.length, sample.length]);
 
-  const selectFrom = (level: JLPTLevel) => {
-    setFromOverride(level);
-    if (toOverride && JLPT_LEVELS.indexOf(toOverride) < JLPT_LEVELS.indexOf(level)) {
-      setToOverride(level);
+  const selectFrom = (rangeStart: number) => {
+    setFromLevel(rangeStart);
+    if (toOverride !== null && toOverride < rangeStart) {
+      setToOverride(rangeStart);
     }
   };
 
-  // "Test up to" never sits below "Test from" — those levels render disabled
+  // "Test up to" never sits below "Test from" — those ranges render disabled
   // rather than snapping back silently, so the limit is visible before the tap.
-  const disabledToLevels = useMemo(
-    () =>
-      JLPT_LEVELS.filter(
-        (level) =>
-          emptyLevels.includes(level) ||
-          (fromLevel != null && JLPT_LEVELS.indexOf(level) < JLPT_LEVELS.indexOf(fromLevel)),
-      ),
-    [emptyLevels, fromLevel],
+  const disabledToRanges = useMemo(
+    () => rangeStarts.filter((rangeStart) => rangeStart < fromLevel),
+    [fromLevel, rangeStarts],
   );
 
   const answer = (known: boolean) => {
@@ -171,47 +204,40 @@ export default function PlacementScreen() {
     }
     setAnswers((previous) => [
       ...previous,
-      { itemId: current.id, itemType: current.itemType, level: current.level, known },
+      { itemId: current.id, itemType: current.itemType, rangeStart: current.rangeStart, known },
     ]);
   };
 
   const handleConfirm = () => {
-    // Merged back per level: the cells are the unit of scoring and adjustment,
-    // the level is the unit `applyPlacement` writes. Anchored on `range` so a
-    // level whose cells are all empty still counts as tested.
-    const knownIdsByLevel = new Map<JLPTLevel, string[]>(
-      range.map((level) => [level, []]),
+    const knownIds = outcomesByRange.flatMap(([, cells]) =>
+      cells.flatMap((outcome) => knownIdsForCount(outcome, countFor(outcome))),
     );
-    for (const outcome of outcomes) {
-      knownIdsByLevel.get(outcome.level)?.push(...knownIdsForCount(outcome, countFor(outcome)));
+    if (applyStart(startLevel, knownIds)) {
+      router.push('/onboarding/complete');
     }
-
-    applyPlacement(
-      userDb,
-      curriculumDb,
-      range.map((level) => ({ level, knownIds: knownIdsByLevel.get(level) ?? [] })),
-    );
-    router.push('/onboarding/complete');
   };
 
   const handleStartFresh = () => {
-    applyPlacement(
-      userDb,
-      curriculumDb,
-      range.map((level) => ({ level, knownIds: [] })),
-    );
-    router.push('/onboarding/complete');
+    if (applyStart(fromLevel, [])) {
+      router.push('/onboarding/complete');
+    }
   };
 
-  if (!startingLevel || sample.length === 0) {
+  if (sample.length === 0) {
     return null;
   }
+
+  const errorText = applyError ? (
+    <Text className="text-caption font-ui-medium text-danger" testID="placement-error">
+      {applyError}
+    </Text>
+  ) : null;
 
   if (!started) {
     return (
       <OnboardingStep
         title="Which levels should we check?"
-        description="Pick the span you want tested. We sample a few items from every level in it."
+        description="Pick the span you want tested. We sample a few items from every range of 10 levels in it."
         stepIndex={3}
         stepCount={4}
         primaryAction={{ label: 'Start quick check', onPress: () => setStarted(true) }}
@@ -219,29 +245,33 @@ export default function PlacementScreen() {
         <View className="gap-space-lg">
           <View>
             <Text className="text-label font-ui-semibold text-primary">Test from</Text>
-            <JlptLevelPicker
+            <LevelPicker
+              levels={rangeStarts}
               selectedLevel={fromLevel}
               onSelect={selectFrom}
-              accessibilityLabel="Test from JLPT level"
-              disabledLevels={emptyLevels}
+              labelForLevel={labelForRange}
+              accessibilityLabel="Test from levels"
               testID="placement-range-from"
             />
           </View>
 
           <View>
             <Text className="text-label font-ui-semibold text-primary">Test up to</Text>
-            <JlptLevelPicker
+            <LevelPicker
+              levels={rangeStarts}
               selectedLevel={toLevel}
               onSelect={setToOverride}
-              accessibilityLabel="Test up to JLPT level"
-              disabledLevels={disabledToLevels}
+              labelForLevel={labelForRange}
+              accessibilityLabel="Test up to levels"
+              disabledLevels={disabledToRanges}
               testID="placement-range-to"
             />
           </View>
 
           <Text className="text-caption font-ui-medium text-muted" testID="placement-range-summary">
-            {rangeLabel} · {sample.length} cards
+            {`Levels ${testedSpan} · ${sample.length} cards`}
           </Text>
+          {errorText}
         </View>
       </OnboardingStep>
     );
@@ -258,7 +288,7 @@ export default function PlacementScreen() {
         secondaryAction={{ label: 'Start from scratch instead', onPress: handleStartFresh }}
         testID="placement-summary">
         {/*
-          Scrolls: a wide range is one card per level with a stepper per item
+          Scrolls: a wide test is one card per range with a stepper per item
           type, so the summary runs well past a phone screen and the steppers
           past the fold were unreachable.
         */}
@@ -272,16 +302,30 @@ export default function PlacementScreen() {
             below safe to accept, so it cannot sit past the fold.
           */}
           <FadeSlideIn index={0}>
+            <View className="rounded-radius-lg border border-brand-200 bg-brand-soft px-space-md py-space-sm">
+              <Text
+                className="text-body font-ui-extrabold text-brand-text"
+                testID="placement-start-level">
+                {startLevel > ladder.maxLevel
+                  ? 'Every level is marked known'
+                  : `Start at Level ${startLevel} · ${jlptLabelForLevel(ladder.jlptRows, startLevel)}`}
+              </Text>
+            </View>
+          </FadeSlideIn>
+
+          <FadeSlideIn index={1}>
             <Text className="text-caption font-ui-medium text-muted">
-              You can change your mind any time. Browse filters by Known, In progress and
+              You can change your mind any time. The Levels screen lets you pick another level. Browse filters by Known, In progress and
               Not started, and every item&rsquo;s page lets you set its status yourself.
             </Text>
           </FadeSlideIn>
 
-          {outcomesByLevel.map(([level, cells], index) => (
-            <FadeSlideIn key={level} index={index + 1}>
+          {outcomesByRange.map(([rangeStart, cells], index) => (
+            <FadeSlideIn key={rangeStart} index={index + 2}>
               <View className="rounded-radius-lg border border-border bg-surface px-space-md py-space-sm shadow-e1">
-                <Text className="text-body font-ui-extrabold text-primary">{level}</Text>
+                <Text className="text-body font-ui-extrabold text-primary">
+                  {labelForRange(rangeStart)}
+                </Text>
 
                 {cells.map((outcome) => {
                   const maxCount = outcome.knownIds.length + outcome.extraIds.length;
@@ -303,8 +347,8 @@ export default function PlacementScreen() {
                       // ~5% jumps: single steps are unusable against these counts.
                       step={Math.max(1, Math.round(maxCount / 20))}
                       max={maxCount}
-                      unitLabel={`${level} ${outcome.itemType} items known`}
-                      testID={`placement-known-count-${level}-${outcome.itemType}`}
+                      unitLabel={`${labelForRange(rangeStart)} ${outcome.itemType} items known`}
+                      testID={`placement-known-count-${rangeStart}-${outcome.itemType}`}
                     />
                   );
                 })}
@@ -312,19 +356,20 @@ export default function PlacementScreen() {
             </FadeSlideIn>
           ))}
 
-          {lowerLevelCount > 0 && lowestLevel ? (
-            <FadeSlideIn index={outcomesByLevel.length + 1}>
+          {lowerLevelCount > 0 ? (
+            <FadeSlideIn index={outcomesByRange.length + 2}>
               <View className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
                 <Text className="text-title-lg font-ui-extrabold text-primary">
                   {lowerLevelCount}
                 </Text>
                 <Text className="mt-space-xs text-body-sm font-ui text-muted">
-                  items below {lowestLevel} treated as covered, so nothing blocks your path.
+                  {`items in levels 1–${Math.min(startLevel - 1, ladder.maxLevel)} marked as known, so nothing blocks your path.`}
                 </Text>
               </View>
             </FadeSlideIn>
           ) : null}
 
+          {errorText}
         </ScrollView>
       </OnboardingStep>
     );
@@ -333,7 +378,7 @@ export default function PlacementScreen() {
   return (
     <OnboardingStep
       title="Quick check"
-      description={`A ${sample.length}-card pass over ${rangeLabel} — be honest, it only tunes your starting point.`}
+      description={`A ${sample.length}-card pass over levels ${testedSpan} — be honest, it only tunes your starting point.`}
       stepIndex={3}
       stepCount={4}
       primaryAction={{

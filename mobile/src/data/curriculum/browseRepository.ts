@@ -1,6 +1,10 @@
 import type { SQLiteBindValue, SQLiteDatabase } from 'expo-sqlite';
 
-import type { BrowseFilters, BrowseTypeValue } from '@/core/browse/browseFilters';
+import {
+  parseLevelRangeValue,
+  type BrowseFilters,
+  type BrowseTypeValue,
+} from '@/core/browse/browseFilters';
 import type { BrowseSearchBranches } from '@/core/browse/browseSearch';
 import { computePassageUnlock, type PassageUnlockStatus } from '@/core/content/passageUnlock';
 import type { SRSStageLabel } from '@/core/srs/srs.types';
@@ -130,6 +134,21 @@ function likeClause(column: string): string {
   return `${column} LIKE ? ESCAPE '\\'`;
 }
 
+/**
+ * The level facet (spec §7.5): one `BETWEEN` per selected range, ORed. Values that are not a
+ * range (an old `"N5"`) are ignored; none left means no constraint.
+ */
+function levelRangeCondition(column: string, values: readonly string[]): QueryFragment | null {
+  const ranges = values
+    .map(parseLevelRangeValue)
+    .filter((range): range is NonNullable<typeof range> => range !== null);
+  if (ranges.length === 0) return null;
+  return {
+    sql: `(${ranges.map(() => `${column} BETWEEN ? AND ?`).join(' OR ')})`,
+    params: ranges.flatMap((range) => [range.firstLevel, range.lastLevel]),
+  };
+}
+
 function selectedItemTypes(filters: BrowseFilters): ItemType[] {
   if (filters.types.length === 0) return [];
   return filters.types.filter((type): type is ItemType =>
@@ -172,9 +191,10 @@ function buildItemBranch(input: BrowseQueryInput): QueryFragment | null {
   const conditions: string[] = [];
   const params: SQLiteBindValue[] = [];
 
-  if (filters.levels.length > 0) {
-    conditions.push(`i.level IN (${placeholders(filters.levels.length)})`);
-    params.push(...filters.levels);
+  const itemLevels = levelRangeCondition('i.level', filters.levels);
+  if (itemLevels) {
+    conditions.push(itemLevels.sql);
+    params.push(...itemLevels.params);
   }
 
   const itemTypes = selectedItemTypes(filters);
@@ -243,9 +263,10 @@ function buildPassageBranch(input: BrowseQueryInput): QueryFragment | null {
   const conditions: string[] = [];
   const params: SQLiteBindValue[] = [];
 
-  if (filters.levels.length > 0) {
-    conditions.push(`p.level IN (${placeholders(filters.levels.length)})`);
-    params.push(...filters.levels);
+  const passageLevels = levelRangeCondition('p.level', filters.levels);
+  if (passageLevels) {
+    conditions.push(passageLevels.sql);
+    params.push(...passageLevels.params);
   }
 
   if (scopeIds !== null) {

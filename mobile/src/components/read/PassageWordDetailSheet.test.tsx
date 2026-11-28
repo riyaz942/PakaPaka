@@ -23,7 +23,7 @@ const kuru: CurriculumItemDetail = {
   id: '537',
   slug: 'kuru-v',
   itemType: 'vocabulary',
-  jlptLevel: 'N5',
+  level: 1,
   primaryForm: '来る',
   furigana: '来[く]る',
   meaning: 'to come',

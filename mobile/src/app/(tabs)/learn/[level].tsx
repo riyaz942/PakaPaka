@@ -4,7 +4,7 @@ import React from 'react';
 /**
  * Rollout redirect: a level is a Browse *filter*, never a navigational
  * container (UX-DR13). The old `/learn/[level]` route forwards into Browse with
- * that ladder level preselected. An old JLPT link (`/learn/N5`) has no level
+ * that ladder level preselected. An old link (`/learn/N5`) has no level
  * number and opens Browse unfiltered.
  */
 export default function LearnLevelRedirect() {

@@ -29,7 +29,7 @@ const item: CurriculumItemDetail = {
   id: '50',
   slug: 'wa-topic',
   itemType: 'grammar',
-  jlptLevel: 'N5',
+  level: 1,
   primaryForm: 'は',
   furigana: null,
   meaning: 'topic marker',

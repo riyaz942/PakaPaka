@@ -8,9 +8,7 @@ import { Banner } from '@/components/common/Banner';
 import { Button } from '@/components/common/Button';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { SegmentedPill, type SegmentedPillOption } from '@/components/common/SegmentedPill';
-import { JlptLevelPicker } from '@/components/onboarding/JlptLevelPicker';
 import { getSemanticColors } from '@/constants/semantic-colors';
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import { setBackupPreview, setImportPreview } from '@/data/import/importPreviewStore';
 import { saveImportCredential } from '@/data/user/credentialStore';
@@ -20,11 +18,7 @@ import {
   previewWaniKaniImport,
 } from '@/data/user/importRepository';
 import { previewRestore } from '@/data/user/restoreBackup';
-import {
-  getStartingJlptLevel,
-  setOnboardingPath,
-  setStartingJlptLevel,
-} from '@/data/user/preferencesRepository';
+import { setOnboardingPath } from '@/data/user/preferencesRepository';
 import { usePaintedColorScheme } from '@/hooks/use-painted-color-scheme';
 import { supportsThirdPartyImport } from '@/platform/capabilities';
 
@@ -48,9 +42,6 @@ export default function ImportScreen() {
   const colors = getSemanticColors(usePaintedColorScheme());
   const { curriculumDb, userDb } = useDatabase();
   const [selectedSource, setSelectedSource] = useState<ImportSource>('wanikani');
-  const [selectedJlptLevel, setSelectedJlptLevel] = useState<JLPTLevel | null>(
-    () => getStartingJlptLevel(userDb) ?? 'N3',
-  );
   const [wanikaniApiKey, setWanikaniApiKey] = useState('');
   const [bunproToken, setBunproToken] = useState('');
   const [ankiFileUri, setAnkiFileUri] = useState<string | null>(null);
@@ -65,29 +56,12 @@ export default function ImportScreen() {
     };
   }, []);
 
-  function persistJlptLevel(level: JLPTLevel) {
-    setSelectedJlptLevel(level);
-    setStartingJlptLevel(userDb, level);
-  }
-
   function handleSkipImport() {
-    if (!selectedJlptLevel) {
-      setStatusMessage('Select your JLPT level first.');
-      return;
-    }
-
-    setStartingJlptLevel(userDb, selectedJlptLevel);
     setOnboardingPath(userDb, 'manual');
     router.push('/onboarding/intensity');
   }
 
   async function handleWaniKaniImportPress() {
-    if (!selectedJlptLevel) {
-      setStatusMessage('Select your JLPT level first.');
-      return;
-    }
-
-    setStartingJlptLevel(userDb, selectedJlptLevel);
     setStatusMessage(null);
     setIsImporting(true);
 
@@ -113,12 +87,6 @@ export default function ImportScreen() {
   }
 
   async function handleBunproImportPress() {
-    if (!selectedJlptLevel) {
-      setStatusMessage('Select your JLPT level first.');
-      return;
-    }
-
-    setStartingJlptLevel(userDb, selectedJlptLevel);
     setStatusMessage(null);
     setIsImporting(true);
 
@@ -165,12 +133,6 @@ export default function ImportScreen() {
       return;
     }
 
-    if (!selectedJlptLevel) {
-      setStatusMessage('Select your JLPT level first.');
-      return;
-    }
-
-    setStartingJlptLevel(userDb, selectedJlptLevel);
     setStatusMessage(null);
     setIsImporting(true);
 
@@ -197,7 +159,7 @@ export default function ImportScreen() {
 
   /**
    * Restoring this app's own backup is not a third-party import: it needs no
-   * JLPT level (the file carries `starting_jlpt_level`) and no credential, and
+   * credential (the file carries the level), and
    * it replaces rather than merges. It also sits outside the source pill —
    * a fourth `expand` segment truncates "WaniKani" at a 320pt width.
    */
@@ -253,17 +215,6 @@ export default function ImportScreen() {
           ? 'Bring SRS progress from another study tool. Credentials stay in secure storage only for the import and are removed after a successful import.'
           : 'Bring your progress back from a backup file exported by this app.'}
       </Text>
-
-      <View className="mt-space-lg">
-        <Text className="text-body font-ui-semibold text-primary">
-          What level are you studying toward?
-        </Text>
-        <JlptLevelPicker
-          selectedLevel={selectedJlptLevel}
-          onSelect={persistJlptLevel}
-          testID="import-jlpt-picker"
-        />
-      </View>
 
       {source ? (
         <SegmentedPill

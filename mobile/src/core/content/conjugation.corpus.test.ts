@@ -3,8 +3,8 @@ import path from 'node:path';
 
 import { conjugate, parseConjugationClass } from './conjugation';
 
-const LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1'] as const;
-const VOCABULARY_DIR = path.join(__dirname, '../../../../curriculum/vocabulary');
+// One file for every level since the ladder (generate.py writes `vocabulary/items.json`).
+const VOCABULARY_FILE = path.join(__dirname, '../../../../curriculum/vocabulary/items.json');
 
 type WordSpan = { vocabulary_slug: string; start: number; end: number; inflection?: string };
 type VocabItem = {
@@ -15,10 +15,7 @@ type VocabItem = {
   example_sentences?: { japanese: string; word_spans?: WordSpan[] }[];
 };
 
-const items: VocabItem[] = LEVELS.flatMap(
-  (level) =>
-    JSON.parse(fs.readFileSync(path.join(VOCABULARY_DIR, `${level}.json`), 'utf8')).items as VocabItem[],
-);
+const items: VocabItem[] = JSON.parse(fs.readFileSync(VOCABULARY_FILE, 'utf8')).items;
 const classed = items.filter((item) => item.conjugation_class);
 
 describe('conjugator over the compiled vocabulary', () => {

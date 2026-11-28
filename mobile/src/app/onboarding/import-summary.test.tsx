@@ -4,12 +4,18 @@ import React from 'react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { __mockResetSecureStore } from '../../../__mocks__/expo-secure-store';
-import { __mockResetSqlite } from '../../../__mocks__/expo-sqlite';
+import { __mockResetSqlite, __mockSetItems } from '../../../__mocks__/expo-sqlite';
 
 import { migration001Initial } from '@/data/migrations/001_initial';
 import { migration002ItemStudyStatus } from '@/data/migrations/002_item_study_status';
 import { migration003SrsStatesAndImportMetadata } from '@/data/migrations/003_srs_states_and_import_metadata';
 import { runMigrations } from '@/data/migrations/migrationRunner';
+import { bulkSetStudyStatusKnown } from '@/data/user/itemStudyStatusRepository';
+import {
+  getActiveLevel,
+  getCompletedLevels,
+  getOnboardingPath,
+} from '@/data/user/preferencesRepository';
 import {
   clearBackupPreview,
   clearImportPreview,
@@ -156,6 +162,62 @@ describe('ImportSummaryScreen', () => {
     await waitFor(() => {
       expect(mockConfirmCredentialedImport).toHaveBeenCalled();
       expect(mockReplace).toHaveBeenCalledWith('/onboarding/intensity');
+    });
+  });
+
+  describe('suggested start level', () => {
+    function kanjiAt(id: number, level: number) {
+      return {
+        id,
+        item_type: 'kanji',
+        level,
+        slug: `kanji-${id}`,
+        primary_form: `k${id}`,
+        meaning: `meaning-${id}`,
+        mnemonic_text: null,
+        visual_mnemonic_url: null,
+        sort_order: id,
+      };
+    }
+
+    /** The import writes these ids as known; the screen doubles the user db as curriculum. */
+    async function confirmImportOf(knownIds: string[]) {
+      setImportPreview(preview);
+      mockConfirmCredentialedImport.mockImplementation(async (db) => {
+        bulkSetStudyStatusKnown(db, knownIds);
+        return { ok: true, value: undefined };
+      });
+      const userDb = await createUserDb();
+      __mockSetItems('user.db', [kanjiAt(1, 1), kanjiAt(2, 2), kanjiAt(3, 3), kanjiAt(4, 4)]);
+      renderImportSummaryScreen(userDb);
+
+      fireEvent.press(screen.getByRole('button', { name: 'Confirm import' }));
+      await waitFor(() => {
+        expect(mockReplace).toHaveBeenCalledWith('/onboarding/intensity');
+      });
+      return userDb;
+    }
+
+    it('completes the imported levels with no level test and starts at the next one', async () => {
+      const userDb = await confirmImportOf(['1', '2']);
+
+      expect(getCompletedLevels(userDb)).toEqual([1, 2]);
+      expect(getActiveLevel(userDb)).toBe(3);
+      expect(getOnboardingPath(userDb)).toBe('import');
+    });
+
+    it('starts at the lowest level that is not complete, below a completed one', async () => {
+      const userDb = await confirmImportOf(['1', '3']);
+
+      expect(getCompletedLevels(userDb)).toEqual([1, 3]);
+      expect(getActiveLevel(userDb)).toBe(2);
+    });
+
+    it('starts at level 1 when the import completes no level', async () => {
+      const userDb = await confirmImportOf([]);
+
+      expect(getCompletedLevels(userDb)).toEqual([]);
+      expect(getActiveLevel(userDb)).toBe(1);
     });
   });
 
