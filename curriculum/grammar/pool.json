@@ -10300,6 +10300,10 @@
           {
             "japanese": "私は青という店で服を買いました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "服を青という店で買いました。",
+            "kind": "valid"
           }
         ]
       },
@@ -10351,6 +10355,14 @@
           {
             "japanese": "私は赤というレストランで食事をしました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "赤というレストランで食事しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は赤というレストランで食事しました。",
+            "kind": "valid"
           }
         ]
       },
@@ -10362,6 +10374,12 @@
           "mise",
           "pan",
           "aru"
+        ],
+        "alternates": [
+          {
+            "japanese": "白という店にパンがありません。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10402,6 +10420,10 @@
           {
             "japanese": "何っていう映画館で見ましたか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは何という映画館で見ましたか。",
+            "kind": "valid"
           }
         ]
       },
@@ -10419,7 +10441,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "to-omou": {
@@ -10730,6 +10756,12 @@
         "vocabulary_slugs": [
           "hayai-early",
           "kaeru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "早く帰ったほうがいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10738,6 +10770,12 @@
         "vocabulary_slugs": [
           "kusuri",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "薬を飲んだほうがいいよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10745,6 +10783,12 @@
         "english": "You had better not go.",
         "vocabulary_slugs": [
           "iku-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "行かないほうがいいですよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10758,6 +10802,14 @@
           {
             "japanese": "病院へ行ったほうがいいですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "病院に行ったほうがいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "病院へ行ったほうがいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -10768,6 +10820,12 @@
           "sono",
           "biiru",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "そのビールを飲まないほうがいいですよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10776,6 +10834,12 @@
         "vocabulary_slugs": [
           "kyou",
           "oyogu"
+        ],
+        "alternates": [
+          {
+            "japanese": "今日は泳がないほうがいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10784,6 +10848,12 @@
         "vocabulary_slugs": [
           "chizu",
           "motsu"
+        ],
+        "alternates": [
+          {
+            "japanese": "地図を持ったほうがいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10802,6 +10872,12 @@
           "mae",
           "te-v",
           "arau"
+        ],
+        "alternates": [
+          {
+            "japanese": "食べる前に手を洗ったほうがいいですよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10810,13 +10886,23 @@
         "vocabulary_slugs": [
           "kaigi",
           "okureru"
+        ],
+        "alternates": [
+          {
+            "japanese": "会議に遅れないほうがいいですよ。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "deshou": {
@@ -10919,6 +11005,12 @@
         "vocabulary_slugs": [
           "basu",
           "okureru"
+        ],
+        "alternates": [
+          {
+            "japanese": "バスが遅れるでしょう。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10933,7 +11025,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mada-teinai": {
@@ -10974,6 +11070,10 @@
           {
             "japanese": "まだ会議は終わっていません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "まだ会議が終わっていません。",
+            "kind": "valid"
           }
         ]
       },
@@ -11007,6 +11107,14 @@
         "alternates": [
           {
             "japanese": "まだ赤ちゃんは生まれていない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "赤ちゃんがまだ生まれていない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "まだ赤ちゃんが生まれていない。",
             "kind": "valid"
           }
         ]
@@ -11047,6 +11155,18 @@
           {
             "japanese": "まだその映画を見ていません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "まだその映画は見ていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はその映画をまだ見ていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はまだその映画を見ていません。",
+            "kind": "valid"
           }
         ]
       },
@@ -11077,6 +11197,10 @@
           {
             "japanese": "まだ電車は動いていない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車がまだ動いていない。",
+            "kind": "valid"
           }
         ]
       },
@@ -11095,6 +11219,10 @@
           },
           {
             "japanese": "私は手紙をまだ出していません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はまだ手紙を出していません。",
             "kind": "valid"
           }
         ]
@@ -11118,7 +11246,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mou-past": {
@@ -11243,6 +11375,10 @@
           {
             "japanese": "会議がもう始まりましたか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "もう会議が始まりましたか。",
+            "kind": "valid"
           }
         ]
       },
@@ -11301,6 +11437,10 @@
           {
             "japanese": "もうお姉さんの赤ちゃんは生まれましたか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "もうお姉さんの赤ちゃんが生まれましたか。",
+            "kind": "valid"
           }
         ]
       },
@@ -11327,7 +11467,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "dake": {
@@ -11435,6 +11579,10 @@
           {
             "japanese": "私は日曜日だけ店を手伝います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "店を日曜日だけ手伝います。",
+            "kind": "valid"
           }
         ]
       },
@@ -11445,7 +11593,12 @@
           "namae",
           "kaku"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "名前だけを書きましたか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "母だけ知っています。",
@@ -11455,7 +11608,12 @@
           "shiru",
           "iru-exist"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "母だけが知っています。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "私たちだけ電車に乗りました。",
@@ -11469,6 +11627,14 @@
           {
             "japanese": "私たちだけが電車に乗りました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車に私たちだけ乗りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車に私たちだけが乗りました。",
+            "kind": "valid"
           }
         ]
       }
@@ -11476,7 +11642,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "shika-nai": {
