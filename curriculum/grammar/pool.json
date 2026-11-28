@@ -10276,67 +10276,10 @@
       "called",
       "named",
       "by the name of",
-      "known as"
+      "known as",
+      "so-called"
     ],
     "sentences": [
-      {
-        "japanese": "これは何という花ですか。",
-        "english": "What is this flower called?",
-        "vocabulary_slugs": [
-          "kore",
-          "nani",
-          "hana-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "これは何っていう花ですか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "「猫」という映画を見ました。",
-        "english": "I watched a movie called 'Cat'.",
-        "vocabulary_slugs": [
-          "neko",
-          "eiga",
-          "miru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "私は「猫」という映画を見ました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "春という喫茶店に行きました。",
-        "english": "I went to a coffee shop by the name of Spring.",
-        "vocabulary_slugs": [
-          "haru",
-          "kissaten",
-          "iku-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "春という喫茶店へ行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は春という喫茶店に行きました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "白という犬がいます。",
-        "english": "I have a dog by the name of White.",
-        "vocabulary_slugs": [
-          "shiro-color",
-          "inu",
-          "iru-exist"
-        ]
-      },
       {
         "japanese": "時間という映画を見ました。",
         "english": "I watched a movie by the name of Time.",
@@ -10350,43 +10293,6 @@
             "japanese": "私は時間という映画を見ました。",
             "kind": "valid"
           }
-        ]
-      },
-      {
-        "japanese": "明日海に行くという約束があります。",
-        "english": "I have a promise to go to the sea tomorrow.",
-        "vocabulary_slugs": [
-          "ashita",
-          "umi",
-          "iku-v",
-          "yakusoku",
-          "aru"
-        ],
-        "alternates": [
-          {
-            "japanese": "明日海へ行くという約束があります。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "「雪」という歌を知っていますか。",
-        "english": "Do you know a song called 'Snow'?",
-        "vocabulary_slugs": [
-          "yuki",
-          "uta",
-          "shiru",
-          "iru-exist"
-        ]
-      },
-      {
-        "japanese": "「暇」という言葉の意味が分かりません。",
-        "english": "I don't understand the meaning of the word 'hima'.",
-        "vocabulary_slugs": [
-          "hima",
-          "kotoba",
-          "imi",
-          "wakaru"
         ]
       },
       {
@@ -10404,23 +10310,124 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "これは何という食べ物ですか。",
+        "english": "What is this food called?",
+        "vocabulary_slugs": [
+          "kore",
+          "nani",
+          "tabemono"
+        ],
+        "alternates": [
+          {
+            "japanese": "これは何っていう食べ物ですか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "星という歌を知っていますか。",
+        "english": "Do you know a song called Star?",
+        "vocabulary_slugs": [
+          "hoshi",
+          "uta",
+          "shiru",
+          "iru-exist"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたは星という歌を知っていますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "星っていう歌を知っていますか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "赤というレストランで食事をしました。",
+        "english": "I had a meal at a restaurant called Red.",
+        "vocabulary_slugs": [
+          "aka-color",
+          "resutoran",
+          "shokuji",
+          "suru"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は赤というレストランで食事をしました。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "白という店にはパンがありません。",
+        "english": "The shop called White has no bread.",
+        "vocabulary_slugs": [
+          "shiro-color",
+          "mise",
+          "pan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "空という映画は面白かったです。",
+        "english": "The movie called Sky was interesting.",
+        "vocabulary_slugs": [
+          "sora",
+          "eiga",
+          "omoshiroi"
+        ]
+      },
+      {
+        "japanese": "駅の近くに月というコンビニがありますか。",
+        "english": "Is there a convenience store called Moon near the station?",
+        "vocabulary_slugs": [
+          "eki",
+          "chikaku",
+          "tsuki-v",
+          "konbini",
+          "aru"
+        ],
+        "alternates": [
+          {
+            "japanese": "月というコンビニが駅の近くにありますか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "何という映画館で見ましたか。",
+        "english": "What was the name of the cinema where you saw it?",
+        "vocabulary_slugs": [
+          "nani",
+          "eigakan",
+          "miru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "何っていう映画館で見ましたか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "おばあさんはパソコンという物を使いません。",
+        "english": "Grandma doesn't use a thing called a computer.",
+        "vocabulary_slugs": [
+          "obaasan",
+          "pasokon",
+          "mono",
+          "tsukau"
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "時間っていう映画を見ました。",
-          "new": "時間という映画を見ました。",
-          "reason": "Casual っていう does not fit a polite sentence; the lesson requires full という here."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "to-omou": {
@@ -10724,15 +10731,16 @@
       "had better",
       "should",
       "it's better to",
-      "you'd better"
+      "you'd better",
+      "ought to"
     ],
     "sentences": [
       {
-        "japanese": "早く寝たほうがいいです。",
-        "english": "You had better sleep early.",
+        "japanese": "早く帰ったほうがいいですよ。",
+        "english": "You'd better go home early.",
         "vocabulary_slugs": [
           "hayai-early",
-          "neru"
+          "kaeru-v"
         ]
       },
       {
@@ -10765,11 +10773,11 @@
         ]
       },
       {
-        "japanese": "そのお酒を飲まないほうがいいです。",
-        "english": "You'd better not drink that alcohol.",
+        "japanese": "そのビールを飲まないほうがいいです。",
+        "english": "You'd better not drink that beer.",
         "vocabulary_slugs": [
           "sono",
-          "osake",
+          "biiru",
           "nomu-v"
         ]
       },
@@ -10782,10 +10790,10 @@
         ]
       },
       {
-        "japanese": "傘を持ったほうがいいですよ。",
-        "english": "You'd better take an umbrella.",
+        "japanese": "地図を持ったほうがいいですよ。",
+        "english": "You'd better take a map.",
         "vocabulary_slugs": [
-          "kasa",
+          "chizu",
           "motsu"
         ]
       },
@@ -10798,22 +10806,28 @@
         ]
       },
       {
-        "japanese": "少し休んだほうがいいです。",
-        "english": "You should rest a little.",
+        "japanese": "食べる前に手を洗ったほうがいいです。",
+        "english": "You should wash your hands before you eat.",
         "vocabulary_slugs": [
-          "sukoshi",
-          "yasumu"
+          "taberu",
+          "mae",
+          "te-v",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "会議に遅れないほうがいいです。",
+        "english": "You'd better not be late for the meeting.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "okureru"
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "deshou": {
@@ -10821,7 +10835,8 @@
       "probably",
       "right?",
       "I suppose",
-      "isn't it?"
+      "isn't it?",
+      "I guess"
     ],
     "sentences": [
       {
@@ -10838,6 +10853,12 @@
         "vocabulary_slugs": [
           "kare",
           "gakusei"
+        ],
+        "alternates": [
+          {
+            "japanese": "彼は学生です。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -10859,16 +10880,20 @@
           {
             "japanese": "彼は明日来るでしょう。",
             "kind": "valid"
+          },
+          {
+            "japanese": "明日彼は来るでしょう。",
+            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "そのカメラは高いでしょう。",
-        "english": "That camera is probably expensive.",
+        "japanese": "そのカメラは重いでしょう。",
+        "english": "That camera is probably heavy.",
         "vocabulary_slugs": [
           "sono",
           "kamera",
-          "takai-adj"
+          "omoi"
         ]
       },
       {
@@ -10881,28 +10906,30 @@
         ]
       },
       {
-        "japanese": "明日は雨でしょうか。",
-        "english": "Will it rain tomorrow, I wonder?",
+        "japanese": "あのホテルは駅から遠いでしょうか。",
+        "english": "Is that hotel far from the station, I wonder?",
         "vocabulary_slugs": [
-          "ashita",
-          "ame-v"
+          "ano",
+          "hoteru",
+          "eki",
+          "tooi"
         ]
       },
       {
-        "japanese": "この部屋は静かでしょう。",
-        "english": "This room is probably quiet.",
+        "japanese": "この地図は便利でしょう？",
+        "english": "This map is handy, isn't it?",
         "vocabulary_slugs": [
           "kono",
-          "heya",
-          "shizuka"
+          "chizu",
+          "benri"
         ]
       },
       {
-        "japanese": "今日は寒いでしょう？",
-        "english": "It's cold today, isn't it?",
+        "japanese": "バスは遅れるでしょう。",
+        "english": "The bus will probably be late.",
         "vocabulary_slugs": [
-          "kyou",
-          "samui"
+          "basu",
+          "okureru"
         ]
       },
       {
@@ -10917,11 +10944,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mada-teinai": {
@@ -10947,24 +10970,20 @@
         ]
       },
       {
-        "japanese": "宿題はまだ終わっていません。",
-        "english": "The homework isn't finished yet.",
+        "japanese": "会議はまだ終わっていません。",
+        "english": "The meeting isn't over yet.",
         "vocabulary_slugs": [
-          "shukudai",
+          "kaigi",
           "mada",
           "owaru"
         ],
         "alternates": [
           {
-            "japanese": "宿題がまだ終わっていません。",
+            "japanese": "会議がまだ終わっていません。",
             "kind": "valid"
           },
           {
-            "japanese": "まだ宿題は終わっていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ宿題が終わっていません。",
+            "japanese": "まだ会議は終わっていません。",
             "kind": "valid"
           }
         ]
@@ -10985,32 +11004,20 @@
           {
             "japanese": "彼がまだ来ていません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "まだ彼が来ていません。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "友達はまだ起きていない。",
-        "english": "My friend hasn't woken up yet.",
+        "japanese": "赤ちゃんはまだ生まれていない。",
+        "english": "The baby hasn't been born yet.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "akachan",
           "mada",
-          "okiru"
+          "umareru"
         ],
         "alternates": [
           {
-            "japanese": "友達がまだ起きていない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ友達は起きていない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ友達が起きていない。",
+            "japanese": "まだ赤ちゃんは生まれていない。",
             "kind": "valid"
           }
         ]
@@ -11030,10 +11037,6 @@
           },
           {
             "japanese": "まだ母は帰っていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ母が帰っていません。",
             "kind": "valid"
           }
         ]
@@ -11055,55 +11058,35 @@
           {
             "japanese": "まだその映画を見ていません。",
             "kind": "valid"
-          },
+          }
+        ]
+      },
+      {
+        "japanese": "先生にまだ話していませんか。",
+        "english": "Haven't you told the teacher yet?",
+        "vocabulary_slugs": [
+          "sensei",
+          "mada",
+          "hanasu-v"
+        ],
+        "alternates": [
           {
-            "japanese": "まだその映画は見ていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はその映画をまだ見ていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はまだその映画を見ていません。",
+            "japanese": "まだ先生に話していませんか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "まだ切符を買っていませんか。",
-        "english": "Haven't you bought the ticket yet?",
+        "japanese": "電車はまだ動いていない。",
+        "english": "The train still hasn't started moving.",
         "vocabulary_slugs": [
+          "densha",
           "mada",
-          "kippu",
-          "kau-v"
+          "ugoku"
         ],
         "alternates": [
           {
-            "japanese": "切符をまだ買っていませんか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "授業はまだ始まっていない。",
-        "english": "Class hasn't started yet.",
-        "vocabulary_slugs": [
-          "jugyou",
-          "mada",
-          "hajimaru"
-        ],
-        "alternates": [
-          {
-            "japanese": "授業がまだ始まっていない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ授業は始まっていない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ授業が始まっていない。",
+            "japanese": "まだ電車は動いていない。",
             "kind": "valid"
           }
         ]
@@ -11124,9 +11107,20 @@
           {
             "japanese": "私は手紙をまだ出していません。",
             "kind": "valid"
-          },
+          }
+        ]
+      },
+      {
+        "japanese": "まだ部屋番号を聞いていませんか。",
+        "english": "Haven't you asked for the room number yet?",
+        "vocabulary_slugs": [
+          "mada",
+          "heya-bangou",
+          "kiku-v"
+        ],
+        "alternates": [
           {
-            "japanese": "私はまだ手紙を出していません。",
+            "japanese": "部屋番号をまだ聞いていませんか。",
             "kind": "valid"
           }
         ]
@@ -11135,11 +11129,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mou-past": {

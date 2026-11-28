@@ -78188,485 +78188,9 @@
       ],
       "example_sentences": [
         {
-          "japanese": "これは何という花ですか。",
-          "english": "What is this flower called?",
-          "sort_order": 0,
-          "vocabulary_slugs": [
-            "kore",
-            "nani",
-            "hana-v"
-          ],
-          "furigana": "これは何[なに]という花[はな]ですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "kore",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "nani",
-              "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "hana-v",
-              "start": 7,
-              "end": 8
-            }
-          ],
-          "grammar_span": {
-            "start": 4,
-            "end": 7
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "これ",
-              "reading": "これ",
-              "role": "word",
-              "vocabulary_slug": "kore",
-              "in_grammar": false
-            },
-            {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "何",
-              "reading": "なに",
-              "role": "word",
-              "vocabulary_slug": "nani",
-              "in_grammar": false
-            },
-            {
-              "surface": "という",
-              "reading": "という",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "花です",
-              "reading": "はなです",
-              "role": "word",
-              "vocabulary_slug": "hana-v",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "これは何[なに]っていう花[はな]ですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "これ",
-                  "reading": "これ",
-                  "role": "word",
-                  "vocabulary_slug": "kore",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "何",
-                  "reading": "なに",
-                  "role": "word",
-                  "vocabulary_slug": "nani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "っていう",
-                  "reading": "っていう",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "花です",
-                  "reading": "はなです",
-                  "role": "word",
-                  "vocabulary_slug": "hana-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "「猫」という映画を見ました。",
-          "english": "I watched a movie called 'Cat'.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "neko",
-            "eiga",
-            "miru-v"
-          ],
-          "furigana": "「猫[ねこ]」という映[えい]画[が]を見[み]ました。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "neko",
-              "start": 1,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "eiga",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 9,
-              "end": 13,
-              "surface_form": "見ました",
-              "inflection": "masu"
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 6
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "猫",
-              "reading": "ねこ",
-              "role": "word",
-              "vocabulary_slug": "neko",
-              "in_grammar": false
-            },
-            {
-              "surface": "という",
-              "reading": "という",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "映画",
-              "reading": "えいが",
-              "role": "word",
-              "vocabulary_slug": "eiga",
-              "in_grammar": false
-            },
-            {
-              "surface": "を",
-              "reading": "を",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "見ました",
-              "reading": "みました",
-              "role": "word",
-              "vocabulary_slug": "miru-v",
-              "in_grammar": false
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "私[わたし]は「猫[ねこ]」という映[えい]画[が]を見[み]ました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "猫",
-                  "reading": "ねこ",
-                  "role": "word",
-                  "vocabulary_slug": "neko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "という",
-                  "reading": "という",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "映画",
-                  "reading": "えいが",
-                  "role": "word",
-                  "vocabulary_slug": "eiga",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見ました",
-                  "reading": "みました",
-                  "role": "word",
-                  "vocabulary_slug": "miru-v",
-                  "in_grammar": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "春という喫茶店に行きました。",
-          "english": "I went to a coffee shop by the name of Spring.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "haru",
-            "kissaten",
-            "iku-v"
-          ],
-          "furigana": "春[はる]という喫[きっ]茶[さ]店[てん]に行[い]きました。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "haru",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "kissaten",
-              "start": 4,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 8,
-              "end": 13,
-              "surface_form": "行きました",
-              "inflection": "masu"
-            }
-          ],
-          "grammar_span": {
-            "start": 1,
-            "end": 4
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "春",
-              "reading": "はる",
-              "role": "word",
-              "vocabulary_slug": "haru",
-              "in_grammar": false
-            },
-            {
-              "surface": "という",
-              "reading": "という",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "喫茶店",
-              "reading": "きっさてん",
-              "role": "word",
-              "vocabulary_slug": "kissaten",
-              "in_grammar": false
-            },
-            {
-              "surface": "に",
-              "reading": "に",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "行きました",
-              "reading": "いきました",
-              "role": "word",
-              "vocabulary_slug": "iku-v",
-              "in_grammar": false
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "春[はる]という喫[きっ]茶[さ]店[てん]へ行[い]きました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "春",
-                  "reading": "はる",
-                  "role": "word",
-                  "vocabulary_slug": "haru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "という",
-                  "reading": "という",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "喫茶店",
-                  "reading": "きっさてん",
-                  "role": "word",
-                  "vocabulary_slug": "kissaten",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "へ",
-                  "reading": "へ",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行きました",
-                  "reading": "いきました",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は春[はる]という喫[きっ]茶[さ]店[てん]に行[い]きました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "春",
-                  "reading": "はる",
-                  "role": "word",
-                  "vocabulary_slug": "haru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "という",
-                  "reading": "という",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "喫茶店",
-                  "reading": "きっさてん",
-                  "role": "word",
-                  "vocabulary_slug": "kissaten",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行きました",
-                  "reading": "いきました",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "白という犬がいます。",
-          "english": "I have a dog by the name of White.",
-          "sort_order": 3,
-          "vocabulary_slugs": [
-            "shiro-color",
-            "inu",
-            "iru-exist"
-          ],
-          "furigana": "白[しろ]という犬[いぬ]がいます。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "shiro-color",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "inu",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "iru-exist",
-              "start": 6,
-              "end": 9,
-              "surface_form": "います",
-              "inflection": "masu"
-            }
-          ],
-          "grammar_span": {
-            "start": 1,
-            "end": 4
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "白",
-              "reading": "しろ",
-              "role": "word",
-              "vocabulary_slug": "shiro-color",
-              "in_grammar": false
-            },
-            {
-              "surface": "という",
-              "reading": "という",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "犬",
-              "reading": "いぬ",
-              "role": "word",
-              "vocabulary_slug": "inu",
-              "in_grammar": false
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "います",
-              "reading": "います",
-              "role": "word",
-              "vocabulary_slug": "iru-exist",
-              "in_grammar": false
-            }
-          ]
-        },
-        {
           "japanese": "時間という映画を見ました。",
           "english": "I watched a movie by the name of Time.",
-          "sort_order": 4,
+          "sort_order": 0,
           "vocabulary_slugs": [
             "jikan",
             "eiga",
@@ -78787,352 +78311,9 @@
           ]
         },
         {
-          "japanese": "明日海に行くという約束があります。",
-          "english": "I have a promise to go to the sea tomorrow.",
-          "sort_order": 5,
-          "vocabulary_slugs": [
-            "ashita",
-            "umi",
-            "iku-v",
-            "yakusoku",
-            "aru"
-          ],
-          "furigana": "明日[あした]海[うみ]に行[い]くという約[やく]束[そく]があります。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "ashita",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "umi",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "yakusoku",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 12,
-              "end": 16,
-              "surface_form": "あります",
-              "inflection": "masu"
-            }
-          ],
-          "grammar_span": {
-            "start": 6,
-            "end": 9
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "明日",
-              "reading": "あした",
-              "role": "word",
-              "vocabulary_slug": "ashita",
-              "in_grammar": false
-            },
-            {
-              "surface": "海",
-              "reading": "うみ",
-              "role": "word",
-              "vocabulary_slug": "umi",
-              "in_grammar": false
-            },
-            {
-              "surface": "に",
-              "reading": "に",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "行く",
-              "reading": "いく",
-              "role": "word",
-              "vocabulary_slug": "iku-v",
-              "in_grammar": false
-            },
-            {
-              "surface": "という",
-              "reading": "という",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "約束",
-              "reading": "やくそく",
-              "role": "word",
-              "vocabulary_slug": "yakusoku",
-              "in_grammar": false
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "あります",
-              "reading": "あります",
-              "role": "word",
-              "vocabulary_slug": "aru",
-              "in_grammar": false
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "明日[あした]海[うみ]へ行[い]くという約[やく]束[そく]があります。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "明日",
-                  "reading": "あした",
-                  "role": "word",
-                  "vocabulary_slug": "ashita",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "海",
-                  "reading": "うみ",
-                  "role": "word",
-                  "vocabulary_slug": "umi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "へ",
-                  "reading": "へ",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行く",
-                  "reading": "いく",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "という",
-                  "reading": "という",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "約束",
-                  "reading": "やくそく",
-                  "role": "word",
-                  "vocabulary_slug": "yakusoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あります",
-                  "reading": "あります",
-                  "role": "word",
-                  "vocabulary_slug": "aru",
-                  "in_grammar": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "「雪」という歌を知っていますか。",
-          "english": "Do you know a song called 'Snow'?",
-          "sort_order": 6,
-          "vocabulary_slugs": [
-            "yuki",
-            "uta",
-            "shiru",
-            "iru-exist"
-          ],
-          "furigana": "「雪[ゆき]」という歌[うた]を知[し]っていますか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "yuki",
-              "start": 1,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "uta",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "shiru",
-              "start": 8,
-              "end": 11,
-              "surface_form": "知って",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "iru-exist",
-              "start": 11,
-              "end": 14,
-              "surface_form": "います",
-              "inflection": "masu"
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 6
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "雪",
-              "reading": "ゆき",
-              "role": "word",
-              "vocabulary_slug": "yuki",
-              "in_grammar": false
-            },
-            {
-              "surface": "という",
-              "reading": "という",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "歌",
-              "reading": "うた",
-              "role": "word",
-              "vocabulary_slug": "uta",
-              "in_grammar": false
-            },
-            {
-              "surface": "を",
-              "reading": "を",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "知って",
-              "reading": "しって",
-              "role": "word",
-              "vocabulary_slug": "shiru",
-              "in_grammar": false
-            },
-            {
-              "surface": "います",
-              "reading": "います",
-              "role": "word",
-              "vocabulary_slug": "iru-exist",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
-            }
-          ]
-        },
-        {
-          "japanese": "「暇」という言葉の意味が分かりません。",
-          "english": "I don't understand the meaning of the word 'hima'.",
-          "sort_order": 7,
-          "vocabulary_slugs": [
-            "hima",
-            "kotoba",
-            "imi",
-            "wakaru"
-          ],
-          "furigana": "「暇[ひま]」という言[こと]葉[ば]の意[い]味[み]が分[わ]かりません。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "hima",
-              "start": 1,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kotoba",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "imi",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "wakaru",
-              "start": 12,
-              "end": 18,
-              "surface_form": "分かりません",
-              "inflection": "masu"
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 6
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "暇",
-              "reading": "ひま",
-              "role": "word",
-              "vocabulary_slug": "hima",
-              "in_grammar": false
-            },
-            {
-              "surface": "という",
-              "reading": "という",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "言葉",
-              "reading": "ことば",
-              "role": "word",
-              "vocabulary_slug": "kotoba",
-              "in_grammar": false
-            },
-            {
-              "surface": "の",
-              "reading": "の",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "意味",
-              "reading": "いみ",
-              "role": "word",
-              "vocabulary_slug": "imi",
-              "in_grammar": false
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "分かりません",
-              "reading": "わかりません",
-              "role": "word",
-              "vocabulary_slug": "wakaru",
-              "in_grammar": false
-            }
-          ]
-        },
-        {
           "japanese": "青という店で服を買いました。",
           "english": "I bought clothes at a shop called Blue.",
-          "sort_order": 8,
+          "sort_order": 1,
           "vocabulary_slugs": [
             "ao-color",
             "mise",
@@ -79283,6 +78464,1055 @@
               ]
             }
           ]
+        },
+        {
+          "japanese": "これは何という食べ物ですか。",
+          "english": "What is this food called?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kore",
+            "nani",
+            "tabemono"
+          ],
+          "furigana": "これは何[なに]という食[た]べ物[もの]ですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nani",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "tabemono",
+              "start": 7,
+              "end": 10
+            }
+          ],
+          "grammar_span": {
+            "start": 4,
+            "end": 7
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "role": "word",
+              "vocabulary_slug": "kore",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "何",
+              "reading": "なに",
+              "role": "word",
+              "vocabulary_slug": "nani",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "食べ物です",
+              "reading": "たべものです",
+              "role": "word",
+              "vocabulary_slug": "tabemono",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "これは何[なに]っていう食[た]べ物[もの]ですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "これ",
+                  "reading": "これ",
+                  "role": "word",
+                  "vocabulary_slug": "kore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "何",
+                  "reading": "なに",
+                  "role": "word",
+                  "vocabulary_slug": "nani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "っていう",
+                  "reading": "っていう",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "食べ物です",
+                  "reading": "たべものです",
+                  "role": "word",
+                  "vocabulary_slug": "tabemono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "星という歌を知っていますか。",
+          "english": "Do you know a song called Star?",
+          "sort_order": 3,
+          "vocabulary_slugs": [
+            "hoshi",
+            "uta",
+            "shiru",
+            "iru-exist"
+          ],
+          "furigana": "星[ほし]という歌[うた]を知[し]っていますか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "hoshi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "uta",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "shiru",
+              "start": 6,
+              "end": 9,
+              "surface_form": "知って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 9,
+              "end": 12,
+              "surface_form": "います",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 1,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "星",
+              "reading": "ほし",
+              "role": "word",
+              "vocabulary_slug": "hoshi",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "歌",
+              "reading": "うた",
+              "role": "word",
+              "vocabulary_slug": "uta",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "知って",
+              "reading": "しって",
+              "role": "word",
+              "vocabulary_slug": "shiru",
+              "in_grammar": false
+            },
+            {
+              "surface": "います",
+              "reading": "います",
+              "role": "word",
+              "vocabulary_slug": "iru-exist",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "あなたは星[ほし]という歌[うた]を知[し]っていますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "星",
+                  "reading": "ほし",
+                  "role": "word",
+                  "vocabulary_slug": "hoshi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "という",
+                  "reading": "という",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "歌",
+                  "reading": "うた",
+                  "role": "word",
+                  "vocabulary_slug": "uta",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "知って",
+                  "reading": "しって",
+                  "role": "word",
+                  "vocabulary_slug": "shiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "星[ほし]っていう歌[うた]を知[し]っていますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "星",
+                  "reading": "ほし",
+                  "role": "word",
+                  "vocabulary_slug": "hoshi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "っていう",
+                  "reading": "っていう",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "歌",
+                  "reading": "うた",
+                  "role": "word",
+                  "vocabulary_slug": "uta",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "知って",
+                  "reading": "しって",
+                  "role": "word",
+                  "vocabulary_slug": "shiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "赤というレストランで食事をしました。",
+          "english": "I had a meal at a restaurant called Red.",
+          "sort_order": 4,
+          "vocabulary_slugs": [
+            "aka-color",
+            "resutoran",
+            "shokuji",
+            "suru"
+          ],
+          "furigana": "赤[あか]というレストランで食[しょく]事[じ]をしました。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "aka-color",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "resutoran",
+              "start": 4,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "shokuji",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 13,
+              "end": 17,
+              "surface_form": "しました",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 1,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "赤",
+              "reading": "あか",
+              "role": "word",
+              "vocabulary_slug": "aka-color",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "レストラン",
+              "reading": "レストラン",
+              "role": "word",
+              "vocabulary_slug": "resutoran",
+              "in_grammar": false
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "食事",
+              "reading": "しょくじ",
+              "role": "word",
+              "vocabulary_slug": "shokuji",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "しました",
+              "reading": "しました",
+              "role": "word",
+              "vocabulary_slug": "suru",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "私[わたし]は赤[あか]というレストランで食[しょく]事[じ]をしました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "赤",
+                  "reading": "あか",
+                  "role": "word",
+                  "vocabulary_slug": "aka-color",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "という",
+                  "reading": "という",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "レストラン",
+                  "reading": "レストラン",
+                  "role": "word",
+                  "vocabulary_slug": "resutoran",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "食事",
+                  "reading": "しょくじ",
+                  "role": "word",
+                  "vocabulary_slug": "shokuji",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しました",
+                  "reading": "しました",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "白という店にはパンがありません。",
+          "english": "The shop called White has no bread.",
+          "sort_order": 5,
+          "vocabulary_slugs": [
+            "shiro-color",
+            "mise",
+            "pan",
+            "aru"
+          ],
+          "furigana": "白[しろ]という店[みせ]にはパンがありません。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "shiro-color",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "mise",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "pan",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 10,
+              "end": 15,
+              "surface_form": "ありません",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 1,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "白",
+              "reading": "しろ",
+              "role": "word",
+              "vocabulary_slug": "shiro-color",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "店",
+              "reading": "みせ",
+              "role": "word",
+              "vocabulary_slug": "mise",
+              "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "パン",
+              "reading": "パン",
+              "role": "word",
+              "vocabulary_slug": "pan",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "ありません",
+              "reading": "ありません",
+              "role": "word",
+              "vocabulary_slug": "aru",
+              "in_grammar": false
+            }
+          ]
+        },
+        {
+          "japanese": "空という映画は面白かったです。",
+          "english": "The movie called Sky was interesting.",
+          "sort_order": 6,
+          "vocabulary_slugs": [
+            "sora",
+            "eiga",
+            "omoshiroi"
+          ],
+          "furigana": "空[そら]という映[えい]画[が]は面白[おもしろ]かったです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "sora",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "eiga",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "omoshiroi",
+              "start": 7,
+              "end": 12,
+              "surface_form": "面白かった",
+              "inflection": "ta"
+            }
+          ],
+          "grammar_span": {
+            "start": 1,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "空",
+              "reading": "そら",
+              "role": "word",
+              "vocabulary_slug": "sora",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "映画",
+              "reading": "えいが",
+              "role": "word",
+              "vocabulary_slug": "eiga",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "面白かったです",
+              "reading": "おもしろかったです",
+              "role": "word",
+              "vocabulary_slug": "omoshiroi",
+              "in_grammar": false
+            }
+          ]
+        },
+        {
+          "japanese": "駅の近くに月というコンビニがありますか。",
+          "english": "Is there a convenience store called Moon near the station?",
+          "sort_order": 7,
+          "vocabulary_slugs": [
+            "eki",
+            "chikaku",
+            "tsuki-v",
+            "konbini",
+            "aru"
+          ],
+          "furigana": "駅[えき]の近[ちか]くに月[つき]というコンビニがありますか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "eki",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "chikaku",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "tsuki-v",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "konbini",
+              "start": 9,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 14,
+              "end": 18,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 6,
+            "end": 9
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "role": "word",
+              "vocabulary_slug": "eki",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "近く",
+              "reading": "ちかく",
+              "role": "word",
+              "vocabulary_slug": "chikaku",
+              "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "月",
+              "reading": "つき",
+              "role": "word",
+              "vocabulary_slug": "tsuki-v",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "コンビニ",
+              "reading": "コンビニ",
+              "role": "word",
+              "vocabulary_slug": "konbini",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "あります",
+              "reading": "あります",
+              "role": "word",
+              "vocabulary_slug": "aru",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "月[つき]というコンビニが駅[えき]の近[ちか]くにありますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "月",
+                  "reading": "つき",
+                  "role": "word",
+                  "vocabulary_slug": "tsuki-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "という",
+                  "reading": "という",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "コンビニ",
+                  "reading": "コンビニ",
+                  "role": "word",
+                  "vocabulary_slug": "konbini",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "駅",
+                  "reading": "えき",
+                  "role": "word",
+                  "vocabulary_slug": "eki",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "近く",
+                  "reading": "ちかく",
+                  "role": "word",
+                  "vocabulary_slug": "chikaku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "あります",
+                  "reading": "あります",
+                  "role": "word",
+                  "vocabulary_slug": "aru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "何という映画館で見ましたか。",
+          "english": "What was the name of the cinema where you saw it?",
+          "sort_order": 8,
+          "vocabulary_slugs": [
+            "nani",
+            "eigakan",
+            "miru-v"
+          ],
+          "furigana": "何[なに]という映[えい]画[が]館[かん]で見[み]ましたか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "nani",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "eigakan",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 8,
+              "end": 12,
+              "surface_form": "見ました",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 1,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "何",
+              "reading": "なに",
+              "role": "word",
+              "vocabulary_slug": "nani",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "映画館",
+              "reading": "えいがかん",
+              "role": "word",
+              "vocabulary_slug": "eigakan",
+              "in_grammar": false
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "見ました",
+              "reading": "みました",
+              "role": "word",
+              "vocabulary_slug": "miru-v",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "何[なに]っていう映[えい]画[が]館[かん]で見[み]ましたか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "何",
+                  "reading": "なに",
+                  "role": "word",
+                  "vocabulary_slug": "nani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "っていう",
+                  "reading": "っていう",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "映画館",
+                  "reading": "えいがかん",
+                  "role": "word",
+                  "vocabulary_slug": "eigakan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "見ました",
+                  "reading": "みました",
+                  "role": "word",
+                  "vocabulary_slug": "miru-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "おばあさんはパソコンという物を使いません。",
+          "english": "Grandma doesn't use a thing called a computer.",
+          "sort_order": 9,
+          "vocabulary_slugs": [
+            "obaasan",
+            "pasokon",
+            "mono",
+            "tsukau"
+          ],
+          "furigana": "おばあさんはパソコンという物[もの]を使[つか]いません。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "obaasan",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "pasokon",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "mono",
+              "start": 13,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "tsukau",
+              "start": 15,
+              "end": 20,
+              "surface_form": "使いません",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 10,
+            "end": 13
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "おばあさん",
+              "reading": "おばあさん",
+              "role": "word",
+              "vocabulary_slug": "obaasan",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "パソコン",
+              "reading": "パソコン",
+              "role": "word",
+              "vocabulary_slug": "pasokon",
+              "in_grammar": false
+            },
+            {
+              "surface": "という",
+              "reading": "という",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "role": "word",
+              "vocabulary_slug": "mono",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "使いません",
+              "reading": "つかいません",
+              "role": "word",
+              "vocabulary_slug": "tsukau",
+              "in_grammar": false
+            }
+          ]
         }
       ],
       "vocabulary_slugs": [
@@ -79309,6 +79539,11 @@
         {
           "answer_type": "meaning",
           "answer_text": "known as",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "so-called",
           "is_primary": false
         }
       ],
@@ -79344,14 +79579,14 @@
       ],
       "example_sentences": [
         {
-          "japanese": "早く寝たほうがいいです。",
-          "english": "You had better sleep early.",
+          "japanese": "早く帰ったほうがいいですよ。",
+          "english": "You'd better go home early.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "hayai-early",
-            "neru"
+            "kaeru-v"
           ],
-          "furigana": "早[はや]く寝[ね]たほうがいいです。",
+          "furigana": "早[はや]く帰[かえ]ったほうがいいですよ。",
           "word_spans": [
             {
               "vocabulary_slug": "hayai-early",
@@ -79361,16 +79596,16 @@
               "inflection": "stem"
             },
             {
-              "vocabulary_slug": "neru",
+              "vocabulary_slug": "kaeru-v",
               "start": 2,
-              "end": 4,
-              "surface_form": "寝た",
+              "end": 5,
+              "surface_form": "帰った",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 11
+            "start": 5,
+            "end": 12
           },
           "register": "polite",
           "answer_units": [
@@ -79382,10 +79617,10 @@
               "in_grammar": false
             },
             {
-              "surface": "寝た",
-              "reading": "ねた",
+              "surface": "帰った",
+              "reading": "かえった",
               "role": "word",
-              "vocabulary_slug": "neru",
+              "vocabulary_slug": "kaeru-v",
               "in_grammar": false
             },
             {
@@ -79393,6 +79628,12 @@
               "reading": "ほうがいいです",
               "role": "other",
               "in_grammar": true
+            },
+            {
+              "surface": "よ",
+              "reading": "よ",
+              "role": "particle",
+              "in_grammar": false
             }
           ]
         },
@@ -79595,15 +79836,15 @@
           ]
         },
         {
-          "japanese": "そのお酒を飲まないほうがいいです。",
-          "english": "You'd better not drink that alcohol.",
+          "japanese": "そのビールを飲まないほうがいいです。",
+          "english": "You'd better not drink that beer.",
           "sort_order": 4,
           "vocabulary_slugs": [
             "sono",
-            "osake",
+            "biiru",
             "nomu-v"
           ],
-          "furigana": "そのお酒[さけ]を飲[の]まないほうがいいです。",
+          "furigana": "そのビールを飲[の]まないほうがいいです。",
           "word_spans": [
             {
               "vocabulary_slug": "sono",
@@ -79611,21 +79852,21 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "osake",
+              "vocabulary_slug": "biiru",
               "start": 2,
-              "end": 4
+              "end": 5
             },
             {
               "vocabulary_slug": "nomu-v",
-              "start": 5,
-              "end": 9,
+              "start": 6,
+              "end": 10,
               "surface_form": "飲まない",
               "inflection": "nai"
             }
           ],
           "grammar_span": {
-            "start": 9,
-            "end": 16
+            "start": 10,
+            "end": 17
           },
           "register": "polite",
           "answer_units": [
@@ -79637,10 +79878,10 @@
               "in_grammar": false
             },
             {
-              "surface": "お酒",
-              "reading": "おさけ",
+              "surface": "ビール",
+              "reading": "ビール",
               "role": "word",
-              "vocabulary_slug": "osake",
+              "vocabulary_slug": "biiru",
               "in_grammar": false
             },
             {
@@ -79728,39 +79969,39 @@
           ]
         },
         {
-          "japanese": "傘を持ったほうがいいですよ。",
-          "english": "You'd better take an umbrella.",
+          "japanese": "地図を持ったほうがいいですよ。",
+          "english": "You'd better take a map.",
           "sort_order": 6,
           "vocabulary_slugs": [
-            "kasa",
+            "chizu",
             "motsu"
           ],
-          "furigana": "傘[かさ]を持[も]ったほうがいいですよ。",
+          "furigana": "地[ち]図[ず]を持[も]ったほうがいいですよ。",
           "word_spans": [
             {
-              "vocabulary_slug": "kasa",
+              "vocabulary_slug": "chizu",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
               "vocabulary_slug": "motsu",
-              "start": 2,
-              "end": 5,
+              "start": 3,
+              "end": 6,
               "surface_form": "持った",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 5,
-            "end": 12
+            "start": 6,
+            "end": 13
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "傘",
-              "reading": "かさ",
+              "surface": "地図",
+              "reading": "ちず",
               "role": "word",
-              "vocabulary_slug": "kasa",
+              "vocabulary_slug": "chizu",
               "in_grammar": false
             },
             {
@@ -79854,46 +80095,141 @@
           ]
         },
         {
-          "japanese": "少し休んだほうがいいです。",
-          "english": "You should rest a little.",
+          "japanese": "食べる前に手を洗ったほうがいいです。",
+          "english": "You should wash your hands before you eat.",
           "sort_order": 8,
           "vocabulary_slugs": [
-            "sukoshi",
-            "yasumu"
+            "taberu",
+            "mae",
+            "te-v",
+            "arau"
           ],
-          "furigana": "少[すこ]し休[やす]んだほうがいいです。",
+          "furigana": "食[た]べる前[まえ]に手[て]を洗[あら]ったほうがいいです。",
           "word_spans": [
             {
-              "vocabulary_slug": "sukoshi",
+              "vocabulary_slug": "taberu",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "yasumu",
-              "start": 2,
-              "end": 5,
-              "surface_form": "休んだ",
+              "vocabulary_slug": "mae",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "te-v",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "arau",
+              "start": 7,
+              "end": 10,
+              "surface_form": "洗った",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 5,
-            "end": 12
+            "start": 10,
+            "end": 17
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "少し",
-              "reading": "すこし",
+              "surface": "食べる",
+              "reading": "たべる",
               "role": "word",
-              "vocabulary_slug": "sukoshi",
+              "vocabulary_slug": "taberu",
               "in_grammar": false
             },
             {
-              "surface": "休んだ",
-              "reading": "やすんだ",
+              "surface": "前",
+              "reading": "まえ",
               "role": "word",
-              "vocabulary_slug": "yasumu",
+              "vocabulary_slug": "mae",
+              "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "手",
+              "reading": "て",
+              "role": "word",
+              "vocabulary_slug": "te-v",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "洗った",
+              "reading": "あらった",
+              "role": "word",
+              "vocabulary_slug": "arau",
+              "in_grammar": false
+            },
+            {
+              "surface": "ほうがいいです",
+              "reading": "ほうがいいです",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "会議に遅れないほうがいいです。",
+          "english": "You'd better not be late for the meeting.",
+          "sort_order": 9,
+          "vocabulary_slugs": [
+            "kaigi",
+            "okureru"
+          ],
+          "furigana": "会[かい]議[ぎ]に遅[おく]れないほうがいいです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kaigi",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "okureru",
+              "start": 3,
+              "end": 7,
+              "surface_form": "遅れない",
+              "inflection": "nai"
+            }
+          ],
+          "grammar_span": {
+            "start": 7,
+            "end": 14
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "会議",
+              "reading": "かいぎ",
+              "role": "word",
+              "vocabulary_slug": "kaigi",
+              "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "遅れない",
+              "reading": "おくれない",
+              "role": "word",
+              "vocabulary_slug": "okureru",
               "in_grammar": false
             },
             {
@@ -79929,6 +80265,11 @@
         {
           "answer_type": "meaning",
           "answer_text": "you'd better",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "ought to",
           "is_primary": false
         }
       ],
@@ -80064,6 +80405,12 @@
               "vocabulary_slug": "gakusei",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "彼[かれ]は学[がく]生[せい]です。",
+              "kind": "other_grammar"
+            }
           ]
         },
         {
@@ -80196,19 +80543,52 @@
                   "in_grammar": true
                 }
               ]
+            },
+            {
+              "furigana": "明日[あした]彼[かれ]は来[く]るでしょう。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来るでしょう",
+                  "reading": "くるでしょう",
+                  "role": "word",
+                  "vocabulary_slug": "kuru-v",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
         {
-          "japanese": "そのカメラは高いでしょう。",
-          "english": "That camera is probably expensive.",
+          "japanese": "そのカメラは重いでしょう。",
+          "english": "That camera is probably heavy.",
           "sort_order": 4,
           "vocabulary_slugs": [
             "sono",
             "kamera",
-            "takai-adj"
+            "omoi"
           ],
-          "furigana": "そのカメラは高[たか]いでしょう。",
+          "furigana": "そのカメラは重[おも]いでしょう。",
           "word_spans": [
             {
               "vocabulary_slug": "sono",
@@ -80221,7 +80601,7 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "takai-adj",
+              "vocabulary_slug": "omoi",
               "start": 6,
               "end": 8
             }
@@ -80253,10 +80633,10 @@
               "in_grammar": false
             },
             {
-              "surface": "高いでしょう",
-              "reading": "たかいでしょう",
+              "surface": "重いでしょう",
+              "reading": "おもいでしょう",
               "role": "word",
-              "vocabulary_slug": "takai-adj",
+              "vocabulary_slug": "omoi",
               "in_grammar": true
             }
           ]
@@ -80332,37 +80712,56 @@
           ]
         },
         {
-          "japanese": "明日は雨でしょうか。",
-          "english": "Will it rain tomorrow, I wonder?",
+          "japanese": "あのホテルは駅から遠いでしょうか。",
+          "english": "Is that hotel far from the station, I wonder?",
           "sort_order": 6,
           "vocabulary_slugs": [
-            "ashita",
-            "ame-v"
+            "ano",
+            "hoteru",
+            "eki",
+            "tooi"
           ],
-          "furigana": "明日[あした]は雨[あめ]でしょうか。",
+          "furigana": "あのホテルは駅[えき]から遠[とお]いでしょうか。",
           "word_spans": [
             {
-              "vocabulary_slug": "ashita",
+              "vocabulary_slug": "ano",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "ame-v",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "hoteru",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "eki",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "tooi",
+              "start": 9,
+              "end": 11
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 9
+            "start": 11,
+            "end": 16
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "明日",
-              "reading": "あした",
+              "surface": "あの",
+              "reading": "あの",
               "role": "word",
-              "vocabulary_slug": "ashita",
+              "vocabulary_slug": "ano",
+              "in_grammar": false
+            },
+            {
+              "surface": "ホテル",
+              "reading": "ホテル",
+              "role": "word",
+              "vocabulary_slug": "hoteru",
               "in_grammar": false
             },
             {
@@ -80372,10 +80771,23 @@
               "in_grammar": false
             },
             {
-              "surface": "雨でしょう",
-              "reading": "あめでしょう",
+              "surface": "駅",
+              "reading": "えき",
               "role": "word",
-              "vocabulary_slug": "ame-v",
+              "vocabulary_slug": "eki",
+              "in_grammar": false
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "遠いでしょう",
+              "reading": "とおいでしょう",
+              "role": "word",
+              "vocabulary_slug": "tooi",
               "in_grammar": true
             },
             {
@@ -80387,15 +80799,15 @@
           ]
         },
         {
-          "japanese": "この部屋は静かでしょう。",
-          "english": "This room is probably quiet.",
+          "japanese": "この地図は便利でしょう？",
+          "english": "This map is handy, isn't it?",
           "sort_order": 7,
           "vocabulary_slugs": [
             "kono",
-            "heya",
-            "shizuka"
+            "chizu",
+            "benri"
           ],
-          "furigana": "この部屋[へや]は静[しず]かでしょう。",
+          "furigana": "この地[ち]図[ず]は便[べん]利[り]でしょう？",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -80403,12 +80815,12 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "heya",
+              "vocabulary_slug": "chizu",
               "start": 2,
               "end": 4
             },
             {
-              "vocabulary_slug": "shizuka",
+              "vocabulary_slug": "benri",
               "start": 5,
               "end": 7
             }
@@ -80427,10 +80839,10 @@
               "in_grammar": false
             },
             {
-              "surface": "部屋",
-              "reading": "へや",
+              "surface": "地図",
+              "reading": "ちず",
               "role": "word",
-              "vocabulary_slug": "heya",
+              "vocabulary_slug": "chizu",
               "in_grammar": false
             },
             {
@@ -80440,46 +80852,46 @@
               "in_grammar": false
             },
             {
-              "surface": "静かでしょう",
-              "reading": "しずかでしょう",
+              "surface": "便利でしょう",
+              "reading": "べんりでしょう",
               "role": "word",
-              "vocabulary_slug": "shizuka",
+              "vocabulary_slug": "benri",
               "in_grammar": true
             }
           ]
         },
         {
-          "japanese": "今日は寒いでしょう？",
-          "english": "It's cold today, isn't it?",
+          "japanese": "バスは遅れるでしょう。",
+          "english": "The bus will probably be late.",
           "sort_order": 8,
           "vocabulary_slugs": [
-            "kyou",
-            "samui"
+            "basu",
+            "okureru"
           ],
-          "furigana": "今日[きょう]は寒[さむ]いでしょう？",
+          "furigana": "バスは遅[おく]れるでしょう。",
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "basu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "samui",
+              "vocabulary_slug": "okureru",
               "start": 3,
-              "end": 5
+              "end": 6
             }
           ],
           "grammar_span": {
-            "start": 5,
-            "end": 9
+            "start": 6,
+            "end": 10
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "今日",
-              "reading": "きょう",
+              "surface": "バス",
+              "reading": "バス",
               "role": "word",
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "basu",
               "in_grammar": false
             },
             {
@@ -80489,10 +80901,10 @@
               "in_grammar": false
             },
             {
-              "surface": "寒いでしょう",
-              "reading": "さむいでしょう",
+              "surface": "遅れるでしょう",
+              "reading": "おくれるでしょう",
               "role": "word",
-              "vocabulary_slug": "samui",
+              "vocabulary_slug": "okureru",
               "in_grammar": true
             }
           ]
@@ -80573,6 +80985,11 @@
         {
           "answer_type": "meaning",
           "answer_text": "isn't it?",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "I guess",
           "is_primary": false
         }
       ],
@@ -80755,18 +81172,18 @@
           ]
         },
         {
-          "japanese": "宿題はまだ終わっていません。",
-          "english": "The homework isn't finished yet.",
+          "japanese": "会議はまだ終わっていません。",
+          "english": "The meeting isn't over yet.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "shukudai",
+            "kaigi",
             "mada",
             "owaru"
           ],
-          "furigana": "宿[しゅく]題[だい]はまだ終[お]わっていません。",
+          "furigana": "会[かい]議[ぎ]はまだ終[お]わっていません。",
           "word_spans": [
             {
-              "vocabulary_slug": "shukudai",
+              "vocabulary_slug": "kaigi",
               "start": 0,
               "end": 2
             },
@@ -80790,10 +81207,10 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "宿題",
-              "reading": "しゅくだい",
+              "surface": "会議",
+              "reading": "かいぎ",
               "role": "word",
-              "vocabulary_slug": "shukudai",
+              "vocabulary_slug": "kaigi",
               "in_grammar": false
             },
             {
@@ -80825,14 +81242,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "宿[しゅく]題[だい]がまだ終[お]わっていません。",
+              "furigana": "会[かい]議[ぎ]がまだ終[お]わっていません。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "宿題",
-                  "reading": "しゅくだい",
+                  "surface": "会議",
+                  "reading": "かいぎ",
                   "role": "word",
-                  "vocabulary_slug": "shukudai",
+                  "vocabulary_slug": "kaigi",
                   "in_grammar": false
                 },
                 {
@@ -80864,7 +81281,7 @@
               ]
             },
             {
-              "furigana": "まだ宿[しゅく]題[だい]は終[お]わっていません。",
+              "furigana": "まだ会[かい]議[ぎ]は終[お]わっていません。",
               "kind": "valid",
               "units": [
                 {
@@ -80875,54 +81292,15 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "宿題",
-                  "reading": "しゅくだい",
+                  "surface": "会議",
+                  "reading": "かいぎ",
                   "role": "word",
-                  "vocabulary_slug": "shukudai",
+                  "vocabulary_slug": "kaigi",
                   "in_grammar": false
                 },
                 {
                   "surface": "は",
                   "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "終わって",
-                  "reading": "おわって",
-                  "role": "word",
-                  "vocabulary_slug": "owaru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "まだ宿[しゅく]題[だい]が終[お]わっていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "宿題",
-                  "reading": "しゅくだい",
-                  "role": "word",
-                  "vocabulary_slug": "shukudai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -81090,88 +81468,49 @@
                   "in_grammar": true
                 }
               ]
-            },
-            {
-              "furigana": "まだ彼[かれ]が来[き]ていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "彼",
-                  "reading": "かれ",
-                  "role": "word",
-                  "vocabulary_slug": "kare",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "来て",
-                  "reading": "きて",
-                  "role": "word",
-                  "vocabulary_slug": "kuru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
         {
-          "japanese": "友達はまだ起きていない。",
-          "english": "My friend hasn't woken up yet.",
+          "japanese": "赤ちゃんはまだ生まれていない。",
+          "english": "The baby hasn't been born yet.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "tomodachi",
+            "akachan",
             "mada",
-            "okiru"
+            "umareru"
           ],
-          "furigana": "友[とも]達[だち]はまだ起[お]きていない。",
+          "furigana": "赤[あか]ちゃんはまだ生[う]まれていない。",
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "akachan",
               "start": 0,
-              "end": 2
+              "end": 4
             },
             {
               "vocabulary_slug": "mada",
-              "start": 3,
-              "end": 5
+              "start": 5,
+              "end": 7
             },
             {
-              "vocabulary_slug": "okiru",
-              "start": 5,
-              "end": 8,
-              "surface_form": "起きて",
+              "vocabulary_slug": "umareru",
+              "start": 7,
+              "end": 11,
+              "surface_form": "生まれて",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 7,
-            "end": 11
+            "start": 10,
+            "end": 14
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "友達",
-              "reading": "ともだち",
+              "surface": "赤ちゃん",
+              "reading": "あかちゃん",
               "role": "word",
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "akachan",
               "in_grammar": false
             },
             {
@@ -81188,10 +81527,10 @@
               "in_grammar": false
             },
             {
-              "surface": "起きて",
-              "reading": "おきて",
+              "surface": "生まれて",
+              "reading": "うまれて",
               "role": "word",
-              "vocabulary_slug": "okiru",
+              "vocabulary_slug": "umareru",
               "in_grammar": true
             },
             {
@@ -81203,46 +81542,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "友[とも]達[だち]がまだ起[お]きていない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "友達",
-                  "reading": "ともだち",
-                  "role": "word",
-                  "vocabulary_slug": "tomodachi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "起きて",
-                  "reading": "おきて",
-                  "role": "word",
-                  "vocabulary_slug": "okiru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いない",
-                  "reading": "いない",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "まだ友[とも]達[だち]は起[お]きていない。",
+              "furigana": "まだ赤[あか]ちゃんは生[う]まれていない。",
               "kind": "valid",
               "units": [
                 {
@@ -81253,10 +81553,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "友達",
-                  "reading": "ともだち",
+                  "surface": "赤ちゃん",
+                  "reading": "あかちゃん",
                   "role": "word",
-                  "vocabulary_slug": "tomodachi",
+                  "vocabulary_slug": "akachan",
                   "in_grammar": false
                 },
                 {
@@ -81266,49 +81566,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "起きて",
-                  "reading": "おきて",
+                  "surface": "生まれて",
+                  "reading": "うまれて",
                   "role": "word",
-                  "vocabulary_slug": "okiru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いない",
-                  "reading": "いない",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "まだ友[とも]達[だち]が起[お]きていない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "友達",
-                  "reading": "ともだち",
-                  "role": "word",
-                  "vocabulary_slug": "tomodachi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "起きて",
-                  "reading": "おきて",
-                  "role": "word",
-                  "vocabulary_slug": "okiru",
+                  "vocabulary_slug": "umareru",
                   "in_grammar": true
                 },
                 {
@@ -81451,45 +81712,6 @@
                 {
                   "surface": "は",
                   "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "帰って",
-                  "reading": "かえって",
-                  "role": "word",
-                  "vocabulary_slug": "kaeru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "まだ母[はは]が帰[かえ]っていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "母",
-                  "reading": "はは",
-                  "role": "word",
-                  "vocabulary_slug": "haha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -81684,197 +81906,35 @@
                   "in_grammar": true
                 }
               ]
-            },
-            {
-              "furigana": "まだその映[えい]画[が]は見[み]ていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "word",
-                  "vocabulary_slug": "sono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "映画",
-                  "reading": "えいが",
-                  "role": "word",
-                  "vocabulary_slug": "eiga",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見て",
-                  "reading": "みて",
-                  "role": "word",
-                  "vocabulary_slug": "miru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]はその映[えい]画[が]をまだ見[み]ていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "word",
-                  "vocabulary_slug": "sono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "映画",
-                  "reading": "えいが",
-                  "role": "word",
-                  "vocabulary_slug": "eiga",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見て",
-                  "reading": "みて",
-                  "role": "word",
-                  "vocabulary_slug": "miru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]はまだその映[えい]画[が]を見[み]ていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "word",
-                  "vocabulary_slug": "sono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "映画",
-                  "reading": "えいが",
-                  "role": "word",
-                  "vocabulary_slug": "eiga",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見て",
-                  "reading": "みて",
-                  "role": "word",
-                  "vocabulary_slug": "miru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
         {
-          "japanese": "まだ切符を買っていませんか。",
-          "english": "Haven't you bought the ticket yet?",
+          "japanese": "先生にまだ話していませんか。",
+          "english": "Haven't you told the teacher yet?",
           "sort_order": 6,
           "vocabulary_slugs": [
+            "sensei",
             "mada",
-            "kippu",
-            "kau-v"
+            "hanasu-v"
           ],
-          "furigana": "まだ切[きっ]符[ぷ]を買[か]っていませんか。",
+          "furigana": "先[せん]生[せい]にまだ話[はな]していませんか。",
           "word_spans": [
             {
-              "vocabulary_slug": "mada",
+              "vocabulary_slug": "sensei",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "kippu",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "mada",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "kau-v",
+              "vocabulary_slug": "hanasu-v",
               "start": 5,
               "end": 8,
-              "surface_form": "買って",
+              "surface_form": "話して",
               "inflection": "te"
             }
           ],
@@ -81885,6 +81945,19 @@
           "register": "polite",
           "answer_units": [
             {
+              "surface": "先生",
+              "reading": "せんせい",
+              "role": "word",
+              "vocabulary_slug": "sensei",
+              "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
               "surface": "まだ",
               "reading": "まだ",
               "role": "word",
@@ -81892,23 +81965,10 @@
               "in_grammar": false
             },
             {
-              "surface": "切符",
-              "reading": "きっぷ",
+              "surface": "話して",
+              "reading": "はなして",
               "role": "word",
-              "vocabulary_slug": "kippu",
-              "in_grammar": false
-            },
-            {
-              "surface": "を",
-              "reading": "を",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "買って",
-              "reading": "かって",
-              "role": "word",
-              "vocabulary_slug": "kau-v",
+              "vocabulary_slug": "hanasu-v",
               "in_grammar": true
             },
             {
@@ -81926,22 +81986,9 @@
           ],
           "build_alternates": [
             {
-              "furigana": "切[きっ]符[ぷ]をまだ買[か]っていませんか。",
+              "furigana": "まだ先[せん]生[せい]に話[はな]していませんか。",
               "kind": "valid",
               "units": [
-                {
-                  "surface": "切符",
-                  "reading": "きっぷ",
-                  "role": "word",
-                  "vocabulary_slug": "kippu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
                 {
                   "surface": "まだ",
                   "reading": "まだ",
@@ -81950,10 +81997,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "買って",
-                  "reading": "かって",
+                  "surface": "先生",
+                  "reading": "せんせい",
                   "role": "word",
-                  "vocabulary_slug": "kau-v",
+                  "vocabulary_slug": "sensei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話して",
+                  "reading": "はなして",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
                   "in_grammar": true
                 },
                 {
@@ -81973,18 +82033,18 @@
           ]
         },
         {
-          "japanese": "授業はまだ始まっていない。",
-          "english": "Class hasn't started yet.",
+          "japanese": "電車はまだ動いていない。",
+          "english": "The train still hasn't started moving.",
           "sort_order": 7,
           "vocabulary_slugs": [
-            "jugyou",
+            "densha",
             "mada",
-            "hajimaru"
+            "ugoku"
           ],
-          "furigana": "授[じゅ]業[ぎょう]はまだ始[はじ]まっていない。",
+          "furigana": "電[でん]車[しゃ]はまだ動[うご]いていない。",
           "word_spans": [
             {
-              "vocabulary_slug": "jugyou",
+              "vocabulary_slug": "densha",
               "start": 0,
               "end": 2
             },
@@ -81994,24 +82054,24 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "hajimaru",
+              "vocabulary_slug": "ugoku",
               "start": 5,
-              "end": 9,
-              "surface_form": "始まって",
+              "end": 8,
+              "surface_form": "動いて",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 8,
-            "end": 12
+            "start": 7,
+            "end": 11
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "授業",
-              "reading": "じゅぎょう",
+              "surface": "電車",
+              "reading": "でんしゃ",
               "role": "word",
-              "vocabulary_slug": "jugyou",
+              "vocabulary_slug": "densha",
               "in_grammar": false
             },
             {
@@ -82028,10 +82088,10 @@
               "in_grammar": false
             },
             {
-              "surface": "始まって",
-              "reading": "はじまって",
+              "surface": "動いて",
+              "reading": "うごいて",
               "role": "word",
-              "vocabulary_slug": "hajimaru",
+              "vocabulary_slug": "ugoku",
               "in_grammar": true
             },
             {
@@ -82043,46 +82103,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "授[じゅ]業[ぎょう]がまだ始[はじ]まっていない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "授業",
-                  "reading": "じゅぎょう",
-                  "role": "word",
-                  "vocabulary_slug": "jugyou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "始まって",
-                  "reading": "はじまって",
-                  "role": "word",
-                  "vocabulary_slug": "hajimaru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いない",
-                  "reading": "いない",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "まだ授[じゅ]業[ぎょう]は始[はじ]まっていない。",
+              "furigana": "まだ電[でん]車[しゃ]は動[うご]いていない。",
               "kind": "valid",
               "units": [
                 {
@@ -82093,10 +82114,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "授業",
-                  "reading": "じゅぎょう",
+                  "surface": "電車",
+                  "reading": "でんしゃ",
                   "role": "word",
-                  "vocabulary_slug": "jugyou",
+                  "vocabulary_slug": "densha",
                   "in_grammar": false
                 },
                 {
@@ -82106,49 +82127,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "始まって",
-                  "reading": "はじまって",
+                  "surface": "動いて",
+                  "reading": "うごいて",
                   "role": "word",
-                  "vocabulary_slug": "hajimaru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いない",
-                  "reading": "いない",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "まだ授[じゅ]業[ぎょう]が始[はじ]まっていない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "授業",
-                  "reading": "じゅぎょう",
-                  "role": "word",
-                  "vocabulary_slug": "jugyou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "始まって",
-                  "reading": "はじまって",
-                  "role": "word",
-                  "vocabulary_slug": "hajimaru",
+                  "vocabulary_slug": "ugoku",
                   "in_grammar": true
                 },
                 {
@@ -82320,20 +82302,99 @@
                   "in_grammar": true
                 }
               ]
+            }
+          ]
+        },
+        {
+          "japanese": "まだ部屋番号を聞いていませんか。",
+          "english": "Haven't you asked for the room number yet?",
+          "sort_order": 9,
+          "vocabulary_slugs": [
+            "mada",
+            "heya-bangou",
+            "kiku-v"
+          ],
+          "furigana": "まだ部屋[へや]番[ばん]号[ごう]を聞[き]いていませんか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "mada",
+              "start": 0,
+              "end": 2
             },
             {
-              "furigana": "私[わたし]はまだ手[て]紙[がみ]を出[だ]していません。",
+              "vocabulary_slug": "heya-bangou",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kiku-v",
+              "start": 7,
+              "end": 10,
+              "surface_form": "聞いて",
+              "inflection": "te"
+            }
+          ],
+          "grammar_span": {
+            "start": 9,
+            "end": 14
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "まだ",
+              "reading": "まだ",
+              "role": "word",
+              "vocabulary_slug": "mada",
+              "in_grammar": false
+            },
+            {
+              "surface": "部屋番号",
+              "reading": "へやばんごう",
+              "role": "word",
+              "vocabulary_slug": "heya-bangou",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "聞いて",
+              "reading": "きいて",
+              "role": "word",
+              "vocabulary_slug": "kiku-v",
+              "in_grammar": true
+            },
+            {
+              "surface": "いません",
+              "reading": "いません",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "部屋[へや]番[ばん]号[ごう]をまだ聞[き]いていませんか。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
+                  "surface": "部屋番号",
+                  "reading": "へやばんごう",
+                  "role": "word",
+                  "vocabulary_slug": "heya-bangou",
                   "in_grammar": false
                 },
                 {
-                  "surface": "は",
-                  "reading": "は",
+                  "surface": "を",
+                  "reading": "を",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -82345,23 +82406,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "手紙",
-                  "reading": "てがみ",
+                  "surface": "聞いて",
+                  "reading": "きいて",
                   "role": "word",
-                  "vocabulary_slug": "tegami",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "出して",
-                  "reading": "だして",
-                  "role": "word",
-                  "vocabulary_slug": "dasu",
+                  "vocabulary_slug": "kiku-v",
                   "in_grammar": true
                 },
                 {
@@ -82369,6 +82417,12 @@
                   "reading": "いません",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
                 }
               ]
             }
