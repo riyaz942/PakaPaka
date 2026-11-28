@@ -16490,6 +16490,14 @@
           {
             "japanese": "友達が先週旅行に行ったらしい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "先週友達は旅行に行ったらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達は先週旅行へ行ったらしい。",
+            "kind": "valid"
           }
         ]
       },
@@ -16564,6 +16572,16 @@
           "atarashii-adj",
           "ie",
           "hikkosu"
+        ],
+        "alternates": [
+          {
+            "japanese": "彼女はもう新しい家へ引っ越したらしいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼女は新しい家にもう引っ越したらしいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16594,7 +16612,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "youda": {
@@ -16669,6 +16691,12 @@
           "heya",
           "neru",
           "iru-exist"
+        ],
+        "alternates": [
+          {
+            "japanese": "部屋で弟は寝ているようです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16689,6 +16717,16 @@
           "sakana",
           "zenbu",
           "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "猫は魚を全部食べたようです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫が全部魚を食べたようです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16704,7 +16742,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mitai": {
@@ -16844,7 +16886,12 @@
           "mado",
           "kowareru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "窓は壊れている。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "本が机の下に落ちている。",
@@ -16886,7 +16933,16 @@
           "mou",
           "kimaru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "会議の時間がもう決まっている。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう会議の時間は決まっている。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "映画はもう始まっている。",
@@ -16896,7 +16952,20 @@
           "mou",
           "hajimaru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "映画がもう始まっている。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう映画は始まっている。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう映画が始まっている。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "雨で服が濡れている。",
@@ -16935,6 +17004,14 @@
           {
             "japanese": "もう手紙は届いている？",
             "kind": "valid"
+          },
+          {
+            "japanese": "手紙がもう届いている？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう手紙が届いている？",
+            "kind": "valid"
           }
         ]
       },
@@ -16951,6 +17028,14 @@
         "alternates": [
           {
             "japanese": "電車が止まっているので、今日会社に行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車が止まっているので、今日は会社へ行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日は電車が止まっているので、会社に行かない。",
             "kind": "valid"
           }
         ]
@@ -16969,6 +17054,10 @@
           {
             "japanese": "山の上にまだ雪が残っている。",
             "kind": "valid"
+          },
+          {
+            "japanese": "山の上には雪がまだ残っている。",
+            "kind": "valid"
           }
         ]
       }
@@ -16976,7 +17065,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tearu": {
@@ -16995,7 +17088,12 @@
           "mado",
           "akeru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "窓は開けてある。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "名前が書いてある。",
@@ -17028,7 +17126,12 @@
           "jitensha",
           "tomeru-stop"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "自転車は止めてある。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "ドアに鍵が掛けてある。",
@@ -17038,7 +17141,12 @@
           "kagi",
           "kakeru-hang"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "ドアには鍵が掛けてある。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "会議の時間はもう決めてある。",
@@ -17049,7 +17157,16 @@
           "mou",
           "kimeru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "会議の時間がもう決めてある。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう会議の時間は決めてある。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "洗ってあるシャツを着ました。",
@@ -17073,6 +17190,10 @@
           {
             "japanese": "もう弁当は買ってある？",
             "kind": "valid"
+          },
+          {
+            "japanese": "弁当がもう買ってある？",
+            "kind": "valid"
           }
         ]
       },
@@ -17085,7 +17206,12 @@
           "tsukeru",
           "kurai"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "部屋の電気はつけてあるから、暗くない。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "晩ご飯はもう作ってある。",
@@ -17099,6 +17225,10 @@
           {
             "japanese": "もう晩ご飯は作ってある。",
             "kind": "valid"
+          },
+          {
+            "japanese": "晩ご飯がもう作ってある。",
+            "kind": "valid"
           }
         ]
       }
@@ -17106,7 +17236,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "teoku": {
@@ -18116,7 +18250,12 @@
           "eiga",
           "naku"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "その映画であなたも泣きそうになりましたか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "強い風で、傘が壊れそうになりました。",
@@ -18142,7 +18281,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tsumori": {
@@ -18929,6 +19072,10 @@
           {
             "japanese": "よく弟と庭で遊んだものだ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "庭で弟とよく遊んだものだ。",
+            "kind": "valid"
           }
         ]
       },
@@ -18968,7 +19115,12 @@
           "okashi",
           "tsukuru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "祖母はお菓子をよく作ったものだ。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "大学ではよく図書館で寝たものです。",
@@ -19037,7 +19189,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "bakari": {
@@ -19696,6 +19852,10 @@
           {
             "japanese": "お茶が熱いうちに飲んだ方がいいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "お茶は熱いうちに飲んだ方がいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -19845,7 +20005,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tabi-ni": {
@@ -19947,6 +20111,10 @@
           {
             "japanese": "私は彼が話すたびに笑う。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼が話すたびに、笑う。",
+            "kind": "valid"
           }
         ]
       },
@@ -20035,7 +20203,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "baai": {
@@ -20762,6 +20934,10 @@
           {
             "japanese": "兄は忙しいから、弟が兄の代わりに働きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "兄が忙しいですから、兄の代わりに弟が働きます。",
+            "kind": "valid"
           }
         ]
       },
@@ -20872,7 +21048,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "kawari-ni-formal": {
@@ -20996,7 +21176,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "toshite": {
