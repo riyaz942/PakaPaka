@@ -181,8 +181,7 @@ validate. From the **repo root**:
 
 ```bash
 # 1. inline the new lesson markdown into the grammar JSON + add furigana
-#    (from curriculum/_build: .venv/bin/python generate.py — it builds every level;
-#     add --report-pool to print grammar pool failures and continue)
+#    (from curriculum/_build: .venv/bin/python generate.py — it builds every level)
 # 2. validate + compile
 npm run validate-schema
 npm run compile-curriculum

@@ -189,15 +189,6 @@ class GrammarLevelTest(unittest.TestCase):
                 generate.check_pool()
         self.assertIn("kara-because", str(raised.exception))
 
-    def test_report_pool_prints_a_failing_pool_and_goes_on(self):
-        import io
-        from unittest import mock
-        out = io.StringIO()
-        with mock.patch.object(generate.pool_check, "check_level", return_value=self.FAILING), \
-             mock.patch("sys.stdout", out):
-            generate.check_pool(report_pool=True)
-        self.assertIn("kara-because", out.getvalue())
-
 
 from unittest import mock  # noqa: E402
 

@@ -92,8 +92,7 @@ Step 5: Regenerate
 
 .venv/bin/python generate.py
 
-(`generate.py` builds every level and takes no level flag. Add `--report-pool`
-to print the pool failures and continue, until every point passes.)
+(`generate.py` builds every level and takes no level flag.)
 
 Do not run validate-schema or compile-curriculum here; run them once from the
 repo root after the last session.

@@ -16,8 +16,7 @@ dataset holds, is a build error: re-run ladder.py.
 The words a learner knows at a level are the words at or below it: their
 readings override the tokenizer, and a passage links every one it contains.
 
---report-pool prints grammar pool failures and continues; without it a failing
-pool exits 1.
+A failing grammar pool exits 1.
 
 Cross-references (grammar vocabulary_slugs, example vocabulary_slugs,
 dependency edges) are validated against every item slug; unresolved references
@@ -1086,7 +1085,7 @@ def build_grammar_point(slug, pool_entry):
     return _with_level(item, ladder, _global_order(ladder))
 
 
-def generate(report_pool=False):
+def generate():
     """All five item files, from every source dataset."""
     from n4_readings import N4_READINGS
     from n5_readings import N5_READINGS
@@ -1140,30 +1139,24 @@ def generate(report_pool=False):
                 passage_ladder, passage_items)
     print(f"Generated {len(radicals)} radicals, {len(kanji)} kanji, {len(vocab_items)} words, "
           f"{len(grammar_items)} grammar points and {len(passage_items)} passages.")
-    check_pool(report_pool)
+    check_pool()
 
 
-def check_pool(report_pool=False):
+def check_pool():
     """Grammar Read + Build cards need every point's pool to pass (spec §4.4).
-    A failure exits 1, or with `report_pool` is printed and the build goes on."""
+    A failure exits 1."""
     failing = {slug: errs for slug, errs in pool_check.check_level().items() if errs}
     if not failing:
         return
     lines = [f"{slug}: {errs[0]}" for slug, errs in failing.items()]
     message = (f"grammar pool fails for {len(failing)} point(s) — run "
                "generate_content.check_grammar_pool for the full report:\n" + "\n".join(lines))
-    if not report_pool:
-        raise SystemExit(message)
-    print(message)
+    raise SystemExit(message)
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--report-pool", action="store_true",
-                        help="print grammar pool failures and continue (until the "
-                             "ladder grammar content is in)")
-    args = parser.parse_args()
-    generate(report_pool=args.report_pool)
+    argparse.ArgumentParser().parse_args()
+    generate()
 
 
 if __name__ == "__main__":

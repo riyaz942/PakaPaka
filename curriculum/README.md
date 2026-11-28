@@ -59,14 +59,13 @@ that replaced it.
 
 ```bash
 curriculum/_build/.venv/bin/python curriculum/_build/ladder.py   # only after a dataset or levels.json change
-curriculum/_build/.venv/bin/python curriculum/_build/generate.py --report-pool
+curriculum/_build/.venv/bin/python curriculum/_build/generate.py
 curriculum/_build/.venv/bin/python curriculum/_build/generate_deps.py
 ```
 
 `generate.py` writes all five item files. It exits 1 when `ladder.json` and the datasets do not
 name the same items (re-run `ladder.py`), or when a grammar point's sentence pool fails the pool
-check; `--report-pool` prints the pool failures and goes on, until the ladder grammar content is
-in. CI runs the last two commands and fails when they change a committed file.
+check. CI runs the last two commands and fails when they change a committed file.
 
 ### Authoring queue
 
