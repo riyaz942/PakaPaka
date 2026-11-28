@@ -179002,17 +179002,17 @@
           ]
         },
         {
-          "japanese": "約束を忘れそうになりました。",
-          "english": "I nearly forgot the appointment.",
+          "japanese": "名前を忘れそうになりました。",
+          "english": "I nearly forgot the name.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "yakusoku",
+            "namae",
             "wasureru"
           ],
-          "furigana": "約[やく]束[そく]を忘[わす]れそうになりました。",
+          "furigana": "名[な]前[まえ]を忘[わす]れそうになりました。",
           "word_spans": [
             {
-              "vocabulary_slug": "yakusoku",
+              "vocabulary_slug": "namae",
               "start": 0,
               "end": 2
             },
@@ -179031,10 +179031,10 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "約束",
-              "reading": "やくそく",
+              "surface": "名前",
+              "reading": "なまえ",
               "role": "word",
-              "vocabulary_slug": "yakusoku",
+              "vocabulary_slug": "namae",
               "in_grammar": false
             },
             {
@@ -179059,7 +179059,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は約[やく]束[そく]を忘[わす]れそうになりました。",
+              "furigana": "私[わたし]は名[な]前[まえ]を忘[わす]れそうになりました。",
               "kind": "valid",
               "units": [
                 {
@@ -179075,10 +179075,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "約束",
-                  "reading": "やくそく",
+                  "surface": "名前",
+                  "reading": "なまえ",
                   "role": "word",
-                  "vocabulary_slug": "yakusoku",
+                  "vocabulary_slug": "namae",
                   "in_grammar": false
                 },
                 {
@@ -179196,39 +179196,39 @@
           ]
         },
         {
-          "japanese": "財布を無くしそうになりました。",
-          "english": "I nearly lost my wallet.",
+          "japanese": "鍵を無くしそうになりました。",
+          "english": "I nearly lost my key.",
           "sort_order": 5,
           "vocabulary_slugs": [
-            "saifu",
+            "kagi",
             "nakusu"
           ],
-          "furigana": "財[さい]布[ふ]を無[な]くしそうになりました。",
+          "furigana": "鍵[かぎ]を無[な]くしそうになりました。",
           "word_spans": [
             {
-              "vocabulary_slug": "saifu",
+              "vocabulary_slug": "kagi",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
               "vocabulary_slug": "nakusu",
-              "start": 3,
-              "end": 6,
+              "start": 2,
+              "end": 5,
               "surface_form": "無くし",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 14
+            "start": 5,
+            "end": 13
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "財布",
-              "reading": "さいふ",
+              "surface": "鍵",
+              "reading": "かぎ",
               "role": "word",
-              "vocabulary_slug": "saifu",
+              "vocabulary_slug": "kagi",
               "in_grammar": false
             },
             {
@@ -179253,7 +179253,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は財[さい]布[ふ]を無[な]くしそうになりました。",
+              "furigana": "私[わたし]は鍵[かぎ]を無[な]くしそうになりました。",
               "kind": "valid",
               "units": [
                 {
@@ -179269,10 +179269,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "財布",
-                  "reading": "さいふ",
+                  "surface": "鍵",
+                  "reading": "かぎ",
                   "role": "word",
-                  "vocabulary_slug": "saifu",
+                  "vocabulary_slug": "kagi",
                   "in_grammar": false
                 },
                 {
@@ -179897,16 +179897,16 @@
           ]
         },
         {
-          "japanese": "弟とよく公園で遊んだものだ。",
-          "english": "My little brother and I used to play in the park a lot.",
+          "japanese": "弟とよく庭で遊んだものだ。",
+          "english": "My little brother and I used to play in the garden a lot.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "otouto",
             "yoku",
-            "kouen",
+            "niwa",
             "asobu"
           ],
-          "furigana": "弟[おとうと]とよく公[こう]園[えん]で遊[あそ]んだものだ。",
+          "furigana": "弟[おとうと]とよく庭[にわ]で遊[あそ]んだものだ。",
           "word_spans": [
             {
               "vocabulary_slug": "otouto",
@@ -179919,21 +179919,21 @@
               "end": 4
             },
             {
-              "vocabulary_slug": "kouen",
+              "vocabulary_slug": "niwa",
               "start": 4,
-              "end": 6
+              "end": 5
             },
             {
               "vocabulary_slug": "asobu",
-              "start": 7,
-              "end": 10,
+              "start": 6,
+              "end": 9,
               "surface_form": "遊んだ",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 10,
-            "end": 12
+            "start": 9,
+            "end": 11
           },
           "register": "plain",
           "answer_units": [
@@ -179958,10 +179958,10 @@
               "in_grammar": false
             },
             {
-              "surface": "公園",
-              "reading": "こうえん",
+              "surface": "庭",
+              "reading": "にわ",
               "role": "word",
-              "vocabulary_slug": "kouen",
+              "vocabulary_slug": "niwa",
               "in_grammar": false
             },
             {
@@ -179986,7 +179986,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "弟[おとうと]と公[こう]園[えん]でよく遊[あそ]んだものだ。",
+              "furigana": "弟[おとうと]と庭[にわ]でよく遊[あそ]んだものだ。",
               "kind": "valid",
               "units": [
                 {
@@ -180003,10 +180003,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "公園",
-                  "reading": "こうえん",
+                  "surface": "庭",
+                  "reading": "にわ",
                   "role": "word",
-                  "vocabulary_slug": "kouen",
+                  "vocabulary_slug": "niwa",
                   "in_grammar": false
                 },
                 {
@@ -180038,7 +180038,7 @@
               ]
             },
             {
-              "furigana": "よく弟[おとうと]と公[こう]園[えん]で遊[あそ]んだものだ。",
+              "furigana": "よく弟[おとうと]と庭[にわ]で遊[あそ]んだものだ。",
               "kind": "valid",
               "units": [
                 {
@@ -180062,10 +180062,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "公園",
-                  "reading": "こうえん",
+                  "surface": "庭",
+                  "reading": "にわ",
                   "role": "word",
-                  "vocabulary_slug": "kouen",
+                  "vocabulary_slug": "niwa",
                   "in_grammar": false
                 },
                 {
@@ -181459,45 +181459,45 @@
           ]
         },
         {
-          "japanese": "週末のうちに宿題をした。",
-          "english": "I got my homework done while it was still the weekend.",
+          "japanese": "夏のうちに、海で泳ぎたい。",
+          "english": "I want to swim in the sea while it's still summer.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "shuumatsu",
-            "shukudai",
-            "suru"
+            "natsu",
+            "umi",
+            "oyogu"
           ],
-          "furigana": "週[しゅう]末[まつ]のうちに宿[しゅく]題[だい]をした。",
+          "furigana": "夏[なつ]のうちに、海[うみ]で泳[およ]ぎたい。",
           "word_spans": [
             {
-              "vocabulary_slug": "shuumatsu",
+              "vocabulary_slug": "natsu",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "shukudai",
+              "vocabulary_slug": "umi",
               "start": 6,
-              "end": 8
+              "end": 7
             },
             {
-              "vocabulary_slug": "suru",
-              "start": 9,
-              "end": 11,
-              "surface_form": "した",
-              "inflection": "ta"
+              "vocabulary_slug": "oyogu",
+              "start": 8,
+              "end": 10,
+              "surface_form": "泳ぎ",
+              "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 3,
-            "end": 6
+            "start": 2,
+            "end": 5
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "週末",
-              "reading": "しゅうまつ",
+              "surface": "夏",
+              "reading": "なつ",
               "role": "word",
-              "vocabulary_slug": "shuumatsu",
+              "vocabulary_slug": "natsu",
               "in_grammar": false
             },
             {
@@ -181513,49 +181513,36 @@
               "in_grammar": true
             },
             {
-              "surface": "宿題",
-              "reading": "しゅくだい",
+              "surface": "海",
+              "reading": "うみ",
               "role": "word",
-              "vocabulary_slug": "shukudai",
+              "vocabulary_slug": "umi",
               "in_grammar": false
             },
             {
-              "surface": "を",
-              "reading": "を",
+              "surface": "で",
+              "reading": "で",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "した",
-              "reading": "した",
+              "surface": "泳ぎたい",
+              "reading": "およぎたい",
               "role": "word",
-              "vocabulary_slug": "suru",
+              "vocabulary_slug": "oyogu",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "宿[しゅく]題[だい]を週[しゅう]末[まつ]のうちにした。",
+              "furigana": "夏[なつ]のうちに海[うみ]で泳[およ]ぎたい。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "宿題",
-                  "reading": "しゅくだい",
+                  "surface": "夏",
+                  "reading": "なつ",
                   "role": "word",
-                  "vocabulary_slug": "shukudai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "週末",
-                  "reading": "しゅうまつ",
-                  "role": "word",
-                  "vocabulary_slug": "shuumatsu",
+                  "vocabulary_slug": "natsu",
                   "in_grammar": false
                 },
                 {
@@ -181571,10 +181558,23 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "した",
-                  "reading": "した",
+                  "surface": "海",
+                  "reading": "うみ",
                   "role": "word",
-                  "vocabulary_slug": "suru",
+                  "vocabulary_slug": "umi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "泳ぎたい",
+                  "reading": "およぎたい",
+                  "role": "word",
+                  "vocabulary_slug": "oyogu",
                   "in_grammar": false
                 }
               ]
@@ -183937,51 +183937,51 @@
           ]
         },
         {
-          "japanese": "試験のたびに、弟はあまり寝ない。",
-          "english": "Every time there's an exam, my younger brother hardly sleeps.",
+          "japanese": "テストのたびに、弟はあまり寝ない。",
+          "english": "Every time there's a test, my younger brother hardly sleeps.",
           "sort_order": 7,
           "vocabulary_slugs": [
-            "shiken",
+            "tesuto",
             "otouto",
             "amari",
             "neru"
           ],
-          "furigana": "試[し]験[けん]のたびに、弟[おとうと]はあまり寝[ね]ない。",
+          "furigana": "テストのたびに、弟[おとうと]はあまり寝[ね]ない。",
           "word_spans": [
             {
-              "vocabulary_slug": "shiken",
+              "vocabulary_slug": "tesuto",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "otouto",
-              "start": 7,
-              "end": 8
+              "start": 8,
+              "end": 9
             },
             {
               "vocabulary_slug": "amari",
-              "start": 9,
-              "end": 12
+              "start": 10,
+              "end": 13
             },
             {
               "vocabulary_slug": "neru",
-              "start": 12,
-              "end": 15,
+              "start": 13,
+              "end": 16,
               "surface_form": "寝ない",
               "inflection": "nai"
             }
           ],
           "grammar_span": {
-            "start": 3,
-            "end": 6
+            "start": 4,
+            "end": 7
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "試験",
-              "reading": "しけん",
+              "surface": "テスト",
+              "reading": "テスト",
               "role": "word",
-              "vocabulary_slug": "shiken",
+              "vocabulary_slug": "tesuto",
               "in_grammar": false
             },
             {
@@ -184026,7 +184026,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "弟[おとうと]は試[し]験[けん]のたびに、あまり寝[ね]ない。",
+              "furigana": "弟[おとうと]はテストのたびに、あまり寝[ね]ない。",
               "kind": "valid",
               "units": [
                 {
@@ -184043,10 +184043,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "試験",
-                  "reading": "しけん",
+                  "surface": "テスト",
+                  "reading": "テスト",
                   "role": "word",
-                  "vocabulary_slug": "shiken",
+                  "vocabulary_slug": "tesuto",
                   "in_grammar": false
                 },
                 {
@@ -185832,51 +185832,51 @@
           ]
         },
         {
-          "japanese": "ペンの代わりに、鉛筆を使ってもいいですか。",
-          "english": "May I use a pencil instead of a pen?",
+          "japanese": "スプーンの代わりに、箸を使ってもいいですか。",
+          "english": "May I use chopsticks instead of a spoon?",
           "sort_order": 9,
           "vocabulary_slugs": [
-            "pen",
-            "enpitsu",
+            "supuun",
+            "hashi-chopsticks",
             "tsukau",
             "ii"
           ],
-          "furigana": "ペンの代[か]わりに、鉛[えん]筆[ぴつ]を使[つか]ってもいいですか。",
+          "furigana": "スプーンの代[か]わりに、箸[はし]を使[つか]ってもいいですか。",
           "word_spans": [
             {
-              "vocabulary_slug": "pen",
+              "vocabulary_slug": "supuun",
               "start": 0,
-              "end": 2
+              "end": 4
             },
             {
-              "vocabulary_slug": "enpitsu",
-              "start": 8,
-              "end": 10
+              "vocabulary_slug": "hashi-chopsticks",
+              "start": 10,
+              "end": 11
             },
             {
               "vocabulary_slug": "tsukau",
-              "start": 11,
-              "end": 14,
+              "start": 12,
+              "end": 15,
               "surface_form": "使って",
               "inflection": "te"
             },
             {
               "vocabulary_slug": "ii",
-              "start": 15,
-              "end": 17
+              "start": 16,
+              "end": 18
             }
           ],
           "grammar_span": {
-            "start": 3,
-            "end": 7
+            "start": 5,
+            "end": 9
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "ペン",
-              "reading": "ペン",
+              "surface": "スプーン",
+              "reading": "スプーン",
               "role": "word",
-              "vocabulary_slug": "pen",
+              "vocabulary_slug": "supuun",
               "in_grammar": false
             },
             {
@@ -185892,10 +185892,10 @@
               "in_grammar": true
             },
             {
-              "surface": "鉛筆",
-              "reading": "えんぴつ",
+              "surface": "箸",
+              "reading": "はし",
               "role": "word",
-              "vocabulary_slug": "enpitsu",
+              "vocabulary_slug": "hashi-chopsticks",
               "in_grammar": false
             },
             {
@@ -185933,14 +185933,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "鉛[えん]筆[ぴつ]をペンの代[か]わりに使[つか]ってもいいですか。",
+              "furigana": "箸[はし]をスプーンの代[か]わりに使[つか]ってもいいですか。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "鉛筆",
-                  "reading": "えんぴつ",
+                  "surface": "箸",
+                  "reading": "はし",
                   "role": "word",
-                  "vocabulary_slug": "enpitsu",
+                  "vocabulary_slug": "hashi-chopsticks",
                   "in_grammar": false
                 },
                 {
@@ -185950,10 +185950,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "ペン",
-                  "reading": "ペン",
+                  "surface": "スプーン",
+                  "reading": "スプーン",
                   "role": "word",
-                  "vocabulary_slug": "pen",
+                  "vocabulary_slug": "supuun",
                   "in_grammar": false
                 },
                 {
