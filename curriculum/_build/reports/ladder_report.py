@@ -9,7 +9,11 @@ the rule-2 breaches (must be zero), the radicals no kanji uses, and the
 `content_breaks` as their "done" check.
 
 A sentence is "above level" when one of its `vocabulary_slugs` sits at a level
-after its owner's. `vocab_mnemonics_without_kanji` counts the words whose mnemonic does not name
+after its owner's. A grammar sentence's word that is a conjugated form of the
+point (`GRAMMAR_FORM_WORDS`: 買える for potential) does not count when it is in
+the grammar span (overlaps it, or ends where it starts: 話せるようになる) and its
+base verb is at or below the point's level. The grammar sentences are the built
+ones in `grammar/items.json` (the `pool.json` sentences with their spans). `vocab_mnemonics_without_kanji` counts the words whose mnemonic does not name
 every kanji of the word; `kanji_mnemonics_radical_mismatch` the kanji whose
 mnemonic names a radical nobody teaches by that name, or teaches later; and
 `radical_mnemonics_part_later` the radicals built from a part taught later
@@ -48,6 +52,17 @@ TARGET_LEVEL = 20
 #: Levels 2 to TARGET_LEVEL need this many reading passages each.
 PASSAGES_PER_LEVEL = 3
 EXAMPLES = 10
+
+#: Grammar point -> {word slug: base verb slug}: vocabulary entries that are a
+#: conjugated form of the point.
+GRAMMAR_FORM_WORDS = {
+    "potential": {"kaeru-potential": "kau-v", "koreru": "kuru-v", "noreru": "noru",
+                  "aeru-potential": "au"},
+    "passive": {"homerareru": "homeru"},
+    "causative-passive": {"matasareru": "matsu"},
+    "youninaru": {"hanaseru": "hanasu-v", "ikeru": "iku-v", "oyogeru": "oyogu",
+                  "noreru": "noru"},
+}
 
 #: content_breaks key -> (type, what breaks, when): the spec §7.6 columns.
 BREAKS = {
@@ -108,6 +123,18 @@ def break_lists(ladder, sidecars):
         return [f"{s} ({level('vocabulary', s)})" for s in slugs
                 if level("vocabulary", s) > owner_level]
 
+    def form_words(point, s, owner_level):
+        """Words of `s` that are the point's own conjugated form, in its grammar
+        span, with the base verb at or below the point's level."""
+        forms = GRAMMAR_FORM_WORDS.get(point, {})
+        span = s.get("grammar_span")
+        if not span:
+            return set()
+        return {w["vocabulary_slug"] for w in s.get("word_spans", [])
+                if w["vocabulary_slug"] in forms
+                and w["start"] < span["end"] and w["end"] >= span["start"]
+                and level("vocabulary", forms[w["vocabulary_slug"]]) <= owner_level}
+
     found = {key: [] for key in BREAKS}
 
     def sentences(key, kind, owners, field):
@@ -115,7 +142,8 @@ def break_lists(ladder, sidecars):
             n = level(kind, slug)
             readable = 0
             for s in entry[field]:
-                words = later_words(s["vocabulary_slugs"], n)
+                exempt = form_words(slug, s, n) if kind == "grammar" else set()
+                words = later_words([v for v in s["vocabulary_slugs"] if v not in exempt], n)
                 if words:
                     found[key].append((n, slug, f"{slug}: {s['japanese']} — {', '.join(words)}"))
                 else:
@@ -222,7 +250,9 @@ def load_sidecars():
     kanji_mnemonics = load(path("kanji", "mnemonics.json"))
     radical_mnemonics = load(path("radicals", "mnemonics.json"))
     return {
-        "grammar_pool": load(path("grammar", "pool.json")),
+        "grammar_pool": {g["slug"]: {"sentences": g["example_sentences"]}
+                         for g in load(path("grammar", "items.json"))["items"]
+                         if g.get("example_sentences")},
         "grammar_links": {g["slug"]: g["vocabulary_slugs"] for g in N5_GRAMMAR + N4_GRAMMAR},
         "vocab_examples": load(path("vocabulary", "examples.json")),
         "vocab_mnemonics": vocab_mnemonics,

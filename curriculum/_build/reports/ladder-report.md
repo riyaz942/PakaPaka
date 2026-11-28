@@ -135,7 +135,7 @@ None.
 
 | Type | What breaks | Count | When |
 | --- | --- | ---: | --- |
-| Grammar | Example sentences that use a word above the point's level (`grammar/pool.json`) (`grammar_sentences_above_level`) | 20 | Before release |
+| Grammar | Example sentences that use a word above the point's level (`grammar/pool.json`) (`grammar_sentences_above_level`) | 10 | Before release |
 | Grammar | Points with fewer than 2 example sentences that use only words at or below the point's level (`grammar_points_under_2_readable`) | 0 | Before release |
 | Grammar | Points that fail the sentence pool gate (`check_grammar_pool`) (`grammar_points_failing_pool`) | 0 | Before release |
 | Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 0 | Before release |
@@ -166,7 +166,7 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 | `vocab_examples_above_level` | 763 |
 | `vocab_mnemonics_pending` | 378 |
 
-### `grammar_sentences_above_level` (20)
+### `grammar_sentences_above_level` (10)
 
 - level 2: ga: どれがいいですか。 — ii (5)
 - level 4: ne-tag: このかばんは大きいですね。 — ookii (5)
@@ -176,9 +176,8 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 - level 10: deshou: 明日は暑いでしょう。 — atsui-hot (14)
 - level 12: sugiru: 今日は暑すぎますね。 — atsui-hot (14)
 - level 13: potential: この服はまだ着られる？ — kiru-wear (15)
-- level 13: potential: 傘が買える。 — kaeru-potential (15)
-- level 13: potential: 友達に会える。 — aeru-potential (15)
-- … and 10 more
+- level 15: youda: 誰も家にいないようだ。 — dare-mo (19)
+- level 23: nitotte: 外国人にとって、漢字は覚えにくい。 — kanji-word (24)
 
 ### `grammar_points_under_2_readable` (0)
 

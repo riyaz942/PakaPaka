@@ -63,6 +63,37 @@ class ContentBreaksTest(unittest.TestCase):
         }))
         self.assertEqual(breaks["grammar_points_under_2_readable"], 1)
 
+    def test_conjugated_form_word_in_grammar_span_is_not_above_level(self):
+        """買える (kaeru-potential, later) in the potential span does not count when
+        its base verb 買う is at or below the point; 着られる (kiru-wear, later) is
+        the base verb itself, and 会える counts when its base verb 会う is later."""
+        ladder = dict(LADDER, vocabulary={"w1": entry(1), "kau-v": entry(1), "au": entry(3),
+                                          "kaeru-potential": entry(3), "aeru-potential": entry(3),
+                                          "kiru-wear": entry(3), "hanasu-v": entry(1),
+                                          "hanaseru": entry(3)},
+                      grammar={"potential": entry(2), "youninaru": entry(2)})
+
+        def spanned(slugs_spans, grammar_span):
+            return {"japanese": "", "vocabulary_slugs": [s for s, _, _ in slugs_spans],
+                    "word_spans": [{"vocabulary_slug": s, "start": a, "end": b}
+                                   for s, a, b in slugs_spans],
+                    "grammar_span": {"start": grammar_span[0], "end": grammar_span[1]}}
+
+        breaks = ladder_report.content_breaks(ladder, sidecars(grammar_pool={
+            "potential": {"sentences": [
+                spanned([("w1", 0, 1), ("kaeru-potential", 2, 5)], (3, 5)),  # 傘が買える
+                spanned([("w1", 0, 1), ("kiru-wear", 2, 3)], (3, 6)),        # 服は着られる
+                spanned([("w1", 0, 2), ("aeru-potential", 3, 6)], (4, 6)),   # 友達に会える
+            ]},
+            # 話せるようになった: the potential word ends where the span starts.
+            "youninaru": {"sentences": [
+                spanned([("w1", 0, 3), ("hanaseru", 4, 7)], (7, 15)),
+                spanned([("w1", 0, 3), ("hanaseru", 4, 7)], (7, 15)),
+            ]},
+        }))
+        self.assertEqual(breaks["grammar_sentences_above_level"], 2)
+        self.assertEqual(breaks["grammar_points_under_2_readable"], 1)  # potential: 1 of 3
+
     def test_kanji_without_mnemonic_only_counts_levels_1_to_20(self):
         breaks = ladder_report.content_breaks(LADDER, sidecars(kanji_mnemonics={"k1": {"m": "x"}}))
         self.assertEqual(breaks["kanji_1_20_without_mnemonic"], 1)
