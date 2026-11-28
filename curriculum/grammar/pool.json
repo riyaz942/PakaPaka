@@ -10146,35 +10146,11 @@
     ],
     "sentences": [
       {
-        "japanese": "明日は雪かもしれません。",
-        "english": "It might snow tomorrow.",
-        "vocabulary_slugs": [
-          "ashita",
-          "yuki"
-        ]
-      },
-      {
-        "japanese": "彼は忙しいかもしれない。",
-        "english": "He might be busy.",
-        "vocabulary_slugs": [
-          "kare",
-          "isogashii"
-        ]
-      },
-      {
         "japanese": "彼は来ないかもしれません。",
         "english": "He might not come.",
         "vocabulary_slugs": [
           "kare",
           "kuru-v"
-        ]
-      },
-      {
-        "japanese": "これは高いかもしれません。",
-        "english": "This might be expensive.",
-        "vocabulary_slugs": [
-          "kore",
-          "takai-adj"
         ]
       },
       {
@@ -10195,67 +10171,87 @@
         ]
       },
       {
-        "japanese": "あれは犬かも。",
-        "english": "That over there might be a dog.",
+        "japanese": "明日は休むかもしれません。",
+        "english": "I might take tomorrow off.",
         "vocabulary_slugs": [
-          "are",
-          "inu"
+          "ashita",
+          "yasumu"
         ],
         "alternates": [
           {
-            "japanese": "あれは犬かもしれない。",
+            "japanese": "明日休むかもしれません。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "猫は大丈夫かもしれない。",
-        "english": "The cat might be okay.",
+        "japanese": "電車はもう出たかもしれない。",
+        "english": "The train may have already left.",
         "vocabulary_slugs": [
-          "neko",
-          "daijoubu"
-        ]
-      },
-      {
-        "japanese": "夜の間に猫が外に出たかもしれない。",
-        "english": "The cat may have gone outside during the night.",
-        "vocabulary_slugs": [
-          "yoru",
-          "aida",
-          "neko",
-          "soto",
+          "densha",
+          "mou",
           "deru-v"
+        ]
+      },
+      {
+        "japanese": "娘は医者になるかもしれません。",
+        "english": "My daughter might become a doctor.",
+        "vocabulary_slugs": [
+          "musume",
+          "isha",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "週末は暇かもしれません。",
+        "english": "I might be free this weekend.",
+        "vocabulary_slugs": [
+          "shuumatsu",
+          "hima"
+        ]
+      },
+      {
+        "japanese": "ペンを教室に落としたかもしれません。",
+        "english": "I may have dropped my pen in the classroom.",
+        "vocabulary_slugs": [
+          "pen",
+          "kyoushitsu",
+          "otosu"
         ],
         "alternates": [
           {
-            "japanese": "猫が夜の間に外に出たかもしれない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "夜の間に猫が外へ出たかもしれない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "猫は夜の間に外に出たかもしれない。",
+            "japanese": "教室にペンを落としたかもしれません。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "財布を家に忘れたかもしれません。",
-        "english": "I might have left my wallet at home.",
+        "japanese": "この水は冷たいかも。",
+        "english": "This water might be cold.",
         "vocabulary_slugs": [
-          "saifu",
-          "ie",
-          "wasureru"
+          "kono",
+          "mizu",
+          "tsumetai"
         ],
         "alternates": [
           {
-            "japanese": "家に財布を忘れたかもしれません。",
+            "japanese": "この水は冷たいかもしれない。",
             "kind": "valid"
-          },
+          }
+        ]
+      },
+      {
+        "japanese": "息子は今図書館にいるかもしれません。",
+        "english": "My son might be at the library now.",
+        "vocabulary_slugs": [
+          "musuko",
+          "ima",
+          "toshokan",
+          "iru-exist"
+        ],
+        "alternates": [
           {
-            "japanese": "私は財布を家に忘れたかもしれません。",
+            "japanese": "息子は今、図書館にいるかもしれません。",
             "kind": "valid"
           }
         ]
@@ -10264,11 +10260,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "to-iu": {
@@ -10637,15 +10629,6 @@
         ]
       },
       {
-        "japanese": "この服は高すぎます。",
-        "english": "These clothes are too expensive.",
-        "vocabulary_slugs": [
-          "kono",
-          "fuku",
-          "takai-adj"
-        ]
-      },
-      {
         "japanese": "昨日は飲みすぎた。",
         "english": "I drank too much yesterday.",
         "vocabulary_slugs": [
@@ -10664,38 +10647,12 @@
         ]
       },
       {
-        "japanese": "この部屋は静かすぎる。",
-        "english": "This room is too quiet.",
-        "vocabulary_slugs": [
-          "kono",
-          "heya",
-          "shizuka"
-        ]
-      },
-      {
         "japanese": "このコーヒーは熱すぎます。",
         "english": "This coffee is too hot.",
         "vocabulary_slugs": [
           "kono",
           "koohii",
           "atsui-obj"
-        ]
-      },
-      {
-        "japanese": "彼は働きすぎます。",
-        "english": "He works too much.",
-        "vocabulary_slugs": [
-          "kare",
-          "hataraku"
-        ]
-      },
-      {
-        "japanese": "この問題は難しすぎますか。",
-        "english": "Is this problem too difficult?",
-        "vocabulary_slugs": [
-          "kono",
-          "mondai",
-          "muzukashii"
         ]
       },
       {
@@ -10714,16 +10671,48 @@
           "kaban",
           "omoi"
         ]
+      },
+      {
+        "japanese": "このシャツは大きすぎます。",
+        "english": "This shirt is too big.",
+        "vocabulary_slugs": [
+          "kono",
+          "shatsu",
+          "ookii"
+        ]
+      },
+      {
+        "japanese": "彼の話は長すぎる。",
+        "english": "His stories go on too long.",
+        "vocabulary_slugs": [
+          "kare",
+          "hanashi",
+          "nagai-adj"
+        ]
+      },
+      {
+        "japanese": "このテストは易しすぎましたか。",
+        "english": "Was this test too easy?",
+        "vocabulary_slugs": [
+          "kono",
+          "tesuto",
+          "yasashii"
+        ]
+      },
+      {
+        "japanese": "弟はテレビを見すぎます。",
+        "english": "My younger brother watches too much TV.",
+        "vocabulary_slugs": [
+          "otouto",
+          "terebi",
+          "miru-v"
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hou-ga-ii": {
@@ -12865,16 +12854,20 @@
         ]
       },
       {
-        "japanese": "この町は賑やかじゃないですか。",
-        "english": "This town is lively, isn't it?",
+        "japanese": "この部屋は明るいじゃないですか。",
+        "english": "This room is bright, isn't it?",
         "vocabulary_slugs": [
           "kono",
-          "machi-v",
-          "nigiyaka"
+          "heya",
+          "akarui"
         ],
         "alternates": [
           {
-            "japanese": "この町、賑やかじゃないですか。",
+            "japanese": "この部屋、明るいじゃないですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋は明るいではないですか。",
             "kind": "valid"
           }
         ]
@@ -12903,16 +12896,16 @@
         ]
       },
       {
-        "japanese": "この辞書は便利じゃないですか。",
-        "english": "This dictionary is convenient, isn't it?",
+        "japanese": "彼女はコーヒーを飲まないじゃないですか。",
+        "english": "She doesn't drink coffee, you know.",
         "vocabulary_slugs": [
-          "kono",
-          "jisho",
-          "benri"
+          "kanojo",
+          "koohii",
+          "nomu-v"
         ],
         "alternates": [
           {
-            "japanese": "この辞書、便利じゃないですか。",
+            "japanese": "彼女はコーヒーを飲まないではないですか。",
             "kind": "valid"
           }
         ]
@@ -12954,18 +12947,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "この辞書は便利ではないですか。",
-          "new": "この辞書は便利じゃないですか。",
-          "reason": "Uses ではないですか, not the taught じゃないですか, and reads more like a genuine negative question."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tame-ni": {
@@ -13213,13 +13195,6 @@
     ],
     "sentences": [
       {
-        "japanese": "寒くなりました。",
-        "english": "It has become cold.",
-        "vocabulary_slugs": [
-          "samui"
-        ]
-      },
-      {
         "japanese": "日本語が上手になりました。",
         "english": "I've become good at Japanese.",
         "vocabulary_slugs": [
@@ -13229,83 +13204,6 @@
         "alternates": [
           {
             "japanese": "私は日本語が上手になりました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "元気になりました。",
-        "english": "I got better.",
-        "vocabulary_slugs": [
-          "genki"
-        ],
-        "alternates": [
-          {
-            "japanese": "私は元気になりました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "夏は暑くなる。",
-        "english": "Summer turns hot.",
-        "vocabulary_slugs": [
-          "natsu",
-          "atsui-hot"
-        ]
-      },
-      {
-        "japanese": "娘は医者になる。",
-        "english": "My daughter will be a doctor one day.",
-        "vocabulary_slugs": [
-          "musume",
-          "isha"
-        ],
-        "alternates": [
-          {
-            "japanese": "私の娘は医者になる。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "町は静かになりました。",
-        "english": "The town grew quiet.",
-        "vocabulary_slugs": [
-          "machi-v",
-          "shizuka"
-        ],
-        "alternates": [
-          {
-            "japanese": "町が静かになりました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "空が暗くなりました。",
-        "english": "The sky turned dark.",
-        "vocabulary_slugs": [
-          "sora",
-          "kurai"
-        ],
-        "alternates": [
-          {
-            "japanese": "空は暗くなりました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "勉強が好きになりました。",
-        "english": "I grew fond of studying.",
-        "vocabulary_slugs": [
-          "benkyou",
-          "suki"
-        ],
-        "alternates": [
-          {
-            "japanese": "私は勉強が好きになりました。",
             "kind": "valid"
           }
         ]
@@ -13323,16 +13221,85 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "空が明るくなりました。",
+        "english": "The sky has gotten bright.",
+        "vocabulary_slugs": [
+          "sora",
+          "akarui"
+        ]
+      },
+      {
+        "japanese": "彼は医者になりました。",
+        "english": "He became a doctor.",
+        "vocabulary_slugs": [
+          "kare",
+          "isha"
+        ]
+      },
+      {
+        "japanese": "歯が痛くなりました。",
+        "english": "My tooth started to hurt.",
+        "vocabulary_slugs": [
+          "ha-tooth",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "子供はすぐ大人になる。",
+        "english": "Children grow up fast.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "sugu",
+          "otona"
+        ]
+      },
+      {
+        "japanese": "お茶が冷たくなりました。",
+        "english": "The tea has gone cold.",
+        "vocabulary_slugs": [
+          "ocha",
+          "tsumetai"
+        ]
+      },
+      {
+        "japanese": "弟は来年会社員になる。",
+        "english": "My younger brother becomes an office worker next year.",
+        "vocabulary_slugs": [
+          "otouto",
+          "rainen",
+          "kaishain"
+        ],
+        "alternates": [
+          {
+            "japanese": "来年、弟は会社員になる。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "晩ご飯が遅くなりました。",
+        "english": "Dinner ended up late.",
+        "vocabulary_slugs": [
+          "bangohan",
+          "osoi"
+        ]
+      },
+      {
+        "japanese": "仕事がだんだん楽しくなりました。",
+        "english": "My job has gradually become fun.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "dandan",
+          "tanoshii"
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "moraru-ageru-kureru": {
