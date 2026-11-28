@@ -12641,10 +12641,6 @@
           {
             "japanese": "私はテレビを見ながら食べます。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私はテレビを見てから食べます。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -12669,58 +12665,51 @@
         ]
       },
       {
-        "japanese": "病院で雑誌を読みながら待ちました。",
-        "english": "I waited at the hospital while reading a magazine.",
+        "japanese": "病院で本を読みながら待ちました。",
+        "english": "I waited at the hospital while reading a book.",
         "vocabulary_slugs": [
           "byouin",
-          "zasshi",
+          "hon",
           "yomu",
           "matsu"
         ],
         "alternates": [
           {
-            "japanese": "雑誌を読みながら病院で待ちました。",
+            "japanese": "本を読みながら病院で待ちました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は病院で雑誌を読みながら待ちました。",
+            "japanese": "私は病院で本を読みながら待ちました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "歌いながら掃除しました。",
-        "english": "I cleaned while singing.",
+        "japanese": "歌いながら服を洗いました。",
+        "english": "I washed the clothes while singing.",
         "vocabulary_slugs": [
           "utau",
-          "souji-suru"
+          "fuku",
+          "arau"
         ],
         "alternates": [
           {
-            "japanese": "歌いながら掃除をしました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は歌いながら掃除しました。",
+            "japanese": "私は歌いながら服を洗いました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "運転しながら携帯を使いません。",
-        "english": "I don't use my phone while driving.",
+        "japanese": "運転しながら電話をかけません。",
+        "english": "I don't make phone calls while driving.",
         "vocabulary_slugs": [
           "unten-suru",
-          "keitai",
-          "tsukau"
+          "denwa",
+          "kakeru-call"
         ],
         "alternates": [
           {
-            "japanese": "運転をしながら携帯を使いません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は運転しながら携帯を使いません。",
+            "japanese": "私は運転しながら電話をかけません。",
             "kind": "valid"
           }
         ]
@@ -12774,11 +12763,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "janai-desu-ka": {
@@ -12997,33 +12982,30 @@
             "kind": "valid"
           },
           {
-            "japanese": "日本語を勉強するため、日本に来ました。",
-            "kind": "valid"
-          },
-          {
             "japanese": "私は日本語を勉強するために、日本へ来ました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は日本語を勉強するために、日本に来ました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "家族のために働きます。",
-        "english": "I work for my family.",
+        "japanese": "会議のために、書類を作りました。",
+        "english": "I made the documents for the meeting.",
         "vocabulary_slugs": [
-          "kazoku",
-          "hataraku"
+          "kaigi",
+          "shorui",
+          "tsukuru"
         ],
         "alternates": [
           {
-            "japanese": "家族のため、働きます。",
+            "japanese": "会議のため、書類を作りました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は家族のために働きます。",
+            "japanese": "書類を会議のために作りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は会議のために、書類を作りました。",
             "kind": "valid"
           }
         ]
@@ -13072,10 +13054,6 @@
             "kind": "valid"
           },
           {
-            "japanese": "新しい車を買うため、仕事します。",
-            "kind": "valid"
-          },
-          {
             "japanese": "私は新しい車を買うために、仕事をします。",
             "kind": "valid"
           }
@@ -13096,10 +13074,6 @@
           },
           {
             "japanese": "カメラを旅行のために買いました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は旅行のために、カメラを買いました。",
             "kind": "valid"
           },
           {
@@ -13156,20 +13130,20 @@
         ]
       },
       {
-        "japanese": "子供のために、お酒を飲みません。",
-        "english": "For my child's sake, I don't drink alcohol.",
+        "japanese": "子供のために、ビールを飲みません。",
+        "english": "For my child's sake, I don't drink beer.",
         "vocabulary_slugs": [
           "kodomo-v",
-          "osake",
+          "biiru",
           "nomu-v"
         ],
         "alternates": [
           {
-            "japanese": "子供のため、お酒を飲みません。",
+            "japanese": "子供のため、ビールを飲みません。",
             "kind": "valid"
           },
           {
-            "japanese": "私は子供のために、お酒を飲みません。",
+            "japanese": "私は子供のために、ビールを飲みません。",
             "kind": "valid"
           }
         ]
@@ -13178,11 +13152,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "naru-become": {
@@ -13312,24 +13282,20 @@
     ],
     "sentences": [
       {
-        "japanese": "友達に本をあげました。",
-        "english": "I gave a book to my friend.",
+        "japanese": "妹に本をあげました。",
+        "english": "I gave a book to my younger sister.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "imouto",
           "hon",
           "ageru"
         ],
         "alternates": [
           {
-            "japanese": "本を友達にあげました。",
+            "japanese": "本を妹にあげました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は友達に本をあげました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は本を友達にあげました。",
+            "japanese": "私は妹に本をあげました。",
             "kind": "valid"
           }
         ]
@@ -13354,92 +13320,72 @@
           {
             "japanese": "母は私にかばんをくれました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "母がかばんを私にくれました。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "先生に辞書をもらいました。",
-        "english": "I received a dictionary from my teacher.",
+        "japanese": "父にお金をもらいました。",
+        "english": "I got money from my father.",
         "vocabulary_slugs": [
-          "sensei",
-          "jisho",
+          "chichi",
+          "okane",
           "morau"
         ],
         "alternates": [
           {
-            "japanese": "先生から辞書をもらいました。",
+            "japanese": "父からお金をもらいました。",
             "kind": "valid"
           },
           {
-            "japanese": "辞書を先生にもらいました。",
+            "japanese": "お金を父にもらいました。",
             "kind": "valid"
           },
           {
-            "japanese": "辞書を先生からもらいました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は先生に辞書をもらいました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は先生から辞書をもらいました。",
+            "japanese": "私は父にお金をもらいました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "私は妹にお菓子をあげる。",
-        "english": "I give sweets to my younger sister.",
+        "japanese": "私は弟に自転車をあげる。",
+        "english": "I give my bicycle to my younger brother.",
         "vocabulary_slugs": [
           "watashi",
-          "imouto",
-          "okashi",
+          "otouto",
+          "jitensha",
           "ageru"
         ],
         "alternates": [
           {
-            "japanese": "妹にお菓子をあげる。",
+            "japanese": "弟に自転車をあげる。",
             "kind": "valid"
           },
           {
-            "japanese": "私はお菓子を妹にあげる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "お菓子を妹にあげる。",
+            "japanese": "私は自転車を弟にあげる。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "友達が私に辞書をくれる。",
-        "english": "A friend gives me a dictionary.",
+        "japanese": "姉が私にシャツをくれる。",
+        "english": "My older sister gives me a shirt.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "ane",
           "watashi",
-          "jisho",
+          "shatsu",
           "kureru"
         ],
         "alternates": [
           {
-            "japanese": "友達が辞書をくれる。",
+            "japanese": "姉がシャツをくれる。",
             "kind": "valid"
           },
           {
-            "japanese": "友達は私に辞書をくれる。",
+            "japanese": "姉は私にシャツをくれる。",
             "kind": "valid"
           },
           {
-            "japanese": "友達が辞書を私にくれる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達は辞書をくれる。",
+            "japanese": "姉がシャツを私にくれる。",
             "kind": "valid"
           }
         ]
@@ -13463,39 +13409,23 @@
             "kind": "valid"
           },
           {
-            "japanese": "兄に時計をもらう。",
-            "kind": "valid"
-          },
-          {
             "japanese": "僕は時計を兄からもらう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "僕は時計を兄にもらう。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "彼女は友達に犬をもらう。",
-        "english": "She receives a dog from a friend.",
+        "japanese": "彼女は彼にカメラをあげました。",
+        "english": "She gave him a camera.",
         "vocabulary_slugs": [
           "kanojo",
-          "tomodachi",
-          "inu",
-          "morau"
+          "kare",
+          "kamera",
+          "ageru"
         ],
         "alternates": [
           {
-            "japanese": "彼女は友達から犬をもらう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女は犬を友達にもらう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女は犬を友達からもらう。",
+            "japanese": "彼女はカメラを彼にあげました。",
             "kind": "valid"
           }
         ]
@@ -13516,10 +13446,6 @@
           },
           {
             "japanese": "先生は手紙をくれる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先生が手紙をくれる。",
             "kind": "valid"
           },
           {
@@ -13547,15 +13473,23 @@
             "kind": "valid"
           },
           {
-            "japanese": "その花を誰からもらいましたか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "その花は誰にもらいましたか。",
-            "kind": "valid"
-          },
-          {
             "japanese": "その花は誰からもらいましたか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "あなたはお母さんに何をあげますか。",
+        "english": "What will you give your mother?",
+        "vocabulary_slugs": [
+          "anata",
+          "okaasan",
+          "nani",
+          "ageru"
+        ],
+        "alternates": [
+          {
+            "japanese": "お母さんに何をあげますか。",
             "kind": "valid"
           }
         ]
@@ -13564,11 +13498,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "noni": {
@@ -13581,43 +13511,35 @@
     ],
     "sentences": [
       {
-        "japanese": "昼ご飯を作ったのに、友達はもう食べました。",
-        "english": "Even though I made lunch, my friend had already eaten.",
+        "japanese": "昼ご飯を作ったのに、弟はもう食べました。",
+        "english": "Even though I made lunch, my younger brother had already eaten.",
         "vocabulary_slugs": [
           "hirugohan",
           "tsukuru",
-          "tomodachi",
+          "otouto",
           "mou",
           "taberu"
         ],
         "alternates": [
           {
-            "japanese": "昼ご飯を作ったのに、友達はもう食べていました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私が昼ご飯を作ったのに、友達はもう食べました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "昼ご飯を作ったのに、もう友達は食べました。",
+            "japanese": "昼ご飯を作ったのに、もう弟は食べました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "兄は英語が上手なのに、あまり話しません。",
-        "english": "Even though my older brother is good at English, he hardly speaks it.",
+        "japanese": "兄は料理が上手なのに、あまり作りません。",
+        "english": "Even though my older brother is good at cooking, he hardly ever cooks.",
         "vocabulary_slugs": [
           "ani",
-          "eigo",
+          "ryouri",
           "jouzu",
           "amari",
-          "hanasu-v"
+          "tsukuru"
         ],
         "alternates": [
           {
-            "japanese": "英語が上手なのに、兄はあまり話しません。",
+            "japanese": "料理が上手なのに、兄はあまり作りません。",
             "kind": "valid"
           }
         ]
@@ -13651,17 +13573,13 @@
         ]
       },
       {
-        "japanese": "約束したのに。",
-        "english": "And you promised...",
+        "japanese": "近いのに、どうしてタクシーに乗りますか。",
+        "english": "Why are you taking a taxi even though it's close?",
         "vocabulary_slugs": [
-          "yakusoku",
-          "suru"
-        ],
-        "alternates": [
-          {
-            "japanese": "約束をしたのに。",
-            "kind": "valid"
-          }
+          "chikai",
+          "doushite",
+          "takushii",
+          "noru"
         ]
       },
       {
@@ -13681,64 +13599,50 @@
           {
             "japanese": "私は毎日勉強したのに、全然分かりません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は毎日勉強をしたのに、全然分かりません。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "薬を飲んだのに、まだ頭が痛いです。",
-        "english": "Even though I took medicine, my head still hurts.",
+        "japanese": "薬を飲んだのに、まだ歯が痛いです。",
+        "english": "Even though I took medicine, my tooth still hurts.",
         "vocabulary_slugs": [
           "kusuri",
           "nomu-v",
           "mada",
-          "atama",
+          "ha-tooth",
           "itai"
         ],
         "alternates": [
           {
-            "japanese": "薬を飲んだのに、頭がまだ痛いです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は薬を飲んだのに、まだ頭が痛いです。",
+            "japanese": "薬を飲んだのに、歯がまだ痛いです。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "雨なのに、散歩するんですか。",
-        "english": "Are you going for a walk even though it is raining?",
+        "japanese": "風が強いのに、海で泳ぐんですか。",
+        "english": "You're swimming in the sea even though the wind is strong?",
         "vocabulary_slugs": [
-          "ame-v",
-          "sanpo-suru"
+          "kaze-wind",
+          "tsuyoi",
+          "umi",
+          "oyogu"
         ],
         "alternates": [
           {
-            "japanese": "雨なのに、散歩をするんですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "雨なのに、散歩するのですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "雨なのに、散歩をするのですか。",
+            "japanese": "風が強いのに、海で泳ぐのですか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "猫は小さいのに、よく食べます。",
-        "english": "The cat is small, but it eats a lot.",
+        "japanese": "この箱は小さいのに、重いです。",
+        "english": "This box is small, but it is heavy.",
         "vocabulary_slugs": [
-          "neko",
+          "kono",
+          "hako",
           "chiisai",
-          "yoku",
-          "taberu"
+          "omoi"
         ]
       },
       {
@@ -13761,18 +13665,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "雨なのに、散歩しますか。",
-          "new": "雨なのに、散歩するんですか。",
-          "reason": "Bare 〜ますか after のに reads like asking about a plan; surprised question needs のですか/んですか."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "souda-hearsay": {
