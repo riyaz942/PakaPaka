@@ -86578,6 +86578,57 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "私[わたし]は朝[あさ]ご飯[はん]はパンしか食[た]べませんでした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝ご飯",
+                  "reading": "あさごはん",
+                  "role": "word",
+                  "vocabulary_slug": "asagohan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "パン",
+                  "reading": "パン",
+                  "role": "word",
+                  "vocabulary_slug": "pan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しか",
+                  "reading": "しか",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "食べませんでした",
+                  "reading": "たべませんでした",
+                  "role": "word",
+                  "vocabulary_slug": "taberu",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -86695,6 +86746,45 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "赤[あか]ちゃんしか部屋[へや]にいませんでした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "赤ちゃん",
+                  "reading": "あかちゃん",
+                  "role": "word",
+                  "vocabulary_slug": "akachan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しか",
+                  "reading": "しか",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いませんでした",
+                  "reading": "いませんでした",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -86765,6 +86855,53 @@
               "role": "word",
               "vocabulary_slug": "wakaru",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "弟[おとうと]にはひらがなしか分[わ]かりません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ひらがな",
+                  "reading": "ひらがな",
+                  "role": "word",
+                  "vocabulary_slug": "hiragana",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しか",
+                  "reading": "しか",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "分かりません",
+                  "reading": "わかりません",
+                  "role": "word",
+                  "vocabulary_slug": "wakaru",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -86932,6 +87069,58 @@
                   "reading": "べんきょう",
                   "role": "word",
                   "vocabulary_slug": "benkyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しませんでした",
+                  "reading": "しませんでした",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "昨日[きのう]は少[すこ]ししか勉[べん]強[きょう]をしませんでした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "昨日",
+                  "reading": "きのう",
+                  "role": "word",
+                  "vocabulary_slug": "kinou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "少し",
+                  "reading": "すこし",
+                  "role": "word",
+                  "vocabulary_slug": "sukoshi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しか",
+                  "reading": "しか",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "勉強",
+                  "reading": "べんきょう",
+                  "role": "word",
+                  "vocabulary_slug": "benkyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -87301,6 +87490,56 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "あなたはラジオしか聞[き]かないんですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ラジオ",
+                  "reading": "ラジオ",
+                  "role": "word",
+                  "vocabulary_slug": "rajio",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しか",
+                  "reading": "しか",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "聞かない",
+                  "reading": "きかない",
+                  "role": "word",
+                  "vocabulary_slug": "kiku-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "んです",
+                  "reading": "んです",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -87371,6 +87610,59 @@
               "role": "word",
               "vocabulary_slug": "miru-v",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "私[わたし]の父[ちち]はテレビしか見[み]ません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "父",
+                  "reading": "ちち",
+                  "role": "word",
+                  "vocabulary_slug": "chichi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "テレビ",
+                  "reading": "テレビ",
+                  "role": "word",
+                  "vocabulary_slug": "terebi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しか",
+                  "reading": "しか",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "見ません",
+                  "reading": "みません",
+                  "role": "word",
+                  "vocabulary_slug": "miru-v",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -88034,6 +88326,110 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "毎[まい]日[にち]どれぐらい勉[べん]強[きょう]をしますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "毎日",
+                  "reading": "まいにち",
+                  "role": "word",
+                  "vocabulary_slug": "mainichi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "どれ",
+                  "reading": "どれ",
+                  "role": "word",
+                  "vocabulary_slug": "dore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ぐらい",
+                  "reading": "ぐらい",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "勉強",
+                  "reading": "べんきょう",
+                  "role": "word",
+                  "vocabulary_slug": "benkyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "します",
+                  "reading": "します",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "毎[まい]日[にち]どれくらい勉[べん]強[きょう]をしますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "毎日",
+                  "reading": "まいにち",
+                  "role": "word",
+                  "vocabulary_slug": "mainichi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "どれ",
+                  "reading": "どれ",
+                  "role": "word",
+                  "vocabulary_slug": "dore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "くらい",
+                  "reading": "くらい",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "勉強",
+                  "reading": "べんきょう",
+                  "role": "word",
+                  "vocabulary_slug": "benkyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "します",
+                  "reading": "します",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -88184,6 +88580,45 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "仕[し]事[ごと]が半[はん]分[ぶん]くらい終[お]わりました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "仕事",
+                  "reading": "しごと",
+                  "role": "word",
+                  "vocabulary_slug": "shigoto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "半分",
+                  "reading": "はんぶん",
+                  "role": "word",
+                  "vocabulary_slug": "hanbun",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "くらい",
+                  "reading": "くらい",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "終わりました",
+                  "reading": "おわりました",
+                  "role": "word",
+                  "vocabulary_slug": "owaru",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -88277,6 +88712,63 @@
                 {
                   "surface": "くらい",
                   "reading": "くらい",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "箱",
+                  "reading": "はこ",
+                  "role": "word",
+                  "vocabulary_slug": "hako",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "買いました",
+                  "reading": "かいました",
+                  "role": "word",
+                  "vocabulary_slug": "kau-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]はこれぐらいの箱[はこ]を買[か]いました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "これ",
+                  "reading": "これ",
+                  "role": "word",
+                  "vocabulary_slug": "kore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ぐらい",
+                  "reading": "ぐらい",
                   "role": "other",
                   "in_grammar": true
                 },
@@ -88842,6 +89334,108 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "あのぐらいの山[やま]は危[あぶ]なくありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あの",
+                  "reading": "あの",
+                  "role": "word",
+                  "vocabulary_slug": "ano",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ぐらい",
+                  "reading": "ぐらい",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "山",
+                  "reading": "やま",
+                  "role": "word",
+                  "vocabulary_slug": "yama-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "危なく",
+                  "reading": "あぶなく",
+                  "role": "word",
+                  "vocabulary_slug": "abunai",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "あのくらいの山[やま]は危[あぶ]なくありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あの",
+                  "reading": "あの",
+                  "role": "word",
+                  "vocabulary_slug": "ano",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "くらい",
+                  "reading": "くらい",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "山",
+                  "reading": "やま",
+                  "role": "word",
+                  "vocabulary_slug": "yama-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "危なく",
+                  "reading": "あぶなく",
+                  "role": "word",
+                  "vocabulary_slug": "abunai",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         }
@@ -88988,6 +89582,48 @@
             {
               "furigana": "昼[ひる]に食[た]べます。",
               "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]は昼[ひる]ごろ食[た]べます。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "昼",
+                  "reading": "ひる",
+                  "role": "word",
+                  "vocabulary_slug": "hiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ごろ",
+                  "reading": "ごろ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "食べます",
+                  "reading": "たべます",
+                  "role": "word",
+                  "vocabulary_slug": "taberu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は昼[ひる]に食[た]べます。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -89083,6 +89719,153 @@
                   "reading": "ころ",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "よく",
+                  "reading": "よく",
+                  "role": "word",
+                  "vocabulary_slug": "yoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "泳ぎました",
+                  "reading": "およぎました",
+                  "role": "word",
+                  "vocabulary_slug": "oyogu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "子[こ]供[ども]の頃[ころ]によく泳[およ]ぎました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "子供",
+                  "reading": "こども",
+                  "role": "word",
+                  "vocabulary_slug": "kodomo-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "頃",
+                  "reading": "ころ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "よく",
+                  "reading": "よく",
+                  "role": "word",
+                  "vocabulary_slug": "yoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "泳ぎました",
+                  "reading": "およぎました",
+                  "role": "word",
+                  "vocabulary_slug": "oyogu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は子[こ]供[ども]の頃[ころ]、よく泳[およ]ぎました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "子供",
+                  "reading": "こども",
+                  "role": "word",
+                  "vocabulary_slug": "kodomo-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "頃",
+                  "reading": "ころ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "よく",
+                  "reading": "よく",
+                  "role": "word",
+                  "vocabulary_slug": "yoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "泳ぎました",
+                  "reading": "およぎました",
+                  "role": "word",
+                  "vocabulary_slug": "oyogu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "子[こ]供[ども]の頃[ころ]、私[わたし]はよく泳[およ]ぎました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "子供",
+                  "reading": "こども",
+                  "role": "word",
+                  "vocabulary_slug": "kodomo-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "頃",
+                  "reading": "ころ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
                 },
                 {
                   "surface": "よく",
@@ -89771,6 +90554,51 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "先[せん]月[げつ]ごろに日本[にほん]に行[い]きました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先月",
+                  "reading": "せんげつ",
+                  "role": "word",
+                  "vocabulary_slug": "sengetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ごろ",
+                  "reading": "ごろ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "日本",
+                  "reading": "にほん",
+                  "role": "word",
+                  "vocabulary_slug": "nihon",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行きました",
+                  "reading": "いきました",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -89918,6 +90746,84 @@
                   "reading": "ころ",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "来ます",
+                  "reading": "きます",
+                  "role": "word",
+                  "vocabulary_slug": "kuru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "手[て]紙[がみ]が明後日[あさって]ごろ来[き]ます。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "手紙",
+                  "reading": "てがみ",
+                  "role": "word",
+                  "vocabulary_slug": "tegami",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "明後日",
+                  "reading": "あさって",
+                  "role": "word",
+                  "vocabulary_slug": "asatte",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ごろ",
+                  "reading": "ごろ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "来ます",
+                  "reading": "きます",
+                  "role": "word",
+                  "vocabulary_slug": "kuru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "明後日[あさって]ごろ手[て]紙[がみ]が来[き]ます。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "明後日",
+                  "reading": "あさって",
+                  "role": "word",
+                  "vocabulary_slug": "asatte",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ごろ",
+                  "reading": "ごろ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "手紙",
+                  "reading": "てがみ",
+                  "role": "word",
+                  "vocabulary_slug": "tegami",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
                 },
                 {
                   "surface": "来ます",
@@ -90113,6 +91019,51 @@
                   "reading": "ごろ",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "行きます",
+                  "reading": "いきます",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "来[らい]年[ねん]ごろに外[がい]国[こく]に行[い]きます。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "来年",
+                  "reading": "らいねん",
+                  "role": "word",
+                  "vocabulary_slug": "rainen",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ごろ",
+                  "reading": "ごろ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "外国",
+                  "reading": "がいこく",
+                  "role": "word",
+                  "vocabulary_slug": "gaikoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
                 },
                 {
                   "surface": "行きます",
@@ -90381,6 +91332,41 @@
             },
             {
               "furigana": "あまり分[わ]かりません。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]は全[ぜん]然[ぜん]分[わ]かりません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "全然",
+                  "reading": "ぜんぜん",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "分かりません",
+                  "reading": "わかりません",
+                  "role": "word",
+                  "vocabulary_slug": "wakaru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]はあまり分[わ]かりません。",
               "kind": "other_grammar"
             }
           ]
@@ -90707,6 +91693,49 @@
             },
             {
               "furigana": "この地[ち]図[ず]はあまり分[わ]かりません。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "この地[ち]図[ず]が全[ぜん]然[ぜん]分[わ]かりません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "地図",
+                  "reading": "ちず",
+                  "role": "word",
+                  "vocabulary_slug": "chizu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "全然",
+                  "reading": "ぜんぜん",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "分かりません",
+                  "reading": "わかりません",
+                  "role": "word",
+                  "vocabulary_slug": "wakaru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "この地[ち]図[ず]があまり分[わ]かりません。",
               "kind": "other_grammar"
             }
           ]
@@ -91103,6 +92132,84 @@
                   "reading": "ぜんぜん",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "知りませんでした",
+                  "reading": "しりませんでした",
+                  "role": "word",
+                  "vocabulary_slug": "shiru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "その話[はなし]を全[ぜん]然[ぜん]知[し]りませんでした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "その",
+                  "reading": "その",
+                  "role": "word",
+                  "vocabulary_slug": "sono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話",
+                  "reading": "はなし",
+                  "role": "word",
+                  "vocabulary_slug": "hanashi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "全然",
+                  "reading": "ぜんぜん",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "知りませんでした",
+                  "reading": "しりませんでした",
+                  "role": "word",
+                  "vocabulary_slug": "shiru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "全[ぜん]然[ぜん]その話[はなし]を知[し]りませんでした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "全然",
+                  "reading": "ぜんぜん",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "その",
+                  "reading": "その",
+                  "role": "word",
+                  "vocabulary_slug": "sono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話",
+                  "reading": "はなし",
+                  "role": "word",
+                  "vocabulary_slug": "hanashi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
                 },
                 {
                   "surface": "知りませんでした",
@@ -91638,6 +92745,41 @@
             {
               "furigana": "全[ぜん]然[ぜん]食[た]べません。",
               "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]はあまり食[た]べません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "あまり",
+                  "reading": "あまり",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "食べません",
+                  "reading": "たべません",
+                  "role": "word",
+                  "vocabulary_slug": "taberu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は全[ぜん]然[ぜん]食[た]べません。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -91784,6 +92926,41 @@
             },
             {
               "furigana": "全[ぜん]然[ぜん]分[わ]かりません。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]はあまり分[わ]かりません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "あまり",
+                  "reading": "あまり",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "分かりません",
+                  "reading": "わかりません",
+                  "role": "word",
+                  "vocabulary_slug": "wakaru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は全[ぜん]然[ぜん]分[わ]かりません。",
               "kind": "other_grammar"
             }
           ]
@@ -92579,6 +93756,57 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "ここから駅[えき]はあまり遠[とお]くありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここ",
+                  "reading": "ここ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "から",
+                  "reading": "から",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "駅",
+                  "reading": "えき",
+                  "role": "word",
+                  "vocabulary_slug": "eki",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "あまり",
+                  "reading": "あまり",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "遠く",
+                  "reading": "とおく",
+                  "role": "word",
+                  "vocabulary_slug": "tooi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -92867,6 +94095,84 @@
                   "reading": "を",
                   "role": "particle",
                   "in_grammar": false
+                },
+                {
+                  "surface": "見ませんでした",
+                  "reading": "みませんでした",
+                  "role": "word",
+                  "vocabulary_slug": "miru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]週[しゅう]あまりテレビを見[み]ませんでした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "あまり",
+                  "reading": "あまり",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "テレビ",
+                  "reading": "テレビ",
+                  "role": "word",
+                  "vocabulary_slug": "terebi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "見ませんでした",
+                  "reading": "みませんでした",
+                  "role": "word",
+                  "vocabulary_slug": "miru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]週[しゅう]テレビをあまり見[み]ませんでした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "テレビ",
+                  "reading": "テレビ",
+                  "role": "word",
+                  "vocabulary_slug": "terebi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "あまり",
+                  "reading": "あまり",
+                  "role": "other",
+                  "in_grammar": true
                 },
                 {
                   "surface": "見ませんでした",
