@@ -14828,56 +14828,48 @@
         ]
       },
       {
-        "japanese": "私は会議で英語を話させられる。",
-        "english": "At meetings I'm the one who gets made to speak English.",
+        "japanese": "私は会議で日本語を話させられる。",
+        "english": "At meetings I get made to speak Japanese.",
         "vocabulary_slugs": [
           "watashi",
           "kaigi",
-          "eigo",
+          "nihongo",
           "hanasu-v"
         ],
         "alternates": [
           {
-            "japanese": "私が会議で英語を話させられる。",
+            "japanese": "会議で日本語を話させられる。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "今日もまた残業させられる？",
-        "english": "Are you being made to work overtime again today?",
+        "japanese": "今日もまた仕事をさせられる？",
+        "english": "Are you being made to work again today?",
         "vocabulary_slugs": [
           "kyou",
           "mata",
-          "zangyou"
+          "shigoto"
         ],
         "alternates": [
           {
-            "japanese": "今日もまた残業をさせられる？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "また今日も残業させられる？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "また今日も残業をさせられる？",
+            "japanese": "また今日も仕事をさせられる？",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "みんなの前で歌わせられるのは嫌いです。",
-        "english": "I hate being made to sing in front of everyone.",
+        "japanese": "みんなの前で歌わせられるのは苦手です。",
+        "english": "I'm no good at being made to sing in front of everyone.",
         "vocabulary_slugs": [
           "minna",
           "mae",
           "utau",
-          "kirai"
+          "nigate"
         ],
         "alternates": [
           {
-            "japanese": "みんなの前で歌わせられるのが嫌いです。",
+            "japanese": "みんなの前で歌わせられるのが苦手です。",
             "kind": "valid"
           }
         ]
@@ -14892,33 +14884,21 @@
         ]
       },
       {
-        "japanese": "兄に重い荷物を運ばせられる。",
-        "english": "My older brother makes me carry the heavy luggage.",
+        "japanese": "兄に重い箱を運ばせられる。",
+        "english": "My older brother makes me carry the heavy box.",
         "vocabulary_slugs": [
           "ani",
           "omoi",
-          "nimotsu",
+          "hako",
           "hakobu"
         ],
         "alternates": [
           {
-            "japanese": "兄に重い荷物を運ばされる。",
+            "japanese": "兄に重い箱を運ばされる。",
             "kind": "valid"
           },
           {
-            "japanese": "重い荷物を兄に運ばせられる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は兄に重い荷物を運ばせられる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "重い荷物を兄に運ばされる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は兄に重い荷物を運ばされる。",
+            "japanese": "重い箱を兄に運ばせられる。",
             "kind": "valid"
           }
         ]
@@ -14934,17 +14914,17 @@
         ]
       },
       {
-        "japanese": "授業でいつも教科書を読ませられる。",
-        "english": "In class I'm always made to read from the textbook.",
+        "japanese": "教室でいつも教科書を読ませられる。",
+        "english": "In the classroom I'm always made to read from the textbook.",
         "vocabulary_slugs": [
-          "jugyou",
+          "kyoushitsu",
           "itsumo",
           "kyoukasho",
           "yomu"
         ],
         "alternates": [
           {
-            "japanese": "いつも授業で教科書を読ませられる。",
+            "japanese": "いつも教室で教科書を読ませられる。",
             "kind": "valid"
           }
         ]
@@ -14964,16 +14944,28 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "どうしていつも私が謝らせられるのですか。",
+        "english": "Why am I always the one who is made to apologize?",
+        "vocabulary_slugs": [
+          "doushite",
+          "itsumo",
+          "watashi",
+          "ayamaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "どうして私がいつも謝らせられるのですか。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youni": {
@@ -14985,21 +14977,20 @@
     ],
     "sentences": [
       {
-        "japanese": "猫が入らないように、窓を閉めます。",
-        "english": "I'll close the window so that the cat doesn't get in.",
+        "japanese": "濡れないように、傘を買いました。",
+        "english": "I bought an umbrella so that I wouldn't get wet.",
         "vocabulary_slugs": [
-          "neko",
-          "hairu-v",
-          "mado",
-          "shimeru"
+          "nureru",
+          "kasa",
+          "kau-v"
         ]
       },
       {
-        "japanese": "忘れないように、ノートに書きます。",
-        "english": "I write it in my notebook so I won't forget.",
+        "japanese": "間違えないように、ゆっくり書きます。",
+        "english": "I write slowly so that I don't make mistakes.",
         "vocabulary_slugs": [
-          "wasureru",
-          "nooto",
+          "machigaeru",
+          "yukkuri",
           "kaku"
         ]
       },
@@ -15060,38 +15051,38 @@
         ]
       },
       {
-        "japanese": "赤ちゃんが起きないように、静かに歩きました。",
-        "english": "I walked quietly so the baby wouldn't wake up.",
+        "japanese": "赤ちゃんが泣かないように、歌を歌いました。",
+        "english": "I sang a song so that the baby wouldn't cry.",
         "vocabulary_slugs": [
           "akachan",
-          "okiru",
-          "shizuka",
-          "aruku"
+          "naku",
+          "uta",
+          "utau"
         ]
       },
       {
-        "japanese": "荷物が落ちないように、手で持ちました。",
-        "english": "I held the luggage with my hand so it wouldn't fall.",
+        "japanese": "箱が落ちないように、手で持ちました。",
+        "english": "I held the box with my hand so it wouldn't fall.",
         "vocabulary_slugs": [
-          "nimotsu",
+          "hako",
           "ochiru",
           "te-v",
           "motsu"
         ]
       },
       {
-        "japanese": "日本語が上手になるように、毎日練習します。",
-        "english": "I practice every day so that my Japanese gets better.",
+        "japanese": "日本語が上手になるように、毎日勉強します。",
+        "english": "I study every day so that my Japanese gets better.",
         "vocabulary_slugs": [
           "nihongo",
           "jouzu",
           "naru-become",
           "mainichi",
-          "renshuu-suru"
+          "benkyou-suru"
         ],
         "alternates": [
           {
-            "japanese": "日本語が上手になるように、毎日練習をします。",
+            "japanese": "日本語が上手になるように、毎日勉強をします。",
             "kind": "valid"
           }
         ]
@@ -15100,11 +15091,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youninaru": {
@@ -15135,29 +15122,30 @@
         ]
       },
       {
-        "japanese": "漢字が読めるようになりました。",
-        "english": "I've become able to read kanji.",
+        "japanese": "魚が食べられるようになりました。",
+        "english": "I've become able to eat fish.",
         "vocabulary_slugs": [
-          "kanji-word",
-          "yomeru"
+          "sakana",
+          "taberu"
         ],
         "alternates": [
           {
-            "japanese": "漢字を読めるようになりました。",
+            "japanese": "魚を食べられるようになりました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "毎朝散歩するようになりました。",
-        "english": "I've started taking a walk every morning.",
+        "japanese": "毎朝牛乳を飲むようになりました。",
+        "english": "I've started drinking milk every morning.",
         "vocabulary_slugs": [
           "maiasa",
-          "sanpo-suru"
+          "gyuunyuu",
+          "nomu-v"
         ],
         "alternates": [
           {
-            "japanese": "毎朝散歩をするようになりました。",
+            "japanese": "牛乳を毎朝飲むようになりました。",
             "kind": "valid"
           }
         ]
@@ -15179,40 +15167,33 @@
         ]
       },
       {
-        "japanese": "漢字が少し読めるようになりました。",
-        "english": "I've become able to read a little kanji.",
+        "japanese": "日本語の歌が少し分かるようになりました。",
+        "english": "I've started to understand Japanese songs a little.",
         "vocabulary_slugs": [
-          "kanji-word",
+          "nihongo",
+          "uta",
           "sukoshi",
-          "yomeru"
+          "wakaru"
         ],
         "alternates": [
           {
-            "japanese": "少し漢字が読めるようになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "漢字を少し読めるようになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "少し漢字を読めるようになりました。",
+            "japanese": "少し日本語の歌が分かるようになりました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "猫が私のベッドで寝るようになりました。",
-        "english": "The cat has taken to sleeping on my bed.",
+        "japanese": "猫が私の椅子に座るようになりました。",
+        "english": "The cat has taken to sitting on my chair.",
         "vocabulary_slugs": [
           "neko",
           "watashi",
-          "beddo",
-          "neru"
+          "isu",
+          "suwaru"
         ],
         "alternates": [
           {
-            "japanese": "猫は私のベッドで寝るようになりました。",
+            "japanese": "猫は私の椅子に座るようになりました。",
             "kind": "valid"
           }
         ]
@@ -15233,37 +15214,33 @@
         ]
       },
       {
-        "japanese": "だんだん辛い物が食べられるようになる。",
-        "english": "Little by little, you'll be able to eat spicy food.",
+        "japanese": "だんだん自分で決められるようになる。",
+        "english": "Little by little, you'll be able to decide for yourself.",
         "vocabulary_slugs": [
           "dandan",
-          "karai",
-          "mono",
-          "taberu"
+          "jibun",
+          "kimeru-v"
         ],
         "alternates": [
           {
-            "japanese": "だんだん辛い物を食べられるようになる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "辛い物がだんだん食べられるようになる。",
+            "japanese": "自分でだんだん決められるようになる。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "父は朝早く起きるようになりました。",
-        "english": "My father has started getting up early in the morning.",
+        "japanese": "父は毎晩早く家に帰るようになりました。",
+        "english": "My father has started coming home early every night.",
         "vocabulary_slugs": [
           "chichi",
-          "asa",
+          "maiban",
           "hayai-early",
-          "okiru"
+          "ie",
+          "kaeru-v"
         ],
         "alternates": [
           {
-            "japanese": "父が朝早く起きるようになりました。",
+            "japanese": "父が毎晩早く家に帰るようになりました。",
             "kind": "valid"
           }
         ]
@@ -15272,11 +15249,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "younaru": {
@@ -15343,32 +15316,23 @@
         ]
       },
       {
-        "japanese": "漢字が読めなくなりました。",
-        "english": "I became unable to read kanji.",
+        "japanese": "歯が痛くて、肉が食べられなくなりました。",
+        "english": "My tooth hurts, so I can't eat meat anymore.",
         "vocabulary_slugs": [
-          "kanji-word",
-          "yomeru"
-        ],
-        "alternates": [
-          {
-            "japanese": "漢字を読めなくなりました。",
-            "kind": "valid"
-          }
+          "ha-tooth",
+          "itai",
+          "niku",
+          "taberu"
         ]
       },
       {
-        "japanese": "最近、お酒を飲まなくなりました。",
-        "english": "Recently, I stopped drinking alcohol.",
+        "japanese": "引っ越してから、姉は手紙を書かなくなりました。",
+        "english": "Since she moved, my older sister has stopped writing letters.",
         "vocabulary_slugs": [
-          "saikin",
-          "osake",
-          "nomu-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "最近はお酒を飲まなくなりました。",
-            "kind": "valid"
-          }
+          "hikkosu",
+          "ane",
+          "tegami",
+          "kaku"
         ]
       },
       {
@@ -15427,11 +15391,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hazu": {
@@ -15514,20 +15474,20 @@
         ]
       },
       {
-        "japanese": "授業は明日のはずです。",
-        "english": "The class should be tomorrow.",
+        "japanese": "会議は明日のはずです。",
+        "english": "The meeting should be tomorrow.",
         "vocabulary_slugs": [
-          "jugyou",
+          "kaigi",
           "ashita"
         ]
       },
       {
-        "japanese": "その店の値段は安いはずです。",
-        "english": "That shop's prices should be cheap.",
+        "japanese": "その店の果物は安いはずです。",
+        "english": "That shop's fruit should be cheap.",
         "vocabulary_slugs": [
           "sono",
           "mise",
-          "nedan",
+          "kudamono",
           "yasui-adj"
         ]
       },
@@ -15557,23 +15517,29 @@
         ]
       },
       {
-        "japanese": "この問題は簡単なはずです。",
-        "english": "This problem should be easy.",
+        "japanese": "この道は安全なはずです。",
+        "english": "This road should be safe.",
         "vocabulary_slugs": [
           "kono",
-          "mondai",
-          "kantan-n4"
+          "michi-v",
+          "anzen"
+        ]
+      },
+      {
+        "japanese": "このバスは駅に止まるはずです。",
+        "english": "This bus should stop at the station.",
+        "vocabulary_slugs": [
+          "kono",
+          "basu",
+          "eki",
+          "tomaru"
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hazuganai": {
