@@ -11854,31 +11854,22 @@
             "kind": "valid"
           },
           {
-            "japanese": "私は昼ごろ食べます。",
-            "kind": "valid"
+            "japanese": "昼に食べます。",
+            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "子供の頃、毎日牛乳を飲みました。",
-        "english": "When I was a child, I drank milk every day.",
+        "japanese": "子供の頃、よく泳ぎました。",
+        "english": "When I was a child, I swam a lot.",
         "vocabulary_slugs": [
           "kodomo-v",
-          "mainichi",
-          "gyuunyuu",
-          "nomu-v"
+          "yoku",
+          "oyogu"
         ],
         "alternates": [
           {
-            "japanese": "子供の頃、牛乳を毎日飲みました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は子供の頃、毎日牛乳を飲みました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供の頃、私は毎日牛乳を飲みました。",
+            "japanese": "子供の頃よく泳ぎました。",
             "kind": "valid"
           }
         ]
@@ -11900,14 +11891,6 @@
           {
             "japanese": "新しい車を来週ごろ買います。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は来週ごろ新しい車を買います。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来週ごろ、私は新しい車を買います。",
-            "kind": "valid"
           }
         ]
       },
@@ -11924,26 +11907,26 @@
             "kind": "valid"
           },
           {
-            "japanese": "私は十日ごろ帰ります。",
+            "japanese": "十日頃帰ります。",
             "kind": "valid"
           },
           {
-            "japanese": "私は十日ごろに帰ります。",
-            "kind": "valid"
+            "japanese": "十日に帰ります。",
+            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "夕方ごろに雨が降ります。",
-        "english": "It will rain around evening.",
+        "japanese": "母は晩ごろまで帰りません。",
+        "english": "My mother won't be home until around evening.",
         "vocabulary_slugs": [
-          "yuugata",
-          "ame-v",
-          "furu-rain"
+          "haha",
+          "ban",
+          "kaeru-v"
         ],
         "alternates": [
           {
-            "japanese": "夕方ごろ雨が降ります。",
+            "japanese": "母は晩頃まで帰りません。",
             "kind": "valid"
           }
         ]
@@ -11959,6 +11942,10 @@
           {
             "japanese": "何時ごろに来ますか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "何時に来ますか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -11976,60 +11963,77 @@
             "kind": "valid"
           },
           {
-            "japanese": "先月ごろに日本に行きました。",
-            "kind": "valid"
-          },
-          {
             "japanese": "日本に先月ごろ行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は先月ごろ日本に行きました。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "荷物は明後日ごろ来ます。",
-        "english": "The package will arrive around the day after tomorrow.",
+        "japanese": "手紙は明後日ごろ来ます。",
+        "english": "The letter will arrive around the day after tomorrow.",
         "vocabulary_slugs": [
-          "nimotsu",
+          "tegami",
           "asatte",
           "kuru-v"
         ],
         "alternates": [
           {
-            "japanese": "荷物は明後日ごろに来ます。",
+            "japanese": "手紙は明後日ごろに来ます。",
             "kind": "valid"
           },
           {
-            "japanese": "荷物が明後日ごろ来ます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明後日ごろ荷物が来ます。",
+            "japanese": "手紙は明後日頃来ます。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "母は夕方ごろまで帰りません。",
-        "english": "My mother won't be home until around evening.",
+        "japanese": "来年ごろ、外国に行きます。",
+        "english": "I will go abroad around next year.",
         "vocabulary_slugs": [
-          "haha",
-          "yuugata",
-          "kaeru-v"
+          "rainen",
+          "gaikoku",
+          "iku-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "来年ごろに外国へ行きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来年ごろ外国へ行きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "外国に来年ごろ行きます。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来月ごろ、また会いましょう。",
+        "english": "Let's meet again around next month.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "mata",
+          "au"
+        ],
+        "alternates": [
+          {
+            "japanese": "来月ごろにまた会いましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "また来月ごろ会いましょう。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "zenzen-nai": {
@@ -12052,8 +12056,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "私は全然分かりません。",
-            "kind": "valid"
+            "japanese": "あまり分かりません。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -12074,8 +12078,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "私はお金が全然ありません。",
-            "kind": "valid"
+            "japanese": "お金があまりありません。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -12089,38 +12093,52 @@
           {
             "japanese": "全然おいしくありません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "ぜんぜんおいしくないです。",
+            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "漢字が全然分かりません。",
-        "english": "I do not understand the kanji in the slightest.",
+        "japanese": "この地図は全然分かりません。",
+        "english": "I can't make sense of this map at all.",
         "vocabulary_slugs": [
-          "kanji-word",
+          "kono",
+          "chizu",
           "wakaru"
         ],
         "alternates": [
           {
-            "japanese": "全然漢字が分かりません。",
+            "japanese": "この地図はぜんぜん分かりません。",
             "kind": "valid"
           },
           {
-            "japanese": "私は漢字が全然分かりません。",
-            "kind": "valid"
+            "japanese": "この地図はあまり分かりません。",
+            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "今日は全然忙しくないです。",
-        "english": "I am not the least bit busy today.",
+        "japanese": "今日は全然時間がありません。",
+        "english": "I have no time at all today.",
         "vocabulary_slugs": [
           "kyou",
-          "isogashii"
+          "jikan",
+          "aru"
         ],
         "alternates": [
           {
-            "japanese": "今日は全然忙しくありません。",
+            "japanese": "今日はぜんぜん時間がありません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日は時間が全然ありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日はあまり時間がありません。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -12136,6 +12154,10 @@
           {
             "japanese": "あの映画は全然面白くありませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あの映画はあまり面白くなかったです。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -12149,15 +12171,7 @@
         ],
         "alternates": [
           {
-            "japanese": "その話を全然知りませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はその話を全然知りませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はその話は全然知りませんでした。",
+            "japanese": "その話はぜんぜん知りませんでした。",
             "kind": "valid"
           }
         ]
@@ -12178,20 +12192,47 @@
           {
             "japanese": "私は全然野菜を食べません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は野菜をあまり食べません。",
+            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "猫は全然動きませんでした。",
-        "english": "The cat didn't move at all.",
+        "japanese": "車は全然動きませんでした。",
+        "english": "The car didn't move at all.",
         "vocabulary_slugs": [
-          "neko",
+          "kuruma",
           "ugoku"
         ],
         "alternates": [
           {
-            "japanese": "猫が全然動きませんでした。",
+            "japanese": "車がぜんぜん動きませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "車が全然動きませんでした。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "このかばんは全然重くないです。",
+        "english": "This bag isn't heavy at all.",
+        "vocabulary_slugs": [
+          "kono",
+          "kaban",
+          "omoi"
+        ],
+        "alternates": [
+          {
+            "japanese": "このかばんは全然重くありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "このかばんはあまり重くないです。",
+            "kind": "other_grammar"
           }
         ]
       }
@@ -12199,11 +12240,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "amari-nai": {
@@ -12226,20 +12263,24 @@
             "kind": "valid"
           },
           {
-            "japanese": "私はあまり食べません。",
-            "kind": "valid"
+            "japanese": "全然食べません。",
+            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "あまり高くないです。",
-        "english": "It's not very expensive.",
+        "japanese": "あまり安くないです。",
+        "english": "It's not very cheap.",
         "vocabulary_slugs": [
-          "takai-adj"
+          "yasui-adj"
         ],
         "alternates": [
           {
-            "japanese": "あまり高くありません。",
+            "japanese": "あまり安くありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あんまり安くないです。",
             "kind": "valid"
           }
         ]
@@ -12252,8 +12293,12 @@
         ],
         "alternates": [
           {
-            "japanese": "私はあまり分かりません。",
+            "japanese": "あんまり分かりません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "全然分かりません。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -12269,42 +12314,51 @@
           {
             "japanese": "その映画はあまり面白くありません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "その映画は全然面白くないです。",
+            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "今日はあまり寒くないです。",
-        "english": "Today is not very cold.",
+        "japanese": "この部屋はあまり明るくないです。",
+        "english": "This room isn't very bright.",
         "vocabulary_slugs": [
-          "kyou",
-          "samui"
+          "kono",
+          "heya",
+          "akarui"
         ],
         "alternates": [
           {
-            "japanese": "今日はあまり寒くありません。",
+            "japanese": "この部屋はあまり明るくありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋はあんまり明るくないです。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "私はあまり肉を食べません。",
-        "english": "I do not eat meat much.",
+        "japanese": "私はあまりコーヒーを飲みません。",
+        "english": "I don't drink coffee much.",
         "vocabulary_slugs": [
           "watashi",
-          "niku",
-          "taberu"
+          "koohii",
+          "nomu-v"
         ],
         "alternates": [
           {
-            "japanese": "あまり肉を食べません。",
+            "japanese": "私はコーヒーをあまり飲みません。",
             "kind": "valid"
           },
           {
-            "japanese": "私は肉をあまり食べません。",
+            "japanese": "コーヒーをあまり飲みません。",
             "kind": "valid"
           },
           {
-            "japanese": "肉をあまり食べません。",
+            "japanese": "あまりコーヒーを飲みません。",
             "kind": "valid"
           }
         ]
@@ -12321,19 +12375,28 @@
           {
             "japanese": "彼はあまり勉強をしません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼はあんまり勉強しません。",
+            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "日本語はあまり難しくないです。",
-        "english": "Japanese is not very difficult.",
+        "japanese": "駅はここからあまり遠くないです。",
+        "english": "The station isn't very far from here.",
         "vocabulary_slugs": [
-          "nihongo",
-          "muzukashii"
+          "eki",
+          "koko",
+          "tooi"
         ],
         "alternates": [
           {
-            "japanese": "日本語はあまり難しくありません。",
+            "japanese": "駅はここからあまり遠くありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここから駅はあまり遠くないです。",
             "kind": "valid"
           }
         ]
@@ -12354,24 +12417,20 @@
         ]
       },
       {
-        "japanese": "先週はあまり雨が降りませんでした。",
-        "english": "It didn't rain much last week.",
+        "japanese": "先週はあまりテレビを見ませんでした。",
+        "english": "I didn't watch much TV last week.",
         "vocabulary_slugs": [
           "senshuu",
-          "ame-v",
-          "furu-rain"
+          "terebi",
+          "miru-v"
         ],
         "alternates": [
           {
-            "japanese": "先週は雨があまり降りませんでした。",
+            "japanese": "先週はテレビをあまり見ませんでした。",
             "kind": "valid"
           },
           {
-            "japanese": "先週あまり雨が降りませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先週、雨があまり降りませんでした。",
+            "japanese": "先週はあんまりテレビを見ませんでした。",
             "kind": "valid"
           }
         ]
@@ -12380,18 +12439,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "彼はあんまり勉強しません。",
-          "new": "彼はあまり勉強しません。",
-          "reason": "あんまり is the casual variant; the lesson teaches あまり, which also fits the polite register."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "demo-suggestion": {
@@ -12408,6 +12456,12 @@
         "vocabulary_slugs": [
           "ocha",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "お茶を飲みませんか。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -12416,6 +12470,12 @@
         "vocabulary_slugs": [
           "eiga",
           "miru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "映画を見ましょう。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -12424,6 +12484,12 @@
         "vocabulary_slugs": [
           "kaimono",
           "suru"
+        ],
+        "alternates": [
+          {
+            "japanese": "買い物をしませんか。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -12432,6 +12498,12 @@
         "vocabulary_slugs": [
           "ocha",
           "dou"
+        ],
+        "alternates": [
+          {
+            "japanese": "お茶はどうですか。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -12440,29 +12512,50 @@
         "vocabulary_slugs": [
           "koohii",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "コーヒーを飲みませんか。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
-        "japanese": "週末、映画でも見ませんか。",
-        "english": "Shall we watch a movie or something this weekend?",
+        "japanese": "日曜日、映画でも見ませんか。",
+        "english": "Shall we watch a movie or something on Sunday?",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "nichiyoubi",
           "eiga",
           "miru-v"
         ],
         "alternates": [
           {
-            "japanese": "週末に映画でも見ませんか。",
+            "japanese": "日曜日に映画でも見ませんか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "日曜日、映画を見ませんか。",
+            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "公園でも歩きませんか。",
-        "english": "Shall we walk in the park or something?",
+        "japanese": "来月、旅行でもしませんか。",
+        "english": "How about taking a trip or something next month?",
         "vocabulary_slugs": [
-          "kouen",
-          "aruku"
+          "raigetsu",
+          "ryokou",
+          "suru"
+        ],
+        "alternates": [
+          {
+            "japanese": "来月に旅行でもしませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来月、旅行をしませんか。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -12472,21 +12565,45 @@
           "hirugohan",
           "taberu",
           "iku-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "昼ご飯を食べに行きませんか。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
-        "japanese": "待つ間、雑誌でも読みましょう。",
-        "english": "Let's read a magazine or something while we wait.",
+        "japanese": "待つ間、新聞でも読みましょう。",
+        "english": "Let's read a newspaper or something while we wait.",
         "vocabulary_slugs": [
           "matsu",
           "aida",
-          "zasshi",
+          "shinbun",
           "yomu"
         ],
         "alternates": [
           {
-            "japanese": "待つ間に雑誌でも読みましょう。",
+            "japanese": "待つ間に新聞でも読みましょう。",
             "kind": "valid"
+          },
+          {
+            "japanese": "待つ間、新聞を読みましょう。",
+            "kind": "other_grammar"
+          }
+        ]
+      },
+      {
+        "japanese": "果物でもいかがですか。",
+        "english": "How about some fruit or something?",
+        "vocabulary_slugs": [
+          "kudamono",
+          "ikaga"
+        ],
+        "alternates": [
+          {
+            "japanese": "果物はいかがですか。",
+            "kind": "other_grammar"
           }
         ]
       }
@@ -12494,11 +12611,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nagara": {
