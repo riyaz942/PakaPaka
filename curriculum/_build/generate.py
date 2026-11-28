@@ -1087,8 +1087,7 @@ def build_grammar_point(slug, pool_entry):
 
 def generate():
     """All five item files, from every source dataset."""
-    from n4_readings import N4_READINGS
-    from n5_readings import N5_READINGS
+    from readings import READINGS
 
     ladder = load_ladder()
     radicals = (
@@ -1107,7 +1106,7 @@ def generate():
 
     inputs = _grammar_inputs()
     words, grammar = inputs["words"], inputs["grammar"]
-    passages = list(N5_READINGS) + list(N4_READINGS)
+    passages = list(READINGS)
     vocab_ladder = ladder_entries(ladder, "vocabulary", words)
     grammar_ladder = ladder_entries(ladder, "grammar", grammar)
     passage_ladder = ladder_entries(ladder, "passage", passages)

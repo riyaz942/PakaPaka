@@ -54,29 +54,29 @@ Kanji (18):
 | Level | Radicals | Kanji | Words | Grammar | Passages | No mnemonic |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | 21 | 18 | 40 | 5 | 0 | 0 |
-| 2 | 27 | 24 | 40 | 9 | 0 | 1 |
-| 3 | 36 | 28 | 33 | 6 | 0 | 0 |
-| 4 | 32 | 30 | 43 | 6 | 0 | 0 |
-| 5 | 27 | 30 | 29 | 6 | 0 | 0 |
-| 6 | 28 | 30 | 55 | 6 | 0 | 0 |
-| 7 | 25 | 30 | 32 | 8 | 0 | 0 |
-| 8 | 18 | 30 | 43 | 6 | 0 | 0 |
-| 9 | 19 | 30 | 58 | 6 | 0 | 0 |
-| 10 | 17 | 30 | 58 | 6 | 0 | 0 |
-| 11 | 17 | 30 | 69 | 7 | 0 | 0 |
-| 12 | 13 | 30 | 62 | 6 | 0 | 0 |
-| 13 | 23 | 30 | 61 | 6 | 2 | 0 |
-| 14 | 19 | 30 | 76 | 7 | 1 | 0 |
-| 15 | 11 | 30 | 80 | 6 | 9 | 0 |
-| 16 | 18 | 30 | 61 | 6 | 2 | 0 |
-| 17 | 11 | 30 | 71 | 7 | 6 | 0 |
-| 18 | 15 | 30 | 73 | 6 | 0 | 0 |
-| 19 | 16 | 30 | 79 | 6 | 0 | 0 |
+| 2 | 27 | 24 | 40 | 9 | 3 | 1 |
+| 3 | 36 | 28 | 33 | 6 | 3 | 0 |
+| 4 | 32 | 30 | 43 | 6 | 3 | 0 |
+| 5 | 27 | 30 | 29 | 6 | 3 | 0 |
+| 6 | 28 | 30 | 55 | 6 | 3 | 0 |
+| 7 | 25 | 30 | 32 | 8 | 3 | 0 |
+| 8 | 18 | 30 | 43 | 6 | 4 | 0 |
+| 9 | 19 | 30 | 58 | 6 | 3 | 0 |
+| 10 | 17 | 30 | 58 | 6 | 3 | 0 |
+| 11 | 17 | 30 | 69 | 7 | 3 | 0 |
+| 12 | 13 | 30 | 62 | 6 | 3 | 0 |
+| 13 | 23 | 30 | 61 | 6 | 3 | 0 |
+| 14 | 19 | 30 | 76 | 7 | 4 | 0 |
+| 15 | 11 | 30 | 80 | 6 | 3 | 0 |
+| 16 | 18 | 30 | 61 | 6 | 3 | 0 |
+| 17 | 11 | 30 | 71 | 7 | 4 | 0 |
+| 18 | 15 | 30 | 73 | 6 | 3 | 0 |
+| 19 | 16 | 30 | 79 | 6 | 3 | 0 |
 | 20 | 10 | 30 | 64 | 6 | 3 | 0 |
-| 21 | 14 | 36 | 130 | 7 | 1 | 140 |
-| 22 | 10 | 36 | 129 | 7 | 7 | 124 |
-| 23 | 10 | 36 | 132 | 7 | 16 | 137 |
-| 24 | 13 | 36 | 125 | 7 | 13 | 150 |
+| 21 | 14 | 36 | 130 | 7 | 0 | 140 |
+| 22 | 10 | 36 | 129 | 7 | 0 | 124 |
+| 23 | 10 | 36 | 132 | 7 | 0 | 137 |
+| 24 | 13 | 36 | 125 | 7 | 0 | 150 |
 | 25 | 13 | 36 | 223 | 6 | 0 | 251 |
 | 26 | 8 | 36 | 192 | 0 | 0 | 232 |
 | 27 | 14 | 36 | 196 | 0 | 0 | 245 |
@@ -146,8 +146,8 @@ None.
 | Radicals | Mnemonics built from a part radical taught at a later level (`radical_mnemonics_part_later`) | 0 | Before release |
 | Kanji | Kanji in levels 1-20 with no mnemonic (`kanji_1_20_without_mnemonic`) | 0 | Before release |
 | Radicals | Radicals in levels 1-20 with no mnemonic (`radicals_1_20_without_mnemonic`) | 0 | Before release |
-| Passages | Levels 2-20 with fewer than 3 passages (`reading_levels_short`) | 16 | Before release |
-| Passages | Passages above level 20 (`passages_above_target`) | 37 | Before release |
+| Passages | Levels 2-20 with fewer than 3 passages (`reading_levels_short`) | 0 | Before release |
+| Passages | Passages above level 20 (`passages_above_target`) | 0 | Before release |
 
 ## Work lists
 
@@ -162,7 +162,7 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 | `grammar_pool_points` | 0 |
 | `grammar_links_above_level` | 0 |
 | `grammar_mnemonics_above_level` | 0 |
-| `reading_passages` | 16 |
+| `reading_passages` | 0 |
 | `vocab_examples_above_level` | 763 |
 | `vocab_mnemonics_pending` | 378 |
 
@@ -230,30 +230,10 @@ None.
 
 None.
 
-### `reading_levels_short` (16)
+### `reading_levels_short` (0)
 
-- level 2: 3 of 3 missing
-- level 3: 3 of 3 missing
-- level 4: 3 of 3 missing
-- level 5: 3 of 3 missing
-- level 6: 3 of 3 missing
-- level 7: 3 of 3 missing
-- level 8: 3 of 3 missing
-- level 9: 3 of 3 missing
-- level 10: 3 of 3 missing
-- level 11: 3 of 3 missing
-- … and 6 more
+None.
 
-### `passages_above_target` (37)
+### `passages_above_target` (0)
 
-- level 21: sotsugyou-shite-kara
-- level 22: junban-ga-okashii
-- level 22: kotoshi-no-yotei
-- level 22: nazo-no-bukatsu
-- level 22: neko-to-shukudai
-- level 22: sanjuppun-no-kaigi
-- level 22: setsumeisho-doori
-- level 22: uwasa-wa-ookiku-naru
-- level 23: apuri-no-kenka
-- level 23: baito-shonichi
-- … and 27 more
+None.

@@ -324,8 +324,7 @@ def load_words(kanji):
 
 
 def main():
-    from n4_readings import N4_READINGS
-    from n5_readings import N5_READINGS
+    from readings import READINGS
 
     reference = load(os.path.join(BUILD_DIR, "jlpt_reference.json"))
     pool = load(os.path.join(CURRICULUM_DIR, "grammar", "pool.json"))
@@ -337,7 +336,7 @@ def main():
     ]
     passages = [
         {"slug": p["slug"], "vocabulary": p["vocabulary_slugs"], "grammar": p["grammar_slugs"]}
-        for p in list(N5_READINGS) + list(N4_READINGS)
+        for p in READINGS
     ]
     kanji, radicals, stroke_sources = load_kanji()
     result = build_ladder(
