@@ -8,6 +8,7 @@ import {
   levelNeedsTest,
   levelState,
   nextActiveLevel,
+  parseLevelList,
 } from '@/core/level/levelState';
 
 const ids = (n: number) => Array.from({ length: n }, (_, i) => `k${i}`);
@@ -120,5 +121,18 @@ describe('canTakePassageAsTest', () => {
 
   it('is true for a passage with no words when the gate passed', () => {
     expect(canTakePassageAsTest(true, [], () => false)).toBe(true);
+  });
+});
+
+describe('parseLevelList', () => {
+  it('reads a JSON level list as sorted levels with no repeats', () => {
+    expect(parseLevelList('[10,2,9,2]')).toEqual([2, 9, 10]);
+    expect(parseLevelList('[]')).toEqual([]);
+  });
+
+  it('is null for a value that is not a JSON list of whole levels', () => {
+    for (const value of ['nonsense', '', '{"a":1}', '["1"]', '[1.5]', '[0]', '[-1]', 'null']) {
+      expect(parseLevelList(value)).toBeNull();
+    }
   });
 });

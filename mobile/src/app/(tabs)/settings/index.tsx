@@ -167,7 +167,7 @@ export default function SettingsScreen() {
   const insets = useSafeAreaInsets();
   // Desktop web: the sections flow into two columns.
   const wide = useWideLayout();
-  const { userDb } = useDatabase();
+  const { curriculumDb, userDb } = useDatabase();
   const account = useAccount();
   const sync = useSync();
   const { reducedMotion, setReducedMotion, refetch: refetchReducedMotion } = useReducedMotion();
@@ -428,7 +428,7 @@ export default function SettingsScreen() {
     }
 
     setRestoreState('loading');
-    const result = restoreBackup(userDb, preview, 'settings');
+    const result = restoreBackup(curriculumDb, userDb, preview, 'settings');
     if (!result.ok) {
       setRestoreError(result.error.userMessage ?? result.error.message);
       setRestoreState('error');

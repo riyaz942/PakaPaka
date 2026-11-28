@@ -35,7 +35,7 @@ function getImportErrorMessage(error: { userMessage?: string; message: string })
  */
 function RestoreSummary() {
   const insets = useSafeAreaInsets();
-  const { userDb } = useDatabase();
+  const { curriculumDb, userDb } = useDatabase();
   const [preview] = useState(() => getBackupPreview());
   const [cardState, setCardState] = useState<RestorePreviewCardState>(() =>
     preview ? 'summary' : 'error',
@@ -55,7 +55,7 @@ function RestoreSummary() {
     }
 
     setCardState('loading');
-    const result = restoreBackup(userDb, preview, 'onboarding');
+    const result = restoreBackup(curriculumDb, userDb, preview, 'onboarding');
     if (!result.ok) {
       setErrorMessage(getImportErrorMessage(result.error));
       setCardState('error');
@@ -64,7 +64,7 @@ function RestoreSummary() {
 
     clearBackupPreview();
     router.replace('/onboarding/complete?restored=1');
-  }, [cardState, preview, userDb]);
+  }, [cardState, curriculumDb, preview, userDb]);
 
   return (
     <View

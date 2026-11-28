@@ -12,9 +12,9 @@ const ENVELOPE = {
   exportedAt: '2026-11-16T10:00:00.000Z',
 };
 
-// The server envelope check of Task 7.
+// The server envelope check (backend/src/syncEnvelope.ts).
 const SERVER_ENVELOPE =
-  /^\{"format":"pakapaka-backup","formatVersion":1,"schemaVersion":\d+,"curriculumVersion":(null|"[^"]*"),"exportedAt":"[^"]*","includesConversations":false,"data":\{/;
+  /^\{"format":"pakapaka-backup","formatVersion":[12],"schemaVersion":\d+,"curriculumVersion":(null|"[^"]*"),"exportedAt":"[^"]*","includesConversations":false,"data":\{/;
 
 /** Full sample plus a srsStates table of 1,201 rows (three chunks). */
 function bigSample(): BackupData {
@@ -45,6 +45,17 @@ describe('syncCodec', () => {
     const encoded = await encodeSyncFile(ENVELOPE, fullSampleData());
     const text = pako.ungzip(encoded, { to: 'string' });
     expect(text.slice(0, 300)).toMatch(SERVER_ENVELOPE);
+    expect(text.startsWith('{"format":"pakapaka-backup","formatVersion":2,')).toBe(true);
+  });
+
+  // Spec §7.9: an old remote file (format 1) still reads; the conversion runs after the apply.
+  it('decode of an old file with formatVersion 1 → ok', async () => {
+    const data = fullSampleData();
+    const bundle = { ...buildBackupBundle({ ...ENVELOPE, includesConversations: false }, data), formatVersion: 1 };
+    const decoded = await decodeSyncFile(gzipOf(bundle));
+    expect(decoded.ok).toBe(true);
+    if (!decoded.ok) return;
+    expect(decoded.value.data).toEqual(toSyncData(data));
   });
 
   it('decode(encode(x)) returns x', async () => {
@@ -96,8 +107,8 @@ describe('syncCodec', () => {
     expect(decoded.error.code).toBe('sync_bad_file');
   });
 
-  it('decode of a file with formatVersion 2 → sync_update_required', async () => {
-    const bundle = { ...buildBackupBundle({ ...ENVELOPE, includesConversations: false }, emptySyncData()), formatVersion: 2 };
+  it('decode of a file with formatVersion 3 → sync_update_required', async () => {
+    const bundle = { ...buildBackupBundle({ ...ENVELOPE, includesConversations: false }, emptySyncData()), formatVersion: 3 };
     const decoded = await decodeSyncFile(gzipOf(bundle));
     expect(decoded.ok).toBe(false);
     if (decoded.ok) return;

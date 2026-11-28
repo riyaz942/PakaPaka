@@ -377,17 +377,19 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - Called (a) in `initializeDatabases` after `attachCurriculumForQuery`, (b) after a backup restore, (c) after a sync apply.
   - `BACKUP_FORMAT_VERSION` 1 → 2 (`core/backup/backupSerializer.ts`). Decode accepts 1 and 2 and writes 2; a version above 2 stays `BACKUP_VERSION_UNSUPPORTED` (→ `sync_update_required`). Spec §7.9.
   - `mergePreferences`: `completed_levels` changed on both sides → sorted numeric union (same pattern as `seen_unlocked_passage_ids`, a parser for a JSON integer list); a value that is not an integer list is a normal conflict.
-- [ ] **Step 1: Write failing tests**:
+- [x] **Step 1: Write failing tests**:
   - Conversion: a web user with `starting_jlpt_level = 'N5'` and Guru+ on 27 of the 30 level-1 kanji → `completed_levels = [1]`, `active_level = 2`, `starting_jlpt_level` gone. Run twice → same result.
   - Conversion: `'N4'` → `active_level` = the N4 row's `firstLevel` (level not completed).
   - Review Focus 1: restore a backup file with `starting_jlpt_level` and no `active_level` → after restore, `active_level` is set and not 1 for an N4 user.
   - Review Focus 2: merge local `completed_levels [1,2]` and remote `[1,3]` from base `[1]` → `[1,2,3]`; then conversion on `active_level = 3` → moves to 4.
   - `getCompletedLevels` with stored `"nonsense"` → `[]`.
   - Backup format: a version 1 file decodes and restores; a file made by the new app has `formatVersion` 2; a version 3 file → `BACKUP_VERSION_UNSUPPORTED`.
-- [ ] **Step 2: Run** `npx jest src/data/level src/core/sync src/data/user` → FAIL.
-- [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run** → PASS, including the existing sync suites.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 2: Run** `npx jest src/data/level src/core/sync src/data/user` → FAIL.
+- [x] **Step 3: Implement.**
+- [x] **Step 4: Run** → PASS, including the existing sync suites.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
+
+**Done 2026-11-28:** `convertJlptPreference` runs at start-up, inside the restore transaction and after a sync apply that changed rows (`SyncProvider`); `completed_levels` merges as a union; format 2 (the backend envelope now accepts 1 and 2 — deploy the Worker before the ladder app ships); `get/setStartingJlptLevel` are removed and their callers (Tasks 14–16) stay red until then; `placementRepository.test.ts` (Task 13) still fails as before.
 
 ### Task 13: Gate refresh and level picking
 

@@ -1,5 +1,6 @@
+// formatVersion 1 = apps before the level ladder, 2 = the level ladder (spec §7.9 of the ladder design).
 const ENVELOPE =
-  /^\{"format":"pakapaka-backup","formatVersion":1,"schemaVersion":\d+,"curriculumVersion":(null|"[^"]*"),"exportedAt":"[^"]*","includesConversations":false,"data":\{/;
+  /^\{"format":"pakapaka-backup","formatVersion":[12],"schemaVersion":\d+,"curriculumVersion":(null|"[^"]*"),"exportedAt":"[^"]*","includesConversations":false,"data":\{/;
 
 const PIECE_BYTES = 4096;
 

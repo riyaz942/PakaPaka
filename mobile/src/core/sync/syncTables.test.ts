@@ -154,8 +154,9 @@ describe('descriptor kinds', () => {
 });
 
 describe('NEVER_SYNCED_PREFERENCE_KEYS', () => {
-  it('holds the 15 keys of the approved decision, built from PREFERENCE_KEYS', () => {
+  it('holds the 15 keys of the approved decision and the level-up card key, built from PREFERENCE_KEYS', () => {
     const expected = [
+      PREFERENCE_KEYS.lastLevelCardShown,
       PREFERENCE_KEYS.installedCurriculumVersion,
       PREFERENCE_KEYS.installedCurriculumContentHash,
       PREFERENCE_KEYS.curriculumUpdateSource,
@@ -172,8 +173,12 @@ describe('NEVER_SYNCED_PREFERENCE_KEYS', () => {
       PREFERENCE_KEYS.themeMode,
       PREFERENCE_KEYS.hapticsEnabled,
     ];
-    expect(NEVER_SYNCED_PREFERENCE_KEYS.size).toBe(15);
+    expect(NEVER_SYNCED_PREFERENCE_KEYS.size).toBe(16);
     expect([...NEVER_SYNCED_PREFERENCE_KEYS].sort()).toEqual([...expected].sort());
     expect(NEVER_SYNCED_PREFERENCE_KEYS.has('session_intensity')).toBe(false);
+    // The ladder state syncs; only the level-up card stays on the device (spec §7.4).
+    expect(NEVER_SYNCED_PREFERENCE_KEYS.has('last_level_card_shown')).toBe(true);
+    expect(NEVER_SYNCED_PREFERENCE_KEYS.has('active_level')).toBe(false);
+    expect(NEVER_SYNCED_PREFERENCE_KEYS.has('completed_levels')).toBe(false);
   });
 });

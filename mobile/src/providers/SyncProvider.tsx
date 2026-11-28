@@ -13,6 +13,7 @@ import { syncError, syncErrorMessage } from '@/core/sync/syncMessages';
 import { createSyncRunner, type SyncRunResult, type SyncTrigger } from '@/core/sync/syncRunner';
 import { createAccountSession } from '@/data/account/session';
 import { useDatabase } from '@/data/hooks/useDatabase';
+import { convertJlptPreference } from '@/data/level/convertJlptPreference';
 import { createSyncApi } from '@/data/sync/syncApi';
 import { applySyncMerge } from '@/data/sync/syncApply';
 import {
@@ -105,7 +106,7 @@ export function SyncProvider({
   session?: AccountSession;
 }) {
   const account = useAccount();
-  const { userDb } = useDatabase();
+  const { curriculumDb, userDb } = useDatabase();
   const [session] = useState(() => injected ?? createAccountSession());
   const [state, setState] = useState<State>(INITIAL_STATE);
 
@@ -113,6 +114,9 @@ export function SyncProvider({
   signedIn.current = account.status === 'signed_in';
   const refreshAccount = useRef(account.refresh);
   refreshAccount.current = account.refresh;
+  /** A curriculum update swaps this handle; a ref keeps the runner from being made again. */
+  const curriculumDbRef = useRef(curriculumDb);
+  curriculumDbRef.current = curriculumDb;
   const studyCount = useRef(0);
   const studyTimers = useRef(new Set<ReturnType<typeof setTimeout>>());
   /** Answers the waiting conflict dialog; `null` ends that run with nothing written. */
@@ -135,7 +139,17 @@ export function SyncProvider({
         isSignedIn: async () => signedIn.current,
         readSnapshot: () => readSyncSnapshot(userDb),
         readBase: () => readSyncBase(userDb),
-        applyMerge: (args) => applySyncMerge(userDb, args),
+        async applyMerge(args) {
+          const applied = await applySyncMerge(userDb, args);
+          // An old-shape remote (no active_level) or a merged completed_levels that holds the
+          // active level needs the level conversion (spec §7.4, §7.9). It reads levels from
+          // curriculum.db with the sync API, so it runs here, after the apply transaction ended.
+          // Its result is not the sync's result: a failure changes nothing and the next start retries.
+          if (applied.ok && applied.value.changedRows > 0) {
+            convertJlptPreference(curriculumDbRef.current, userDb);
+          }
+          return applied;
+        },
         async writeBase(base, syncedAt) {
           try {
             await writeSyncBase(userDb, base, syncedAt);

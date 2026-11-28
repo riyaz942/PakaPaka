@@ -70,11 +70,12 @@ jest.mock('react-native-safe-area-context', () => ({
 }));
 
 const mockUserDb = {};
+const mockCurriculumDb = {};
 
 jest.mock('@/data/hooks/useDatabase', () => ({
   // Stable reference: a fresh object per render would re-run [userDb] effects
   // on every render and reset screen state mid-test.
-  useDatabase: () => ({ userDb: mockUserDb }),
+  useDatabase: () => ({ curriculumDb: mockCurriculumDb, userDb: mockUserDb }),
 }));
 
 const mockPush = jest.fn();
@@ -210,8 +211,8 @@ const mockRestoreBackup = jest.fn();
 
 jest.mock('@/data/user/restoreBackup', () => ({
   previewRestore: (db: unknown, uri: string) => mockPreviewRestore(db, uri),
-  restoreBackup: (db: unknown, preview: unknown, origin: string) =>
-    mockRestoreBackup(db, preview, origin),
+  restoreBackup: (curriculumDb: unknown, db: unknown, preview: unknown, origin: string) =>
+    mockRestoreBackup(curriculumDb, db, preview, origin),
 }));
 
 const mockGetDocumentAsync = jest.fn();
@@ -831,7 +832,12 @@ describe('SettingsScreen backup nudge and restore (Story 9.2, AC1/AC2/AC3/AC6)',
         'Restored 12 rows.',
       );
     });
-    expect(mockRestoreBackup).toHaveBeenCalledWith(expect.anything(), PREVIEW, 'settings');
+    expect(mockRestoreBackup).toHaveBeenCalledWith(
+      mockCurriculumDb,
+      mockUserDb,
+      PREVIEW,
+      'settings',
+    );
     expect(screen.queryByTestId('restore-preview-card')).toBeNull();
     expect(mockRefetchVacation).toHaveBeenCalled();
     expect(mockRefetchAutoAdvance).toHaveBeenCalled();

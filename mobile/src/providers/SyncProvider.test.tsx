@@ -11,6 +11,8 @@ import { toSyncData } from '@/core/sync/syncFile';
 import { syncError, syncErrorMessage } from '@/core/sync/syncMessages';
 import type { SyncPorts, SyncRunResult, SyncTrigger } from '@/core/sync/syncRunner';
 import { fullSampleData } from '@/core/sync/syncSamples.testutil';
+import { convertJlptPreference } from '@/data/level/convertJlptPreference';
+import { applySyncMerge } from '@/data/sync/syncApply';
 import {
   clearSyncBase,
   markPendingReplace,
@@ -34,12 +36,16 @@ jest.mock('@/providers/AccountProvider', () => ({
 }));
 
 const mockUserDb = { name: 'user.db' };
+const mockCurriculumDb = { name: 'curriculum.db' };
 jest.mock('@/data/hooks/useDatabase', () => ({
-  useDatabase: () => ({ userDb: mockUserDb }),
+  useDatabase: () => ({ curriculumDb: mockCurriculumDb, userDb: mockUserDb }),
 }));
 
 jest.mock('@/data/sync/syncSnapshot', () => ({ readSyncSnapshot: jest.fn() }));
 jest.mock('@/data/sync/syncApply', () => ({ applySyncMerge: jest.fn() }));
+jest.mock('@/data/level/convertJlptPreference', () => ({
+  convertJlptPreference: jest.fn(() => ({ ok: true, value: undefined })),
+}));
 jest.mock('@/data/sync/syncBaseStore', () => ({
   readSyncBase: jest.fn(),
   writeSyncBase: jest.fn(),
@@ -178,6 +184,28 @@ describe('SyncProvider', () => {
     expect(mockRun).toHaveBeenCalledTimes(1);
     expect(mockRun).toHaveBeenCalledWith('open');
     expect(await mockPorts.isSignedIn()).toBe(true);
+  });
+
+  // Spec §7.4 / §7.9: an old-shape remote or a merged completed_levels can leave the active
+  // level wrong; the conversion runs after an apply that changed rows.
+  it('applyMerge runs the level conversion after an apply that changed rows', async () => {
+    mockStatus = 'signed_in';
+    renderProvider();
+    await waitFor(() => expect(latest.lastSyncedAt).toBe(SYNCED_AT));
+    const args = {} as Parameters<SyncPorts['applyMerge']>[0];
+
+    jest.mocked(applySyncMerge).mockResolvedValueOnce({ ok: true, value: { changedRows: 3 } });
+    await expect(mockPorts.applyMerge(args)).resolves.toEqual({ ok: true, value: { changedRows: 3 } });
+    expect(applySyncMerge).toHaveBeenCalledWith(mockUserDb, args);
+    expect(convertJlptPreference).toHaveBeenCalledTimes(1);
+    expect(convertJlptPreference).toHaveBeenCalledWith(mockCurriculumDb, mockUserDb);
+
+    jest.mocked(applySyncMerge).mockResolvedValueOnce({ ok: true, value: { changedRows: 0 } });
+    await mockPorts.applyMerge(args);
+    const failed = { ok: false as const, error: syncError('sync_local_changed') };
+    jest.mocked(applySyncMerge).mockResolvedValueOnce(failed);
+    await expect(mockPorts.applyMerge(args)).resolves.toBe(failed);
+    expect(convertJlptPreference).toHaveBeenCalledTimes(1);
   });
 
   it('status change to signed_out clears the base', async () => {

@@ -68,3 +68,19 @@ export function canTakePassageAsTest(
 ): boolean {
   return kanjiGatePassed && passageWordIds.every(isLearned);
 }
+
+/**
+ * A stored `completed_levels` value as sorted levels with no repeats; `null` when it is not a
+ * JSON list of whole levels (1 or more). Shared by the preference reader and the sync merge.
+ */
+export function parseLevelList(value: string): number[] | null {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(value);
+  } catch {
+    return null;
+  }
+  if (!Array.isArray(parsed)) return null;
+  if (!parsed.every((level) => Number.isInteger(level) && level >= 1)) return null;
+  return [...new Set(parsed as number[])].sort((a, b) => a - b);
+}

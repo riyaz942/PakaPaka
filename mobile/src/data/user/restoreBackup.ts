@@ -12,6 +12,7 @@ import {
 } from '@/core/backup/backup.types';
 import { buildItemRefToIdMap, itemRefKey, resolveItemRefToId } from '@/core/backup/slugResolver';
 import { CURRICULUM_ATTACH_ALIAS } from '@/data/database';
+import { convertJlptPreference } from '@/data/level/convertJlptPreference';
 import { readBackupFile } from '@/data/user/backupFile';
 import { notifyFuriganaOverridesChanged } from '@/data/user/furiganaOverrideEvents';
 import {
@@ -739,8 +740,12 @@ export function eraseLocalData(userDb: SQLiteDatabase): Result<void, AppError> {
  * bundle inside one transaction (AC2). Merging two FSRS histories has no
  * correct answer, so this never merges. `curriculum.db`, `schema_migrations`
  * and secure storage are untouched.
+ *
+ * The level conversion runs in the same transaction (spec §7.9): an old file
+ * has `starting_jlpt_level` and no `active_level`. If it fails, nothing is restored.
  */
 export function restoreBackup(
+  curriculumDb: SQLiteDatabase,
   userDb: SQLiteDatabase,
   preview: BackupPreview,
   origin: RestoreOrigin,
@@ -749,6 +754,9 @@ export function restoreBackup(
     let result: RestoreBackupResult | undefined;
     userDb.withTransactionSync(() => {
       result = writeRestore(userDb, preview.bundle, origin);
+      const converted = convertJlptPreference(curriculumDb, userDb);
+      // A throw is how withTransactionSync rolls back; the catch below turns it into a Result.
+      if (!converted.ok) throw new Error(converted.error.message);
     });
     if (!result) {
       return failure(

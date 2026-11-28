@@ -155,7 +155,9 @@ describe('exportBackup', () => {
     if (!parsed.ok) return;
 
     expect(parsed.value.format).toBe('pakapaka-backup');
-    expect(parsed.value.formatVersion).toBe(1);
+    // The file itself, not the parsed shape (a format 1 file also parses as 2).
+    expect((JSON.parse(json) as { formatVersion: number }).formatVersion).toBe(2);
+    expect(parsed.value.formatVersion).toBe(2);
     expect(parsed.value.schemaVersion).toBe(19);
     expect(parsed.value.curriculumVersion).toBe('1.4.0');
     expect(parsed.value.includesConversations).toBe(false);

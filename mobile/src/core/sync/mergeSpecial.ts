@@ -5,6 +5,7 @@ import type {
   UserPreferenceEntry,
 } from '@/core/backup/backup.types';
 import { RELATED_ITEM_BOOST_CAP } from '@/config/constants';
+import { parseLevelList } from '@/core/level/levelState';
 import { mergeRows } from '@/core/sync/mergeRows';
 import { PREFERENCE_KEYS } from '@/data/user/preferencesRepository';
 
@@ -246,6 +247,8 @@ function parseIdList(value: string): string[] | null {
 /**
  * Normal three-way rule per key. `seen_unlocked_passage_ids` changed differently on both sides → the
  * sorted union (Findings 2); when either side is missing or not a JSON string array it is a conflict.
+ * `completed_levels` (spec §7.4) the same way: the numeric sorted union of two level lists, a
+ * conflict when either side is missing or not a level list. `active_level` is a normal key.
  * A conflicting key has no row in `rows`; the caller applies the choice.
  */
 export function mergePreferences(
@@ -269,6 +272,20 @@ export function mergePreferences(
         rows.push({
           key: entry.key,
           value: JSON.stringify([...new Set([...localIds, ...remoteIds])].sort()),
+          updatedAt: later(entry.local.updatedAt, entry.remote.updatedAt),
+        });
+        continue;
+      }
+    }
+    if (entry.key === PREFERENCE_KEYS.completedLevels && entry.local && entry.remote) {
+      const localLevels = parseLevelList(entry.local.value);
+      const remoteLevels = parseLevelList(entry.remote.value);
+      if (localLevels !== null && remoteLevels !== null) {
+        rows.push({
+          key: entry.key,
+          value: JSON.stringify(
+            [...new Set([...localLevels, ...remoteLevels])].sort((a, b) => a - b),
+          ),
           updatedAt: later(entry.local.updatedAt, entry.remote.updatedAt),
         });
         continue;

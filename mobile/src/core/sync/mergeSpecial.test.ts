@@ -77,6 +77,7 @@ function pref(key: string, value: string, updatedAt = T1): Row<'userPreferences'
 }
 
 const SEEN = 'seen_unlocked_passage_ids';
+const COMPLETED = 'completed_levels';
 
 describe('mergeAppendOnly', () => {
   it('append-only: union of both sides, never a conflict', () => {
@@ -401,5 +402,54 @@ describe('mergePreferences', () => {
     expect(mergePreferences([pref(SEEN, '["p2"]')], [notStrings], [remote]).conflicts).toEqual([
       { key: SEEN, local: notStrings, remote },
     ]);
+  });
+
+  // Review Focus 2: device A completed level 2, device B completed level 3.
+  it('completed_levels: both changed → sorted union, no conflict', () => {
+    const result = mergePreferences(
+      [pref(COMPLETED, '[1]')],
+      [pref(COMPLETED, '[1,2]', T2)],
+      [pref(COMPLETED, '[1,3]', T3)],
+    );
+    expect(result).toEqual({ rows: [pref(COMPLETED, '[1,2,3]', T3)], conflicts: [] });
+  });
+
+  it('completed_levels: the union sorts by number, not by text', () => {
+    const result = mergePreferences(
+      [pref(COMPLETED, '[2]')],
+      [pref(COMPLETED, '[2,10]', T2)],
+      [pref(COMPLETED, '[9,2]', T3)],
+    );
+    expect(result.rows.map((row) => row.value)).toEqual(['[2,9,10]']);
+  });
+
+  it('completed_levels: the union does not depend on which side is newer', () => {
+    const newerLocal = mergePreferences(
+      [pref(COMPLETED, '[1]')],
+      [pref(COMPLETED, '[1,2]', T3)],
+      [pref(COMPLETED, '[1,3]', T2)],
+    );
+    expect(newerLocal.rows.map((row) => row.value)).toEqual(['[1,2,3]']);
+    expect(newerLocal.conflicts).toEqual([]);
+  });
+
+  it('completed_levels: a value that is not a level list → conflict', () => {
+    const remote = pref(COMPLETED, '[1,3]', T3);
+    for (const value of ['nonsense', '["2"]', '[2.5]']) {
+      const local = pref(COMPLETED, value, T2);
+      expect(mergePreferences([pref(COMPLETED, '[1]')], [local], [remote])).toEqual({
+        rows: [],
+        conflicts: [{ key: COMPLETED, local, remote }],
+      });
+    }
+  });
+
+  it('active_level: both changed differently → a normal conflict', () => {
+    const local = pref('active_level', '6', T2);
+    const remote = pref('active_level', '9', T3);
+    expect(mergePreferences([pref('active_level', '5')], [local], [remote])).toEqual({
+      rows: [],
+      conflicts: [{ key: 'active_level', local, remote }],
+    });
   });
 });

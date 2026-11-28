@@ -47,7 +47,7 @@ jest.mock('@/data/user/restoreBackup', () => ({
 const backupPreview: BackupPreview = {
   bundle: {
     format: 'pakapaka-backup',
-    formatVersion: 1,
+    formatVersion: 2,
     schemaVersion: 19,
     curriculumVersion: '1.4.0',
     exportedAt: '2026-08-10T00:00:00.000Z',
@@ -226,7 +226,8 @@ describe('ImportSummaryScreen', () => {
       await waitFor(() => {
         expect(mockReplace).toHaveBeenCalledWith('/onboarding/complete?restored=1');
       });
-      expect(mockRestoreBackup).toHaveBeenCalledWith(expect.anything(), backupPreview, 'onboarding');
+      // renderImportSummaryScreen passes the same handle as curriculumDb and userDb.
+      expect(mockRestoreBackup).toHaveBeenCalledWith(userDb, userDb, backupPreview, 'onboarding');
       expect(mockReplace).not.toHaveBeenCalledWith('/onboarding/intensity');
     });
 
