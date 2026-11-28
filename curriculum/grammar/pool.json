@@ -13678,20 +13678,6 @@
     ],
     "sentences": [
       {
-        "japanese": "彼女は結婚するそうです。",
-        "english": "I heard she is getting married.",
-        "vocabulary_slugs": [
-          "kanojo",
-          "kekkon-suru"
-        ],
-        "alternates": [
-          {
-            "japanese": "彼女が結婚するそうです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "兄は来年日本に行くそうです。",
         "english": "I hear my older brother is going to Japan next year.",
         "vocabulary_slugs": [
@@ -13710,15 +13696,7 @@
             "kind": "valid"
           },
           {
-            "japanese": "来年兄は日本へ行くそうです。",
-            "kind": "valid"
-          },
-          {
             "japanese": "兄が来年日本に行くそうです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "兄は日本に来年行くそうです。",
             "kind": "valid"
           }
         ]
@@ -13730,16 +13708,6 @@
           "kanojo",
           "otousan",
           "isha"
-        ]
-      },
-      {
-        "japanese": "今年の冬はとても寒いそうです。",
-        "english": "I hear this winter is going to be very cold.",
-        "vocabulary_slugs": [
-          "kotoshi",
-          "fuyu",
-          "totemo",
-          "samui"
         ]
       },
       {
@@ -13785,20 +13753,6 @@
         ]
       },
       {
-        "japanese": "明日は雨だそうです。",
-        "english": "Apparently it will rain tomorrow.",
-        "vocabulary_slugs": [
-          "ashita",
-          "ame-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "明日雨だそうです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "先生はもう帰ったそうです。",
         "english": "I heard the teacher already went home.",
         "vocabulary_slugs": [
@@ -13818,29 +13772,61 @@
         ]
       },
       {
-        "japanese": "来週、試験があるそうです。",
-        "english": "I heard there is an exam next week.",
+        "japanese": "あの病院の先生はとても親切だそうです。",
+        "english": "I hear the doctor at that hospital is very kind.",
+        "vocabulary_slugs": [
+          "ano",
+          "byouin",
+          "sensei",
+          "totemo",
+          "shinsetsu"
+        ]
+      },
+      {
+        "japanese": "明日は電車が動かないそうです。",
+        "english": "Apparently the trains will not run tomorrow.",
+        "vocabulary_slugs": [
+          "ashita",
+          "densha",
+          "ugoku"
+        ],
+        "alternates": [
+          {
+            "japanese": "明日、電車が動かないそうです。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来週、テストがあるそうです。",
+        "english": "I heard there is a test next week.",
         "vocabulary_slugs": [
           "raishuu",
-          "shiken",
+          "tesuto",
           "aru"
         ],
         "alternates": [
           {
-            "japanese": "試験が来週あるそうです。",
+            "japanese": "来週テストがあるそうです。",
             "kind": "valid"
           }
+        ]
+      },
+      {
+        "japanese": "姉の会社は駅から遠いそうです。",
+        "english": "I hear my older sister's office is far from the station.",
+        "vocabulary_slugs": [
+          "ane",
+          "kaisha",
+          "eki",
+          "tooi"
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "souda-looks": {
@@ -13853,53 +13839,12 @@
     ],
     "sentences": [
       {
-        "japanese": "彼は元気そうです。",
-        "english": "He looks well.",
-        "vocabulary_slugs": [
-          "kare",
-          "genki"
-        ]
-      },
-      {
-        "japanese": "兄は今日とても元気そうです。",
-        "english": "My older brother looks really well today.",
-        "vocabulary_slugs": [
-          "ani",
-          "kyou",
-          "totemo",
-          "genki"
-        ],
-        "alternates": [
-          {
-            "japanese": "今日、兄はとても元気そうです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "この料理はおいしそうです。",
         "english": "This dish looks delicious.",
         "vocabulary_slugs": [
           "kono",
           "ryouri",
           "oishii"
-        ]
-      },
-      {
-        "japanese": "雨が降りそうです。",
-        "english": "It looks like it is going to rain.",
-        "vocabulary_slugs": [
-          "ame-v",
-          "furu-rain"
-        ]
-      },
-      {
-        "japanese": "来週の試験は難しそうです。",
-        "english": "Next week's exam looks hard.",
-        "vocabulary_slugs": [
-          "raishuu",
-          "shiken",
-          "muzukashii"
         ]
       },
       {
@@ -13936,50 +13881,60 @@
         ]
       },
       {
-        "japanese": "姉は嬉しそうな顔で帰りました。",
-        "english": "My older sister came home with a happy-looking face.",
+        "japanese": "あの店員は親切そうです。",
+        "english": "That shop clerk looks kind.",
         "vocabulary_slugs": [
-          "ane",
-          "ureshii",
-          "kao",
-          "kaeru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "嬉しそうな顔で姉は帰りました。",
-            "kind": "valid"
-          }
+          "ano",
+          "ten-in",
+          "shinsetsu"
         ]
       },
       {
-        "japanese": "雪が降りそうなので、外に出ません。",
-        "english": "It looks like it will snow, so I will not go outside.",
+        "japanese": "机の上の本が落ちそうです。",
+        "english": "The book on the desk looks like it is about to fall.",
         "vocabulary_slugs": [
-          "yuki",
-          "furu-rain",
-          "soto",
-          "deru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "雪が降りそうなので、外へ出ません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "雪が降りそうなので、私は外に出ません。",
-            "kind": "valid"
-          }
+          "tsukue",
+          "ue",
+          "hon",
+          "ochiru"
+        ]
+      },
+      {
+        "japanese": "弟は楽しそうな顔で弁当を食べました。",
+        "english": "My younger brother ate his boxed lunch with a happy-looking face.",
+        "vocabulary_slugs": [
+          "otouto",
+          "tanoshii",
+          "kao",
+          "bentou",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "このコーヒーは熱そうなので、まだ飲みません。",
+        "english": "This coffee looks hot, so I will not drink it yet.",
+        "vocabulary_slugs": [
+          "kono",
+          "koohii",
+          "atsui-obj",
+          "mada",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "その映画は面白そうですね。",
+        "english": "That movie looks interesting, doesn't it?",
+        "vocabulary_slugs": [
+          "sono",
+          "eiga",
+          "omoshiroi"
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tara": {
@@ -14000,34 +13955,17 @@
         ]
       },
       {
-        "japanese": "明日暇だったら、一緒に映画を見ませんか。",
-        "english": "If you are free tomorrow, shall we watch a movie together?",
+        "japanese": "明日暇だったら、映画を見ませんか。",
+        "english": "If you are free tomorrow, shall we watch a movie?",
         "vocabulary_slugs": [
           "ashita",
           "hima",
-          "issho-ni",
           "eiga",
           "miru-v"
         ],
         "alternates": [
           {
-            "japanese": "明日暇だったら、映画を一緒に見ませんか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "雨が降ったら、公園に行きません。",
-        "english": "If it rains, we are not going to the park.",
-        "vocabulary_slugs": [
-          "ame-v",
-          "furu-rain",
-          "kouen",
-          "iku-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "雨が降ったら、公園へ行きません。",
+            "japanese": "明日、暇だったら、映画を見ませんか。",
             "kind": "valid"
           }
         ]
@@ -14061,37 +13999,9 @@
             "kind": "valid"
           },
           {
-            "japanese": "家へ帰ったら、すぐ電話をします。",
-            "kind": "valid"
-          },
-          {
             "japanese": "家に帰ったら、すぐに電話します。",
             "kind": "valid"
-          },
-          {
-            "japanese": "家に帰ったら、すぐに電話をします。",
-            "kind": "valid"
           }
-        ]
-      },
-      {
-        "japanese": "冷蔵庫を開けたら、猫がいました。",
-        "english": "When I opened the fridge, there was a cat inside.",
-        "vocabulary_slugs": [
-          "reizouko",
-          "akeru",
-          "neko",
-          "iru-exist"
-        ]
-      },
-      {
-        "japanese": "宿題が終わったら、テレビを見ます。",
-        "english": "Once my homework is done, I will watch TV.",
-        "vocabulary_slugs": [
-          "shukudai",
-          "owaru",
-          "terebi",
-          "miru-v"
         ]
       },
       {
@@ -14105,40 +14015,60 @@
         ]
       },
       {
-        "japanese": "電車を降りたら、右に曲がります。",
-        "english": "After you get off the train, you turn right.",
+        "japanese": "風が強かったら、外に出ません。",
+        "english": "If the wind is strong, I will not go outside.",
         "vocabulary_slugs": [
-          "densha",
-          "oriru",
-          "migi-v",
-          "magaru"
-        ],
-        "alternates": [
-          {
-            "japanese": "電車を降りたら、右へ曲がります。",
-            "kind": "valid"
-          }
+          "kaze-wind",
+          "tsuyoi",
+          "soto",
+          "deru-v"
         ]
       },
       {
-        "japanese": "薬を飲んだら、元気になりました。",
-        "english": "When I took the medicine, I got better.",
+        "japanese": "引き出しを見たら、お金がありました。",
+        "english": "When I looked in the drawer, there was money.",
+        "vocabulary_slugs": [
+          "hikidashi",
+          "miru-v",
+          "okane",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "仕事が終わったら、ビールを飲みます。",
+        "english": "Once work is over, I will drink a beer.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "owaru",
+          "biiru",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "バスを降りたら、少し歩きます。",
+        "english": "After you get off the bus, you walk a little.",
+        "vocabulary_slugs": [
+          "basu",
+          "oriru",
+          "sukoshi",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "薬を飲んだら、すぐ治りました。",
+        "english": "When I took the medicine, I got better right away.",
         "vocabulary_slugs": [
           "kusuri",
           "nomu-v",
-          "genki",
-          "naru-become"
+          "sugu",
+          "naoru"
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ba": {
@@ -14150,33 +14080,6 @@
     ],
     "sentences": [
       {
-        "japanese": "静かなら、勉強できます。",
-        "english": "If it is quiet, I can study.",
-        "vocabulary_slugs": [
-          "shizuka",
-          "benkyou",
-          "dekiru"
-        ],
-        "alternates": [
-          {
-            "japanese": "静かなら、勉強ができます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "静かであれば、勉強できます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "静かであれば、勉強ができます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "静かならば、勉強できます。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "学生であれば、安いです。",
         "english": "If you are a student, it is cheap.",
         "vocabulary_slugs": [
@@ -14186,10 +14089,6 @@
         "alternates": [
           {
             "japanese": "学生なら、安いです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "学生ならば、安いです。",
             "kind": "valid"
           }
         ]
@@ -14205,64 +14104,12 @@
         ]
       },
       {
-        "japanese": "毎日練習すれば、上手になります。",
-        "english": "If you practice every day, you will get good at it.",
-        "vocabulary_slugs": [
-          "mainichi",
-          "renshuu-suru",
-          "jouzu",
-          "naru-become"
-        ],
-        "alternates": [
-          {
-            "japanese": "毎日練習をすれば、上手になります。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "急げば、会議に遅れません。",
-        "english": "If you hurry, you will not be late for the meeting.",
-        "vocabulary_slugs": [
-          "isogu",
-          "kaigi",
-          "okureru"
-        ]
-      },
-      {
         "japanese": "ゆっくり話せば、分かります。",
         "english": "If you speak slowly, I will understand.",
         "vocabulary_slugs": [
           "yukkuri",
           "hanasu-v",
           "wakaru"
-        ]
-      },
-      {
-        "japanese": "薬を飲めば、すぐ元気になりますよ。",
-        "english": "If you take the medicine, you will soon feel better.",
-        "vocabulary_slugs": [
-          "kusuri",
-          "nomu-v",
-          "sugu",
-          "genki",
-          "naru-become"
-        ],
-        "alternates": [
-          {
-            "japanese": "薬を飲めば、すぐに元気になりますよ。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "その時計が高ければ、買いません。",
-        "english": "If that watch is expensive, I will not buy it.",
-        "vocabulary_slugs": [
-          "sono",
-          "tokei",
-          "takai-adj",
-          "kau-v"
         ]
       },
       {
@@ -14275,24 +14122,72 @@
         ]
       },
       {
-        "japanese": "窓を開ければ、涼しくなります。",
-        "english": "If you open the window, it will get cooler.",
+        "japanese": "時間があれば、図書館に行きます。",
+        "english": "If I have time, I will go to the library.",
         "vocabulary_slugs": [
-          "mado",
-          "akeru",
-          "suzushii",
+          "jikan",
+          "aru",
+          "toshokan",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "毎日勉強すれば、上手になります。",
+        "english": "If you study every day, you will get good at it.",
+        "vocabulary_slugs": [
+          "mainichi",
+          "benkyou-suru",
+          "jouzu",
           "naru-become"
+        ]
+      },
+      {
+        "japanese": "早く出れば、会議に遅れません。",
+        "english": "If you leave early, you will not be late for the meeting.",
+        "vocabulary_slugs": [
+          "hayai-early",
+          "deru-v",
+          "kaigi",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "この薬を飲めば、すぐ治りますよ。",
+        "english": "If you take this medicine, you will get better soon.",
+        "vocabulary_slugs": [
+          "kono",
+          "kusuri",
+          "nomu-v",
+          "sugu",
+          "naoru"
+        ]
+      },
+      {
+        "japanese": "そのかばんが重ければ、私が持ちます。",
+        "english": "If that bag is heavy, I will carry it.",
+        "vocabulary_slugs": [
+          "sono",
+          "kaban",
+          "omoi",
+          "watashi",
+          "motsu"
+        ]
+      },
+      {
+        "japanese": "家が駅に近ければ、便利です。",
+        "english": "If your house is near the station, it is convenient.",
+        "vocabulary_slugs": [
+          "ie",
+          "eki",
+          "chikai",
+          "benri"
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nara": {
@@ -14315,29 +14210,12 @@
         ]
       },
       {
-        "japanese": "静かなら、ここで勉強できます。",
-        "english": "If it is quiet, you can study here.",
-        "vocabulary_slugs": [
-          "shizuka",
-          "koko",
-          "benkyou",
-          "dekiru"
-        ],
-        "alternates": [
-          {
-            "japanese": "静かなら、ここで勉強ができます。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "行くなら、僕も行きたいです。",
         "english": "If you are going, I want to go too.",
         "vocabulary_slugs": [
           "iku-v",
           "boku"
-        ],
-        "alternates": []
+        ]
       },
       {
         "japanese": "暇なら、私の家に来ませんか。",
@@ -14356,35 +14234,6 @@
         ]
       },
       {
-        "japanese": "雨なら、私は行きません。",
-        "english": "If it rains, I will not go.",
-        "vocabulary_slugs": [
-          "ame-v",
-          "watashi",
-          "iku-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "雨なら、行きません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は雨なら、行きません。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "切符を買うなら、あそこの窓口です。",
-        "english": "If you are buying a ticket, it is that window over there.",
-        "vocabulary_slugs": [
-          "kippu",
-          "kau-v",
-          "asoko",
-          "madoguchi"
-        ]
-      },
-      {
         "japanese": "コーヒーなら、あの喫茶店がおいしいです。",
         "english": "If it is coffee, that coffee shop is good.",
         "vocabulary_slugs": [
@@ -14392,32 +14241,6 @@
           "ano",
           "kissaten",
           "oishii"
-        ]
-      },
-      {
-        "japanese": "旅行するなら、春がいいと思います。",
-        "english": "If you are going to travel, I think spring is best.",
-        "vocabulary_slugs": [
-          "ryokou-suru",
-          "haru",
-          "ii",
-          "omou"
-        ],
-        "alternates": [
-          {
-            "japanese": "旅行をするなら、春がいいと思います。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "魚が嫌いなら、肉はどうですか。",
-        "english": "If you do not like fish, how about meat?",
-        "vocabulary_slugs": [
-          "sakana",
-          "kirai",
-          "niku",
-          "dou"
         ]
       },
       {
@@ -14429,23 +14252,60 @@
           "kyou",
           "yasumu"
         ]
+      },
+      {
+        "japanese": "勉強するなら、図書館がいいですよ。",
+        "english": "If you are going to study, the library is good.",
+        "vocabulary_slugs": [
+          "benkyou-suru",
+          "toshokan",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "パンなら、あのスーパーが安いです。",
+        "english": "If it is bread, that supermarket is cheap.",
+        "vocabulary_slugs": [
+          "pan",
+          "ano",
+          "suupaa",
+          "yasui-adj"
+        ]
+      },
+      {
+        "japanese": "お茶を買うなら、あそこの店です。",
+        "english": "If you are buying tea, it is that shop over there.",
+        "vocabulary_slugs": [
+          "ocha",
+          "kau-v",
+          "asoko",
+          "mise"
+        ]
+      },
+      {
+        "japanese": "旅行するなら、どこがいいですか。",
+        "english": "If I travel, where is a good place?",
+        "vocabulary_slugs": [
+          "ryokou-suru",
+          "doko",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "魚が苦手なら、肉はどうですか。",
+        "english": "If you do not like fish, how about meat?",
+        "vocabulary_slugs": [
+          "sakana",
+          "nigate",
+          "niku",
+          "dou"
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "行くんなら、僕も行きたいです。",
-          "new": "行くなら、僕も行きたいです。",
-          "reason": "んなら is casual; the sentence is polite, so use plain 行くなら."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "potential": {
@@ -14456,29 +14316,6 @@
       "able to"
     ],
     "sentences": [
-      {
-        "japanese": "辛い料理も食べられる。",
-        "english": "I can even eat spicy food.",
-        "vocabulary_slugs": [
-          "karai",
-          "ryouri",
-          "taberareru"
-        ],
-        "alternates": [
-          {
-            "japanese": "辛い料理でも食べられる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は辛い料理も食べられる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は辛い料理でも食べられる。",
-            "kind": "valid"
-          }
-        ]
-      },
       {
         "japanese": "傘が買える。",
         "english": "I can buy an umbrella.",
@@ -14569,47 +14406,51 @@
         ]
       },
       {
-        "japanese": "この漢字なら覚えられる。",
-        "english": "If it's this kanji, I can memorize it.",
+        "japanese": "この肉も食べられる？",
+        "english": "Can you eat this meat too?",
         "vocabulary_slugs": [
           "kono",
-          "kanji-word",
-          "oboeru"
-        ],
-        "alternates": [
-          {
-            "japanese": "私はこの漢字なら覚えられる。",
-            "kind": "valid"
-          }
+          "niku",
+          "taberu"
         ]
       },
       {
-        "japanese": "冷蔵庫に全部入れられる？",
-        "english": "Can you fit it all in the fridge?",
+        "japanese": "ここから海が見られる？",
+        "english": "Can you see the sea from here?",
         "vocabulary_slugs": [
-          "reizouko",
+          "koko",
+          "umi",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "このかばんに全部入れられる？",
+        "english": "Can you fit it all in this bag?",
+        "vocabulary_slugs": [
+          "kono",
+          "kaban",
           "zenbu",
           "ireru-v"
         ],
         "alternates": [
           {
-            "japanese": "全部冷蔵庫に入れられる？",
+            "japanese": "全部このかばんに入れられる？",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "明日は早く起きられるので、手伝います。",
-        "english": "I can get up early tomorrow, so I'll help.",
+        "japanese": "明日は早く出られるので、手伝います。",
+        "english": "I can leave early tomorrow, so I will help.",
         "vocabulary_slugs": [
           "ashita",
           "hayai-early",
-          "okiru",
+          "deru-v",
           "tetsudau"
         ],
         "alternates": [
           {
-            "japanese": "明日早く起きられるので、手伝います。",
+            "japanese": "明日早く出られるので、手伝います。",
             "kind": "valid"
           }
         ]
@@ -14618,11 +14459,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "passive": {
@@ -14715,25 +14552,6 @@
         ]
       },
       {
-        "japanese": "またお母さんに呼ばれる？",
-        "english": "Is your mom calling you again?",
-        "vocabulary_slugs": [
-          "mata",
-          "okaasan",
-          "yobu"
-        ],
-        "alternates": [
-          {
-            "japanese": "お母さんにまた呼ばれる？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "またお母さんから呼ばれる？",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "みんなに読まれる本を書きたい。",
         "english": "I want to write a book that everyone reads.",
         "vocabulary_slugs": [
@@ -14750,56 +14568,54 @@
         ]
       },
       {
-        "japanese": "雨に降られるのは嫌いです。",
-        "english": "I hate getting caught in the rain.",
+        "japanese": "また母に叱られる？",
+        "english": "Are you going to get scolded by Mom again?",
         "vocabulary_slugs": [
-          "ame-v",
-          "furu-rain",
-          "kirai"
+          "mata",
+          "haha",
+          "shikaru"
         ],
         "alternates": [
           {
-            "japanese": "雨に降られるのが嫌いです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は雨に降られるのが嫌いです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "雨に降られることは嫌いです。",
+            "japanese": "母にまた叱られる？",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "友達に笑われるから、言いません。",
-        "english": "My friends will laugh at me, so I won't say it.",
+        "japanese": "雨に降られるので、傘を持ちます。",
+        "english": "I get caught in the rain, so I carry an umbrella.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "warau",
-          "iu-v"
+          "ame-v",
+          "furu-rain",
+          "kasa",
+          "motsu"
         ]
       },
       {
-        "japanese": "夜、赤ちゃんに泣かれるので、寝られません。",
-        "english": "The baby cries at night, so I can't sleep.",
+        "japanese": "子供に壊されるから、見せません。",
+        "english": "The kids will break it, so I won't show it to them.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "kowasu",
+          "miseru"
+        ]
+      },
+      {
+        "japanese": "夜、赤ちゃんに泣かれるので、大変です。",
+        "english": "The baby cries at night, so it is hard on me.",
         "vocabulary_slugs": [
           "yoru",
           "akachan",
           "naku",
-          "neru"
+          "taihen"
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "causative": {
@@ -14839,60 +14655,6 @@
         "alternates": [
           {
             "japanese": "先生は校庭で生徒を走らせる。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "夫に皿を洗わせるのは大変です。",
-        "english": "Getting my husband to wash the dishes is hard work.",
-        "vocabulary_slugs": [
-          "otto",
-          "sara",
-          "arau",
-          "taihen"
-        ],
-        "alternates": [
-          {
-            "japanese": "夫に皿を洗わせるのが大変です。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "夫に皿を洗わせることは大変です。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "犬を公園で遊ばせる。",
-        "english": "I let the dog play in the park.",
-        "vocabulary_slugs": [
-          "inu",
-          "kouen",
-          "asobu"
-        ],
-        "alternates": [
-          {
-            "japanese": "公園で犬を遊ばせる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は犬を公園で遊ばせる。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "弟に荷物を運ばせる？",
-        "english": "Are you going to make your little brother carry the luggage?",
-        "vocabulary_slugs": [
-          "otouto",
-          "nimotsu",
-          "hakobu"
-        ],
-        "alternates": [
-          {
-            "japanese": "荷物を弟に運ばせる？",
             "kind": "valid"
           }
         ]
@@ -14945,30 +14707,6 @@
           {
             "japanese": "冷たい水を赤ちゃんに飲ませるのは良くない。",
             "kind": "valid"
-          },
-          {
-            "japanese": "赤ちゃんに冷たい水を飲ませることは良くない。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "子供に好きな物を選ばせる。",
-        "english": "I let the child choose whatever they like.",
-        "vocabulary_slugs": [
-          "kodomo-v",
-          "suki",
-          "mono",
-          "erabu"
-        ],
-        "alternates": [
-          {
-            "japanese": "好きな物を子供に選ばせる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は子供に好きな物を選ばせる。",
-            "kind": "valid"
           }
         ]
       },
@@ -14987,23 +14725,77 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "夫に服を洗わせるのは大変です。",
+        "english": "Getting my husband to wash the clothes is hard work.",
+        "vocabulary_slugs": [
+          "otto",
+          "fuku",
+          "arau",
+          "taihen"
+        ],
+        "alternates": [
+          {
+            "japanese": "夫に服を洗わせるのが大変です。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "犬を川で泳がせる。",
+        "english": "I let the dog swim in the river.",
+        "vocabulary_slugs": [
+          "inu",
+          "kawa-v",
+          "oyogu"
+        ],
+        "alternates": [
+          {
+            "japanese": "川で犬を泳がせる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は犬を川で泳がせる。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "弟に箱を運ばせる？",
+        "english": "Are you going to make your little brother carry the box?",
+        "vocabulary_slugs": [
+          "otouto",
+          "hako",
+          "hakobu"
+        ],
+        "alternates": [
+          {
+            "japanese": "箱を弟に運ばせる？",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "子供に自分で決めさせる。",
+        "english": "I let the child decide on their own.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "jibun",
+          "kimeru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は子供に自分で決めさせる。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "娘に一人で電車に乗らせる？",
-          "new": "娘を一人で電車に乗らせる？",
-          "reason": "乗る is intransitive, so the lesson marks the causee with を; also avoids the double に."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "causative-passive": {
