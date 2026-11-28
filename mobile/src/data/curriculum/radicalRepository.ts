@@ -24,13 +24,13 @@ function mapRowToRadicalItem(row: RadicalRow): RadicalItem {
   };
 }
 
-export function listRadicalsByLevel(db: SQLiteDatabase, jlptLevel: string): RadicalItem[] {
+export function listRadicalsByLevel(db: SQLiteDatabase, level: number): RadicalItem[] {
   const rows = db.getAllSync<RadicalRow>(
     `SELECT id, slug, primary_form, meaning, mnemonic_text, visual_mnemonic_url, sort_order
      FROM items
-     WHERE item_type = 'radical' AND jlpt_level = ?
+     WHERE item_type = 'radical' AND level = ?
      ORDER BY sort_order ASC`,
-    jlptLevel,
+    level,
   );
 
   return rows.map(mapRowToRadicalItem);

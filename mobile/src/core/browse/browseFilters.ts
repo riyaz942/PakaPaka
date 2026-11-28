@@ -1,5 +1,4 @@
 import type { SRSStageLabel } from '@/core/srs/srs.types';
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
 import { ITEM_TYPES, type ItemType } from '@/data/curriculum/itemRepository';
 import { STUDY_STATUS_VALUES, type StudyStatus } from '@/data/user/studyStatus.types';
 
@@ -19,7 +18,7 @@ export type BrowseLockValue = 'locked' | 'unlocked';
  * the Type facet is for.
  */
 export type BrowseFilters = {
-  levels: JLPTLevel[];
+  levels: number[];
   types: BrowseTypeValue[];
   performance: StudyStatus[];
   srsStages: SRSStageLabel[];
@@ -82,7 +81,7 @@ const BROWSE_FACET_PLURALS: Record<BrowseFacetKey, string> = {
 };
 
 const VALUE_LABELS: Record<BrowseFacetKey, Record<string, string>> = {
-  levels: Object.fromEntries(JLPT_LEVELS.map((level) => [level, level])),
+  levels: {},
   types: {
     radical: 'Radicals',
     kanji: 'Kanji',
@@ -110,7 +109,7 @@ const VALUE_LABELS: Record<BrowseFacetKey, Record<string, string>> = {
 
 /** Selectable values per facet, in display order. */
 export const BROWSE_FACET_OPTIONS: Record<BrowseFacetKey, readonly string[]> = {
-  levels: JLPT_LEVELS,
+  levels: [], // Task 16 fills the level facet from the ladder
   types: BROWSE_TYPE_VALUES,
   performance: STUDY_STATUS_VALUES,
   srsStages: BROWSE_SRS_STAGES,

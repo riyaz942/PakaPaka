@@ -1,6 +1,5 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
 import type { RelatedItem } from '@/core/content/content.types';
 import { lookAlike, parseConjugationClass, type ConjugationClass } from '@/core/content/conjugation';
 import { WORD_INFLECTIONS, type WordInflection } from '@/core/content/inflection';
@@ -36,7 +35,7 @@ export type CurriculumItemDetail = {
   id: string;
   slug: string;
   itemType: ItemType;
-  jlptLevel: JLPTLevel;
+  level: number;
   primaryForm: string;
   /** Annotated (JmdictFurigana bracket notation) form. Vocabulary only, else null. */
   furigana: string | null;
@@ -117,74 +116,29 @@ function mapRowToListItem(row: ItemRow): CurriculumListItem {
 
 export function countItemsByLevelAndType(
   db: SQLiteDatabase,
-  jlptLevel: JLPTLevel,
+  level: number,
   itemType: ItemType,
 ): number {
   const row = db.getFirstSync<{ count: number }>(
-    `SELECT COUNT(*) AS count FROM items WHERE item_type = ? AND jlpt_level = ?`,
+    `SELECT COUNT(*) AS count FROM items WHERE item_type = ? AND level = ?`,
     itemType,
-    jlptLevel,
+    level,
   );
   return row?.count ?? 0;
 }
 
-export function countItemsByLevel(
-  db: SQLiteDatabase,
-  jlptLevel: JLPTLevel,
-): Record<ItemType, number> {
-  const rows = db.getAllSync<{ item_type: ItemType; count: number }>(
-    `SELECT item_type, COUNT(*) AS count
-     FROM items
-     WHERE jlpt_level = ?
-     GROUP BY item_type`,
-    jlptLevel,
-  );
-
-  const counts: Record<ItemType, number> = {
-    radical: 0,
-    kanji: 0,
-    vocabulary: 0,
-    grammar: 0,
-  };
-
-  for (const row of rows) {
-    counts[row.item_type] = row.count;
-  }
-
-  return counts;
-}
-
-/**
- * Levels that actually ship content, in curriculum order. Levels authored later
- * simply appear here once their vocabulary exists — nothing to update by hand.
- *
- * Grammar is the test, not any item at all. N3/N2/N1 ship a derived skeleton —
- * kanji, radicals and 8,500 words with readings and meanings, but no mnemonics,
- * no examples, no grammar and no passages (plan v2 Phase D). Grammar is the one
- * kind only a full-content level has, so it is what separates a level a learner
- * may *start* on from one the ladder merely continues into. Vocabulary was that
- * test until Phase D gave every level words.
- */
-export function listLevelsWithContent(db: SQLiteDatabase): JLPTLevel[] {
-  const rows = db.getAllSync<{ jlpt_level: JLPTLevel }>(
-    `SELECT DISTINCT jlpt_level FROM items WHERE item_type = 'grammar'`,
-  );
-  const present = new Set(rows.map((row) => row.jlpt_level));
-  return JLPT_LEVELS.filter((level) => present.has(level));
-}
-
 export function listItemsByLevelAndType(
   db: SQLiteDatabase,
-  jlptLevel: JLPTLevel,
+  level: number,
   itemType: ItemType,
 ): CurriculumListItem[] {
   const rows = db.getAllSync<ItemRow>(
     `SELECT id, slug, primary_form, meaning, item_type, sort_order
      FROM items
-     WHERE item_type = ? AND jlpt_level = ?
+     WHERE item_type = ? AND level = ?
      ORDER BY sort_order ASC`,
     itemType,
-    jlptLevel,
+    level,
   );
 
   return rows.map(mapRowToListItem);
@@ -194,7 +148,7 @@ type ItemDetailRow = {
   id: number | string;
   slug: string;
   item_type: ItemType;
-  jlpt_level: JLPTLevel;
+  level: number;
   primary_form: string;
   furigana: string | null;
   meaning: string;
@@ -212,7 +166,7 @@ function mapRowToDetail(row: ItemDetailRow): CurriculumItemDetail {
     id: String(row.id),
     slug: row.slug,
     itemType: row.item_type,
-    jlptLevel: row.jlpt_level,
+    level: row.level,
     primaryForm: row.primary_form,
     furigana: row.furigana ?? null,
     meaning: row.meaning,
@@ -231,7 +185,7 @@ export function getItemById(
   id: string,
 ): CurriculumItemDetail | null {
   const row = db.getFirstSync<ItemDetailRow>(
-    `SELECT id, slug, item_type, jlpt_level, primary_form, furigana, meaning, word_type, reading_composition, mnemonic_text,
+    `SELECT id, slug, item_type, level, primary_form, furigana, meaning, word_type, reading_composition, mnemonic_text,
             meaning_mnemonic, reading_mnemonic, description, visual_mnemonic_url
      FROM items WHERE id = ?`,
     Number(id),
@@ -253,7 +207,7 @@ export function getItemBySlug(
   slug: string,
 ): CurriculumItemDetail | null {
   const row = db.getFirstSync<ItemDetailRow>(
-    `SELECT id, slug, item_type, jlpt_level, primary_form, furigana, meaning, word_type, reading_composition, mnemonic_text,
+    `SELECT id, slug, item_type, level, primary_form, furigana, meaning, word_type, reading_composition, mnemonic_text,
             meaning_mnemonic, reading_mnemonic, description, visual_mnemonic_url
      FROM items WHERE item_type = ? AND slug = ?`,
     itemType,
@@ -429,35 +383,26 @@ export function getRequiredParentsForItems(
 }
 
 /**
- * Everything the lesson planner may offer while the learner is on `jlptLevel`:
- * that level's own items, and nothing else.
- *
- * Plan v2 Phase C dropped the pull-forward walk that used to add a word's
- * out-of-level `requires` parents to the pool. It is no longer needed, and it
- * would now be harmful: `generate_deps.py` emits `requires` only from a kanji
- * banded at or before the word's level, so every gate an item carries is one
- * this level (or an earlier, already-studied one) teaches. A kanji from a later
- * band — 写 at N3 in the N5 word 写真 — holds a non-gating `builds_on` edge
- * instead, and the word ships on schedule, asked for its meaning until that
- * kanji reaches guru. See docs/content/kanji-coverage-and-dependency-order-plan.md.
- *
- * Radicals need no pull-forward either: Phase A re-filed every radical to the
- * level of the first kanji that needs it, so a component of an N5 kanji is an
- * N5 item.
+ * Everything the lesson planner may offer while the learner is on `activeLevel`:
+ * every item at that level or an earlier one. The planner (not this query)
+ * drops what the learner already started and holds back what a gate closes.
  */
 export function listLessonCandidatePool(
   db: SQLiteDatabase,
-  jlptLevel: JLPTLevel,
+  activeLevel: number,
 ): CurriculumListItem[] {
-  const pool: CurriculumListItem[] = [];
-  for (const itemType of ITEM_TYPES) {
-    pool.push(...listItemsByLevelAndType(db, jlptLevel, itemType));
-  }
-  return pool;
+  const rows = db.getAllSync<ItemRow>(
+    `SELECT id, slug, primary_form, meaning, item_type, sort_order
+     FROM items
+     WHERE level <= ?
+     ORDER BY level ASC, sort_order ASC`,
+    activeLevel,
+  );
+  return rows.map(mapRowToListItem);
 }
 
 /** A `listLessonCandidatePool` row plus the band it is actually taught in. */
-export type OptInPoolItem = CurriculumListItem & { jlptLevel: JLPTLevel };
+export type OptInPoolItem = CurriculumListItem & { level: number };
 
 /**
  * The full set of items an opt-in unlock costs: each requested item and every
@@ -486,7 +431,7 @@ export function getOptInPoolForItems(
   for (const chunk of chunkForSqlVariables(itemIds.map((itemId) => Number(itemId)))) {
     const placeholders = chunk.map(() => '?').join(', ');
 
-    const rows = db.getAllSync<ItemRow & { jlpt_level: JLPTLevel }>(
+    const rows = db.getAllSync<ItemRow & { level: number }>(
       `WITH RECURSIVE closure(id) AS (
          SELECT id FROM items WHERE id IN (${placeholders})
          UNION
@@ -495,7 +440,7 @@ export function getOptInPoolForItems(
          JOIN closure ON closure.id = r.child_item_id
          WHERE r.relationship_type IN ('requires', 'builds_on')
        )
-       SELECT i.id, i.slug, i.primary_form, i.meaning, i.item_type, i.sort_order, i.jlpt_level
+       SELECT i.id, i.slug, i.primary_form, i.meaning, i.item_type, i.sort_order, i.level
        FROM items i
        JOIN closure ON closure.id = i.id
        ORDER BY i.sort_order ASC`,
@@ -503,7 +448,7 @@ export function getOptInPoolForItems(
     );
 
     for (const row of rows) {
-      byId.set(String(row.id), { ...mapRowToListItem(row), jlptLevel: row.jlpt_level });
+      byId.set(String(row.id), { ...mapRowToListItem(row), level: row.level });
     }
   }
 
@@ -1133,7 +1078,7 @@ export function getConjugationClass(db: SQLiteDatabase, itemId: string): Conjuga
 type SamePatternRow = { id: number; primary_form: string; furigana: string | null };
 
 /**
- * Other words of the same class and JLPT level, lowest sort order first. With
+ * Other words of the same class and level, lowest sort order first. With
  * `lookAlikesOnly`, only words that are themselves look-alike exceptions, so an
  * exception's page points at other exceptions and not at ordinary verbs.
  */
@@ -1145,8 +1090,8 @@ export function listSamePatternWords(
   limit = 3,
 ): { id: string; primaryForm: string }[] {
   try {
-    const self = db.getFirstSync<{ jlpt_level: string }>(
-      'SELECT jlpt_level FROM items WHERE id = ?',
+    const self = db.getFirstSync<{ level: number }>(
+      'SELECT level FROM items WHERE id = ?',
       Number(itemId),
     );
     if (!self) {
@@ -1154,10 +1099,10 @@ export function listSamePatternWords(
     }
     const rows = db.getAllSync<SamePatternRow>(
       `SELECT id, primary_form, furigana FROM items
-       WHERE item_type = 'vocabulary' AND conjugation_class = ? AND jlpt_level = ? AND id != ?
+       WHERE item_type = 'vocabulary' AND conjugation_class = ? AND level = ? AND id != ?
        ORDER BY sort_order ASC`,
       cls,
-      self.jlpt_level,
+      self.level,
       Number(itemId),
     );
     return rows

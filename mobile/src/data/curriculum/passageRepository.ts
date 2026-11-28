@@ -1,11 +1,9 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
-
 export type PassageListItem = {
   id: string;
   title: string;
-  jlptLevel: JLPTLevel;
+  level: number;
   sortOrder: number;
   questionCount: number;
 };
@@ -18,7 +16,7 @@ export type PassageDetail = {
   /** Bilingual one-line summaries (FR66); null until authored. */
   summaryJa: string | null;
   summaryEn: string | null;
-  jlptLevel: JLPTLevel;
+  level: number;
   sortOrder: number;
 };
 
@@ -34,7 +32,7 @@ export type PassageQuestion = {
 type PassageListRow = {
   id: number | string;
   title: string;
-  jlpt_level: JLPTLevel;
+  level: number;
   sort_order: number;
   question_count: number;
 };
@@ -46,7 +44,7 @@ type PassageDetailRow = {
   body_furigana: string | null;
   summary_ja: string | null;
   summary_en: string | null;
-  jlpt_level: JLPTLevel;
+  level: number;
   sort_order: number;
 };
 
@@ -63,7 +61,7 @@ function mapPassageListRow(row: PassageListRow): PassageListItem {
   return {
     id: String(row.id),
     title: row.title,
-    jlptLevel: row.jlpt_level,
+    level: row.level,
     sortOrder: row.sort_order,
     questionCount: row.question_count,
   };
@@ -77,29 +75,29 @@ function mapPassageDetailRow(row: PassageDetailRow): PassageDetail {
     bodyFurigana: row.body_furigana ?? null,
     summaryJa: row.summary_ja ?? null,
     summaryEn: row.summary_en ?? null,
-    jlptLevel: row.jlpt_level,
+    level: row.level,
     sortOrder: row.sort_order,
   };
 }
 
 export function listPassagesByLevel(
   db: SQLiteDatabase,
-  jlptLevel: JLPTLevel,
+  level: number,
 ): PassageListItem[] {
   const rows = db.getAllSync<PassageListRow>(
-    `SELECT rp.id, rp.title, rp.jlpt_level, rp.sort_order,
+    `SELECT rp.id, rp.title, rp.level, rp.sort_order,
             (SELECT COUNT(*) FROM passage_questions pq WHERE pq.passage_id = rp.id) AS question_count
      FROM reading_passages rp
-     WHERE rp.jlpt_level = ?
+     WHERE rp.level = ?
      ORDER BY rp.sort_order ASC`,
-    jlptLevel,
+    level,
   );
   return rows.map(mapPassageListRow);
 }
 
 export function getPassageById(db: SQLiteDatabase, id: string): PassageDetail | null {
   const row = db.getFirstSync<PassageDetailRow>(
-    `SELECT id, title, body, body_furigana, summary_ja, summary_en, jlpt_level, sort_order
+    `SELECT id, title, body, body_furigana, summary_ja, summary_en, level, sort_order
      FROM reading_passages WHERE id = ?`,
     Number(id),
   );
@@ -109,31 +107,28 @@ export function getPassageById(db: SQLiteDatabase, id: string): PassageDetail | 
 export type PassageSummary = {
   id: string;
   title: string;
-  jlptLevel: JLPTLevel;
+  level: number;
   sortOrder: number;
 };
 
-const JLPT_EASY_FIRST: JLPTLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
-
-/** All passages, easiest JLPT level first then sort order (readiness scan). */
+/** All passages, lowest level first then sort order (readiness scan). */
 export function listAllPassages(db: SQLiteDatabase): PassageSummary[] {
   const rows = db.getAllSync<{
     id: number | string;
     title: string;
-    jlpt_level: JLPTLevel;
+    level: number;
     sort_order: number;
-  }>(`SELECT id, title, jlpt_level, sort_order FROM reading_passages`);
+  }>(`SELECT id, title, level, sort_order FROM reading_passages`);
 
   return rows
     .map((row) => ({
       id: String(row.id),
       title: row.title,
-      jlptLevel: row.jlpt_level,
+      level: row.level,
       sortOrder: row.sort_order,
     }))
     .sort((left, right) => {
-      const levelCompare =
-        JLPT_EASY_FIRST.indexOf(left.jlptLevel) - JLPT_EASY_FIRST.indexOf(right.jlptLevel);
+      const levelCompare = left.level - right.level;
       if (levelCompare !== 0) return levelCompare;
       return left.sortOrder - right.sortOrder;
     });

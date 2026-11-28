@@ -55,11 +55,10 @@ describe('buildBrowsePageQuery', () => {
     expect(query?.sql).toContain('curriculum.reading_passages');
   });
 
-  it('orders JLPT easy-first with a stable kind+id tie-break so pages do not skip rows', () => {
+  it('orders lowest level first with a stable kind+id tie-break so pages do not skip rows', () => {
     const query = buildBrowsePageQuery(input(), { limit: 40, offset: 0 });
 
-    expect(query?.sql).toContain('ORDER BY level_rank ASC, sort_order ASC, kind ASC, id ASC');
-    expect(query?.sql).toContain("WHEN 'N5' THEN 0");
+    expect(query?.sql).toContain('ORDER BY level ASC, sort_order ASC, kind ASC, id ASC');
   });
 
   it('binds limit and offset last', () => {
@@ -70,14 +69,14 @@ describe('buildBrowsePageQuery', () => {
   });
 
   it('constrains both kinds by the level facet', () => {
-    const query = buildBrowsePageQuery(withFilters({ levels: ['N5', 'N4'] }), {
+    const query = buildBrowsePageQuery(withFilters({ levels: [1, 2] }), {
       limit: 40,
       offset: 0,
     });
 
-    expect(query?.sql).toContain('i.jlpt_level IN (?, ?)');
-    expect(query?.sql).toContain('p.jlpt_level IN (?, ?)');
-    expect(query?.params).toEqual(expect.arrayContaining(['N5', 'N4']));
+    expect(query?.sql).toContain('i.level IN (?, ?)');
+    expect(query?.sql).toContain('p.level IN (?, ?)');
+    expect(query?.params).toEqual(expect.arrayContaining([1, 2]));
   });
 
   it('drops the passage branch when the type facet excludes passages', () => {
@@ -232,7 +231,7 @@ describe('buildBrowsePageQuery', () => {
 
 describe('buildBrowseCountQuery', () => {
   it('counts over exactly the same rows the page query selects', () => {
-    const queryInput = withFilters({ levels: ['N5'], types: ['kanji', 'passage'] });
+    const queryInput = withFilters({ levels: [1], types: ['kanji', 'passage'] });
 
     const page = buildBrowsePageQuery(queryInput, { limit: 40, offset: 0 });
     const count = buildBrowseCountQuery(queryInput);
@@ -270,7 +269,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'item',
         id: 7,
-        jlpt_level: 'N5',
+        level: 1,
         sort_order: 3,
         item_type: 'kanji',
         primary_form: '水',
@@ -289,7 +288,7 @@ describe('listBrowsePage', () => {
     expect(row).toEqual({
       kind: 'item',
       id: '7',
-      jlptLevel: 'N5',
+      level: 1,
       sortOrder: 3,
       itemType: 'kanji',
       primaryForm: '水',
@@ -308,7 +307,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'item',
         id: 9,
-        jlpt_level: 'N3',
+        level: 3,
         sort_order: 1,
         item_type: 'vocabulary',
         primary_form: '安保',
@@ -330,7 +329,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'item',
         id: 7,
-        jlpt_level: 'N5',
+        level: 1,
         sort_order: 3,
         item_type: 'vocabulary',
         primary_form: '水',
@@ -350,7 +349,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'passage',
         id: 4,
-        jlpt_level: 'N4',
+        level: 2,
         sort_order: 1,
         item_type: null,
         primary_form: null,
@@ -371,7 +370,7 @@ describe('listBrowsePage', () => {
     expect(row).toEqual({
       kind: 'passage',
       id: '4',
-      jlptLevel: 'N4',
+      level: 2,
       sortOrder: 1,
       title: 'At the market',
       summaryJa: null,
