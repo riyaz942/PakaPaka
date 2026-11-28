@@ -22184,6 +22184,10 @@
           {
             "japanese": "たとえ雨が降っても、私たちは山を登ります。",
             "kind": "valid"
+          },
+          {
+            "japanese": "たとえ雨が降っても、山に登ります。",
+            "kind": "valid"
           }
         ]
       },
@@ -22203,6 +22207,10 @@
           },
           {
             "japanese": "私はたとえこの本が高くても、買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この本がたとえ高くても、買います。",
             "kind": "valid"
           }
         ]
@@ -22245,6 +22253,14 @@
           {
             "japanese": "私はたとえ試験が難しくても、毎日勉強します。",
             "kind": "valid"
+          },
+          {
+            "japanese": "たとえ試験が難しくても、私は毎日勉強をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ試験が難しくても、毎日勉強をします。",
+            "kind": "valid"
           }
         ]
       },
@@ -22269,6 +22285,10 @@
           {
             "japanese": "たとえ暇でも、あの店へは行かない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あの店にはたとえ暇でも行かない。",
+            "kind": "valid"
           }
         ]
       },
@@ -22292,6 +22312,10 @@
           },
           {
             "japanese": "毎朝、たとえ風が強くても散歩します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ風が強くても、私は毎朝散歩をします。",
             "kind": "valid"
           }
         ]
@@ -22357,7 +22381,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "kke": {
@@ -23170,6 +23198,10 @@
           {
             "japanese": "何を買うか長く悩んだあげくに、何も買いませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "長く何を買うか悩んだあげく、何も買いませんでした。",
+            "kind": "valid"
           }
         ]
       },
@@ -23245,6 +23277,10 @@
           {
             "japanese": "私は長い間考えたあげく、行きませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "長い間考えたあげく、私は行きませんでした。",
+            "kind": "valid"
           }
         ]
       }
@@ -23252,7 +23288,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "wake": {
@@ -23443,6 +23483,14 @@
           {
             "japanese": "彼はそんな物を買うはずがありません。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "そんな物を彼が買うわけがありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "そんな物を彼が買うはずがありません。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -23601,7 +23649,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hodo": {
@@ -24246,6 +24298,10 @@
           {
             "japanese": "この海に来る人は夏に限らず、冬も多い。",
             "kind": "valid"
+          },
+          {
+            "japanese": "夏に限らず、冬もこの海へ来る人が多い。",
+            "kind": "valid"
           }
         ]
       },
@@ -24310,7 +24366,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ippou-de": {
@@ -24572,6 +24632,10 @@
           {
             "japanese": "あなたにとって、いい先生とはどんな人ですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "いい先生はあなたにとってどんな人ですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -24625,7 +24689,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nikanshite": {
@@ -24682,6 +24750,14 @@
           },
           {
             "japanese": "部長は会議で文化について質問した。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "会議で、部長が文化に関して質問した。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議で、部長が文化について質問した。",
             "kind": "other_grammar"
           }
         ]
@@ -24824,7 +24900,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tte": {
@@ -26124,7 +26204,12 @@
           "sugu",
           "kowareru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "新しい靴を買った。とても安かった。ところが、すぐ壊れた。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "新しいレストランに行った。ところが、料理はおいしくなかった。",
@@ -26245,7 +26330,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "soredemo": {
