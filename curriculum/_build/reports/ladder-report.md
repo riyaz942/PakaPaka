@@ -53,13 +53,13 @@ Kanji (18):
 
 | Level | Radicals | Kanji | Words | Grammar | Passages | No mnemonic |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 21 | 18 | 40 | 4 | 0 | 0 |
+| 1 | 21 | 18 | 40 | 5 | 0 | 0 |
 | 2 | 27 | 24 | 40 | 9 | 0 | 1 |
 | 3 | 36 | 28 | 33 | 6 | 0 | 0 |
-| 4 | 32 | 30 | 43 | 7 | 0 | 0 |
+| 4 | 32 | 30 | 43 | 6 | 0 | 0 |
 | 5 | 27 | 30 | 29 | 6 | 0 | 0 |
 | 6 | 28 | 30 | 55 | 6 | 0 | 0 |
-| 7 | 25 | 30 | 32 | 7 | 0 | 0 |
+| 7 | 25 | 30 | 32 | 8 | 0 | 0 |
 | 8 | 18 | 30 | 43 | 6 | 0 | 0 |
 | 9 | 19 | 30 | 58 | 6 | 0 | 0 |
 | 10 | 17 | 30 | 56 | 6 | 0 | 0 |
@@ -138,8 +138,8 @@ None.
 | Grammar | Example sentences that use a word above the point's level (`grammar/pool.json`) (`grammar_sentences_above_level`) | 203 | Before release |
 | Grammar | Points with fewer than 2 example sentences that use only words at or below the point's level (`grammar_points_under_2_readable`) | 3 | Before release |
 | Grammar | Points that fail the sentence pool gate (`check_grammar_pool`) (`grammar_points_failing_pool`) | 51 | Before release |
-| Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 0 | Before release |
-| Grammar | Mnemonics whose Japanese example uses a word above the point's level (`grammar/mnemonics.json`) (`grammar_mnemonics_above_level`) | 62 | Before release |
+| Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 1 | Before release |
+| Grammar | Mnemonics whose Japanese example uses a word above the point's level (`grammar/mnemonics.json`) (`grammar_mnemonics_above_level`) | 0 | Before release |
 | Vocabulary | Example sentences that use a word above the word's level (`vocabulary/examples.json`) (`vocab_sentences_above_level`) | 1333 | Later phase |
 | Vocabulary | Mnemonics that do not name every kanji of the word (`vocab_mnemonics_without_kanji`) | 378 | Later phase |
 | Kanji | Mnemonics that name a radical no radical is called, or one taught at a later level than the kanji (`kanji_mnemonics_radical_mismatch`) | 0 | Before release |
@@ -160,8 +160,8 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 | `radical_mnemonics_part_later` | 0 |
 | `kanji_mnemonics_radical_mismatch` | 0 |
 | `grammar_pool_points` | 51 |
-| `grammar_links_above_level` | 0 |
-| `grammar_mnemonics_above_level` | 62 |
+| `grammar_links_above_level` | 1 |
+| `grammar_mnemonics_above_level` | 0 |
 | `reading_passages` | 16 |
 | `vocab_examples_above_level` | 763 |
 | `vocab_mnemonics_pending` | 378 |
@@ -200,23 +200,13 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 - level 11: goro
 - … and 41 more
 
-### `grammar_points_linked_above_level` (0)
+### `grammar_points_linked_above_level` (1)
+
+- level 1: ka-question: gakusei (4), iku-v (2)
+
+### `grammar_mnemonics_above_level` (0)
 
 None.
-
-### `grammar_mnemonics_above_level` (62)
-
-- level 1: desu: 本 (本)
-- level 1: dewa-arimasen: パン (パン)
-- level 1: no-possessive: パン (パン)
-- level 1: wa-topic: 今日 (今日), 寒い (寒い)
-- level 2: ga: 猫 (猫)
-- level 2: masen: 肉 (肉)
-- level 2: masen-ka: 一緒 (一緒), 帰り (帰る)
-- level 2: mashita: 昨日 (昨日), ご飯 (ご飯)
-- level 2: mashou: 一緒 (一緒)
-- level 2: masu: 飲み (飲む)
-- … and 52 more
 
 ### `vocab_sentences_above_level` (1333)
 
