@@ -645,7 +645,7 @@ N5_GRAMMAR = [
             ex("これは何ですか。", "What is this?", ["kore", "nani"]),
             ex("いくらですか。", "How much is it?", ["ikura"]),
         ],
-        "vocabulary_slugs": ["gakusei", "iku-v", "nani"],
+        "vocabulary_slugs": ["nani", "doko", "dore"],
         "family": "particles",
         "cloze_variants": [
             {"jp_cloze": "何を食べます＿＿＿。", "english": "What will you eat?", "answer": "か", "nudge": "何 is left dangling — the sentence never turns into a real ask."},
