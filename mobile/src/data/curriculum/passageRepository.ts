@@ -153,6 +153,15 @@ export function getPassageLinkedItemIds(db: SQLiteDatabase, passageId: string): 
   ];
 }
 
+/** The word (vocabulary) item ids of a passage, without its grammar: the level test (§7.4). */
+export function getPassageWordIds(db: SQLiteDatabase, passageId: string): string[] {
+  const rows = db.getAllSync<{ vocabulary_item_id: number | string }>(
+    `SELECT vocabulary_item_id FROM passage_vocabulary_links WHERE passage_id = ?`,
+    Number(passageId),
+  );
+  return rows.map((row) => String(row.vocabulary_item_id));
+}
+
 /**
  * Linked vocab + grammar item IDs for every passage, in one pass per link
  * table. Callers that evaluate unlock across the whole library (Browse's lock

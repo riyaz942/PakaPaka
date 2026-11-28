@@ -408,7 +408,7 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - `pickActiveLevel(curriculumDb, userDb, level: number): Result<void, AppError>` — error `level_not_pickable` when `canPickLevel` is false.
   - `markLevelsKnown(curriculumDb, userDb, fromLevel: number, toLevel: number): Result<void, AppError>` — replaces the JLPT `levelsBelow` bulk mark-known; marks every item in the range known, then runs `refreshLevelProgress(…, { testRequired: false })` (no level test for these levels).
   - `getLevelGateProgress(curriculumDb, userDb, level: number): { passed: number; total: number; needed: number }` — `needed = max(0, ceil(total * LEVEL_GATE_RATIO) - passed)`; Home uses it for "22 of 30 kanji at Guru. 5 more to level up."
-- [ ] **Step 1: Write failing tests**:
+- [x] **Step 1: Write failing tests**:
   - Level 1: 27 of 30 kanji at Guru → `newlyCompleted = [1]`, active moves on (no test).
   - Level 4 (needs a test): 27 of 30 kanji at Guru, test not passed → `newlyCompleted = []`, active stays 4. One passage passed (every question correct) → still not complete. Two passed → `newlyCompleted = [4]`, active moves on.
   - A passage with a word not started or known → `getLevelTestProgress(...).passages[i].canTake === false`.
@@ -418,10 +418,12 @@ Today the radical (132) and kanji (184) mnemonic lanes pick the right items by t
   - Review Focus 5: `markLevelsKnown(1, 3)` on a new user → levels 1–3 completed with no test (levels 2 and 3 included), active = 4, `newlyCompleted = [1, 2, 3]`.
   - `pickActiveLevel` on a completed level → `{ ok: false, error.code: 'level_not_pickable' }`; on level 15 → active 15.
   - `getLevelGateProgress` with 22 of 30 → `{ passed: 22, total: 30, needed: 5 }`.
-- [ ] **Step 2: Run** `npx jest src/data/level src/data/user/placementRepository.test.ts` → FAIL.
-- [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run** → PASS.
-- [ ] **Step 5: Checkpoint** (tests green, then commit the task).
+- [x] **Step 2: Run** `npx jest src/data/level src/data/user/placementRepository.test.ts` → FAIL.
+- [x] **Step 3: Implement.**
+- [x] **Step 4: Run** → PASS.
+- [x] **Step 5: Checkpoint** (tests green, then commit the task).
+
+**Done 2026-11-28:** `data/level/levelGate.ts` holds the refresh, the level test reads, `recordTestAnswer`, `pickActiveLevel`, `markLevelsKnown` and `getLevelGateProgress`; every function returns `Result` (the read functions too, unlike the interface above). `markLevelsKnown` returns the refresh result and skips the test only for its own range. `recordTestAnswer` writes only a correct, non-empty answer and never over a correct row. A passage with no questions is not passed. The refresh runs when a review session completes (`ReviewSessionProvider`) and on Home focus (`dashboard.tsx`). `placementRepository` uses integer levels (`listItemIdsForLevelRange`); `placement.tsx` (Task 16) now has 2 more tsc errors from the removed JLPT helpers. `convertJlptPreference` keeps its own gate read. Full jest 16 failed suites / 111 failed tests (was 17 / 116): all are callers in Task 14–16 files, except `core/content/conjugation.corpus.test.ts`, which reads the removed `curriculum/vocabulary/n5.json` (red since Task 4, in no task's file list). tsc 106 (was 107): the 5 known converse errors and 101 in Task 14–16 files.
 
 ### Task 14: Lesson planner on the active level
 

@@ -72,6 +72,12 @@ jest.mock('@/data/user/grammarAnswerRepository', () => ({
   addGrammarAnswer: (...args: unknown[]) => mockAddGrammarAnswer(...args),
 }));
 
+const mockRefreshLevelProgress = jest.fn();
+
+jest.mock('@/data/level/levelGate', () => ({
+  refreshLevelProgress: (...args: unknown[]) => mockRefreshLevelProgress(...args),
+}));
+
 const NOW = '2026-06-27T10:00:00.000Z';
 
 function makeReviewItem(id: string, itemType: ReviewItem['itemType'] = 'kanji'): ReviewItem {
@@ -137,6 +143,9 @@ describe('ReviewSessionProvider', () => {
     mockAddSynonym.mockReturnValue({ ok: true, value: undefined });
     mockSetGrammarSentenceHistory.mockReset().mockReturnValue({ ok: true, value: undefined });
     mockAddGrammarAnswer.mockReset().mockReturnValue({ ok: true, value: undefined });
+    mockRefreshLevelProgress
+      .mockReset()
+      .mockReturnValue({ ok: true, value: { newlyCompleted: [], activeLevel: 1 } });
     mockUseReviewQueue.mockReturnValue({
       queue: makeQueue(10),
       isLoading: false,
@@ -162,6 +171,45 @@ describe('ReviewSessionProvider', () => {
       );
     };
   }
+
+  it('refreshes level progress once when the session completes, not before', async () => {
+    const db = await openDatabaseAsync('user.db');
+    const wrapper = await createWrapper(db);
+    mockUseReviewQueue.mockReturnValue({
+      queue: makeQueue(2),
+      isLoading: false,
+      error: null,
+      refetch: jest.fn(),
+      queueBuildMs: 12,
+    });
+
+    const { result, rerender } = renderHook(() => useReviewSession(), { wrapper });
+    await waitFor(() => {
+      expect(result.current.currentItem?.itemId).toBe('1');
+    });
+
+    act(() => {
+      result.current.gradeCurrentItem(3);
+    });
+    await act(async () => {
+      await Promise.resolve();
+    });
+    expect(result.current.isComplete).toBe(false);
+    expect(mockRefreshLevelProgress).not.toHaveBeenCalled();
+
+    act(() => {
+      result.current.gradeCurrentItem(3);
+    });
+    await act(async () => {
+      await Promise.resolve();
+    });
+    expect(result.current.isComplete).toBe(true);
+    expect(mockRefreshLevelProgress).toHaveBeenCalledTimes(1);
+    expect(mockRefreshLevelProgress).toHaveBeenCalledWith(db, db);
+
+    rerender({});
+    expect(mockRefreshLevelProgress).toHaveBeenCalledTimes(1);
+  });
 
   it('exposes prefetch buffer up to MAX_PREFETCH ahead of current item', async () => {
     const db = await openDatabaseAsync('user.db');

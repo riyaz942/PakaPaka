@@ -42,6 +42,7 @@ import { useReadingReadiness } from '@/data/hooks/useReadingReadiness';
 import { useReviewForecast } from '@/data/hooks/useReviewForecast';
 import { useShadowMode } from '@/data/hooks/useShadowMode';
 import { buildLessonPlan } from '@/data/lessonPlan';
+import { refreshLevelProgress } from '@/data/level/levelGate';
 import { getLessonItemsStartedOn } from '@/data/user/lessonProgressRepository';
 import {
   getDailyLessonItems,
@@ -186,6 +187,10 @@ export default function HomeScreen() {
   // so a single path covers first load and every return.
   useFocusEffect(
     useCallback(() => {
+      // Level gate first (spec §7.4), so the progress reads below see a completed level and the
+      // new active level. A failed refresh leaves the stored levels as they were; the next focus
+      // tries again.
+      refreshLevelProgress(curriculumDb, userDb);
       refetchLoad();
       refetchProgress();
       refetchShadowMode();

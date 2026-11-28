@@ -51,6 +51,15 @@ jest.mock('@/data/hooks/useDatabase', () => ({
   useDatabase: () => mockDatabaseContext,
 }));
 
+const mockRefreshLevelProgress = jest.fn((..._args: unknown[]) => ({
+  ok: true,
+  value: { newlyCompleted: [] as number[], activeLevel: 1 },
+}));
+
+jest.mock('@/data/level/levelGate', () => ({
+  refreshLevelProgress: (...args: unknown[]) => mockRefreshLevelProgress(...args),
+}));
+
 let mockAccountStatus: 'signed_out' | 'loading' | 'signed_in' = 'signed_out';
 
 jest.mock('@/providers/AccountProvider', () => ({
@@ -488,6 +497,26 @@ describe('HomeScreen', () => {
     expect(learnIndex).toBeGreaterThanOrEqual(0);
     expect(reviewIndex).toBeLessThan(learnIndex);
     expect(screen.getByText('2 reviews ready')).toBeTruthy();
+  });
+
+  it('refreshes level progress on focus, before the level progress refetch', () => {
+    render(<HomeScreen />);
+    expect(mockRefreshLevelProgress).toHaveBeenCalledWith(
+      mockDatabaseContext.curriculumDb,
+      mockDatabaseContext.userDb,
+    );
+    expect(mockRefreshLevelProgress.mock.invocationCallOrder[0]).toBeLessThan(
+      mockRefetchProgress.mock.invocationCallOrder[0],
+    );
+  });
+
+  it('still renders Home when the level refresh fails', () => {
+    mockRefreshLevelProgress.mockReturnValueOnce({
+      ok: false,
+      error: { code: 'LEVEL_REFRESH_FAILED', message: 'disk gone' },
+    } as never);
+    render(<HomeScreen />);
+    expect(mockRefetchLoad).toHaveBeenCalled();
   });
 
   it('refetches goal data on focus (BUG1: no skipped first focus)', () => {
