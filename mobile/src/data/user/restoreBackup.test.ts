@@ -927,6 +927,30 @@ describe('eraseLocalData', () => {
     expect(rows(userDb, 'sync_base')).toHaveLength(0);
   });
 
+  it('eraseLocalData keeps sync_base when asked', async () => {
+    const userDb = await createUserDb();
+    userDb.runSync(
+      `INSERT INTO srs_states (item_id, stability, difficulty, due_date, fsrs_state, reps, lapses,
+         learning_steps, is_burned, srs_stage_label, last_reviewed_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      1, 1, 1, '2026-08-01T00:00:00.000Z', 'review', 1, 0, 0, 0, 'apprentice', null,
+      '2026-08-01T00:00:00.000Z',
+    );
+    userDb.runSync(
+      'INSERT INTO sync_base (id, revision, data_json) VALUES (?, ?, ?)',
+      1,
+      3,
+      JSON.stringify(emptyData()),
+    );
+
+    expect(eraseLocalData(userDb, { keepSyncBase: true }).ok).toBe(true);
+
+    const base = rows(userDb, 'sync_base');
+    expect(base).toHaveLength(1);
+    expect((base[0] as { revision: number }).revision).toBe(3);
+    expect(rows(userDb, 'srs_states')).toHaveLength(0);
+  });
+
   it('notifies furigana override subscribers', async () => {
     const userDb = await createUserDb();
     const listener = jest.fn();

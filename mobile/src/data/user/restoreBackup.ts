@@ -702,8 +702,15 @@ const ERASE_FAILED_USER_MESSAGE =
  * device's curriculum install state (same rule as restore). Secure storage
  * (BYOK keys, tokens) and `curriculum.db` are untouched. It leaves onboarding
  * unfinished, so the app starts over.
+ *
+ * `sync_base` goes too, unless `keepSyncBase` is set. The signed-in "Clear
+ * progress" keeps it: it marks a replace on top of the existing revision, so the
+ * revision must survive the erase.
  */
-export function eraseLocalData(userDb: SQLiteDatabase): Result<void, AppError> {
+export function eraseLocalData(
+  userDb: SQLiteDatabase,
+  options?: { keepSyncBase?: boolean },
+): Result<void, AppError> {
   try {
     userDb.withTransactionSync(() => {
       const preserved = preservedPreferenceKeys().map((key) => ({
@@ -718,7 +725,7 @@ export function eraseLocalData(userDb: SQLiteDatabase): Result<void, AppError> {
         userDb.runSync(`DELETE FROM ${table}`);
       }
       // The sync base describes the data just erased.
-      userDb.runSync('DELETE FROM sync_base');
+      if (!options?.keepSyncBase) userDb.runSync('DELETE FROM sync_base');
       for (const { key, value } of preserved) {
         if (value !== null) setPreference(userDb, key, value);
       }
