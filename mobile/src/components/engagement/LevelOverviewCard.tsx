@@ -5,7 +5,13 @@ import type { CategoryProgress } from '@/data/hooks/levelProgressShared';
 import type { LevelProgressCategory } from '@/data/hooks/useAllLevelsProgress';
 import { cn } from '@/utils/cn';
 
-import { LEVEL_CATEGORY_DOTS, LEVEL_CATEGORY_LABELS, LEVEL_CATEGORY_ORDER } from './levelCategories';
+import {
+  LEVEL_CATEGORY_DOTS,
+  LEVEL_CATEGORY_LABELS,
+  LEVEL_CATEGORY_ORDER,
+  LEVEL_STATE_BADGES,
+  LEVEL_STATE_LABELS,
+} from './levelCategories';
 
 type LevelOverviewCardProps = {
   level: number;
@@ -16,20 +22,6 @@ type LevelOverviewCardProps = {
   overallPercent: number;
   onOpen: (level: number) => void;
   testID?: string;
-};
-
-const STATE_LABELS: Record<LevelState, string> = {
-  active: 'Active',
-  completed: 'Completed',
-  skipped: 'Skipped',
-  not_started: 'Not started',
-};
-
-const STATE_BADGES: Record<LevelState, { container: string; text: string }> = {
-  active: { container: 'bg-brand-500', text: 'text-on-primary' },
-  completed: { container: 'bg-feedback-correct-soft', text: 'text-feedback-correct-deep' },
-  skipped: { container: 'bg-surface-elevated', text: 'text-secondary' },
-  not_started: { container: 'bg-surface-elevated', text: 'text-faint' },
 };
 
 function progressSummary(
@@ -55,12 +47,12 @@ export function LevelOverviewCard({
   testID,
 }: LevelOverviewCardProps) {
   const clamped = Math.min(100, Math.max(0, overallPercent));
-  const badge = STATE_BADGES[state];
+  const badge = LEVEL_STATE_BADGES[state];
 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`Level ${level}, ${jlptLabel}, ${STATE_LABELS[state].toLowerCase()}. ${clamped} percent.`}
+      accessibilityLabel={`Level ${level}, ${jlptLabel}, ${LEVEL_STATE_LABELS[state].toLowerCase()}. ${clamped} percent.`}
       accessibilityHint="Opens this level"
       onPress={() => onOpen(level)}
       testID={testID}
@@ -72,7 +64,7 @@ export function LevelOverviewCard({
         <View className="flex-row items-center gap-space-xs">
           <Text className="text-body font-ui-extrabold text-primary">{`Level ${level} · ${jlptLabel}`}</Text>
           <View className={cn('rounded-radius-full px-space-sm py-[2px]', badge.container)}>
-            <Text className={cn('text-caption font-ui-bold', badge.text)}>{STATE_LABELS[state]}</Text>
+            <Text className={cn('text-caption font-ui-bold', badge.text)}>{LEVEL_STATE_LABELS[state]}</Text>
           </View>
         </View>
         <Text className="text-body-sm font-ui-extrabold text-brand-text">{`${clamped}%`}</Text>

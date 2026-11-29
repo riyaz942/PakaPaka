@@ -8,6 +8,7 @@ export { GoalRing } from './GoalRing';
 export { ImportNudgeCard } from './ImportNudgeCard';
 export { LevelProgressBar, accessibilitySummary } from './LevelProgressBar';
 export { LevelOverviewCard } from './LevelOverviewCard';
+export { LevelDetailSummary } from './LevelDetailSummary';
 export { LevelTestCard } from './LevelTestCard';
 export { LevelChangeNotice } from './LevelChangeNotice';
 export { LevelUpCard } from './LevelUpCard';

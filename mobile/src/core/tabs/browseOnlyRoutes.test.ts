@@ -29,6 +29,10 @@ describe('isBlockedInBrowseOnly', () => {
     expect(isBlockedInBrowseOnly(pathname)).toBe(false);
   });
 
+  it('/levels/5 is blocked by its first segment', () => {
+    expect(isBlockedInBrowseOnly('/levels/5')).toBe(true);
+  });
+
   it('/reviews-history is not blocked by prefix accident', () => {
     expect(isBlockedInBrowseOnly('/reviews-history')).toBe(false);
     expect(isBlockedInBrowseOnly('/starter')).toBe(false);

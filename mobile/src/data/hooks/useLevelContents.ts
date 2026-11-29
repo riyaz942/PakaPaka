@@ -2,13 +2,12 @@ import { useMemo } from 'react';
 
 import {
   type CurriculumListItem,
+  ITEM_TYPES,
   type ItemType,
   listItemsByLevelAndType,
 } from '@/data/curriculum/itemRepository';
 import { listPassagesByLevel, type PassageListItem } from '@/data/curriculum/passageRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
-
-const ITEM_TYPES: ItemType[] = ['radical', 'kanji', 'vocabulary', 'grammar'];
 
 type LevelContents = {
   itemsByType: Record<ItemType, CurriculumListItem[]>;
