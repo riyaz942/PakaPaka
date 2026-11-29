@@ -1,6 +1,7 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 import type { SQLiteDatabase } from 'expo-sqlite';
 import React from 'react';
+import { SectionList } from 'react-native';
 
 import {
   openDatabaseAsync,
@@ -204,6 +205,14 @@ describe('LevelDetailScreen', () => {
     expect(screen.getByText('Passages · 1')).toBeTruthy();
     expect(screen.getByTestId('level-detail-item-21')).toBeTruthy();
     expect(screen.getByTestId('level-detail-passage-200')).toBeTruthy();
+  });
+
+  it('pads the list content on the sides (NativeWind does not style SectionList content by className)', async () => {
+    render(<LevelDetailScreen />);
+    await waitFor(() => expect(screen.getByTestId('level-detail-summary')).toBeTruthy());
+
+    const { contentContainerStyle } = screen.UNSAFE_getByType(SectionList).props;
+    expect(contentContainerStyle).toEqual(expect.objectContaining({ paddingHorizontal: 24 }));
   });
 
   it('the back button goes back', async () => {

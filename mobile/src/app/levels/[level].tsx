@@ -9,7 +9,7 @@ import {
   LEVEL_CATEGORY_LABELS,
   LEVEL_CATEGORY_ORDER,
 } from '@/components/engagement/levelCategories';
-import { MaxContentWidth } from '@/constants/theme';
+import { MaxContentWidth, Spacing } from '@/constants/theme';
 import { useWideLayout } from '@/hooks/useWideLayout';
 import { jlptLabelForLevel } from '@/core/level/jlptLabel';
 import { levelState } from '@/core/level/levelState';
@@ -133,7 +133,11 @@ export default function LevelDetailScreen() {
       sections={sections}
       keyExtractor={(row) => (row.kind === 'item' ? `item-${row.item.id}` : `passage-${row.passage.id}`)}
       ListHeaderComponent={wide ? null : <View className="pb-space-md">{summaryBlock}</View>}
-      contentContainerClassName="px-space-lg pb-space-xl pt-space-md"
+      contentContainerStyle={{
+        paddingHorizontal: Spacing.four,
+        paddingTop: Spacing.three,
+        paddingBottom: Spacing.five,
+      }}
       stickySectionHeadersEnabled={false}
       // A tall desktop window shows far more than the default 10 rows at once.
       initialNumToRender={40}
