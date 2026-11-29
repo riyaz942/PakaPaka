@@ -1,4 +1,4 @@
-import { useFocusEffect, useLocalSearchParams } from 'expo-router';
+import { type Href, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useRef } from 'react';
 import { ScrollView, Text, View } from 'react-native';
 
@@ -8,8 +8,6 @@ import { MaxContentWidth } from '@/constants/theme';
 import { jlptLabelForLevel } from '@/core/level/jlptLabel';
 import { levelState } from '@/core/level/levelState';
 import { useAllLevelsProgress } from '@/data/hooks/useAllLevelsProgress';
-import { useDatabase } from '@/data/hooks/useDatabase';
-import { pickActiveLevel } from '@/data/level/levelGate';
 import { useSync } from '@/providers/SyncProvider';
 
 function firstParam(value: string | string[] | undefined): string | null {
@@ -23,7 +21,6 @@ function seededLevelFromParams(level: string | string[] | undefined): number | n
 }
 
 export default function LevelsScreen() {
-  const { curriculumDb, userDb } = useDatabase();
   const params = useLocalSearchParams<{ level?: string | string[] }>();
   const seededLevel = seededLevelFromParams(params.level);
   const { levels, activeLevel, completedLevels, jlptRows, isLoading, refetch } =
@@ -40,14 +37,7 @@ export default function LevelsScreen() {
     }, [refetch, appliedVersion]),
   );
 
-  const handlePick = useCallback(
-    (level: number) => {
-      // A completed level is `level_not_pickable`; its row is disabled, so this is a no-op then.
-      const result = pickActiveLevel(curriculumDb, userDb, level);
-      if (result.ok) refetch();
-    },
-    [curriculumDb, userDb, refetch],
-  );
+  const handleOpen = useCallback((level: number) => router.push(`/levels/${level}` as Href), []);
 
   const initialLevel = seededLevel ?? activeLevel;
 
@@ -67,7 +57,7 @@ export default function LevelsScreen() {
           ref={scrollRef}
           contentContainerClassName="gap-space-md px-space-lg pb-space-xl pt-space-md">
           <Text className="text-caption font-ui-medium text-muted">
-            Pick a level that is not complete. Completed levels stay completed.
+            Tap a level to see what is in it.
           </Text>
           {levels.map((summary) => (
             <View
@@ -82,7 +72,7 @@ export default function LevelsScreen() {
                 state={levelState(summary.level, activeLevel ?? 1, completedLevels)}
                 perCategory={summary.perCategory}
                 overallPercent={summary.overallPercent}
-                onPick={handlePick}
+                onOpen={handleOpen}
                 testID={`levels-card-${summary.level}`}
               />
             </View>
