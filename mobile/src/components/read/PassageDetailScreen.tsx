@@ -17,6 +17,7 @@ import { PassageReader } from '@/components/read/PassageReader';
 import { MaxContentWidth } from '@/constants/theme';
 import { usePassageDetail } from '@/data/hooks/usePassageDetail';
 import type { PassagePracticeResult } from '@/data/user/passagePracticeRepository';
+import { useReturnBack } from '@/hooks/useReturnBack';
 import { isWeb } from '@/platform/capabilities';
 
 /** Room kept below the focused answer box so its Submit button also shows. */
@@ -30,6 +31,7 @@ const ANSWER_ACTION_CLEARANCE = 96;
 export function PassageDetailScreen() {
   const params = useLocalSearchParams<{ id: string }>();
   const passageId = params.id ?? null;
+  const handleBack = useReturnBack();
   const {
     passage,
     questions,
@@ -83,7 +85,7 @@ export function PassageDetailScreen() {
     // Wraps the whole screen: KeyboardAvoidingView measures itself against its
     // parent, so nesting it below the header under-counts the keyboard overlap.
     <KeyboardAvoidingView behavior="padding" className="flex-1 bg-background">
-      <ScreenHeader backTestID="read-passage-back">
+      <ScreenHeader backTestID="read-passage-back" onBack={handleBack}>
         <View className="self-start rounded-radius-full bg-content-passage-soft px-space-sm py-[5px]">
           <Text className="text-overline font-ui-bold uppercase tracking-[0.1em] text-content-passage-deep">
             Passage

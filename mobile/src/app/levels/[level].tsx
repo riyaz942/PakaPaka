@@ -156,7 +156,12 @@ export default function LevelDetailScreen() {
             glyph={row.item.primaryForm}
             title={row.item.meaning}
             caption={LEVEL_CATEGORY_LABELS[row.item.itemType]}
-            onPress={() => router.push(`/browse/item/${row.item.id}` as Href)}
+            onPress={() =>
+              router.push({
+                pathname: '/browse/item/[id]',
+                params: { id: row.item.id, returnTo: `/levels/${level}` },
+              } as Href)
+            }
             accessibilityLabel={`${LEVEL_CATEGORY_LABELS[row.item.itemType]}: ${row.item.primaryForm}, ${row.item.meaning}`}
             testID={`level-detail-item-${row.item.id}`}
           />
@@ -165,7 +170,12 @@ export default function LevelDetailScreen() {
             rowType="passage"
             title={row.passage.title}
             caption={`${row.passage.questionCount} questions`}
-            onPress={() => router.push(`/browse/passage/${row.passage.id}` as Href)}
+            onPress={() =>
+              router.push({
+                pathname: '/browse/passage/[id]',
+                params: { id: row.passage.id, returnTo: `/levels/${level}` },
+              } as Href)
+            }
             accessibilityLabel={`Passage: ${row.passage.title}, ${row.passage.questionCount} questions`}
             testID={`level-detail-passage-${row.passage.id}`}
           />

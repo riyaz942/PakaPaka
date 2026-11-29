@@ -114,22 +114,28 @@ describe('LevelDetailScreen', () => {
     expect(screen.queryByTestId('level-detail-item-3')).toBeNull();
   });
 
-  it('an item row pushes /browse/item/{id}', async () => {
+  it('an item row pushes /browse/item/{id} and remembers the level to return to', async () => {
     render(<LevelDetailScreen />);
     await waitFor(() => expect(screen.getByTestId('level-detail-item-21')).toBeTruthy());
 
     fireEvent.press(screen.getByTestId('level-detail-item-21'));
 
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/21');
+    expect(mockPush).toHaveBeenCalledWith({
+      pathname: '/browse/item/[id]',
+      params: { id: '21', returnTo: '/levels/2' },
+    });
   });
 
-  it('a passage row pushes /browse/passage/{id}', async () => {
+  it('a passage row pushes /browse/passage/{id} and remembers the level to return to', async () => {
     render(<LevelDetailScreen />);
     await waitFor(() => expect(screen.getByTestId('level-detail-passage-200')).toBeTruthy());
 
     fireEvent.press(screen.getByTestId('level-detail-passage-200'));
 
-    expect(mockPush).toHaveBeenCalledWith('/browse/passage/200');
+    expect(mockPush).toHaveBeenCalledWith({
+      pathname: '/browse/passage/[id]',
+      params: { id: '200', returnTo: '/levels/2' },
+    });
   });
 
   it('shows a category with no content as a header with count 0', async () => {
