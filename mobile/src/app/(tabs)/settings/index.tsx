@@ -28,6 +28,7 @@ import {
 } from '@/components/onboarding/cardRegistry';
 import { SessionIntensityPicker } from '@/components/onboarding/SessionIntensityPicker';
 import { AccountSettingsSection } from '@/components/settings/AccountSettingsSection';
+import { ClearProgressSheet } from '@/components/settings/ClearProgressSheet';
 import { leaveAfterErase } from '@/components/settings/leaveAfterErase';
 import {
   cancelAllNotifications,
@@ -218,6 +219,11 @@ export default function SettingsScreen() {
   const [restoreState, setRestoreState] = useState<RestorePreviewCardState | 'idle'>('idle');
   const [restoreError, setRestoreError] = useState<string | null>(null);
   const [restoreResultMessage, setRestoreResultMessage] = useState<string | null>(null);
+  const [clearSheetOpen, setClearSheetOpen] = useState(false);
+  const [isClearing, setIsClearing] = useState(false);
+  const [clearError, setClearError] = useState<string | null>(null);
+  // State alone lets two taps in one tick both pass; the ref closes that gap.
+  const clearingRef = useRef(false);
   // Bumped after a restore replaces user.db, so the effect below re-reads every
   // value this screen holds in React state rather than showing pre-restore ones.
   const [settingsVersion, setSettingsVersion] = useState(0);
@@ -465,6 +471,33 @@ export default function SettingsScreen() {
       return;
     }
     clearBackupPreview();
+    leaveAfterErase();
+  };
+
+  const handleOpenClearSheet = () => {
+    setClearError(null);
+    setClearSheetOpen(true);
+  };
+
+  const handleConfirmClearProgress = async () => {
+    if (clearingRef.current) return;
+    clearingRef.current = true;
+    setIsClearing(true);
+    setClearError(null);
+    const signedIn = account.status === 'signed_in';
+    // Signed in, the sync provider runs this after the last sync run, and the sync base stays.
+    const erase = () => eraseLocalData(userDb, { keepSyncBase: signedIn });
+    const result = signedIn ? await sync.clearProgress(erase) : erase();
+    if (!result.ok) {
+      setClearError(result.error.userMessage ?? result.error.message);
+      clearingRef.current = false;
+      setIsClearing(false);
+      return;
+    }
+    clearBackupPreview();
+    setClearSheetOpen(false);
+    clearingRef.current = false;
+    setIsClearing(false);
     leaveAfterErase();
   };
 
@@ -737,6 +770,24 @@ export default function SettingsScreen() {
                 Restoring replaces everything on this device with the contents of the file. Your saved
                 API keys are not affected.
               </Text>
+              <Button
+                label="Clear progress"
+                variant="destructive"
+                onPress={handleOpenClearSheet}
+                className="mt-space-md w-full"
+                testID="settings-backup-clear-button"
+              />
+              <Text className="mt-space-xs text-caption font-ui-medium text-muted">
+                Erases all progress on this device. Back up first.
+              </Text>
+              <ClearProgressSheet
+                visible={clearSheetOpen}
+                signedIn={account.status === 'signed_in'}
+                busy={isClearing}
+                error={clearError}
+                onConfirm={() => void handleConfirmClearProgress()}
+                onCancel={() => setClearSheetOpen(false)}
+              />
 
               {restoreState !== 'idle' ? (
                 <View className="mt-space-sm">

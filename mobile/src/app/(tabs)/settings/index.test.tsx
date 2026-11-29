@@ -49,6 +49,7 @@ jest.mock('@/providers/AccountProvider', () => ({
 }));
 
 const mockReplaceRemoteAfterRestore = jest.fn();
+const mockClearProgress = jest.fn();
 jest.mock('@/providers/SyncProvider', () => ({
   useSync: () => ({
     phase: 'idle',
@@ -62,6 +63,7 @@ jest.mock('@/providers/SyncProvider', () => ({
     beginStudy: jest.fn(),
     endStudy: jest.fn(),
     replaceRemoteAfterRestore: (data: unknown) => mockReplaceRemoteAfterRestore(data),
+    clearProgress: (erase: () => unknown) => mockClearProgress(erase),
   }),
 }));
 
@@ -208,8 +210,15 @@ let mockLastBackedUpAt: string | null = null;
 
 const mockPreviewRestore = jest.fn();
 const mockRestoreBackup = jest.fn();
+const mockEraseLocalData = jest.fn();
+const mockLeaveAfterErase = jest.fn();
+
+jest.mock('@/components/settings/leaveAfterErase', () => ({
+  leaveAfterErase: () => mockLeaveAfterErase(),
+}));
 
 jest.mock('@/data/user/restoreBackup', () => ({
+  eraseLocalData: (db: unknown, options: unknown) => mockEraseLocalData(db, options),
   previewRestore: (db: unknown, uri: string) => mockPreviewRestore(db, uri),
   restoreBackup: (curriculumDb: unknown, db: unknown, preview: unknown, origin: string) =>
     mockRestoreBackup(curriculumDb, db, preview, origin),
@@ -1142,5 +1151,141 @@ describe('SettingsScreen — platform capabilities', () => {
     expect(screen.getByTestId('settings-theme-mode-light')).toBeTruthy();
     expect(screen.getByText('Voice')).toBeTruthy();
     expect(screen.getByText('Conversation (AI key)')).toBeTruthy();
+  });
+});
+
+describe('SettingsScreen — Clear progress', () => {
+  const PHRASE = 'clear my progress';
+
+  function openSheet() {
+    render(<SettingsScreen />);
+    fireEvent.press(screen.getByTestId('settings-backup-clear-button'));
+  }
+
+  function typePhrase(text: string = PHRASE) {
+    fireEvent.changeText(screen.getByTestId('clear-progress-input'), text);
+  }
+
+  beforeEach(() => {
+    jest.clearAllMocks();
+    mockAccountStatus = 'signed_out';
+    mockEraseLocalData.mockReturnValue({ ok: true, value: undefined });
+    mockClearProgress.mockResolvedValue({ ok: true, value: undefined });
+  });
+
+  afterEach(() => {
+    mockAccountStatus = 'signed_out';
+  });
+
+  it.each(['signed_out', 'signed_in'] as const)('shows the button when %s', (status) => {
+    mockAccountStatus = status;
+    render(<SettingsScreen />);
+
+    expect(screen.getByTestId('settings-backup-clear-button')).toBeTruthy();
+    expect(screen.getByText('Clear progress')).toBeTruthy();
+    expect(screen.queryByTestId('clear-progress-sheet')).toBeNull();
+  });
+
+  it('opens the sheet and erases nothing yet', () => {
+    openSheet();
+
+    expect(screen.getByTestId('clear-progress-sheet')).toBeTruthy();
+    expect(mockEraseLocalData).not.toHaveBeenCalled();
+    expect(mockClearProgress).not.toHaveBeenCalled();
+  });
+
+  it('signed out: erases this device only, then leaves', async () => {
+    openSheet();
+    typePhrase();
+    fireEvent.press(screen.getByTestId('clear-progress-confirm'));
+
+    await waitFor(() => expect(mockLeaveAfterErase).toHaveBeenCalledTimes(1));
+    expect(mockEraseLocalData).toHaveBeenCalledWith(expect.anything(), { keepSyncBase: false });
+    expect(mockClearProgress).not.toHaveBeenCalled();
+  });
+
+  it('signed in: erases inside clearProgress and keeps the sync base, then leaves', async () => {
+    mockAccountStatus = 'signed_in';
+    openSheet();
+    typePhrase();
+    fireEvent.press(screen.getByTestId('clear-progress-confirm'));
+
+    await waitFor(() => expect(mockLeaveAfterErase).toHaveBeenCalledTimes(1));
+    expect(mockClearProgress).toHaveBeenCalledTimes(1);
+    const erase = mockClearProgress.mock.calls[0][0] as () => unknown;
+    expect(typeof erase).toBe('function');
+    expect(mockEraseLocalData).not.toHaveBeenCalled();
+    erase();
+    expect(mockEraseLocalData).toHaveBeenCalledWith(expect.anything(), { keepSyncBase: true });
+    expect(mockClearProgress.mock.invocationCallOrder[0]).toBeLessThan(
+      mockLeaveAfterErase.mock.invocationCallOrder[0],
+    );
+  });
+
+  it('signed out: a failed erase keeps the sheet open and shows the message', async () => {
+    mockEraseLocalData.mockReturnValue({
+      ok: false,
+      error: { code: 'LOCAL_ERASE_FAILED', message: 'raw', userMessage: 'Could not erase.' },
+    });
+    openSheet();
+    typePhrase();
+    fireEvent.press(screen.getByTestId('clear-progress-confirm'));
+
+    expect(await screen.findByText('Could not erase.')).toBeTruthy();
+    expect(screen.getByTestId('clear-progress-sheet')).toBeTruthy();
+    expect(mockLeaveAfterErase).not.toHaveBeenCalled();
+  });
+
+  it('signed in: a failed clearProgress keeps the sheet open and shows the message', async () => {
+    mockAccountStatus = 'signed_in';
+    mockClearProgress.mockResolvedValue({
+      ok: false,
+      error: { code: 'LOCAL_ERASE_FAILED', message: 'raw', userMessage: 'Could not erase.' },
+    });
+    openSheet();
+    typePhrase();
+    fireEvent.press(screen.getByTestId('clear-progress-confirm'));
+
+    expect(await screen.findByText('Could not erase.')).toBeTruthy();
+    expect(screen.getByTestId('clear-progress-sheet')).toBeTruthy();
+    expect(mockLeaveAfterErase).not.toHaveBeenCalled();
+  });
+
+  it('a wrong phrase leaves confirm disabled and erases nothing', () => {
+    openSheet();
+    typePhrase('clear my progres');
+    fireEvent.press(screen.getByTestId('clear-progress-confirm'));
+
+    expect(mockEraseLocalData).not.toHaveBeenCalled();
+    expect(mockClearProgress).not.toHaveBeenCalled();
+    expect(mockLeaveAfterErase).not.toHaveBeenCalled();
+  });
+
+  it('two quick presses on confirm erase once', async () => {
+    mockAccountStatus = 'signed_in';
+    let finish!: (value: { ok: true; value: undefined }) => void;
+    mockClearProgress.mockReturnValue(
+      new Promise((resolve) => {
+        finish = resolve;
+      }),
+    );
+    openSheet();
+    typePhrase();
+    const confirm = screen.getByTestId('clear-progress-confirm');
+    fireEvent.press(confirm);
+    fireEvent.press(confirm);
+
+    expect(mockClearProgress).toHaveBeenCalledTimes(1);
+    finish({ ok: true, value: undefined });
+    await waitFor(() => expect(mockLeaveAfterErase).toHaveBeenCalledTimes(1));
+  });
+
+  it('cancel closes the sheet and erases nothing', () => {
+    openSheet();
+    fireEvent.press(screen.getByTestId('clear-progress-cancel'));
+
+    expect(screen.queryByTestId('clear-progress-sheet')).toBeNull();
+    expect(mockEraseLocalData).not.toHaveBeenCalled();
+    expect(mockClearProgress).not.toHaveBeenCalled();
   });
 });
