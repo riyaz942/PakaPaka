@@ -21,6 +21,10 @@ export function SyncConflictDialog() {
   const { curriculumDb } = useDatabase();
   const { conflicts, chooseConflict } = useSync();
 
+  // Every entry has no row on the other device: it cleared its progress.
+  const otherDeviceCleared =
+    conflicts !== null && conflicts.length > 0 && conflicts.every((e) => e.remoteUpdatedAt === null);
+
   const titles = useMemo(
     () =>
       (conflicts ?? []).map((entry) => {
@@ -48,11 +52,14 @@ export function SyncConflictDialog() {
           testID="sync-conflict-dialog">
           <View className="h-1 w-10 self-center rounded-radius-full bg-border" />
           <Text className="text-title-lg font-ui-extrabold text-primary">
-            Progress changed on two devices
+            {otherDeviceCleared
+              ? 'Progress cleared on another device'
+              : 'Progress changed on two devices'}
           </Text>
           <Text className="text-body text-secondary">
-            These items changed on this device and on another device. Choose which version to keep.
-            All other changes are already merged.
+            {otherDeviceCleared
+              ? 'Another device cleared its progress. These items changed on this device after that. Keep them here, or clear this device too. All other changes are already merged.'
+              : 'These items changed on this device and on another device. Choose which version to keep. All other changes are already merged.'}
           </Text>
           <ScrollView className="max-h-64 rounded-radius-md border border-border">
             {(conflicts ?? []).map((entry, index) => (
@@ -69,12 +76,12 @@ export function SyncConflictDialog() {
           </ScrollView>
           <View className="gap-space-sm pt-space-sm">
             <Button
-              label="Keep this device"
+              label={otherDeviceCleared ? 'Keep progress on this device' : 'Keep this device'}
               onPress={() => chooseConflict('local')}
               testID="sync-conflict-keep-local"
             />
             <Button
-              label="Use other device"
+              label={otherDeviceCleared ? 'Clear this device' : 'Use other device'}
               variant="secondary"
               onPress={() => chooseConflict('remote')}
               testID="sync-conflict-use-remote"
