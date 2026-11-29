@@ -11,7 +11,7 @@ const PER_CATEGORY = {
 };
 
 describe('LevelOverviewCard', () => {
-  it('renders the level, its JLPT label and all five category counts', () => {
+  it('renders the level, its JLPT label and its four item category counts, without passages', () => {
     render(
       <LevelOverviewCard
         level={4}
@@ -29,7 +29,8 @@ describe('LevelOverviewCard', () => {
     expect(screen.getByText('10/32')).toBeTruthy();
     expect(screen.getByText('15/41')).toBeTruthy();
     expect(screen.getByText('4/16')).toBeTruthy();
-    expect(screen.getByText('1/3')).toBeTruthy();
+    expect(screen.queryByText('Passages')).toBeNull();
+    expect(screen.queryByText('1/3')).toBeNull();
   });
 
   it.each([

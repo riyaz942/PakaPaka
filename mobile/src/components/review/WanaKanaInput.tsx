@@ -1,5 +1,5 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
-import { Text, TextInput, View, type TextInputProps } from 'react-native';
+import { Text, TextInput, View, type TextInputProps, type TextStyle } from 'react-native';
 import Animated from 'react-native-reanimated';
 import * as wanakana from 'wanakana';
 
@@ -15,6 +15,10 @@ import { usePaintedColorScheme } from '@/hooks/use-painted-color-scheme';
 import { useFeedbackMotion, type FeedbackMotion } from '@/hooks/useFeedbackMotion';
 import { isWeb } from '@/platform/capabilities';
 import { cn } from '@/utils/cn';
+
+// React Native's style types only allow solid/dotted/dashed outlines, but
+// react-native-web passes `none` through to CSS.
+const NO_BROWSER_FOCUS_RING = { outlineStyle: 'none' } as unknown as TextStyle;
 
 export type WanaKanaInputMode = 'kana' | 'english';
 
@@ -219,7 +223,9 @@ export const WanaKanaInput = forwardRef<WanaKanaInputRef, WanaKanaInputProps>(
               // space sized off the font's raw ascent/descent metrics — for Noto
               // Sans JP that band is unusually tall, so on an empty field it pushes
               // the hint past the 44px box before centring even applies. No-op on iOS.
-              style={{ includeFontPadding: false }}
+              // The field's own border and halo show focus; on web the browser's default
+              // blue-and-white ring would draw a second one inside the field.
+              style={[{ includeFontPadding: false }, isWeb() ? NO_BROWSER_FOCUS_RING : null]}
               selectionColor={colors.brand}
               value={value}
               onChangeText={handleChangeText}

@@ -24,12 +24,15 @@ type LevelOverviewCardProps = {
   testID?: string;
 };
 
+/** The ladder shows the item types only; passages are listed on the level screen. */
+const LADDER_CATEGORIES = LEVEL_CATEGORY_ORDER.filter((category) => category !== 'passage');
+
 function progressSummary(
   level: number,
   perCategory: Record<LevelProgressCategory, CategoryProgress>,
   overallPercent: number,
 ): string {
-  const parts = LEVEL_CATEGORY_ORDER.map(
+  const parts = LADDER_CATEGORIES.map(
     (category) =>
       `${LEVEL_CATEGORY_LABELS[category]} ${perCategory[category].started} of ${perCategory[category].total}`,
   );
@@ -79,7 +82,7 @@ export function LevelOverviewCard({
       </View>
 
       <View className="mt-space-sm gap-y-space-xs">
-        {LEVEL_CATEGORY_ORDER.map((category) => (
+        {LADDER_CATEGORIES.map((category) => (
           <View
             key={category}
             accessibilityRole="text"
