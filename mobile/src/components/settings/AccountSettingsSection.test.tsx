@@ -34,6 +34,7 @@ function syncState(over: Partial<SyncContextValue> = {}): SyncContextValue {
     beginStudy: jest.fn(),
     endStudy: jest.fn(),
     replaceRemoteAfterRestore: jest.fn().mockResolvedValue(undefined),
+    clearProgress: jest.fn().mockResolvedValue({ ok: true, value: undefined }),
     ...over,
   };
 }
