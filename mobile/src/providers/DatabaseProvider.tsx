@@ -401,9 +401,12 @@ export function DatabaseProvider({ children }: DatabaseProviderProps) {
           Unable to open local databases.
         </Text>
         {isWeb() ? (
-          <Text className="mt-2 text-center text-sm text-muted">
-            If PakaPaka is open in another tab, close that tab and reload this page.
-          </Text>
+          <>
+            <Text className="mt-2 text-center text-sm text-muted">
+              If PakaPaka is open in another tab, close that tab and reload this page.
+            </Text>
+            <Text className="mt-2 text-center text-sm text-muted">{state.error.message}</Text>
+          </>
         ) : (
           <Text className="mt-2 text-center text-sm text-muted">
             {state.error.message}
