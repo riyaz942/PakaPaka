@@ -19,7 +19,7 @@ describe('LevelOverviewCard', () => {
         state="not_started"
         perCategory={PER_CATEGORY}
         overallPercent={42}
-        onPick={() => {}}
+        onOpen={() => {}}
       />,
     );
 
@@ -45,14 +45,14 @@ describe('LevelOverviewCard', () => {
         state={state}
         perCategory={PER_CATEGORY}
         overallPercent={42}
-        onPick={() => {}}
+        onOpen={() => {}}
       />,
     );
     expect(screen.getByText(label)).toBeTruthy();
   });
 
-  it('a completed row is disabled and does not call onPick', () => {
-    const onPick = jest.fn();
+  it('a completed row is pressable and calls onOpen with its level', () => {
+    const onOpen = jest.fn();
     render(
       <LevelOverviewCard
         level={3}
@@ -60,36 +60,40 @@ describe('LevelOverviewCard', () => {
         state="completed"
         perCategory={PER_CATEGORY}
         overallPercent={100}
-        onPick={onPick}
+        onOpen={onOpen}
         testID="levels-card-3"
       />,
     );
 
     const row = screen.getByTestId('levels-card-3');
-    expect(row.props.accessibilityState).toEqual(expect.objectContaining({ disabled: true }));
+    expect(row.props.accessibilityState).not.toEqual(expect.objectContaining({ disabled: true }));
     fireEvent.press(row);
-    expect(onPick).not.toHaveBeenCalled();
+    expect(onOpen).toHaveBeenCalledTimes(1);
+    expect(onOpen).toHaveBeenCalledWith(3);
   });
 
-  it('a skipped row is a button that calls onPick with its level', () => {
-    const onPick = jest.fn();
-    render(
-      <LevelOverviewCard
-        level={5}
-        jlptLabel="N5 range"
-        state="skipped"
-        perCategory={PER_CATEGORY}
-        overallPercent={10}
-        onPick={onPick}
-        testID="levels-card-5"
-      />,
-    );
+  it.each(['active', 'completed', 'skipped', 'not_started'] as const)(
+    'every state calls onOpen with its level (%s)',
+    (state) => {
+      const onOpen = jest.fn();
+      render(
+        <LevelOverviewCard
+          level={5}
+          jlptLabel="N5 range"
+          state={state}
+          perCategory={PER_CATEGORY}
+          overallPercent={10}
+          onOpen={onOpen}
+          testID="levels-card-5"
+        />,
+      );
 
-    const row = screen.getByRole('button', { name: /Level 5, N5 range, skipped/ });
-    expect(row.props.accessibilityState).toEqual(expect.objectContaining({ disabled: false }));
-    fireEvent.press(screen.getByTestId('levels-card-5'));
-    expect(onPick).toHaveBeenCalledWith(5);
-  });
+      const row = screen.getByTestId('levels-card-5');
+      expect(row.props.accessibilityHint).toBe('Opens this level');
+      fireEvent.press(row);
+      expect(onOpen).toHaveBeenCalledWith(5);
+    },
+  );
 
   it('exposes a progressbar with the composed accessibility value', () => {
     render(
@@ -99,7 +103,7 @@ describe('LevelOverviewCard', () => {
         state="active"
         perCategory={PER_CATEGORY}
         overallPercent={42}
-        onPick={() => {}}
+        onOpen={() => {}}
       />,
     );
 

@@ -1,10 +1,11 @@
 import { Pressable, Text, View } from 'react-native';
 
 import type { LevelState } from '@/core/level/levelState';
-import { ITEM_TYPE_LABELS } from '@/data/curriculum/itemRepository';
 import type { CategoryProgress } from '@/data/hooks/levelProgressShared';
 import type { LevelProgressCategory } from '@/data/hooks/useAllLevelsProgress';
 import { cn } from '@/utils/cn';
+
+import { LEVEL_CATEGORY_DOTS, LEVEL_CATEGORY_LABELS, LEVEL_CATEGORY_ORDER } from './levelCategories';
 
 type LevelOverviewCardProps = {
   level: number;
@@ -13,24 +14,8 @@ type LevelOverviewCardProps = {
   state: LevelState;
   perCategory: Record<LevelProgressCategory, CategoryProgress>;
   overallPercent: number;
-  /** Not called for a completed level: it cannot be picked (spec §7.4). */
-  onPick: (level: number) => void;
+  onOpen: (level: number) => void;
   testID?: string;
-};
-
-const CATEGORY_ORDER: LevelProgressCategory[] = ['radical', 'kanji', 'vocabulary', 'grammar', 'passage'];
-
-const CATEGORY_LABELS: Record<LevelProgressCategory, string> = {
-  ...ITEM_TYPE_LABELS,
-  passage: 'Passages',
-};
-
-const CATEGORY_DOTS: Record<LevelProgressCategory, string> = {
-  radical: 'bg-content-radical',
-  kanji: 'bg-content-kanji',
-  vocabulary: 'bg-content-vocabulary',
-  grammar: 'bg-content-grammar',
-  passage: 'bg-content-passage',
 };
 
 const STATE_LABELS: Record<LevelState, string> = {
@@ -52,35 +37,32 @@ function progressSummary(
   perCategory: Record<LevelProgressCategory, CategoryProgress>,
   overallPercent: number,
 ): string {
-  const parts = CATEGORY_ORDER.map(
+  const parts = LEVEL_CATEGORY_ORDER.map(
     (category) =>
-      `${CATEGORY_LABELS[category]} ${perCategory[category].started} of ${perCategory[category].total}`,
+      `${LEVEL_CATEGORY_LABELS[category]} ${perCategory[category].started} of ${perCategory[category].total}`,
   );
   return `Level ${level} progress ${overallPercent} percent. ${parts.join(', ')}`;
 }
 
-/** One row of the Levels screen: the level's state and progress. Pressing it picks the level. */
+/** One row of the Levels screen: the level's state and progress. Pressing it opens the level. */
 export function LevelOverviewCard({
   level,
   jlptLabel,
   state,
   perCategory,
   overallPercent,
-  onPick,
+  onOpen,
   testID,
 }: LevelOverviewCardProps) {
   const clamped = Math.min(100, Math.max(0, overallPercent));
-  const completed = state === 'completed';
   const badge = STATE_BADGES[state];
 
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`Level ${level}, ${jlptLabel}, ${STATE_LABELS[state].toLowerCase()}. ${clamped} percent.`}
-      accessibilityHint={completed ? undefined : 'Makes this your active level'}
-      accessibilityState={{ disabled: completed }}
-      disabled={completed}
-      onPress={() => onPick(level)}
+      accessibilityHint="Opens this level"
+      onPress={() => onOpen(level)}
       testID={testID}
       className={cn(
         'rounded-radius-lg border bg-surface p-space-md shadow-e1',
@@ -105,16 +87,16 @@ export function LevelOverviewCard({
       </View>
 
       <View className="mt-space-sm gap-y-space-xs">
-        {CATEGORY_ORDER.map((category) => (
+        {LEVEL_CATEGORY_ORDER.map((category) => (
           <View
             key={category}
             accessibilityRole="text"
-            accessibilityLabel={`${CATEGORY_LABELS[category]}: ${perCategory[category].started} of ${perCategory[category].total}`}
+            accessibilityLabel={`${LEVEL_CATEGORY_LABELS[category]}: ${perCategory[category].started} of ${perCategory[category].total}`}
             className="flex-row items-center justify-between">
             <View className="flex-row items-center gap-space-xs">
-              <View className={`h-[7px] w-[7px] rounded-radius-full ${CATEGORY_DOTS[category]}`} />
+              <View className={`h-[7px] w-[7px] rounded-radius-full ${LEVEL_CATEGORY_DOTS[category]}`} />
               <Text className="text-caption font-ui-semibold text-secondary">
-                {CATEGORY_LABELS[category]}
+                {LEVEL_CATEGORY_LABELS[category]}
               </Text>
             </View>
             <Text className="text-caption font-ui-semibold text-muted">
