@@ -177,8 +177,8 @@ describe('DatabaseProvider', () => {
         expect(screen.getByText('Unable to open local databases.')).toBeTruthy(),
       );
       expect(screen.getByText(SECOND_TAB_HINT)).toBeTruthy();
-      // Plain hint only: the raw SQLite error means nothing to the learner.
-      expect(screen.queryByText('NoModificationAllowedError')).toBeNull();
+      // The raw open error shows under the hint so a bug report can carry it.
+      expect(screen.getByText('NoModificationAllowedError')).toBeTruthy();
       expect(mockRequestPersistentStorage).not.toHaveBeenCalled();
     });
 
