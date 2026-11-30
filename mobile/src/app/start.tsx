@@ -174,14 +174,7 @@ export default function StartScreen() {
         style={{ paddingBottom: insets.bottom + 16 }}
         onLayout={(e) => setBarHeight(e.nativeEvent.layout.height)}>
         <Button
-          label="Start without logging in"
-          onPress={() => router.replace('/onboarding/welcome')}
-          className="w-full"
-          testID="start-begin"
-        />
-        <Button
           label="Log in with Google"
-          variant="secondary"
           onPress={() => void account.signIn()}
           disabled={account.status !== 'signed_out'}
           className="w-full"
@@ -194,6 +187,13 @@ export default function StartScreen() {
             {account.error}
           </Text>
         ) : null}
+        <Button
+          label="Start without logging in"
+          variant="secondary"
+          onPress={() => router.replace('/onboarding/welcome')}
+          className="w-full"
+          testID="start-begin"
+        />
       </View>
     </View>
   );
