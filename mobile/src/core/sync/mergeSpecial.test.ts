@@ -452,4 +452,25 @@ describe('mergePreferences', () => {
       conflicts: [{ key: 'active_level', local, remote }],
     });
   });
+
+  // Spec §7.9: two devices convert an old-shape base on their own; neither picked a level.
+  it('active_level: added on both sides with no base row → the higher level, no conflict', () => {
+    const local = pref('active_level', '17', T2);
+    const remote = pref('active_level', '18', T3);
+    const oldShapeBase = [pref('starting_jlpt_level', 'N4')];
+    expect(mergePreferences(oldShapeBase, [local], [remote])).toEqual({
+      rows: [remote],
+      conflicts: [],
+    });
+    expect(mergePreferences(null, [remote], [local])).toEqual({ rows: [remote], conflicts: [] });
+  });
+
+  it('active_level: added on both sides with no base row, one not a level → conflict', () => {
+    const local = pref('active_level', 'nonsense', T2);
+    const remote = pref('active_level', '18', T3);
+    expect(mergePreferences(null, [local], [remote])).toEqual({
+      rows: [],
+      conflicts: [{ key: 'active_level', local, remote }],
+    });
+  });
 });

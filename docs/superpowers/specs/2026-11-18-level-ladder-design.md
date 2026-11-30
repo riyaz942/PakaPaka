@@ -227,7 +227,12 @@ Level 1 kanji in the test: 一二三四七九十人日月本見分時上下手�
 - **Stored values.** Two new preferences: `active_level` (integer) and `completed_levels` (a JSON
   integer list). Both sync. Merge rules (pure functions in `src/core/sync/`):
   `completed_levels` is the sorted union of both sides, never a conflict (same rule as
-  `seen_unlocked_passage_ids`); `active_level` is a normal three-way preference merge. After a
+  `seen_unlocked_passage_ids`); `active_level` is a normal three-way preference merge, except
+  when the base has no `active_level` and both sides added one (two devices converted an old-shape
+  base on their own, §7.9): the higher level is kept, with no conflict (added 2026-11-30). The
+  same rule applies when there is no base at all (a device's first sync, or after the server
+  revision resets): if the learner picked a different level on each device, the higher level is
+  kept with no dialog (operator decision 2026-12-01). After a
   merge, if the active level is completed, it moves forward by the rule above.
 - **What opens.** The lesson pool is every item at a level ≤ the active level. Inside that pool:
   - radicals open at once;
@@ -348,8 +353,9 @@ A numbered migration cannot do this work: `initializeDatabases` (`mobile/src/dat
 runs migrations before `curriculum.db` is attached, and the work needs item levels. So it is a
 **one-time step after the attach**, guarded by a device preference so it runs once:
 
-- `starting_jlpt_level` → `starting_level`, using the first level of that JLPT row in §7.5
-  (N5 → 1).
+- `starting_jlpt_level` is used once to find the old start level: the first level of that JLPT
+  row in §7.5 (N5 → 1; N3–N1 → the first level after the N4 row). It is then deleted; no new
+  start-level value is stored (operator decision 2026-12-01).
 - `completed_levels` is calculated once from the user's SRS states: every level whose kanji gate
   passes (no level test for these levels, §7.4). `active_level` is the lowest level at or above the old start level that is not
   completed. Levels below the old start level that are not completed are skipped.

@@ -244,12 +244,20 @@ function parseIdList(value: string): string[] | null {
   }
 }
 
+/** A stored `active_level` as a whole level (1 or more); `null` when it is not one. */
+function parseLevel(value: string): number | null {
+  return /^[1-9]\d*$/.test(value) ? Number(value) : null;
+}
+
 /**
  * Normal three-way rule per key. `seen_unlocked_passage_ids` changed differently on both sides → the
  * sorted union (Findings 2); when either side is missing or not a JSON string array it is a conflict.
  * `completed_levels` (spec §7.4) the same way: the numeric sorted union of two level lists, a
- * conflict when either side is missing or not a level list. `active_level` is a normal key.
- * A conflicting key has no row in `rows`; the caller applies the choice.
+ * conflict when either side is missing or not a level list. `active_level` is a normal key, except
+ * when the base has no row and both sides added a level: two devices converted an old-shape base
+ * on their own (spec §7.9), so the higher level is kept with no conflict; the conversion after the
+ * apply moves it forward if it is completed. A conflicting key has no row in `rows`; the caller
+ * applies the choice.
  */
 export function mergePreferences(
   base: BackupData['userPreferences'] | null,
@@ -288,6 +296,19 @@ export function mergePreferences(
           ),
           updatedAt: later(entry.local.updatedAt, entry.remote.updatedAt),
         });
+        continue;
+      }
+    }
+    if (
+      entry.key === PREFERENCE_KEYS.activeLevel &&
+      entry.base === undefined &&
+      entry.local &&
+      entry.remote
+    ) {
+      const localLevel = parseLevel(entry.local.value);
+      const remoteLevel = parseLevel(entry.remote.value);
+      if (localLevel !== null && remoteLevel !== null) {
+        rows.push(localLevel >= remoteLevel ? entry.local : entry.remote);
         continue;
       }
     }
