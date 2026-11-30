@@ -145,7 +145,9 @@ describe('buildBackupBundle / serializeBackupBundle / parseBackupBundle round tr
     if (!result.ok) return;
 
     expect(result.value.format).toBe('pakapaka-backup');
-    expect(result.value.formatVersion).toBe(1);
+    expect(bundle.formatVersion).toBe(2);
+    expect(json).toContain('"formatVersion":2');
+    expect(result.value.formatVersion).toBe(2);
     expect(result.value.schemaVersion).toBe(19);
     expect(result.value.curriculumVersion).toBe('1.4.0');
     expect(result.value.includesConversations).toBe(false);
@@ -219,9 +221,33 @@ describe('parseBackupBundle validation', () => {
     expect(result.error.userMessage).toBe('That file is not a PakaPaka backup.');
   });
 
+  // Spec §7.9: an old (format 1) backup still restores; it reads as the format 2 shape.
+  it('accepts a format 1 file and reads it as format 2', () => {
+    const data = seededData();
+    const oldFile = {
+      ...buildBackupBundle(
+        {
+          schemaVersion: 19,
+          curriculumVersion: '1.4.0',
+          exportedAt: '2026-08-13T00:00:00.000Z',
+          includesConversations: false,
+        },
+        data,
+      ),
+      formatVersion: 1,
+    };
+
+    const result = parseBackupBundle(JSON.stringify(oldFile));
+
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(result.value.formatVersion).toBe(2);
+    expect(result.value.data.userPreferences).toEqual(data.userPreferences);
+  });
+
   it('rejects an unsupported formatVersion', () => {
     const result = parseBackupBundle(
-      JSON.stringify({ format: 'pakapaka-backup', formatVersion: 2 }),
+      JSON.stringify({ format: 'pakapaka-backup', formatVersion: 3 }),
     );
     expect(result.ok).toBe(false);
     if (result.ok) return;

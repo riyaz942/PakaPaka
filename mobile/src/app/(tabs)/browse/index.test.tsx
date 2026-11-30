@@ -61,6 +61,14 @@ jest.mock('@/data/user/cardSeenRepository', () => ({
   },
 }));
 
+jest.mock('@/data/curriculum/levelRepository', () => ({
+  getMaxLevel: () => 60,
+  getJlptEquivalence: () => [
+    { jlpt: 'N5', firstLevel: 1, lastLevel: 16 },
+    { jlpt: 'N4', firstLevel: 17, lastLevel: 22 },
+  ],
+}));
+
 jest.mock('@/data/curriculum/browseRepository', () => ({
   listBrowsePage: jest.fn(),
   countBrowse: jest.fn(),
@@ -76,7 +84,7 @@ const mockListPassageUnlockStates = listPassageUnlockStates as jest.MockedFuncti
 const KANJI_ROW: BrowseRowModel = {
   kind: 'item',
   id: '1',
-  jlptLevel: 'N5',
+  level: 1,
   sortOrder: 1,
   itemType: 'kanji',
   primaryForm: '水',
@@ -90,7 +98,7 @@ const KANJI_ROW: BrowseRowModel = {
 const LOCKED_PASSAGE_ROW: BrowseRowModel = {
   kind: 'passage',
   id: '9',
-  jlptLevel: 'N5',
+  level: 1,
   sortOrder: 2,
   title: '市場で',
   summaryJa: null,
@@ -231,7 +239,7 @@ describe('BrowseScreen', () => {
       await waitFor(() => expect(screen.getByTestId('browse-list')).toBeTruthy());
 
       await openFilterDrawer('levels');
-      fireEvent.press(screen.getByTestId('browse-filter-option-levels-N5'));
+      fireEvent.press(screen.getByTestId('browse-filter-option-levels-1-10'));
 
       mockCountBrowse.mockReturnValue(12);
       await waitFor(() =>
@@ -242,7 +250,7 @@ describe('BrowseScreen', () => {
 
       await waitFor(() => {
         const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
-        expect(queryInput?.filters.levels).toEqual(['N5']);
+        expect(queryInput?.filters.levels).toEqual(['1-10']);
       });
     });
 
@@ -251,17 +259,17 @@ describe('BrowseScreen', () => {
       await waitFor(() => expect(screen.getByTestId('browse-list')).toBeTruthy());
 
       await openFilterDrawer('levels');
-      fireEvent.press(screen.getByTestId('browse-filter-option-levels-N5'));
+      fireEvent.press(screen.getByTestId('browse-filter-option-levels-1-10'));
 
       expect(screen.getByTestId('browse-filter-counting-levels')).toBeTruthy();
       expect(screen.getByTestId('browse-filter-apply-levels')).toBeDisabled();
-      expect(screen.getByTestId('browse-filter-option-levels-N4')).toBeDisabled();
+      expect(screen.getByTestId('browse-filter-option-levels-11-20')).toBeDisabled();
       expect(screen.getByTestId('browse-filter-clear-levels')).toBeDisabled();
 
       await runPendingTimers();
       expect(screen.queryByTestId('browse-filter-counting-levels')).toBeNull();
       expect(screen.getByTestId('browse-filter-apply-levels')).toBeEnabled();
-      expect(screen.getByTestId('browse-filter-option-levels-N4')).toBeEnabled();
+      expect(screen.getByTestId('browse-filter-option-levels-11-20')).toBeEnabled();
     });
 
     it('shows the results loader and disables search and filters while an applied filter loads', async () => {
@@ -269,7 +277,7 @@ describe('BrowseScreen', () => {
       await waitFor(() => expect(screen.getByTestId('browse-list')).toBeTruthy());
 
       await openFilterDrawer('levels');
-      fireEvent.press(screen.getByTestId('browse-filter-option-levels-N5'));
+      fireEvent.press(screen.getByTestId('browse-filter-option-levels-1-10'));
       mockCountBrowse.mockReturnValue(12);
       await waitFor(() =>
         expect(screen.getByTestId('browse-filter-apply-levels')).toHaveTextContent('Apply (12)'),
@@ -287,7 +295,7 @@ describe('BrowseScreen', () => {
       expect(screen.queryByLabelText('Loading results')).toBeNull();
       expect(screen.getByTestId('browse-search')).toHaveProp('editable', true);
       expect(screen.getByTestId('browse-filter-pill-types')).toBeEnabled();
-      expect(mockListBrowsePage.mock.calls.at(-1)?.[1].filters.levels).toEqual(['N5']);
+      expect(mockListBrowsePage.mock.calls.at(-1)?.[1].filters.levels).toEqual(['1-10']);
     });
 
     it('disables Apply when the draft selection matches nothing', async () => {
@@ -296,7 +304,7 @@ describe('BrowseScreen', () => {
 
       await openFilterDrawer('levels');
       mockCountBrowse.mockReturnValue(0);
-      fireEvent.press(screen.getByTestId('browse-filter-option-levels-N1'));
+      fireEvent.press(screen.getByTestId('browse-filter-option-levels-51-60'));
 
       await waitFor(() =>
         expect(screen.getByTestId('browse-filter-apply-levels')).toHaveTextContent('Apply (0)'),
@@ -422,36 +430,66 @@ describe('BrowseScreen', () => {
     });
   });
 
-  it('seeds the level facet when arriving from a /learn/[level] redirect', async () => {
-    mockUseLocalSearchParams.mockReturnValue({ level: 'N4' });
+  it('seeds the range of a level when arriving from a /learn/[level] redirect', async () => {
+    mockUseLocalSearchParams.mockReturnValue({ level: '12' });
     renderBrowse();
 
     await waitFor(() => {
       const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
-      expect(queryInput?.filters.levels).toEqual(['N4']);
+      expect(queryInput?.filters.levels).toEqual(['11-20']);
     });
     expect(mockSetParams).toHaveBeenCalledWith({ level: undefined, type: undefined });
   });
 
   it('seeds type alongside level from the learn redirect query string', async () => {
-    mockUseLocalSearchParams.mockReturnValue({ level: 'N5', type: 'vocabulary' });
+    mockUseLocalSearchParams.mockReturnValue({ level: '3', type: 'vocabulary' });
     renderBrowse();
 
     await waitFor(() => {
       const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
-      expect(queryInput?.filters.levels).toEqual(['N5']);
+      expect(queryInput?.filters.levels).toEqual(['1-10']);
       expect(queryInput?.filters.types).toEqual(['vocabulary']);
     });
   });
 
   it('normalizes a repeated level param array before seeding', async () => {
-    mockUseLocalSearchParams.mockReturnValue({ level: ['N3', 'N2'] });
+    mockUseLocalSearchParams.mockReturnValue({ level: ['45', '2'] });
     renderBrowse();
 
     await waitFor(() => {
       const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
-      expect(queryInput?.filters.levels).toEqual(['N3']);
+      expect(queryInput?.filters.levels).toEqual(['41-50']);
     });
+  });
+
+  it('seeds no level from an old JLPT link or a level outside the ladder', async () => {
+    mockUseLocalSearchParams.mockReturnValue({ level: 'N4', type: 'kanji' });
+    renderBrowse();
+
+    await waitFor(() => {
+      const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
+      expect(queryInput?.filters.types).toEqual(['kanji']);
+      expect(queryInput?.filters.levels).toEqual([]);
+    });
+  });
+
+  it('offers the level ranges with their JLPT label as a caption', async () => {
+    renderBrowse();
+    await waitFor(() => expect(screen.getByTestId('browse-list')).toBeTruthy());
+
+    await openFilterDrawer('levels');
+
+    expect(screen.getByTestId('browse-filter-option-levels-1-10')).toHaveTextContent(
+      'Levels 1–10N5 range',
+    );
+    expect(screen.getByTestId('browse-filter-option-levels-11-20')).toHaveTextContent(
+      'Levels 11–20N4 range',
+    );
+    expect(screen.getByTestId('browse-filter-option-levels-21-30')).toHaveTextContent(
+      'Levels 21–30Beyond N4',
+    );
+    expect(screen.getByTestId('browse-filter-option-levels-51-60')).toBeTruthy();
+    expect(screen.getByLabelText('Levels 11–20, N4 range')).toBeTruthy();
   });
 
   it('offers Clear all on the filter bar when facets or search are active', async () => {
@@ -459,7 +497,7 @@ describe('BrowseScreen', () => {
     await waitFor(() => expect(screen.getByTestId('browse-list')).toBeTruthy());
 
     await openFilterDrawer('levels');
-    fireEvent.press(screen.getByTestId('browse-filter-option-levels-N5'));
+    fireEvent.press(screen.getByTestId('browse-filter-option-levels-1-10'));
     mockCountBrowse.mockReturnValue(12);
     await waitFor(() =>
       expect(screen.getByTestId('browse-filter-apply-levels')).toHaveTextContent('Apply (12)'),

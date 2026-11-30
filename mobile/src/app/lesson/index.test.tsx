@@ -20,7 +20,7 @@ import { migration015GoalRingState } from '@/data/migrations/015_goal_ring_state
 import { runMigrations } from '@/data/migrations/migrationRunner';
 import { getDailyLoad, todayKey } from '@/data/user/cognitiveLoadRepository';
 import { listStudyStatusesForItems } from '@/data/user/itemStudyStatusRepository';
-import { setStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { setActiveLevel } from '@/data/user/preferencesRepository';
 import { getDueSrsStates } from '@/data/user/srsStateRepository';
 import { getStreak } from '@/data/user/streakRepository';
 import { DatabaseContext, type DatabaseContextValue } from '@/providers/DatabaseContext';
@@ -60,12 +60,12 @@ function item(
   itemType: string,
   form: string,
   sortOrder: number,
-  level = 'N5',
+  level = 1,
 ) {
   return {
     id,
     item_type: itemType,
-    jlpt_level: level,
+    level,
     slug: `slug-${id}`,
     primary_form: form,
     meaning: `meaning-${id}`,
@@ -130,7 +130,7 @@ describe('LessonScreen', () => {
     ]);
     expect(migrationResult.ok).toBe(true);
 
-    setStartingJlptLevel(userDb, 'N5');
+    setActiveLevel(userDb, 1);
     __mockSetItems('curriculum.db.test', [
       item(1, 'radical', '一', 1),
       item(2, 'radical', '口', 2),

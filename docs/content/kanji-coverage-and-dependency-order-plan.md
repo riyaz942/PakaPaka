@@ -1,5 +1,7 @@
 # Kanji coverage & dependency order — plan v2
 
+> Superseded 2026-11-18 by docs/superpowers/specs/2026-11-18-level-ladder-design.md
+
 Superseded design date: **2026-08-17**. v1 (2026-08-16) is preserved in
 [History](#history) at the bottom; read it before changing anything it built,
 because most of it stays.

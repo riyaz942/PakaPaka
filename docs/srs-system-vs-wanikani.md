@@ -61,10 +61,18 @@ Grammar has no stage-based rules. Read and Build cards are the same at every sta
 
 ### Item-level, not account-level
 
-There is no single WaniKani-style account "level" number that gates content unlocking
-across the whole user. Each item (radical/kanji/vocab/grammar) has its own FSRS stability
-value and a derived stage label. A "level progress bar" on Home
-(`docs/app-overview.md`) is a separate curriculum-progress concept, not an SRS stage.
+Each item (radical/kanji/vocab/grammar) has its own FSRS stability value and a derived
+stage label; the SRS stage itself is still per item.
+
+Since the level ladder (2026-11-18) there **is** a WaniKani-style level gate on top of it.
+The 60 levels are integers; a level is complete when at least 90% of its kanji are Guru or
+higher (or marked known), and levels 2–20 also need 2 passed reading passages (the level
+test). A completed level stays completed, and the next level's lessons open only after it.
+The gate reads the item stages; it does not change them. Measured with the real scheduler
+(perfect learner, `relaxed` preset, `scripts/simulate-lessons.ts --ladder`, 2026-11-28):
+**10.2 days per level on average over levels 1–10** (range 9–11). That is above the
+8–9 days the plan aimed for and under the 14-day stop limit. See
+`docs/superpowers/specs/2026-11-18-level-ladder-design.md`.
 
 ## WaniKani's levels and timing
 

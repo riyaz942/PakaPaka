@@ -1,7 +1,7 @@
 /**
  * App-authored explainer copy for section headings (FR73).
  *
- * Deliberately *not* curriculum data: these explain app/JLPT vocabulary
+ * Deliberately *not* curriculum data: these explain app and study vocabulary
  * ("what is a radical?"), not content rows, so they ship with the app and need
  * no curriculum schema. Every topic in the union has authored copy — there is
  * no "topic exists but has no content" state to degrade into.

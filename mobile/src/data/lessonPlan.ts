@@ -1,10 +1,11 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 
 import type { ContentParentItem, ContentStudyStatus } from '@/core/content/content.types';
-import { summarizeGrammarStarts } from '@/core/lesson/grammarPace';
+import { isGrammarSlotOpen, summarizeGrammarStarts } from '@/core/lesson/grammarPace';
 import { computeDailyAllowance, type DailyAllowance } from '@/core/lesson/lessonAllowance';
 import {
   hasStartableItems,
+  isReadyToLearn,
   planLesson,
   type LessonCandidate,
   type LessonLearnerContext,
@@ -12,8 +13,8 @@ import {
 } from '@/core/lesson/lessonPlanner';
 import { dropPassedReadOnce } from '@/core/lesson/readOnce';
 import { lessonWeight } from '@/core/lesson/lessonWeight';
+import { levelNeedsTest } from '@/core/level/levelState';
 import type { SRSStageLabel } from '@/core/srs/srs.types';
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
 import {
   getOptInPoolForItems,
   getRadicalComponentsForItems,
@@ -21,11 +22,11 @@ import {
   getVocabularyWeightFacts,
   listItemIdsByType,
   listItemsByLevelAndType,
-  listItemSummariesByIds,
   listLessonCandidatePool,
   listReadOnceGrammarIds,
   type CurriculumListItem,
 } from '@/data/curriculum/itemRepository';
+import { getLevelGateProgress } from '@/data/level/levelGate';
 import { todayKey } from '@/data/user/cognitiveLoadRepository';
 import { listStudyStatusesForItems } from '@/data/user/itemStudyStatusRepository';
 import {
@@ -35,9 +36,10 @@ import {
 import { listLessonOptInIds } from '@/data/user/lessonOptInRepository';
 import { getLessonItemsStartedOn } from '@/data/user/lessonProgressRepository';
 import {
+  getActiveLevel,
+  getCompletedLevels,
   getDailyLessonItems,
   getLessonItemCount,
-  getStartingJlptLevel,
 } from '@/data/user/preferencesRepository';
 import { getDueSrsStates, getSrsStatesForItems } from '@/data/user/srsStateRepository';
 import { isVacationActive } from '@/data/user/vacationRepository';
@@ -45,12 +47,10 @@ import { createSeededRng } from '@/utils/seededRng';
 
 export type LessonPlan = {
   items: LessonCandidate[];
-  /** Radical/kanji/vocabulary level — advances once the level has nothing startable left. */
-  level: JLPTLevel | null;
-  /** D17: lowest level ≥ the starting level with unstarted grammar. */
-  grammarLevel: JLPTLevel | null;
+  /** The active level: lessons come from every item at this level or below (spec §7.4). */
+  level: number | null;
   size: number;
-  /** Today's lesson allowance (advisory daily cap on new items). */
+  /** Today's lesson allowance (advisory daily cap on new items), capped at what is startable. */
   allowance: DailyAllowance;
   /**
    * True when new items exist but the daily allowance blocks them — distinct
@@ -59,6 +59,10 @@ export type LessonPlan = {
   capReached: boolean;
   /** Startable radicals/kanji/words exist but none is ready (waiting on Guru). */
   waiting: boolean;
+  /** Nothing in the pool can be started and the active level is not complete. */
+  gateBlocked: boolean;
+  /** Why the gate blocks: kanji below the gate, or (levels 2–20) the level test. */
+  gateReason: 'kanji' | 'test' | null;
 };
 
 export type BuildLessonPlanOptions = {
@@ -74,11 +78,12 @@ const EMPTY_ALLOWANCE: DailyAllowance = { total: 0, remaining: 0 };
 export const EMPTY_LESSON_PLAN: LessonPlan = {
   items: [],
   level: null,
-  grammarLevel: null,
   size: 0,
   allowance: EMPTY_ALLOWANCE,
   capReached: false,
   waiting: false,
+  gateBlocked: false,
+  gateReason: null,
 };
 
 type PoolEntry = { item: CurriculumListItem; optedIn: boolean; lowerLevelPart: boolean };
@@ -100,88 +105,77 @@ function unstartedIds(userDb: SQLiteDatabase, itemIds: string[]): string[] {
 }
 
 /**
- * D17: grammar comes from the lowest level ≥ the starting level that has unstarted grammar.
- * A read-once card the learner has moved past is hidden first, so it cannot hold
- * the track on its level.
+ * D3: radicals and kanji below the active level that an active-level kanji or
+ * word needs and the learner has not started or marked known — with the
+ * radicals those kanji need in turn. They are already in the pool (every level
+ * ≤ the active level); the flag puts them first.
  */
-function resolveGrammarLevel(
+function lowerLevelPartIds(
   curriculumDb: SQLiteDatabase,
   userDb: SQLiteDatabase,
-  levels: readonly JLPTLevel[],
-  readOnceIds: ReadonlySet<string>,
-): { grammarLevel: JLPTLevel | null; grammar: CurriculumListItem[] } {
-  for (const level of levels) {
-    const all = listItemsByLevelAndType(curriculumDb, level, 'grammar');
-    const unstarted = new Set(unstartedIds(userDb, all.map((item) => item.id)));
-    const startedOrKnown = new Set(all.map((item) => item.id).filter((id) => !unstarted.has(id)));
-    const grammar = dropPassedReadOnce(all, readOnceIds, startedOrKnown);
-    if (grammar.some((item) => unstarted.has(item.id))) {
-      return { grammarLevel: level, grammar };
-    }
-  }
-  return { grammarLevel: null, grammar: [] };
-}
-
-/**
- * D3: radicals and kanji below the level that a level kanji or word needs and
- * the learner has not started or marked known — with the radicals those kanji
- * need in turn. Nothing else from a lower level comes back.
- */
-function lowerLevelParts(
-  curriculumDb: SQLiteDatabase,
-  userDb: SQLiteDatabase,
-  levelPool: CurriculumListItem[],
-): CurriculumListItem[] {
-  const inPool = new Set(levelPool.map((item) => item.id));
+  activeLevel: number,
+): Set<string> {
+  const levelKanji = listItemsByLevelAndType(curriculumDb, activeLevel, 'kanji').map(
+    (item) => item.id,
+  );
+  const levelWords = listItemsByLevelAndType(curriculumDb, activeLevel, 'vocabulary').map(
+    (item) => item.id,
+  );
+  const atLevel = new Set([
+    ...listItemsByLevelAndType(curriculumDb, activeLevel, 'radical').map((item) => item.id),
+    ...levelKanji,
+    ...levelWords,
+  ]);
   const outside = (parents: Map<string, ContentParentItem[]>) => [
     ...new Set(
       [...parents.values()]
         .flat()
         .map((parent) => parent.id)
-        .filter((id) => !inPool.has(id)),
+        .filter((id) => !atLevel.has(id)),
     ),
   ];
 
-  const poolKanji = levelPool.filter((item) => item.itemType === 'kanji').map((item) => item.id);
-  const poolWords = levelPool
-    .filter((item) => item.itemType === 'vocabulary')
-    .map((item) => item.id);
   const kanjiParts = unstartedIds(
     userDb,
-    outside(getRequiredParentsForItems(curriculumDb, poolWords)),
+    outside(getRequiredParentsForItems(curriculumDb, levelWords)),
   );
   const radicalParts = unstartedIds(userDb, [
     ...new Set([
-      ...outside(getRadicalComponentsForItems(curriculumDb, poolKanji)),
+      ...outside(getRadicalComponentsForItems(curriculumDb, levelKanji)),
       ...outside(getRadicalComponentsForItems(curriculumDb, kanjiParts)),
     ]),
   ]);
-  return listItemSummariesByIds(curriculumDb, [...radicalParts, ...kanjiParts]);
+  return new Set([...radicalParts, ...kanjiParts]);
 }
 
-function buildInputForLevel(
+function buildInput(
   curriculumDb: SQLiteDatabase,
   userDb: SQLiteDatabase,
-  level: JLPTLevel,
-  grammar: CurriculumListItem[],
+  activeLevel: number,
   optInIds: string[],
   learner: LessonLearnerContext,
   size: number,
   readOnceIds: ReadonlySet<string>,
 ): LessonPlanInput {
-  const levelPool = listLessonCandidatePool(curriculumDb, level).filter(
-    (item) => item.itemType !== 'grammar',
+  const levelPool = listLessonCandidatePool(curriculumDb, activeLevel);
+  // Grammar comes from the same pool, paced by the grammar pace rules. A read-once
+  // card the learner has moved past is hidden.
+  const allGrammar = levelPool.filter((item) => item.itemType === 'grammar');
+  const unstartedGrammar = new Set(unstartedIds(userDb, allGrammar.map((item) => item.id)));
+  const grammar = dropPassedReadOnce(
+    allGrammar,
+    readOnceIds,
+    new Set(allGrammar.map((item) => item.id).filter((id) => !unstartedGrammar.has(id))),
   );
+  const parts = lowerLevelPartIds(curriculumDb, userDb, activeLevel);
+
   const pool: PoolEntry[] = [
-    ...levelPool.map((item) => ({ item, optedIn: false, lowerLevelPart: false })),
-    ...lowerLevelParts(curriculumDb, userDb, levelPool).map((item) => ({
-      item,
-      optedIn: false,
-      lowerLevelPart: true,
-    })),
+    ...levelPool
+      .filter((item) => item.itemType !== 'grammar')
+      .map((item) => ({ item, optedIn: false, lowerLevelPart: parts.has(item.id) })),
     // The items this learner asked for ahead of their level, and everything
-    // those are built from. They keep their own JLPT level in Browse and
-    // detail; only the lesson sequence moves.
+    // those are built from. They keep their own level in Browse and detail;
+    // only the lesson sequence moves.
     ...getOptInPoolForItems(curriculumDb, optInIds).map((item) => ({
       item,
       optedIn: true,
@@ -262,11 +256,37 @@ function buildInputForLevel(
   };
 }
 
+/** Unstarted items a lesson could give now: ready radicals/kanji/words, plus one grammar when its pace allows. */
+function countStartable(input: LessonPlanInput): number {
+  const ready = input.candidates.filter(
+    (candidate) =>
+      isUnstarted(candidate.id, input.studyStatuses, input.startedItemIds) &&
+      isReadyToLearn(candidate, input),
+  );
+  const grammarOpen =
+    ready.some((candidate) => candidate.itemType === 'grammar') &&
+    isGrammarSlotOpen(input.learner.grammarPace, input.learner.dailyLessonItems);
+  return ready.filter((candidate) => candidate.itemType !== 'grammar').length + (grammarOpen ? 1 : 0);
+}
+
+/** Kanji below the gate, or — kanji gate passed on a level 2–20 — the level test. */
+function gateReasonFor(
+  curriculumDb: SQLiteDatabase,
+  userDb: SQLiteDatabase,
+  level: number,
+): 'kanji' | 'test' | null {
+  const gate = getLevelGateProgress(curriculumDb, userDb, level);
+  if (!gate.ok || gate.value.needed > 0) return 'kanji';
+  return levelNeedsTest(level) ? 'test' : null;
+}
+
 /**
- * Today's lesson from the learner's level, lesson size and readiness gates
- * (spec 2026-10-24-lesson-mix §5). Radicals, kanji and words advance a level
- * only when the level has nothing startable left (D11); grammar runs on its own
- * level track (D17). The batch is clamped to the remaining daily allowance.
+ * Today's lesson from the active level, lesson size and readiness gates (spec
+ * 2026-10-24-lesson-mix §5, level ladder §7.4). The pool is every item at the
+ * active level or below; nothing above it opens except opt-ins. When nothing in
+ * the pool can be started and the level is not complete, the gate blocks. The
+ * batch is clamped to the remaining daily allowance, which counts only what is
+ * startable today.
  */
 export function buildLessonPlan(
   curriculumDb: SQLiteDatabase,
@@ -281,18 +301,10 @@ export function buildLessonPlan(
     return EMPTY_LESSON_PLAN;
   }
 
-  const startingLevel = getStartingJlptLevel(userDb) ?? 'N5';
+  const level = getActiveLevel(userDb) ?? 1;
   const size = sizeOverride ?? getLessonItemCount(userDb);
   const dailyLessonItems = getDailyLessonItems(userDb);
   const itemsStartedToday = getLessonItemsStartedOn(userDb, todayKey(now));
-
-  const allowance = computeDailyAllowance({
-    dailyLessonItems,
-    itemsPerLesson: size,
-    itemsStartedToday,
-    reviewsDueCount: getDueSrsStates(userDb, now).length,
-  });
-  const effectiveSize = ignoreAllowance ? size : Math.min(size, allowance.remaining);
 
   const learner: LessonLearnerContext = {
     kanjiStartedOrKnown: countStartedOrKnownItems(userDb, listItemIdsByType(curriculumDb, 'kanji')),
@@ -304,37 +316,30 @@ export function buildLessonPlan(
     dailyLessonItems,
   };
 
-  const levels = JLPT_LEVELS.slice(Math.max(0, JLPT_LEVELS.indexOf(startingLevel)));
-  const readOnceIds = listReadOnceGrammarIds(curriculumDb);
-  const { grammarLevel, grammar } = resolveGrammarLevel(curriculumDb, userDb, levels, readOnceIds);
-  const optInIds = listLessonOptInIds(userDb);
+  const input = buildInput(
+    curriculumDb,
+    userDb,
+    level,
+    listLessonOptInIds(userDb),
+    learner,
+    size,
+    listReadOnceGrammarIds(curriculumDb),
+  );
 
-  let level: JLPTLevel = levels[levels.length - 1];
-  let input: LessonPlanInput | null = null;
-  for (const candidateLevel of levels) {
-    level = candidateLevel;
-    input = buildInputForLevel(
-      curriculumDb,
-      userDb,
-      level,
-      grammar,
-      optInIds,
-      learner,
-      size,
-      readOnceIds,
-    );
-    if (hasStartableItems(input)) break;
-  }
-  if (input === null) {
-    return { ...EMPTY_LESSON_PLAN, allowance, size };
-  }
-  const chosen = input;
+  const allowance = computeDailyAllowance({
+    dailyLessonItems,
+    itemsPerLesson: size,
+    itemsStartedToday,
+    reviewsDueCount: getDueSrsStates(userDb, now).length,
+    startableCount: countStartable(input),
+  });
+  const effectiveSize = ignoreAllowance ? size : Math.min(size, allowance.remaining);
 
   // A fresh rng per call, seeded by the local day and today's progress, so a
   // re-mount and the clamped re-plan return the same lesson (D14).
   const plan = (lessonSize: number) =>
     planLesson({
-      ...chosen,
+      ...input,
       size: lessonSize,
       rng: createSeededRng(`${todayKey(now)}:${itemsStartedToday}`),
     });
@@ -344,7 +349,22 @@ export function buildLessonPlan(
   const full = plan(size);
   const items = effectiveSize < size ? (effectiveSize > 0 ? plan(effectiveSize) : []) : full;
   const capReached = full.length > 0 && effectiveSize < Math.min(size, full.length);
-  const waiting = hasStartableItems(chosen) && !full.some((item) => item.itemType !== 'grammar');
+  const startable = hasStartableItems(input);
+  const waiting = startable && !full.some((item) => item.itemType !== 'grammar');
 
-  return { items, level, grammarLevel, size, allowance, capReached, waiting };
+  const gateReason =
+    full.length === 0 && !startable && !getCompletedLevels(userDb).includes(level)
+      ? gateReasonFor(curriculumDb, userDb, level)
+      : null;
+
+  return {
+    items,
+    level,
+    size,
+    allowance,
+    capReached,
+    waiting,
+    gateBlocked: gateReason !== null,
+    gateReason,
+  };
 }

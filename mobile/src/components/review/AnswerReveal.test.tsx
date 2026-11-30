@@ -50,7 +50,7 @@ function makeDetail(): ReviewRevealDetail {
       id: 'test-1',
       slug: 'eat',
       itemType: 'kanji',
-      jlptLevel: 'N5',
+      level: 1,
       primaryForm: '食',
       furigana: null,
       meaning: 'eat, food',

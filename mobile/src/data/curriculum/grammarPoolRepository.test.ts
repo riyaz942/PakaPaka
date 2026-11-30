@@ -53,8 +53,8 @@ describe('grammarPoolRepository', () => {
   it('maps vocabulary ids to dictionary form and furigana', async () => {
     const db = await openDatabaseAsync('curriculum.db.test');
     __mockSetItems('curriculum.db.test', [
-      { id: 20, item_type: 'vocabulary', jlpt_level: 'N5', slug: 'samui', primary_form: '寒い', furigana: '寒[さむ]い', meaning: 'cold', mnemonic_text: null, visual_mnemonic_url: null, sort_order: 1 },
-      { id: 21, item_type: 'vocabulary', jlpt_level: 'N5', slug: 'kooto', primary_form: 'コート', furigana: null, meaning: 'coat', mnemonic_text: null, visual_mnemonic_url: null, sort_order: 2 },
+      { id: 20, item_type: 'vocabulary', level: 1, slug: 'samui', primary_form: '寒い', furigana: '寒[さむ]い', meaning: 'cold', mnemonic_text: null, visual_mnemonic_url: null, sort_order: 1 },
+      { id: 21, item_type: 'vocabulary', level: 1, slug: 'kooto', primary_form: 'コート', furigana: null, meaning: 'coat', mnemonic_text: null, visual_mnemonic_url: null, sort_order: 2 },
     ]);
 
     const forms = getItemFormsByIds(db, ['20', '21']);

@@ -10,8 +10,8 @@ import { __mockResetSqlite } from '../../../__mocks__/expo-sqlite';
 import { migration001Initial } from '@/data/migrations/001_initial';
 import { runMigrations } from '@/data/migrations/migrationRunner';
 import {
+  getActiveLevel,
   getOnboardingPath,
-  getStartingJlptLevel,
   setOnboardingPath,
 } from '@/data/user/preferencesRepository';
 import { clearBackupPreview, getBackupPreview } from '@/data/import/importPreviewStore';
@@ -127,20 +127,19 @@ describe('ImportScreen', () => {
 
     fireEvent.press(screen.getByRole('button', { name: 'Mark manually instead' }));
 
-    expect(getStartingJlptLevel(db)).toBe('N3');
+    // Placement (the manual path) suggests the start level; skipping writes none.
+    expect(getActiveLevel(db)).toBeNull();
     expect(getOnboardingPath(db)).toBe('manual');
     expect(mockPush).toHaveBeenCalledWith('/onboarding/intensity');
   });
 
-  it('persists selected JLPT level when skipping import', async () => {
+  it('asks for no JLPT level (the start level comes from what was imported)', async () => {
     const db = await createUserDb();
     renderImportScreen(db);
 
-    fireEvent.press(screen.getByTestId('jlpt-level-N2'));
-    fireEvent.press(screen.getByRole('button', { name: 'Mark manually instead' }));
-
-    expect(getStartingJlptLevel(db)).toBe('N2');
-    expect(mockPush).toHaveBeenCalledWith('/onboarding/intensity');
+    expect(screen.queryByTestId('import-jlpt-picker')).toBeNull();
+    expect(screen.queryByText('What level are you studying toward?')).toBeNull();
+    expect(screen.queryByText(/JLPT/)).toBeNull();
   });
 
   describe('PakaPaka backup restore (Story 9.2, AC7)', () => {
@@ -152,7 +151,7 @@ describe('ImportScreen', () => {
       expect(screen.getByText(/not another study tool/)).toBeTruthy();
     });
 
-    it('previews the picked backup without requiring a JLPT level', async () => {
+    it('previews the picked backup without asking for a level', async () => {
       mockGetDocumentAsync.mockResolvedValue({
         canceled: false,
         assets: [{ uri: 'file:///picked/pakapaka-backup.json.gz' }],
@@ -163,7 +162,7 @@ describe('ImportScreen', () => {
       const db = await createUserDb();
       renderImportScreen(db);
 
-      // Deliberately no JLPT tap: the backup carries starting_jlpt_level.
+      // The backup carries the level (active_level, or starting_jlpt_level in an old file).
       fireEvent.press(screen.getByTestId('onboarding-import-restore-backup'));
 
       await waitFor(() => {

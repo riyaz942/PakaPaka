@@ -99,6 +99,56 @@ describe('SyncConflictDialog', () => {
     expect(screen.getByText(`This device: removed · Other device: ${WHEN_TEXT}`)).toBeTruthy();
   });
 
+  describe('when the other device cleared its progress', () => {
+    const CLEARED: ConflictEntry[] = [
+      {
+        kind: 'item',
+        item: { itemType: 'kanji', slug: 'mizu' },
+        localUpdatedAt: WHEN,
+        remoteUpdatedAt: null,
+      },
+      { kind: 'preference', key: 'session_intensity', localUpdatedAt: WHEN, remoteUpdatedAt: null },
+    ];
+
+    it('shows the cleared title, body and button labels', () => {
+      setup(CLEARED);
+      expect(screen.getByText('Progress cleared on another device')).toBeTruthy();
+      expect(
+        screen.getByText(
+          'Another device cleared its progress. These items changed on this device after that. Keep them here, or clear this device too. All other changes are already merged.',
+        ),
+      ).toBeTruthy();
+      expect(screen.getByLabelText('Keep progress on this device')).toBeTruthy();
+      expect(screen.getByLabelText('Clear this device')).toBeTruthy();
+      expect(screen.queryByText('Progress changed on two devices')).toBeNull();
+    });
+
+    it("the same test IDs still choose 'local' and 'remote'", () => {
+      setup(CLEARED);
+      fireEvent.press(screen.getByTestId('sync-conflict-keep-local'));
+      expect(mockSync.chooseConflict).toHaveBeenLastCalledWith('local');
+      fireEvent.press(screen.getByTestId('sync-conflict-use-remote'));
+      expect(mockSync.chooseConflict).toHaveBeenLastCalledWith('remote');
+    });
+
+    it('keeps the normal wording when only some entries show "removed"', () => {
+      setup([
+        { kind: 'preference', key: 'a', localUpdatedAt: WHEN, remoteUpdatedAt: null },
+        { kind: 'preference', key: 'b', localUpdatedAt: WHEN, remoteUpdatedAt: WHEN },
+      ]);
+      expect(screen.getByText('Progress changed on two devices')).toBeTruthy();
+      expect(screen.getByLabelText('Keep this device')).toBeTruthy();
+      expect(screen.getByLabelText('Use other device')).toBeTruthy();
+      expect(screen.queryByText('Progress cleared on another device')).toBeNull();
+    });
+
+    it('keeps the normal wording for an ordinary list', () => {
+      setup([{ kind: 'preference', key: 'x', localUpdatedAt: WHEN, remoteUpdatedAt: WHEN }]);
+      expect(screen.getByText('Progress changed on two devices')).toBeTruthy();
+      expect(screen.queryByText('Progress cleared on another device')).toBeNull();
+    });
+  });
+
   it("Keep this device calls chooseConflict('local')", () => {
     setup([{ kind: 'preference', key: 'x', localUpdatedAt: WHEN, remoteUpdatedAt: WHEN }]);
     fireEvent.press(screen.getByLabelText('Keep this device'));

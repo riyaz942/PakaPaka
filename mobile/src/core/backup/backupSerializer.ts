@@ -7,7 +7,14 @@ import {
 import type { AppError, Result } from '@/types/result.types';
 
 export const BACKUP_FORMAT = 'pakapaka-backup';
-export const BACKUP_FORMAT_VERSION = 1;
+/**
+ * 2 = level ladder (spec §7.9). A format 1 file has the same tables; its preferences hold
+ * `starting_jlpt_level` instead of `active_level`, which `convertJlptPreference` converts after
+ * a restore or a sync apply. An app that reads only 1 refuses a 2 file, so it cannot overwrite it.
+ */
+export const BACKUP_FORMAT_VERSION = 2;
+/** Every format version this app reads. */
+const READABLE_FORMAT_VERSIONS: readonly unknown[] = [1, 2];
 
 export function buildBackupBundle(envelope: BackupEnvelopeInput, data: BackupData): BackupBundle {
   return {
@@ -75,7 +82,7 @@ export function parseBackupBundle(rawJson: string): Result<BackupBundle, AppErro
       },
     };
   }
-  if (record.formatVersion !== BACKUP_FORMAT_VERSION) {
+  if (!READABLE_FORMAT_VERSIONS.includes(record.formatVersion)) {
     return {
       ok: false,
       error: {

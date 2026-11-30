@@ -275,4 +275,8 @@ export const NEVER_SYNCED_PREFERENCE_KEYS: ReadonlySet<string> = new Set([
   PREFERENCE_KEYS.reducedMotion,
   PREFERENCE_KEYS.themeMode,
   PREFERENCE_KEYS.hapticsEnabled,
+  // The level-up card shows once per device (spec §7.4).
+  PREFERENCE_KEYS.lastLevelCardShown,
+  // The level-change notice shows once per device, to a converted returning learner.
+  PREFERENCE_KEYS.levelChangeNotice,
 ]);

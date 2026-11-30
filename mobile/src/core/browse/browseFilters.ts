@@ -1,5 +1,5 @@
+import { levelRanges, type LevelRange } from '@/core/level/levelRanges';
 import type { SRSStageLabel } from '@/core/srs/srs.types';
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
 import { ITEM_TYPES, type ItemType } from '@/data/curriculum/itemRepository';
 import { STUDY_STATUS_VALUES, type StudyStatus } from '@/data/user/studyStatus.types';
 
@@ -19,7 +19,8 @@ export type BrowseLockValue = 'locked' | 'unlocked';
  * the Type facet is for.
  */
 export type BrowseFilters = {
-  levels: JLPTLevel[];
+  /** Level range values, `"11-20"` (spec §7.5: Browse filters by level range). */
+  levels: string[];
   types: BrowseTypeValue[];
   performance: StudyStatus[];
   srsStages: SRSStageLabel[];
@@ -63,6 +64,34 @@ export const BROWSE_SRS_STAGES: readonly SRSStageLabel[] = [
 
 export const BROWSE_LOCK_VALUES: readonly BrowseLockValue[] = ['locked', 'unlocked'] as const;
 
+/** The facet value of a level range: `"11-20"`. */
+function levelRangeValue(range: LevelRange): string {
+  return `${range.firstLevel}-${range.lastLevel}`;
+}
+
+/** The level facet's values for a ladder of `maxLevel` levels, lowest range first. */
+export function browseLevelOptions(maxLevel: number): string[] {
+  return levelRanges(maxLevel).map(levelRangeValue);
+}
+
+/** `"11-20"` → levels 11–20; anything else (an old `"N5"`, a reversed range) → `null`. */
+export function parseLevelRangeValue(value: string): LevelRange | null {
+  const match = /^(\d+)-(\d+)$/.exec(value);
+  if (!match) return null;
+  const firstLevel = Number(match[1]);
+  const lastLevel = Number(match[2]);
+  if (firstLevel < 1 || lastLevel < firstLevel) return null;
+  return { firstLevel, lastLevel };
+}
+
+/** The level facet value whose range holds `level`, or `null` outside 1–`maxLevel`. */
+export function levelRangeValueForLevel(level: number, maxLevel: number): string | null {
+  const range = levelRanges(maxLevel).find(
+    (candidate) => level >= candidate.firstLevel && level <= candidate.lastLevel,
+  );
+  return range ? levelRangeValue(range) : null;
+}
+
 /** Facet chip title, also the pill label when a facet has no selection. */
 export const BROWSE_FACET_LABELS: Record<BrowseFacetKey, string> = {
   levels: 'Level',
@@ -74,7 +103,7 @@ export const BROWSE_FACET_LABELS: Record<BrowseFacetKey, string> = {
 
 /** Plural noun used when a facet collapses to "3 levels" style summaries. */
 const BROWSE_FACET_PLURALS: Record<BrowseFacetKey, string> = {
-  levels: 'levels',
+  levels: 'level ranges',
   types: 'types',
   performance: 'statuses',
   srsStages: 'stages',
@@ -82,7 +111,7 @@ const BROWSE_FACET_PLURALS: Record<BrowseFacetKey, string> = {
 };
 
 const VALUE_LABELS: Record<BrowseFacetKey, Record<string, string>> = {
-  levels: Object.fromEntries(JLPT_LEVELS.map((level) => [level, level])),
+  levels: {},
   types: {
     radical: 'Radicals',
     kanji: 'Kanji',
@@ -108,9 +137,12 @@ const VALUE_LABELS: Record<BrowseFacetKey, Record<string, string>> = {
   },
 };
 
-/** Selectable values per facet, in display order. */
+/**
+ * Selectable values per facet, in display order. The level facet depends on the ladder's size, so
+ * its values come from `browseLevelOptions(maxLevel)` at run time.
+ */
 export const BROWSE_FACET_OPTIONS: Record<BrowseFacetKey, readonly string[]> = {
-  levels: JLPT_LEVELS,
+  levels: [],
   types: BROWSE_TYPE_VALUES,
   performance: STUDY_STATUS_VALUES,
   srsStages: BROWSE_SRS_STAGES,
@@ -118,6 +150,10 @@ export const BROWSE_FACET_OPTIONS: Record<BrowseFacetKey, readonly string[]> = {
 };
 
 export function facetValueLabel(facet: BrowseFacetKey, value: string): string {
+  if (facet === 'levels') {
+    const range = parseLevelRangeValue(value);
+    if (range) return `Levels ${range.firstLevel}–${range.lastLevel}`;
+  }
   return VALUE_LABELS[facet][value] ?? value;
 }
 
@@ -148,7 +184,7 @@ export function clearFacet(filters: BrowseFilters, facet: BrowseFacetKey): Brows
 
 /**
  * Pill text that says what the facet is doing without needing the facet name
- * next to it: "N5", "Vocab + Grammar", "3 stages".
+ * next to it: "Levels 1–10", "Vocab + Grammar", "3 stages".
  */
 export function summarizeFacet(facet: BrowseFacetKey, values: readonly string[]): string {
   if (values.length === 0) return BROWSE_FACET_LABELS[facet];

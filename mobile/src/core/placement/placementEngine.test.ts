@@ -1,9 +1,8 @@
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
-
 import {
   computeKnownRatios,
   resolvePlacementOutcomes,
   samplePlacementItems,
+  suggestPlacementStartLevel,
   type PlacementItemType,
   type PlacementSampleItem,
 } from './placementEngine';
@@ -12,12 +11,12 @@ function items(
   type: PlacementItemType,
   count: number,
   prefix: string,
-  level: JLPTLevel = 'N5',
+  rangeStart = 1,
 ): PlacementSampleItem[] {
   return Array.from({ length: count }, (_, i) => ({
     id: `${prefix}${i + 1}`,
     itemType: type,
-    level,
+    rangeStart,
     primaryForm: `${prefix}${i + 1}`,
     meaning: `meaning-${prefix}${i + 1}`,
     sortOrder: i + 1,
@@ -25,7 +24,7 @@ function items(
 }
 
 function answer(item: PlacementSampleItem, known: boolean) {
-  return { itemId: item.id, itemType: item.itemType, level: item.level, known };
+  return { itemId: item.id, itemType: item.itemType, rangeStart: item.rangeStart, known };
 }
 
 describe('samplePlacementItems', () => {
@@ -34,8 +33,8 @@ describe('samplePlacementItems', () => {
   });
 
   it('spreads the sample evenly across each type in curriculum order', () => {
-    const byLevel = new Map<JLPTLevel, PlacementSampleItem[]>([
-      ['N5', [...items('kanji', 100, 'k'), ...items('vocabulary', 100, 'v')]],
+    const byLevel = new Map<number, PlacementSampleItem[]>([
+      [1, [...items('kanji', 100, 'k'), ...items('vocabulary', 100, 'v')]],
     ]);
 
     const sample = samplePlacementItems(byLevel, 12);
@@ -51,39 +50,39 @@ describe('samplePlacementItems', () => {
   });
 
   it('never samples more items than a type contains', () => {
-    const byLevel = new Map<JLPTLevel, PlacementSampleItem[]>([
-      ['N5', items('grammar', 2, 'g')],
+    const byLevel = new Map<number, PlacementSampleItem[]>([
+      [1, items('grammar', 2, 'g')],
     ]);
     const sample = samplePlacementItems(byLevel, 12);
     expect(sample.length).toBeLessThanOrEqual(2);
   });
 
-  it('gives every level in the range its own full budget', () => {
-    const byLevel = new Map<JLPTLevel, PlacementSampleItem[]>([
-      ['N5', [...items('kanji', 50, 'k5', 'N5'), ...items('vocabulary', 50, 'v5', 'N5')]],
-      ['N4', [...items('kanji', 50, 'k4', 'N4'), ...items('vocabulary', 50, 'v4', 'N4')]],
+  it('gives every level range tested its own full budget', () => {
+    const byLevel = new Map<number, PlacementSampleItem[]>([
+      [1, [...items('kanji', 50, 'k5', 1), ...items('vocabulary', 50, 'v5', 1)]],
+      [11, [...items('kanji', 50, 'k4', 11), ...items('vocabulary', 50, 'v4', 11)]],
     ]);
 
     const sample = samplePlacementItems(byLevel, 12);
     // A wider range means a longer quiz, not a coarser one.
     expect(sample).toHaveLength(24);
 
-    const byLevelCount = new Map<JLPTLevel, number>();
+    const byLevelCount = new Map<number, number>();
     for (const item of sample) {
-      byLevelCount.set(item.level, (byLevelCount.get(item.level) ?? 0) + 1);
+      byLevelCount.set(item.rangeStart, (byLevelCount.get(item.rangeStart) ?? 0) + 1);
     }
-    expect(byLevelCount.get('N5')).toBe(12);
-    expect(byLevelCount.get('N4')).toBe(12);
+    expect(byLevelCount.get(1)).toBe(12);
+    expect(byLevelCount.get(11)).toBe(12);
 
     const n4Kanji = sample.filter(
-      (item) => item.level === 'N4' && item.itemType === 'kanji',
+      (item) => item.rangeStart === 11 && item.itemType === 'kanji',
     );
     expect(n4Kanji).toHaveLength(6);
   });
 
-  it('keeps every item type sampled in every level however wide the range', () => {
-    const levels = ['N5', 'N4', 'N3', 'N2', 'N1'] as JLPTLevel[];
-    const byLevel = new Map<JLPTLevel, PlacementSampleItem[]>(
+  it('keeps every item type sampled in every level range however wide the test', () => {
+    const levels = [1, 11, 21, 31, 41];
+    const byLevel = new Map<number, PlacementSampleItem[]>(
       levels.map((level) => [
         level,
         [
@@ -98,12 +97,12 @@ describe('samplePlacementItems', () => {
     const sample = samplePlacementItems(byLevel, 12);
     expect(sample).toHaveLength(60);
 
-    // Every (level, type) cell gets cards — an unsampled cell would be scored as
+    // Every (range, type) cell gets cards — an unsampled cell would be scored as
     // entirely unknown no matter what the learner answered.
     for (const level of levels) {
       for (const itemType of ['radical', 'kanji', 'vocabulary', 'grammar'] as const) {
         const cell = sample.filter(
-          (item) => item.level === level && item.itemType === itemType,
+          (item) => item.rangeStart === level && item.itemType === itemType,
         );
         expect(cell).toHaveLength(3);
       }
@@ -116,10 +115,10 @@ describe('computeKnownRatios', () => {
     expect(computeKnownRatios([]).size).toBe(0);
   });
 
-  it('keys the ratio by level and item type instead of blending them', () => {
-    const kanji = items('kanji', 2, 'k', 'N5');
-    const vocabulary = items('vocabulary', 2, 'v', 'N5');
-    const n4Kanji = items('kanji', 2, 'k4', 'N4');
+  it('keys the ratio by level range and item type instead of blending them', () => {
+    const kanji = items('kanji', 2, 'k', 1);
+    const vocabulary = items('vocabulary', 2, 'v', 1);
+    const n4Kanji = items('kanji', 2, 'k4', 11);
 
     const ratios = computeKnownRatios([
       answer(kanji[0], true),
@@ -130,16 +129,16 @@ describe('computeKnownRatios', () => {
       answer(n4Kanji[1], false),
     ]);
 
-    expect(ratios.get('N5:kanji')).toBe(1);
-    expect(ratios.get('N5:vocabulary')).toBe(0);
-    expect(ratios.get('N4:kanji')).toBe(0.5);
-    expect(ratios.get('N4:vocabulary')).toBeUndefined();
+    expect(ratios.get('1:kanji')).toBe(1);
+    expect(ratios.get('1:vocabulary')).toBe(0);
+    expect(ratios.get('11:kanji')).toBe(0.5);
+    expect(ratios.get('11:vocabulary')).toBeUndefined();
   });
 });
 
 describe('resolvePlacementOutcomes', () => {
-  const kanji = items('kanji', 10, 'k', 'N5');
-  const byLevel = new Map<JLPTLevel, PlacementSampleItem[]>([['N5', kanji]]);
+  const kanji = items('kanji', 10, 'k', 1);
+  const byLevel = new Map<number, PlacementSampleItem[]>([[1, kanji]]);
 
   it('marks the leading fraction of a type as known', () => {
     const answers = [answer(kanji[0], true), answer(kanji[8], false)];
@@ -180,10 +179,10 @@ describe('resolvePlacementOutcomes', () => {
   });
 
   it('applies each item type cutoff independently', () => {
-    const kanjiItems = items('kanji', 10, 'k', 'N5');
-    const vocabularyItems = items('vocabulary', 10, 'v', 'N5');
-    const pool = new Map<JLPTLevel, PlacementSampleItem[]>([
-      ['N5', [...kanjiItems, ...vocabularyItems]],
+    const kanjiItems = items('kanji', 10, 'k', 1);
+    const vocabularyItems = items('vocabulary', 10, 'v', 1);
+    const pool = new Map<number, PlacementSampleItem[]>([
+      [1, [...kanjiItems, ...vocabularyItems]],
     ]);
 
     const answers = [
@@ -201,53 +200,53 @@ describe('resolvePlacementOutcomes', () => {
     expect(outcomes[1].knownIds).toHaveLength(0);
   });
 
-  it('reports one outcome per level and type cell, in canonical order', () => {
-    const pool = new Map<JLPTLevel, PlacementSampleItem[]>([
-      ['N5', [...items('grammar', 4, 'g5', 'N5'), ...items('radical', 4, 'r5', 'N5')]],
-      ['N4', items('kanji', 4, 'k4', 'N4')],
+  it('reports one outcome per level range and type cell, in canonical order', () => {
+    const pool = new Map<number, PlacementSampleItem[]>([
+      [11, items('kanji', 4, 'k4', 11)],
+      [1, [...items('grammar', 4, 'g5', 1), ...items('radical', 4, 'r5', 1)]],
     ]);
 
     const outcomes = resolvePlacementOutcomes(pool, []);
-    // Levels N5 → N1, types radical → grammar, whatever order the caller grouped
+    // Ranges lowest first, types radical → grammar, whatever order the caller grouped
     // them in. Cells the range does not contain are simply absent.
-    expect(outcomes.map((outcome) => `${outcome.level}:${outcome.itemType}`)).toEqual([
-      'N5:radical',
-      'N5:grammar',
-      'N4:kanji',
+    expect(outcomes.map((outcome) => `${outcome.rangeStart}:${outcome.itemType}`)).toEqual([
+      '1:radical',
+      '1:grammar',
+      '11:kanji',
     ]);
   });
 
-  it('applies each level cutoff independently', () => {
-    const n5 = items('kanji', 10, 'k5', 'N5');
-    const n4 = items('kanji', 10, 'k4', 'N4');
-    const pool = new Map<JLPTLevel, PlacementSampleItem[]>([
-      ['N5', n5],
-      ['N4', n4],
+  it('applies each level range cutoff independently', () => {
+    const n5 = items('kanji', 10, 'k5', 1);
+    const n4 = items('kanji', 10, 'k4', 11);
+    const pool = new Map<number, PlacementSampleItem[]>([
+      [1, n5],
+      [11, n4],
     ]);
 
     const answers = [answer(n5[0], true), answer(n5[4], true), answer(n4[0], false)];
 
     const outcomes = resolvePlacementOutcomes(pool, answers);
-    expect(outcomes.map((outcome) => outcome.level)).toEqual(['N5', 'N4']);
-    // Aced N5 → all ten; struggled N4 → none. One flat ratio would have split both.
+    expect(outcomes.map((outcome) => outcome.rangeStart)).toEqual([1, 11]);
+    // Aced 1-10 → all ten; struggled 11-20 → none. One flat ratio would have split both.
     expect(outcomes[0].knownIds).toHaveLength(10);
     expect(outcomes[1].knownIds).toHaveLength(0);
   });
 
-  it('leaves a level and type pair with no sampled items untouched', () => {
-    const kanjiItems = items('kanji', 4, 'k', 'N5');
-    const grammarItems = items('grammar', 4, 'g', 'N5');
-    const pool = new Map<JLPTLevel, PlacementSampleItem[]>([
-      ['N5', [...kanjiItems, ...grammarItems]],
-      ['N4', []],
+  it('leaves a level range and type pair with no sampled items untouched', () => {
+    const kanjiItems = items('kanji', 4, 'k', 1);
+    const grammarItems = items('grammar', 4, 'g', 1);
+    const pool = new Map<number, PlacementSampleItem[]>([
+      [1, [...kanjiItems, ...grammarItems]],
+      [11, []],
     ]);
 
     const outcomes = resolvePlacementOutcomes(pool, [answer(kanjiItems[0], true)]);
-    // Grammar was never sampled → no cutoff there; the empty N4 level yields no
+    // Grammar was never sampled → no cutoff there; the empty 11-20 range yields no
     // cells at all, so there is nothing to render or adjust.
-    expect(outcomes.map((outcome) => `${outcome.level}:${outcome.itemType}`)).toEqual([
-      'N5:kanji',
-      'N5:grammar',
+    expect(outcomes.map((outcome) => `${outcome.rangeStart}:${outcome.itemType}`)).toEqual([
+      '1:kanji',
+      '1:grammar',
     ]);
     expect(outcomes[0].knownIds).toEqual(['k1', 'k2', 'k3', 'k4']);
     expect(outcomes[1].knownIds).toEqual([]);
@@ -259,5 +258,52 @@ describe('resolvePlacementOutcomes', () => {
     expect(outcome.knownIds).toHaveLength(5);
     // 10 items − 5 known − 1 explicit unknown
     expect(outcome.extraIds).toEqual(['k6', 'k7', 'k8', 'k10']);
+  });
+});
+
+describe('suggestPlacementStartLevel', () => {
+  const low = items('kanji', 10, 'a', 1);
+  const mid = items('kanji', 10, 'b', 11);
+  const high = items('kanji', 10, 'c', 21);
+  const allKnown = (list: PlacementSampleItem[]) => list.map((item) => answer(item, true));
+
+  it('suggests 11 when range 1-10 is passed and 11-20 is not', () => {
+    const answers = [...allKnown(low), ...mid.map((item) => answer(item, false))];
+    expect(suggestPlacementStartLevel([1, 11], answers, 60)).toBe(11);
+  });
+
+  it('suggests the level after a single passed range', () => {
+    expect(suggestPlacementStartLevel([1], allKnown(low), 60)).toBe(11);
+  });
+
+  it('suggests the first level of the lowest tested range that is not passed', () => {
+    expect(suggestPlacementStartLevel([1, 11, 21], [...allKnown(low)], 60)).toBe(11);
+    expect(suggestPlacementStartLevel([11, 21], [], 60)).toBe(11);
+  });
+
+  it('stops at the first range that is not passed, even when a higher one is', () => {
+    const answers = [
+      ...allKnown(low),
+      ...mid.map((item) => answer(item, false)),
+      ...allKnown(high),
+    ];
+    expect(suggestPlacementStartLevel([1, 11, 21], answers, 60)).toBe(11);
+  });
+
+  it('passes a range at 90% known and not below', () => {
+    const nineOfTen = low.map((item, index) => answer(item, index !== 0));
+    expect(suggestPlacementStartLevel([1], nineOfTen, 60)).toBe(11);
+
+    const eightOfTen = low.map((item, index) => answer(item, index > 1));
+    expect(suggestPlacementStartLevel([1], eightOfTen, 60)).toBe(1);
+  });
+
+  it('does not pass a range with no answers', () => {
+    expect(suggestPlacementStartLevel([1], [], 60)).toBe(1);
+  });
+
+  it('suggests one past the highest level when every range up to it is passed', () => {
+    const top = items('kanji', 10, 'z', 51);
+    expect(suggestPlacementStartLevel([51], allKnown(top), 60)).toBe(61);
   });
 });

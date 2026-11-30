@@ -24,7 +24,7 @@ const baseItem: CurriculumItemDetail = {
   id: '50',
   slug: 'desu',
   itemType: 'grammar',
-  jlptLevel: 'N5',
+  level: 1,
   primaryForm: 'です',
   furigana: null,
   meaning: 'to be (polite)',

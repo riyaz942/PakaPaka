@@ -256,7 +256,11 @@ export function CompareView({ leftId, rightId }: CompareViewProps) {
           left={CONTENT_TYPE_LABEL[leftItem.itemType]}
           right={CONTENT_TYPE_LABEL[rightItem.itemType]}
         />
-        <AttributeRow label="Level" left={leftItem.jlptLevel} right={rightItem.jlptLevel} />
+        <AttributeRow
+          label="Level"
+          left={`Level ${leftItem.level}`}
+          right={`Level ${rightItem.level}`}
+        />
 
         {hasComponents ? (
           <View className="mt-space-lg">

@@ -10,7 +10,9 @@ import type { ConflictChoice, ConflictEntry } from '@/core/sync/sync.types';
 import { toSyncData } from '@/core/sync/syncFile';
 import { syncError, syncErrorMessage } from '@/core/sync/syncMessages';
 import type { SyncPorts, SyncRunResult, SyncTrigger } from '@/core/sync/syncRunner';
-import { fullSampleData } from '@/core/sync/syncSamples.testutil';
+import { emptySyncData, fullSampleData } from '@/core/sync/syncSamples.testutil';
+import { convertJlptPreference } from '@/data/level/convertJlptPreference';
+import { applySyncMerge } from '@/data/sync/syncApply';
 import {
   clearSyncBase,
   markPendingReplace,
@@ -34,12 +36,16 @@ jest.mock('@/providers/AccountProvider', () => ({
 }));
 
 const mockUserDb = { name: 'user.db' };
+const mockCurriculumDb = { name: 'curriculum.db' };
 jest.mock('@/data/hooks/useDatabase', () => ({
-  useDatabase: () => ({ userDb: mockUserDb }),
+  useDatabase: () => ({ curriculumDb: mockCurriculumDb, userDb: mockUserDb }),
 }));
 
 jest.mock('@/data/sync/syncSnapshot', () => ({ readSyncSnapshot: jest.fn() }));
 jest.mock('@/data/sync/syncApply', () => ({ applySyncMerge: jest.fn() }));
+jest.mock('@/data/level/convertJlptPreference', () => ({
+  convertJlptPreference: jest.fn(() => ({ ok: true, value: undefined })),
+}));
 jest.mock('@/data/sync/syncBaseStore', () => ({
   readSyncBase: jest.fn(),
   writeSyncBase: jest.fn(),
@@ -180,6 +186,28 @@ describe('SyncProvider', () => {
     expect(await mockPorts.isSignedIn()).toBe(true);
   });
 
+  // Spec §7.4 / §7.9: an old-shape remote or a merged completed_levels can leave the active
+  // level wrong; the conversion runs after an apply that changed rows.
+  it('applyMerge runs the level conversion after an apply that changed rows', async () => {
+    mockStatus = 'signed_in';
+    renderProvider();
+    await waitFor(() => expect(latest.lastSyncedAt).toBe(SYNCED_AT));
+    const args = {} as Parameters<SyncPorts['applyMerge']>[0];
+
+    jest.mocked(applySyncMerge).mockResolvedValueOnce({ ok: true, value: { changedRows: 3 } });
+    await expect(mockPorts.applyMerge(args)).resolves.toEqual({ ok: true, value: { changedRows: 3 } });
+    expect(applySyncMerge).toHaveBeenCalledWith(mockUserDb, args);
+    expect(convertJlptPreference).toHaveBeenCalledTimes(1);
+    expect(convertJlptPreference).toHaveBeenCalledWith(mockCurriculumDb, mockUserDb);
+
+    jest.mocked(applySyncMerge).mockResolvedValueOnce({ ok: true, value: { changedRows: 0 } });
+    await mockPorts.applyMerge(args);
+    const failed = { ok: false as const, error: syncError('sync_local_changed') };
+    jest.mocked(applySyncMerge).mockResolvedValueOnce(failed);
+    await expect(mockPorts.applyMerge(args)).resolves.toBe(failed);
+    expect(convertJlptPreference).toHaveBeenCalledTimes(1);
+  });
+
   it('status change to signed_out clears the base', async () => {
     mockStatus = 'signed_in';
     const { rerenderTree } = renderProvider();
@@ -269,6 +297,172 @@ describe('SyncProvider', () => {
     expect(jest.mocked(markPendingReplace).mock.invocationCallOrder[0]).toBeLessThan(
       mockRun.mock.invocationCallOrder[1],
     );
+  });
+
+  describe('clearProgress', () => {
+    function snapshotOf(data: BackupData): SyncSnapshot {
+      return {
+        data,
+        schemaVersion: 22,
+        lookup: {
+          idToRef: new Map(),
+          refToId: new Map(),
+          known: { hasItem: () => true, hasPassageQuestion: () => true },
+          curriculumVersion: '1.0.0',
+        },
+      };
+    }
+    const okErase = () => jest.fn(() => ({ ok: true as const, value: undefined }));
+
+    it('signed in: erases, reads the snapshot, marks a replace, then runs', async () => {
+      const snapshot = snapshotOf(emptySyncData());
+      jest.mocked(readSyncSnapshot).mockResolvedValue({ ok: true, value: snapshot });
+      mockStatus = 'signed_in';
+      renderProvider();
+      await waitFor(() => expect(mockRun).toHaveBeenCalledWith('open'));
+      const erase = okErase();
+
+      let result: Awaited<ReturnType<SyncContextValue['clearProgress']>> | undefined;
+      await act(async () => {
+        result = await latest.clearProgress(erase);
+      });
+
+      expect(result).toEqual({ ok: true, value: undefined });
+      expect(erase).toHaveBeenCalledTimes(1);
+      expect(markPendingReplace).toHaveBeenCalledWith(
+        mockUserDb,
+        emptySyncData(),
+        carriedKeysOf(emptySyncData(), emptySyncData(), snapshot.lookup.known),
+      );
+      expect(mockRun).toHaveBeenLastCalledWith('manual');
+      const order = (mock: jest.Mock) => mock.mock.invocationCallOrder[0];
+      expect(order(erase)).toBeLessThan(order(jest.mocked(readSyncSnapshot)));
+      expect(order(jest.mocked(readSyncSnapshot))).toBeLessThan(
+        order(jest.mocked(markPendingReplace)),
+      );
+      expect(order(jest.mocked(markPendingReplace))).toBeLessThan(mockRun.mock.invocationCallOrder[1]);
+    });
+
+    it('signed in: the marked file leaves out device-only preferences', async () => {
+      const data: BackupData = {
+        ...emptySyncData(),
+        userPreferences: [
+          { key: 'installed_curriculum_version', value: '2.0.0', updatedAt: SYNCED_AT },
+          { key: 'session_intensity', value: 'steady', updatedAt: SYNCED_AT },
+        ],
+      };
+      jest.mocked(readSyncSnapshot).mockResolvedValue({ ok: true, value: snapshotOf(data) });
+      mockStatus = 'signed_in';
+      renderProvider();
+      await waitFor(() => expect(mockRun).toHaveBeenCalledWith('open'));
+
+      await act(async () => {
+        await latest.clearProgress(okErase());
+      });
+
+      const marked = jest.mocked(markPendingReplace).mock.calls[0][1];
+      expect(marked.userPreferences.map((row) => row.key)).toEqual(['session_intensity']);
+    });
+
+    it('signed in: a failed erase returns its failure, with no mark and no run', async () => {
+      mockStatus = 'signed_in';
+      renderProvider();
+      await waitFor(() => expect(mockRun).toHaveBeenCalledWith('open'));
+      const failed = { ok: false as const, error: syncError('sync_local_failed', 'boom') };
+
+      let result: Awaited<ReturnType<SyncContextValue['clearProgress']>> | undefined;
+      await act(async () => {
+        result = await latest.clearProgress(() => failed);
+      });
+
+      expect(result).toBe(failed);
+      expect(readSyncSnapshot).not.toHaveBeenCalled();
+      expect(markPendingReplace).not.toHaveBeenCalled();
+      expect(mockRun).toHaveBeenCalledTimes(1);
+    });
+
+    it('signed in: a failed snapshot read returns not ok, with no mark', async () => {
+      jest
+        .mocked(readSyncSnapshot)
+        .mockResolvedValue({ ok: false, error: syncError('sync_local_failed', 'boom') });
+      mockStatus = 'signed_in';
+      renderProvider();
+      await waitFor(() => expect(mockRun).toHaveBeenCalledWith('open'));
+
+      let result: Awaited<ReturnType<SyncContextValue['clearProgress']>> | undefined;
+      await act(async () => {
+        result = await latest.clearProgress(okErase());
+      });
+
+      expect(result?.ok).toBe(false);
+      expect(markPendingReplace).not.toHaveBeenCalled();
+      expect(mockRun).toHaveBeenCalledTimes(1);
+    });
+
+    it('signed in and offline: the mark stays, the result is ok, nothing throws', async () => {
+      jest
+        .mocked(readSyncSnapshot)
+        .mockResolvedValue({ ok: true, value: snapshotOf(emptySyncData()) });
+      mockStatus = 'signed_in';
+      renderProvider();
+      await waitFor(() => expect(mockRun).toHaveBeenCalledWith('open'));
+      mockRun.mockResolvedValueOnce({
+        status: 'error',
+        error: accountError('network'),
+        changedLocal: false,
+      });
+
+      let result: Awaited<ReturnType<SyncContextValue['clearProgress']>> | undefined;
+      await act(async () => {
+        result = await latest.clearProgress(okErase());
+      });
+
+      expect(result).toEqual({ ok: true, value: undefined });
+      expect(markPendingReplace).toHaveBeenCalledTimes(1);
+      expect(mockRun).toHaveBeenLastCalledWith('manual');
+    });
+
+    it('signed out: erases and nothing else', async () => {
+      renderProvider();
+      await act(async () => {});
+      const erase = okErase();
+
+      let result: Awaited<ReturnType<SyncContextValue['clearProgress']>> | undefined;
+      await act(async () => {
+        result = await latest.clearProgress(erase);
+      });
+
+      expect(result).toEqual({ ok: true, value: undefined });
+      expect(erase).toHaveBeenCalledTimes(1);
+      expect(readSyncSnapshot).not.toHaveBeenCalled();
+      expect(markPendingReplace).not.toHaveBeenCalled();
+      expect(mockRun).not.toHaveBeenCalled();
+    });
+
+    it('waits for a run that is still going before it erases', async () => {
+      jest
+        .mocked(readSyncSnapshot)
+        .mockResolvedValue({ ok: true, value: snapshotOf(emptySyncData()) });
+      const open = deferred<SyncRunResult>();
+      mockRun.mockReturnValueOnce(open.promise);
+      mockStatus = 'signed_in';
+      renderProvider();
+      await waitFor(() => expect(mockRun).toHaveBeenCalledWith('open'));
+      const erase = okErase();
+
+      let pending!: Promise<unknown>;
+      await act(async () => {
+        pending = latest.clearProgress(erase);
+        await new Promise((resolve) => setTimeout(resolve, 10));
+      });
+      expect(erase).not.toHaveBeenCalled();
+
+      await act(async () => {
+        open.resolve(UP_TO_DATE);
+        await pending;
+      });
+      expect(erase).toHaveBeenCalledTimes(1);
+    });
   });
 
   it('firstRun is running during the open run and ok after it', async () => {

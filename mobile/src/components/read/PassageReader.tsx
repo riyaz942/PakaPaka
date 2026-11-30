@@ -25,6 +25,8 @@ type PassageReaderProps = {
   /** A spanned word reviewed today or yesterday, called out under the text. */
   recentWord: { itemId: string; surface: string; whenLabel: string } | null;
   onAnswerSubmitted: (result: PassagePracticeResult) => void;
+  /** Level test: the questions run in `PassageQuestion` test mode. */
+  testMode?: boolean;
 };
 
 export function PassageReader({
@@ -34,6 +36,7 @@ export function PassageReader({
   wordSpans,
   recentWord,
   onAnswerSubmitted,
+  testMode = false,
 }: PassageReaderProps) {
   const { curriculumDb } = useDatabase();
   const practiceByQuestionId = new Map(
@@ -104,6 +107,7 @@ export function PassageReader({
               total={questions.length}
               savedResult={practiceByQuestionId.get(question.id) ?? null}
               onAnswerSubmitted={onAnswerSubmitted}
+              testMode={testMode}
             />
           ))}
         </View>

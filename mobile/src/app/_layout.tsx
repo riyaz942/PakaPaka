@@ -97,6 +97,7 @@ function AppShell() {
               options={{ headerShown: false, presentation: 'fullScreenModal' }}
             />
             <Stack.Screen name="levels" options={{ headerShown: false }} />
+            <Stack.Screen name="level-test/[level]" options={{ headerShown: false }} />
           </Stack>
         </View>
         {browseOnly ? null : <OnboardingRedirect />}

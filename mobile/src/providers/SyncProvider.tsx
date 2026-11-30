@@ -13,6 +13,7 @@ import { syncError, syncErrorMessage } from '@/core/sync/syncMessages';
 import { createSyncRunner, type SyncRunResult, type SyncTrigger } from '@/core/sync/syncRunner';
 import { createAccountSession } from '@/data/account/session';
 import { useDatabase } from '@/data/hooks/useDatabase';
+import { convertJlptPreference } from '@/data/level/convertJlptPreference';
 import { createSyncApi } from '@/data/sync/syncApi';
 import { applySyncMerge } from '@/data/sync/syncApply';
 import {
@@ -23,8 +24,9 @@ import {
   writeSyncBase,
   writeSyncError,
 } from '@/data/sync/syncBaseStore';
-import { readSyncSnapshot } from '@/data/sync/syncSnapshot';
+import { readSyncSnapshot, type SyncSnapshot } from '@/data/sync/syncSnapshot';
 import { useAccount } from '@/providers/AccountProvider';
+import type { AppError, Result } from '@/types/result.types';
 
 export type SyncPhase = 'idle' | 'syncing' | 'conflict';
 
@@ -56,6 +58,12 @@ export type SyncContextValue = {
   beginStudy(): void;
   endStudy(): void;
   replaceRemoteAfterRestore(data: BackupData): Promise<void>;
+  /**
+   * Runs `erase` once no sync run is going. Signed in, it then marks a replace of the server
+   * file with the erased data and runs a sync; an offline run still returns ok (the mark
+   * stays, so the next sync pushes). Signed out, it only runs `erase`.
+   */
+  clearProgress(erase: () => Result<void, AppError>): Promise<Result<void, AppError>>;
 };
 
 type State = Pick<
@@ -105,7 +113,7 @@ export function SyncProvider({
   session?: AccountSession;
 }) {
   const account = useAccount();
-  const { userDb } = useDatabase();
+  const { curriculumDb, userDb } = useDatabase();
   const [session] = useState(() => injected ?? createAccountSession());
   const [state, setState] = useState<State>(INITIAL_STATE);
 
@@ -113,6 +121,9 @@ export function SyncProvider({
   signedIn.current = account.status === 'signed_in';
   const refreshAccount = useRef(account.refresh);
   refreshAccount.current = account.refresh;
+  /** A curriculum update swaps this handle; a ref keeps the runner from being made again. */
+  const curriculumDbRef = useRef(curriculumDb);
+  curriculumDbRef.current = curriculumDb;
   const studyCount = useRef(0);
   const studyTimers = useRef(new Set<ReturnType<typeof setTimeout>>());
   /** Answers the waiting conflict dialog; `null` ends that run with nothing written. */
@@ -135,7 +146,17 @@ export function SyncProvider({
         isSignedIn: async () => signedIn.current,
         readSnapshot: () => readSyncSnapshot(userDb),
         readBase: () => readSyncBase(userDb),
-        applyMerge: (args) => applySyncMerge(userDb, args),
+        async applyMerge(args) {
+          const applied = await applySyncMerge(userDb, args);
+          // An old-shape remote (no active_level) or a merged completed_levels that holds the
+          // active level needs the level conversion (spec §7.4, §7.9). It reads levels from
+          // curriculum.db with the sync API, so it runs here, after the apply transaction ended.
+          // Its result is not the sync's result: a failure changes nothing and the next start retries.
+          if (applied.ok && applied.value.changedRows > 0) {
+            convertJlptPreference(curriculumDbRef.current, userDb);
+          }
+          return applied;
+        },
         async writeBase(base, syncedAt) {
           try {
             await writeSyncBase(userDb, base, syncedAt);
@@ -174,6 +195,11 @@ export function SyncProvider({
       () => undefined,
     );
     return held;
+  }
+
+  /** Marks `file` as the replacement for the server file, on top of this device's current rows. */
+  function markReplace(snapshot: SyncSnapshot, file: BackupData): Promise<Result<void, AppError>> {
+    return markPendingReplace(userDb, file, carriedKeysOf(file, snapshot.data, snapshot.lookup.known));
   }
 
   async function runTrigger(trigger: SyncTrigger): Promise<SyncRunResult | null> {
@@ -338,18 +364,29 @@ export function SyncProvider({
       const marked = await hold(async () => {
         const snapshot = await readSyncSnapshot(userDb);
         if (!snapshot.ok) return snapshot;
-        const file = toSyncData(data);
-        return markPendingReplace(
-          userDb,
-          file,
-          carriedKeysOf(file, snapshot.value.data, snapshot.value.lookup.known),
-        );
+        return markReplace(snapshot.value, toSyncData(data));
       });
       if (!marked.ok) {
         merge({ error: marked.error.userMessage ?? null });
         return;
       }
       await run('manual');
+    },
+
+    async clearProgress(erase) {
+      if (!signedIn.current) return erase();
+      // Same wait as the restore: the erase and the mark come after the last run.
+      const marked = await hold(async () => {
+        const erased = erase();
+        if (!erased.ok) return erased;
+        const snapshot = await readSyncSnapshot(userDb);
+        if (!snapshot.ok) return snapshot;
+        return markReplace(snapshot.value, toSyncData(snapshot.value.data));
+      });
+      if (!marked.ok) return marked;
+      // A network error here shows as provider state; the mark stays for the next sync.
+      await run('manual');
+      return { ok: true, value: undefined };
     },
   };
 

@@ -9,8 +9,27 @@ jest.mock('expo-router', () => ({
   useLocalSearchParams: () => ({ id: '31' }),
 }));
 
+jest.mock('@/hooks/useReturnBack', () => ({
+  useReturnBack: () => mockReturnBack,
+}));
+
 jest.mock('@/components/common/ScreenHeader', () => ({
-  ScreenHeader: ({ children }: { children: React.ReactNode }) => children,
+  ScreenHeader: ({
+    children,
+    onBack,
+  }: {
+    children: React.ReactNode;
+    onBack?: () => void;
+  }) => {
+    const { Pressable } = jest.requireActual<typeof import('react-native')>('react-native');
+    const { createElement, Fragment } = jest.requireActual<typeof import('react')>('react');
+    return createElement(
+      Fragment,
+      null,
+      createElement(Pressable, { testID: 'read-passage-back', onPress: onBack }),
+      children,
+    );
+  },
 }));
 
 jest.mock('@/components/read/PassageReader', () => ({ PassageReader: () => null }));
@@ -30,6 +49,8 @@ jest.mock('@/data/hooks/usePassageDetail', () => ({
     notFound: false,
   }),
 }));
+
+const mockReturnBack = jest.fn();
 
 describe('PassageDetailScreen on web', () => {
   const originalOS = Platform.OS;
@@ -55,5 +76,13 @@ describe('PassageDetailScreen on web', () => {
     expect(() => fireEvent(UNSAFE_getByType(ScrollView), 'layout', {
       nativeEvent: { layout: { x: 0, y: 0, width: 400, height: 600 } },
     })).not.toThrow();
+  });
+
+  it('gives the header the return-to-level handler for Back', () => {
+    const { getByTestId } = render(<PassageDetailScreen />);
+
+    fireEvent.press(getByTestId('read-passage-back'));
+
+    expect(mockReturnBack).toHaveBeenCalledTimes(1);
   });
 });

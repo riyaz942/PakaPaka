@@ -1,10 +1,13 @@
 import type { SQLiteBindValue, SQLiteDatabase } from 'expo-sqlite';
 
-import type { BrowseFilters, BrowseTypeValue } from '@/core/browse/browseFilters';
+import {
+  parseLevelRangeValue,
+  type BrowseFilters,
+  type BrowseTypeValue,
+} from '@/core/browse/browseFilters';
 import type { BrowseSearchBranches } from '@/core/browse/browseSearch';
 import { computePassageUnlock, type PassageUnlockStatus } from '@/core/content/passageUnlock';
 import type { SRSStageLabel } from '@/core/srs/srs.types';
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
 import type { ItemType } from '@/data/curriculum/itemRepository';
 import {
   getAllPassageLinkedItemIds,
@@ -36,7 +39,7 @@ const C = CURRICULUM_ATTACH_ALIAS;
 export type BrowseItemRow = {
   kind: 'item';
   id: string;
-  jlptLevel: JLPTLevel;
+  level: number;
   sortOrder: number;
   itemType: ItemType;
   primaryForm: string;
@@ -62,7 +65,7 @@ export type BrowseItemRow = {
 export type BrowsePassageRow = {
   kind: 'passage';
   id: string;
-  jlptLevel: JLPTLevel;
+  level: number;
   sortOrder: number;
   title: string;
   /**
@@ -131,10 +134,19 @@ function likeClause(column: string): string {
   return `${column} LIKE ? ESCAPE '\\'`;
 }
 
-/** `CASE ... END` mapping JLPT level to an easy-first sort rank (N5 → 0). */
-function levelRankExpression(column: string): string {
-  const cases = JLPT_LEVELS.map((level, index) => `WHEN '${level}' THEN ${index}`).join(' ');
-  return `CASE ${column} ${cases} ELSE ${JLPT_LEVELS.length} END`;
+/**
+ * The level facet (spec §7.5): one `BETWEEN` per selected range, ORed. Values that are not a
+ * range (an old `"N5"`) are ignored; none left means no constraint.
+ */
+function levelRangeCondition(column: string, values: readonly string[]): QueryFragment | null {
+  const ranges = values
+    .map(parseLevelRangeValue)
+    .filter((range): range is NonNullable<typeof range> => range !== null);
+  if (ranges.length === 0) return null;
+  return {
+    sql: `(${ranges.map(() => `${column} BETWEEN ? AND ?`).join(' OR ')})`,
+    params: ranges.flatMap((range) => [range.firstLevel, range.lastLevel]),
+  };
 }
 
 function selectedItemTypes(filters: BrowseFilters): ItemType[] {
@@ -179,9 +191,10 @@ function buildItemBranch(input: BrowseQueryInput): QueryFragment | null {
   const conditions: string[] = [];
   const params: SQLiteBindValue[] = [];
 
-  if (filters.levels.length > 0) {
-    conditions.push(`i.jlpt_level IN (${placeholders(filters.levels.length)})`);
-    params.push(...filters.levels);
+  const itemLevels = levelRangeCondition('i.level', filters.levels);
+  if (itemLevels) {
+    conditions.push(itemLevels.sql);
+    params.push(...itemLevels.params);
   }
 
   const itemTypes = selectedItemTypes(filters);
@@ -219,8 +232,7 @@ function buildItemBranch(input: BrowseQueryInput): QueryFragment | null {
 
   return {
     sql:
-      `SELECT 'item' AS kind, i.id AS id, i.jlpt_level AS jlpt_level, i.sort_order AS sort_order,` +
-      ` ${levelRankExpression('i.jlpt_level')} AS level_rank,` +
+      `SELECT 'item' AS kind, i.id AS id, i.level AS level, i.sort_order AS sort_order,` +
       ` i.item_type AS item_type, i.primary_form AS primary_form, i.meaning AS meaning,` +
       // Display-only caption reading. Correlated rather than joined so it cannot
       // fan the row set out for items with several accepted readings.
@@ -251,9 +263,10 @@ function buildPassageBranch(input: BrowseQueryInput): QueryFragment | null {
   const conditions: string[] = [];
   const params: SQLiteBindValue[] = [];
 
-  if (filters.levels.length > 0) {
-    conditions.push(`p.jlpt_level IN (${placeholders(filters.levels.length)})`);
-    params.push(...filters.levels);
+  const passageLevels = levelRangeCondition('p.level', filters.levels);
+  if (passageLevels) {
+    conditions.push(passageLevels.sql);
+    params.push(...passageLevels.params);
   }
 
   if (scopeIds !== null) {
@@ -277,8 +290,7 @@ function buildPassageBranch(input: BrowseQueryInput): QueryFragment | null {
 
   return {
     sql:
-      `SELECT 'passage' AS kind, p.id AS id, p.jlpt_level AS jlpt_level, p.sort_order AS sort_order,` +
-      ` ${levelRankExpression('p.jlpt_level')} AS level_rank,` +
+      `SELECT 'passage' AS kind, p.id AS id, p.level AS level, p.sort_order AS sort_order,` +
       ` NULL AS item_type, NULL AS primary_form, NULL AS meaning, NULL AS reading,` +
       ` NULL AS study_status, NULL AS srs_stage, NULL AS has_mnemonic,` +
       ` p.title AS title, p.english_translation AS english_translation,` +
@@ -317,7 +329,7 @@ export function buildBrowsePageQuery(
   return {
     // kind + id tie-break keeps the ordering total, so paging cannot repeat or
     // skip a row when two entries share a level and sort_order.
-    sql: `${union.sql} ORDER BY level_rank ASC, sort_order ASC, kind ASC, id ASC LIMIT ? OFFSET ?`,
+    sql: `${union.sql} ORDER BY level ASC, sort_order ASC, kind ASC, id ASC LIMIT ? OFFSET ?`,
     params: [...union.params, page.limit, page.offset],
   };
 }
@@ -335,7 +347,7 @@ export function buildBrowseCountQuery(input: BrowseQueryInput): BrowseQuery | nu
 type BrowseRow = {
   kind: 'item' | 'passage';
   id: number | string;
-  jlpt_level: JLPTLevel;
+  level: number;
   sort_order: number;
   item_type: ItemType | null;
   primary_form: string | null;
@@ -364,7 +376,7 @@ function mapRow(
     return {
       kind: 'passage',
       id,
-      jlptLevel: row.jlpt_level,
+      level: row.level,
       sortOrder: row.sort_order,
       title: row.title ?? '',
       summaryJa: row.summary_ja ?? null,
@@ -382,7 +394,7 @@ function mapRow(
   return {
     kind: 'item',
     id,
-    jlptLevel: row.jlpt_level,
+    level: row.level,
     sortOrder: row.sort_order,
     itemType: row.item_type as ItemType,
     primaryForm: row.primary_form ?? '',

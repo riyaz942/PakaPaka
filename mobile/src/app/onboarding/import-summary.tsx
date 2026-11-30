@@ -1,4 +1,5 @@
 import { router } from 'expo-router';
+import type { SQLiteDatabase } from 'expo-sqlite';
 import React, { useCallback, useState } from 'react';
 import { Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -8,6 +9,8 @@ import {
   type RestorePreviewCardState,
 } from '@/components/backup/RestorePreviewCard';
 import { ImportSummaryCard, type ImportSummaryCardState } from '@/components/import/ImportSummaryCard';
+import { nextActiveLevel } from '@/core/level/levelState';
+import { getMaxLevel } from '@/data/curriculum/levelRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import {
   clearBackupPreview,
@@ -15,16 +18,29 @@ import {
   getBackupPreview,
   getImportPreview,
 } from '@/data/import/importPreviewStore';
+import { refreshLevelProgress } from '@/data/level/levelGate';
 import { confirmCredentialedImport } from '@/data/user/importRepository';
 import { restoreBackup } from '@/data/user/restoreBackup';
 import {
-  getStartingJlptLevel,
+  getCompletedLevels,
+  setActiveLevel,
   setOnboardingPath,
-  setStartingJlptLevel,
 } from '@/data/user/preferencesRepository';
 
 function getImportErrorMessage(error: { userMessage?: string; message: string }): string {
   return error.userMessage ?? error.message;
+}
+
+/**
+ * The start level an import suggests (spec §7.8): the imported levels complete with no level test
+ * (§7.4), and lessons start at the lowest level that is not complete. A failed read leaves the
+ * level as it is; Home's refresh completes the levels later.
+ */
+function startAfterImport(curriculumDb: SQLiteDatabase, userDb: SQLiteDatabase): void {
+  const refreshed = refreshLevelProgress(curriculumDb, userDb, { testRequired: false });
+  if (!refreshed.ok) return;
+  const completed = new Set(getCompletedLevels(userDb));
+  setActiveLevel(userDb, nextActiveLevel(0, completed, getMaxLevel(curriculumDb)));
 }
 
 /**
@@ -35,7 +51,7 @@ function getImportErrorMessage(error: { userMessage?: string; message: string })
  */
 function RestoreSummary() {
   const insets = useSafeAreaInsets();
-  const { userDb } = useDatabase();
+  const { curriculumDb, userDb } = useDatabase();
   const [preview] = useState(() => getBackupPreview());
   const [cardState, setCardState] = useState<RestorePreviewCardState>(() =>
     preview ? 'summary' : 'error',
@@ -55,7 +71,7 @@ function RestoreSummary() {
     }
 
     setCardState('loading');
-    const result = restoreBackup(userDb, preview, 'onboarding');
+    const result = restoreBackup(curriculumDb, userDb, preview, 'onboarding');
     if (!result.ok) {
       setErrorMessage(getImportErrorMessage(result.error));
       setCardState('error');
@@ -64,7 +80,7 @@ function RestoreSummary() {
 
     clearBackupPreview();
     router.replace('/onboarding/complete?restored=1');
-  }, [cardState, preview, userDb]);
+  }, [cardState, curriculumDb, preview, userDb]);
 
   return (
     <View
@@ -94,7 +110,7 @@ function RestoreSummary() {
 
 function ImportSummary() {
   const insets = useSafeAreaInsets();
-  const { userDb } = useDatabase();
+  const { curriculumDb, userDb } = useDatabase();
   const [preview] = useState(() => getImportPreview());
   const [cardState, setCardState] = useState<ImportSummaryCardState>(() =>
     preview ? 'summary' : 'error',
@@ -130,11 +146,9 @@ function ImportSummary() {
     clearImportPreview();
     setCardState('confirmed');
     setOnboardingPath(userDb, 'import');
-    if (!getStartingJlptLevel(userDb)) {
-      setStartingJlptLevel(userDb, 'N3');
-    }
+    startAfterImport(curriculumDb, userDb);
     router.replace('/onboarding/intensity');
-  }, [cardState, preview, userDb]);
+  }, [cardState, curriculumDb, preview, userDb]);
 
   return (
     <View

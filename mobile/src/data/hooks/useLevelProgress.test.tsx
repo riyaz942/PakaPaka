@@ -34,10 +34,11 @@ describe('useLevelProgress', () => {
     const userDb = await openDatabaseAsync('user.db') as unknown as SQLiteDatabase;
 
     __mockSetItems('curriculum.db', [
-      { id: 1, slug: 'k1', primary_form: '一', meaning: 'one', item_type: 'kanji', jlpt_level: 'N5', sort_order: 1 },
-      { id: 2, slug: 'k2', primary_form: '二', meaning: 'two', item_type: 'kanji', jlpt_level: 'N5', sort_order: 2 },
-      { id: 3, slug: 'v1', primary_form: '食べる', meaning: 'eat', item_type: 'vocabulary', jlpt_level: 'N5', sort_order: 3 },
-      { id: 4, slug: 'g1', primary_form: 'です', meaning: 'to be', item_type: 'grammar', jlpt_level: 'N5', sort_order: 4 },
+      { id: 1, slug: 'k1', primary_form: '一', meaning: 'one', item_type: 'kanji', level: 4, sort_order: 1 },
+      { id: 2, slug: 'k2', primary_form: '二', meaning: 'two', item_type: 'kanji', level: 4, sort_order: 2 },
+      { id: 3, slug: 'v1', primary_form: '食べる', meaning: 'eat', item_type: 'vocabulary', level: 4, sort_order: 3 },
+      { id: 4, slug: 'g1', primary_form: 'です', meaning: 'to be', item_type: 'grammar', level: 4, sort_order: 4 },
+      { id: 5, slug: 'k5', primary_form: '五', meaning: 'five', item_type: 'kanji', level: 5, sort_order: 5 },
     ]);
 
     __mockSetSrsStates('user.db', [
@@ -46,7 +47,7 @@ describe('useLevelProgress', () => {
     ]);
 
     const wrapper = await createWrapper(curriculumDb, userDb);
-    const { result } = renderHook(() => useLevelProgress('N5'), { wrapper });
+    const { result } = renderHook(() => useLevelProgress(4), { wrapper });
 
     await waitFor(() => {
       expect(result.current.isLoading).toBe(false);
@@ -64,7 +65,7 @@ describe('useLevelProgress', () => {
     const userDb = await openDatabaseAsync('user.db') as unknown as SQLiteDatabase;
     const wrapper = await createWrapper(curriculumDb, userDb);
 
-    const { result } = renderHook(() => useLevelProgress('N1'), { wrapper });
+    const { result } = renderHook(() => useLevelProgress(7), { wrapper });
 
     await waitFor(() => {
       expect(result.current.isLoading).toBe(false);
@@ -82,7 +83,7 @@ describe('useLevelProgress', () => {
     };
 
     const wrapper = await createWrapper(curriculumDb, userDb);
-    const { result } = renderHook(() => useLevelProgress('N5'), { wrapper });
+    const { result } = renderHook(() => useLevelProgress(4), { wrapper });
 
     await waitFor(() => {
       expect(result.current.isLoading).toBe(false);

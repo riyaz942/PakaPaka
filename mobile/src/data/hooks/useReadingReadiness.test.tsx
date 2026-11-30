@@ -13,8 +13,9 @@ import {
 import { useReadingReadiness } from '@/data/hooks/useReadingReadiness';
 import { DatabaseContext, type DatabaseContextValue } from '@/providers/DatabaseContext';
 
+let mockActiveLevel: number | null = 1;
 jest.mock('@/data/user/preferencesRepository', () => ({
-  getStartingJlptLevel: jest.fn(() => 'N5'),
+  getActiveLevel: jest.fn(() => mockActiveLevel),
 }));
 
 function srsRow(itemId: number, stage: string) {
@@ -35,6 +36,7 @@ function srsRow(itemId: number, stage: string) {
 describe('useReadingReadiness', () => {
   beforeEach(() => {
     __mockResetSqlite();
+    mockActiveLevel = 1;
   });
 
   async function setup() {
@@ -64,8 +66,8 @@ describe('useReadingReadiness', () => {
 
   it('picks the closest-to-unlocking locked passage at the user level', async () => {
     __mockSetReadingPassages('curriculum.db', [
-      { id: 1, jlpt_level: 'N5', title: 'Close', sort_order: 1 },
-      { id: 2, jlpt_level: 'N5', title: 'Far', sort_order: 2 },
+      { id: 1, level: 1, title: 'Close', sort_order: 1 },
+      { id: 2, level: 1, title: 'Far', sort_order: 2 },
     ]);
     // Passage 1: 2 linked, 1 at guru → need ceil(1.8)=2 → 1 remaining.
     // Passage 2: 2 linked, 0 at guru → 2 remaining.
@@ -91,9 +93,54 @@ describe('useReadingReadiness', () => {
     });
   });
 
+  it('counts every passage at or below the active level as at the user level', async () => {
+    mockActiveLevel = 5;
+    __mockSetReadingPassages('curriculum.db', [
+      { id: 1, level: 3, title: 'Lower', sort_order: 1 },
+      { id: 2, level: 5, title: 'Active', sort_order: 1 },
+      { id: 3, level: 8, title: 'Above', sort_order: 1 },
+    ]);
+    // Remaining to unlock: Lower 1 (1 of 2 at guru), Active 2, Above 1 (1 link). Only "<=" picks Lower.
+    __mockSetPassageVocabularyLinks('curriculum.db', [
+      { passage_id: 1, vocabulary_item_id: 10 },
+      { passage_id: 1, vocabulary_item_id: 11 },
+      { passage_id: 2, vocabulary_item_id: 20 },
+      { passage_id: 2, vocabulary_item_id: 21 },
+      { passage_id: 3, vocabulary_item_id: 30 },
+    ]);
+    __mockSetPassageGrammarLinks('curriculum.db', []);
+    __mockSetSrsStates('user.db', [srsRow(10, 'guru')]);
+
+    const { wrapper } = await setup();
+    const { result } = renderHook(() => useReadingReadiness(), { wrapper });
+
+    await waitFor(() => expect(result.current.isLoading).toBe(false));
+    expect(result.current.target).toMatchObject({ passageId: '1', title: 'Lower' });
+  });
+
+  it('never picks a passage above the active level while one at or below is locked', async () => {
+    mockActiveLevel = 5;
+    __mockSetReadingPassages('curriculum.db', [
+      { id: 2, level: 5, title: 'Active', sort_order: 1 },
+      { id: 3, level: 8, title: 'Above', sort_order: 1 },
+    ]);
+    __mockSetPassageVocabularyLinks('curriculum.db', [
+      { passage_id: 2, vocabulary_item_id: 20 },
+      { passage_id: 2, vocabulary_item_id: 21 },
+      { passage_id: 3, vocabulary_item_id: 30 },
+    ]);
+    __mockSetPassageGrammarLinks('curriculum.db', []);
+
+    const { wrapper } = await setup();
+    const { result } = renderHook(() => useReadingReadiness(), { wrapper });
+
+    await waitFor(() => expect(result.current.isLoading).toBe(false));
+    expect(result.current.target).toMatchObject({ passageId: '2', itemsRemainingToUnlock: 2 });
+  });
+
   it('hides readiness (null) when all linked passages are unlocked', async () => {
     __mockSetReadingPassages('curriculum.db', [
-      { id: 1, jlpt_level: 'N5', title: 'Done', sort_order: 1 },
+      { id: 1, level: 1, title: 'Done', sort_order: 1 },
     ]);
     __mockSetPassageVocabularyLinks('curriculum.db', [
       { passage_id: 1, vocabulary_item_id: 10 },
@@ -110,8 +157,8 @@ describe('useReadingReadiness', () => {
 
   it('skips passages without links and flags day-1 noProgressYet', async () => {
     __mockSetReadingPassages('curriculum.db', [
-      { id: 1, jlpt_level: 'N5', title: 'Unlinked', sort_order: 1 },
-      { id: 2, jlpt_level: 'N5', title: 'Linked', sort_order: 2 },
+      { id: 1, level: 1, title: 'Unlinked', sort_order: 1 },
+      { id: 2, level: 1, title: 'Linked', sort_order: 2 },
     ]);
     __mockSetPassageVocabularyLinks('curriculum.db', [
       { passage_id: 2, vocabulary_item_id: 20 },

@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
 import {
   listItemsByLevelAndType,
   type CurriculumListItem,
@@ -9,7 +8,7 @@ import {
 import { useDatabase } from '@/data/hooks/useDatabase';
 
 export function useLearnItems(
-  jlptLevel: JLPTLevel | null,
+  level: number | null,
   itemType: ItemType,
 ): { items: CurriculumListItem[]; loading: boolean } {
   const { curriculumDb } = useDatabase();
@@ -17,17 +16,17 @@ export function useLearnItems(
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    if (!jlptLevel) {
+    if (level === null) {
       setItems([]);
       setLoading(false);
       return;
     }
 
     setLoading(true);
-    const nextItems = listItemsByLevelAndType(curriculumDb, jlptLevel, itemType);
+    const nextItems = listItemsByLevelAndType(curriculumDb, level, itemType);
     setItems(nextItems);
     setLoading(false);
-  }, [curriculumDb, jlptLevel, itemType]);
+  }, [curriculumDb, level, itemType]);
 
   return { items, loading };
 }

@@ -13,6 +13,7 @@ import {
   getPassageById,
   getPassageLinkedItemIds,
   getPassageQuestions,
+  getPassageWordIds,
   listAllPassages,
   listPassagesByLevel,
 } from '@/data/curriculum/passageRepository';
@@ -28,21 +29,21 @@ describe('passageRepository', () => {
     __mockSetReadingPassages('curriculum.db.test', [
       {
         id: 2,
-        jlpt_level: 'N5',
+        level: 1,
         title: '買い物',
         body: '店で水を買います。',
         sort_order: 2,
       },
       {
         id: 1,
-        jlpt_level: 'N5',
+        level: 1,
         title: '自己紹介',
         body: '私は学生です。',
         sort_order: 1,
       },
       {
         id: 3,
-        jlpt_level: 'N4',
+        level: 2,
         title: '将来',
         body: '将来は日本に行きたいです。',
         sort_order: 1,
@@ -69,22 +70,22 @@ describe('passageRepository', () => {
     return db;
   }
 
-  it('lists passages by JLPT level ordered by sort_order with question counts', async () => {
+  it('lists passages by level ordered by sort_order with question counts', async () => {
     const db = await seedPassages();
-    const passages = listPassagesByLevel(db, 'N5');
+    const passages = listPassagesByLevel(db, 1);
 
     expect(passages).toHaveLength(2);
     expect(passages[0]).toEqual({
       id: '1',
       title: '自己紹介',
-      jlptLevel: 'N5',
+      level: 1,
       sortOrder: 1,
       questionCount: 1,
     });
     expect(passages[1]).toEqual({
       id: '2',
       title: '買い物',
-      jlptLevel: 'N5',
+      level: 1,
       sortOrder: 2,
       questionCount: 1,
     });
@@ -92,7 +93,7 @@ describe('passageRepository', () => {
 
   it('returns empty list for levels without passages', async () => {
     const db = await seedPassages();
-    expect(listPassagesByLevel(db, 'N1')).toEqual([]);
+    expect(listPassagesByLevel(db, 5)).toEqual([]);
   });
 
   it('returns passage detail by id', async () => {
@@ -106,7 +107,7 @@ describe('passageRepository', () => {
       bodyFurigana: null,
       summaryJa: null,
       summaryEn: null,
-      jlptLevel: 'N5',
+      level: 1,
       sortOrder: 1,
     });
   });
@@ -136,7 +137,7 @@ describe('passageRepository', () => {
     const all = listAllPassages(db);
 
     expect(all.map((p) => p.id)).toEqual(['1', '2', '3']);
-    expect(all[0].jlptLevel).toBe('N5');
+    expect(all[0].level).toBe(1);
   });
 
   it('returns combined vocab + grammar linked item ids for a passage', async () => {
@@ -152,6 +153,21 @@ describe('passageRepository', () => {
 
     expect(getPassageLinkedItemIds(db, '1')).toEqual(['10', '11', '30']);
     expect(getPassageLinkedItemIds(db, '3')).toEqual([]);
+  });
+
+  it('returns only the word (vocabulary) ids of a passage, not its grammar', async () => {
+    const db = await seedPassages();
+    __mockSetPassageVocabularyLinks('curriculum.db.test', [
+      { passage_id: 1, vocabulary_item_id: 10 },
+      { passage_id: 1, vocabulary_item_id: 11 },
+      { passage_id: 2, vocabulary_item_id: 12 },
+    ]);
+    __mockSetPassageGrammarLinks('curriculum.db.test', [
+      { passage_id: 1, grammar_item_id: 30 },
+    ]);
+
+    expect(getPassageWordIds(db, '1')).toEqual(['10', '11']);
+    expect(getPassageWordIds(db, '3')).toEqual([]);
   });
 
   it('batches linked item ids for every passage in one pass', async () => {
@@ -179,7 +195,7 @@ describe('passageRepository', () => {
     __mockSetReadingPassages('curriculum.db.test', [
       {
         id: 1,
-        jlpt_level: 'N5',
+        level: 1,
         title: '自己紹介',
         body: '私は学生です。',
         summary_ja: '学生の自己紹介。',

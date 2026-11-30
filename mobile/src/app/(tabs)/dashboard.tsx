@@ -1,4 +1,4 @@
-import { useFocusEffect, router } from 'expo-router';
+import { useFocusEffect, router, type Href } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { ActivityIndicator, Platform, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -14,7 +14,10 @@ import {
   BackupNudgeCard,
   GoalRing,
   ImportNudgeCard,
+  LevelChangeNotice,
   LevelProgressBar,
+  LevelTestCard,
+  LevelUpCard,
   ReadingReadiness,
   ReviewForecast,
   ShadowModeSwitchPrompt,
@@ -33,6 +36,20 @@ import {
   computeDailyAllowance,
   type DailyAllowance,
 } from '@/core/lesson/lessonAllowance';
+import { jlptLabelForLevel } from '@/core/level/jlptLabel';
+import { jlptRangeLines } from '@/core/level/jlptRangeLines';
+import {
+  allLevelsComplete,
+  isLevelTestPassed,
+  levelNeedsTest,
+} from '@/core/level/levelState';
+import type { ItemType } from '@/data/curriculum/itemRepository';
+import {
+  countItemsByLevel,
+  getJlptEquivalence,
+  getMaxLevel,
+  type JlptEquivalenceRow,
+} from '@/data/curriculum/levelRepository';
 import { useCognitiveLoad } from '@/data/hooks/useCognitiveLoad';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import { useGuidanceCard } from '@/data/hooks/useGuidanceCard';
@@ -42,14 +59,24 @@ import { useReadingReadiness } from '@/data/hooks/useReadingReadiness';
 import { useReviewForecast } from '@/data/hooks/useReviewForecast';
 import { useShadowMode } from '@/data/hooks/useShadowMode';
 import { buildLessonPlan } from '@/data/lessonPlan';
+import {
+  getLevelGateProgress,
+  getLevelTestProgress,
+  refreshLevelProgress,
+  type LevelGateProgress,
+} from '@/data/level/levelGate';
 import { getLessonItemsStartedOn } from '@/data/user/lessonProgressRepository';
 import {
+  getActiveLevel,
+  getCompletedLevels,
   getDailyLessonItems,
   getHomeLayout,
   getLastBackedUpAt,
   getLessonItemCount,
-  getStartingJlptLevel,
+  getPreference,
   isOnboardingCompleted,
+  PREFERENCE_KEYS,
+  setPreference,
 } from '@/data/user/preferencesRepository';
 import { isBackupStale } from '@/core/backup/backupFreshness';
 import { getLastActiveDate, todayKey } from '@/data/user/cognitiveLoadRepository';
@@ -76,12 +103,67 @@ const TODAY_COLUMN_SECTIONS: ReadonlySet<HomeSectionId> = new Set([
   'lesson-cta',
 ]);
 
+/** The active level as Home shows it (spec §7.4). */
+type HomeLevel = {
+  level: number;
+  jlptRows: JlptEquivalenceRow[];
+  allComplete: boolean;
+  /** Set while the active level's kanji gate passes and its level test is not passed. */
+  test: { passed: number; passageCount: number } | null;
+};
+
+type LevelUp = {
+  level: number;
+  nextLevel: number | null;
+  nextCounts: Record<ItemType, number> | null;
+  passedRanges: JlptEquivalenceRow['jlpt'][];
+};
+
+/** The one-time notice for a learner converted from the JLPT levels (`level_change_notice`). */
+type LevelNotice = {
+  maxLevel: number;
+  startLevel: number;
+  rangeLines: string[];
+};
+
+/**
+ * The level-up card to show, if any: the highest completed level, when it is above the last
+ * card shown (`last_level_card_shown`, device only). JLPT rows whose last level lies between the
+ * two are named as passed.
+ */
+function readLevelUp(
+  curriculumDb: Parameters<typeof getMaxLevel>[0],
+  userDb: Parameters<typeof getActiveLevel>[0],
+  home: HomeLevel,
+  completed: readonly number[],
+): LevelUp | null {
+  const highest = completed.length > 0 ? Math.max(...completed) : 0;
+  const lastShown = Number(getPreference(userDb, PREFERENCE_KEYS.lastLevelCardShown) ?? 0) || 0;
+  if (highest <= lastShown) return null;
+  const nextLevel = home.allComplete ? null : home.level;
+  return {
+    level: highest,
+    nextLevel,
+    nextCounts: nextLevel === null ? null : (countItemsByLevel(curriculumDb).get(nextLevel) ?? null),
+    passedRanges: home.jlptRows
+      .filter((row) => row.lastLevel > lastShown && row.lastLevel <= highest)
+      .map((row) => row.jlpt),
+  };
+}
+
 export default function HomeScreen() {
   const wide = useWideLayout();
   const { curriculumDb, userDb } = useDatabase();
   const { appliedVersion } = useSync();
   const account = useAccount();
-  const [level, setLevel] = useState<ReturnType<typeof getStartingJlptLevel>>(null);
+  const [homeLevel, setHomeLevel] = useState<HomeLevel | null>(null);
+  const level = homeLevel?.level ?? null;
+  // Copy of the kanji gate when it blocks lessons: "Level 4 — 22 of 30 kanji at Guru. …".
+  const [gateProgress, setGateProgress] = useState<LevelGateProgress | null>(null);
+  // Nothing startable and the level test is open: the test card replaces Learn.
+  const [testBlocksLessons, setTestBlocksLessons] = useState(false);
+  const [levelUp, setLevelUp] = useState<LevelUp | null>(null);
+  const [levelNotice, setLevelNotice] = useState<LevelNotice | null>(null);
   // Cards, not items: the unit the review session header counts.
   const [dueCount, setDueCount] = useState(0);
   const [dueCountLoading, setDueCountLoading] = useState(true);
@@ -115,9 +197,22 @@ export default function HomeScreen() {
         );
         const plan = buildLessonPlan(curriculumDb, userDb);
         setLessonWaiting(plan.items.length === 0 && plan.waiting);
+        setTestBlocksLessons(plan.gateBlocked && plan.gateReason === 'test');
+        if (plan.gateBlocked && plan.gateReason === 'kanji') {
+          const gate = getLevelGateProgress(
+            curriculumDb,
+            userDb,
+            plan.level ?? getActiveLevel(userDb) ?? 1,
+          );
+          setGateProgress(gate.ok ? gate.value : null);
+        } else {
+          setGateProgress(null);
+        }
       } catch {
         setLessonAllowance(null);
         setLessonWaiting(false);
+        setGateProgress(null);
+        setTestBlocksLessons(false);
       }
     },
     [curriculumDb, userDb],
@@ -186,6 +281,44 @@ export default function HomeScreen() {
   // so a single path covers first load and every return.
   useFocusEffect(
     useCallback(() => {
+      // Level gate first (spec §7.4), so the progress reads below see a completed level and the
+      // new active level. A failed refresh leaves the stored levels as they were; the next focus
+      // tries again.
+      refreshLevelProgress(curriculumDb, userDb);
+      try {
+        // A missing active level reads as 1, as in the level gate (Task 13).
+        const active = getActiveLevel(userDb) ?? 1;
+        const completed = getCompletedLevels(userDb);
+        const completedSet = new Set(completed);
+        const maxLevel = getMaxLevel(curriculumDb);
+        const nextHome: HomeLevel = {
+          level: active,
+          jlptRows: getJlptEquivalence(curriculumDb),
+          allComplete: maxLevel > 0 && allLevelsComplete(completedSet, maxLevel),
+          test: null,
+        };
+        if (!nextHome.allComplete && levelNeedsTest(active) && !completedSet.has(active)) {
+          const test = getLevelTestProgress(curriculumDb, userDb, active);
+          if (test.ok && test.value.kanjiGatePassed && !isLevelTestPassed(test.value.passed)) {
+            nextHome.test = { passed: test.value.passed, passageCount: test.value.passages.length };
+          }
+        }
+        setHomeLevel(nextHome);
+        setLevelUp(readLevelUp(curriculumDb, userDb, nextHome, completed));
+        setLevelNotice(
+          getPreference(userDb, PREFERENCE_KEYS.levelChangeNotice) === 'pending'
+            ? {
+                maxLevel,
+                startLevel: active,
+                rangeLines: jlptRangeLines(nextHome.jlptRows, maxLevel),
+              }
+            : null,
+        );
+      } catch {
+        setHomeLevel(null);
+        setLevelUp(null);
+        setLevelNotice(null);
+      }
       refetchLoad();
       refetchProgress();
       refetchShadowMode();
@@ -213,7 +346,6 @@ export default function HomeScreen() {
 
       let due = 0;
       try {
-        setLevel(getStartingJlptLevel(userDb));
         due = paused ? 0 : countServableDueItems(curriculumDb, userDb);
         setDueCount(paused ? 0 : countServableDueCards(curriculumDb, userDb));
       } catch {
@@ -276,6 +408,26 @@ export default function HomeScreen() {
     disableShadowMode();
   }, [disableShadowMode]);
 
+  const dismissLevelUp = useCallback(() => {
+    if (levelUp) {
+      try {
+        setPreference(userDb, PREFERENCE_KEYS.lastLevelCardShown, String(levelUp.level));
+      } catch {
+        // Not stored: the card shows once more on the next Home visit.
+      }
+    }
+    setLevelUp(null);
+  }, [levelUp, userDb]);
+
+  const dismissLevelNotice = useCallback(() => {
+    try {
+      setPreference(userDb, PREFERENCE_KEYS.levelChangeNotice, 'seen');
+    } catch {
+      // Not stored: the notice shows once more on the next Home visit.
+    }
+    setLevelNotice(null);
+  }, [userDb]);
+
   const isLoading = loadLoading || progressLoading || dueCountLoading;
 
   // One switch per customizable section id — the learner's stored order and
@@ -329,8 +481,8 @@ export default function HomeScreen() {
             testID="home-review-button"
           />
         );
-      case 'lesson-cta':
-        return (
+      case 'lesson-cta': {
+        const lessonButton = (
           <ActionCard
             title="Today's lesson"
             subtitle={
@@ -364,15 +516,69 @@ export default function HomeScreen() {
             testID="home-learn-button"
           />
         );
+        if (onVacation || !homeLevel) return lessonButton;
+        if (homeLevel.allComplete) {
+          return (
+            <View className="gap-space-md">
+              {lessonButton}
+              <View
+                testID="home-all-levels-complete"
+                className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+                <Text className="text-body font-ui-extrabold text-primary">
+                  Every level is complete.
+                </Text>
+              </View>
+            </View>
+          );
+        }
+        // The kanji gate blocks: the level progress replaces the lesson button (spec §7.4).
+        if (gateProgress) {
+          return (
+            <View
+              testID="home-level-gate-card"
+              className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+              <Text className="text-body-sm font-ui-semibold text-secondary">
+                {`Level ${homeLevel.level} — ${gateProgress.passed} of ${gateProgress.total} kanji at Guru. ${gateProgress.needed} more to level up.`}
+              </Text>
+            </View>
+          );
+        }
+        if (homeLevel.test) {
+          const testCard = (
+            <LevelTestCard
+              level={homeLevel.level}
+              passageCount={homeLevel.test.passageCount}
+              passedCount={homeLevel.test.passed}
+              onPress={() => router.push(`/level-test/${homeLevel.level}` as Href)}
+            />
+          );
+          return testBlocksLessons ? (
+            testCard
+          ) : (
+            <View className="gap-space-md">
+              {lessonButton}
+              {testCard}
+            </View>
+          );
+        }
+        return lessonButton;
+      }
       case 'level-progress':
-        return level ? (
+        return homeLevel ? (
           <PressableScale
             accessibilityRole="button"
-            accessibilityLabel={`${accessibilitySummary(level, perType, Math.min(100, Math.max(0, overallPercent)))}. View all JLPT levels.`}
-            onPress={() => router.push({ pathname: '/levels', params: { level } })}
+            accessibilityLabel={`${accessibilitySummary(homeLevel.level, perType, Math.min(100, Math.max(0, overallPercent)))}. View all levels.`}
+            onPress={() =>
+              router.push({ pathname: '/levels', params: { level: String(homeLevel.level) } })
+            }
             testID="home-level-progress-button">
             <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-              <LevelProgressBar level={level} perType={perType} overallPercent={overallPercent} />
+              <LevelProgressBar
+                level={homeLevel.level}
+                jlptLabel={jlptLabelForLevel(homeLevel.jlptRows, homeLevel.level)}
+                perType={perType}
+                overallPercent={overallPercent}
+              />
             </View>
           </PressableScale>
         ) : null;
@@ -421,6 +627,23 @@ export default function HomeScreen() {
 
   return (
     <View className="flex-1 bg-background">
+      {levelNotice ? (
+        <LevelChangeNotice
+          maxLevel={levelNotice.maxLevel}
+          startLevel={levelNotice.startLevel}
+          rangeLines={levelNotice.rangeLines}
+          onDismiss={dismissLevelNotice}
+        />
+      ) : null}
+      {levelUp && !levelNotice ? (
+        <LevelUpCard
+          level={levelUp.level}
+          nextLevel={levelUp.nextLevel}
+          nextCounts={levelUp.nextCounts}
+          passedRanges={levelUp.passedRanges}
+          onDismiss={dismissLevelUp}
+        />
+      ) : null}
       <SafeAreaView
         edges={['top', 'left', 'right']}
         className={cn('flex-1', wide ? 'px-space-xl' : 'px-space-lg pt-space-md')}

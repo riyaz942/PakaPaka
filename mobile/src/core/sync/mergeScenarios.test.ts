@@ -161,4 +161,33 @@ describe('merge scenarios', () => {
     // Device A syncs again: nothing changes.
     expect(mergeSyncData({ base: m, local: m, remote: m }, null).merged).toEqual(m);
   });
+
+  // Spec §7.9: the phone updated first, converted, finished level 17 and pushed format 2. The
+  // tablet updates later and converts its own copy of the old-shape base to level 17.
+  it('two devices convert an old-shape base apart: no conflict dialog', () => {
+    const pref = (key: string, value: string, updatedAt: string) => ({ key, value, updatedAt });
+    const start = { ...baseFile(), userPreferences: [pref('starting_jlpt_level', 'N4', T0)] };
+    const phone = {
+      ...start,
+      userPreferences: [
+        pref('active_level', '18', PHONE_AT),
+        pref('completed_levels', '[1,2,17]', PHONE_AT),
+      ],
+    };
+    const tablet = {
+      ...start,
+      userPreferences: [
+        pref('active_level', '17', WEB_AT),
+        pref('completed_levels', '[1,2]', WEB_AT),
+      ],
+    };
+
+    const result = mergeSyncData({ base: start, local: tablet, remote: phone }, null);
+
+    expect(result.conflicts).toEqual([]);
+    expect((result.merged as BackupData).userPreferences).toEqual([
+      pref('active_level', '18', PHONE_AT),
+      pref('completed_levels', '[1,2,17]', WEB_AT),
+    ]);
+  });
 });
