@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 import React from 'react';
-import { Platform, Text } from 'react-native';
+import { Linking, Platform, Text } from 'react-native';
 
 import { DatabaseProvider } from '@/providers/DatabaseProvider';
 import { useTabMode } from '@/providers/TabModeContext';
@@ -206,6 +206,22 @@ describe('DatabaseProvider', () => {
 
       fireEvent.press(screen.getByRole('button', { name: 'Reload' }));
       expect(reload).toHaveBeenCalledTimes(1);
+    });
+
+    it('links to the GitHub issues page so the error can be reported', async () => {
+      const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(true);
+      render(
+        <DatabaseProvider>
+          <Text>ready</Text>
+        </DatabaseProvider>,
+      );
+      await waitFor(() =>
+        expect(screen.getByText('Unable to open local databases.')).toBeTruthy(),
+      );
+
+      fireEvent.press(screen.getByRole('button', { name: 'Report this issue' }));
+      expect(openURL).toHaveBeenCalledWith('https://github.com/riyaz942/pakapaka/issues');
+      openURL.mockRestore();
     });
 
     it('does not mention tabs on iOS', async () => {
