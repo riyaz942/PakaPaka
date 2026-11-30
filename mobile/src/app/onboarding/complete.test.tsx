@@ -9,8 +9,8 @@ import { migration001Initial } from '@/data/migrations/001_initial';
 import { runMigrations } from '@/data/migrations/migrationRunner';
 import {
   isOnboardingCompleted,
+  setOnboardingPath,
   setSessionIntensity,
-  setStartingJlptLevel,
 } from '@/data/user/preferencesRepository';
 import { DatabaseContext, type DatabaseContextValue } from '@/providers/DatabaseContext';
 
@@ -62,7 +62,7 @@ describe('CompleteScreen', () => {
     const userDb = await openDatabaseAsync('user.db');
     const migrationResult = runMigrations(userDb, [migration001Initial]);
     expect(migrationResult.ok).toBe(true);
-    setStartingJlptLevel(userDb, 'N4');
+    setOnboardingPath(userDb, 'manual');
     setSessionIntensity(userDb, 'relaxed');
     return userDb;
   }

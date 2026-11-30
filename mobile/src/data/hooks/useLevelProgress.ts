@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
 
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import { computeItemCategoryProgress } from '@/data/hooks/levelProgressShared';
 import type { AppError } from '@/types/result.types';
@@ -13,7 +12,7 @@ type TypeProgress = {
 };
 
 type UseLevelProgressResult = {
-  level: JLPTLevel | null;
+  level: number | null;
   perType: Record<ProgressType, TypeProgress>;
   overallPercent: number;
   isLoading: boolean;
@@ -29,7 +28,7 @@ const EMPTY_PER_TYPE: Record<ProgressType, TypeProgress> = {
   grammar: { started: 0, total: 0 },
 };
 
-export function useLevelProgress(level: JLPTLevel | null): UseLevelProgressResult {
+export function useLevelProgress(level: number | null): UseLevelProgressResult {
   const { curriculumDb, userDb } = useDatabase();
   const [perType, setPerType] = useState(EMPTY_PER_TYPE);
   const [overallPercent, setOverallPercent] = useState(0);
@@ -38,7 +37,7 @@ export function useLevelProgress(level: JLPTLevel | null): UseLevelProgressResul
   const [fetchCount, setFetchCount] = useState(0);
 
   useEffect(() => {
-    if (!level) {
+    if (level === null) {
       setPerType(EMPTY_PER_TYPE);
       setOverallPercent(0);
       setIsLoading(false);

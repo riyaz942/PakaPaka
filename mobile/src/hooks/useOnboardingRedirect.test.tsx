@@ -10,8 +10,8 @@ import {
   PREFERENCE_KEYS,
   setOnboardingPath,
   setPreference,
+  setActiveLevel,
   setSessionIntensity,
-  setStartingJlptLevel,
 } from '@/data/user/preferencesRepository';
 import { useOnboardingRedirect } from '@/hooks/useOnboardingRedirect';
 import { DatabaseContext, type DatabaseContextValue } from '@/providers/DatabaseContext';
@@ -58,7 +58,7 @@ describe('useOnboardingRedirect', () => {
     };
   }
 
-  it('redirects to start on native when starting level is absent', async () => {
+  it('redirects to start on native when no start choice was made', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
 
@@ -70,7 +70,22 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('redirects to welcome on web when starting level is absent', async () => {
+  it('redirects to start when active_level exists but no start choice was made', async () => {
+    // Start-up writes active_level for every learner (the one-time conversion), so it cannot mean
+    // the learner answered the welcome screen.
+    const db = await openDatabaseAsync('user.db');
+    runMigrations(db, [migration001Initial]);
+    setActiveLevel(db, 1);
+
+    const wrapper = await createWrapper(db);
+    renderHook(() => useOnboardingRedirect(), { wrapper });
+
+    await waitFor(() => {
+      expect(mockReplace).toHaveBeenCalledWith('/start');
+    });
+  });
+
+  it('redirects to welcome on web when no start choice was made', async () => {
     mockIsWeb = true;
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
@@ -83,10 +98,10 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('redirects to intensity when starting level is set', async () => {
+  it('redirects to intensity when a start choice was made', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N4');
+    setOnboardingPath(db, 'manual');
 
     const wrapper = await createWrapper(db);
     renderHook(() => useOnboardingRedirect(), { wrapper });
@@ -96,10 +111,9 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('redirects the manual path to placement when level and intensity are set', async () => {
+  it('redirects the manual path to placement when the choice and intensity are set', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N4');
     setSessionIntensity(db, 'relaxed');
     setOnboardingPath(db, 'manual');
 
@@ -111,10 +125,9 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('redirects the beginner path to complete when level and intensity are set', async () => {
+  it('redirects the beginner path to complete when the choice and intensity are set', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N5');
     setSessionIntensity(db, 'relaxed');
     setOnboardingPath(db, 'beginner');
 
@@ -129,7 +142,7 @@ describe('useOnboardingRedirect', () => {
   it('does not redirect away from intensity when intensity is missing', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N4');
+    setOnboardingPath(db, 'manual');
     mockSegments = ['onboarding', 'intensity'];
 
     const wrapper = await createWrapper(db);
@@ -143,7 +156,6 @@ describe('useOnboardingRedirect', () => {
   it('does not redirect away from placement on the manual path', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N4');
     setSessionIntensity(db, 'intense');
     setOnboardingPath(db, 'manual');
     mockSegments = ['onboarding', 'placement'];
@@ -156,10 +168,10 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('does not redirect away from complete when level and intensity are set', async () => {
+  it('does not redirect away from complete when the choice and intensity are set', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N4');
+    setOnboardingPath(db, 'manual');
     setSessionIntensity(db, 'relaxed');
     mockSegments = ['onboarding', 'complete'];
 
@@ -171,7 +183,7 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('does not redirect away when already inside onboarding without a level', async () => {
+  it('does not redirect away when already inside onboarding without a start choice', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
     mockSegments = ['onboarding', 'import'];
@@ -184,7 +196,7 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('does not redirect away from import-summary when starting level is absent', async () => {
+  it('does not redirect away from import-summary when no start choice was made', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
     mockSegments = ['onboarding', 'import-summary'];
@@ -200,7 +212,7 @@ describe('useOnboardingRedirect', () => {
   it('does not redirect away from import-summary when intensity is missing', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N3');
+    setOnboardingPath(db, 'manual');
     mockSegments = ['onboarding', 'import-summary'];
 
     const wrapper = await createWrapper(db);
@@ -211,10 +223,9 @@ describe('useOnboardingRedirect', () => {
     });
   });
 
-  it('does not redirect away from import when level is set but intensity is missing', async () => {
+  it('does not redirect away from import when the choice is made but intensity is missing', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N3');
     setOnboardingPath(db, 'import');
     mockSegments = ['onboarding', 'import'];
 
@@ -229,7 +240,6 @@ describe('useOnboardingRedirect', () => {
   it('does not redirect away from welcome when import branch is pending', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N3');
     setOnboardingPath(db, 'import');
     mockSegments = ['onboarding', 'welcome'];
 
@@ -244,7 +254,6 @@ describe('useOnboardingRedirect', () => {
   it('redirects import path users to complete instead of calibrate', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N3');
     setSessionIntensity(db, 'relaxed');
     setOnboardingPath(db, 'import');
     mockSegments = ['(tabs)'];
@@ -260,7 +269,7 @@ describe('useOnboardingRedirect', () => {
   it('does not redirect when onboarding is completed and user is on tabs', async () => {
     const db = await openDatabaseAsync('user.db');
     runMigrations(db, [migration001Initial]);
-    setStartingJlptLevel(db, 'N3');
+    setOnboardingPath(db, 'manual');
     setPreference(db, PREFERENCE_KEYS.onboardingCompleted, 'true');
     mockSegments = ['(tabs)'];
 

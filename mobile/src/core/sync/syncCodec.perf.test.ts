@@ -53,5 +53,6 @@ describe('syncCodec timing', () => {
 
     expect(decoded.ok).toBe(true);
     console.info(`sync codec ${items} items: encode ${encodeMs} ms, decode ${decodeMs} ms, ${bytes.length} gzip bytes`);
-  });
+    // CI runners are slower than a dev machine; the default 5 s limit is too tight for the large case.
+  }, 30_000);
 });

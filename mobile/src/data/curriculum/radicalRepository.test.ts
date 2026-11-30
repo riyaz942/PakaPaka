@@ -16,7 +16,7 @@ describe('radicalRepository', () => {
       {
         id: 2,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'ni',
         primary_form: '二',
         meaning: 'two',
@@ -27,7 +27,7 @@ describe('radicalRepository', () => {
       {
         id: 1,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'ichi',
         primary_form: '一',
         meaning: 'one',
@@ -38,7 +38,7 @@ describe('radicalRepository', () => {
       {
         id: 99,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'day',
         primary_form: '日',
         meaning: 'day',
@@ -48,7 +48,7 @@ describe('radicalRepository', () => {
       },
     ]);
 
-    const radicals = listRadicalsByLevel(db, 'N5');
+    const radicals = listRadicalsByLevel(db, 1);
 
     expect(radicals).toHaveLength(2);
     expect(radicals[0]).toEqual({

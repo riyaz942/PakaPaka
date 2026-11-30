@@ -19,12 +19,13 @@ const mockBuild = buildLessonPlan as jest.MockedFunction<typeof buildLessonPlan>
 
 const plan: LessonPlan = {
   items: [],
-  level: 'N5',
-  grammarLevel: 'N5',
+  level: 1,
   size: 5,
   allowance: { total: 15, remaining: 15 },
   capReached: false,
   waiting: true,
+  gateBlocked: false,
+  gateReason: null,
 };
 
 describe('useLessonPlan', () => {

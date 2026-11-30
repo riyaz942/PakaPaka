@@ -1,5 +1,7 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 
+import { openTestUserDb } from '../../../test-support/sqliteTestDb';
+
 import { EMPTY_BROWSE_FILTERS, type BrowseFilters } from '@/core/browse/browseFilters';
 import { buildSearchBranches } from '@/core/browse/browseSearch';
 import type { PassageUnlockStatus } from '@/core/content/passageUnlock';
@@ -55,11 +57,10 @@ describe('buildBrowsePageQuery', () => {
     expect(query?.sql).toContain('curriculum.reading_passages');
   });
 
-  it('orders JLPT easy-first with a stable kind+id tie-break so pages do not skip rows', () => {
+  it('orders lowest level first with a stable kind+id tie-break so pages do not skip rows', () => {
     const query = buildBrowsePageQuery(input(), { limit: 40, offset: 0 });
 
-    expect(query?.sql).toContain('ORDER BY level_rank ASC, sort_order ASC, kind ASC, id ASC');
-    expect(query?.sql).toContain("WHEN 'N5' THEN 0");
+    expect(query?.sql).toContain('ORDER BY level ASC, sort_order ASC, kind ASC, id ASC');
   });
 
   it('binds limit and offset last', () => {
@@ -69,15 +70,35 @@ describe('buildBrowsePageQuery', () => {
     expect(query?.params.slice(-2)).toEqual([40, 80]);
   });
 
-  it('constrains both kinds by the level facet', () => {
-    const query = buildBrowsePageQuery(withFilters({ levels: ['N5', 'N4'] }), {
+  it('constrains both kinds by the level range facet with BETWEEN', () => {
+    const query = buildBrowsePageQuery(withFilters({ levels: ['11-20'] }), {
       limit: 40,
       offset: 0,
     });
 
-    expect(query?.sql).toContain('i.jlpt_level IN (?, ?)');
-    expect(query?.sql).toContain('p.jlpt_level IN (?, ?)');
-    expect(query?.params).toEqual(expect.arrayContaining(['N5', 'N4']));
+    expect(query?.sql).toContain('(i.level BETWEEN ? AND ?)');
+    expect(query?.sql).toContain('(p.level BETWEEN ? AND ?)');
+    expect(query?.params).toEqual([11, 20, 11, 20, 40, 0]);
+  });
+
+  it('ORs several level ranges together', () => {
+    const query = buildBrowsePageQuery(withFilters({ levels: ['1-10', '21-30'] }), {
+      limit: 40,
+      offset: 0,
+    });
+
+    expect(query?.sql).toContain('(i.level BETWEEN ? AND ? OR i.level BETWEEN ? AND ?)');
+    expect(query?.params.slice(0, 4)).toEqual([1, 10, 21, 30]);
+  });
+
+  it('ignores a level value that is not a range', () => {
+    const query = buildBrowsePageQuery(withFilters({ levels: ['N5'] }), {
+      limit: 40,
+      offset: 0,
+    });
+
+    expect(query?.sql).not.toContain('level BETWEEN');
+    expect(query?.params).toEqual([40, 0]);
   });
 
   it('drops the passage branch when the type facet excludes passages', () => {
@@ -232,7 +253,7 @@ describe('buildBrowsePageQuery', () => {
 
 describe('buildBrowseCountQuery', () => {
   it('counts over exactly the same rows the page query selects', () => {
-    const queryInput = withFilters({ levels: ['N5'], types: ['kanji', 'passage'] });
+    const queryInput = withFilters({ levels: ['1-10'], types: ['kanji', 'passage'] });
 
     const page = buildBrowsePageQuery(queryInput, { limit: 40, offset: 0 });
     const count = buildBrowseCountQuery(queryInput);
@@ -270,7 +291,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'item',
         id: 7,
-        jlpt_level: 'N5',
+        level: 1,
         sort_order: 3,
         item_type: 'kanji',
         primary_form: '水',
@@ -289,7 +310,7 @@ describe('listBrowsePage', () => {
     expect(row).toEqual({
       kind: 'item',
       id: '7',
-      jlptLevel: 'N5',
+      level: 1,
       sortOrder: 3,
       itemType: 'kanji',
       primaryForm: '水',
@@ -308,7 +329,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'item',
         id: 9,
-        jlpt_level: 'N3',
+        level: 3,
         sort_order: 1,
         item_type: 'vocabulary',
         primary_form: '安保',
@@ -330,7 +351,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'item',
         id: 7,
-        jlpt_level: 'N5',
+        level: 1,
         sort_order: 3,
         item_type: 'vocabulary',
         primary_form: '水',
@@ -350,7 +371,7 @@ describe('listBrowsePage', () => {
       {
         kind: 'passage',
         id: 4,
-        jlpt_level: 'N4',
+        level: 2,
         sort_order: 1,
         item_type: null,
         primary_form: null,
@@ -371,7 +392,7 @@ describe('listBrowsePage', () => {
     expect(row).toEqual({
       kind: 'passage',
       id: '4',
-      jlptLevel: 'N4',
+      level: 2,
       sortOrder: 1,
       title: 'At the market',
       summaryJa: null,
@@ -408,5 +429,75 @@ describe('countBrowse', () => {
 
     expect(countBrowse(db, queryInput)).toBe(0);
     expect(db.getFirstSync).not.toHaveBeenCalled();
+  });
+});
+
+describe('listBrowsePage on a real database', () => {
+  /** sql.js user db; its attached curriculum gets the columns the Browse query reads. */
+  async function browseDb(itemLevels: number[], passageLevels: number[]) {
+    const db = await openTestUserDb();
+    db.execSync(`
+      DROP TABLE curriculum.items;
+      CREATE TABLE curriculum.items (
+        id INTEGER PRIMARY KEY, item_type TEXT NOT NULL, slug TEXT NOT NULL, level INTEGER NOT NULL,
+        sort_order INTEGER NOT NULL, primary_form TEXT NOT NULL, meaning TEXT NOT NULL,
+        mnemonic_text TEXT, meaning_mnemonic TEXT, reading_mnemonic TEXT
+      );
+      DROP TABLE curriculum.reading_passages;
+      CREATE TABLE curriculum.reading_passages (
+        id INTEGER PRIMARY KEY, level INTEGER NOT NULL, sort_order INTEGER NOT NULL, title TEXT,
+        english_translation TEXT, summary_ja TEXT, summary_en TEXT
+      );
+      CREATE TABLE curriculum.accepted_answers (
+        id INTEGER PRIMARY KEY, item_id INTEGER, answer_type TEXT, answer_text TEXT, is_primary INTEGER
+      );
+    `);
+    itemLevels.forEach((level, index) => {
+      db.runSync(
+        'INSERT INTO curriculum.items (id, item_type, slug, level, sort_order, primary_form, meaning) VALUES (?, ?, ?, ?, ?, ?, ?)',
+        index + 1,
+        'kanji',
+        `k-${index + 1}`,
+        level,
+        index + 1,
+        `k${index + 1}`,
+        `meaning ${index + 1}`,
+      );
+    });
+    passageLevels.forEach((level, index) => {
+      db.runSync(
+        'INSERT INTO curriculum.reading_passages (id, level, sort_order, title) VALUES (?, ?, ?, ?)',
+        100 + index,
+        level,
+        index + 1,
+        `Passage ${index}`,
+      );
+    });
+    return db;
+  }
+
+  it('returns only levels 11-20 for the 11-20 range', async () => {
+    const db = await browseDb([5, 10, 11, 15, 20, 21, 40], [10, 12, 21]);
+
+    const rows = listBrowsePage(db, withFilters({ levels: ['11-20'] }), { limit: 40, offset: 0 });
+
+    expect(rows.map((row) => [row.kind, row.level])).toEqual([
+      ['item', 11],
+      ['passage', 12],
+      ['item', 15],
+      ['item', 20],
+    ]);
+    expect(countBrowse(db, withFilters({ levels: ['11-20'] }))).toBe(4);
+  });
+
+  it('returns the union of two ranges', async () => {
+    const db = await browseDb([5, 15, 25, 35], []);
+
+    const rows = listBrowsePage(db, withFilters({ levels: ['1-10', '21-30'] }), {
+      limit: 40,
+      offset: 0,
+    });
+
+    expect(rows.map((row) => row.level)).toEqual([5, 25]);
   });
 });

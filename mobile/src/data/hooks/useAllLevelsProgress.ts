@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
 
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
-import { listLevelsWithContent } from '@/data/curriculum/itemRepository';
+import {
+  getJlptEquivalence,
+  getMaxLevel,
+  type JlptEquivalenceRow,
+} from '@/data/curriculum/levelRepository';
 import { listPassagesByLevel } from '@/data/curriculum/passageRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import {
@@ -10,21 +13,23 @@ import {
   type ItemProgressCategory,
 } from '@/data/hooks/levelProgressShared';
 import { countPassagesWithResultsByIds } from '@/data/user/passagePracticeRepository';
-import { getStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { getActiveLevel, getCompletedLevels } from '@/data/user/preferencesRepository';
 import type { AppError } from '@/types/result.types';
 
 export type LevelProgressCategory = ItemProgressCategory | 'passage';
 
 export type LevelProgressSummary = {
-  level: JLPTLevel;
+  level: number;
   perCategory: Record<LevelProgressCategory, CategoryProgress>;
   overallPercent: number;
-  hasFullContent: boolean;
 };
 
 type UseAllLevelsProgressResult = {
   levels: LevelProgressSummary[];
-  activeLevel: JLPTLevel | null;
+  activeLevel: number | null;
+  completedLevels: ReadonlySet<number>;
+  /** Display only, for `jlptLabelForLevel`. */
+  jlptRows: JlptEquivalenceRow[];
   isLoading: boolean;
   error: AppError | null;
   refetch: () => void;
@@ -32,10 +37,14 @@ type UseAllLevelsProgressResult = {
 
 const ITEM_CATEGORIES: ItemProgressCategory[] = ['radical', 'kanji', 'vocabulary', 'grammar'];
 
+const NO_LEVELS: ReadonlySet<number> = new Set();
+
 export function useAllLevelsProgress(): UseAllLevelsProgressResult {
   const { curriculumDb, userDb } = useDatabase();
   const [levels, setLevels] = useState<LevelProgressSummary[]>([]);
-  const [activeLevel, setActiveLevel] = useState<JLPTLevel | null>(null);
+  const [activeLevel, setActiveLevel] = useState<number | null>(null);
+  const [completedLevels, setCompletedLevels] = useState<ReadonlySet<number>>(NO_LEVELS);
+  const [jlptRows, setJlptRows] = useState<JlptEquivalenceRow[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<AppError | null>(null);
   const [fetchCount, setFetchCount] = useState(0);
@@ -45,9 +54,10 @@ export function useAllLevelsProgress(): UseAllLevelsProgressResult {
     setError(null);
 
     try {
-      const fullContentLevels = new Set(listLevelsWithContent(curriculumDb));
+      const maxLevel = getMaxLevel(curriculumDb);
+      const nextLevels: LevelProgressSummary[] = [];
 
-      const nextLevels = JLPT_LEVELS.map((level) => {
+      for (let level = 1; level <= maxLevel; level++) {
         const itemCategories = computeItemCategoryProgress(curriculumDb, userDb, level, ITEM_CATEGORIES);
         const passages = listPassagesByLevel(curriculumDb, level);
         const passageStarted = countPassagesWithResultsByIds(
@@ -67,19 +77,23 @@ export function useAllLevelsProgress(): UseAllLevelsProgressResult {
           sumTotal += category.total;
         }
 
-        return {
+        nextLevels.push({
           level,
           perCategory,
           overallPercent: sumTotal > 0 ? Math.round((100 * sumStarted) / sumTotal) : 0,
-          hasFullContent: fullContentLevels.has(level),
-        };
-      });
+        });
+      }
 
       setLevels(nextLevels);
-      setActiveLevel(getStartingJlptLevel(userDb));
+      // A missing active level reads as 1, as in the level gate (Task 13).
+      setActiveLevel(getActiveLevel(userDb) ?? 1);
+      setCompletedLevels(new Set(getCompletedLevels(userDb)));
+      setJlptRows(getJlptEquivalence(curriculumDb));
     } catch (cause) {
       setLevels([]);
       setActiveLevel(null);
+      setCompletedLevels(NO_LEVELS);
+      setJlptRows([]);
       setError({
         code: 'all_levels_progress_load_failed',
         message: 'Failed to load levels progress',
@@ -97,6 +111,8 @@ export function useAllLevelsProgress(): UseAllLevelsProgressResult {
   return {
     levels,
     activeLevel,
+    completedLevels,
+    jlptRows,
     isLoading,
     error,
     refetch,

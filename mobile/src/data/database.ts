@@ -6,6 +6,7 @@ import {
 
 import { CURRICULUM_DB_NAME } from '@/data/curriculum/curriculumConfig';
 import { isCurriculumVersionNewer } from '@/data/curriculum/curriculumVersion';
+import { convertJlptPreference } from '@/data/level/convertJlptPreference';
 import { migrations } from '@/data/migrations';
 import { runMigrations } from '@/data/migrations/migrationRunner';
 import {
@@ -169,6 +170,14 @@ export async function initializeDatabases(): Promise<Result<DatabaseHandles, App
 
     curriculumDb = curriculumResult.value;
     attachCurriculumForQuery(userDb, curriculumDb);
+
+    // Not a migration: it needs item levels, so it runs after the attach (spec §7.9).
+    const converted = convertJlptPreference(curriculumDb, userDb);
+    if (!converted.ok) {
+      await curriculumDb.closeAsync();
+      await userDb.closeAsync();
+      return converted;
+    }
 
     return {
       ok: true,

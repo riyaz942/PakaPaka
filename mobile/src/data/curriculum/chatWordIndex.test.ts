@@ -36,7 +36,7 @@ function seed() {
     // layer must skip it.
     { id: 101, sentence_id: 10, item_id: 9, start_offset: 0, end_offset: 3, inflection: null },
   ]);
-  __mockSetReadingPassages(DB_NAME, [{ id: 20, jlpt_level: 'N5', body: '猫が来ました。' }]);
+  __mockSetReadingPassages(DB_NAME, [{ id: 20, level: 1, body: '猫が来ました。' }]);
   __mockSetPassageWordSpans(DB_NAME, [
     { id: 200, passage_id: 20, vocabulary_item_id: 2, start_offset: 2, end_offset: 6, inflection: 'masu' },
   ]);

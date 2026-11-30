@@ -1,18 +1,18 @@
 import { Redirect, useLocalSearchParams, type Href } from 'expo-router';
 import React from 'react';
 
-import { isJlptLevel } from '@/data/curriculum/curriculum.types';
-
 /**
- * Rollout redirect: JLPT level is a Browse *filter*, never a navigational
+ * Rollout redirect: a level is a Browse *filter*, never a navigational
  * container (UX-DR13). The old `/learn/[level]` route forwards into Browse with
- * that level preselected.
+ * that ladder level preselected. An old link (`/learn/N5`) has no level
+ * number and opens Browse unfiltered.
  */
 export default function LearnLevelRedirect() {
   const params = useLocalSearchParams<{ level: string; type?: string }>();
-  const level = params.level && isJlptLevel(params.level) ? params.level : null;
+  const parsed = Number(params.level);
+  const level = Number.isInteger(parsed) && parsed >= 1 ? parsed : null;
 
-  if (!level) {
+  if (level === null) {
     return <Redirect href="/browse" />;
   }
 

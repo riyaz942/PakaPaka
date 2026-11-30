@@ -45,7 +45,7 @@ function itemRow(id: number): BrowseRowModel {
   return {
     kind: 'item',
     id: String(id),
-    jlptLevel: 'N5',
+    level: 1,
     sortOrder: id,
     itemType: 'kanji',
     primaryForm: '水',
@@ -186,13 +186,13 @@ describe('useBrowseItems', () => {
       await waitFor(() => expect(result.current.loading).toBe(false));
 
       act(() => {
-        result.current.applyFilters({ ...EMPTY_BROWSE_FILTERS, levels: ['N5'] });
+        result.current.applyFilters({ ...EMPTY_BROWSE_FILTERS, levels: ['1-10'] });
       });
 
       await waitFor(() => {
         const lastCall = mockListBrowsePage.mock.calls.at(-1);
         const queryInput = lastCall?.[1] as BrowseQueryInput;
-        expect(queryInput.filters.levels).toEqual(['N5']);
+        expect(queryInput.filters.levels).toEqual(['1-10']);
         expect(lastCall?.[2]).toEqual({ limit: BROWSE_PAGE_SIZE, offset: 0 });
       });
     });
@@ -202,7 +202,7 @@ describe('useBrowseItems', () => {
       await waitFor(() => expect(result.current.loading).toBe(false));
 
       act(() => {
-        result.current.applyFilters({ ...EMPTY_BROWSE_FILTERS, levels: ['N5'] });
+        result.current.applyFilters({ ...EMPTY_BROWSE_FILTERS, levels: ['1-10'] });
         result.current.setSearchInput('mizu');
       });
 
@@ -221,7 +221,7 @@ describe('useBrowseItems', () => {
       act(() => {
         result.current.applyFilters({
           ...EMPTY_BROWSE_FILTERS,
-          levels: ['N5'],
+          levels: ['1-10'],
           types: ['kanji'],
         });
       });
@@ -261,7 +261,7 @@ describe('useBrowseItems', () => {
     mockListBrowsePage.mockReturnValue(page(2));
     mockCountBrowse.mockReturnValue(2);
     act(() => {
-      result.current.applyFilters({ ...EMPTY_BROWSE_FILTERS, levels: ['N5'] });
+      result.current.applyFilters({ ...EMPTY_BROWSE_FILTERS, levels: ['1-10'] });
     });
     await waitFor(() => expect(result.current.rows).toHaveLength(2));
 

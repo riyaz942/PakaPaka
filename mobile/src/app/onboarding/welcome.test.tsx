@@ -4,13 +4,14 @@ import React from 'react';
 import { Platform } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
-import { __mockResetSqlite, __mockSetItems } from '../../../__mocks__/expo-sqlite';
+import { __mockResetSqlite } from '../../../__mocks__/expo-sqlite';
 
 import { migration001Initial } from '@/data/migrations/001_initial';
 import { runMigrations } from '@/data/migrations/migrationRunner';
 import {
+  getActiveLevel,
   getOnboardingPath,
-  getStartingJlptLevel,
+  setActiveLevel,
 } from '@/data/user/preferencesRepository';
 import { DatabaseContext, type DatabaseContextValue } from '@/providers/DatabaseContext';
 
@@ -75,26 +76,6 @@ describe('WelcomeScreen', () => {
     const db = await openDatabaseAsync('user.db');
     const result = runMigrations(db, [migration001Initial]);
     expect(result.ok).toBe(true);
-
-    // The screen doubles as the curriculum handle here; N5–N3 ship content,
-    // N2 and N1 do not. Grammar is what marks a level startable — a level with
-    // only kanji and derived words is the N3+ skeleton, which explains nothing
-    // on its own.
-    __mockSetItems(
-      'user.db',
-      ['N5', 'N4', 'N3'].map((level, index) => ({
-        id: index + 1,
-        item_type: 'grammar',
-        jlpt_level: level,
-        slug: `slug-${index + 1}`,
-        primary_form: `form-${index + 1}`,
-        meaning: `meaning-${index + 1}`,
-        mnemonic_text: null,
-        visual_mnemonic_url: null,
-        sort_order: index + 1,
-      })),
-    );
-
     return db;
   }
 
@@ -122,47 +103,51 @@ describe('WelcomeScreen', () => {
     expect(screen.getByTestId('kana-note')).toHaveTextContent(/hiragana or katakana/);
   });
 
-  it('persists N5 and routes beginner path to intensity', async () => {
+  it('New to Japanese sets active level 1 and routes to intensity', async () => {
     const db = await createUserDb();
+    // A level written earlier (back navigation from a later step) is reset.
+    setActiveLevel(db, 7);
     renderWelcomeScreen(db);
 
+    expect(screen.getByText('New to Japanese')).toBeTruthy();
     fireEvent.press(screen.getByTestId('path-beginner'));
     fireEvent.press(screen.getByRole('button', { name: 'Continue' }));
 
-    expect(getStartingJlptLevel(db)).toBe('N5');
+    expect(getActiveLevel(db)).toBe(1);
     expect(getOnboardingPath(db)).toBe('beginner');
     expect(mockPush).toHaveBeenCalledWith('/onboarding/intensity');
   });
 
-  it('persists selected JLPT level and routes intermediate path to intensity', async () => {
+  it('I know some Japanese takes the placement path and leaves the level to placement', async () => {
     const db = await createUserDb();
     renderWelcomeScreen(db);
 
     fireEvent.press(screen.getByTestId('path-intermediate'));
-    fireEvent.press(screen.getByTestId('jlpt-level-N3'));
     fireEvent.press(screen.getByRole('button', { name: 'Continue' }));
 
-    expect(getStartingJlptLevel(db)).toBe('N3');
     expect(getOnboardingPath(db)).toBe('manual');
+    expect(getActiveLevel(db)).toBeNull();
     expect(mockPush).toHaveBeenCalledWith('/onboarding/intensity');
   });
 
-  it('does not offer levels with no curriculum content', async () => {
+  it('asks for no JLPT level', async () => {
     const db = await createUserDb();
     renderWelcomeScreen(db);
 
     fireEvent.press(screen.getByTestId('path-intermediate'));
 
-    // Starting on an unauthored level leaves the placement check nothing to ask
-    // about, which used to mark the whole shipped curriculum known instead.
-    expect(screen.getByTestId('jlpt-level-N1').props.accessibilityState.disabled).toBe(true);
-    expect(screen.getByTestId('jlpt-level-N3').props.accessibilityState.disabled).toBe(false);
+    expect(screen.queryByTestId('jlpt-picker')).toBeNull();
+    expect(screen.queryByText(/JLPT/)).toBeNull();
+  });
 
-    fireEvent.press(screen.getByTestId('jlpt-level-N1'));
+  it('keeps Continue disabled until a path is chosen', async () => {
+    const db = await createUserDb();
+    renderWelcomeScreen(db);
+
     fireEvent.press(screen.getByRole('button', { name: 'Continue' }));
 
-    expect(getStartingJlptLevel(db)).toBeNull();
     expect(mockPush).not.toHaveBeenCalled();
+    expect(getOnboardingPath(db)).toBeNull();
   });
 
   describe('third-party import pills', () => {

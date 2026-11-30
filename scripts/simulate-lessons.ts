@@ -5,8 +5,13 @@
  * light / relaxed / immersive, with all answers correct and with 20% wrong,
  * prints a per-day R/K/V/G table per run, and exits 1 if a pass line fails.
  *
+ * `--ladder` (level-ladder plan Task 17) instead runs one perfect learner at the
+ * `relaxed` preset from level 1 and prints days per level for levels 1–10 and the
+ * mean. Reviews are graded Good through the real FSRS scheduler on the day they
+ * fall due, and each level test is passed on the day it opens.
+ *
  * Run from the repo root:
- *   npx tsx --tsconfig mobile/tsconfig.json scripts/simulate-lessons.ts
+ *   npx tsx --tsconfig mobile/tsconfig.json scripts/simulate-lessons.ts [--ladder]
  */
 import Database from 'better-sqlite3';
 import path from 'node:path';
@@ -17,7 +22,13 @@ import {
   grammarPileLimit,
   summarizeGrammarStarts,
 } from '@/core/lesson/grammarPace';
-import { createInitialSrsState } from '@/core/srs/fsrsScheduler';
+import { createInitialSrsState, gradeItem } from '@/core/srs/fsrsScheduler';
+import { getPassageQuestions } from '@/data/curriculum/passageRepository';
+import {
+  getLevelTestProgress,
+  recordTestAnswer,
+  refreshLevelProgress,
+} from '@/data/level/levelGate';
 import { listItemIdsByType } from '@/data/curriculum/itemRepository';
 import { buildLessonPlan } from '@/data/lessonPlan';
 import { migrations } from '@/data/migrations';
@@ -28,11 +39,11 @@ import {
   listGrammarStarts,
 } from '@/data/user/lessonLearnerRepository';
 import {
+  getCompletedLevels,
   setLessonItemCount,
   setSessionIntensity,
-  setStartingJlptLevel,
 } from '@/data/user/preferencesRepository';
-import { upsertSrsState } from '@/data/user/srsStateRepository';
+import { getDueSrsStates, upsertSrsState } from '@/data/user/srsStateRepository';
 import { createSeededRng } from '@/utils/seededRng';
 
 const CURRICULUM_PATH = path.resolve(__dirname, '../mobile/assets/curriculum-seed/curriculum.db');
@@ -100,7 +111,6 @@ function simulate(curriculumDb: SQLiteDatabase, preset: Preset, wrong: boolean):
   if (!migrated.ok) throw new Error(`migrations failed: ${migrated.error.message}`);
   setSessionIntensity(userDb, preset.name);
   setLessonItemCount(userDb, preset.perLesson);
-  setStartingJlptLevel(userDb, 'N5');
 
   const grammarIds = listItemIdsByType(curriculumDb, 'grammar');
   const vocabIds = listItemIdsByType(curriculumDb, 'vocabulary');
@@ -244,7 +254,136 @@ function printTable(run: RunResult): void {
   if (run.wrong) console.log(`Grammar brake days: ${run.brakeDays}/${DAYS}`);
 }
 
+const LADDER_LEVELS = 10;
+const LADDER_MAX_DAYS = 400;
+const LADDER_TARGET_MEAN_DAYS = 14;
+
+type LadderRow = { level: number; days: number; completedOnDay: number; testPassedOnOpen: boolean };
+
+/**
+ * One perfect learner on the `relaxed` preset: lessons every morning, every due
+ * review graded Good by the real scheduler on its due day, and the level test
+ * (passages, every answer correct) taken the day it opens.
+ */
+function simulateLadder(curriculumDb: SQLiteDatabase): LadderRow[] {
+  const userDb = asExpo(new Database(':memory:'));
+  const migrated = runMigrations(userDb, migrations);
+  if (!migrated.ok) throw new Error(`migrations failed: ${migrated.error.message}`);
+  const preset = PRESETS[1];
+  setSessionIntensity(userDb, preset.name);
+  setLessonItemCount(userDb, preset.perLesson);
+
+  const rows: LadderRow[] = [];
+  const completedOn = new Map<number, number>();
+  const notePassed = (day: number) => {
+    for (const level of getCompletedLevels(userDb)) {
+      if (!completedOn.has(level)) completedOn.set(level, day);
+    }
+  };
+  const testsTaken = new Set<number>();
+
+  for (let day = 1; day <= LADDER_MAX_DAYS && completedOn.size < LADDER_LEVELS; day++) {
+    const morning = new Date(2026, 10, 1 + day, 9, 0);
+    const dayEnd = new Date(2026, 10, 1 + day, 23, 59, 59);
+
+    // Reviews: everything due by the end of today is done today, at its due time
+    // (or the morning, if it fell due overnight), until nothing is left due.
+    for (let pass = 0; pass < 1000; pass++) {
+      const due = getDueSrsStates(userDb, dayEnd, 100_000);
+      if (due.length === 0) break;
+      for (const state of due) {
+        const at = new Date(Math.max(new Date(state.dueDate).getTime(), morning.getTime()));
+        const graded = upsertSrsState(userDb, gradeItem(state, 3, at));
+        if (!graded.ok) throw new Error(graded.error.message);
+      }
+    }
+    const afterReviews = refreshLevelProgress(curriculumDb, userDb);
+    if (!afterReviews.ok) throw new Error(afterReviews.error.message);
+    notePassed(day);
+
+    // Lessons.
+    for (let lesson = 0; lesson < 100; lesson++) {
+      const now = new Date(morning.getTime() + lesson * 60_000);
+      const plan = buildLessonPlan(curriculumDb, userDb, { now });
+      if (plan.items.length === 0) break;
+      userDb.withTransactionSync(() => {
+        for (const item of plan.items) {
+          userDb.runSync(
+            `INSERT INTO item_study_status (item_id, status, updated_at) VALUES (?, 'in_progress', ?)
+             ON CONFLICT(item_id) DO UPDATE SET status = excluded.status, updated_at = excluded.updated_at`,
+            Number(item.id),
+            now.toISOString(),
+          );
+          const upserted = upsertSrsState(userDb, createInitialSrsState(item.id, now));
+          if (!upserted.ok) throw new Error(upserted.error.message);
+        }
+        userDb.runSync(
+          `INSERT INTO daily_lesson_log (date, items_started) VALUES (?, ?)
+           ON CONFLICT(date) DO UPDATE SET items_started = items_started + excluded.items_started`,
+          todayKey(now),
+          plan.items.length,
+        );
+      });
+    }
+
+    // Level tests: any level whose test is takeable today is passed today.
+    for (let level = 2; level <= 20; level++) {
+      if (getCompletedLevels(userDb).includes(level) || testsTaken.has(level)) continue;
+      const progress = getLevelTestProgress(curriculumDb, userDb, level);
+      if (!progress.ok) throw new Error(progress.error.message);
+      const takeable = progress.value.passages.filter((passage) => passage.canTake);
+      if (takeable.length < progress.value.needed) continue;
+      testsTaken.add(level);
+      for (const passage of takeable.slice(0, progress.value.needed)) {
+        for (const question of getPassageQuestions(curriculumDb, passage.passageId)) {
+          recordTestAnswer(userDb, passage.passageId, question.id, 'correct', true);
+        }
+      }
+    }
+    const afterTests = refreshLevelProgress(curriculumDb, userDb);
+    if (!afterTests.ok) throw new Error(afterTests.error.message);
+    notePassed(day);
+  }
+
+  let previous = 0;
+  for (let level = 1; level <= LADDER_LEVELS; level++) {
+    const day = completedOn.get(level);
+    if (day === undefined) break;
+    rows.push({ level, days: day - previous, completedOnDay: day, testPassedOnOpen: testsTaken.has(level) });
+    previous = day;
+  }
+  return rows;
+}
+
+function mainLadder(): void {
+  const curriculumDb = asExpo(new Database(CURRICULUM_PATH, { readonly: true, fileMustExist: true }));
+  const rows = simulateLadder(curriculumDb);
+  console.log('\nLadder: perfect learner, relaxed preset, real FSRS scheduler');
+  console.log('Level | Days | Done on day | Level test');
+  for (const row of rows) {
+    const test = row.level < 2 ? 'none' : row.testPassedOnOpen ? 'passed on open day' : 'not needed';
+    console.log(
+      `${String(row.level).padStart(5)} | ${String(row.days).padStart(4)} | ${String(row.completedOnDay).padStart(11)} | ${test}`,
+    );
+  }
+  if (rows.length < LADDER_LEVELS) {
+    console.log(`\nOnly ${rows.length} of ${LADDER_LEVELS} levels completed in ${LADDER_MAX_DAYS} days.`);
+    process.exit(1);
+  }
+  const mean = rows.reduce((sum, row) => sum + row.days, 0) / rows.length;
+  console.log(`\nMean days per level (1–${LADDER_LEVELS}): ${mean.toFixed(2)}`);
+  console.log(
+    mean > LADDER_TARGET_MEAN_DAYS
+      ? `STOP: mean is above ${LADDER_TARGET_MEAN_DAYS} days; report to the operator (spec §9).`
+      : `Within the ${LADDER_TARGET_MEAN_DAYS}-day limit.`,
+  );
+}
+
 function main(): void {
+  if (process.argv.includes('--ladder')) {
+    mainLadder();
+    return;
+  }
   const curriculumDb = asExpo(new Database(CURRICULUM_PATH, { readonly: true, fileMustExist: true }));
   let failed = false;
   for (const wrong of [false, true]) {

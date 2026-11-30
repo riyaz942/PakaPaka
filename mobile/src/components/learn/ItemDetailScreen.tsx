@@ -8,6 +8,7 @@ import { ItemDetailBody } from '@/components/learn/ItemDetailBody';
 import { ItemDetailHeaderBar } from '@/components/learn/ItemDetailHeaderBar';
 import { MaxContentWidth } from '@/constants/theme';
 import { parseInflection } from '@/core/content/inflection';
+import { useReturnBack } from '@/hooks/useReturnBack';
 
 /**
  * Item detail body, shared by the Browse item route (`/browse/item/[id]`).
@@ -21,10 +22,11 @@ export function ItemDetailScreen() {
   // (14.1): the route is the base word's, the note names the form they saw.
   const params = useLocalSearchParams<{ id: string; surface?: string; inflection?: string }>();
   const itemId = params.id ?? null;
+  const handleBack = useReturnBack();
 
   return (
     <View className="flex-1 bg-background">
-      <ScreenHeader backTestID="learn-item-back">
+      <ScreenHeader backTestID="learn-item-back" onBack={handleBack}>
         <ItemDetailHeaderBar itemId={itemId} />
       </ScreenHeader>
       <SafeAreaView

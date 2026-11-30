@@ -1,5 +1,5 @@
 import { useFocusEffect, useLocalSearchParams, router, type Href } from 'expo-router';
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -14,16 +14,21 @@ import { MaxContentWidth, Spacing } from '@/constants/theme';
 import {
   BROWSE_FACET_KEYS,
   EMPTY_BROWSE_FILTERS,
+  browseLevelOptions,
   isBrowseFiltersEmpty,
   isBrowseTypeValue,
+  levelRangeValueForLevel,
+  parseLevelRangeValue,
   summarizeFacet,
   toggleFacetValue,
   type BrowseFacetKey,
   type BrowseFilters,
   type BrowseTypeValue,
 } from '@/core/browse/browseFilters';
-import { isJlptLevel, type JLPTLevel } from '@/data/curriculum/curriculum.types';
+import { jlptLabelForLevel } from '@/core/level/jlptLabel';
+import { getJlptEquivalence, getMaxLevel } from '@/data/curriculum/levelRepository';
 import { useBrowseDraftCount, useBrowseItems } from '@/data/hooks/useBrowseItems';
+import { useDatabase } from '@/data/hooks/useDatabase';
 import { useGuidanceCard } from '@/data/hooks/useGuidanceCard';
 import { useWideLayout } from '@/hooks/useWideLayout';
 import { useSync } from '@/providers/SyncProvider';
@@ -34,10 +39,17 @@ function firstParam(value: string | string[] | undefined): string | null {
   return value ?? null;
 }
 
-/** Normalize Expo search params that may arrive as `string | string[]`. */
-function seededLevelFromParams(level: string | string[] | undefined): JLPTLevel | null {
+/**
+ * Normalize Expo search params that may arrive as `string | string[]`. An integer level seeds the
+ * range that holds it; an old link (`/learn/N5`) or a level outside the ladder seeds nothing.
+ */
+function seededLevelFromParams(
+  level: string | string[] | undefined,
+  maxLevel: number,
+): string | null {
   const value = firstParam(level);
-  return value && isJlptLevel(value) ? value : null;
+  if (!value || !/^\d+$/.test(value)) return null;
+  return levelRangeValueForLevel(Number(value), maxLevel);
 }
 
 function seededTypeFromParams(type: string | string[] | undefined): BrowseTypeValue | null {
@@ -57,6 +69,20 @@ export default function BrowseScreen() {
   // Desktop web: search and filters move to a panel beside the results.
   const wide = useWideLayout();
   const params = useLocalSearchParams<{ level?: string | string[]; type?: string | string[] }>();
+  const { curriculumDb } = useDatabase();
+  // The level facet's ranges and their JLPT captions (display only, spec §7.5).
+  const levelFacet = useMemo(() => {
+    const maxLevel = getMaxLevel(curriculumDb);
+    const jlptRows = getJlptEquivalence(curriculumDb);
+    return {
+      maxLevel,
+      options: browseLevelOptions(maxLevel),
+      caption: (value: string) => {
+        const range = parseLevelRangeValue(value);
+        return range ? jlptLabelForLevel(jlptRows, range.lastLevel) : null;
+      },
+    };
+  }, [curriculumDb]);
   const {
     rows,
     totalCount,
@@ -114,7 +140,7 @@ export default function BrowseScreen() {
   // `/learn/[level]` redirects arrive with level/type in the query string.
   // Seed those as facets, then strip the params so remount/clear cannot
   // re-apply a stale seed.
-  const seededLevel = seededLevelFromParams(params.level);
+  const seededLevel = seededLevelFromParams(params.level, levelFacet.maxLevel);
   const seededType = seededTypeFromParams(params.type);
   const lastSeedKeyRef = useRef<string | null>(null);
 
@@ -329,6 +355,8 @@ export default function BrowseScreen() {
       {openFacet ? (
         <FilterDrawer
           facet={openFacet}
+          options={openFacet === 'levels' ? levelFacet.options : undefined}
+          captionForValue={openFacet === 'levels' ? levelFacet.caption : undefined}
           visible
           selected={draft[openFacet]}
           onToggle={handleToggle}

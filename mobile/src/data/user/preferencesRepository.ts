@@ -6,9 +6,9 @@ import {
   serializeHomeLayout,
   type HomeSectionEntry,
 } from '@/core/engagement/homeLayout';
+import { parseLevelList } from '@/core/level/levelState';
 import { isAllowedOpenAiBaseUrl } from '@/data/ai/byokCredential.types';
 import type { CurriculumUpdateSource } from '@/data/curriculum/curriculumManifest.types';
-import { isJlptLevel, type JLPTLevel } from '@/data/curriculum/curriculum.types';
 import {
   isSessionIntensity,
   type SessionIntensity,
@@ -20,7 +20,17 @@ export const PREFERENCE_KEYS = {
   installedCurriculumVersion: 'installed_curriculum_version',
   installedCurriculumContentHash: 'installed_curriculum_content_hash',
   curriculumUpdateSource: 'curriculum_update_source',
+  /** Old JLPT start level. Read only by `convertJlptPreference`, which deletes it; nothing writes it. */
   startingJlptLevel: 'starting_jlpt_level',
+  activeLevel: 'active_level',
+  completedLevels: 'completed_levels',
+  /** The last level whose level-up card was shown. Device only (never synced). */
+  lastLevelCardShown: 'last_level_card_shown',
+  /**
+   * Returning-learner notice: 'pending' until the Home modal is dismissed, then 'seen'. Device only
+   * (never synced).
+   */
+  levelChangeNotice: 'level_change_notice',
   sessionIntensity: 'session_intensity',
   lessonItemCount: 'lesson_item_count',
   onboardingCompleted: 'onboarding_completed',
@@ -98,19 +108,26 @@ export function getCurriculumUpdateSource(
   return null;
 }
 
-export function getStartingJlptLevel(userDb: SQLiteDatabase): JLPTLevel | null {
-  const value = getPreference(userDb, PREFERENCE_KEYS.startingJlptLevel);
-  if (value && isJlptLevel(value)) {
-    return value;
-  }
-  return null;
+/** The level lessons come from now; `null` when unset or not a whole level number. */
+export function getActiveLevel(userDb: SQLiteDatabase): number | null {
+  const value = getPreference(userDb, PREFERENCE_KEYS.activeLevel);
+  return value !== null && /^[1-9]\d*$/.test(value) ? Number(value) : null;
 }
 
-export function setStartingJlptLevel(userDb: SQLiteDatabase, level: JLPTLevel): void {
-  if (!isJlptLevel(level)) {
-    throw new Error(`Invalid JLPT level: ${level}`);
-  }
-  setPreference(userDb, PREFERENCE_KEYS.startingJlptLevel, level);
+export function setActiveLevel(userDb: SQLiteDatabase, level: number): void {
+  setPreference(userDb, PREFERENCE_KEYS.activeLevel, String(level));
+}
+
+/** Completed levels, sorted. A missing or bad value reads as `[]`. */
+export function getCompletedLevels(userDb: SQLiteDatabase): number[] {
+  const value = getPreference(userDb, PREFERENCE_KEYS.completedLevels);
+  return value === null ? [] : (parseLevelList(value) ?? []);
+}
+
+/** Adds `levels` to the completed set. A completed level is never removed. */
+export function addCompletedLevels(userDb: SQLiteDatabase, levels: readonly number[]): void {
+  const merged = [...new Set([...getCompletedLevels(userDb), ...levels])].sort((a, b) => a - b);
+  setPreference(userDb, PREFERENCE_KEYS.completedLevels, JSON.stringify(merged));
 }
 
 export function getSessionIntensity(userDb: SQLiteDatabase): SessionIntensity | null {

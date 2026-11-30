@@ -1386,6 +1386,12 @@ function queryRows(state: MockDatabaseState, sql: string, params: unknown[] = []
     return rows;
   }
 
+  if (/FROM level_jlpt_equivalence/i.test(trimmed)) {
+    return [...(state.tables.get('level_jlpt_equivalence') ?? [])].sort(
+      (left, right) => Number(left.first_level) - Number(right.first_level),
+    );
+  }
+
   if (/FROM reading_passages/i.test(trimmed)) {
     let rows = [...(state.tables.get('reading_passages') ?? [])];
 
@@ -1393,8 +1399,8 @@ function queryRows(state: MockDatabaseState, sql: string, params: unknown[] = []
       return rows.filter((row) => row.id === params[0]);
     }
 
-    if (/WHERE rp\.jlpt_level = \?/i.test(trimmed) || /WHERE jlpt_level = \?/i.test(trimmed)) {
-      rows = rows.filter((row) => row.jlpt_level === params[0]);
+    if (/WHERE rp\.level = \?/i.test(trimmed) || /WHERE level = \?/i.test(trimmed)) {
+      rows = rows.filter((row) => row.level === params[0]);
     }
 
     if (/ORDER BY rp\.sort_order ASC/i.test(trimmed) || /ORDER BY sort_order ASC/i.test(trimmed)) {
@@ -1469,17 +1475,40 @@ function queryRows(state: MockDatabaseState, sql: string, params: unknown[] = []
   if (/FROM items/i.test(trimmed)) {
     let rows = [...(state.tables.get('items') ?? [])];
 
-    // `SELECT DISTINCT jlpt_level FROM items [WHERE item_type = '…']`. Without
-    // this the generic path below returns the whole table, and a level filter
-    // that does nothing would still look green.
-    const distinctLevels = /SELECT DISTINCT jlpt_level/i.exec(trimmed);
-    if (distinctLevels) {
-      const typeFilter = /item_type = '([a-z]+)'/i.exec(trimmed);
-      const scoped = typeFilter
-        ? rows.filter((row) => row.item_type === typeFilter[1])
-        : rows;
-      const levels = new Set(scoped.map((row) => String(row.jlpt_level)));
-      return Array.from(levels).map((jlpt_level) => ({ jlpt_level }));
+    if (/SELECT MAX\(level\) AS max_level FROM items/i.test(trimmed)) {
+      const levels = rows.map((row) => Number(row.level));
+      return [{ max_level: levels.length > 0 ? Math.max(...levels) : null }];
+    }
+
+    if (/GROUP BY level, item_type/i.test(trimmed)) {
+      const counts = new Map<string, { level: number; item_type: string; count: number }>();
+      for (const row of rows) {
+        const key = `${row.level}:${row.item_type}`;
+        const entry = counts.get(key) ?? {
+          level: Number(row.level),
+          item_type: String(row.item_type),
+          count: 0,
+        };
+        entry.count += 1;
+        counts.set(key, entry);
+      }
+      return Array.from(counts.values());
+    }
+
+    // `SELECT level FROM items WHERE id = ?` (same-pattern lookup).
+    if (/^SELECT level FROM items WHERE id = \?$/i.test(trimmed)) {
+      return rows.filter((row) => Number(row.id) === Number(params[0])).map((row) => ({ level: row.level }));
+    }
+
+    // Everything at or below a level, easiest first (lesson candidate pool).
+    if (/WHERE level <= \?/i.test(trimmed)) {
+      return rows
+        .filter((row) => Number(row.level) <= Number(params[0]))
+        .sort(
+          (left, right) =>
+            Number(left.level) - Number(right.level) ||
+            Number(left.sort_order) - Number(right.sort_order),
+        );
     }
 
     // Same-class words of one level, excluding the word itself (conjugation
@@ -1489,7 +1518,7 @@ function queryRows(state: MockDatabaseState, sql: string, params: unknown[] = []
         .filter(
           (row) =>
             row.conjugation_class === params[0] &&
-            row.jlpt_level === params[1] &&
+            row.level === params[1] &&
             Number(row.id) !== Number(params[2]),
         )
         .sort((left, right) => Number(left.sort_order) - Number(right.sort_order));
@@ -1522,16 +1551,17 @@ function queryRows(state: MockDatabaseState, sql: string, params: unknown[] = []
       return rows.filter((row) => row.item_type === params[0]).map((row) => ({ id: row.id }));
     }
 
-    if (/item_type = 'radical'/i.test(trimmed) && /jlpt_level = \?/i.test(trimmed)) {
+    const literalType = /item_type = '([a-z]+)'/i.exec(trimmed);
+    if (literalType && /\blevel = \?/i.test(trimmed)) {
       rows = rows.filter(
-        (row) => row.item_type === 'radical' && row.jlpt_level === params[0],
+        (row) => row.item_type === literalType[1] && row.level === params[0],
       );
-    } else if (/item_type = \?/i.test(trimmed) && /jlpt_level = \?/i.test(trimmed)) {
+    } else if (/item_type = \?/i.test(trimmed) && /\blevel = \?/i.test(trimmed)) {
       rows = rows.filter(
-        (row) => row.item_type === params[0] && row.jlpt_level === params[1],
+        (row) => row.item_type === params[0] && row.level === params[1],
       );
-    } else if (/jlpt_level = \?/i.test(trimmed) && !/item_type = \?/i.test(trimmed)) {
-      rows = rows.filter((row) => row.jlpt_level === params[0]);
+    } else if (/\blevel = \?/i.test(trimmed) && !/item_type = \?/i.test(trimmed)) {
+      rows = rows.filter((row) => row.level === params[0]);
     }
 
     if (/COUNT\(\*\)/i.test(trimmed)) {
@@ -1680,6 +1710,11 @@ export function __mockGetLastImportForceOverwrite() {
 export function __mockSetItems(databaseName: string, rows: Row[]) {
   const state = getDatabaseState(databaseName);
   state.tables.set('items', rows.map((row) => ({ ...row })));
+}
+
+export function __mockSetLevelJlptEquivalence(databaseName: string, rows: Row[]) {
+  const state = getDatabaseState(databaseName);
+  state.tables.set('level_jlpt_equivalence', rows.map((row) => ({ ...row })));
 }
 
 export function __mockSetItemRelationships(databaseName: string, rows: Row[]) {

@@ -12,6 +12,10 @@ import { cn } from '@/utils/cn';
 
 type FilterDrawerProps = {
   facet: BrowseFacetKey;
+  /** Values offered, when they come from data (the level ranges); else `BROWSE_FACET_OPTIONS`. */
+  options?: readonly string[];
+  /** A second line under a value (the level range's JLPT label); display only. */
+  captionForValue?: (value: string) => string | null;
   visible: boolean;
   /** Draft selection — not applied until Apply is pressed. */
   selected: readonly string[];
@@ -32,6 +36,8 @@ type FilterDrawerProps = {
  */
 export function FilterDrawer({
   facet,
+  options: optionsOverride,
+  captionForValue,
   visible,
   selected,
   onToggle,
@@ -42,7 +48,7 @@ export function FilterDrawer({
   isCounting,
 }: FilterDrawerProps) {
   const sheetFrame = useSheetFrame();
-  const options = BROWSE_FACET_OPTIONS[facet];
+  const options = optionsOverride ?? BROWSE_FACET_OPTIONS[facet];
   // Disabled at a zero result count (FR64), and while a recount is in flight
   // so the learner cannot apply against a stale count.
   const applyDisabled = count === 0 || isCounting;
@@ -87,12 +93,14 @@ export function FilterDrawer({
           className="flex-row flex-wrap gap-space-sm">
           {options.map((value) => {
             const isSelected = selected.includes(value);
+            const caption = captionForValue?.(value) ?? null;
+            const label = facetValueLabel(facet, value);
             return (
               <Pressable
                 key={value}
                 accessibilityRole="checkbox"
                 accessibilityState={{ checked: isSelected, disabled: isCounting }}
-                accessibilityLabel={facetValueLabel(facet, value)}
+                accessibilityLabel={caption ? `${label}, ${caption}` : label}
                 disabled={isCounting}
                 onPress={() => onToggle(value)}
                 testID={`browse-filter-option-${facet}-${value}`}
@@ -107,8 +115,11 @@ export function FilterDrawer({
                     'text-body font-ui',
                     isSelected ? 'font-ui-semibold text-brand-text' : 'text-primary',
                   )}>
-                  {facetValueLabel(facet, value)}
+                  {label}
                 </Text>
+                {caption ? (
+                  <Text className="text-caption font-ui text-muted">{caption}</Text>
+                ) : null}
               </Pressable>
             );
           })}

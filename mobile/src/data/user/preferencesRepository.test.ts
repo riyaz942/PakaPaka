@@ -3,11 +3,13 @@ import { openDatabaseAsync } from 'expo-sqlite';
 import { __mockResetSqlite } from '../../../__mocks__/expo-sqlite';
 
 import { defaultHomeLayout } from '@/core/engagement/homeLayout';
-import { isJlptLevel } from '@/data/curriculum/curriculum.types';
 import { migration001Initial } from '@/data/migrations/001_initial';
 import { runMigrations } from '@/data/migrations/migrationRunner';
 import {
+  addCompletedLevels,
   clearOnboardingCompleted,
+  getActiveLevel,
+  getCompletedLevels,
   getAiModel,
   getAiOpenAiBaseUrl,
   getCloudSttOptIn,
@@ -21,7 +23,6 @@ import {
   getShadowModeEnabledAt,
   getShadowModePromptDismissed,
   getShadowModePromptSnoozedUntil,
-  getStartingJlptLevel,
   getReducedMotionEnabled,
   getReviewAutoAdvanceEnabled,
   getThemeMode,
@@ -45,12 +46,12 @@ import {
   setShadowModeEnabledAt,
   setShadowModePromptDismissed,
   setShadowModePromptSnoozedUntil,
-  setStartingJlptLevel,
+  setActiveLevel,
   setThemeMode,
   setVacationStartedAt,
 } from '@/data/user/preferencesRepository';
 
-describe('preferencesRepository JLPT onboarding preferences', () => {
+describe('preferencesRepository level and onboarding preferences', () => {
   beforeEach(() => {
     __mockResetSqlite();
   });
@@ -62,30 +63,59 @@ describe('preferencesRepository JLPT onboarding preferences', () => {
     return db;
   }
 
-  it('round-trips starting_jlpt_level', async () => {
+  it('uses the ladder preference keys', () => {
+    expect(PREFERENCE_KEYS.activeLevel).toBe('active_level');
+    expect(PREFERENCE_KEYS.completedLevels).toBe('completed_levels');
+    expect(PREFERENCE_KEYS.lastLevelCardShown).toBe('last_level_card_shown');
+  });
+
+  it('round-trips active_level', async () => {
     const db = await createUserDb();
 
-    expect(getStartingJlptLevel(db)).toBeNull();
+    expect(getActiveLevel(db)).toBeNull();
 
-    setStartingJlptLevel(db, 'N3');
-    expect(getStartingJlptLevel(db)).toBe('N3');
+    setActiveLevel(db, 14);
+    expect(getActiveLevel(db)).toBe(14);
     expect(
       db.getFirstSync<{ value: string }>(
         'SELECT value FROM user_preferences WHERE key = ?',
-        PREFERENCE_KEYS.startingJlptLevel,
+        PREFERENCE_KEYS.activeLevel,
       )?.value,
-    ).toBe('N3');
+    ).toBe('14');
   });
 
-  it('rejects invalid JLPT levels via isJlptLevel and setStartingJlptLevel', async () => {
+  it('reads an active_level that is not a whole level number as null', async () => {
     const db = await createUserDb();
 
-    expect(isJlptLevel('N5')).toBe(true);
-    expect(isJlptLevel('n5')).toBe(false);
-    expect(isJlptLevel('N0')).toBe(false);
-    expect(isJlptLevel('')).toBe(false);
+    for (const value of ['nonsense', '0', '-3', '2.5', '']) {
+      setPreference(db, PREFERENCE_KEYS.activeLevel, value);
+      expect(getActiveLevel(db)).toBeNull();
+    }
+  });
 
-    expect(() => setStartingJlptLevel(db, 'N6' as 'N5')).toThrow('Invalid JLPT level');
+  it('reads completed_levels as [] when it is missing or not a level list', async () => {
+    const db = await createUserDb();
+    expect(getCompletedLevels(db)).toEqual([]);
+
+    for (const value of ['nonsense', '{"a":1}', '["1"]', '[1.5]', '[0]']) {
+      setPreference(db, PREFERENCE_KEYS.completedLevels, value);
+      expect(getCompletedLevels(db)).toEqual([]);
+    }
+  });
+
+  it('addCompletedLevels keeps a sorted union with no repeats', async () => {
+    const db = await createUserDb();
+
+    addCompletedLevels(db, [10, 2]);
+    addCompletedLevels(db, [2, 9]);
+
+    expect(getCompletedLevels(db)).toEqual([2, 9, 10]);
+    expect(
+      db.getFirstSync<{ value: string }>(
+        'SELECT value FROM user_preferences WHERE key = ?',
+        PREFERENCE_KEYS.completedLevels,
+      )?.value,
+    ).toBe('[2,9,10]');
   });
 
   it('reads onboarding_completed as false when unset', async () => {

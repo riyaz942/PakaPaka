@@ -2,14 +2,23 @@ import * as SecureStore from 'expo-secure-store';
 import { openDatabaseAsync, type SQLiteDatabase } from 'expo-sqlite';
 import * as pako from 'pako';
 
-import { __mockResetSqlite, __mockSetItems } from '../../../__mocks__/expo-sqlite';
+import {
+  __mockResetSqlite,
+  __mockSetItems,
+  __mockSetLevelJlptEquivalence,
+} from '../../../__mocks__/expo-sqlite';
 
 import { buildBackupBundle, serializeBackupBundle } from '@/core/backup/backupSerializer';
 import type { BackupBundle, BackupData } from '@/core/backup/backup.types';
 import { migrations } from '@/data/migrations';
 import { runMigrations } from '@/data/migrations/migrationRunner';
 import { exportBackup } from '@/data/user/exportBackup';
-import { getPreference, setPreference } from '@/data/user/preferencesRepository';
+import {
+  getActiveLevel,
+  getCompletedLevels,
+  getPreference,
+  setPreference,
+} from '@/data/user/preferencesRepository';
 import { eraseLocalData, previewRestore, restoreBackup } from '@/data/user/restoreBackup';
 import { subscribeFuriganaOverrides } from '@/data/user/furiganaOverrideEvents';
 import {
@@ -118,6 +127,8 @@ async function createUserDb(
 ): Promise<SQLiteDatabase> {
   const userDb = await openDatabaseAsync('user.db');
   expect(runMigrations(userDb, migrations).ok).toBe(true);
+  // The mock has no ATTACH: curriculum tables live on this handle, so tests pass it as both
+  // curriculumDb and userDb.
   __mockSetItems('user.db', items);
   return userDb;
 }
@@ -246,7 +257,7 @@ describe('previewRestore', () => {
   it('fails an unsupported formatVersion', async () => {
     const userDb = await createUserDb();
     writeRawFixture(
-      pako.gzip(JSON.stringify({ ...makeBundle(), formatVersion: 2 })),
+      pako.gzip(JSON.stringify({ ...makeBundle(), formatVersion: 3 })),
     );
 
     const result = await previewRestore(userDb, BACKUP_URI);
@@ -315,6 +326,98 @@ describe('restoreBackup', () => {
     resetMockFileSystem();
   });
 
+  /** One kanji per level 1–4; N5 = levels 1–2, N4 = levels 3–4. */
+  const LADDER_ITEMS = [
+    { id: 1, item_type: 'kanji', slug: 'sun', level: 1, sort_order: 1 },
+    { id: 2, item_type: 'vocabulary', slug: 'nichiyoubi', level: 1, sort_order: 2 },
+    { id: 3, item_type: 'kanji', slug: 'moon', level: 2, sort_order: 1 },
+    { id: 4, item_type: 'kanji', slug: 'fire', level: 3, sort_order: 1 },
+    { id: 5, item_type: 'kanji', slug: 'water', level: 4, sort_order: 1 },
+  ];
+
+  async function createLadderUserDb(): Promise<SQLiteDatabase> {
+    const userDb = await createUserDb(LADDER_ITEMS);
+    __mockSetLevelJlptEquivalence('user.db', [
+      { jlpt: 'N5', first_level: 1, last_level: 2 },
+      { jlpt: 'N4', first_level: 3, last_level: 4 },
+    ]);
+    // What the start-up conversion wrote on this device before the restore.
+    setPreference(userDb, 'active_level', '1');
+    return userDb;
+  }
+
+  // Review Focus 1: an old backup has starting_jlpt_level and no active_level.
+  it('restores a format 1 backup of an N4 user and opens at the N4 level, not level 1', async () => {
+    const userDb = await createLadderUserDb();
+    writeRawFixture(
+      pako.gzip(
+        JSON.stringify({
+          ...makeBundle({
+            userPreferences: [
+              { key: 'starting_jlpt_level', value: 'N4', updatedAt: '2026-08-01T00:00:00.000Z' },
+            ],
+            srsStates: [srsRow('sun', 'kanji', '2026-08-05T00:00:00.000Z')],
+          }),
+          formatVersion: 1,
+        }),
+      ),
+    );
+
+    const preview = await previewOrThrow(userDb);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
+
+    expect(getActiveLevel(userDb)).toBe(3);
+    expect(getCompletedLevels(userDb)).toEqual([1]);
+    expect(getPreference(userDb, 'starting_jlpt_level')).toBeNull();
+  });
+
+  it('restores a format 2 backup with its own active level as it is', async () => {
+    const userDb = await createLadderUserDb();
+    writeBackupFixture(
+      makeBundle({
+        userPreferences: [
+          { key: 'active_level', value: '4', updatedAt: '2026-08-01T00:00:00.000Z' },
+          { key: 'completed_levels', value: '[2]', updatedAt: '2026-08-01T00:00:00.000Z' },
+        ],
+      }),
+    );
+
+    const preview = await previewOrThrow(userDb);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
+
+    expect(getActiveLevel(userDb)).toBe(4);
+    expect(getCompletedLevels(userDb)).toEqual([2]);
+  });
+
+  it('rolls the restore back when the level conversion fails', async () => {
+    const userDb = await createLadderUserDb();
+    setPreference(userDb, 'theme_mode', 'dark');
+    writeBackupFixture(
+      makeBundle({
+        userPreferences: [
+          { key: 'theme_mode', value: 'light', updatedAt: '2026-08-01T00:00:00.000Z' },
+        ],
+      }),
+    );
+    const brokenCurriculumDb = {
+      getFirstSync: () => {
+        throw new Error('disk I/O error');
+      },
+      getAllSync: () => {
+        throw new Error('disk I/O error');
+      },
+    } as unknown as SQLiteDatabase;
+
+    const preview = await previewOrThrow(userDb);
+    const result = restoreBackup(brokenCurriculumDb, userDb, preview, 'settings');
+
+    expect(result.ok).toBe(false);
+    if (result.ok) return;
+    expect(result.error.code).toBe('BACKUP_RESTORE_FAILED');
+    expect(getPreference(userDb, 'theme_mode')).toBe('dark');
+    expect(getActiveLevel(userDb)).toBe(1);
+  });
+
   it('replaces current progress instead of merging it', async () => {
     const userDb = await createUserDb();
     // Item 1 (sun) has progress here; the backup only knows item 2.
@@ -330,7 +433,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    const result = restoreBackup(userDb, preview, 'settings');
+    const result = restoreBackup(userDb, userDb, preview, 'settings');
 
     expect(result.ok).toBe(true);
     const srsStates = rows(userDb, 'srs_states');
@@ -353,7 +456,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     const studyStatus = rows(userDb, 'item_study_status');
     expect(studyStatus).toHaveLength(1);
@@ -373,7 +476,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    const result = restoreBackup(userDb, preview, 'settings');
+    const result = restoreBackup(userDb, userDb, preview, 'settings');
 
     expect(result.ok).toBe(true);
     if (!result.ok) return;
@@ -399,7 +502,7 @@ describe('restoreBackup', () => {
     writeBackupFixture(makeBundle({}, { includesConversations: false }));
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(rows(userDb, 'ai_sessions')).toHaveLength(0);
     expect(rows(userDb, 'ai_messages')).toHaveLength(0);
@@ -443,7 +546,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     const sessions = rows(userDb, 'ai_sessions');
     expect(sessions).toHaveLength(1);
@@ -480,7 +583,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(rows(userDb, 'streaks')).toEqual([
       {
@@ -507,7 +610,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(rows(userDb, 'user_grammar_answers')).toEqual([
       { item_id: 3, sentence_key: 'S1', answer_text: 'A1', created_at: '2026-10-13T00:00:00.000Z' },
@@ -529,7 +632,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    const result = restoreBackup(userDb, preview, 'settings');
+    const result = restoreBackup(userDb, userDb, preview, 'settings');
 
     expect(result.ok).toBe(true);
     if (!result.ok) return;
@@ -550,7 +653,7 @@ describe('restoreBackup', () => {
     writeBackupFixture(makeBundle({}));
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(rows(userDb, 'lesson_opt_ins')).toEqual([]);
   });
@@ -570,7 +673,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(rows(userDb, 'furigana_overrides')[0].item_id).toBe('2');
   });
@@ -592,7 +695,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(getPreference(userDb, 'installed_curriculum_version')).toBe('2.0.0');
     expect(getPreference(userDb, 'installed_curriculum_content_hash')).toBe('this-device-hash');
@@ -606,7 +709,7 @@ describe('restoreBackup', () => {
     writeBackupFixture(makeBundle({}, { exportedAt: '2026-08-09T10:00:00.000Z' }));
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(getPreference(userDb, 'last_backed_up_at')).toBe('2026-08-09T10:00:00.000Z');
   });
@@ -622,7 +725,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(getPreference(userDb, 'onboarding_completed')).toBe('true');
   });
@@ -639,7 +742,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'onboarding').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'onboarding').ok).toBe(true);
 
     expect(getPreference(userDb, 'onboarding_completed')).toBeNull();
     expect(getPreference(userDb, 'onboarding_path')).toBe('import');
@@ -663,7 +766,7 @@ describe('restoreBackup', () => {
     const preview = await previewOrThrow(userDb);
     expect(preview.summary.unmatchedPassageCount).toBe(1);
 
-    const result = restoreBackup(userDb, preview, 'settings');
+    const result = restoreBackup(userDb, userDb, preview, 'settings');
     expect(result.ok).toBe(true);
 
     const practice = rows(userDb, 'passage_practice_results');
@@ -677,7 +780,7 @@ describe('restoreBackup', () => {
     writeBackupFixture(makeBundle({}, { schemaVersion: 5 }));
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(rows(userDb, 'schema_migrations')).toHaveLength(before);
   });
@@ -694,7 +797,7 @@ describe('restoreBackup', () => {
     );
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(rows(userDb, 'card_seen')).toHaveLength(0);
     expect(rows(userDb, 'item_study_status')).toHaveLength(1);
@@ -725,7 +828,7 @@ describe('restoreBackup', () => {
       return realRunSync(sql, ...params);
     }) as typeof userDb.runSync);
 
-    const result = restoreBackup(userDb, preview, 'settings');
+    const result = restoreBackup(userDb, userDb, preview, 'settings');
 
     expect(insertCount).toBe(1);
     expect(result.ok).toBe(false);
@@ -749,7 +852,7 @@ describe('restoreBackup', () => {
     writeBackupFixture(makeBundle());
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
 
     expect(setSpy).not.toHaveBeenCalled();
     expect(deleteSpy).not.toHaveBeenCalled();
@@ -770,7 +873,7 @@ describe('restoreBackup', () => {
     const unsubscribe = subscribeFuriganaOverrides(listener);
 
     const preview = await previewOrThrow(userDb);
-    expect(restoreBackup(userDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(userDb, userDb, preview, 'settings').ok).toBe(true);
     expect(listener).toHaveBeenCalled();
 
     unsubscribe();
@@ -822,6 +925,30 @@ describe('eraseLocalData', () => {
     expect(eraseLocalData(userDb).ok).toBe(true);
 
     expect(rows(userDb, 'sync_base')).toHaveLength(0);
+  });
+
+  it('eraseLocalData keeps sync_base when asked', async () => {
+    const userDb = await createUserDb();
+    userDb.runSync(
+      `INSERT INTO srs_states (item_id, stability, difficulty, due_date, fsrs_state, reps, lapses,
+         learning_steps, is_burned, srs_stage_label, last_reviewed_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      1, 1, 1, '2026-08-01T00:00:00.000Z', 'review', 1, 0, 0, 0, 'apprentice', null,
+      '2026-08-01T00:00:00.000Z',
+    );
+    userDb.runSync(
+      'INSERT INTO sync_base (id, revision, data_json) VALUES (?, ?, ?)',
+      1,
+      3,
+      JSON.stringify(emptyData()),
+    );
+
+    expect(eraseLocalData(userDb, { keepSyncBase: true }).ok).toBe(true);
+
+    const base = rows(userDb, 'sync_base');
+    expect(base).toHaveLength(1);
+    expect((base[0] as { revision: number }).revision).toBe(3);
+    expect(rows(userDb, 'srs_states')).toHaveLength(0);
   });
 
   it('notifies furigana override subscribers', async () => {
@@ -896,7 +1023,7 @@ describe('export → restore round trip', () => {
 
     const preview = await previewOrThrow(targetDb, exported.value.fileUri!);
     expect(preview.summary.unmatchedSlugCount).toBe(0);
-    expect(restoreBackup(targetDb, preview, 'settings').ok).toBe(true);
+    expect(restoreBackup(targetDb, targetDb, preview, 'settings').ok).toBe(true);
 
     expect(getPreference(targetDb, 'theme_mode')).toBe('dark');
     expect(getPreference(targetDb, 'session_intensity')).toBe('standard');

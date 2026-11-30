@@ -12,6 +12,7 @@ import {
 } from '@/core/backup/backup.types';
 import { buildItemRefToIdMap, itemRefKey, resolveItemRefToId } from '@/core/backup/slugResolver';
 import { CURRICULUM_ATTACH_ALIAS } from '@/data/database';
+import { convertJlptPreference } from '@/data/level/convertJlptPreference';
 import { readBackupFile } from '@/data/user/backupFile';
 import { notifyFuriganaOverridesChanged } from '@/data/user/furiganaOverrideEvents';
 import {
@@ -701,8 +702,15 @@ const ERASE_FAILED_USER_MESSAGE =
  * device's curriculum install state (same rule as restore). Secure storage
  * (BYOK keys, tokens) and `curriculum.db` are untouched. It leaves onboarding
  * unfinished, so the app starts over.
+ *
+ * `sync_base` goes too, unless `keepSyncBase` is set. The signed-in "Clear
+ * progress" keeps it: it marks a replace on top of the existing revision, so the
+ * revision must survive the erase.
  */
-export function eraseLocalData(userDb: SQLiteDatabase): Result<void, AppError> {
+export function eraseLocalData(
+  userDb: SQLiteDatabase,
+  options?: { keepSyncBase?: boolean },
+): Result<void, AppError> {
   try {
     userDb.withTransactionSync(() => {
       const preserved = preservedPreferenceKeys().map((key) => ({
@@ -717,7 +725,7 @@ export function eraseLocalData(userDb: SQLiteDatabase): Result<void, AppError> {
         userDb.runSync(`DELETE FROM ${table}`);
       }
       // The sync base describes the data just erased.
-      userDb.runSync('DELETE FROM sync_base');
+      if (!options?.keepSyncBase) userDb.runSync('DELETE FROM sync_base');
       for (const { key, value } of preserved) {
         if (value !== null) setPreference(userDb, key, value);
       }
@@ -739,8 +747,12 @@ export function eraseLocalData(userDb: SQLiteDatabase): Result<void, AppError> {
  * bundle inside one transaction (AC2). Merging two FSRS histories has no
  * correct answer, so this never merges. `curriculum.db`, `schema_migrations`
  * and secure storage are untouched.
+ *
+ * The level conversion runs in the same transaction (spec §7.9): an old file
+ * has `starting_jlpt_level` and no `active_level`. If it fails, nothing is restored.
  */
 export function restoreBackup(
+  curriculumDb: SQLiteDatabase,
   userDb: SQLiteDatabase,
   preview: BackupPreview,
   origin: RestoreOrigin,
@@ -749,6 +761,9 @@ export function restoreBackup(
     let result: RestoreBackupResult | undefined;
     userDb.withTransactionSync(() => {
       result = writeRestore(userDb, preview.bundle, origin);
+      const converted = convertJlptPreference(curriculumDb, userDb);
+      // A throw is how withTransactionSync rolls back; the catch below turns it into a Result.
+      if (!converted.ok) throw new Error(converted.error.message);
     });
     if (!result) {
       return failure(

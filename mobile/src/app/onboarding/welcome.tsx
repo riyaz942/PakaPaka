@@ -1,42 +1,33 @@
 import { router } from 'expo-router';
-import React, { useMemo, useState } from 'react';
+import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 
 import { OnboardingStep } from '@/components/common/OnboardingStep';
 import { FadeSlideIn } from '@/components/common/FadeSlideIn';
-import { JlptLevelPicker } from '@/components/onboarding/JlptLevelPicker';
 import { LevelPathCard } from '@/components/onboarding/LevelPathCard';
-import { JLPT_LEVELS, type JLPTLevel } from '@/data/curriculum/curriculum.types';
-import { listLevelsWithContent } from '@/data/curriculum/itemRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
-import { setOnboardingPath, setStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { setActiveLevel, setOnboardingPath } from '@/data/user/preferencesRepository';
 import { supportsThirdPartyImport } from '@/platform/capabilities';
 
+type StartChoice = 'beginner' | 'some';
+
+/**
+ * Two level choices (spec §7.8): "New to Japanese" starts at level 1; "I know some Japanese" goes
+ * to placement, which suggests a start level. No exam level is asked or stored.
+ */
 export default function WelcomeScreen() {
-  const { curriculumDb, userDb } = useDatabase();
-  const [showLevelPicker, setShowLevelPicker] = useState(false);
-  const [selectedLevel, setSelectedLevel] = useState<JLPTLevel | null>(null);
-
-  // Starting on a level with no authored content leaves the placement check
-  // nothing to ask about, so it is not offered.
-  const emptyLevels = useMemo(() => {
-    const withContent = new Set(listLevelsWithContent(curriculumDb));
-    return JLPT_LEVELS.filter((level) => !withContent.has(level));
-  }, [curriculumDb]);
-
-  const handleBeginner = () => {
-    setStartingJlptLevel(userDb, 'N5');
-    setOnboardingPath(userDb, 'beginner');
-    router.push('/onboarding/intensity');
-  };
+  const { userDb } = useDatabase();
+  const [choice, setChoice] = useState<StartChoice | null>(null);
 
   const handleContinue = () => {
-    if (!selectedLevel) {
+    if (choice === 'beginner') {
+      setActiveLevel(userDb, 1);
+      setOnboardingPath(userDb, 'beginner');
+    } else if (choice === 'some') {
+      setOnboardingPath(userDb, 'manual');
+    } else {
       return;
     }
-
-    setStartingJlptLevel(userDb, selectedLevel);
-    setOnboardingPath(userDb, 'manual');
     router.push('/onboarding/intensity');
   };
 
@@ -49,14 +40,15 @@ export default function WelcomeScreen() {
       primaryAction={{
         label: 'Continue',
         onPress: handleContinue,
-        disabled: !selectedLevel,
+        disabled: choice === null,
       }}>
       <View className="gap-space-sm">
         <FadeSlideIn index={0}>
           <LevelPathCard
-            title="I'm new to Japanese"
-            description="Start from zero — radicals, first kanji, and grammar foundations. Your first lesson is minutes away."
-            onPress={handleBeginner}
+            title="New to Japanese"
+            description="Start at level 1 — radicals, first kanji, and grammar foundations. Your first lesson is minutes away."
+            selected={choice === 'beginner'}
+            onPress={() => setChoice('beginner')}
             testID="path-beginner"
           />
         </FadeSlideIn>
@@ -64,22 +56,11 @@ export default function WelcomeScreen() {
         <FadeSlideIn index={1}>
           <LevelPathCard
             title="I know some Japanese"
-            description="Pick your JLPT level and take a 1-minute check — we'll skip what you already know."
-            selected={showLevelPicker}
-            onPress={() => {
-              setShowLevelPicker(true);
-              setSelectedLevel(null);
-            }}
-            testID="path-intermediate">
-            {showLevelPicker ? (
-              <JlptLevelPicker
-                selectedLevel={selectedLevel}
-                onSelect={setSelectedLevel}
-                disabledLevels={emptyLevels}
-                testID="jlpt-picker"
-              />
-            ) : null}
-          </LevelPathCard>
+            description="Take a 1-minute check — we'll suggest a start level and skip what you already know."
+            selected={choice === 'some'}
+            onPress={() => setChoice('some')}
+            testID="path-intermediate"
+          />
         </FadeSlideIn>
 
         <FadeSlideIn index={2}>

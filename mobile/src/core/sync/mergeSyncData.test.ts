@@ -323,6 +323,34 @@ describe('withCarriedRows and mergeSyncData', () => {
     expect(result.merged?.srsStates).toEqual([srs('a', 2, T2), srs('b', 2, T3)]);
   });
 
+  describe('the other device cleared its progress (remote is empty)', () => {
+    const base = data({ srsStates: [srs('a', 1), srs('b', 1)] });
+
+    it('an unchanged device clears itself with no conflict', () => {
+      const result = mergeSyncData({ base, local: base, remote: data({}) }, null);
+      expect(result.conflicts).toEqual([]);
+      expect(result.merged?.srsStates).toEqual([]);
+    });
+
+    it('a changed row is one item conflict with no remote row; the unchanged row is gone', () => {
+      const local = data({ srsStates: [srs('a', 2, T2), srs('b', 1)] });
+      const input = { base, local, remote: data({}) };
+
+      const result = mergeSyncData(input, null);
+      expect(result.conflicts).toEqual([
+        { kind: 'item', item: item('a'), localUpdatedAt: T2, remoteUpdatedAt: null },
+      ]);
+      expect(result.merged).toBeNull();
+      expect(mergeSyncData(input, 'local').merged?.srsStates).toEqual([srs('a', 2, T2)]);
+    });
+
+    it('choice remote removes the changed item too', () => {
+      const local = data({ srsStates: [srs('a', 2, T2), srs('b', 1)] });
+      const { merged } = mergeSyncData({ base, local, remote: data({}) }, 'remote');
+      expect(merged?.srsStates).toEqual([]);
+    });
+  });
+
   it('conflicts and no choice → merged is null', () => {
     const result = mergeSyncData(conflictCase(), null);
     expect(result.conflicts).toHaveLength(1);

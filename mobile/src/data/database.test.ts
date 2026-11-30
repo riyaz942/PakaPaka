@@ -4,13 +4,19 @@ import {
   __mockClearImportedAssets,
   __mockGetImportedAssetDatabase,
   __mockResetSqlite,
+  __mockSetItems,
+  __mockSetLevelJlptEquivalence,
 } from '../../__mocks__/expo-sqlite';
 
 import { initializeDatabases } from '@/data/database';
 import { migrations } from '@/data/migrations';
+import { runMigrations } from '@/data/migrations/migrationRunner';
 import {
+  getActiveLevel,
+  getPreference,
   PREFERENCE_KEYS,
   setCurriculumInstallMetadata,
+  setPreference,
 } from '@/data/user/preferencesRepository';
 
 const CURRICULUM_ASSET = require('@/assets/curriculum-seed/curriculum.db');
@@ -18,6 +24,28 @@ const CURRICULUM_ASSET = require('@/assets/curriculum-seed/curriculum.db');
 describe('initializeDatabases', () => {
   beforeEach(() => {
     __mockResetSqlite();
+  });
+
+  it('converts a stored JLPT start level once the curriculum is attached', async () => {
+    const before = await sqlite.openDatabaseAsync('user.db');
+    expect(runMigrations(before, migrations).ok).toBe(true);
+    setPreference(before, PREFERENCE_KEYS.startingJlptLevel, 'N4');
+    __mockSetItems('curriculum.db', [
+      { id: 1, item_type: 'kanji', level: 1, slug: 'one', sort_order: 1 },
+      { id: 2, item_type: 'kanji', level: 2, slug: 'two', sort_order: 1 },
+      { id: 3, item_type: 'kanji', level: 3, slug: 'three', sort_order: 1 },
+    ]);
+    __mockSetLevelJlptEquivalence('curriculum.db', [
+      { jlpt: 'N5', first_level: 1, last_level: 1 },
+      { jlpt: 'N4', first_level: 2, last_level: 2 },
+    ]);
+
+    const result = await initializeDatabases();
+
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(getActiveLevel(result.value.userDb)).toBe(2);
+    expect(getPreference(result.value.userDb, PREFERENCE_KEYS.startingJlptLevel)).toBeNull();
   });
 
   it('imports the bundled curriculum asset and migrates user.db', async () => {

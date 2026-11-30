@@ -22,9 +22,17 @@ describe("checkSyncEnvelope", () => {
     expect(await checkSyncEnvelope(await gzip(`${text}}}`))).toBe(false);
   });
 
-  it("formatVersion 2 → false", async () => {
+  // Level ladder (spec §7.9): the new app writes format 2; old apps still write format 1.
+  it("formatVersion 2 → true", async () => {
     const text = HEAD.replace('"formatVersion":1', '"formatVersion":2');
-    expect(await checkSyncEnvelope(await gzip(`${text}}}`))).toBe(false);
+    expect(await checkSyncEnvelope(await gzip(`${text}}}`))).toBe(true);
+  });
+
+  it("formatVersion 3, 12 or 0 → false", async () => {
+    for (const version of ["3", "12", "0"]) {
+      const text = HEAD.replace('"formatVersion":1', `"formatVersion":${version}`);
+      expect(await checkSyncEnvelope(await gzip(`${text}}}`))).toBe(false);
+    }
   });
 
   it("other JSON → false", async () => {

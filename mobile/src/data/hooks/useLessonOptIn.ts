@@ -1,6 +1,5 @@
 import { useCallback, useMemo, useState } from 'react';
 
-import { JLPT_LEVELS } from '@/data/curriculum/curriculum.types';
 import { getOptInPoolForItems } from '@/data/curriculum/itemRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import { listStudyStatusesForItems } from '@/data/user/itemStudyStatusRepository';
@@ -9,15 +8,16 @@ import {
   listLessonOptInIds,
   removeLessonOptIn,
 } from '@/data/user/lessonOptInRepository';
-import { getStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { getActiveLevel } from '@/data/user/preferencesRepository';
 import { getSrsStatesForItems } from '@/data/user/srsStateRepository';
 
 export type LessonOptInOffer = {
   itemId: string;
   /**
    * Items the opt-in adds to the lesson pool: the item itself plus the
-   * components above the learner's level that it cannot be taught without —
-   * 昨 costs 昨 and its N4 radical 乍, but not 日, which N5 already teaches.
+   * components above the active level that it cannot be taught without —
+   * 昨 (level 9) costs 昨 and its level-7 radical 乍, but not 日, which level 1
+   * already teaches.
    */
   extraItemCount: number;
   isOptedIn: boolean;
@@ -46,11 +46,11 @@ export function useLessonOptIn(itemIds: string[]): {
       return result;
     }
 
-    const learnerLevelIndex = JLPT_LEVELS.indexOf(getStartingJlptLevel(userDb) ?? 'N5');
+    const activeLevel = getActiveLevel(userDb) ?? 1;
 
     for (const itemId of ids) {
       const aheadOfLearner = getOptInPoolForItems(curriculumDb, [itemId]).filter(
-        (item) => JLPT_LEVELS.indexOf(item.jlptLevel) > learnerLevelIndex,
+        (item) => item.level > activeLevel,
       );
       const aheadIds = aheadOfLearner.map((item) => item.id);
       // "Already started" has the same two-part definition the lesson planner

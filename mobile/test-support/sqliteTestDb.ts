@@ -171,3 +171,16 @@ export async function seedCurriculum(
     await db.runAsync('INSERT INTO curriculum.curriculum_metadata (version) VALUES (?)', content.version);
   }
 }
+
+/**
+ * A read-only handle on a real curriculum database file (for example the compiled
+ * `assets/curriculum-seed/curriculum.db`), in memory. Only the sync read methods exist.
+ */
+export async function openTestCurriculumDb(bytes: Uint8Array): Promise<TestDb> {
+  sqlJs ??= loadSqlJs();
+  const db = new (await sqlJs).Database(bytes);
+  return {
+    getAllSync: (source: string, ...params: unknown[]) => allRows(db, source, params),
+    getFirstSync: (source: string, ...params: unknown[]) => allRows(db, source, params)[0] ?? null,
+  } as unknown as TestDb;
+}

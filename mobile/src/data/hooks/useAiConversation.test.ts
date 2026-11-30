@@ -20,8 +20,9 @@ jest.mock('@/data/hooks/useDatabase', () => ({
   useDatabase: () => ({ userDb }),
 }));
 
+let mockActiveLevel: number | null = 1;
 jest.mock('@/data/user/preferencesRepository', () => ({
-  getStartingJlptLevel: () => 'N5',
+  getActiveLevel: () => mockActiveLevel,
 }));
 
 let mockSession: AiSessionRecord | null = null;
@@ -60,6 +61,7 @@ function message(id: string, role: 'user' | 'assistant', content: string): ChatM
 }
 
 beforeEach(() => {
+  mockActiveLevel = 1;
   mockSession = session();
   mockMessages = [];
   mockGetSession.mockReset();
@@ -89,6 +91,28 @@ describe('useAiConversation', () => {
     expect(result.current.messages.map((m) => m.content)).toEqual(['こんにちは', 'はい。']);
     expect(result.current.error).toBeNull();
     expect(result.current.isStreaming).toBe(false);
+  });
+
+  it('steers the scene by the active level (level 12 gets the N4-band budget)', async () => {
+    mockActiveLevel = 12;
+    const { result } = renderHook(() => useAiConversation('s1'));
+
+    await act(async () => {
+      await result.current.send('こんにちは');
+    });
+
+    expect(mockStream.mock.calls[0][1].systemPrompt).toContain('Aim for roughly 10 exchanges');
+  });
+
+  it('steers a learner with no active level as level 1', async () => {
+    mockActiveLevel = null;
+    const { result } = renderHook(() => useAiConversation('s1'));
+
+    await act(async () => {
+      await result.current.send('こんにちは');
+    });
+
+    expect(mockStream.mock.calls[0][1].systemPrompt).toContain('Aim for roughly 8 exchanges');
   });
 
   it('refuses to send into a session that already ended', async () => {

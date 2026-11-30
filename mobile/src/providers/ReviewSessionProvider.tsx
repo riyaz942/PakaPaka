@@ -18,6 +18,7 @@ import type {
 import type { ItemType } from '@/data/curriculum/itemRepository';
 import { useDatabase } from '@/data/hooks/useDatabase';
 import { useReviewQueue } from '@/data/hooks/useReviewQueue';
+import { refreshLevelProgress } from '@/data/level/levelGate';
 import { addDailyLoad, getDailyLoad, todayKey } from '@/data/user/cognitiveLoadRepository';
 import { resolveDailyGoalTarget } from '@/data/user/goalRingRepository';
 import { addGrammarAnswer, setGrammarSentenceHistory } from '@/data/user/grammarAnswerRepository';
@@ -248,7 +249,10 @@ export function ReviewSessionProvider({ children }: Props) {
       durationSnapshotRef.current = now - sessionStartRef.current;
       sessionEndAtRef.current = now;
     }
-  }, [isComplete]);
+    // Level gate (spec §7.4). Queued as a microtask so it runs after the last grade's SRS write,
+    // which applyItemGrade queued earlier. A failure is not shown: Home focus refreshes again.
+    void Promise.resolve().then(() => refreshLevelProgress(curriculumDb, userDb));
+  }, [curriculumDb, isComplete, userDb]);
 
   const prefetchBuffer = workingQueue
     .slice(cursor + 1, cursor + 1 + MAX_PREFETCH)

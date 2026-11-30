@@ -47,7 +47,7 @@ const baseItem: CurriculumItemDetail = {
   id: '10',
   slug: 'day',
   itemType: 'kanji',
-  jlptLevel: 'N5',
+  level: 1,
   primaryForm: '日',
   furigana: null,
   meaning: 'day',

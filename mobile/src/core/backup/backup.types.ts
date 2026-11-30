@@ -227,7 +227,8 @@ export type BackupEnvelopeInput = {
 
 export type BackupEnvelope = BackupEnvelopeInput & {
   format: 'pakapaka-backup';
-  formatVersion: 1;
+  /** A format 1 file (before the level ladder) is read as 2; see `backupSerializer.ts`. */
+  formatVersion: 2;
 };
 
 export type BackupBundle = BackupEnvelope & {

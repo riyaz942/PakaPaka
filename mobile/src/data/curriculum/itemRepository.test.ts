@@ -16,7 +16,6 @@ import {
 } from '../../../__mocks__/expo-sqlite';
 
 import {
-  countItemsByLevel,
   countItemsByLevelAndType,
   findItemsByAcceptedAnswer,
   getAcceptedAnswers,
@@ -42,7 +41,6 @@ import {
   listItemIdsByType,
   listItemsByLevelAndType,
   listLessonCandidatePool,
-  listLevelsWithContent,
   listReadOnceGrammarIds,
   listSamePatternWords,
 } from '@/data/curriculum/itemRepository';
@@ -65,7 +63,7 @@ function buildN5Items() {
       items.push({
         id,
         item_type: itemType,
-        jlpt_level: 'N5',
+        level: 1,
         slug: `${itemType}-${id}`,
         primary_form: `${itemType}-${id}`,
         meaning: `meaning-${id}`,
@@ -90,7 +88,7 @@ describe('itemRepository', () => {
     __mockSetItems('curriculum.db.test', buildN5Items());
 
     for (const itemType of ITEM_TYPES) {
-      const items = listItemsByLevelAndType(db, 'N5', itemType);
+      const items = listItemsByLevelAndType(db, 1, itemType);
       expect(items).toHaveLength(N5_COUNTS[itemType]);
       expect(items[0]?.itemType).toBe(itemType);
       expect(items[0]?.sortOrder).toBe(1);
@@ -98,61 +96,13 @@ describe('itemRepository', () => {
     }
   });
 
-  it('reports only levels with grammar as having content, skipping the derived skeleton', async () => {
-    const db = await openDatabaseAsync('curriculum.db.test');
-    __mockSetItems('curriculum.db.test', [
-      ...buildN5Items(),
-      // N3/N2/N1 ship radicals, kanji and derived vocabulary and no grammar at
-      // all, so starting onboarding there would drop the learner into a level
-      // with no lessons to explain anything (plan v2 Phase D).
-      {
-        id: 902,
-        item_type: 'vocabulary',
-        jlpt_level: 'N3',
-        slug: 'v-anpo',
-        primary_form: '安保',
-        meaning: 'security',
-        mnemonic_text: null,
-        visual_mnemonic_url: null,
-        sort_order: 1,
-      },
-      {
-        id: 900,
-        item_type: 'kanji',
-        jlpt_level: 'N3',
-        slug: 'copy',
-        primary_form: '写',
-        meaning: 'copy',
-        mnemonic_text: null,
-        visual_mnemonic_url: null,
-        sort_order: 1,
-      },
-      {
-        id: 901,
-        item_type: 'radical',
-        jlpt_level: 'N3',
-        slug: 'katahen',
-        primary_form: '方',
-        meaning: 'direction',
-        mnemonic_text: null,
-        visual_mnemonic_url: null,
-        sort_order: 1,
-      },
-    ]);
-
-    expect(listLevelsWithContent(db)).toEqual(['N5']);
-  });
-
-  it('returns count by level and type without loading full lists', async () => {
+  it('returns the count by level and type', async () => {
     const db = await openDatabaseAsync('curriculum.db.test');
     __mockSetItems('curriculum.db.test', buildN5Items());
 
     for (const itemType of ITEM_TYPES) {
-      expect(countItemsByLevelAndType(db, 'N5', itemType)).toBe(N5_COUNTS[itemType]);
+      expect(countItemsByLevelAndType(db, 1, itemType)).toBe(N5_COUNTS[itemType]);
     }
-
-    const batchCounts = countItemsByLevel(db, 'N5');
-    expect(batchCounts).toEqual(N5_COUNTS);
   });
 
   it('returns required parent labels for single and batched kanji ids', async () => {
@@ -162,7 +112,7 @@ describe('itemRepository', () => {
       {
         id: 1,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'sun',
         primary_form: '日',
         meaning: 'sun',
@@ -173,7 +123,7 @@ describe('itemRepository', () => {
       {
         id: 10,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'day',
         primary_form: '日',
         meaning: 'day',
@@ -184,7 +134,7 @@ describe('itemRepository', () => {
       {
         id: 11,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'book',
         primary_form: '本',
         meaning: 'book',
@@ -214,7 +164,7 @@ describe('itemRepository', () => {
       {
         id: 1,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'one',
         primary_form: '一',
         meaning: 'one',
@@ -229,7 +179,7 @@ describe('itemRepository', () => {
       id: '1',
       slug: 'one',
       itemType: 'radical',
-      jlptLevel: 'N5',
+      level: 1,
       primaryForm: '一',
       furigana: null,
       meaning: 'one',
@@ -251,7 +201,7 @@ describe('itemRepository', () => {
       {
         id: 1,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'jinkou',
         primary_form: '人口',
         meaning: 'population',
@@ -276,7 +226,7 @@ describe('itemRepository', () => {
       {
         id: 1,
         item_type: 'grammar',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'nihongo',
         primary_form: 'grammar-nihongo',
         meaning: 'not the one we want',
@@ -287,7 +237,7 @@ describe('itemRepository', () => {
       {
         id: 2,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'nihongo',
         primary_form: '日本語',
         furigana: '日本[にほん]語[ご]',
@@ -315,7 +265,7 @@ describe('itemRepository', () => {
       {
         id: 1,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'sun',
         primary_form: '日',
         meaning: 'sun',
@@ -326,7 +276,7 @@ describe('itemRepository', () => {
       {
         id: 2,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'mouth',
         primary_form: '口',
         meaning: 'mouth',
@@ -337,7 +287,7 @@ describe('itemRepository', () => {
       {
         id: 10,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'day',
         primary_form: '日',
         meaning: 'day',
@@ -380,7 +330,7 @@ describe('itemRepository', () => {
         {
           id: 1,
           item_type: 'vocabulary',
-          jlpt_level: 'N5',
+          level: 1,
           slug: 'shashin',
           primary_form: '写真',
           meaning: 'photograph',
@@ -391,7 +341,7 @@ describe('itemRepository', () => {
         {
           id: 2,
           item_type: 'kanji',
-          jlpt_level: 'N3',
+          level: 3,
           slug: 'copy',
           primary_form: '写',
           meaning: 'copy',
@@ -402,7 +352,7 @@ describe('itemRepository', () => {
         {
           id: 3,
           item_type: 'kanji',
-          jlpt_level: 'N3',
+          level: 3,
           slug: 'true',
           primary_form: '真',
           meaning: 'true',
@@ -413,7 +363,7 @@ describe('itemRepository', () => {
         {
           id: 4,
           item_type: 'kanji',
-          jlpt_level: 'N5',
+          level: 1,
           slug: 'day',
           primary_form: '日',
           meaning: 'day',
@@ -424,7 +374,7 @@ describe('itemRepository', () => {
         {
           id: 5,
           item_type: 'radical',
-          jlpt_level: 'N3',
+          level: 3,
           slug: 'crown',
           primary_form: '冖',
           meaning: 'crown',
@@ -435,7 +385,7 @@ describe('itemRepository', () => {
         {
           id: 6,
           item_type: 'vocabulary',
-          jlpt_level: 'N5',
+          level: 1,
           slug: 'nihon',
           primary_form: '日本',
           meaning: 'Japan',
@@ -456,11 +406,24 @@ describe('itemRepository', () => {
       ]);
     }
 
+    it('offers every item at or below the active level and none above it', async () => {
+      const db = await openDatabaseAsync('curriculum.db.test');
+      __mockSetItems('curriculum.db.test', [
+        { ...buildN5Items()[0], id: 1, slug: 'l1', level: 1 },
+        { ...buildN5Items()[0], id: 2, slug: 'l2', level: 2 },
+        { ...buildN5Items()[0], id: 3, slug: 'l3', level: 3 },
+      ]);
+
+      const pool = listLessonCandidatePool(db, 2);
+
+      expect(pool.map((item) => item.slug).sort()).toEqual(['l1', 'l2']);
+    });
+
     it('holds the pool to the level being studied', async () => {
       const db = await openDatabaseAsync('curriculum.db.test');
       setPhotoCurriculum();
 
-      const pool = listLessonCandidatePool(db, 'N5');
+      const pool = listLessonCandidatePool(db, 1);
       const bySlug = new Map(pool.map((item) => [item.slug, item]));
 
       // The N5 level's own items and nothing else: no N3 kanji, no N3 radical.
@@ -474,7 +437,7 @@ describe('itemRepository', () => {
       const db = await openDatabaseAsync('curriculum.db.test');
       setPhotoCurriculum();
 
-      const pool = listLessonCandidatePool(db, 'N5');
+      const pool = listLessonCandidatePool(db, 1);
       const parentsByItemId = getRequiredParentsForItems(
         db,
         pool.map((item) => item.id),
@@ -530,12 +493,12 @@ describe('itemRepository', () => {
       expect(afterKanji.map((item) => item.primaryForm)).toEqual(['日本']);
     });
 
-    it('keeps an out-of-band kanji on its own JLPT level for Browse and detail', async () => {
+    it('keeps a later-level kanji on its own level for Browse and detail', async () => {
       const db = await openDatabaseAsync('curriculum.db.test');
       setPhotoCurriculum();
 
-      expect(getItemBySlug(db, 'kanji', 'copy')?.jlptLevel).toBe('N3');
-      expect(getItemById(db, '2')?.jlptLevel).toBe('N3');
+      expect(getItemBySlug(db, 'kanji', 'copy')?.level).toBe(3);
+      expect(getItemById(db, '2')?.level).toBe(3);
     });
 
     it('prices an opt-in as the kanji plus the radicals it is built from', async () => {
@@ -546,7 +509,7 @@ describe('itemRepository', () => {
       const pool = getOptInPoolForItems(db, ['2']);
 
       expect(pool.map((item) => item.slug)).toEqual(['crown', 'copy']);
-      expect(pool.map((item) => item.jlptLevel)).toEqual(['N3', 'N3']);
+      expect(pool.map((item) => item.level)).toEqual([3, 3]);
     });
 
     it('walks the closure through a word to its kanji and their radicals', async () => {
@@ -590,7 +553,7 @@ describe('itemRepository', () => {
       {
         id: 1,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'sun',
         primary_form: '日',
         meaning: 'sun',
@@ -601,7 +564,7 @@ describe('itemRepository', () => {
       {
         id: 10,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'day',
         primary_form: '日',
         meaning: 'day',
@@ -632,7 +595,7 @@ describe('itemRepository', () => {
       {
         id: 1,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'day',
         primary_form: '日',
         meaning: 'day',
@@ -643,7 +606,7 @@ describe('itemRepository', () => {
       {
         id: 2,
         item_type: 'kanji',
-        jlpt_level: 'N3',
+        level: 3,
         slug: 'record',
         primary_form: '記',
         meaning: 'record',
@@ -654,7 +617,7 @@ describe('itemRepository', () => {
       {
         id: 10,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'nikki',
         primary_form: '日記',
         meaning: 'diary',
@@ -837,7 +800,7 @@ describe('itemRepository', () => {
       {
         id: 10,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'east',
         primary_form: '東',
         meaning: 'east',
@@ -864,7 +827,7 @@ describe('itemRepository', () => {
       {
         id: 60,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'person',
         primary_form: '人',
         meaning: 'person',
@@ -875,7 +838,7 @@ describe('itemRepository', () => {
       {
         id: 61,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'enter',
         primary_form: '入',
         meaning: 'enter',
@@ -886,7 +849,7 @@ describe('itemRepository', () => {
       {
         id: 62,
         item_type: 'radical',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'eight',
         primary_form: '八',
         meaning: 'eight',
@@ -915,7 +878,7 @@ describe('itemRepository', () => {
       {
         id: 51,
         item_type: 'grammar',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'ja-nai',
         primary_form: 'じゃない',
         meaning: 'negative copula',
@@ -926,7 +889,7 @@ describe('itemRepository', () => {
       {
         id: 52,
         item_type: 'grammar',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'deshita',
         primary_form: 'でした',
         meaning: 'past copula',
@@ -997,7 +960,7 @@ describe('itemRepository', () => {
       {
         id: 20,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'watashi',
         primary_form: '私',
         meaning: 'I, me',
@@ -1008,7 +971,7 @@ describe('itemRepository', () => {
       {
         id: 21,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'gakusei',
         primary_form: '学生',
         meaning: 'student',
@@ -1163,11 +1126,11 @@ describe('itemRepository', () => {
       primaryForm: string,
       furigana: string | null,
       conjugationClass: string | null,
-      jlptLevel = 'N5',
+      level = 1,
     ) => ({
       id,
       item_type: 'vocabulary',
-      jlpt_level: jlptLevel,
+      level,
       slug: `verb-${id}`,
       primary_form: primaryForm,
       furigana,
@@ -1202,7 +1165,7 @@ describe('itemRepository', () => {
         verb(2, '帰る', '帰[かえ]る', 'godan'),
         verb(3, '飲む', '飲[の]む', 'godan'),
         verb(4, '食べる', '食[た]べる', 'ichidan'),
-        verb(5, '入る', '入[はい]る', 'godan', 'N4'),
+        verb(5, '入る', '入[はい]る', 'godan', 2),
         verb(6, '走る', '走[はし]る', 'godan'),
       ]);
 
@@ -1236,7 +1199,7 @@ describe('itemRepository', () => {
       {
         id: 20,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'watashi',
         primary_form: '私',
         meaning: 'I, me',
@@ -1247,7 +1210,7 @@ describe('itemRepository', () => {
       {
         id: 50,
         item_type: 'grammar',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'desu',
         primary_form: 'です',
         meaning: 'to be (polite)',
@@ -1282,7 +1245,7 @@ describe('itemRepository', () => {
       {
         id: 50,
         item_type: 'grammar',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'desu',
         primary_form: 'です',
         meaning: 'to be',
@@ -1293,7 +1256,7 @@ describe('itemRepository', () => {
       {
         id: 20,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'taberu',
         primary_form: '食べる',
         meaning: 'to eat',
@@ -1329,7 +1292,7 @@ describe('itemRepository', () => {
       {
         id: 20,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'taberu',
         primary_form: '食べる',
         meaning: 'to eat',
@@ -1348,7 +1311,7 @@ describe('itemRepository', () => {
       {
         id: 50,
         item_type: 'grammar',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'desu',
         primary_form: 'です',
         meaning: 'to be',
@@ -1359,7 +1322,7 @@ describe('itemRepository', () => {
       {
         id: 51,
         item_type: 'grammar',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'masu',
         primary_form: 'ます',
         meaning: 'polite verb ending',
@@ -1370,7 +1333,7 @@ describe('itemRepository', () => {
       {
         id: 20,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'taberu',
         primary_form: '食べる',
         meaning: 'to eat',
@@ -1381,7 +1344,7 @@ describe('itemRepository', () => {
       {
         id: 21,
         item_type: 'vocabulary',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'nomu',
         primary_form: '飲む',
         meaning: 'to drink',
@@ -1419,7 +1382,7 @@ describe('itemRepository answer-collision lookup (Story 1.2, FR86)', () => {
       {
         id: 1,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'eat',
         primary_form: '食',
         meaning: 'eat, food',
@@ -1430,7 +1393,7 @@ describe('itemRepository answer-collision lookup (Story 1.2, FR86)', () => {
       {
         id: 2,
         item_type: 'kanji',
-        jlpt_level: 'N5',
+        level: 1,
         slug: 'drink',
         primary_form: '飲',
         meaning: 'drink',
@@ -1507,7 +1470,7 @@ describe('itemRepository lesson weight inputs', () => {
     return {
       id,
       item_type: itemType,
-      jlpt_level: 'N5',
+      level: 1,
       slug: `${itemType}-${id}`,
       primary_form: `${itemType}-${id}`,
       meaning: `meaning-${id}`,
@@ -1541,7 +1504,7 @@ describe('itemRepository lesson weight inputs', () => {
     __mockSetItems('curriculum.db.test', [
       item(1, 'radical'),
       item(10, 'kanji'),
-      item(11, 'kanji', { jlpt_level: 'N3' }),
+      item(11, 'kanji', { level: 3 }),
       item(20, 'vocabulary'),
     ]);
 

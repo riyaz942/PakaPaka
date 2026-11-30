@@ -9,7 +9,7 @@ function makeItem(overrides: Partial<CurriculumItemDetail> = {}): CurriculumItem
     id: 'left-1',
     slug: 'eat',
     itemType: 'kanji',
-    jlptLevel: 'N5',
+    level: 3,
     primaryForm: '食',
     furigana: null,
     meaning: 'eat, food',
@@ -135,7 +135,7 @@ describe('CompareView', () => {
       ],
     });
     details['right-1'] = makeDetail(
-      makeItem({ id: 'right-1', slug: 'drink', primaryForm: '飲', meaning: 'drink' }),
+      makeItem({ id: 'right-1', slug: 'drink', primaryForm: '飲', meaning: 'drink', level: 12 }),
       false,
       {
         kanjiReadings: [
@@ -150,7 +150,8 @@ describe('CompareView', () => {
     expect(screen.getByText('Reading')).toBeTruthy();
     expect(screen.getByText('ショク')).toBeTruthy();
     expect(screen.getByText('イン')).toBeTruthy();
-    expect(screen.getAllByText('N5')).toHaveLength(2);
+    expect(screen.getByText('Level 3')).toBeTruthy();
+    expect(screen.getByText('Level 12')).toBeTruthy();
   });
 
   it('stacks prose rather than columnizing it', () => {

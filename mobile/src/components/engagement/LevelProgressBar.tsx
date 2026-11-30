@@ -2,8 +2,6 @@ import { Text, View } from 'react-native';
 
 import { ProgressFill } from '@/components/common/ProgressFill';
 
-import type { JLPTLevel } from '@/data/curriculum/curriculum.types';
-
 type ProgressType = 'kanji' | 'vocabulary' | 'grammar';
 
 type TypeProgress = {
@@ -12,7 +10,9 @@ type TypeProgress = {
 };
 
 type LevelProgressBarProps = {
-  level: JLPTLevel;
+  level: number;
+  /** Display only, from `jlptLabelForLevel` (e.g. "N5 range"). */
+  jlptLabel: string;
   perType: Record<ProgressType, TypeProgress>;
   overallPercent: number;
 };
@@ -23,14 +23,14 @@ const TYPE_LABELS: Record<ProgressType, { short: string; dot: string }> = {
   grammar: { short: 'Grammar', dot: 'bg-content-grammar' },
 };
 
-export function accessibilitySummary(level: JLPTLevel, perType: Record<ProgressType, TypeProgress>, overallPercent: number): string {
+export function accessibilitySummary(level: number, perType: Record<ProgressType, TypeProgress>, overallPercent: number): string {
   const parts = (['kanji', 'vocabulary', 'grammar'] as ProgressType[]).map(
     (type) => `${TYPE_LABELS[type].short} ${perType[type].started} of ${perType[type].total}`,
   );
-  return `${level} progress ${overallPercent} percent. ${parts.join(', ')}`;
+  return `Level ${level} progress ${overallPercent} percent. ${parts.join(', ')}`;
 }
 
-export function LevelProgressBar({ level, perType, overallPercent }: LevelProgressBarProps) {
+export function LevelProgressBar({ level, jlptLabel, perType, overallPercent }: LevelProgressBarProps) {
   const clamped = Math.min(100, Math.max(0, overallPercent));
 
   return (
@@ -40,7 +40,7 @@ export function LevelProgressBar({ level, perType, overallPercent }: LevelProgre
       accessibilityValue={{ min: 0, max: 100, now: clamped }}
       className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
       <View className="flex-row items-baseline justify-between">
-        <Text className="text-body font-ui-extrabold text-primary">{`${level} Progress`}</Text>
+        <Text className="text-body font-ui-extrabold text-primary">{`Level ${level} · ${jlptLabel}`}</Text>
         <Text className="text-body-sm font-ui-extrabold text-brand-text">{`${clamped}%`}</Text>
       </View>
 

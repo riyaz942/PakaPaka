@@ -211,7 +211,7 @@ describe('ReviewCard — result states', () => {
             id: 'test-1',
             slug: 'taberu',
             itemType: 'kanji',
-            jlptLevel: 'N5',
+            level: 1,
             primaryForm: '食',
             furigana: null,
             meaning: 'eat, food',

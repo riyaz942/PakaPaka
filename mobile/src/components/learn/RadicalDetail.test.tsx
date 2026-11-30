@@ -33,7 +33,7 @@ const baseItem: CurriculumItemDetail = {
   id: '1',
   slug: 'person',
   itemType: 'radical',
-  jlptLevel: 'N5',
+  level: 1,
   primaryForm: '人',
   furigana: null,
   meaning: 'person',

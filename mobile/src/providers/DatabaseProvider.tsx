@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Text, View } from 'react-native';
+import { ActivityIndicator, Linking, Text, View } from 'react-native';
 import type { SQLiteDatabase } from 'expo-sqlite';
 
 import { Button } from '@/components/common/Button';
@@ -34,6 +34,8 @@ import {
 } from '@/providers/DatabaseContext';
 import { TabModeContext, type TabModeValue } from '@/providers/TabModeContext';
 import type { AppError, Result } from '@/types/result.types';
+
+const ISSUES_URL = 'https://github.com/riyaz942/pakapaka/issues';
 
 type DatabaseProviderProps = {
   children: React.ReactNode;
@@ -401,14 +403,25 @@ export function DatabaseProvider({ children }: DatabaseProviderProps) {
           Unable to open local databases.
         </Text>
         {isWeb() ? (
-          <Text className="mt-2 text-center text-sm text-muted">
-            If PakaPaka is open in another tab, close that tab and reload this page.
-          </Text>
+          <>
+            <Text className="mt-2 text-center text-sm text-muted">
+              If PakaPaka is open in another tab, close that tab and reload this page.
+            </Text>
+            <Text className="mt-2 text-center text-sm text-muted">{state.error.message}</Text>
+          </>
         ) : (
           <Text className="mt-2 text-center text-sm text-muted">
             {state.error.message}
           </Text>
         )}
+        <Button
+          label="Report this issue"
+          variant="secondary"
+          onPress={() => {
+            void Linking.openURL(ISSUES_URL);
+          }}
+          className="mt-6"
+        />
       </View>
     );
   }

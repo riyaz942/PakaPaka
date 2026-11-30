@@ -8,7 +8,7 @@ import {
 } from '@/data/curriculum/passageRepository';
 import { listKnownItemIds } from '@/data/user/itemStudyStatusRepository';
 import { getSrsStatesForItems } from '@/data/user/srsStateRepository';
-import { getStartingJlptLevel } from '@/data/user/preferencesRepository';
+import { getActiveLevel } from '@/data/user/preferencesRepository';
 
 import type { SRSStageLabel } from '@/core/srs/srs.types';
 
@@ -31,7 +31,7 @@ type UseReadingReadinessResult = {
 
 /**
  * Reading readiness destination (FR60): the closest-to-unlocking locked
- * passage at the learner's JLPT level, else the first locked passage overall.
+ * passage at or below the learner's active level, else the first locked passage overall.
  * Hidden (null) when there are no locked passages with links — either no
  * passages exist or everything is already unlocked.
  */
@@ -44,7 +44,7 @@ export function useReadingReadiness(): UseReadingReadinessResult {
   useEffect(() => {
     setIsLoading(true);
     try {
-      const level = getStartingJlptLevel(userDb);
+      const activeLevel = getActiveLevel(userDb);
       const passages = listAllPassages(curriculumDb);
 
       // Batched link + SRS reads: one pass over each link table and a single
@@ -79,7 +79,7 @@ export function useReadingReadiness(): UseReadingReadinessResult {
           itemsRemainingToUnlock: status.itemsRemainingToUnlock,
           coverage: status.coverage,
           noProgressYet: status.guruOrAboveCount === 0,
-          atUserLevel: level !== null && passage.jlptLevel === level,
+          atUserLevel: activeLevel !== null && passage.level <= activeLevel,
         });
       }
 
