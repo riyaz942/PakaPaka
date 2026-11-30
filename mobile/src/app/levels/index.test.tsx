@@ -18,11 +18,13 @@ import {
 import LevelsScreen from './index';
 
 const mockBack = jest.fn();
+const mockPush = jest.fn();
 const mockUseLocalSearchParams = jest.fn(() => ({}) as Record<string, string | string[]>);
 
 jest.mock('expo-router', () => ({
   router: {
     back: (...args: unknown[]) => mockBack(...args),
+    push: (...args: unknown[]) => mockPush(...args),
   },
   useLocalSearchParams: () => mockUseLocalSearchParams(),
   // eslint-disable-next-line @typescript-eslint/no-require-imports -- jest.mock factories cannot reference out-of-scope imports
@@ -44,19 +46,6 @@ jest.mock('react-native-safe-area-context', () => ({
   useSafeAreaInsets: () => ({ top: 0, bottom: 0, left: 0, right: 0 }),
 }));
 
-const mockPickActiveLevel = jest.fn();
-
-jest.mock('@/data/level/levelGate', () => {
-  const actual = jest.requireActual('@/data/level/levelGate');
-  return {
-    ...actual,
-    pickActiveLevel: (...args: unknown[]) => {
-      mockPickActiveLevel(...args);
-      return actual.pickActiveLevel(...args);
-    },
-  };
-});
-
 let mockCurriculumDb: SQLiteDatabase;
 let mockUserDb: SQLiteDatabase;
 
@@ -68,7 +57,7 @@ describe('LevelsScreen', () => {
   beforeEach(async () => {
     __mockResetSqlite();
     mockBack.mockClear();
-    mockPickActiveLevel.mockClear();
+    mockPush.mockClear();
     mockUseLocalSearchParams.mockReturnValue({});
 
     mockCurriculumDb = (await openDatabaseAsync('curriculum.db')) as unknown as SQLiteDatabase;
@@ -95,9 +84,7 @@ describe('LevelsScreen', () => {
     await waitFor(() => expect(screen.getByTestId('levels-card-1')).toBeTruthy());
 
     expect(screen.getByText('Levels')).toBeTruthy();
-    expect(
-      screen.getByText('Pick a level that is not complete. Completed levels stay completed.'),
-    ).toBeTruthy();
+    expect(screen.getByText('Tap a level to see what is in it.')).toBeTruthy();
     expect(screen.queryByText(/Pick any level to make it your active level/)).toBeNull();
     expect(screen.getByText('Level 1 · N5 range')).toBeTruthy();
     expect(screen.getByText('Level 3 · Beyond N4')).toBeTruthy();
@@ -110,28 +97,22 @@ describe('LevelsScreen', () => {
     expect(mockBack).toHaveBeenCalled();
   });
 
-  it('a completed row is disabled; pressing it does not pick it', async () => {
+  it('pressing a completed row opens /levels/1', async () => {
     render(<LevelsScreen />);
     await waitFor(() => expect(screen.getByTestId('levels-card-1')).toBeTruthy());
 
-    const completed = screen.getByTestId('levels-card-1');
-    expect(completed.props.accessibilityState).toEqual(expect.objectContaining({ disabled: true }));
-    fireEvent.press(completed);
+    fireEvent.press(screen.getByTestId('levels-card-1'));
 
-    expect(mockPickActiveLevel).not.toHaveBeenCalled();
-    expect(getActiveLevel(mockUserDb)).toBe(3);
+    expect(mockPush).toHaveBeenCalledWith('/levels/1');
   });
 
-  it('pressing a skipped row calls pickActiveLevel and makes it the active level', async () => {
+  it('pressing a skipped row opens /levels/2 and does not change the active level', async () => {
     render(<LevelsScreen />);
     await waitFor(() => expect(screen.getByTestId('levels-card-2')).toBeTruthy());
 
     fireEvent.press(screen.getByTestId('levels-card-2'));
 
-    expect(mockPickActiveLevel).toHaveBeenCalledWith(mockCurriculumDb, mockUserDb, 2);
-    await waitFor(() => expect(getActiveLevel(mockUserDb)).toBe(2));
-    await waitFor(() =>
-      expect(screen.getByRole('button', { name: /Level 2, N5 range, active/ })).toBeTruthy(),
-    );
+    expect(mockPush).toHaveBeenCalledWith('/levels/2');
+    expect(getActiveLevel(mockUserDb)).toBe(3);
   });
 });
