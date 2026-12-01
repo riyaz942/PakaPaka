@@ -438,7 +438,11 @@ describe('BrowseScreen', () => {
       const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
       expect(queryInput?.filters.levels).toEqual(['11-20']);
     });
-    expect(mockSetParams).toHaveBeenCalledWith({ level: undefined, type: undefined });
+    expect(mockSetParams).toHaveBeenCalledWith({
+      level: undefined,
+      type: undefined,
+      stage: undefined,
+    });
   });
 
   it('seeds type alongside level from the learn redirect query string', async () => {
@@ -450,6 +454,26 @@ describe('BrowseScreen', () => {
       expect(queryInput?.filters.levels).toEqual(['1-10']);
       expect(queryInput?.filters.types).toEqual(['vocabulary']);
     });
+  });
+
+  it('seeds a stage from a Stats link, narrowed to items so passages do not pad it', async () => {
+    mockUseLocalSearchParams.mockReturnValue({ stage: 'apprentice' });
+    renderBrowse();
+
+    await waitFor(() => {
+      const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
+      expect(queryInput?.filters.srsStages).toEqual(['apprentice']);
+      expect(queryInput?.filters.types).toEqual(['radical', 'kanji', 'vocabulary', 'grammar']);
+    });
+  });
+
+  it('ignores a stage param that is not a stage', async () => {
+    mockUseLocalSearchParams.mockReturnValue({ stage: 'nope' });
+    renderBrowse();
+
+    await waitFor(() => expect(mockListBrowsePage).toHaveBeenCalled());
+    const queryInput = mockListBrowsePage.mock.calls.at(-1)?.[1];
+    expect(queryInput?.filters.srsStages).toEqual([]);
   });
 
   it('normalizes a repeated level param array before seeding', async () => {
@@ -512,7 +536,11 @@ describe('BrowseScreen', () => {
     await waitFor(() =>
       expect(screen.getByTestId('browse-filter-pill-levels')).toHaveTextContent('Level'),
     );
-    expect(mockSetParams).toHaveBeenCalledWith({ level: undefined, type: undefined });
+    expect(mockSetParams).toHaveBeenCalledWith({
+      level: undefined,
+      type: undefined,
+      stage: undefined,
+    });
   });
 
   it('shows a distinct error state when the browse query fails', async () => {

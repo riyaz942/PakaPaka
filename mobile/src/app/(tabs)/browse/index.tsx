@@ -13,6 +13,7 @@ import { GUIDANCE_CARD_BY_ID } from '@/components/onboarding/cardRegistry';
 import { MaxContentWidth, Spacing } from '@/constants/theme';
 import {
   BROWSE_FACET_KEYS,
+  BROWSE_SRS_STAGES,
   EMPTY_BROWSE_FILTERS,
   browseLevelOptions,
   isBrowseFiltersEmpty,
@@ -26,6 +27,8 @@ import {
   type BrowseTypeValue,
 } from '@/core/browse/browseFilters';
 import { jlptLabelForLevel } from '@/core/level/jlptLabel';
+import type { SRSStageLabel } from '@/core/srs/srs.types';
+import { ITEM_TYPES } from '@/data/curriculum/itemRepository';
 import { getJlptEquivalence, getMaxLevel } from '@/data/curriculum/levelRepository';
 import { useBrowseDraftCount, useBrowseItems } from '@/data/hooks/useBrowseItems';
 import { useDatabase } from '@/data/hooks/useDatabase';
@@ -57,6 +60,13 @@ function seededTypeFromParams(type: string | string[] | undefined): BrowseTypeVa
   return value && isBrowseTypeValue(value) ? value : null;
 }
 
+function seededStageFromParams(stage: string | string[] | undefined): SRSStageLabel | null {
+  const value = firstParam(stage);
+  return value && (BROWSE_SRS_STAGES as readonly string[]).includes(value)
+    ? (value as SRSStageLabel)
+    : null;
+}
+
 /** Desktop web: width of the search-and-filter panel beside the results. */
 const BROWSE_PANEL_WIDTH = 320;
 
@@ -68,7 +78,11 @@ const BROWSE_PANEL_WIDTH = 320;
 export default function BrowseScreen() {
   // Desktop web: search and filters move to a panel beside the results.
   const wide = useWideLayout();
-  const params = useLocalSearchParams<{ level?: string | string[]; type?: string | string[] }>();
+  const params = useLocalSearchParams<{
+    level?: string | string[];
+    type?: string | string[];
+    stage?: string | string[];
+  }>();
   const { curriculumDb } = useDatabase();
   // The level facet's ranges and their JLPT captions (display only, spec §7.5).
   const levelFacet = useMemo(() => {
@@ -137,17 +151,18 @@ export default function BrowseScreen() {
     }, [refresh, appliedVersion]),
   );
 
-  // `/learn/[level]` redirects arrive with level/type in the query string.
-  // Seed those as facets, then strip the params so remount/clear cannot
-  // re-apply a stale seed.
+  // `/learn/[level]` redirects arrive with level/type in the query string, and
+  // a Stats stage row with `stage`. Seed those as facets, then strip the params
+  // so remount/clear cannot re-apply a stale seed.
   const seededLevel = seededLevelFromParams(params.level, levelFacet.maxLevel);
   const seededType = seededTypeFromParams(params.type);
+  const seededStage = seededStageFromParams(params.stage);
   const lastSeedKeyRef = useRef<string | null>(null);
 
   useEffect(() => {
-    if (!seededLevel && !seededType) return;
+    if (!seededLevel && !seededType && !seededStage) return;
 
-    const seedKey = `${seededLevel ?? ''}|${seededType ?? ''}`;
+    const seedKey = `${seededLevel ?? ''}|${seededType ?? ''}|${seededStage ?? ''}`;
     if (lastSeedKeyRef.current === seedKey) return;
     lastSeedKeyRef.current = seedKey;
 
@@ -155,10 +170,15 @@ export default function BrowseScreen() {
       ...EMPTY_BROWSE_FILTERS,
       ...(seededLevel ? { levels: [seededLevel] } : {}),
       ...(seededType ? { types: [seededType] } : {}),
+      // Passages have no stage and would pad the list, so a stage link also
+      // narrows to items — the list then matches the count on Stats.
+      ...(seededStage
+        ? { srsStages: [seededStage], ...(seededType ? {} : { types: [...ITEM_TYPES] }) }
+        : {}),
     });
 
-    router.setParams({ level: undefined, type: undefined });
-  }, [seededLevel, seededType, applyFilters]);
+    router.setParams({ level: undefined, type: undefined, stage: undefined });
+  }, [seededLevel, seededType, seededStage, applyFilters]);
 
   const openDrawer = useCallback(
     (facet: BrowseFacetKey) => {
@@ -224,7 +244,7 @@ export default function BrowseScreen() {
     runBusy(clearFilters);
     setSearchDraft('');
     lastSeedKeyRef.current = null;
-    router.setParams({ level: undefined, type: undefined });
+    router.setParams({ level: undefined, type: undefined, stage: undefined });
   }, [runBusy, clearFilters]);
 
   const hasActiveFilters = !isBrowseFiltersEmpty(filters) || searchInput.length > 0;

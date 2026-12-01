@@ -1,4 +1,4 @@
-import { useFocusEffect } from 'expo-router';
+import { router, useFocusEffect } from 'expo-router';
 import React, { useCallback } from 'react';
 import { ActivityIndicator, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -99,7 +99,12 @@ export default function StatsScreen() {
               <View className={cn(wide && 'flex-1')}>
                 <SectionHeading label="SRS stages" />
                 <View className="mt-space-sm">
-                  <SrsStageBreakdown counts={counts} />
+                  <SrsStageBreakdown
+                    counts={counts}
+                    onSelectStage={(stage) =>
+                      router.push({ pathname: '/browse', params: { stage } })
+                    }
+                  />
                 </View>
                 {/* Rule 3 holds meaning-only words at master, so the stages above
                     contain a population that cannot climb yet. Without this line

@@ -1,5 +1,7 @@
 import { Text, View } from 'react-native';
 
+import { Icon } from '@/components/common/Icon';
+import { PressableScale } from '@/components/common/PressableScale';
 import { ProgressFill } from '@/components/common/ProgressFill';
 import { STAGGER_MS } from '@/constants/motion';
 import type { SRSStageLabel } from '@/core/srs/srs.types';
@@ -7,6 +9,8 @@ import { cn } from '@/utils/cn';
 
 type Props = {
   counts: Record<SRSStageLabel, number>;
+  /** Opens the items in a stage. A stage with no items is not pressable. */
+  onSelectStage: (stage: SRSStageLabel) => void;
 };
 
 const STAGE_ORDER: SRSStageLabel[] = [
@@ -51,7 +55,7 @@ const STAGE_FILL_CLASS: Record<SRSStageLabel, string> = {
  * bar and the count. Every stage renders even at zero — an empty stage is part
  * of the picture, not an omission.
  */
-export function SrsStageBreakdown({ counts }: Props) {
+export function SrsStageBreakdown({ counts, onSelectStage }: Props) {
   // Bars are shares of the busiest stage, so the shape survives any total.
   const peak = Math.max(...STAGE_ORDER.map((stage) => counts[stage]), 1);
 
@@ -62,10 +66,16 @@ export function SrsStageBreakdown({ counts }: Props) {
         const label = STAGE_LABEL[stage];
 
         return (
-          <View
+          <PressableScale
             key={stage}
-            accessible
+            focusable
+            accessibilityRole="button"
             accessibilityLabel={`${label}: ${count} ${count === 1 ? 'item' : 'items'}`}
+            accessibilityHint={count > 0 ? `Shows the ${label} items` : undefined}
+            accessibilityState={{ disabled: count === 0 }}
+            disabled={count === 0}
+            onPress={() => onSelectStage(stage)}
+            testID={`srs-stage-${stage}`}
             className="min-h-[44px] flex-row items-center gap-space-sm rounded-radius-md border border-border bg-surface px-space-md py-space-sm shadow-e1">
             <View
               className={cn('h-[10px] w-[10px] rounded-radius-full', STAGE_FILL_CLASS[stage])}
@@ -92,7 +102,13 @@ export function SrsStageBreakdown({ counts }: Props) {
               )}>
               {count}
             </Text>
-          </View>
+            <Icon
+              name="chevron"
+              size={14}
+              strokeWidth={2.4}
+              className={count === 0 ? 'text-faint' : 'text-muted'}
+            />
+          </PressableScale>
         );
       })}
     </View>
