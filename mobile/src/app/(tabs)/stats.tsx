@@ -91,7 +91,7 @@ export default function StatsScreen() {
                 accessibilityLabel={`${srsTotal} items in review`}
                 value={srsTotal}
                 label="Items in review"
-                caption="across all stages"
+                caption="All stages"
               />
             </View>
 
@@ -114,8 +114,8 @@ export default function StatsScreen() {
                     testID="reading-locked-note"
                     className="mt-space-sm text-caption font-ui-medium text-secondary">
                     {readingLockedCount === 1
-                      ? '1 word is held at Master until you learn the kanji it is written with.'
-                      : `${readingLockedCount} words are held at Master until you learn the kanji they are written with.`}
+                      ? '1 word is held at Master until you learn the kanji it is written with'
+                      : `${readingLockedCount} words are held at Master until you learn the kanji they are written with`}
                   </Text>
                 ) : null}
               </View>

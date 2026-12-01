@@ -74,7 +74,7 @@ describe('StatsScreen', () => {
 
     expect(screen.getByTestId('days-studied-stat')).toBeTruthy();
     expect(screen.getByText('8')).toBeTruthy();
-    expect(screen.getByText('this month · not a streak')).toBeTruthy();
+    expect(screen.getByText('This month')).toBeTruthy();
   });
 
   it('shows 0 calmly when SRS exists but no study days this month', () => {

@@ -12,7 +12,7 @@ describe('DaysStudiedStat', () => {
 
     expect(screen.getByText('12')).toBeTruthy();
     expect(screen.getByText('Days studied')).toBeTruthy();
-    expect(screen.getByText('this month · not a streak')).toBeTruthy();
+    expect(screen.getByText('This month')).toBeTruthy();
     expect(screen.queryByText(/🔥/)).toBeNull();
     expect(screen.queryByText(/day streak/)).toBeNull();
   });
