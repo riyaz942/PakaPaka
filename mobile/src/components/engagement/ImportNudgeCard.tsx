@@ -13,13 +13,13 @@ export function ImportNudgeCard({ onImport, onDismiss }: ImportNudgeCardProps) {
     <View
       testID="import-nudge-card"
       className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-      <Text className="text-body font-ui-extrabold text-primary">
+      <Text className="text-body font-ui-semibold text-primary">
         Coming from WaniKani, Bunpro, or Anki?
       </Text>
       <Text className="mt-space-xs text-body-sm font-ui-medium text-secondary">
         Import your review history so your queue starts where you left off.
       </Text>
-      <View className="mt-space-md flex-row gap-space-sm">
+      <View className="mt-space-md w-full max-w-md flex-row gap-space-sm">
         <View className="flex-1">
           <Button
             label="Import history"

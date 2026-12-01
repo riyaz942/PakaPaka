@@ -442,13 +442,13 @@ export default function HomeScreen() {
           <View className="items-center rounded-radius-xl bg-surface p-space-md shadow-e2">
             <GoalRing variant="hero" percent={cognitiveLoadPercent} />
             <View className="mt-space-sm flex-row items-center gap-space-xs">
-              <Text className="text-body font-ui-extrabold text-primary">
+              <Text className="text-body font-ui-semibold text-primary">
                 Today&apos;s goal
               </Text>
               <GuidanceInfoButton cardId="goal-overshoot" />
             </View>
             <Text className="mt-space-xs text-center text-caption font-ui text-muted">
-              Something to beat — going past 100% is the good part
+              Today&apos;s lesson items plus reviews
             </Text>
           </View>
         );
@@ -463,10 +463,10 @@ export default function HomeScreen() {
                   ? 'Checking what’s due…'
                   : dueCount > 0
                     ? `${dueCount} ${dueCount === 1 ? 'review' : 'reviews'} ready`
-                    : 'No reviews due — nice work'
+                    : 'No reviews due'
             }
             glyph="復"
-            accent={!onVacation}
+            accent={!onVacation && dueCount > 0}
             onPress={() => router.push('/review')}
             disabled={onVacation || dueCountLoading || dueCount === 0}
             accessibilityLabel={
@@ -524,8 +524,8 @@ export default function HomeScreen() {
               <View
                 testID="home-all-levels-complete"
                 className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-                <Text className="text-body font-ui-extrabold text-primary">
-                  Every level is complete.
+                <Text className="text-body font-ui-semibold text-primary">
+                  Every level is complete
                 </Text>
               </View>
             </View>
@@ -658,13 +658,17 @@ export default function HomeScreen() {
           showsVerticalScrollIndicator={false}
           contentContainerClassName="gap-space-md pb-space-lg">
           <FadeSlideIn index={0} className="py-space-sm">
-            {/* The greeting is the one place a JP glyph opens a tab screen, so it
+            {/* 今日 ("today") is the one place a JP glyph opens a tab screen, so it
                 is set in the rounded display face rather than the UI family. */}
-            <Text className="text-title-lg font-jp-hero-bold text-primary">おかえり！</Text>
+            <Text className="text-title-lg font-jp-hero-bold text-primary">今日</Text>
             <Text
               className="mt-space-xs text-body-sm font-ui-medium text-muted"
               testID="home-greeting-subtitle">
-              Welcome back — here’s today at a glance.
+              {new Date().toLocaleDateString(undefined, {
+                weekday: 'long',
+                month: 'long',
+                day: 'numeric',
+              })}
             </Text>
           </FadeSlideIn>
 
@@ -682,11 +686,11 @@ export default function HomeScreen() {
                 <View className="h-24 w-24 items-center justify-center rounded-radius-full bg-surface-elevated">
                   <Text className="text-display font-jp-hero-bold text-muted">休</Text>
                 </View>
-                <Text className="mt-space-md text-body font-ui-extrabold text-primary">
+                <Text className="mt-space-md text-body font-ui-semibold text-primary">
                   Vacation mode is on
                 </Text>
                 <Text className="mt-space-xs text-center text-caption font-ui text-muted">
-                  Reviews and lessons are paused. Nothing is piling up — take your time.
+                  Reviews and lessons are paused. Nothing piles up while you are away.
                 </Text>
                 <Text
                   accessibilityRole="button"
@@ -731,16 +735,16 @@ export default function HomeScreen() {
               <View
                 testID="home-curriculum-updated-card"
                 className="flex-row items-center gap-space-sm rounded-radius-md bg-brand-soft px-space-md py-space-sm">
-                <Icon name="info" size={20} strokeWidth={2} className="text-brand-text" />
+                <Icon name="info" size={16} strokeWidth={2} className="text-brand-text" />
                 <Text className="flex-1 text-body-sm font-ui-semibold text-brand-text">
-                  Curriculum updated — fresh content is live.
+                  Curriculum updated
                 </Text>
                 <Text
                   accessibilityRole="button"
                   accessibilityLabel="Dismiss curriculum update notice"
                   onPress={dismissCurriculumUpdatedBanner}
                   testID="home-curriculum-updated-dismiss"
-                  className="min-h-[44px] px-space-sm pt-space-sm text-body-sm font-ui-bold text-brand-text">
+                  className="min-h-[44px] px-space-sm pt-space-sm text-body-sm font-ui-semibold text-brand-text">
                   Got it
                 </Text>
               </View>

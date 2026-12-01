@@ -48,15 +48,16 @@ describe('ReviewForecast', () => {
     expect(screen.queryByText(/later today/)).toBeNull();
   });
 
-  it('draws today solid and an empty day as a stub, all in the jade family', () => {
+  it('draws today as the one jade column, days ahead neutral, an empty day as a stub', () => {
     const forecast = buildReviewForecast([isoOnLocalDay(0), isoOnLocalDay(2)], NOW);
     const { toJSON } = render(<ReviewForecast forecast={forecast} />);
     const tree = JSON.stringify(toJSON());
 
-    // Today is the solid jade column, days ahead are the light step, and an
+    // Today is the only jade column, days ahead are a neutral step, and an
     // empty day is a track stub — no other hue enters the chart.
     expect(tree).toContain('bg-brand-500');
-    expect(tree).toContain('bg-brand-200');
+    expect(tree).toContain('bg-faint');
+    expect(tree).not.toContain('bg-brand-200');
     expect(tree).toContain('bg-surface-elevated');
   });
 

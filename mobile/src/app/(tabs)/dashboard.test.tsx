@@ -500,9 +500,12 @@ describe('HomeScreen', () => {
     expect(mockRefetchForecast).toHaveBeenCalled();
   });
 
-  it('shows the English greeting line, never a Japanese example sentence', () => {
+  it('titles Home 今日 with today’s date as the subtitle', () => {
     render(<HomeScreen />);
-    expect(screen.getByText('Welcome back — here’s today at a glance.')).toBeTruthy();
+    expect(screen.getByText('今日')).toBeTruthy();
+    expect(screen.getByTestId('home-greeting-subtitle')).toHaveTextContent(
+      new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' }),
+    );
   });
 
   it('counts cards, like the review session header: a two-card item counts twice', () => {
@@ -1083,7 +1086,7 @@ describe('HomeScreen — level ladder (spec §7.4)', () => {
     expect(screen.queryByTestId('home-level-test-card')).toBeNull();
   });
 
-  it('Review Focus 4: all 60 levels complete → "Every level is complete." and no gate card', () => {
+  it('Review Focus 4: all 60 levels complete → "Every level is complete" and no gate card', () => {
     mockActiveLevel = 60;
     mockCompletedLevels = Array.from({ length: 60 }, (_, index) => index + 1);
     mockPreferences.set('last_level_card_shown', '60');
@@ -1091,7 +1094,7 @@ describe('HomeScreen — level ladder (spec §7.4)', () => {
     mockGateProgress = { passed: 30, total: 30, needed: 0 };
     render(<HomeScreen />);
 
-    expect(screen.getByText('Every level is complete.')).toBeTruthy();
+    expect(screen.getByText('Every level is complete')).toBeTruthy();
     expect(screen.queryByText(/kanji at Guru/)).toBeNull();
     expect(screen.queryByTestId('home-level-gate-card')).toBeNull();
     expect(screen.queryByTestId('home-level-test-card')).toBeNull();

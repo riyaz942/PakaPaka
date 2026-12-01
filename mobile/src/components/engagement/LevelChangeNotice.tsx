@@ -28,7 +28,7 @@ export function LevelChangeNotice({
         <View className="w-full max-w-lg gap-space-md rounded-radius-xl bg-surface p-space-lg shadow-e2">
           <Text
             accessibilityRole="header"
-            className="text-center text-title-lg font-ui-extrabold text-primary">
+            className="text-center text-title-lg font-ui-semibold text-primary">
             Levels have changed
           </Text>
           <Text className="text-body text-secondary">
@@ -40,7 +40,7 @@ export function LevelChangeNotice({
           </Text>
           {rangeLines.length > 0 ? (
             <View className="gap-space-xs">
-              <Text className="text-body-sm font-ui-bold text-secondary">JLPT is still a guide:</Text>
+              <Text className="text-body-sm font-ui-semibold text-secondary">JLPT is still a guide:</Text>
               {rangeLines.map((line) => (
                 <Text key={line} className="text-body-sm font-ui-semibold text-secondary">
                   {line}
@@ -51,7 +51,7 @@ export function LevelChangeNotice({
           <Text className="text-body text-secondary">
             Each item page shows its level and JLPT range.
           </Text>
-          <Text className="text-body font-ui-bold text-brand-text">
+          <Text className="text-body font-ui-semibold text-brand-text">
             {`Your progress is kept. You start at Level ${startLevel}.`}
           </Text>
           <Button

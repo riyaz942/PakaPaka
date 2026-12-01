@@ -24,7 +24,7 @@ function AtRiskChip({ item }: { item: AtRiskListItem }) {
     <View
       accessible
       accessibilityLabel={`${item.primaryForm}, ${item.meaning}`}
-      className="rounded-radius-sm bg-surface px-space-sm py-space-xs">
+      className="rounded-radius-sm bg-surface-elevated px-space-sm py-space-xs">
       <GlyphText
         className={cn('text-body-lg font-jp-bold', CONTENT_TYPE_ACCENT[item.itemType].glyph)}>
         {item.primaryForm}
@@ -51,8 +51,8 @@ function AtRiskRow({ item }: { item: AtRiskListItem }) {
  * FR59 at-risk refresher — invitation framing only, never "items you keep
  * failing". Callers must not render this when totalCount is 0.
  *
- * The card is `feedback-incorrect-soft` with a target icon: red enough to be
- * noticed, soft enough to read as a heads-up rather than a failure.
+ * A plain surface card with a red target icon and label: noticed, but read as a
+ * heads-up rather than a failure. The glyph chips carry their content colours.
  */
 export function AtRiskSection({
   totalCount,
@@ -66,15 +66,13 @@ export function AtRiskSection({
   return (
     <View
       testID="at-risk-section"
-      className="rounded-radius-lg bg-feedback-incorrect-soft p-space-md">
+      className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
       <View className="flex-row items-center gap-space-sm">
-        <Icon name="weakness" size={17} strokeWidth={2} className="text-feedback-incorrect" />
-        <Text className="text-overline font-ui-bold uppercase tracking-[0.14em] text-feedback-incorrect-deep">
-          At risk
-        </Text>
+        <Icon name="weakness" size={16} strokeWidth={2} className="text-feedback-incorrect" />
+        <Text className="text-caption font-ui-semibold text-feedback-incorrect-deep">At risk</Text>
       </View>
 
-      <Text className="mt-space-sm text-body-sm font-ui-semibold text-primary">
+      <Text className="mt-space-sm text-body-sm font-ui-medium text-primary">
         {`${totalCount} ${totalCount === 1 ? 'item is' : 'items are'} slipping — this session will target them first.`}
       </Text>
 
@@ -89,7 +87,7 @@ export function AtRiskSection({
             <AtRiskChip key={item.itemId} item={item} />
           ))}
           {moreCount > 0 ? (
-            <Text className="text-body-sm font-ui-semibold text-feedback-incorrect-deep">
+            <Text className="text-body-sm font-ui-medium text-muted">
               {`+${moreCount} more`}
             </Text>
           ) : null}

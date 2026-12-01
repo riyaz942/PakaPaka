@@ -40,8 +40,10 @@ export function LevelProgressBar({ level, jlptLabel, perType, overallPercent }: 
       accessibilityValue={{ min: 0, max: 100, now: clamped }}
       className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
       <View className="flex-row items-baseline justify-between">
-        <Text className="text-body font-ui-extrabold text-primary">{`Level ${level} · ${jlptLabel}`}</Text>
-        <Text className="text-body-sm font-ui-extrabold text-brand-text">{`${clamped}%`}</Text>
+        <Text className="text-body font-ui-semibold text-primary">{`Level ${level} · ${jlptLabel}`}</Text>
+        <Text
+          style={{ fontVariant: ['tabular-nums'] }}
+          className="text-body-sm font-ui-semibold text-brand-text">{`${clamped}%`}</Text>
       </View>
 
       <View className="mt-space-sm h-2 overflow-hidden rounded-radius-full bg-surface-elevated">
@@ -55,8 +57,10 @@ export function LevelProgressBar({ level, jlptLabel, perType, overallPercent }: 
             accessibilityRole="text"
             accessibilityLabel={`${TYPE_LABELS[type].short}: ${perType[type].started} of ${perType[type].total}`}
             className="flex-row items-center gap-space-xs">
-            <View className={`h-[7px] w-[7px] rounded-radius-full ${TYPE_LABELS[type].dot}`} />
-            <Text className="text-caption font-ui-semibold text-secondary">
+            <View className={`h-2 w-2 rounded-radius-full ${TYPE_LABELS[type].dot}`} />
+            <Text
+              style={{ fontVariant: ['tabular-nums'] }}
+              className="text-caption font-ui-medium text-secondary">
               {`${TYPE_LABELS[type].short} ${perType[type].started}/${perType[type].total}`}
             </Text>
           </View>
