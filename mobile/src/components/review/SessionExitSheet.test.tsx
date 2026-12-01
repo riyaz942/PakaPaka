@@ -21,7 +21,7 @@ describe('SessionExitSheet', () => {
 
   it('shows body copy about saved progress', () => {
     render(<SessionExitSheet {...defaultProps} />);
-    expect(screen.getByText('Progress is saved.')).toBeTruthy();
+    expect(screen.getByText('Progress is saved')).toBeTruthy();
   });
 
   it('calls onKeepGoing when Keep going is pressed', () => {

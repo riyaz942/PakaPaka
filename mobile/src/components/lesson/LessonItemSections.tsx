@@ -316,7 +316,7 @@ export function LessonMnemonicSectionView({
       ) : (
         <>
           <Text className="mt-4 text-body text-secondary" testID="lesson-mnemonic-empty">
-            No mnemonic for this one yet — write your own below.
+            No mnemonic for this one yet — write your own below
           </Text>
           {readingsBlock}
         </>
@@ -362,7 +362,7 @@ export function LessonExamplesSection({
       />
       {hasNothing ? (
         <Text className="mt-4 text-body text-secondary" testID="lesson-examples-empty">
-          No examples or links for this one yet.
+          No examples or links for this one yet
         </Text>
       ) : null}
     </View>

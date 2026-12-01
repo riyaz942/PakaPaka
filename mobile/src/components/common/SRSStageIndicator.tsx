@@ -67,7 +67,7 @@ const STAGE_PILL_CLASS: Record<SRSStageLabel, { fill: string; text: string }> = 
 };
 
 /**
- * The stage as a header pill: stage dot plus the tracked stage name on a soft
+ * The stage as a header pill: stage dot plus the stage name on a soft
  * fill. Used in the item-detail header bar, where the stage is a status the page
  * is *about* rather than a marker on a row.
  */
@@ -80,11 +80,11 @@ export function SRSStagePill({ stage, testID }: { stage: SRSStageLabel; testID?:
       accessibilityLabel={`SRS stage: ${STAGE_LABEL[stage]}`}
       testID={testID}
       className={cn(
-        'flex-row items-center gap-space-xs rounded-radius-full px-space-sm py-[5px]',
+        'flex-row items-center gap-space-xs rounded-radius-full px-space-sm py-space-xs',
         pill.fill,
       )}>
-      <View className={cn('h-[7px] w-[7px] rounded-radius-full', STAGE_DOT_CLASS[stage])} />
-      <Text className={cn('text-overline font-ui-bold uppercase tracking-[0.1em]', pill.text)}>
+      <View className={cn('h-2 w-2 rounded-radius-full', STAGE_DOT_CLASS[stage])} />
+      <Text className={cn('text-caption font-ui-semibold', pill.text)}>
         {STAGE_LABEL[stage]}
       </Text>
     </View>
@@ -92,7 +92,7 @@ export function SRSStagePill({ stage, testID }: { stage: SRSStageLabel; testID?:
 }
 
 /**
- * The 9px stage dot from the spec's Browse rows — the compact form of the stage,
+ * The 8px stage dot from the spec's Browse rows — the compact form of the stage,
  * where a full label would crowd the row. Colour alone never carries the meaning:
  * every dot ships an accessibility label naming the stage.
  */
@@ -102,7 +102,7 @@ export function SRSStageDot({ stage, testID }: { stage: SRSStageLabel; testID?: 
       accessible
       accessibilityLabel={`SRS stage: ${STAGE_LABEL[stage]}`}
       testID={testID}
-      className={cn('h-[9px] w-[9px] rounded-radius-full', STAGE_DOT_CLASS[stage])}
+      className={cn('h-2 w-2 rounded-radius-full', STAGE_DOT_CLASS[stage])}
     />
   );
 }
@@ -120,7 +120,7 @@ export function SRSStageTransitionBadge({ transition }: { transition: StageTrans
   return (
     <Text
       accessibilityLabel={a11yLabel}
-      className={`text-overline font-ui-bold uppercase tracking-[0.08em] ${colorClass}`}>
+      className={`text-caption font-ui-semibold ${colorClass}`}>
       {STAGE_LABEL[from]} → {STAGE_LABEL[to]}
       {advanced ? ' ↑' : ''}
     </Text>
@@ -134,7 +134,7 @@ export function SRSStageIndicator({ stage, infoCardId }: Props) {
   const stageText = (
     <Text
       accessibilityLabel={`SRS stage: ${label}`}
-      className={`text-overline font-ui-bold uppercase tracking-[0.08em] ${colorClass}`}>
+      className={`text-caption font-ui-semibold ${colorClass}`}>
       {label}
     </Text>
   );

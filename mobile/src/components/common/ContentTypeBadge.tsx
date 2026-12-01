@@ -22,12 +22,12 @@ export function ContentTypeBadge({ itemType, testID, className }: ContentTypeBad
     <View
       testID={testID}
       className={cn(
-        'self-start rounded-radius-full px-space-sm py-[3px]',
+        'self-start rounded-radius-full px-space-sm py-0.5',
         accent.soft,
         className,
       )}>
-      <Text className={cn('text-overline font-ui-bold tracking-[0.08em]', accent.deep)}>
-        {CONTENT_TYPE_LABEL[itemType].toUpperCase()}
+      <Text className={cn('text-caption font-ui-semibold', accent.deep)}>
+        {CONTENT_TYPE_LABEL[itemType]}
       </Text>
     </View>
   );

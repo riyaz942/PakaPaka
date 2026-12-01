@@ -81,7 +81,7 @@ export function LessonItemView({
   }
 
   if (notFound || !item) {
-    return <Text className="mt-space-xl text-body text-secondary">Item not found.</Text>;
+    return <Text className="mt-space-xl text-body text-secondary">Item not found</Text>;
   }
 
   const sectionProps: LessonSectionProps = {
@@ -106,7 +106,6 @@ export function LessonItemView({
               : LESSON_SECTION_STEPS
         }
         activeIndex={sectionIndex}
-        itemType={item.itemType}
         testID="lesson-section-stepper"
       />
 

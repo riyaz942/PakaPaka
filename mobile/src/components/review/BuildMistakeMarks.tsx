@@ -11,7 +11,7 @@ type BuildMistakeMarksProps = {
   grammarLabel: string;
 };
 
-const LABEL_CLASS = 'text-overline font-ui-bold uppercase tracking-[0.08em] text-faint';
+const LABEL_CLASS = 'text-caption font-ui-medium text-muted';
 
 /**
  * The learner's Build sentence with each mistake marked; the tapped mark's

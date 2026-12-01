@@ -64,7 +64,7 @@ export function AnswerReveal({ item, detail, collision }: AnswerRevealProps) {
     <View className="w-full gap-space-sm rounded-radius-lg border border-border bg-surface p-space-md">
       {showMeaning ? (
         <View>
-          <Text className="text-overline font-ui-bold uppercase tracking-[0.08em] text-faint">
+          <Text className="text-caption font-ui-medium text-muted">
             Meaning
           </Text>
           <Text className="text-body-lg font-ui-semibold text-primary">
@@ -80,7 +80,7 @@ export function AnswerReveal({ item, detail, collision }: AnswerRevealProps) {
 
       {showReading && kanjiReadings.length > 0 ? (
         <View>
-          <Text className="text-overline font-ui-bold uppercase tracking-[0.08em] text-faint">
+          <Text className="text-caption font-ui-medium text-muted">
             Readings
           </Text>
           {(['onyomi', 'kunyomi'] as const).map((type) => {
@@ -95,7 +95,7 @@ export function AnswerReveal({ item, detail, collision }: AnswerRevealProps) {
         </View>
       ) : showReading && acceptedReadings.length > 0 ? (
         <View>
-          <Text className="text-overline font-ui-bold uppercase tracking-[0.08em] text-faint">
+          <Text className="text-caption font-ui-medium text-muted">
             Reading
           </Text>
           <Text className="text-body font-jp-medium text-primary">

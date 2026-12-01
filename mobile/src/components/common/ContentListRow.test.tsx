@@ -49,7 +49,7 @@ describe('ContentListRow', () => {
     );
 
     // Browse names the type in the caption, so the badge would repeat it.
-    expect(screen.queryByText('RADICAL')).toBeNull();
+    expect(screen.queryByText('Radical')).toBeNull();
     expect(screen.getByLabelText('SRS stage: Guru')).toBeTruthy();
 
     rerender(
@@ -64,7 +64,7 @@ describe('ContentListRow', () => {
       />,
     );
 
-    expect(screen.getByText('RADICAL')).toBeTruthy();
+    expect(screen.getByText('Radical')).toBeTruthy();
   });
 
   it('steps the glyph down a size as the Japanese form gets longer', () => {

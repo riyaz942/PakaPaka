@@ -93,7 +93,7 @@ export function ItemDetailHeader({
       {children}
       <Text
         className={cn(
-          'text-center font-ui-extrabold',
+          'text-center font-ui-semibold',
           size === 'lg' ? 'text-title-lg' : 'text-title',
           accent.deep,
         )}>

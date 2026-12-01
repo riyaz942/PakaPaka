@@ -16,7 +16,7 @@ export function KanjiReadingPrimer() {
     <View
       className="mt-4 gap-space-sm rounded-radius-lg border border-border bg-surface p-space-lg"
       testID="kanji-reading-primer">
-      <Text accessibilityRole="header" className="text-body-lg font-ui-bold text-primary">
+      <Text accessibilityRole="header" className="text-body-lg font-ui-semibold text-primary">
         {content.title}
       </Text>
       {content.paragraphs.map((paragraph, index) => (

@@ -49,7 +49,7 @@ export function SessionHeader({
         <Animated.View
           key={displayNumber}
           entering={reducedMotion ? undefined : soft(FadeInDown)}>
-          <Text className="text-body-lg font-ui-extrabold text-primary">
+          <Text className="text-body-lg font-ui-semibold tabular-nums text-primary">
             {`${displayNumber} of ${totalCards}`}
           </Text>
         </Animated.View>

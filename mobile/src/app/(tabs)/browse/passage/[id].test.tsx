@@ -302,7 +302,7 @@ describe('BrowsePassageRoute', () => {
       expect(
         screen.getByTestId('passage-needed-item-30-edge').props.className,
       ).toContain('bg-content-grammar');
-      expect(screen.getByText('GRAMMAR')).toBeTruthy();
+      expect(screen.getByText('Grammar')).toBeTruthy();
 
       // Locked screens never show the OPEN pill.
       expect(screen.queryByTestId('passage-open-pill')).toBeNull();

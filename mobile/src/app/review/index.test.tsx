@@ -324,7 +324,7 @@ describe('ReviewScreen accessibility', () => {
     });
 
     await waitFor(() => {
-      expect(screen.getByText("We're looking for the meaning in English.")).toBeTruthy();
+      expect(screen.getByText("We're looking for the meaning in English")).toBeTruthy();
     });
 
     // Non-terminal: no grade, no typo/weakness record, input still editable for a retry.
@@ -353,7 +353,7 @@ describe('ReviewScreen accessibility', () => {
     });
 
     await waitFor(() => {
-      expect(screen.getByText("We're looking for the on'yomi reading.")).toBeTruthy();
+      expect(screen.getByText("We're looking for the on'yomi reading")).toBeTruthy();
     });
 
     // Non-terminal like wrong_script: no grade, no typo record, re-prompt.
@@ -467,7 +467,7 @@ describe('ReviewScreen accessibility', () => {
     expect(mockAddSynonymForCurrentItem).toHaveBeenCalledWith('meal', { force: false });
     await waitFor(() => {
       expect(
-        screen.getByText("Added — it will be accepted on this item's next review."),
+        screen.getByText("Added — it will be accepted on this item's next review"),
       ).toBeTruthy();
     });
   });

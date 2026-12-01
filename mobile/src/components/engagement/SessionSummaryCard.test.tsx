@@ -33,7 +33,7 @@ describe('SessionSummaryCard', () => {
     render(<SessionSummaryCard {...BASE_PROPS} />);
 
     expect(screen.getByTestId('session-accuracy-ring')).toBeTruthy();
-    expect(screen.getByText('13 of 15 right the first time.')).toBeTruthy();
+    expect(screen.getByText('13 of 15 right the first time')).toBeTruthy();
   });
 
   it('omits the goal card entirely when no goal percent is known', () => {

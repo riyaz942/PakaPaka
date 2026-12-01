@@ -29,24 +29,24 @@ describe('SessionHeader', () => {
     expect(screen.getByText('12 of 42')).toBeTruthy();
   });
 
-  it('shows uppercase badge label for kanji', () => {
+  it('shows badge label for kanji', () => {
     render(<SessionHeader {...defaultProps} />);
-    expect(screen.getByText('KANJI')).toBeTruthy();
+    expect(screen.getByText('Kanji')).toBeTruthy();
   });
 
-  it('shows uppercase badge label for radical', () => {
+  it('shows badge label for radical', () => {
     render(<SessionHeader {...defaultProps} itemType="radical" />);
-    expect(screen.getByText('RADICAL')).toBeTruthy();
+    expect(screen.getByText('Radical')).toBeTruthy();
   });
 
-  it('shows uppercase badge label for vocabulary', () => {
+  it('shows badge label for vocabulary', () => {
     render(<SessionHeader {...defaultProps} itemType="vocabulary" />);
-    expect(screen.getByText('VOCABULARY')).toBeTruthy();
+    expect(screen.getByText('Vocabulary')).toBeTruthy();
   });
 
-  it('shows uppercase badge label for grammar', () => {
+  it('shows badge label for grammar', () => {
     render(<SessionHeader {...defaultProps} itemType="grammar" />);
-    expect(screen.getByText('GRAMMAR')).toBeTruthy();
+    expect(screen.getByText('Grammar')).toBeTruthy();
   });
 
   it('clamps progress to totalCards while retry cards are still showing', () => {

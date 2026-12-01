@@ -54,17 +54,17 @@ import { safeBack } from '@/utils/safeBack';
 import { isWeb } from '@/platform/capabilities';
 
 const PLACEHOLDER: Record<PromptType, string> = {
-  reading: 'Type reading in romaji...',
-  meaning: 'Type the meaning in English...',
-  production: 'Type the conjugated form in romaji...',
+  reading: 'Reading in romaji',
+  meaning: 'Meaning in English',
+  production: 'Conjugated form in romaji',
 };
 
 // Grammar pair (spec §3): Read asks for the grammar's meaning; Build for the
 // whole sentence in Japanese.
 const GRAMMAR_PLACEHOLDER: Record<PromptType, string> = {
-  meaning: 'Type what the highlighted grammar means...',
-  production: 'Type the sentence in Japanese...',
-  reading: 'Type the sentence in Japanese...',
+  meaning: 'Meaning of the highlighted grammar',
+  production: 'Sentence in Japanese',
+  reading: 'Sentence in Japanese',
 };
 
 /**
@@ -533,7 +533,7 @@ export default function ReviewScreen() {
     return (
       <SafeAreaView className="flex-1 bg-background px-space-lg">
         <View className="flex-1 justify-center gap-space-md">
-          <Text className="text-title font-ui-extrabold text-primary">Review Unavailable</Text>
+          <Text className="text-title font-ui-semibold text-primary">Review unavailable</Text>
           <Text className="text-body font-ui text-secondary">
             {error.userMessage ?? error.message}
           </Text>
@@ -559,9 +559,9 @@ export default function ReviewScreen() {
     return (
       <SafeAreaView className="flex-1 bg-background px-space-lg">
         <View className="flex-1 justify-center gap-space-md">
-          <Text className="text-title font-ui-extrabold text-primary">No Reviews Due</Text>
+          <Text className="text-title font-ui-semibold text-primary">No reviews due</Text>
           <Text className="text-body font-ui text-secondary">
-            No items due for review right now.
+            No items due for review right now
           </Text>
           <Pressable
             accessibilityRole="button"

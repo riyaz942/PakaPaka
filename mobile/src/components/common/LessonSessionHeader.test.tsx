@@ -18,20 +18,12 @@ describe('LessonSessionHeader', () => {
     expect(onExitPress).toHaveBeenCalled();
   });
 
-  it('fills the bar to the position and tints it with the item type', () => {
-    render(
-      <LessonSessionHeader
-        current={2}
-        total={5}
-        itemType="radical"
-        onExitPress={jest.fn()}
-        testID="header"
-      />,
-    );
+  it('fills the bar to the position in jade', () => {
+    render(<LessonSessionHeader current={2} total={5} onExitPress={jest.fn()} testID="header" />);
 
     const fill = screen.getByTestId('header-fill');
     expect(fill.props.style).toMatchObject({ width: '40%' });
-    expect(fill.props.className).toContain('bg-content-radical');
+    expect(fill.props.className).toContain('bg-brand-500');
   });
 
   it('announces progress as a labelled progressbar', () => {

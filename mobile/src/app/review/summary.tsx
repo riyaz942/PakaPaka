@@ -52,10 +52,10 @@ export default function ReviewSummaryScreen() {
               className="items-center gap-space-sm"
               accessibilityRole="text"
               accessibilityLabel="No items reviewed this session">
-              <Text className="text-title-lg font-ui-extrabold text-primary">
-                Session Summary
+              <Text className="text-title-lg font-ui-semibold text-primary">
+                Session summary
               </Text>
-              <Text className="text-body text-secondary">No items reviewed this session.</Text>
+              <Text className="text-body text-secondary">No items reviewed this session</Text>
             </View>
           )}
         </ScrollView>

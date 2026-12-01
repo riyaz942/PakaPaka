@@ -48,7 +48,7 @@ function VerdictLine({ label }: { label: string }) {
   return (
     <View className="flex-row items-center gap-space-sm">
       <Icon name="close" size={24} strokeWidth={2.6} className="text-feedback-incorrect" />
-      <Text className="text-title-lg font-ui-extrabold text-feedback-incorrect-deep">
+      <Text className="text-title-lg font-ui-semibold text-feedback-incorrect-deep">
         {label}
       </Text>
     </View>
@@ -196,7 +196,7 @@ export function IncorrectReveal({
             <Icon name="correct" size={16} strokeWidth={2.6} className="text-feedback-correct" />
           </Animated.View>
           <Text className="flex-shrink text-center text-body-sm font-ui text-feedback-correct-deep">
-            Added — it will be accepted on this item&apos;s next review.
+            Added — it will be accepted on this item&apos;s next review
           </Text>
         </View>
       ) : canOfferSynonym ? (

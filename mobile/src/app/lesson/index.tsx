@@ -346,7 +346,7 @@ export default function LessonScreen() {
     return (
       <SafeAreaView className="flex-1 bg-background px-space-lg">
         <View className="flex-1 justify-center gap-space-md">
-          <Text className="text-title-lg font-ui-extrabold text-primary">
+          <Text className="text-title-lg font-ui-semibold text-primary">
             You&apos;ve learned enough today
           </Text>
           <Text className="text-body text-secondary">
@@ -369,7 +369,7 @@ export default function LessonScreen() {
     return (
       <SafeAreaView className="flex-1 bg-background px-space-lg">
         <View className="flex-1 justify-center gap-space-md" testID="lesson-waiting">
-          <Text className="text-title-lg font-ui-extrabold text-primary">
+          <Text className="text-title-lg font-ui-semibold text-primary">
             New items are on the way
           </Text>
           <Text className="text-body text-secondary">
@@ -386,7 +386,7 @@ export default function LessonScreen() {
     return (
       <SafeAreaView className="flex-1 bg-background px-space-lg">
         <View className="flex-1 justify-center gap-space-md">
-          <Text className="text-title-lg font-ui-extrabold text-primary">Nothing new today</Text>
+          <Text className="text-title-lg font-ui-semibold text-primary">Nothing new today</Text>
           <Text className="text-body text-secondary">
             You&apos;ve started everything available{level ? ` at ${level}` : ''}. Clear
             some reviews and new items will unlock.
@@ -405,7 +405,6 @@ export default function LessonScreen() {
         <LessonSessionHeader
           current={index + 1}
           total={items.length}
-          itemType={current?.itemType}
           onExitPress={safeBack}
           exitAccessibilityLabel="Close lesson"
           testID="lesson-session-header"

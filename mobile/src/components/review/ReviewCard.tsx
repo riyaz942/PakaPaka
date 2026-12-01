@@ -71,7 +71,7 @@ const MODE_LABEL: Record<PromptType, string> = {
  * The prompt kicker names what is being asked, so it is coloured by the *ask*,
  * not the item: meaning in the radical blue the spec draws, readings in the
  * kanji hue (the only two-card type that asks for one), production in gold.
- * All three take the `-deep` step — an extrabold 17px kicker is body text by
+ * All three take the `-deep` step — an 18px semibold kicker is body text by
  * WCAG's reckoning and the base hues do not clear 4.5:1 in light mode.
  */
 const MODE_LABEL_CLASS: Record<PromptType, string> = {
@@ -120,16 +120,16 @@ export function resolveCorrectReveal(item: ReviewItem): { label: string; value: 
 }
 
 const WRONG_SCRIPT_NUDGE: Record<PromptType, string> = {
-  meaning: "We're looking for the meaning in English.",
-  reading: "We're looking for the reading in kana or romaji.",
-  production: "We're looking for the conjugated form in kana or romaji.",
+  meaning: "We're looking for the meaning in English",
+  reading: "We're looking for the reading in kana or romaji",
+  production: "We're looking for the conjugated form in kana or romaji",
 };
 
 // Right item, wrong reading type (FR82): the answer was a valid kun'yomi, so
 // nudge toward the prompted type without revealing the on'yomi.
-const WRONG_READING_TYPE_NUDGE = "We're looking for the on'yomi reading.";
+const WRONG_READING_TYPE_NUDGE = "We're looking for the on'yomi reading";
 
-const TYPO_NUDGE = '~ Close! Try again.';
+const TYPO_NUDGE = 'Close, try again';
 
 const OTHER_GRAMMAR_NUDGE = 'That works, but it uses a different grammar point. Try again.';
 
@@ -270,7 +270,7 @@ export function ReviewCard({
   return (
     <View className="gap-space-md w-full items-center">
       <View className="flex-row items-center gap-space-xs">
-        <Text className={`text-body-lg font-ui-extrabold ${MODE_LABEL_CLASS[promptType]}`}>
+        <Text className={`text-body-lg font-ui-semibold ${MODE_LABEL_CLASS[promptType]}`}>
           {modeLabel}
         </Text>
         {/* Only where the pair is visible — the incorrect reveal returns above
@@ -307,7 +307,7 @@ export function ReviewCard({
             <Animated.View entering={reducedMotion ? undefined : CORRECT_POP}>
               <Icon name="correct" size={24} strokeWidth={2.6} className="text-feedback-correct" />
             </Animated.View>
-            <Text className="text-title-lg font-ui-extrabold text-feedback-correct-deep">
+            <Text className="text-title-lg font-ui-semibold text-feedback-correct-deep">
               Correct
             </Text>
           </View>

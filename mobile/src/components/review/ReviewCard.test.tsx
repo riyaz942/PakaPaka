@@ -101,7 +101,7 @@ describe('ReviewCard — prompting state', () => {
 
   it('shows the on\'yomi nudge for wrong_reading_type without revealing the answer', () => {
     render(<ReviewCard item={makeItem({ promptType: 'reading' })} state="wrong_reading_type" />);
-    expect(screen.getByText("We're looking for the on'yomi reading.")).toBeTruthy();
+    expect(screen.getByText("We're looking for the on'yomi reading")).toBeTruthy();
     // Prompt stays visible; the accepted reading is never revealed.
     expect(screen.getByText('食')).toBeTruthy();
     expect(screen.queryByText('たべる')).toBeNull();
@@ -183,13 +183,13 @@ describe('ReviewCard — result states', () => {
 
   it('shows typo state with warning icon and text', () => {
     render(<ReviewCard item={makeItem()} state="typo" />);
-    expect(screen.getByText('~ Close! Try again.')).toBeTruthy();
+    expect(screen.getByText('Close, try again')).toBeTruthy();
   });
 
   it('shows a reading nudge for wrong_script on a reading prompt without revealing the answer', () => {
     render(<ReviewCard item={makeItem({ promptType: 'reading' })} state="wrong_script" />);
     expect(
-      screen.getByText("We're looking for the reading in kana or romaji."),
+      screen.getByText("We're looking for the reading in kana or romaji"),
     ).toBeTruthy();
     expect(screen.queryByText(/たべる/)).toBeNull();
     expect(screen.queryByText(/eat/)).toBeNull();
@@ -197,7 +197,7 @@ describe('ReviewCard — result states', () => {
 
   it('shows a meaning nudge for wrong_script on a meaning prompt', () => {
     render(<ReviewCard item={makeItem({ promptType: 'meaning' })} state="wrong_script" />);
-    expect(screen.getByText("We're looking for the meaning in English.")).toBeTruthy();
+    expect(screen.getByText("We're looking for the meaning in English")).toBeTruthy();
   });
 
   it('shows the trimmed shared panel on incorrect: readings only for a reading prompt, no mnemonic/examples (FR85)', () => {
@@ -359,7 +359,7 @@ describe('ReviewCard — prompt stays visible through feedback (Plan 12.3/12.4)'
 
   it('keeps the prompt, mode label, and stage indicator on a typo nudge', () => {
     render(<ReviewCard item={makeItem()} state="typo" />);
-    expect(screen.getByText('~ Close! Try again.')).toBeTruthy();
+    expect(screen.getByText('Close, try again')).toBeTruthy();
     expect(screen.getByText('食')).toBeTruthy();
     expect(screen.getByText("Reading — on'yomi")).toBeTruthy();
     expect(screen.getByLabelText('SRS stage: Apprentice')).toBeTruthy();
@@ -367,7 +367,7 @@ describe('ReviewCard — prompt stays visible through feedback (Plan 12.3/12.4)'
 
   it('keeps the mode label and stage indicator on a wrong-script nudge', () => {
     render(<ReviewCard item={makeItem({ promptType: 'meaning' })} state="wrong_script" />);
-    expect(screen.getByText("We're looking for the meaning in English.")).toBeTruthy();
+    expect(screen.getByText("We're looking for the meaning in English")).toBeTruthy();
     expect(screen.getByText('食')).toBeTruthy();
     expect(screen.getByText('Meaning')).toBeTruthy();
     expect(screen.getByLabelText('SRS stage: Apprentice')).toBeTruthy();
