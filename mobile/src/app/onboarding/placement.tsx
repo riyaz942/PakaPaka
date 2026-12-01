@@ -304,7 +304,7 @@ export default function PlacementScreen() {
           <FadeSlideIn index={0}>
             <View className="rounded-radius-lg border border-brand-200 bg-brand-soft px-space-md py-space-sm">
               <Text
-                className="text-body font-ui-extrabold text-brand-text"
+                className="text-body font-ui-semibold text-brand-text"
                 testID="placement-start-level">
                 {startLevel > ladder.maxLevel
                   ? 'Every level is marked known'
@@ -322,8 +322,8 @@ export default function PlacementScreen() {
 
           {outcomesByRange.map(([rangeStart, cells], index) => (
             <FadeSlideIn key={rangeStart} index={index + 2}>
-              <View className="rounded-radius-lg border border-border bg-surface px-space-md py-space-sm shadow-e1">
-                <Text className="text-body font-ui-extrabold text-primary">
+              <View className="rounded-radius-lg border border-border bg-surface px-space-md py-space-sm">
+                <Text className="text-body font-ui-semibold text-primary">
                   {labelForRange(rangeStart)}
                 </Text>
 
@@ -358,8 +358,8 @@ export default function PlacementScreen() {
 
           {lowerLevelCount > 0 ? (
             <FadeSlideIn index={outcomesByRange.length + 2}>
-              <View className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-                <Text className="text-title-lg font-ui-extrabold text-primary">
+              <View className="rounded-radius-lg border border-border bg-surface p-space-md">
+                <Text className="text-title-lg font-ui-semibold tabular-nums text-primary">
                   {lowerLevelCount}
                 </Text>
                 <Text className="mt-space-xs text-body-sm font-ui text-muted">
@@ -384,6 +384,7 @@ export default function PlacementScreen() {
       primaryAction={{
         label: `Skip check (${sample.length - answers.length} left)`,
         onPress: handleStartFresh,
+        variant: 'ghost',
       }}
       testID="placement-screen">
       <View className="flex-1">

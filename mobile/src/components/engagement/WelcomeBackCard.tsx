@@ -22,12 +22,12 @@ export function WelcomeBackCard({
   return (
     <View
       testID="welcome-back-card"
-      className="rounded-radius-lg bg-brand-soft p-space-md">
-      <Text className="text-body font-ui-extrabold text-primary">Good to see you again</Text>
+      className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+      <Text className="text-body font-ui-semibold text-primary">Good to see you again</Text>
       <Text className="mt-space-xs text-body-sm font-ui-medium text-secondary">
         {`Ease back in: ${sliceSize} of your ${dueCount} due. The rest can wait.`}
       </Text>
-      <View className="mt-space-md flex-row gap-space-sm">
+      <View className="mt-space-md w-full max-w-md flex-row gap-space-sm">
         <View className="flex-1">
           <Button
             label={`Review ${sliceSize}`}

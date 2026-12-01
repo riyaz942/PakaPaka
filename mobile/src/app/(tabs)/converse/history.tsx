@@ -22,12 +22,21 @@ const MODE_LABELS: Record<ConversationMode, string> = {
   random: 'Surprise topic',
 };
 
+/** Month as a word: a numeric date like 01/12/2026 reads two ways across locales. */
+function formatStartedAt(startedAt: string): string {
+  return new Date(startedAt).toLocaleDateString(undefined, {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  });
+}
+
 function describeStatus(session: AiSessionRecord): string {
   if (session.summaryGeneratedAt) {
     return 'Notes ready';
   }
   if (session.endedAt) {
-    return 'Finished — no notes yet';
+    return 'Finished, no notes yet';
   }
   return 'Unfinished';
 }
@@ -73,7 +82,7 @@ export default function ConversationHistoryScreen() {
           <Icon name="offline" size={40} strokeWidth={1.75} className="text-muted" />
           <Text
             accessibilityRole="header"
-            className="mt-space-md text-title font-ui-extrabold text-primary">
+            className="mt-space-md text-title font-ui-semibold text-primary">
             Conversation needs internet
           </Text>
           <Text className="mt-space-sm text-center text-body font-ui text-secondary">
@@ -102,13 +111,13 @@ export default function ConversationHistoryScreen() {
                 )
               }
               testID={`history-session-${session.id}`}
-              className="min-h-[44px] rounded-radius-lg border border-border bg-surface px-space-md py-space-md shadow-e1">
-              <Text className="text-body font-ui-extrabold text-primary">
+              className="min-h-[44px] rounded-radius-lg border border-border bg-surface px-space-md py-space-md">
+              <Text className="text-body font-ui-semibold text-primary">
                 {MODE_LABELS[session.mode]}
               </Text>
-              <Text className="mt-space-xs text-caption font-ui-medium text-muted">
-                {new Date(session.startedAt).toLocaleDateString()} · {session.turnCount} turns ·{' '}
-                {describeStatus(session)}
+              <Text className="mt-space-xs text-caption font-ui-medium tabular-nums text-muted">
+                {formatStartedAt(session.startedAt)} · {session.turnCount}{' '}
+                {session.turnCount === 1 ? 'turn' : 'turns'} · {describeStatus(session)}
               </Text>
             </Pressable>
           ))}

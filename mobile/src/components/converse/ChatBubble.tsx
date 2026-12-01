@@ -85,7 +85,7 @@ export function ChatBubble({
     // bubbles) — the bubble points back at whoever said it.
     return (
       <View
-        style={{ borderBottomRightRadius: 5 }}
+        style={{ borderBottomRightRadius: 4 }}
         className="mb-space-sm max-w-[85%] self-end rounded-radius-lg bg-brand-600 px-space-md py-space-sm">
         <Text className="text-body-lg font-jp-medium text-on-primary">{text}</Text>
       </View>
@@ -126,7 +126,7 @@ export function ChatBubble({
         }
         onLongPress={onLookupWords}
         delayLongPress={400}
-        style={{ borderBottomLeftRadius: 5 }}
+        style={{ borderBottomLeftRadius: 4 }}
         className="rounded-radius-lg border border-border bg-surface px-space-md py-space-sm">
         {hasLinks ? (
           <View className="flex-row flex-wrap items-end" testID="chat-bubble-linked">

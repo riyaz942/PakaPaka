@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react-native';
+import { fireEvent, render, screen, within } from '@testing-library/react-native';
 
 import StatsScreen from './stats';
 
@@ -6,7 +6,10 @@ jest.mock('@/data/hooks/useReducedMotion', () => ({
   useReducedMotion: () => ({ reducedMotion: true }),
 }));
 
+const mockPush = jest.fn();
+
 jest.mock('expo-router', () => ({
+  router: { push: (...args: unknown[]) => mockPush(...args) },
   // Stats refetches on every focus (BUG1 pattern) — run the callback as an effect.
   useFocusEffect: (cb: () => void) => {
     const { useEffect } = jest.requireActual<typeof import('react')>('react');
@@ -71,7 +74,7 @@ describe('StatsScreen', () => {
 
     expect(screen.getByTestId('days-studied-stat')).toBeTruthy();
     expect(screen.getByText('8')).toBeTruthy();
-    expect(screen.getByText('this month · not a streak')).toBeTruthy();
+    expect(screen.getByText('This month')).toBeTruthy();
   });
 
   it('shows 0 calmly when SRS exists but no study days this month', () => {
@@ -97,6 +100,12 @@ describe('StatsScreen', () => {
     expect(within(screen.getByTestId('items-tracked-stat')).getByText('10')).toBeTruthy();
     expect(screen.getByText('Items in review')).toBeTruthy();
     expect(screen.queryByText('Day streak')).toBeNull();
+  });
+
+  it('opens Browse filtered to a stage when its row is pressed', () => {
+    render(<StatsScreen />);
+    fireEvent.press(screen.getByTestId('srs-stage-apprentice'));
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/browse', params: { stage: 'apprentice' } });
   });
 
   it('refetches days studied on focus, including the first (BUG1 mirror)', () => {

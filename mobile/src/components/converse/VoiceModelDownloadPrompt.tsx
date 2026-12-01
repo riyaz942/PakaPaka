@@ -107,18 +107,18 @@ export function VoiceModelDownloadPrompt({
   const isDownloading = progress !== null;
 
   return (
-    <View className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-      <Text accessibilityRole="header" className="text-body font-ui-extrabold text-primary">
+    <View className="rounded-radius-lg border border-border bg-surface p-space-md">
+      <Text accessibilityRole="header" className="text-body font-ui-semibold text-primary">
         Voice needs a one-time download
       </Text>
       <Text className="mt-space-sm text-body-sm font-ui text-secondary">
         The Japanese voice and speech models run on this device, so pronunciation and speaking
         practice need them on your phone first. Optional cloud transcription is a separate
-        Settings toggle — it is never used unless you turn it on.
+        Settings toggle. It is never used unless you turn it on.
       </Text>
 
       {sizeBytes !== null ? (
-        <Text className="mt-space-sm text-body-sm font-ui text-muted">
+        <Text className="mt-space-sm text-body-sm font-ui tabular-nums text-muted">
           Download size: {formatBytes(sizeBytes)}
         </Text>
       ) : null}
@@ -135,7 +135,7 @@ export function VoiceModelDownloadPrompt({
         <View className="mt-space-md gap-space-sm">
           <Text
             accessibilityLiveRegion="polite"
-            className="text-body-sm font-ui text-secondary"
+            className="text-body-sm font-ui tabular-nums text-secondary"
             testID="voice-model-progress">
             Downloading… {Math.round(progress * 100)}%
           </Text>

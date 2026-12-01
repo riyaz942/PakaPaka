@@ -38,13 +38,16 @@ Radicals, kanji, vocabulary, grammar and reading passages sit in one dependency 
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><img src="docs/screenshots/home.png" width="200" alt="Home screen with the daily goal ring, reviews ready and today's lesson" /><br /><sub><b>Home</b><br />Today's goal, reviews and lesson</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/lesson.png" width="200" alt="Lesson card for the kanji 会 (meet), built from person and cloud, with its mnemonic" /><br /><sub><b>Lessons</b><br />Parts, mnemonic and reading</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/review.png" width="200" alt="Review card asking for the on'yomi of 会, with the answer かい typed" /><br /><sub><b>Reviews</b><br />Type the answer, romaji becomes kana</sub></td>
-    <td align="center" width="25%"><img src="docs/screenshots/grammar.png" width="200" alt="Grammar review: かもしれない in a sentence, answered correctly as might" /><br /><sub><b>Grammar</b><br />Read and Build cards</sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/home.png" width="200" alt="Home screen with the daily goal ring, reviews ready and today's lesson" /><br /><sub><b>Home</b><br />Today's goal, reviews and lesson</sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/radical.png" width="200" alt="Lesson card for the radical 禾 (grain), with its mnemonic and a picture of a drooping grain plant in the same shape" /><br /><sub><b>Radicals</b><br />A picture for every shape</sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/lesson.png" width="200" alt="Lesson card for the kanji 会 (meet), built from person and cloud, with its mnemonic" /><br /><sub><b>Lessons</b><br />Parts, mnemonic and reading</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/screenshots/review.png" width="200" alt="Review card asking for the on'yomi of 会, with the answer かい typed" /><br /><sub><b>Reviews</b><br />Type the answer, romaji becomes kana</sub></td>
+    <td align="center"><img src="docs/screenshots/grammar.png" width="200" alt="Grammar review: かもしれない in a sentence, answered correctly as might" /><br /><sub><b>Grammar</b><br />Read and Build cards</sub></td>
     <td align="center"><img src="docs/screenshots/browse.png" width="200" alt="Browse list with radicals, kanji, vocabulary, grammar and a reading passage" /><br /><sub><b>Browse</b><br />Every item and passage in one list</sub></td>
+  </tr>
+  <tr>
     <td align="center"><img src="docs/screenshots/kanji.png" width="200" alt="Kanji detail page for 食 (eat / food) with readings and mnemonics" /><br /><sub><b>Item details</b><br />Readings, parts and mnemonics</sub></td>
     <td align="center"><img src="docs/screenshots/reading.png" width="200" alt="Open reading passage with linked words and comprehension questions" /><br /><sub><b>Reading</b><br />Passages open as you learn their words</sub></td>
     <td align="center"><img src="docs/screenshots/stats.png" width="200" alt="Stats screen with days studied, SRS stages and a weak pattern for は vs が" /><br /><sub><b>Stats</b><br />SRS stages and weak patterns</sub></td>

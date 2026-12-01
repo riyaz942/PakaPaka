@@ -1,21 +1,8 @@
-import { cssInterop } from 'nativewind';
 import React from 'react';
-import { Pressable, Text } from 'react-native';
-import Animated, { ZoomIn } from 'react-native-reanimated';
+import { Pressable, Text, View } from 'react-native';
 
 import { Icon } from '@/components/common/Icon';
-import { soft } from '@/constants/motion';
-import { useReducedMotion } from '@/data/hooks/useReducedMotion';
-import { useFeedbackMotion } from '@/hooks/useFeedbackMotion';
-import { isWeb } from '@/platform/capabilities';
 import { cn } from '@/utils/cn';
-
-const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
-
-// On web the animated wrapper drops `className` (see PressableScale).
-if (isWeb()) {
-  cssInterop(AnimatedPressable, { className: 'style' });
-}
 
 type FilterPillProps = {
   label: string;
@@ -42,15 +29,10 @@ export function FilterPill({
   disabled = false,
   testID,
 }: FilterPillProps) {
-  const { reducedMotion } = useReducedMotion();
-  // A small bounce each time the pill turns on.
-  const popStyle = useFeedbackMotion('pop', active ? 1 : 0);
-
   return (
-    <Animated.View
-      style={popStyle}
+    <View
       className={cn(
-        'flex-row items-center rounded-radius-full border',
+        'flex-row items-center rounded-radius-sm border',
         // Active is a solid jade fill with a white label; inactive is a plain
         // outlined pill (spec, Search & filter chips).
         active ? 'border-brand-600 bg-brand-600' : 'border-border bg-surface',
@@ -65,7 +47,7 @@ export function FilterPill({
         className="min-h-[44px] justify-center px-space-md">
         <Text
           className={cn(
-            'text-body-sm font-ui-bold',
+            'text-body-sm font-ui-semibold',
             active ? 'text-on-primary' : 'text-secondary',
           )}>
           {label}
@@ -73,8 +55,7 @@ export function FilterPill({
       </Pressable>
 
       {active && onClear ? (
-        <AnimatedPressable
-          entering={reducedMotion ? undefined : soft(ZoomIn)}
+        <Pressable
           accessibilityRole="button"
           accessibilityLabel={`Clear ${label} filter`}
           accessibilityState={{ disabled }}
@@ -82,9 +63,9 @@ export function FilterPill({
           onPress={onClear}
           testID={testID ? `${testID}-clear` : undefined}
           className="min-h-[44px] min-w-[44px] items-center justify-center pr-space-sm">
-          <Icon name="close" size={14} strokeWidth={2.6} className="text-on-primary" />
-        </AnimatedPressable>
+          <Icon name="close" size={16} strokeWidth={2} className="text-on-primary" />
+        </Pressable>
       ) : null}
-    </Animated.View>
+    </View>
   );
 }

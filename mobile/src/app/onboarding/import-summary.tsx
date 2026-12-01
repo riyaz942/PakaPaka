@@ -88,10 +88,10 @@ function RestoreSummary() {
       style={{ paddingTop: insets.top + 48, paddingBottom: insets.bottom + 16 }}>
       <Text
         accessibilityRole="header"
-        className="text-title-lg font-ui-extrabold tracking-[-0.01em] text-primary">
+        className="text-title-lg font-ui-semibold text-primary">
         Restore summary
       </Text>
-      <Text className="mt-[9px] text-body-sm font-ui text-muted">
+      <Text className="mt-space-sm text-body-sm font-ui text-muted">
         Review what this backup contains before confirming. Nothing is written until you confirm.
       </Text>
 
@@ -156,10 +156,10 @@ function ImportSummary() {
       style={{ paddingTop: insets.top + 48, paddingBottom: insets.bottom + 16 }}>
       <Text
         accessibilityRole="header"
-        className="text-title-lg font-ui-extrabold tracking-[-0.01em] text-primary">
+        className="text-title-lg font-ui-semibold text-primary">
         Import summary
       </Text>
-      <Text className="mt-[9px] text-body-sm font-ui text-muted">
+      <Text className="mt-space-sm text-body-sm font-ui text-muted">
         Review what will be imported before confirming. Nothing is saved until you confirm.
       </Text>
 

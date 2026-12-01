@@ -125,7 +125,7 @@ function formatVacationStart(iso: string): string {
 /** Grouped settings card — the spec stacks related rows behind one border. */
 function SettingsCard({ children }: { children: React.ReactNode }) {
   return (
-    <View className="mt-space-sm rounded-radius-md border border-border bg-surface px-space-md shadow-e1">
+    <View className="mt-space-sm rounded-radius-md border border-border bg-surface px-space-md">
       {children}
     </View>
   );
@@ -133,6 +133,22 @@ function SettingsCard({ children }: { children: React.ReactNode }) {
 
 function CardDivider({ children }: { children: React.ReactNode }) {
   return <View className="border-b border-border">{children}</View>;
+}
+
+/** A rare, destructive action: red text in a card, so it never outshouts the everyday buttons. */
+function DangerRow({ label, onPress, testID }: { label: string; onPress: () => void; testID: string }) {
+  return (
+    <SettingsCard>
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={label}
+        onPress={onPress}
+        testID={testID}
+        className="min-h-[48px] justify-center py-space-sm">
+        <Text className="text-body font-ui-medium text-feedback-incorrect-deep">{label}</Text>
+      </Pressable>
+    </SettingsCard>
+  );
 }
 
 /**
@@ -524,7 +540,7 @@ export default function SettingsScreen() {
             <View className="mt-space-lg">
               <SectionHeading label="Session" />
               <Text className="mt-space-xs text-caption font-ui-medium text-muted">
-                Changes save immediately.
+                Changes save immediately
               </Text>
 
               <View className="mt-space-sm">
@@ -560,7 +576,7 @@ export default function SettingsScreen() {
                 <CardDivider>
                   <ToggleRow
                     label="Bias reviews toward my weak points"
-                    description="Items you often miss come earlier in the queue."
+                    description="Items you often miss come earlier in the queue"
                     value={weaknessBiasEnabled}
                     onValueChange={handleWeaknessBiasToggle}
                     testID="settings-weakness-bias-toggle"
@@ -643,7 +659,7 @@ export default function SettingsScreen() {
                 it individually.
               </Text>
 
-              <View className="mt-space-sm flex-row flex-wrap gap-space-sm">
+              <View className="mt-space-sm gap-space-sm">
                 {FURIGANA_DISPLAY_OPTIONS.map((option) => (
                   <ChoiceCard
                     key={option.value}
@@ -651,7 +667,6 @@ export default function SettingsScreen() {
                     selected={furiganaMode === option.value}
                     onPress={() => setFuriganaMode(option.value)}
                     testID={`settings-furigana-display-${option.value}`}
-                    className="min-w-[44px] flex-1"
                   />
                 ))}
               </View>
@@ -672,7 +687,7 @@ export default function SettingsScreen() {
                           <Text className="text-body font-jp-medium text-primary">
                             {override.primaryForm}
                           </Text>
-                          <Text className="mt-[3px] text-caption font-ui-medium text-muted">
+                          <Text className="mt-space-xs text-caption font-ui-medium text-muted">
                             {override.mode === 'shown' ? 'Shown' : 'Hidden'}
                           </Text>
                         </View>
@@ -682,17 +697,15 @@ export default function SettingsScreen() {
                           onPress={() => clearOneFuriganaOverride(override.itemId)}
                           testID={`settings-furigana-override-reset-${override.itemId}`}
                           className="min-h-[44px] min-w-[44px] justify-center px-space-sm">
-                          <Text className="text-body-sm font-ui-bold text-brand-text">Reset</Text>
+                          <Text className="text-body-sm font-ui-semibold text-brand-text">Reset</Text>
                         </Pressable>
                       </View>
                     ))}
                   </SettingsCard>
 
-                  <Button
+                  <DangerRow
                     label="Reset all overrides"
-                    variant="destructive"
                     onPress={clearAllFuriganaOverrides}
-                    className="mt-space-sm w-full"
                     testID="settings-furigana-overrides-reset"
                   />
                 </View>
@@ -770,13 +783,13 @@ export default function SettingsScreen() {
                 Restoring replaces everything on this device with the contents of the file. Your saved
                 API keys are not affected.
               </Text>
-              <Button
-                label="Clear progress"
-                variant="destructive"
-                onPress={handleOpenClearSheet}
-                className="mt-space-md w-full"
-                testID="settings-backup-clear-button"
-              />
+              <View className="mt-space-sm">
+                <DangerRow
+                  label="Clear progress"
+                  onPress={handleOpenClearSheet}
+                  testID="settings-backup-clear-button"
+                />
+              </View>
               <Text className="mt-space-xs text-caption font-ui-medium text-muted">
                 Erases all progress on this device. Back up first.
               </Text>
@@ -817,7 +830,7 @@ export default function SettingsScreen() {
                 <SettingsCard>
                   <ToggleRow
                     label="Review reminder"
-                    description="One reminder per day, at your chosen time."
+                    description="One reminder per day, at your chosen time"
                     value={notificationsEnabled}
                     onValueChange={handleNotificationsToggle}
                     testID="settings-notifications-toggle"
@@ -831,7 +844,7 @@ export default function SettingsScreen() {
                 ) : null}
 
                 {notificationsEnabled ? (
-                  <View className="mt-space-sm flex-row flex-wrap gap-space-sm">
+                  <View className="mt-space-sm gap-space-sm">
                     {NOTIFICATION_TIME_OPTIONS.map((option) => (
                       <ChoiceCard
                         key={option.value}
@@ -839,7 +852,6 @@ export default function SettingsScreen() {
                         selected={notificationTime === option.value}
                         onPress={() => handleNotificationTimeChange(option.value)}
                         testID={`settings-notification-time-${option.value}`}
-                        className="min-w-[44px] flex-1"
                       />
                     ))}
                   </View>
@@ -929,11 +941,9 @@ export default function SettingsScreen() {
                 <Text className="mt-space-xs text-caption font-ui-medium text-muted">
                   Clears onboarding completion only. Level and intensity preferences are kept.
                 </Text>
-                <Button
+                <DangerRow
                   label="Reset onboarding"
                   onPress={handleResetOnboarding}
-                  variant="destructive"
-                  className="mt-space-sm w-full"
                   testID="dev-reset-onboarding"
                 />
               </View>

@@ -56,7 +56,7 @@ export function ClearProgressSheet({
           style={sheetFrame.style}
           testID="clear-progress-sheet">
           <View className="h-1 w-10 self-center rounded-radius-full bg-border" />
-          <Text className="text-title-lg font-ui-extrabold text-primary">Clear progress?</Text>
+          <Text className="text-title-lg font-ui-semibold text-primary">Clear progress?</Text>
           <Text className="text-body text-secondary">
             This erases all your progress on this device. You cannot undo it. Back up first if you
             want to keep it.

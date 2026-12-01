@@ -77,13 +77,11 @@ export default function WelcomeScreen() {
             }}
             testID="path-import">
             {supportsThirdPartyImport() ? (
-              <View className="mt-space-sm flex-row flex-wrap gap-space-xs">
+              <View className="mt-space-sm flex-row flex-wrap gap-space-md">
                 {['WaniKani API', 'Bunpro', 'Anki (.apkg)'].map((label) => (
-                  <View
-                    key={label}
-                    className="rounded-radius-full border border-brand-200 bg-surface px-space-sm py-[5px]">
-                    <Text className="text-overline font-ui-bold text-brand-text">{label}</Text>
-                  </View>
+                  <Text key={label} className="text-caption font-ui-medium text-secondary">
+                    {label}
+                  </Text>
                 ))}
               </View>
             ) : null}

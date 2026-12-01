@@ -34,8 +34,8 @@ export default function LessonCompleteScreen() {
             title={count > 0 ? `${count} ${itemWord} learned` : 'Lesson complete'}
             caption={
               hasReviewable
-                ? "They're in your review queue now."
-                : 'Nothing to review from this lesson.'
+                ? "They're in your review queue now"
+                : 'Nothing to review from this lesson'
             }
             testID="lesson-complete-title"
             mascot="goal-achieved"
@@ -44,7 +44,7 @@ export default function LessonCompleteScreen() {
           {hasReviewable ? (
             <FadeSlideIn index={2}>
               <Text className="text-center text-body text-secondary">
-                Quiz me now tests only what you just learned, while it&apos;s fresh.
+                Quiz me now tests only what you just learned, while it&apos;s fresh
               </Text>
             </FadeSlideIn>
           ) : null}

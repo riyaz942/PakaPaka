@@ -25,7 +25,7 @@ export function BrowseEmptyState({
   if (error) {
     return (
       <View className="mt-space-2xl items-center gap-space-md px-space-lg" testID="browse-error">
-        <Text className="text-title font-ui-bold text-primary">{"Couldn't load"}</Text>
+        <Text className="text-title font-ui-semibold text-primary">{"Couldn't load"}</Text>
         <Text className="text-center text-body text-secondary">{error}</Text>
         {onRetry ? (
           <Button
@@ -41,7 +41,7 @@ export function BrowseEmptyState({
 
   return (
     <View className="mt-space-2xl items-center gap-space-md px-space-lg" testID="browse-empty">
-      <Text className="text-title font-ui-bold text-primary">No matches</Text>
+      <Text className="text-title font-ui-semibold text-primary">No matches</Text>
       <Text className="text-center text-body text-secondary">
         {canClear
           ? 'Nothing here fits those filters. Try widening them.'

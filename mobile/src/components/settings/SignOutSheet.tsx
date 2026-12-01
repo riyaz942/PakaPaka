@@ -57,7 +57,7 @@ export function SignOutSheet({
           <View className="h-1 w-10 self-center rounded-radius-full bg-border" />
           {step === 'sync_failed' ? (
             <>
-              <Text className="text-title-lg font-ui-extrabold text-primary">
+              <Text className="text-title-lg font-ui-semibold text-primary">
                 Sync did not finish
               </Text>
               <Text className="text-body text-secondary">
@@ -76,7 +76,7 @@ export function SignOutSheet({
             </>
           ) : (
             <>
-              <Text className="text-title-lg font-ui-extrabold text-primary">
+              <Text className="text-title-lg font-ui-semibold text-primary">
                 {everywhere ? 'Sign out everywhere?' : 'Sign out?'}
               </Text>
               <Text className="text-body text-secondary">

@@ -65,7 +65,7 @@ export function KeySetup({ onSaved, compact = false }: KeySetupProps) {
       if (provider === 'openai') {
         const trimmedUrl = baseUrl.trim();
         if (trimmedUrl.length > 0 && !isAllowedOpenAiBaseUrl(trimmedUrl)) {
-          setStatus('Enter a valid HTTPS URL (http:// only for localhost).');
+          setStatus('Enter a valid HTTPS URL (http:// only for localhost)');
           return;
         }
       }
@@ -86,7 +86,7 @@ export function KeySetup({ onSaved, compact = false }: KeySetupProps) {
       setAiActiveProvider(userDb, provider);
 
       setApiKey('');
-      setStatus('Key saved.');
+      setStatus('Key saved');
       onSaved();
     } finally {
       setIsSaving(false);
@@ -100,7 +100,7 @@ export function KeySetup({ onSaved, compact = false }: KeySetupProps) {
       keyboardShouldPersistTaps="handled">
       {!compact ? (
         <>
-          <Text accessibilityRole="header" className="text-title-lg font-ui-extrabold text-primary">
+          <Text accessibilityRole="header" className="text-title font-ui-semibold text-primary">
             Bring your own key
           </Text>
           <Text className="mt-space-sm text-body font-ui text-secondary">
@@ -128,12 +128,12 @@ export function KeySetup({ onSaved, compact = false }: KeySetupProps) {
               className={cn(
                 'min-h-[44px] flex-1 items-center justify-center rounded-radius-md border px-space-md py-space-sm',
                 selected
-                  ? 'border-2 border-brand-500 bg-brand-soft'
+                  ? 'border-brand-500 bg-brand-soft'
                   : 'border-border bg-surface',
               )}>
               <Text
                 className={cn(
-                  'text-center text-caption font-ui-bold',
+                  'text-center text-caption font-ui-semibold',
                   selected ? 'text-brand-text' : 'text-primary',
                 )}>
                 {PROVIDER_LABELS[option]}
@@ -144,7 +144,7 @@ export function KeySetup({ onSaved, compact = false }: KeySetupProps) {
       </View>
 
       <View className="mt-space-lg">
-        <Text className="text-overline font-ui-bold text-faint">API KEY</Text>
+        <Text className="text-caption font-ui-medium text-muted">API key</Text>
         <TextInput
           accessibilityLabel={`${PROVIDER_LABELS[provider]} API key`}
           autoCapitalize="none"
@@ -160,7 +160,7 @@ export function KeySetup({ onSaved, compact = false }: KeySetupProps) {
 
       {provider === 'openai' ? (
         <View className="mt-space-lg">
-          <Text className="text-overline font-ui-bold text-faint">BASE URL</Text>
+          <Text className="text-caption font-ui-medium text-muted">Base URL</Text>
           <Text className="mt-space-xs text-body-sm font-ui text-secondary">
             Any endpoint that speaks the OpenAI chat-completions format. Must be HTTPS (or
             localhost HTTP).
@@ -180,7 +180,7 @@ export function KeySetup({ onSaved, compact = false }: KeySetupProps) {
       ) : null}
 
       <View className="mt-space-lg">
-        <Text className="text-overline font-ui-bold text-faint">MODEL</Text>
+        <Text className="text-caption font-ui-medium text-muted">Model</Text>
         <TextInput
           accessibilityLabel="Model name"
           autoCapitalize="none"

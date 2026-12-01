@@ -44,7 +44,7 @@ export function StepperRow({
       <View className="flex-1">
         <Text className="text-body font-ui-semibold text-primary">{label}</Text>
         {description ? (
-          <Text className="mt-[3px] text-caption font-ui-medium text-muted">{description}</Text>
+          <Text className="mt-space-xs text-caption font-ui-medium text-muted">{description}</Text>
         ) : null}
       </View>
 
@@ -57,7 +57,7 @@ export function StepperRow({
           onPress={() => onValueChange(Math.max(min, value - step))}
           testID={testID ? `${testID}-decrement` : undefined}
           className="h-[44px] w-[44px] items-center justify-center">
-          <Text className={cn('text-title font-ui-bold', canDecrease ? 'text-brand-text' : 'text-faint')}>
+          <Text className={cn('text-title font-ui-semibold', canDecrease ? 'text-brand-text' : 'text-faint')}>
             −
           </Text>
         </Pressable>
@@ -65,7 +65,7 @@ export function StepperRow({
         <Text
           accessibilityLabel={`${label}: ${spokenValue}`}
           testID={testID ? `${testID}-value` : undefined}
-          className="w-[52px] text-center text-body font-ui-extrabold text-primary">
+          className="w-[52px] text-center text-body font-ui-semibold tabular-nums text-primary">
           {value}
         </Text>
 
@@ -77,7 +77,7 @@ export function StepperRow({
           onPress={() => onValueChange(max === undefined ? value + step : Math.min(max, value + step))}
           testID={testID ? `${testID}-increment` : undefined}
           className="h-[44px] w-[44px] items-center justify-center">
-          <Text className={cn('text-title font-ui-bold', canIncrease ? 'text-brand-text' : 'text-faint')}>
+          <Text className={cn('text-title font-ui-semibold', canIncrease ? 'text-brand-text' : 'text-faint')}>
             +
           </Text>
         </Pressable>

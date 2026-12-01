@@ -2,36 +2,29 @@ import React from 'react';
 import { Pressable, Text, View } from 'react-native';
 
 import { Icon } from '@/components/common/Icon';
-import { CONTENT_TYPE_ACCENT } from '@/constants/contentType';
-import type { ItemType } from '@/data/curriculum/itemRepository';
-import { cn } from '@/utils/cn';
 
 type LessonSessionHeaderProps = {
   /** 1-based position of the item on screen. */
   current: number;
   total: number;
-  /** Tints the progress bar with the item's type, as the spec's lesson does. */
-  itemType?: ItemType;
   onExitPress: () => void;
   exitAccessibilityLabel?: string;
   testID?: string;
 };
 
 /**
- * Lesson session header: close affordance, a progress bar in the current item's
- * content-type colour, and the position counter. The whole strip is one
+ * Lesson session header: close affordance, a jade progress bar (the content
+ * colour stays on the glyph card), and the position counter. The whole strip is one
  * accessibility node so a screen reader reads "3 of 5" rather than walking a
  * decorative bar.
  */
 export function LessonSessionHeader({
   current,
   total,
-  itemType,
   onExitPress,
   exitAccessibilityLabel = 'End lesson',
   testID,
 }: LessonSessionHeaderProps) {
-  const fillClass = itemType ? CONTENT_TYPE_ACCENT[itemType].edge : 'bg-brand-500';
   const fraction = total > 0 ? Math.min(Math.max(current / total, 0), 1) : 0;
 
   return (
@@ -54,11 +47,11 @@ export function LessonSessionHeader({
         <View
           testID={testID ? `${testID}-fill` : undefined}
           style={{ width: `${fraction * 100}%` }}
-          className={cn('h-full rounded-radius-full', fillClass)}
+          className="h-full rounded-radius-full bg-brand-500"
         />
       </View>
 
-      <Text className="text-body-sm font-ui-bold text-muted">{`${current}/${total}`}</Text>
+      <Text className="text-body-sm font-ui-medium tabular-nums text-muted">{`${current}/${total}`}</Text>
     </View>
   );
 }

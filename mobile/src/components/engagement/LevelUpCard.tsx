@@ -42,22 +42,22 @@ export function LevelUpCard({
           </View>
           <Text
             accessibilityRole="header"
-            className="text-center text-title-lg font-ui-extrabold text-primary">
+            className="text-center text-title-lg font-ui-semibold text-primary">
             {`Level ${level} complete`}
           </Text>
           {passedRanges.map((range) => (
-            <Text key={range} className="text-center text-body font-ui-bold text-brand-text">
+            <Text key={range} className="text-center text-body font-ui-semibold text-brand-text">
               {`You have passed the ${range} range`}
             </Text>
           ))}
           {nextLevel !== null && nextCounts !== null ? (
             <View className="w-full gap-space-xs">
-              <Text className="text-body-sm font-ui-bold text-secondary">
+              <Text className="text-body-sm font-ui-semibold text-secondary">
                 {`Level ${nextLevel} brings`}
               </Text>
               {COUNT_ROWS.map((row) => (
                 <View key={row.type} className="flex-row items-center gap-space-xs">
-                  <View className={`h-[7px] w-[7px] rounded-radius-full ${row.dot}`} />
+                  <View className={`h-2 w-2 rounded-radius-full ${row.dot}`} />
                   <Text className="text-body-sm font-ui-semibold text-secondary">
                     {`${nextCounts[row.type]} ${row.label}`}
                   </Text>

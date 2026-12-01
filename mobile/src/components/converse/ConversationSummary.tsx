@@ -74,18 +74,18 @@ export function ConversationSummary({
     <ScrollView className="flex-1" contentContainerClassName="p-space-lg">
       <SessionCompleteHeader title="How that went" />
 
-      <Text className="mt-space-xl text-overline font-ui-bold text-faint">WORTH FIXING</Text>
+      <Text className="mt-space-xl text-caption font-ui-medium text-muted">Worth fixing</Text>
       {summary.mistakes.length === 0 ? (
         <Text className="mt-space-sm text-body font-ui text-secondary">
-          Nothing worth correcting — nice work.
+          Nothing worth correcting, nice work
         </Text>
       ) : (
         <View className="mt-space-sm gap-space-sm">
           {summary.mistakes.map((mistake, index) => (
             <View
               key={`${mistake.correction}-${index}`}
-              className="rounded-radius-lg border border-border bg-feedback-incorrect-soft p-space-md">
-              <Text className="text-body font-jp-medium text-secondary line-through">
+              className="rounded-radius-lg border border-border bg-surface p-space-md">
+              <Text className="text-body font-jp-medium text-feedback-incorrect-deep line-through">
                 {mistake.quote}
               </Text>
               <Text className="mt-space-xs text-body font-jp-medium text-primary">
@@ -101,9 +101,9 @@ export function ConversationSummary({
         </View>
       )}
 
-      <Text className="mt-space-xl text-overline font-ui-bold text-faint">WORDS YOU MET</Text>
+      <Text className="mt-space-xl text-caption font-ui-medium text-muted">Words you met</Text>
       {summary.wordsMet.length === 0 ? (
-        <Text className="mt-space-sm text-body font-ui text-secondary">No new words came up.</Text>
+        <Text className="mt-space-sm text-body font-ui text-secondary">No new words came up</Text>
       ) : (
         <View className="mt-space-sm flex-row flex-wrap gap-space-sm">
           {summary.wordsMet.map((word) =>
@@ -132,8 +132,8 @@ export function ConversationSummary({
 
       {summary.grammarNotes.length > 0 ? (
         <>
-          <Text className="mt-space-xl text-overline font-ui-bold text-faint">
-            GRAMMAR YOU PRACTISED
+          <Text className="mt-space-xl text-caption font-ui-medium text-muted">
+            Grammar you practised
           </Text>
           <View className="mt-space-sm gap-space-sm">
             {summary.grammarNotes.map((note, index) => (
@@ -149,7 +149,7 @@ export function ConversationSummary({
 
       {isCached ? (
         <Text className="mt-space-lg text-body-sm font-ui text-muted">
-          Saved with this conversation — reopening it will not spend another request.
+          Saved with this conversation. Reopening it will not spend another request.
         </Text>
       ) : null}
 

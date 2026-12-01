@@ -32,10 +32,10 @@ function DeviceRow({
       testID={`settings-account-device-${device.deviceId}`}>
       <View className="flex-1">
         <Text className="text-body font-ui-semibold text-primary">{device.label}</Text>
-        <Text className="mt-[3px] text-caption font-ui-medium text-muted">
+        <Text className="mt-space-xs text-caption font-ui-medium text-muted">
           {device.current ? (
             <Text
-              className="font-ui-bold text-brand-text"
+              className="font-ui-semibold text-brand-text"
               testID={`settings-account-device-current-${device.deviceId}`}>
               This device
               {' · '}
@@ -52,7 +52,7 @@ function DeviceRow({
         onPress={onRemove}
         testID={`settings-account-device-remove-${device.deviceId}`}
         className="min-h-[44px] min-w-[44px] justify-center px-space-sm">
-        <Text className="text-body-sm font-ui-bold text-feedback-incorrect-deep">Remove</Text>
+        <Text className="text-body-sm font-ui-semibold text-feedback-incorrect-deep">Remove</Text>
       </Pressable>
     </View>
   );
@@ -205,7 +205,7 @@ export function AccountSettingsSection({ onEraseLocalData }: AccountSettingsSect
 
       {account.account && account.account.devices.length > 0 ? (
         <View
-          className="mt-space-sm rounded-radius-md border border-border bg-surface px-space-md shadow-e1"
+          className="mt-space-sm rounded-radius-md border border-border bg-surface px-space-md"
           testID="settings-account-devices">
           {account.account.devices.map((device) => (
             <DeviceRow

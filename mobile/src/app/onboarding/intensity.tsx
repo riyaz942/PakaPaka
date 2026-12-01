@@ -66,7 +66,7 @@ export default function IntensityScreen() {
           testID="intensity-lesson-preview">
           <Text className="text-body-sm font-ui-medium text-secondary">
             New items per day at this pace:{' '}
-            <Text className="font-ui-extrabold text-primary">{dailyLessonItems} items</Text>
+            <Text className="font-ui-semibold tabular-nums text-primary">{dailyLessonItems} items</Text>
             {importPath ? ' — layered on top of your imported progress.' : '.'}
           </Text>
         </View>

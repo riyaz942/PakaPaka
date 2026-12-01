@@ -30,11 +30,11 @@ export function SectionHeading({
 
   return (
     <View className="flex-row items-center gap-space-xs" testID={testID}>
-      {/* v2 kicker: 12px, extra-bold, tracked, faint — the section label sits
-          quietly above its content instead of competing with it. */}
+      {/* The section label sits quietly above its content instead of
+          competing with it: small, sentence case, muted. */}
       <Text
         className={cn(
-          'text-overline font-ui-bold uppercase tracking-[0.12em] text-faint',
+          'text-caption font-ui-medium text-muted',
           className,
         )}>
         {label}

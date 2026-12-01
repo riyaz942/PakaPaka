@@ -103,7 +103,7 @@ export default function ConverseScreen() {
 
   return (
     <View className="flex-1 bg-background" style={{ paddingTop: insets.top }}>
-      <View className="flex-row items-center justify-between px-space-md py-space-sm">
+      <View className="flex-row items-center justify-between px-space-lg py-space-sm">
         <ScreenTitle>Talk</ScreenTitle>
         <Pressable
           accessibilityRole="button"
@@ -112,7 +112,7 @@ export default function ConverseScreen() {
           testID="converse-history-entry"
           className="min-h-[44px] min-w-[44px] items-end justify-center"
           hitSlop={8}>
-          <Icon name="history" size={22} strokeWidth={2} className="text-brand-text" />
+          <Icon name="history" size={20} strokeWidth={2} className="text-secondary" />
         </Pressable>
       </View>
 
@@ -125,7 +125,7 @@ export default function ConverseScreen() {
           <Icon name="offline" size={40} strokeWidth={1.75} className="text-muted" />
           <Text
             accessibilityRole="header"
-            className="mt-space-md text-title font-ui-extrabold text-primary">
+            className="mt-space-md text-title font-ui-semibold text-primary">
             Conversation needs internet
           </Text>
           <Text className="mt-space-sm text-center text-body font-ui text-secondary">
@@ -137,7 +137,7 @@ export default function ConverseScreen() {
         <View className="flex-1 items-center justify-center p-space-lg">
           <Text
             accessibilityRole="header"
-            className="text-title font-ui-extrabold text-primary">
+            className="text-title font-ui-semibold text-primary">
             Could not access secure storage
           </Text>
           <Text className="mt-space-sm text-center text-body font-ui text-secondary">

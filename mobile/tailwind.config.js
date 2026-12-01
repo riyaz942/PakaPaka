@@ -142,13 +142,11 @@ module.exports = {
         e1: '0 1px 3px rgba(31, 29, 26, 0.1)',
         e2: '0 10px 28px rgba(31, 29, 26, 0.1)',
         e3: '0 10px 40px rgba(31, 29, 26, 0.14)',
-        'cta-glow': '0 8px 20px rgba(21, 158, 119, 0.3)',
       },
       elevation: {
         e1: 1,
         e2: 6,
         e3: 14,
-        'cta-glow': 6,
       },
     },
   },

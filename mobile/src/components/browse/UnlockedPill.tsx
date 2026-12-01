@@ -32,11 +32,11 @@ export function UnlockedPill({ testID }: { testID?: string }) {
     <Animated.View
       testID={testID}
       entering={reducedMotion ? undefined : soft(ZoomIn)}
-      className="flex-row items-center gap-[4px] rounded-radius-full bg-brand-soft px-space-sm py-[3px]">
+      className="flex-row items-center gap-space-xs rounded-radius-full bg-brand-soft px-space-sm py-0.5">
       <Animated.View style={lockStyle}>
-        <Icon name="locked" size={12} strokeWidth={2.4} className="text-brand-text" />
+        <Icon name="locked" size={12} strokeWidth={2} className="text-brand-text" />
       </Animated.View>
-      <Text className="text-overline font-ui-bold text-brand-text">Unlocked</Text>
+      <Text className="text-caption font-ui-semibold text-brand-text">Unlocked</Text>
     </Animated.View>
   );
 }

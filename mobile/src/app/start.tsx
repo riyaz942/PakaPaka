@@ -54,23 +54,8 @@ export default function StartScreen() {
           paddingBottom: barHeight + 24,
           paddingHorizontal: 24,
         }}>
-        <View
-          accessible={false}
-          importantForAccessibility="no-hide-descendants"
-          accessibilityElementsHidden
-          className="absolute border-2 border-primary/10"
-          style={{ top: insets.top + 8, right: -34, width: 230, height: 230 }}>
-          <View className="absolute left-0 right-0 top-1/2 h-px bg-primary/5" />
-          <View className="absolute bottom-0 left-1/2 top-0 w-px bg-primary/5" />
-          <Text
-            allowFontScaling={false}
-            className="text-center font-jp-hero-bold text-[190px] leading-[226px] text-primary/5">
-            話
-          </Text>
-        </View>
-
         <FadeSlideIn index={0}>
-          <Text className="text-title font-ui-extrabold text-brand-text">PakaPaka</Text>
+          <Text className="text-title font-ui-semibold text-brand-text">PakaPaka</Text>
           <Image
             source={require('@/assets/images/mascot/alpi-yay.png')}
             style={{ width: 150, height: 150 }}
@@ -78,14 +63,14 @@ export default function StartScreen() {
             accessible={false}
             className="mt-space-md"
           />
-          <Text className="mt-space-md text-overline font-ui-bold tracking-wider text-brand-text">
-            A FREE, OPEN-SOURCE JAPANESE COURSE
+          <Text className="mt-space-md text-caption font-ui-medium text-muted">
+            A free, open-source Japanese course
           </Text>
           <Text
             accessibilityRole="header"
             className="mt-space-sm font-display text-[34px] leading-[37px] text-primary">
             Every kanji is a story{' '}
-            <Text className="font-display-italic text-brand-text">you already know.</Text>
+            <Text className="font-display-italic text-brand-text">you already know</Text>
           </Text>
           <Text className="mt-space-md text-body font-ui text-secondary">
             Radicals build kanji. Kanji build words. Each step has a mnemonic made from the step
@@ -120,7 +105,7 @@ export default function StartScreen() {
             <View className="flex-1 flex-row items-center gap-space-md p-space-md">
               <Text className="text-title-lg font-jp-hero-bold text-content-kanji-deep">売</Text>
               <View className="flex-1">
-                <Text className="text-body font-ui-bold text-content-kanji-deep">sell</Text>
+                <Text className="text-body font-ui-semibold text-content-kanji-deep">sell</Text>
                 <Text className="text-caption font-ui text-content-kanji-deep">
                   A proud samurai under a cover walks the road to sell.
                 </Text>
@@ -135,7 +120,7 @@ export default function StartScreen() {
                 売る
               </Text>
               <View className="flex-1">
-                <Text className="text-body font-ui-bold text-content-vocabulary-deep">to sell</Text>
+                <Text className="text-body font-ui-semibold text-content-vocabulary-deep">to sell</Text>
                 <Text className="text-caption font-ui text-content-vocabulary-deep">
                   The same samurai calls 「うる」 at every gate.
                 </Text>
@@ -144,24 +129,20 @@ export default function StartScreen() {
           </View>
         </FadeSlideIn>
 
-        <FadeSlideIn index={2} className="mt-space-xl gap-space-sm">
-          <Text className="mb-space-xs font-display text-title text-primary">
+        <FadeSlideIn index={2} className="mt-space-xl">
+          <Text className="mb-space-md font-display text-title text-primary">
             Yours, with no strings
           </Text>
-          <View className="rounded-radius-md border border-border bg-surface p-space-md">
-            <Text className="text-body-sm font-ui text-secondary">
-              <Text className="font-ui-bold text-primary">Free</Text> and open source
+          <View className="rounded-radius-md border border-border bg-surface px-space-md">
+            <Text className="border-b border-border py-space-md text-body-sm font-ui text-secondary">
+              <Text className="font-ui-semibold text-primary">Free</Text> and open source
             </Text>
-          </View>
-          <View className="rounded-radius-md border border-border bg-surface p-space-md">
-            <Text className="text-body-sm font-ui text-secondary">
-              <Text className="font-ui-bold text-primary">Works offline.</Text> Progress stays on
+            <Text className="border-b border-border py-space-md text-body-sm font-ui text-secondary">
+              <Text className="font-ui-semibold text-primary">Works offline.</Text> Progress stays on
               your phone.
             </Text>
-          </View>
-          <View className="rounded-radius-md border border-border bg-surface p-space-md">
-            <Text className="text-body-sm font-ui text-secondary">
-              <Text className="font-ui-bold text-primary">No account needed.</Text> Log in only to
+            <Text className="py-space-md text-body-sm font-ui text-secondary">
+              <Text className="font-ui-semibold text-primary">No account needed.</Text> Log in only to
               sync.
             </Text>
           </View>
@@ -174,14 +155,7 @@ export default function StartScreen() {
         style={{ paddingBottom: insets.bottom + 16 }}
         onLayout={(e) => setBarHeight(e.nativeEvent.layout.height)}>
         <Button
-          label="Start without logging in"
-          onPress={() => router.replace('/onboarding/welcome')}
-          className="w-full"
-          testID="start-begin"
-        />
-        <Button
           label="Log in with Google"
-          variant="secondary"
           onPress={() => void account.signIn()}
           disabled={account.status !== 'signed_out'}
           className="w-full"
@@ -194,6 +168,13 @@ export default function StartScreen() {
             {account.error}
           </Text>
         ) : null}
+        <Button
+          label="Start without logging in"
+          variant="secondary"
+          onPress={() => router.replace('/onboarding/welcome')}
+          className="w-full"
+          testID="start-begin"
+        />
       </View>
     </View>
   );

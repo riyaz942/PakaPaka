@@ -43,7 +43,7 @@ const STROKE_RATIO = 0.115;
  * stops, because the ring measures a single thing.
  *
  * Percent is unclamped above 100. Past the goal the arc closes and the ring
- * gains a jade halo plus a BEATEN kicker (large and hero only; the 32px session
+ * gains a jade halo plus a "Beaten" kicker (large and hero only; the 32px session
  * variant has no room) — overshoot is the good part, so it is celebrated rather
  * than flagged. The a11y value raises `max` alongside `now` so screen readers
  * announce the true overshoot percent, never a capped one.
@@ -121,15 +121,15 @@ export function GoalRing({ variant, percent, accessibilityLabel }: GoalRingProps
       </Svg>
 
       <Text
-        style={{ fontSize: FONT_SIZE[variant] }}
-        className={cn('font-ui-extrabold', beaten ? 'text-brand-text' : 'text-primary')}>
+        style={{ fontSize: FONT_SIZE[variant], fontVariant: ['tabular-nums'] }}
+        className={cn('font-ui-semibold', beaten ? 'text-brand-text' : 'text-primary')}>
         {`${displayPercent}%`}
       </Text>
 
       {beaten && variant !== 'small' ? (
         <Text
           testID="goal-ring-beaten-kicker"
-          className="text-overline font-ui-bold uppercase tracking-[0.06em] text-brand-text">
+          className="text-caption font-ui-semibold text-brand-text">
           Beaten
         </Text>
       ) : null}

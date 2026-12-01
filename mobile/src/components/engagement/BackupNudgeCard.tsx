@@ -20,14 +20,14 @@ export function BackupNudgeCard({ lastBackedUpAt, onBackUp, onDismiss }: BackupN
     <View
       testID="backup-nudge-card"
       className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-      <Text className="text-body font-ui-extrabold text-primary">
+      <Text className="text-body font-ui-semibold text-primary">
         {lastBackedUpAt ? 'Time to back up again' : 'Back up your progress'}
       </Text>
       <Text className="mt-space-xs text-body-sm font-ui-medium text-secondary">
         Your progress lives in this browser, and browsers clear storage they think is unused. Export
         a backup file so a cleared browser costs you nothing.
       </Text>
-      <View className="mt-space-md flex-row gap-space-sm">
+      <View className="mt-space-md w-full max-w-md flex-row gap-space-sm">
         <View className="flex-1">
           <Button
             label="Back up now"

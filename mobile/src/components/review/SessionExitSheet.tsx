@@ -28,8 +28,8 @@ export function SessionExitSheet({ visible, onKeepGoing, onEndSession }: Session
           style={sheetFrame.style}>
           {/* The grabber the sheet has always implied but never drawn. */}
           <View className="h-1 w-10 self-center rounded-radius-full bg-border" />
-          <Text className="text-title-lg font-ui-extrabold text-primary">End session?</Text>
-          <Text className="text-body text-secondary">Progress is saved.</Text>
+          <Text className="text-title-lg font-ui-semibold text-primary">End session?</Text>
+          <Text className="text-body text-secondary">Progress is saved</Text>
           <View className="gap-space-sm pt-space-sm">
             <Button label="End session" onPress={onEndSession} variant="destructive" />
             <Button label="Keep going" onPress={onKeepGoing} variant="ghost" />

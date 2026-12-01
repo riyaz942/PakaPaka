@@ -40,7 +40,7 @@ export function SearchField({
   const colors = getSemanticColors(usePaintedColorScheme());
 
   return (
-    <View className="flex-row items-center gap-space-sm rounded-radius-full border border-border bg-surface-elevated px-space-md">
+    <View className="flex-row items-center gap-space-sm rounded-radius-sm border border-border bg-surface-elevated px-space-md">
       <Pressable
         accessibilityRole="button"
         accessibilityLabel="Search"
@@ -49,11 +49,11 @@ export function SearchField({
         onPress={onSubmit}
         testID={testID ? `${testID}-submit` : undefined}
         className="min-h-[44px] min-w-[44px] items-center justify-center">
-        <Icon name="search" size={19} strokeWidth={2} className="text-muted" />
+        <Icon name="search" size={18} strokeWidth={2} className="text-muted" />
       </Pressable>
       <TextInput
         accessibilityLabel="Search radicals, kanji, vocabulary, grammar and passages"
-        placeholder="Search anything"
+        placeholder="Search"
         placeholderTextColor={colors.faint}
         value={value}
         onChangeText={onChangeText}

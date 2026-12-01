@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pressable, Text, View } from 'react-native';
+import { Pressable, Text } from 'react-native';
 
 import { cn } from '@/utils/cn';
 
@@ -36,18 +36,10 @@ export function LevelPathCard({
       onPress={onPress}
       testID={testID}
       className={cn(
-        'min-h-[44px] rounded-radius-lg p-space-md',
-        selected
-          ? 'border-2 border-brand-500 bg-brand-soft'
-          : 'border border-border bg-surface shadow-e1',
+        'min-h-[44px] rounded-radius-lg border p-space-md',
+        selected ? 'border-brand-500 bg-brand-soft' : 'border-border bg-surface',
       )}>
-      <Text
-        className={cn(
-          'text-body font-ui-extrabold',
-          selected ? 'text-brand-text' : 'text-primary',
-        )}>
-        {title}
-      </Text>
+      <Text className="text-body font-ui-semibold text-primary">{title}</Text>
       <Text
         className={cn(
           'mt-space-xs text-body-sm font-ui',
@@ -57,9 +49,7 @@ export function LevelPathCard({
       </Text>
 
       {badge ? (
-        <View className="mt-space-sm self-start rounded-radius-full bg-brand-soft-strong px-space-sm py-[5px]">
-          <Text className="text-overline font-ui-bold text-brand-text">{badge}</Text>
-        </View>
+        <Text className="mt-space-xs text-caption font-ui-medium text-brand-text">{badge}</Text>
       ) : null}
 
       {children}

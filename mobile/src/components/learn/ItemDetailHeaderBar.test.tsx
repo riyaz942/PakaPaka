@@ -15,7 +15,7 @@ describe('ItemDetailHeaderBar', () => {
     mockMeta = { itemType: 'kanji', level: 7, srsStage: 'guru', jlptLabel: 'N5 range' };
     render(<ItemDetailHeaderBar itemId="10" />);
 
-    expect(screen.getByText('KANJI')).toBeTruthy();
+    expect(screen.getByText('Kanji')).toBeTruthy();
     expect(screen.getByText('Level 7 · N5 range')).toBeTruthy();
     expect(screen.getByLabelText('Level 7, N5 range')).toBeTruthy();
     expect(screen.getByText('Guru')).toBeTruthy();
@@ -33,7 +33,7 @@ describe('ItemDetailHeaderBar', () => {
     mockMeta = { itemType: 'radical', level: 1, srsStage: null, jlptLabel: null };
     render(<ItemDetailHeaderBar itemId="10" />);
 
-    expect(screen.getByText('RADICAL')).toBeTruthy();
+    expect(screen.getByText('Radical')).toBeTruthy();
     expect(screen.queryByTestId('item-detail-stage-pill')).toBeNull();
   });
 

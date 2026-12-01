@@ -24,7 +24,7 @@ describe('LessonCompleteScreen', () => {
     render(<LessonCompleteScreen />);
 
     expect(screen.getByTestId('lesson-complete-quiz')).toBeTruthy();
-    expect(screen.getByText("They're in your review queue now.")).toBeTruthy();
+    expect(screen.getByText("They're in your review queue now")).toBeTruthy();
   });
 
   it('complete screen hides quiz when no reviewable items', () => {
@@ -33,8 +33,8 @@ describe('LessonCompleteScreen', () => {
 
     expect(screen.queryByTestId('lesson-complete-quiz')).toBeNull();
     expect(screen.queryByText(/Quiz me now tests only/)).toBeNull();
-    expect(screen.queryByText("They're in your review queue now.")).toBeNull();
-    expect(screen.getByText('Nothing to review from this lesson.')).toBeTruthy();
+    expect(screen.queryByText("They're in your review queue now")).toBeNull();
+    expect(screen.getByText('Nothing to review from this lesson')).toBeTruthy();
     expect(screen.getByTestId('lesson-complete-done')).toBeTruthy();
   });
 });

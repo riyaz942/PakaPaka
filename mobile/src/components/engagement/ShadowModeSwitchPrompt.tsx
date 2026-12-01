@@ -24,11 +24,11 @@ export function ShadowModeSwitchPrompt({
       accessibilityRole="summary"
       accessibilityLabel={`You've been comparing for ${daysActive} days. Ready to switch fully?`}
       className="gap-space-md rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-      <Text accessibilityRole="header" className="text-title font-ui-extrabold text-primary">
+      <Text accessibilityRole="header" className="text-title font-ui-semibold text-primary">
         {`You've been comparing for ${daysActive} days`}
       </Text>
       <Text className="text-body font-ui text-secondary">
-        Ready to switch fully? No rush — nothing changes until you decide.
+        Ready to switch fully? Nothing changes until you decide.
       </Text>
 
       <View className="gap-space-sm">

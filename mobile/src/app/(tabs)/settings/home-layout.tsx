@@ -205,15 +205,13 @@ function HomeLayoutRow({
 
       <View className="flex-1 justify-center py-space-sm pr-space-sm">
         <View className="flex-row items-center gap-space-xs">
-          <Text className="text-body-sm font-ui-extrabold text-primary">{label}</Text>
+          <Text className="text-body-sm font-ui-semibold text-primary">{label}</Text>
           {!entry.visible ? (
-            <View className="rounded-radius-full bg-surface-elevated px-space-xs py-[1px]">
-              <Text className="text-overline font-ui-bold text-muted">Hidden</Text>
-            </View>
+            <Text className="text-caption font-ui-medium text-muted">Hidden</Text>
           ) : null}
         </View>
         {caption ? (
-          <Text className="mt-[2px] text-caption font-ui-medium text-muted" numberOfLines={1}>
+          <Text className="mt-space-xs text-caption font-ui-medium text-muted" numberOfLines={1}>
             {caption}
           </Text>
         ) : null}

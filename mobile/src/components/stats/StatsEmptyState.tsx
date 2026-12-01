@@ -7,7 +7,7 @@ type Props = {
 };
 
 export function StatsEmptyState({
-  message = 'Complete your first session to see stats here.',
+  message = 'Complete your first session to see stats here',
 }: Props) {
   return (
     <View className="mt-8 items-center px-space-md">
@@ -27,10 +27,8 @@ export function StatsEmptyState({
 
 export function WeaknessEmptySubState() {
   return (
-    <View className="px-space-md py-space-md">
-      <Text className="text-center text-body-sm font-ui-medium text-muted">
-        No weak patterns detected yet — keep reviewing.
-      </Text>
+    <View className="mt-space-sm">
+      <Text className="text-body-sm font-ui-medium text-muted">No weak patterns yet</Text>
     </View>
   );
 }

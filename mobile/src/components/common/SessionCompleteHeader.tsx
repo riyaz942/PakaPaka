@@ -27,7 +27,7 @@ export function SessionCompleteHeader({ title, caption, testID, mascot }: Sessio
   const disc = (
     <View
       testID="session-complete-disc"
-      className="h-[70px] w-[70px] items-center justify-center rounded-radius-full bg-brand-600 shadow-cta-glow">
+      className="h-[72px] w-[72px] items-center justify-center rounded-radius-full bg-brand-600">
       <Icon name="correct" size={36} strokeWidth={2.6} className="text-on-primary" />
     </View>
   );
@@ -44,12 +44,12 @@ export function SessionCompleteHeader({ title, caption, testID, mascot }: Sessio
 
       <Text
         accessibilityRole="header"
-        className="mt-space-md text-center text-title-lg font-ui-extrabold text-primary">
+        className="mt-space-md text-center text-title-lg font-ui-semibold text-primary">
         {title}
       </Text>
 
       {caption ? (
-        <Text className="mt-space-xs text-center text-caption font-ui-medium text-muted">
+        <Text className="mt-space-xs text-center text-caption font-ui-medium tabular-nums text-muted">
           {caption}
         </Text>
       ) : null}

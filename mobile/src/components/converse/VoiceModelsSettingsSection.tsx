@@ -52,7 +52,7 @@ export function VoiceModelsSettingsSection() {
         on this device.
       </Text>
 
-      <View className="mt-space-sm rounded-radius-md border border-border bg-surface p-space-md shadow-e1">
+      <View className="mt-space-sm rounded-radius-md border border-border bg-surface p-space-md">
         {status.kind === 'checking' ? (
           <Text className="text-body font-ui-medium text-secondary">Checking…</Text>
         ) : status.kind === 'error' ? (

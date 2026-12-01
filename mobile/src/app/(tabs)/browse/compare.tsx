@@ -56,7 +56,7 @@ function ComparePicker({ leftId, leftType }: { leftId: string; leftType?: ItemTy
 
   return (
     <View className="flex-1 px-space-lg pt-space-md">
-      <Text className="text-body text-secondary">Choose a second item to compare against.</Text>
+      <Text className="text-body text-secondary">Choose a second item to compare against</Text>
 
       <View className="mt-space-md flex-row items-center gap-space-sm">
         <TextInput
@@ -83,7 +83,7 @@ function ComparePicker({ leftId, leftType }: { leftId: string; leftType?: ItemTy
             <ActivityIndicator accessibilityLabel="Searching" />
           </View>
         ) : candidates.length === 0 ? (
-          <Text className="text-body text-secondary">No matching items.</Text>
+          <Text className="text-body text-secondary">No matching items</Text>
         ) : (
           <ScrollView contentContainerClassName="pb-space-2xl" keyboardShouldPersistTaps="handled">
             {candidates.map((row) => (

@@ -5,7 +5,7 @@ import { StatsEmptyState, WeaknessEmptySubState } from './StatsEmptyState';
 describe('StatsEmptyState', () => {
   it('renders the default first-launch message', () => {
     render(<StatsEmptyState />);
-    expect(screen.getByText('Complete your first session to see stats here.')).toBeTruthy();
+    expect(screen.getByText('Complete your first session to see stats here')).toBeTruthy();
   });
 
   it('renders a custom message when provided', () => {
@@ -20,10 +20,10 @@ describe('StatsEmptyState', () => {
 });
 
 describe('WeaknessEmptySubState', () => {
-  it('renders the no-clusters encouraging message', () => {
+  it('renders the no-clusters message', () => {
     render(<WeaknessEmptySubState />);
     expect(
-      screen.getByText('No weak patterns detected yet — keep reviewing.'),
+      screen.getByText('No weak patterns yet'),
     ).toBeTruthy();
   });
 

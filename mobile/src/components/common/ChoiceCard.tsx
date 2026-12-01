@@ -18,9 +18,10 @@ type ChoiceCardProps = {
 };
 
 /**
- * Onboarding and Settings choice card. Selected is a 2px jade border on a
- * brand-50 wash; unselected is a plain outlined surface. Selection is announced
- * through `accessibilityState`, never by colour alone.
+ * Onboarding and Settings choice row: title left, supporting value right, on one
+ * line. Selected is a jade border on a brand-50 wash; unselected is a plain
+ * outlined surface. Selection is announced through `accessibilityState`, never
+ * by colour alone.
  */
 export function ChoiceCard({
   title,
@@ -40,25 +41,23 @@ export function ChoiceCard({
       onPress={onPress}
       testID={testID}
       className={cn(
-        'min-h-[44px] rounded-radius-lg p-space-md',
-        selected ? 'border-2 border-brand-500 bg-brand-soft' : 'border border-border bg-surface',
+        'min-h-[48px] flex-row items-center gap-space-md rounded-radius-md border px-space-md py-space-sm',
+        selected ? 'border-brand-500 bg-brand-soft' : 'border-border bg-surface',
         className,
       )}>
-      <Text className="text-body font-ui-extrabold text-primary">{title}</Text>
+      <View className="flex-1">
+        <Text className="text-body font-ui-semibold text-primary">{title}</Text>
+        {badgeLabel ? (
+          <Text className="text-caption font-ui-medium text-brand-text">{badgeLabel}</Text>
+        ) : null}
+        {children}
+      </View>
 
       {description ? (
-        <Text className="mt-space-xs text-body-sm font-ui-medium text-secondary">
+        <Text className="text-body-sm font-ui-medium tabular-nums text-secondary">
           {description}
         </Text>
       ) : null}
-
-      {badgeLabel ? (
-        <View className="mt-space-sm self-start rounded-radius-full bg-brand-soft-strong px-space-sm py-[5px]">
-          <Text className="text-overline font-ui-bold text-brand-text">{badgeLabel}</Text>
-        </View>
-      ) : null}
-
-      {children}
     </Pressable>
   );
 }

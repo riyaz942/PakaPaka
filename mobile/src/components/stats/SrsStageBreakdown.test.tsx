@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react-native';
+import { fireEvent, render, screen } from '@testing-library/react-native';
 
 import type { SRSStageLabel } from '@/core/srs/srs.types';
 
@@ -28,6 +28,7 @@ describe('SrsStageBreakdown', () => {
   it('renders all five stages even when some counts are zero', () => {
     render(
       <SrsStageBreakdown
+        onSelectStage={jest.fn()}
         counts={{
           apprentice: 3,
           guru: 0,
@@ -46,6 +47,7 @@ describe('SrsStageBreakdown', () => {
   it('displays counts correctly', () => {
     render(
       <SrsStageBreakdown
+        onSelectStage={jest.fn()}
         counts={{
           apprentice: 12,
           guru: 4,
@@ -66,6 +68,7 @@ describe('SrsStageBreakdown', () => {
   it('preserves canonical stage order in the rendered tree', () => {
     render(
       <SrsStageBreakdown
+        onSelectStage={jest.fn()}
         counts={{
           apprentice: 1,
           guru: 2,
@@ -88,6 +91,7 @@ describe('SrsStageBreakdown', () => {
   it('sets accessibility labels with stage name and count', () => {
     render(
       <SrsStageBreakdown
+        onSelectStage={jest.fn()}
         counts={{
           apprentice: 12,
           guru: 0,
@@ -102,9 +106,27 @@ describe('SrsStageBreakdown', () => {
     expect(screen.getByLabelText('Guru: 0 items')).toBeTruthy();
   });
 
+  it('opens a stage with items, and leaves an empty stage inert', () => {
+    const onSelectStage = jest.fn();
+    render(
+      <SrsStageBreakdown
+        onSelectStage={onSelectStage}
+        counts={{ apprentice: 3, guru: 0, master: 0, enlightened: 0, burned: 0 }}
+      />,
+    );
+
+    fireEvent.press(screen.getByTestId('srs-stage-apprentice'));
+    expect(onSelectStage).toHaveBeenCalledWith('apprentice');
+
+    expect(screen.getByTestId('srs-stage-guru')).toBeDisabled();
+    fireEvent.press(screen.getByTestId('srs-stage-guru'));
+    expect(onSelectStage).toHaveBeenCalledTimes(1);
+  });
+
   it('uses singular item label when count is 1', () => {
     render(
       <SrsStageBreakdown
+        onSelectStage={jest.fn()}
         counts={{
           apprentice: 1,
           guru: 0,

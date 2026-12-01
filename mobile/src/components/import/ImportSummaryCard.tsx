@@ -25,11 +25,7 @@ const SOURCE_LABELS: Record<ImportSource, string> = {
 
 function SourceBadge({ source }: { source: ImportSource }) {
   return (
-    <View className="self-start rounded-radius-full bg-brand-soft px-space-sm py-[3px]">
-      <Text className="text-overline font-ui-bold uppercase tracking-[0.08em] text-brand-text">
-        {SOURCE_LABELS[source]}
-      </Text>
-    </View>
+    <Text className="text-caption font-ui-medium text-brand-text">{SOURCE_LABELS[source]}</Text>
   );
 }
 
@@ -200,7 +196,7 @@ export function ImportSummaryCard({
   onRetry,
 }: ImportSummaryCardProps) {
   return (
-    <View className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+    <View className="rounded-radius-lg border border-border bg-surface p-space-md">
       {state === 'loading' ? <LoadingContent /> : null}
       {state === 'error' && errorMessage ? (
         <ErrorContent errorMessage={errorMessage} onCancel={onCancel} onRetry={onRetry} />

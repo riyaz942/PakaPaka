@@ -10,8 +10,8 @@ type ScreenTitleProps = {
 };
 
 /**
- * The title at the top of a tab screen — 28px extra-bold ink, the heaviest type
- * in the app outside a hero glyph. Stack detail screens use `ScreenHeader`
+ * The title at the top of a tab screen — 28px semibold ink; size, not weight,
+ * makes it the largest type outside a hero glyph. Stack detail screens use `ScreenHeader`
  * instead, which sizes its title to sit in a 56px bar.
  */
 export function ScreenTitle({ children, className, testID }: ScreenTitleProps) {
@@ -19,7 +19,7 @@ export function ScreenTitle({ children, className, testID }: ScreenTitleProps) {
     <Text
       accessibilityRole="header"
       testID={testID}
-      className={cn('text-title-lg font-ui-extrabold text-primary', className)}>
+      className={cn('text-title-lg font-ui-semibold text-primary', className)}>
       {children}
     </Text>
   );

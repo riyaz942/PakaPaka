@@ -2,26 +2,20 @@ import { render, screen } from '@testing-library/react-native';
 
 import { SectionStepper } from './SectionStepper';
 
-const SECTIONS = ['INTRO', 'MNEMONIC', 'EXAMPLES'] as const;
+const SECTIONS = ['Intro', 'Mnemonic', 'Examples'] as const;
 
 describe('SectionStepper', () => {
-  it('tints the active pill in the item type and leaves the rest neutral', () => {
-    render(
-      <SectionStepper sections={SECTIONS} activeIndex={1} itemType="kanji" testID="stepper" />,
-    );
+  it('raises the active segment on a neutral surface and leaves the rest flat', () => {
+    render(<SectionStepper sections={SECTIONS} activeIndex={1} testID="stepper" />);
 
-    expect(screen.getByTestId('stepper-1').props.className).toContain('bg-content-kanji-soft');
-    expect(screen.getByTestId('stepper-0').props.className).toContain('bg-surface-elevated');
-    expect(screen.getByText('MNEMONIC').props.className).toContain('text-content-kanji-deep');
-  });
-
-  it('falls back to jade when no item type is given', () => {
-    render(<SectionStepper sections={SECTIONS} activeIndex={0} testID="stepper" />);
-    expect(screen.getByTestId('stepper-0').props.className).toContain('bg-brand-soft');
+    expect(screen.getByTestId('stepper-1').props.className).toContain('bg-surface-elevated');
+    expect(screen.getByTestId('stepper-0').props.className).not.toContain('bg-surface-elevated');
+    expect(screen.getByText('Mnemonic').props.className).toContain('text-primary');
+    expect(screen.getByText('Intro').props.className).toContain('text-muted');
   });
 
   it('announces position rather than making a screen reader walk three pills', () => {
-    render(<SectionStepper sections={SECTIONS} activeIndex={2} itemType="radical" />);
-    expect(screen.getByLabelText('Section 3 of 3: EXAMPLES')).toBeTruthy();
+    render(<SectionStepper sections={SECTIONS} activeIndex={2} />);
+    expect(screen.getByLabelText('Section 3 of 3: Examples')).toBeTruthy();
   });
 });

@@ -67,7 +67,7 @@ function LinkText({ label, url }: { label: string; url: string }) {
         void Linking.openURL(url);
       }}
       className="min-h-[44px] justify-center">
-      <Text className="text-body-sm font-ui-bold text-brand-text underline">{label}</Text>
+      <Text className="text-body-sm font-ui-semibold text-brand-text underline">{label}</Text>
     </Pressable>
   );
 }
@@ -80,9 +80,9 @@ export default function AboutScreen() {
       <ScreenHeader title="About" backAccessibilityLabel="Back to Settings" backTestID="about-back" />
       <View className="flex-1" style={{ alignSelf: 'center', maxWidth: MaxContentWidth, width: '100%' }}>
         <ScrollView contentContainerClassName="px-space-lg pb-space-xl pt-space-md">
-          <Text className="text-title font-ui-extrabold text-primary">PakaPaka</Text>
+          <Text className="text-title font-ui-semibold text-primary">PakaPaka</Text>
           {version ? (
-            <Text className="mt-[2px] text-caption font-ui-medium text-muted" testID="about-version">
+            <Text className="mt-space-xs text-caption font-ui-medium text-muted" testID="about-version">
               Version {version}
             </Text>
           ) : null}
@@ -100,9 +100,9 @@ export default function AboutScreen() {
                 <View
                   key={attribution.id}
                   testID={`about-attribution-${attribution.id}`}
-                  className="rounded-radius-md border border-border bg-surface px-space-md pt-space-md shadow-e1">
-                  <Text className="text-body font-ui-bold text-primary">{attribution.name}</Text>
-                  <Text className="mt-[2px] text-caption font-ui-bold text-muted">
+                  className="rounded-radius-md border border-border bg-surface px-space-md pt-space-md">
+                  <Text className="text-body font-ui-semibold text-primary">{attribution.name}</Text>
+                  <Text className="mt-space-xs text-caption font-ui-medium text-muted">
                     {attribution.license}
                   </Text>
                   <Text className="mt-space-xs text-body-sm font-ui-medium text-secondary">

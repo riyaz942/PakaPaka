@@ -82,7 +82,7 @@ describe('ReviewSummaryScreen', () => {
   it('shows first-try accuracy so retried items are not counted as correct', () => {
     render(<ReviewSummaryScreen />);
 
-    expect(screen.getByText('13 of 15 right the first time.')).toBeTruthy();
+    expect(screen.getByText('13 of 15 right the first time')).toBeTruthy();
   });
 
   it('flags an item that slipped a stage in this session', () => {
@@ -118,7 +118,7 @@ describe('ReviewSummaryScreen', () => {
     render(<ReviewSummaryScreen />);
 
     expect(screen.queryByText('Shadow mode — compare your session')).toBeNull();
-    expect(screen.getByText('No items reviewed this session.')).toBeTruthy();
+    expect(screen.getByText('No items reviewed this session')).toBeTruthy();
 
     // restore for other tests
     mockSessionSummary.itemsReviewed = 15;

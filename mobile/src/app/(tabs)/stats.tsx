@@ -1,4 +1,4 @@
-import { useFocusEffect } from 'expo-router';
+import { router, useFocusEffect } from 'expo-router';
 import React, { useCallback } from 'react';
 import { ActivityIndicator, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -91,7 +91,7 @@ export default function StatsScreen() {
                 accessibilityLabel={`${srsTotal} items in review`}
                 value={srsTotal}
                 label="Items in review"
-                caption="across all stages"
+                caption="All stages"
               />
             </View>
 
@@ -99,7 +99,12 @@ export default function StatsScreen() {
               <View className={cn(wide && 'flex-1')}>
                 <SectionHeading label="SRS stages" />
                 <View className="mt-space-sm">
-                  <SrsStageBreakdown counts={counts} />
+                  <SrsStageBreakdown
+                    counts={counts}
+                    onSelectStage={(stage) =>
+                      router.push({ pathname: '/browse', params: { stage } })
+                    }
+                  />
                 </View>
                 {/* Rule 3 holds meaning-only words at master, so the stages above
                     contain a population that cannot climb yet. Without this line
@@ -109,8 +114,8 @@ export default function StatsScreen() {
                     testID="reading-locked-note"
                     className="mt-space-sm text-caption font-ui-medium text-secondary">
                     {readingLockedCount === 1
-                      ? '1 word is held at Master until you learn the kanji it is written with.'
-                      : `${readingLockedCount} words are held at Master until you learn the kanji they are written with.`}
+                      ? '1 word is held at Master until you learn the kanji it is written with'
+                      : `${readingLockedCount} words are held at Master until you learn the kanji they are written with`}
                   </Text>
                 ) : null}
               </View>

@@ -144,7 +144,7 @@ export function RestorePreviewCard({
 }: RestorePreviewCardProps) {
   return (
     <View
-      className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1"
+      className="rounded-radius-lg border border-border bg-surface p-space-md"
       testID="restore-preview-card">
       {state === 'reading' || state === 'loading' ? (
         <View className="items-center gap-space-md py-space-xl">

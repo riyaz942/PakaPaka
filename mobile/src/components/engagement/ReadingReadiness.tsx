@@ -14,8 +14,8 @@ type ReadingReadinessProps = {
  * Reading readiness (FR60): frames locked passages as a destination the
  * learner is approaching — never a dead end or a shame wall.
  *
- * The card wears the passage slate: a `content-passage-soft` fill with every
- * line in `content-passage-deep`, the only step of the hue that carries copy.
+ * A plain surface card; the passage slate shows only in the label dot and the
+ * progress fill, so it does not compete with the Review card's jade.
  */
 export function ReadingReadiness({ target, onPress }: ReadingReadinessProps) {
   const headline = target.noProgressYet
@@ -24,8 +24,8 @@ export function ReadingReadiness({ target, onPress }: ReadingReadinessProps) {
         target.itemsRemainingToUnlock === 1 ? 'item' : 'items'
       } away`;
   const subtitle = target.noProgressYet
-    ? 'Start a lesson — reading opens up from what you study.'
-    : 'Get these to Guru and the passage opens up.';
+    ? 'Passages open from the words you study'
+    : 'Get these to Guru and the passage opens up';
   const coveragePercent = Math.min(100, Math.max(0, Math.round(target.coverage * 100)));
 
   return (
@@ -35,20 +35,15 @@ export function ReadingReadiness({ target, onPress }: ReadingReadinessProps) {
       accessibilityLabel={`Reading readiness: ${headline}`}
       onPress={onPress}
       testID="reading-readiness"
-      className="rounded-radius-lg bg-content-passage-soft p-space-md">
-      <Text className="text-overline font-ui-bold uppercase tracking-[0.14em] text-content-passage-deep">
-        Reading
-      </Text>
-      <Text className="mt-space-sm text-body-lg font-ui-extrabold text-content-passage-deep">
-        {headline}
-      </Text>
-      <Text className="mt-space-xs text-body-sm font-ui-medium text-content-passage-deep">
-        {subtitle}
-      </Text>
+      className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+      <View className="flex-row items-center gap-space-sm">
+        <View className="h-2 w-2 rounded-radius-full bg-content-passage" />
+        <Text className="text-caption font-ui-medium text-muted">Reading</Text>
+      </View>
+      <Text className="mt-space-sm text-body font-ui-semibold text-primary">{headline}</Text>
+      <Text className="mt-space-xs text-body-sm font-ui-medium text-secondary">{subtitle}</Text>
 
-      {/* The card has no plain surface to sit a bar on, so the track is the
-          passage hue itself held back to a tint. */}
-      <View className="mt-space-sm h-[7px] overflow-hidden rounded-radius-full bg-content-passage/20">
+      <View className="mt-space-sm h-2 overflow-hidden rounded-radius-full bg-surface-elevated">
         <ProgressFill
           testID="reading-readiness-progress"
           percent={coveragePercent}
