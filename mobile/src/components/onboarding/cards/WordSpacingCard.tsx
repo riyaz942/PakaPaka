@@ -47,7 +47,7 @@ export function WordSpacingCard() {
           <View
             className="gap-space-xs rounded-radius-lg border border-border bg-surface p-space-lg"
             testID="word-spacing-verbatim">
-            <Text className="text-body-sm font-ui-bold uppercase text-muted">As it is written</Text>
+            <Text className="text-body-sm font-ui-medium text-muted">As it is written</Text>
             <FuriganaText
               text={sentence.furigana ?? sentence.japanese}
               mode="shown"
@@ -58,7 +58,7 @@ export function WordSpacingCard() {
           <View
             className="gap-space-xs rounded-radius-lg border border-border bg-surface p-space-lg"
             testID="word-spacing-separated">
-            <Text className="text-body-sm font-ui-bold uppercase text-muted">
+            <Text className="text-body-sm font-ui-medium text-muted">
               The same sentence, pulled apart
             </Text>
             <View className="flex-row flex-wrap items-end gap-space-md">

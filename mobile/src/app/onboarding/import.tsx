@@ -207,10 +207,10 @@ export default function ImportScreen() {
       contentContainerStyle={{ paddingTop: insets.top + 48, paddingBottom: insets.bottom + 16 }}>
       <Text
         accessibilityRole="header"
-        className="text-title-lg font-ui-extrabold tracking-[-0.01em] text-primary">
+        className="text-title-lg font-ui-semibold text-primary">
         Import my progress
       </Text>
-      <Text className="mt-[9px] text-body-sm font-ui text-muted">
+      <Text className="mt-space-sm text-body-sm font-ui text-muted">
         {source
           ? 'Bring SRS progress from another study tool. Credentials stay in secure storage only for the import and are removed after a successful import.'
           : 'Bring your progress back from a backup file exported by this app.'}
@@ -253,8 +253,8 @@ export default function ImportScreen() {
 
       {source === 'bunpro' ? (
         <View className="mt-space-lg">
-          <View className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-            <Text className="text-body font-ui-extrabold text-primary">Best-effort import</Text>
+          <View className="rounded-radius-lg border border-border bg-surface p-space-md">
+            <Text className="text-body font-ui-semibold text-primary">Best-effort import</Text>
             <Text className="mt-space-sm text-body-sm font-ui text-muted">
               Bunpro does not offer a public API. Import requires a frontend token you can obtain
               from your browser&apos;s developer tools. This is a best-effort feature — the API may be
@@ -262,7 +262,7 @@ export default function ImportScreen() {
             </Text>
             <Text className="mt-space-sm text-body-sm font-ui text-muted">
               Log into bunpro.jp in a browser, open Developer Tools, and find{' '}
-              <Text className="font-ui-bold text-secondary">frontend_api_token</Text> in your
+              <Text className="font-ui-semibold text-secondary">frontend_api_token</Text> in your
               cookies.
             </Text>
           </View>
@@ -287,8 +287,8 @@ export default function ImportScreen() {
 
       {source === 'anki' ? (
         <View className="mt-space-lg">
-          <View className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-            <Text className="text-body font-ui-extrabold text-primary">Local deck import</Text>
+          <View className="rounded-radius-lg border border-border bg-surface p-space-md">
+            <Text className="text-body font-ui-semibold text-primary">Local deck import</Text>
             <Text className="mt-space-sm text-body-sm font-ui text-muted">
               Your deck file is processed entirely on this device. No data is sent to any server.
             </Text>
@@ -311,8 +311,8 @@ export default function ImportScreen() {
       ) : null}
 
       <View className="mt-space-lg">
-        <View className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-          <Text className="text-body font-ui-extrabold text-primary">
+        <View className="rounded-radius-lg border border-border bg-surface p-space-md">
+          <Text className="text-body font-ui-semibold text-primary">
             Already used this app?
           </Text>
           <Text className="mt-space-sm text-body-sm font-ui text-muted">
@@ -338,7 +338,7 @@ export default function ImportScreen() {
       ) : null}
 
       {isImporting ? (
-        <View className="mt-6 items-center">
+        <View className="mt-space-lg items-center">
           <ActivityIndicator
             accessibilityLabel={
               source === null
@@ -352,7 +352,7 @@ export default function ImportScreen() {
           />
           {source === 'anki' ? (
             <Text className="mt-space-sm text-body-sm font-ui-medium text-secondary">
-              Processing deck...
+              Processing deck…
             </Text>
           ) : null}
         </View>

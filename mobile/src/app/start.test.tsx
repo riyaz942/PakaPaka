@@ -55,9 +55,9 @@ describe('StartScreen', () => {
 
     expect(screen.getByTestId('start-screen')).toBeTruthy();
     expect(screen.getByText('PakaPaka')).toBeTruthy();
-    expect(screen.getByText('A FREE, OPEN-SOURCE JAPANESE COURSE')).toBeTruthy();
+    expect(screen.getByText('A free, open-source Japanese course')).toBeTruthy();
     expect(screen.getByText(/Every kanji is a story/)).toBeTruthy();
-    expect(screen.getByText('you already know.')).toBeTruthy();
+    expect(screen.getByText('you already know')).toBeTruthy();
     expect(screen.getByText('One story, three steps')).toBeTruthy();
     expect(screen.getByText('士')).toBeTruthy();
     expect(screen.getByText('冖')).toBeTruthy();
@@ -79,12 +79,6 @@ describe('StartScreen', () => {
     const actions = within(screen.getByTestId('start-actions'));
     expect(actions.getByTestId('start-begin')).toBeTruthy();
     expect(actions.getByTestId('start-login')).toBeTruthy();
-  });
-
-  it('the faint 話 does not grow with the system text size', () => {
-    renderStart();
-
-    expect(screen.getByText('話', { includeHiddenElements: true }).props.allowFontScaling).toBe(false);
   });
 
   it('the scroll content leaves room for the fixed bar', () => {

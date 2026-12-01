@@ -3,7 +3,7 @@ import { ScrollView, Text, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { Button } from '@/components/common/Button';
+import { Button, type ButtonVariant } from '@/components/common/Button';
 import { SPRING } from '@/constants/motion';
 import { useReducedMotion } from '@/data/hooks/useReducedMotion';
 
@@ -11,6 +11,8 @@ type ActionConfig = {
   label: string;
   onPress: () => void;
   disabled?: boolean;
+  /** Primary only: a screen whose real choice sits in its body quiets its footer action. */
+  variant?: ButtonVariant;
 };
 
 type OnboardingStepProps = {
@@ -45,7 +47,7 @@ function ProgressDots({ stepIndex, stepCount }: { stepIndex: number; stepCount: 
     <View
       accessibilityRole="progressbar"
       accessibilityLabel={`Step ${stepIndex} of ${stepCount}`}
-      className="mb-space-lg flex-row items-center justify-center gap-[7px]">
+      className="mb-space-lg flex-row items-center justify-center gap-space-sm">
       {Array.from({ length: stepCount }, (_, index) => {
         return index + 1 === stepIndex ? (
           <ActiveDot key={index} />
@@ -80,12 +82,12 @@ export function OnboardingStep({
 
       <Text
         accessibilityRole="header"
-        className="text-title-lg font-ui-extrabold tracking-[-0.01em] text-primary">
+        className="text-title-lg font-ui-semibold text-primary">
         {title}
       </Text>
 
       {description ? (
-        <Text className="mt-[9px] text-body-sm font-ui text-muted">{description}</Text>
+        <Text className="mt-space-sm text-body-sm font-ui text-muted">{description}</Text>
       ) : null}
 
       <ScrollView className="mt-space-lg flex-1">{children}</ScrollView>
@@ -95,6 +97,7 @@ export function OnboardingStep({
           label={primaryAction.label}
           onPress={primaryAction.onPress}
           disabled={primaryAction.disabled}
+          variant={primaryAction.variant}
           className="w-full"
           testID="onboarding-primary-action"
         />

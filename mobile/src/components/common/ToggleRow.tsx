@@ -46,7 +46,7 @@ export function ToggleRow({
       <View className="flex-1">
         <Text className="text-body font-ui-semibold text-primary">{label}</Text>
         {description ? (
-          <Text className="mt-[3px] text-caption font-ui-medium text-muted">{description}</Text>
+          <Text className="mt-space-xs text-caption font-ui-medium text-muted">{description}</Text>
         ) : null}
       </View>
 

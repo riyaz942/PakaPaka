@@ -125,7 +125,7 @@ export function ByokSettingsSection() {
           {configured.map((provider) => (
             <View
               key={provider}
-              className="flex-row items-center justify-between rounded-radius-md border border-border bg-surface px-space-md py-space-sm shadow-e1">
+              className="flex-row items-center justify-between rounded-radius-md border border-border bg-surface px-space-md py-space-sm">
               <Text className="flex-1 pr-space-md text-body font-ui-semibold text-primary">
                 {PROVIDER_LABELS[provider]}
               </Text>
@@ -137,7 +137,7 @@ export function ByokSettingsSection() {
                 }}
                 testID={`byok-remove-${provider}`}
                 className="min-h-[44px] justify-center px-space-sm">
-                <Text className="text-body-sm font-ui-bold text-feedback-incorrect-deep">
+                <Text className="text-body-sm font-ui-semibold text-feedback-incorrect-deep">
                   Remove
                 </Text>
               </Pressable>
@@ -170,7 +170,7 @@ export function ByokSettingsSection() {
                   )}>
                   <Text
                     className={cn(
-                      'text-body-sm font-ui-bold',
+                      'text-body-sm font-ui-semibold',
                       selected ? 'text-brand-text' : 'text-primary',
                     )}>
                     {PROVIDER_LABELS[provider]}
@@ -194,7 +194,7 @@ export function ByokSettingsSection() {
         not appear to vanish — but an opt-in that is already on stays operable,
         so turning it back off is never a dead end.
       */}
-      <View className="mt-space-md rounded-radius-md border border-border bg-surface px-space-md shadow-e1">
+      <View className="mt-space-md rounded-radius-md border border-border bg-surface px-space-md">
         <ToggleRow
           label="Transcribe speech in the cloud"
           description={cloudSttReason}
@@ -214,7 +214,7 @@ export function ByokSettingsSection() {
         the curriculum — the toggle buys the billed round-trip, nothing else, so
         it is the learner's to opt into rather than a silent cost.
       */}
-      <View className="mt-space-sm rounded-radius-md border border-border bg-surface px-space-md shadow-e1">
+      <View className="mt-space-sm rounded-radius-md border border-border bg-surface px-space-md">
         <ToggleRow
           label="Translate unknown words"
           description={WORD_TRANSLATE_REASON}

@@ -9,40 +9,24 @@ import { useDatabase } from '@/data/hooks/useDatabase';
 import { setOnboardingCompleted } from '@/data/user/preferencesRepository';
 import { cn } from '@/utils/cn';
 
-/**
- * v2 uses no emoji in UI, so each value prop gets a drawn icon on a soft square
- * in its own hue: the lesson book in radical blue, the weakness target in kanji
- * pink, the device in jade.
- */
+/** v2 uses no emoji in UI, so each value prop gets a drawn line icon in the muted text colour. */
 const HIGHLIGHTS = [
   {
     icon: 'lesson',
-    tile: 'bg-content-radical-soft',
-    glyph: 'text-content-radical',
     title: 'One lesson a day',
     body: 'Built for you automatically — radicals, kanji, vocab, and grammar in the right order.',
   },
   {
     icon: 'weakness',
-    tile: 'bg-content-kanji-soft',
-    glyph: 'text-content-kanji',
     title: 'Reviews that adapt',
     body: 'Spaced repetition tuned to your weak spots, not a fixed schedule.',
   },
   {
     icon: 'device',
-    tile: 'bg-brand-soft',
-    glyph: 'text-brand-text',
     title: 'Yours, offline',
     body: 'Everything lives on this device. No account, no subscription, no waiting.',
   },
-] as const satisfies readonly {
-  icon: IconName;
-  tile: string;
-  glyph: string;
-  title: string;
-  body: string;
-}[];
+] as const satisfies readonly { icon: IconName; title: string; body: string }[];
 
 export default function CompleteScreen() {
   const { userDb } = useDatabase();
@@ -90,20 +74,18 @@ export default function CompleteScreen() {
           : { label: 'Explore on my own', onPress: () => finish('/dashboard') }
       }
       testID="complete-screen">
-      <View className="gap-space-sm">
+      <View className="rounded-radius-lg border border-border bg-surface px-space-md">
         {HIGHLIGHTS.map((highlight, index) => (
           <FadeSlideIn key={highlight.title} index={index}>
-            <View className="flex-row items-center gap-space-md rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
-              <View
-                className={cn(
-                  'h-10 w-10 items-center justify-center rounded-radius-sm',
-                  highlight.tile,
-                )}>
-                <Icon name={highlight.icon} size={21} strokeWidth={1.9} className={highlight.glyph} />
-              </View>
+            <View
+              className={cn(
+                'flex-row items-start gap-space-md py-space-md',
+                index < HIGHLIGHTS.length - 1 && 'border-b border-border',
+              )}>
+              <Icon name={highlight.icon} size={18} strokeWidth={1.5} className="mt-space-xs text-muted" />
               <View className="flex-1">
-                <Text className="text-body font-ui-extrabold text-primary">{highlight.title}</Text>
-                <Text className="mt-[3px] text-body-sm font-ui text-muted">{highlight.body}</Text>
+                <Text className="text-body font-ui-semibold text-primary">{highlight.title}</Text>
+                <Text className="mt-space-xs text-body-sm font-ui text-muted">{highlight.body}</Text>
               </View>
             </View>
           </FadeSlideIn>

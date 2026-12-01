@@ -64,7 +64,7 @@ export function ThreeScriptsCard() {
                 mode="shown"
                 className="font-jp text-title text-primary"
               />
-              <Text className="text-body-sm font-ui-bold uppercase text-muted">{label}</Text>
+              <Text className="text-body-sm font-ui-medium text-muted">{label}</Text>
             </View>
             <Text
               className="text-body font-ui-medium text-primary"

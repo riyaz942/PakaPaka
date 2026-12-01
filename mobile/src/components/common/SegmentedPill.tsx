@@ -81,7 +81,7 @@ export function SegmentedPill<T extends string>({
       accessibilityLabel={accessibilityLabel}
       testID={testID}
       className={cn(
-        'flex-row items-center gap-[2px] rounded-radius-full bg-surface-elevated p-[3px]',
+        'flex-row items-center gap-[2px] rounded-radius-full bg-surface-elevated p-space-xs',
         expand ? 'w-full' : 'self-start',
         disabled && 'opacity-50',
         className,
@@ -89,7 +89,7 @@ export function SegmentedPill<T extends string>({
       {markerReady ? (
         <Animated.View
           pointerEvents="none"
-          className="absolute bottom-[3px] top-[3px] rounded-radius-full bg-brand-600"
+          className="absolute bottom-space-xs top-space-xs rounded-radius-full bg-brand-600"
           style={markerStyle}
         />
       ) : null}
@@ -114,13 +114,13 @@ export function SegmentedPill<T extends string>({
             hitSlop={SEGMENT_HIT_SLOP}
             testID={option.testID}
             className={cn(
-              'items-center justify-center rounded-radius-full px-[11px] py-[6px]',
+              'items-center justify-center rounded-radius-full px-3 py-[6px]',
               expand && 'min-w-0 flex-1',
               selected && !markerReady && 'bg-brand-600',
             )}>
             <Text
               className={cn(
-                'text-caption font-ui-bold',
+                'text-caption font-ui-semibold',
                 selected ? 'text-on-primary' : 'text-muted',
               )}
               numberOfLines={1}>
