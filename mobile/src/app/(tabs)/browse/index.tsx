@@ -252,8 +252,8 @@ export default function BrowseScreen() {
       disabled={isBusy}
       onPress={handleClearAll}
       testID="browse-clear-all"
-      className="min-h-[44px] justify-center px-space-sm">
-      <Text className="text-body-sm font-ui-bold text-brand-text">Clear all</Text>
+      className="min-h-[44px] justify-center">
+      <Text className="text-body-sm font-ui-semibold text-brand-text">Clear all</Text>
     </Pressable>
   ) : null;
 
@@ -288,9 +288,9 @@ export default function BrowseScreen() {
 
         {!loading && !isBusy && !error ? (
         <Text
-          className="mb-space-sm mt-space-sm text-caption font-ui-semibold text-muted"
+          className="mb-space-sm mt-space-sm text-caption font-ui-medium tabular-nums text-muted"
           testID="browse-result-count">
-          {totalCount === 1 ? '1 result' : `${totalCount} results`}
+          {totalCount === 1 ? '1 result' : `${totalCount.toLocaleString('en-US')} results`}
         </Text>
       ) : null}
 

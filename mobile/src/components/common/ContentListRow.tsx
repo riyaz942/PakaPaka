@@ -35,15 +35,17 @@ type ContentListRowProps = {
 };
 
 /**
- * Japanese forms run from one character to seven, so the glyph steps down a
- * size rather than truncating: a whole word stays readable next to a single
- * kanji without either one pushing the title out of the row.
+ * The glyph sits in one fixed 88px column so every title starts on the same
+ * line. Forms run from one character to seven (longer ones truncate), so the
+ * size steps down to keep a whole word inside the column.
  */
 function glyphSizeClass(glyph: string): string {
   const length = Array.from(glyph).length;
   if (length <= 2) return 'text-title';
   if (length <= 4) return 'text-body-lg';
-  return 'text-body';
+  if (length === 5) return 'text-body';
+  if (length === 6) return 'text-body-sm';
+  return 'text-caption';
 }
 
 /**
@@ -86,7 +88,7 @@ export function ContentListRow({
           <GlyphText
             numberOfLines={1}
             className={cn(
-              'min-w-9 max-w-[120px]',
+              'w-[88px]',
               heroFontClassForWeight(glyph, 'bold'),
               glyphSizeClass(glyph),
               accent.glyph,
@@ -128,11 +130,14 @@ export function ContentListRow({
           <View
             testID={trailingTestID}
             className={cn(
-              'rounded-radius-full px-space-sm py-[3px]',
+              'rounded-radius-full px-space-sm py-0.5',
               trailingClassName ?? 'bg-surface-elevated',
             )}>
             <Text
-              className={cn('text-overline font-ui-bold', trailingTextClassName ?? 'text-secondary')}>
+              className={cn(
+                'text-caption font-ui-semibold tabular-nums',
+                trailingTextClassName ?? 'text-secondary',
+              )}>
               {trailingLabel}
             </Text>
           </View>

@@ -74,7 +74,7 @@ export function FilterDrawer({
         style={sheetFrame.style}>
         <View className="h-1 w-10 self-center rounded-radius-full bg-border" />
         <View className="flex-row items-center justify-between">
-          <Text className="text-title font-ui-bold text-primary">{BROWSE_FACET_LABELS[facet]}</Text>
+          <Text className="text-title font-ui-semibold text-primary">{BROWSE_FACET_LABELS[facet]}</Text>
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={`Clear ${BROWSE_FACET_LABELS[facet]} selection`}
@@ -107,7 +107,7 @@ export function FilterDrawer({
                 className={cn(
                   'min-h-[44px] justify-center rounded-radius-md px-space-md',
                   isSelected
-                    ? 'border-2 border-brand-500 bg-brand-soft'
+                    ? 'border border-brand-500 bg-brand-soft'
                     : 'border border-border bg-background',
                 )}>
                 <Text
@@ -132,7 +132,7 @@ export function FilterDrawer({
               ? 'Counting results'
               : count === 0
                 ? 'No matches for this selection'
-                : `Apply filters, ${count} results`
+                : `Apply filters, ${count.toLocaleString('en-US')} results`
           }
           accessibilityState={{ disabled: applyDisabled, busy: isCounting }}
           disabled={applyDisabled}
@@ -147,10 +147,10 @@ export function FilterDrawer({
           ) : (
             <Text
               className={cn(
-                'text-body font-ui-semibold',
+                'text-body font-ui-semibold tabular-nums',
                 applyDisabled ? 'text-faint' : 'text-on-primary',
               )}>
-              {`Apply (${count})`}
+              {`Apply (${count.toLocaleString('en-US')})`}
             </Text>
           )}
         </Pressable>
