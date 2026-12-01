@@ -31,7 +31,7 @@ function Dot({ index }: { index: number }) {
 
   const style = useAnimatedStyle(() => ({ transform: [{ translateY: lift.value }] }));
 
-  return <Animated.View className="h-[7px] w-[7px] rounded-radius-full bg-muted" style={style} />;
+  return <Animated.View className="h-2 w-2 rounded-radius-full bg-muted" style={style} />;
 }
 
 /**
@@ -44,8 +44,8 @@ export function TypingDots() {
       accessible
       accessibilityLabel="Waiting for a reply"
       testID="typing-dots"
-      style={{ borderBottomLeftRadius: 5 }}
-      className="mb-space-sm flex-row items-center gap-[5px] self-start rounded-radius-lg border border-border bg-surface px-space-md py-space-md">
+      style={{ borderBottomLeftRadius: 4 }}
+      className="mb-space-sm flex-row items-center gap-space-xs self-start rounded-radius-lg border border-border bg-surface px-space-md py-space-md">
       {[0, 1, 2].map((index) => (
         <Dot key={index} index={index} />
       ))}

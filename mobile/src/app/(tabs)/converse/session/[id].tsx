@@ -256,7 +256,7 @@ export default function ConversationSessionScreen() {
       <Icon name="offline" size={40} strokeWidth={1.75} className="text-muted" />
       <Text
         accessibilityRole="header"
-        className="mt-space-md text-title font-ui-extrabold text-primary">
+        className="mt-space-md text-title font-ui-semibold text-primary">
         Conversation needs internet
       </Text>
       <Text className="mt-space-sm text-center text-body font-ui text-secondary">
@@ -268,7 +268,7 @@ export default function ConversationSessionScreen() {
   const conversationHeader = (
     <ScreenHeader backAccessibilityLabel="Leave conversation">
       <View className="flex-1 py-space-xs">
-        <Text accessibilityRole="header" className="text-body-lg font-ui-extrabold text-primary">
+        <Text accessibilityRole="header" className="text-body-lg font-ui-semibold text-primary">
           Conversation
         </Text>
         {grammarCaption ? (
@@ -286,7 +286,7 @@ export default function ConversationSessionScreen() {
         {conversationHeader}
         <View className="flex-1 items-center justify-center p-space-lg">
           <Text className="text-body font-ui text-secondary">
-            This conversation could not be found.
+            This conversation could not be found
           </Text>
         </View>
       </View>
@@ -314,7 +314,7 @@ export default function ConversationSessionScreen() {
             onContentSizeChange={() => scrollRef.current?.scrollToEnd({ animated: true })}>
             {messages.length === 0 && !isStreaming ? (
               <Text className="mt-space-lg text-center text-body font-ui text-secondary">
-                Say something to get started — 日本語でどうぞ。
+                Say something to get started. 日本語でどうぞ。
               </Text>
             ) : null}
 
@@ -373,7 +373,7 @@ export default function ConversationSessionScreen() {
                 }}
                 testID="end-session"
                 className={cn(
-                  'mt-space-md min-h-[44px] items-center justify-center self-center rounded-radius-full border border-border px-space-lg py-space-sm',
+                  'mt-space-md min-h-[44px] items-center justify-center self-center rounded-radius-md border border-border px-space-lg py-space-sm',
                   isStreaming && 'opacity-50',
                 )}>
                 <Text className="text-label font-ui-semibold text-muted">End conversation</Text>
@@ -382,7 +382,7 @@ export default function ConversationSessionScreen() {
           </ScrollView>
 
           {error ? (
-            <View className="mx-space-md mb-space-sm rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+            <View className="mx-space-md mb-space-sm rounded-radius-lg border border-border bg-surface p-space-md">
               <Text
                 accessibilityLiveRegion="polite"
                 className="text-body font-ui text-feedback-incorrect-deep">
@@ -407,7 +407,7 @@ export default function ConversationSessionScreen() {
           {ended ? (
             <View className="mx-space-md mb-space-sm p-space-md">
               <Text className="text-body font-ui text-secondary">
-                This conversation has finished.
+                This conversation has finished
               </Text>
               <Button
                 className="mt-space-md"
@@ -417,7 +417,7 @@ export default function ConversationSessionScreen() {
               />
             </View>
           ) : endPromptVisible ? (
-            <View className="mx-space-md mb-space-sm rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+            <View className="mx-space-md mb-space-sm rounded-radius-lg border border-border bg-surface p-space-md">
               <Text className="text-body font-ui text-primary">
                 {wrapUpSignalled || endingReason === 'ai_wrap_up'
                   ? 'That felt like a natural place to stop. Finish up?'
@@ -443,7 +443,7 @@ export default function ConversationSessionScreen() {
           ) : null}
 
           {voiceError ? (
-            <View className="mx-space-md mb-space-sm rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
+            <View className="mx-space-md mb-space-sm rounded-radius-lg border border-border bg-surface p-space-md">
               <Text
                 accessibilityLiveRegion="polite"
                 className="text-body font-ui text-feedback-incorrect-deep">

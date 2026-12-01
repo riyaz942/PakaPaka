@@ -102,7 +102,7 @@ export function WordLookupSheet({
       setSelected({
         kind: 'off_curriculum_failed',
         text: lookup.text,
-        message: reason && reason.length > 0 ? reason : 'That word could not be looked up.',
+        message: reason && reason.length > 0 ? reason : 'That word could not be looked up',
       });
       return;
     }
@@ -132,16 +132,16 @@ export function WordLookupSheet({
       <View className="flex-1 justify-end bg-black/40">
         <View className="max-h-[70%] gap-space-md rounded-t-radius-xl border-t border-border bg-surface px-space-lg pb-space-2xl pt-space-lg shadow-e3">
           <View className="h-1 w-10 self-center rounded-radius-full bg-border" />
-          <Text accessibilityRole="header" className="text-title font-ui-bold text-primary">
+          <Text accessibilityRole="header" className="text-title font-ui-semibold text-primary">
             Look up a word
           </Text>
 
           {candidates.length === 0 ? (
-            <Text className="mt-space-md text-body text-secondary">
-              No kanji words to look up in this message.
+            <Text className="text-body font-ui text-secondary">
+              No kanji words to look up in this message
             </Text>
           ) : (
-            <ScrollView className="mt-space-md">
+            <ScrollView>
               <View className="flex-row flex-wrap gap-space-sm">
                 {candidates.map((word) => (
                   <Pressable
@@ -157,7 +157,7 @@ export function WordLookupSheet({
                     className={`min-h-[44px] justify-center rounded-radius-md border border-border bg-surface px-space-md py-space-sm ${
                       isLookingUp ? 'opacity-50' : ''
                     }`}>
-                    <Text className="text-body text-primary">{word}</Text>
+                    <Text className="text-body font-jp-medium text-primary">{word}</Text>
                   </Pressable>
                 ))}
               </View>
@@ -166,16 +166,16 @@ export function WordLookupSheet({
 
           {selected ? (
             <ScrollView
-              className="mt-space-lg max-h-[40%] rounded-radius-md border border-border bg-surface"
+              className="max-h-[40%] rounded-radius-md border border-border bg-surface"
               contentContainerClassName="p-space-md">
               {selected.kind === 'curriculum' ? (
                 <>
-                  <Text className="text-title font-jp-bold text-primary">{selected.primaryForm}</Text>
-                  <Text className="mt-space-xs text-body text-secondary">{selected.meaning}</Text>
-                  <Text className="mt-space-sm text-body-sm text-secondary">
+                  <Text className="text-title font-jp-medium text-primary">{selected.primaryForm}</Text>
+                  <Text className="mt-space-xs text-body font-ui text-secondary">{selected.meaning}</Text>
+                  <Text className="mt-space-sm text-body-sm font-ui text-secondary">
                     {selected.studied
-                      ? 'You have studied this one already.'
-                      : 'This is in your curriculum but you have not studied it yet.'}
+                      ? 'You have studied this one already'
+                      : 'This is in your curriculum but you have not studied it yet'}
                   </Text>
                   <Button
                     className="mt-space-md"
@@ -187,59 +187,59 @@ export function WordLookupSheet({
                 </>
               ) : selected.kind === 'off_curriculum_pending' ? (
                 <>
-                  <Text className="text-title font-jp-bold text-primary">{selected.text}</Text>
+                  <Text className="text-title font-jp-medium text-primary">{selected.text}</Text>
                   <View className="mt-space-md flex-row items-center gap-space-sm">
                     <ActivityIndicator accessibilityLabel="Looking up translation" />
-                    <Text className="text-body-sm text-secondary">Asking your provider…</Text>
+                    <Text className="text-body-sm font-ui text-secondary">Asking your provider…</Text>
                   </View>
                 </>
               ) : selected.kind === 'off_curriculum_failed' ? (
                 <>
-                  <Text className="text-title font-jp-bold text-primary">{selected.text}</Text>
+                  <Text className="text-title font-jp-medium text-primary">{selected.text}</Text>
                   <Text
                     accessibilityLiveRegion="polite"
                     className="mt-space-sm text-body font-ui text-feedback-incorrect-deep">
                     {selected.message}
                   </Text>
-                  <Text className="mt-space-sm text-body-sm text-secondary">
-                    Not part of your curriculum — it will not be added to your reviews.
+                  <Text className="mt-space-sm text-body-sm font-ui text-secondary">
+                    Not part of your curriculum, so it will not be added to your reviews
                   </Text>
                 </>
               ) : selected.kind === 'off_curriculum_plain' ? (
                 <>
-                  <Text className="text-title font-jp-bold text-primary">{selected.text}</Text>
-                  <Text className="mt-space-sm text-body-sm text-secondary">
-                    Not part of your curriculum — here for reference only. It will not be added to
-                    your reviews.
+                  <Text className="text-title font-jp-medium text-primary">{selected.text}</Text>
+                  <Text className="mt-space-sm text-body-sm font-ui text-secondary">
+                    Not part of your curriculum. Here for reference only, and it will not be added
+                    to your reviews.
                   </Text>
-                  <Text className="mt-space-sm text-body-sm text-secondary">
+                  <Text className="mt-space-sm text-body-sm font-ui text-secondary">
                     Turn on “Translate unknown words” in Settings to spend a provider call looking
                     this up.
                   </Text>
                 </>
               ) : (
                 <>
-                  <Text className="text-title font-jp-bold text-primary">{selected.translation.text}</Text>
+                  <Text className="text-title font-jp-medium text-primary">{selected.translation.text}</Text>
                   {selected.translation.reading.length > 0 ? (
-                    <Text className="mt-space-xs text-body text-secondary">
+                    <Text className="mt-space-xs text-body font-ui text-secondary">
                       {selected.translation.reading}
                     </Text>
                   ) : null}
                   {selected.translation.meaning.length > 0 ? (
-                    <Text className="mt-space-xs text-body text-primary">
+                    <Text className="mt-space-xs text-body font-ui text-primary">
                       {selected.translation.meaning}
                     </Text>
                   ) : null}
-                  <Text className="mt-space-sm text-body-sm text-secondary">
-                    Not part of your curriculum — here for reference only. It will not be added to
-                    your reviews.
+                  <Text className="mt-space-sm text-body-sm font-ui text-secondary">
+                    Not part of your curriculum. Here for reference only, and it will not be added
+                    to your reviews.
                   </Text>
                 </>
               )}
             </ScrollView>
           ) : null}
 
-          <Button className="mt-space-lg" label="Close" onPress={handleClose} variant="ghost" />
+          <Button label="Close" onPress={handleClose} variant="ghost" />
         </View>
       </View>
     </Modal>

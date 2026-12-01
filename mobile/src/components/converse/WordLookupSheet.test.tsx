@@ -132,7 +132,7 @@ describe('WordLookupSheet', () => {
     );
     fireEvent.press(screen.getByTestId('word-candidate-私'));
 
-    await waitFor(() => expect(screen.getByText('That word could not be looked up.')).toBeTruthy());
+    await waitFor(() => expect(screen.getByText('That word could not be looked up')).toBeTruthy());
     expect(screen.queryByText('Provider reply was not JSON')).toBeNull();
   });
 
@@ -187,6 +187,6 @@ describe('WordLookupSheet', () => {
       <WordLookupSheet visible messageText="こんにちは" session={SESSION} onClose={jest.fn()} />,
     );
 
-    expect(screen.getByText('No kanji words to look up in this message.')).toBeTruthy();
+    expect(screen.getByText('No kanji words to look up in this message')).toBeTruthy();
   });
 });

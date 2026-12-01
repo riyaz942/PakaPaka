@@ -50,10 +50,10 @@ export function Composer({ onSend, onMicPress, disabled = false }: ComposerProps
   }
 
   return (
-    <View className="flex-row items-center gap-[9px] border-t border-border px-space-md py-space-md">
+    <View className="flex-row items-center gap-space-sm border-t border-border px-space-md py-space-md">
       <TextInput
         accessibilityLabel="Your message"
-        className="max-h-[120px] min-h-[44px] flex-1 rounded-radius-full border border-border bg-surface-elevated px-space-md py-space-sm text-body font-jp-medium text-primary"
+        className="max-h-[120px] min-h-[44px] flex-1 rounded-radius-md border border-border bg-surface-elevated px-space-md py-space-sm text-body font-jp-medium text-primary"
         editable={!disabled && !isSending}
         multiline
         onChangeText={setDraft}
@@ -76,8 +76,8 @@ export function Composer({ onSend, onMicPress, disabled = false }: ComposerProps
           )}>
           <Icon
             name="mic"
-            size={19}
-            strokeWidth={1.9}
+            size={20}
+            strokeWidth={2}
             className={canSpeak ? 'text-primary' : 'text-muted'}
           />
         </Pressable>
@@ -98,8 +98,8 @@ export function Composer({ onSend, onMicPress, disabled = false }: ComposerProps
         )}>
         <Icon
           name="send"
-          size={19}
-          strokeWidth={1.9}
+          size={20}
+          strokeWidth={2}
           className={canSend ? 'text-on-primary' : 'text-muted'}
         />
       </Pressable>

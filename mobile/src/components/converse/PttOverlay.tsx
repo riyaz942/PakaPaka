@@ -89,7 +89,7 @@ export function PttOverlay({
     if (phase === 'recording' && !reducedMotion) {
       micScale.value = withRepeat(
         withSequence(
-          withSpring(1.12, FILL_SPRING),
+          withSpring(1.06, FILL_SPRING),
           withSpring(1, FILL_SPRING),
         ),
         -1,
@@ -248,7 +248,7 @@ export function PttOverlay({
             onPress={onExit}
             testID="ptt-exit"
             className="min-h-[44px] min-w-[44px] items-center justify-center rounded-radius-md">
-            <Icon name="close" size={24} strokeWidth={2} className="text-primary" />
+            <Icon name="close" size={20} strokeWidth={2} className="text-primary" />
           </Pressable>
         </View>
 
@@ -258,13 +258,13 @@ export function PttOverlay({
           ) : readableLine.length > 0 ? (
             <Text
               accessibilityLiveRegion="polite"
-              className="text-center text-title font-ui-extrabold text-primary"
+              className="text-center text-title font-jp-medium text-primary"
               testID="ptt-assistant-line">
               {readableLine}
             </Text>
           ) : (
             <Text className="text-center text-body font-ui text-secondary">
-              Hold the button and say something — 日本語でどうぞ。
+              Hold the button and say something. 日本語でどうぞ。
             </Text>
           )}
         </View>
@@ -326,11 +326,11 @@ export function PttOverlay({
             isRecording ? 'bg-feedback-incorrect-fill' : 'bg-brand-600'
           } ${micDisabled ? 'opacity-40' : ''}`}>
           <Animated.View style={micStyle}>
-            <Icon name="mic" size={32} strokeWidth={1.9} className="text-on-primary" />
+            <Icon name="mic" size={32} strokeWidth={2} className="text-on-primary" />
           </Animated.View>
           <Text className="mt-space-xs text-body font-ui-semibold text-on-primary">
             {isRecording
-              ? 'Listening — release when done'
+              ? 'Listening, release when done'
               : phase === 'transcribing'
                 ? 'Working out what you said…'
                 : speaking

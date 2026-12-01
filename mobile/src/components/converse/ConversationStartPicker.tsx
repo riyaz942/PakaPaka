@@ -17,22 +17,22 @@ const OPTIONS: StartOption[] = [
   {
     mode: 'practise_recent_grammar',
     title: 'Practise recent grammar',
-    description: 'A scene built around the grammar you studied most recently.',
+    description: 'A scene built around the grammar you studied most recently',
   },
   {
     mode: 'choose_grammar',
     title: 'Choose grammar',
-    description: 'Pick the point you want to drill.',
+    description: 'Pick the point you want to drill',
   },
   {
     mode: 'role_play',
     title: 'Role-play',
-    description: 'A short everyday scene with a character.',
+    description: 'A short everyday scene with a character',
   },
   {
     mode: 'random',
     title: 'Surprise me',
-    description: 'A light topic chosen for you.',
+    description: 'A light topic chosen for you',
   },
 ];
 
@@ -104,14 +104,14 @@ export function ConversationStartPicker({
 
   return (
     <>
-      <ScrollView className="flex-1" contentContainerClassName="px-space-md pb-space-lg">
+      <ScrollView className="flex-1" contentContainerClassName="px-space-lg pb-space-lg">
         <Text
           accessibilityRole="header"
-          className="mt-space-md text-title font-ui-extrabold text-primary">
+          className="mt-space-md text-title font-ui-semibold text-primary">
           Start a conversation
         </Text>
         <Text className="mt-space-sm text-label font-ui text-muted">
-          Chat in Japanese. Nothing is corrected while you talk — you get notes once you finish.
+          Chat in Japanese. Nothing is corrected while you talk. You get notes when you finish.
         </Text>
 
         {grammarLoadFailed ? (
@@ -123,7 +123,7 @@ export function ConversationStartPicker({
           </Text>
         ) : null}
 
-        <View className="mt-space-md gap-[9px]">
+        <View className="mt-space-md gap-space-sm">
           {OPTIONS.map((option) => {
             // A grammar option with nothing to ground it would start a generic
             // chat under a grammar label, so it is offered only when it can
@@ -131,12 +131,12 @@ export function ConversationStartPicker({
             const unavailableReason =
               option.mode === 'practise_recent_grammar' && recentGrammar.length === 0
                 ? grammarLoadFailed
-                  ? 'Unavailable — your grammar could not be loaded.'
-                  : 'Available once you have studied some grammar.'
+                  ? 'Your grammar could not be loaded'
+                  : 'Available once you have studied some grammar'
                 : option.mode === 'choose_grammar' && allGrammar.length === 0
                   ? grammarLoadFailed
-                    ? 'Unavailable — your grammar could not be loaded.'
-                    : 'Available once your curriculum has grammar to pick from.'
+                    ? 'Your grammar could not be loaded'
+                    : 'Available once your curriculum has grammar to pick from'
                   : null;
 
             const isHighlighted =
@@ -163,21 +163,19 @@ export function ConversationStartPicker({
                 onPress={() => handleOption(option.mode)}
                 testID={`start-${option.mode}`}
                 className={cn(
-                  'min-h-[44px] flex-row items-center gap-space-md rounded-radius-lg bg-surface px-space-md py-space-md shadow-e1',
-                  isHighlighted
-                    ? 'border-2 border-content-grammar'
-                    : 'border border-border',
+                  'min-h-[44px] flex-row items-center gap-space-md rounded-radius-lg border bg-surface px-space-md py-space-md',
+                  isHighlighted ? 'border-content-grammar' : 'border-border',
                   isDisabled && 'opacity-50',
                 )}>
                 {isHighlighted ? (
-                  <View className="h-[42px] w-[42px] items-center justify-center rounded-[12px] bg-content-grammar-soft">
+                  <View className="h-11 w-11 items-center justify-center rounded-radius-sm bg-content-grammar-soft">
                     <Text className="text-title font-jp-hero-bold text-content-grammar-deep">
                       {glyph}
                     </Text>
                   </View>
                 ) : null}
                 <View className="flex-1">
-                  <Text className="text-body font-ui-extrabold text-primary">{option.title}</Text>
+                  <Text className="text-body font-ui-semibold text-primary">{option.title}</Text>
                   <Text className="mt-space-xs text-caption font-ui-medium text-muted">
                     {subtitle}
                   </Text>
@@ -187,10 +185,10 @@ export function ConversationStartPicker({
           })}
         </View>
 
-        <View className="mt-space-md flex-row items-center gap-space-sm rounded-radius-md bg-surface-elevated px-space-md py-[11px]">
+        <View className="mt-space-md flex-row items-center gap-space-sm rounded-radius-md bg-surface-elevated px-space-md py-3">
           <Icon name="locked" size={16} strokeWidth={2} className="text-muted" />
           <Text className="flex-1 text-caption font-ui-medium text-muted">
-            Only online feature — key in secure storage, transcripts on-device.
+            Online only. Key in secure storage, transcripts on this device
           </Text>
         </View>
       </ScrollView>
@@ -204,11 +202,11 @@ export function ConversationStartPicker({
         <View className="flex-1 justify-end bg-black/40">
           <View className="max-h-[75%] gap-space-md rounded-t-radius-xl border-t border-border bg-surface px-space-lg pb-space-2xl pt-space-lg shadow-e3">
             <View className="h-1 w-10 self-center rounded-radius-full bg-border" />
-            <Text accessibilityRole="header" className="text-title font-ui-bold text-primary">
+            <Text accessibilityRole="header" className="text-title font-ui-semibold text-primary">
               Choose grammar
             </Text>
             <Text className="text-body-sm font-ui text-secondary">
-              Pick the point you want this conversation to practise.
+              Pick the point you want this conversation to practise
             </Text>
 
             {/* The option that opens this sheet is disabled while the list is
@@ -224,8 +222,8 @@ export function ConversationStartPicker({
                     disabled={disabled}
                     onPress={() => handleChoose(item)}
                     testID={`choose-grammar-${item.itemId}`}
-                    className="min-h-[44px] rounded-radius-lg border border-border bg-surface px-space-md py-space-md shadow-e1">
-                    <Text className="text-body font-ui-extrabold text-primary">
+                    className="min-h-[44px] rounded-radius-lg border border-border bg-surface px-space-md py-space-md">
+                    <Text className="text-body font-jp-medium text-primary">
                       {item.primaryForm}
                     </Text>
                     <Text className="mt-space-xs text-caption font-ui-medium text-muted">
