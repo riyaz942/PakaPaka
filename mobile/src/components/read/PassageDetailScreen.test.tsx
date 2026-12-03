@@ -9,10 +9,6 @@ jest.mock('expo-router', () => ({
   useLocalSearchParams: () => ({ id: '31' }),
 }));
 
-jest.mock('@/hooks/useReturnBack', () => ({
-  useReturnBack: () => mockReturnBack,
-}));
-
 jest.mock('@/components/common/ScreenHeader', () => ({
   ScreenHeader: ({
     children,
@@ -50,8 +46,6 @@ jest.mock('@/data/hooks/usePassageDetail', () => ({
   }),
 }));
 
-const mockReturnBack = jest.fn();
-
 describe('PassageDetailScreen on web', () => {
   const originalOS = Platform.OS;
   const originalState = TextInput.State;
@@ -76,13 +70,5 @@ describe('PassageDetailScreen on web', () => {
     expect(() => fireEvent(UNSAFE_getByType(ScrollView), 'layout', {
       nativeEvent: { layout: { x: 0, y: 0, width: 400, height: 600 } },
     })).not.toThrow();
-  });
-
-  it('gives the header the return-to-level handler for Back', () => {
-    const { getByTestId } = render(<PassageDetailScreen />);
-
-    fireEvent.press(getByTestId('read-passage-back'));
-
-    expect(mockReturnBack).toHaveBeenCalledTimes(1);
   });
 });

@@ -12,7 +12,6 @@ const DEFAULT_ORDER = [
   'lesson-cta',
   'level-progress',
   'review-forecast',
-  'reading-readiness',
   'at-risk',
 ];
 
@@ -56,7 +55,6 @@ describe('reconcileHomeLayout', () => {
       { id: 'goal-ring', visible: false },
       { id: 'level-progress', visible: true },
       { id: 'review-forecast', visible: false },
-      { id: 'reading-readiness', visible: true },
     ];
 
     expect(reconcileHomeLayout(serializeHomeLayout(custom))).toEqual(custom);
@@ -119,7 +117,6 @@ describe('reconcileHomeLayout', () => {
       'lesson-cta',
       'level-progress',
       'review-forecast',
-      'reading-readiness',
     ]);
   });
 

@@ -325,7 +325,7 @@ describe('KanjiDetail Rev 1 content', () => {
     });
   });
 
-  it('sends Browse look-alike chips to the Browse compare route', () => {
+  it('sends look-alike chips to the root compare route by default', () => {
     render(
       <KanjiDetail
         item={revisedItem}
@@ -338,7 +338,7 @@ describe('KanjiDetail Rev 1 content', () => {
     fireEvent.press(screen.getByTestId('look-alike-99'));
 
     expect(router.push).toHaveBeenCalledWith({
-      pathname: '/browse/compare',
+      pathname: '/compare',
       params: { left: '10', right: '99' },
     });
   });

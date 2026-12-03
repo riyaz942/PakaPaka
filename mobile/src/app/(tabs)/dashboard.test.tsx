@@ -109,17 +109,6 @@ jest.mock('@/data/hooks/useCognitiveLoad', () => ({
 const mockRefetchForecast = jest.fn();
 let mockForecast: unknown = null;
 
-const mockRefetchReadiness = jest.fn();
-let mockReadingTarget: unknown = null;
-
-jest.mock('@/data/hooks/useReadingReadiness', () => ({
-  useReadingReadiness: () => ({
-    target: mockReadingTarget,
-    isLoading: false,
-    refetch: mockRefetchReadiness,
-  }),
-}));
-
 jest.mock('@/data/hooks/useReviewForecast', () => ({
   useReviewForecast: () => ({
     forecast: mockForecast,
@@ -328,7 +317,6 @@ describe('HomeScreen', () => {
     mockAccountStatus = 'signed_out';
     mockCountServableDueCards.mockReset();
     mockForecast = null;
-    mockReadingTarget = null;
     mockAtRisk = { totalCount: 0, topItems: [], allItems: [], rankedItemIds: [] };
     mockOnboardingCompleted = true;
     mockLastActiveDate = null;
@@ -448,27 +436,6 @@ describe('HomeScreen', () => {
     fireEvent.press(screen.getByTestId('at-risk-start-revision'));
     expect(getReviewPriority()).toEqual({ itemIds: ['5', '9', '12'], limit: 8 });
     expect(mockRouterPush).toHaveBeenCalledWith('/review');
-  });
-
-  it('renders reading readiness as a destination and navigates to the passage on tap', () => {
-    mockReadingTarget = {
-      passageId: '7',
-      title: '自己紹介',
-      itemsRemainingToUnlock: 4,
-      coverage: 0.55,
-      noProgressYet: false,
-    };
-    render(<HomeScreen />);
-
-    fireEvent.press(screen.getByTestId('reading-readiness'));
-    // Passages live under Browse now (FR63); `/read/[id]` still redirects here.
-    expect(mockRouterPush).toHaveBeenCalledWith('/browse/passage/7', { withAnchor: true });
-    expect(mockRefetchReadiness).toHaveBeenCalled();
-  });
-
-  it('hides reading readiness when there is no locked destination', () => {
-    render(<HomeScreen />);
-    expect(screen.queryByTestId('reading-readiness')).toBeNull();
   });
 
   it('renders the designed forecast empty state when forecast data is not ready yet', () => {
@@ -687,7 +654,6 @@ describe('HomeScreen — goal overshoot guidance (Epic 7)', () => {
     mockAccountStatus = 'signed_out';
     mockCountServableDueCards.mockReset();
     mockForecast = null;
-    mockReadingTarget = null;
     mockAtRisk = { totalCount: 0, topItems: [], allItems: [], rankedItemIds: [] };
     mockOnboardingCompleted = true;
     mockLastActiveDate = null;
@@ -862,7 +828,6 @@ describe('HomeScreen — customizable layout (Step 4)', () => {
     mockAccountStatus = 'signed_out';
     mockCountServableDueCards.mockReset();
     mockForecast = null;
-    mockReadingTarget = null;
     mockAtRisk = { totalCount: 0, topItems: [], allItems: [], rankedItemIds: [] };
     mockOnboardingCompleted = true;
     mockLastActiveDate = null;
@@ -891,18 +856,10 @@ describe('HomeScreen — customizable layout (Step 4)', () => {
       ],
       rankedItemIds: ['5'],
     };
-    mockReadingTarget = {
-      passageId: '7',
-      title: '自己紹介',
-      itemsRemainingToUnlock: 4,
-      coverage: 0.55,
-      noProgressYet: false,
-    };
     mockHomeLayoutStored = serializeHomeLayout([
       { id: 'at-risk', visible: true },
       { id: 'review-cta', visible: true },
       { id: 'lesson-cta', visible: true },
-      { id: 'reading-readiness', visible: true },
       { id: 'level-progress', visible: true },
       { id: 'review-forecast', visible: true },
       { id: 'goal-ring', visible: true },
@@ -914,7 +871,6 @@ describe('HomeScreen — customizable layout (Step 4)', () => {
       'at-risk-section',
       'home-review-button',
       'home-learn-button',
-      'reading-readiness',
       'Level 4 · N5 range',
       'review-forecast',
       'Goal 42 percent',
@@ -932,7 +888,6 @@ describe('HomeScreen — customizable layout (Step 4)', () => {
       { id: 'lesson-cta', visible: true },
       { id: 'level-progress', visible: true },
       { id: 'review-forecast', visible: false },
-      { id: 'reading-readiness', visible: true },
       { id: 'at-risk', visible: true },
     ]);
 
@@ -982,7 +937,6 @@ describe('HomeScreen — level ladder (spec §7.4)', () => {
     mockAccountStatus = 'signed_out';
     mockCountServableDueCards.mockReset();
     mockForecast = null;
-    mockReadingTarget = null;
     mockAtRisk = { totalCount: 0, topItems: [], allItems: [], rankedItemIds: [] };
     mockOnboardingCompleted = true;
     mockLastActiveDate = null;

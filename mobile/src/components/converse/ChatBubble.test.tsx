@@ -118,7 +118,7 @@ describe('ChatBubble', () => {
       fireEvent.press(screen.getByTestId('chat-word-kuru-v-1'));
 
       expect(router.push).toHaveBeenCalledWith({
-        pathname: '/browse/item/kuru-v',
+        pathname: '/item/kuru-v',
         params: { surface: '来ます', inflection: 'masu' },
       });
       expect(mockSetOverride).not.toHaveBeenCalled();
@@ -136,7 +136,7 @@ describe('ChatBubble', () => {
 
       fireEvent.press(screen.getByTestId('chat-word-neko-n-0'));
 
-      expect(router.push).toHaveBeenCalledWith('/browse/item/neko-n');
+      expect(router.push).toHaveBeenCalledWith('/item/neko-n');
     });
 
     it('long-press on a linked word toggles its furigana instead of opening details', () => {

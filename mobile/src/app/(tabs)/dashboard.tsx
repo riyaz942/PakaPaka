@@ -18,7 +18,6 @@ import {
   LevelProgressBar,
   LevelTestCard,
   LevelUpCard,
-  ReadingReadiness,
   ReviewForecast,
   ShadowModeSwitchPrompt,
   WelcomeBackCard,
@@ -55,7 +54,6 @@ import { useDatabase } from '@/data/hooks/useDatabase';
 import { useGuidanceCard } from '@/data/hooks/useGuidanceCard';
 import { useLevelProgress } from '@/data/hooks/useLevelProgress';
 import { useAtRiskItems } from '@/data/hooks/useAtRiskItems';
-import { useReadingReadiness } from '@/data/hooks/useReadingReadiness';
 import { useReviewForecast } from '@/data/hooks/useReviewForecast';
 import { useShadowMode } from '@/data/hooks/useShadowMode';
 import { buildLessonPlan } from '@/data/lessonPlan';
@@ -237,7 +235,6 @@ export default function HomeScreen() {
     refetch: refetchProgress,
   } = useLevelProgress(level);
   const { forecast, refetch: refetchForecast } = useReviewForecast();
-  const { target: readingTarget, refetch: refetchReadiness } = useReadingReadiness();
   const {
     totalCount: atRiskCount,
     topItems: atRiskTopItems,
@@ -323,7 +320,6 @@ export default function HomeScreen() {
       refetchProgress();
       refetchShadowMode();
       refetchForecast();
-      refetchReadiness();
       refetchAtRisk();
       try {
         setLayout(getHomeLayout(userDb));
@@ -395,7 +391,6 @@ export default function HomeScreen() {
       refetchProgress,
       refetchShadowMode,
       refetchForecast,
-      refetchReadiness,
       refetchAtRisk,
       curriculumDb,
       userDb,
@@ -585,15 +580,6 @@ export default function HomeScreen() {
       case 'review-forecast':
         return !onVacation ? (
           <ReviewForecast forecast={forecast ?? buildReviewForecast([])} />
-        ) : null;
-      case 'reading-readiness':
-        return readingTarget ? (
-          <ReadingReadiness
-            target={readingTarget}
-            onPress={() =>
-              router.push(`/browse/passage/${readingTarget.passageId}`, { withAnchor: true })
-            }
-          />
         ) : null;
       case 'at-risk':
         return !onVacation && atRiskCount > 0 ? (

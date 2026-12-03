@@ -50,20 +50,20 @@ describe('LinkedSentence', () => {
   it('an unlocked grammar span opens the grammar point', () => {
     renderSentence(false);
     fireEvent.press(screen.getByTestId('t-grammar'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/99');
+    expect(mockPush).toHaveBeenCalledWith('/item/99');
   });
 
   it('while the grammar is locked, a word cut by it opens without its inflection', () => {
     renderSentence(true);
     fireEvent.press(screen.getByTestId('t-word-2-1'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/2');
+    expect(mockPush).toHaveBeenCalledWith('/item/2');
   });
 
   it('after answering, the same word opens with its inflection', () => {
     renderSentence(false);
     fireEvent.press(screen.getByTestId('t-word-2-1'));
     expect(mockPush).toHaveBeenCalledWith({
-      pathname: '/browse/item/2',
+      pathname: '/item/2',
       params: { surface: '食べ', inflection: 'ta' },
     });
   });

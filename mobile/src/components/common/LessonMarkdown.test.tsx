@@ -96,14 +96,14 @@ describe('LessonMarkdown', () => {
     it('opens the word when a lesson word is tapped', () => {
       render(<LessonMarkdown markdown={'Say {{7||明日[あした]}} now.'} mode="auto" />);
       fireEvent.press(screen.getByTestId('lesson-word-7-1'));
-      expect(mockPush).toHaveBeenCalledWith('/browse/item/7');
+      expect(mockPush).toHaveBeenCalledWith('/item/7');
     });
 
     it('passes surface and inflection for a conjugated word in a jp block', () => {
       render(<LessonMarkdown markdown={'```jp\n{{12|masu|起[お]きます}}。\n```'} mode="auto" />);
       fireEvent.press(screen.getByTestId('lesson-word-12-0'));
       expect(mockPush).toHaveBeenCalledWith({
-        pathname: '/browse/item/12',
+        pathname: '/item/12',
         params: { surface: '起きます', inflection: 'masu' },
       });
     });

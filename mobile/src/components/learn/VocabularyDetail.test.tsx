@@ -271,7 +271,7 @@ describe('VocabularyDetail', () => {
     fireEvent.press(screen.getByTestId('cross-ref-grammar-50'));
 
     // Browse is the canonical discovery surface for cross-references.
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/50');
+    expect(mockPush).toHaveBeenCalledWith('/item/50');
   });
 
   it('plays the word aloud through the on-device TTS pipeline', async () => {

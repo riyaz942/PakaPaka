@@ -1,11 +1,10 @@
 import type { ReviewForecast as ReviewForecastData } from '@/core/engagement/reviewForecast';
 import type { HomeSectionId } from '@/core/engagement/homeLayout';
 import type { AtRiskListItem } from '@/data/hooks/useAtRiskItems';
-import type { ReadingReadinessTarget } from '@/data/hooks/useReadingReadiness';
 
 /**
  * Static sample data for the customizer's preview tiles. Deliberately not the
- * live hooks — a learner with no at-risk items or reading target still needs
+ * live hooks — a learner with no at-risk items still needs
  * to see and place those sections, and the customizer must not fire six data
  * queries just to draw a settings screen.
  */
@@ -16,13 +15,11 @@ export const HOME_SECTION_LABELS: Record<HomeSectionId, string> = {
   'lesson-cta': "Today's lesson",
   'level-progress': 'Level progress',
   'review-forecast': 'Review forecast',
-  'reading-readiness': 'Reading readiness',
   'at-risk': 'At-risk items',
 };
 
 /** Shown under sections that only sometimes render on Home. */
 export const HOME_SECTION_CAPTIONS: Partial<Record<HomeSectionId, string>> = {
-  'reading-readiness': 'Appears once a passage is nearly in reach.',
   'at-risk': 'Appears when items are slipping.',
 };
 
@@ -54,14 +51,6 @@ export const PREVIEW_FORECAST: ReviewForecastData = {
   dueNowCount: 4,
   laterTodayCount: 2,
   wallDateKey: '2026-01-08',
-};
-
-export const PREVIEW_READING_TARGET: ReadingReadinessTarget = {
-  passageId: 'preview',
-  title: '自己紹介',
-  itemsRemainingToUnlock: 4,
-  coverage: 0.55,
-  noProgressYet: false,
 };
 
 const PREVIEW_AT_RISK_ITEM: AtRiskListItem = {

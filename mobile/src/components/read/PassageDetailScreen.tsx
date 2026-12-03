@@ -12,12 +12,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Icon } from '@/components/common/Icon';
 import { ScreenHeader } from '@/components/common/ScreenHeader';
+import { useItemHref } from '@/components/learn/ItemLinkContext';
 import { PassageLockedTodo } from '@/components/read/PassageLockedTodo';
 import { PassageReader } from '@/components/read/PassageReader';
 import { MaxContentWidth } from '@/constants/theme';
 import { usePassageDetail } from '@/data/hooks/usePassageDetail';
 import type { PassagePracticeResult } from '@/data/user/passagePracticeRepository';
-import { useReturnBack } from '@/hooks/useReturnBack';
 import { isWeb } from '@/platform/capabilities';
 
 /** Room kept below the focused answer box so its Submit button also shows. */
@@ -25,13 +25,13 @@ const ANSWER_ACTION_CLEARANCE = 96;
 
 /**
  * Passage reader body, shared by the Browse passage route
- * (`/browse/passage/[id]`). Extracted from the former `/read/[id]` screen when
+ * (`/browse/passage/[id]`) and the root `/passage/[id]` route. Extracted from the former `/read/[id]` screen when
  * the Read tab folded into Browse.
  */
 export function PassageDetailScreen() {
   const params = useLocalSearchParams<{ id: string }>();
   const passageId = params.id ?? null;
-  const handleBack = useReturnBack();
+  const itemHref = useItemHref();
   const {
     passage,
     questions,
@@ -85,7 +85,7 @@ export function PassageDetailScreen() {
     // Wraps the whole screen: KeyboardAvoidingView measures itself against its
     // parent, so nesting it below the header under-counts the keyboard overlap.
     <KeyboardAvoidingView behavior="padding" className="flex-1 bg-background">
-      <ScreenHeader backTestID="read-passage-back" onBack={handleBack}>
+      <ScreenHeader backTestID="read-passage-back">
         <View className="self-start rounded-radius-full bg-content-passage-soft px-space-sm py-[5px]">
           <Text className="text-overline font-ui-bold uppercase tracking-[0.1em] text-content-passage-deep">
             Passage
@@ -141,7 +141,7 @@ export function PassageDetailScreen() {
                 passage={passage}
                 unlock={unlock}
                 neededItems={neededItems}
-                onItemPress={(itemId) => router.push(`/browse/item/${itemId}` as Href)}
+                onItemPress={(itemId) => router.push(itemHref(itemId) as Href)}
               />
             )}
           </ScrollView>

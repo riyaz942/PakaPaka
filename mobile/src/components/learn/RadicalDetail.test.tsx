@@ -109,7 +109,7 @@ describe('RadicalDetail', () => {
     fireEvent.press(screen.getByTestId('look-alike-2'));
 
     expect(router.push).toHaveBeenCalledWith({
-      pathname: '/browse/compare',
+      pathname: '/compare',
       params: { left: '1', right: '2' },
     });
   });

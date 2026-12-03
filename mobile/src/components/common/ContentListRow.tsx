@@ -85,16 +85,18 @@ export function ContentListRow({
 
       <View className="flex-1 flex-row items-center gap-space-sm px-space-md py-space-sm">
         {glyph ? (
-          <GlyphText
-            numberOfLines={1}
-            className={cn(
-              'w-[88px]',
-              heroFontClassForWeight(glyph, 'bold'),
-              glyphSizeClass(glyph),
-              accent.glyph,
-            )}>
-            {glyph}
-          </GlyphText>
+          // The width sits on a wrapper: a drawn (SVG) glyph ignores a width class.
+          <View className="w-[88px]">
+            <GlyphText
+              numberOfLines={1}
+              className={cn(
+                heroFontClassForWeight(glyph, 'bold'),
+                glyphSizeClass(glyph),
+                accent.glyph,
+              )}>
+              {glyph}
+            </GlyphText>
+          </View>
         ) : null}
 
         <View className="flex-1">

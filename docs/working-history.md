@@ -184,9 +184,9 @@ Pace check (Task 17, `scripts/simulate-lessons.ts --ladder`, perfect learner, `r
 - **Mid-token kana fix, done 2026-10-18.** `furigana._fallback_annotate_token` put one bracket over a whole token when JmdictFurigana had no line for it, so the reading sat on the last kanji only: `召し上[めしあ]がる`, `池の上[いけのうえ]`, `二、三[にさん]`. It now aligns the reading across the kana inside the token (`召[め]し上[あ]がる`), uses dictionary readings to break a tie (`二[に]、三[さん]`), and leaves a still-ambiguous token bare. N5 + N4 regenerated: 22 strings changed, furigana-coverage warnings 14 → 0, seed v37. Test: `generate_content/test_furigana_fallback.py`.
 
 ### Radical mnemonic images
-- N5 + N4: every radical (148 + 106) has an image under `mobile/assets/radicals/`, and every `visual_mnemonic_url` resolves to a file (verified 2026-10-18).
-- Tier 2 (curated AI art) not started; production process is [radical-art-web-chat-workflow.md](./workflows/radical-art-web-chat-workflow.md).
-- **`k`-corpus art made reband-safe (done 2026-08-22).** The art path's first segment is the
+- **Art coverage (counted 2026-12-03): 285 of 817 radicals have an image; 532 do not.** Levels 1–3 are complete. Levels 1–20: 138 of 403 missing, 132 of them with `draft` mnemonic text (the art lane needs `reviewed`). Art is one flat folder, `mobile/assets/radicals/{slug}.webp`. Some shipped images do not match their mnemonic (for example `opposite`: prose says pancake, image shows a rock and hands) — a review pass is open. A radical with no art shows "Illustration coming soon"; the validator does not flag it.
+- Tier 2 (curated AI art) in progress, by ladder level; production process is [radical-art-web-chat-workflow.md](./workflows/radical-art-web-chat-workflow.md).
+- **`k`-corpus art made reband-safe (done 2026-08-22; superseded 2026-09-27 — art is now one flat folder with no `n1-n5`/`k` subfolders, see Level-agnostic curriculum Phase 3).** The art path's first segment is the
   *source dataset*, and `k` had no directory of its own, so `generate.py` fell back to keying
   `k` radicals' `visual_mnemonic_url` to their **band** — a silent-loss bug, because a slug
   does not follow its band: reband a `k` radical and its ref moves while the file stays put,

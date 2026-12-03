@@ -62,7 +62,6 @@ function renderOrder(): string[] {
     'lesson-cta',
     'level-progress',
     'review-forecast',
-    'reading-readiness',
     'at-risk',
   ];
   return ids
@@ -100,7 +99,6 @@ describe('HomeLayoutScreen', () => {
       'lesson-cta',
       'level-progress',
       'review-forecast',
-      'reading-readiness',
       'at-risk',
     ]);
   });
@@ -147,7 +145,6 @@ describe('HomeLayoutScreen', () => {
       'lesson-cta',
       'level-progress',
       'review-forecast',
-      'reading-readiness',
       'at-risk',
     ]);
     expect(lastPersistedEntries().map((entry) => entry.id)).toEqual([
@@ -156,7 +153,6 @@ describe('HomeLayoutScreen', () => {
       'lesson-cta',
       'level-progress',
       'review-forecast',
-      'reading-readiness',
       'at-risk',
     ]);
   });
@@ -186,7 +182,6 @@ describe('HomeLayoutScreen', () => {
       'lesson-cta',
       'level-progress',
       'review-forecast',
-      'reading-readiness',
       'at-risk',
     ]);
     expect(lastPersistedEntries().map((entry) => entry.id)).toEqual([
@@ -195,7 +190,6 @@ describe('HomeLayoutScreen', () => {
       'lesson-cta',
       'level-progress',
       'review-forecast',
-      'reading-readiness',
       'at-risk',
     ]);
   });
@@ -218,7 +212,6 @@ describe('HomeLayoutScreen', () => {
       { id: 'lesson-cta', visible: true },
       { id: 'level-progress', visible: true },
       { id: 'review-forecast', visible: true },
-      { id: 'reading-readiness', visible: true },
     ]);
 
     render(<HomeLayoutScreen />);
@@ -232,7 +225,6 @@ describe('HomeLayoutScreen', () => {
       'lesson-cta',
       'level-progress',
       'review-forecast',
-      'reading-readiness',
       'at-risk',
     ]);
     expect(lastPersistedEntries().every((entry) => entry.visible)).toBe(true);

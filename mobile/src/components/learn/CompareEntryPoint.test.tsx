@@ -15,12 +15,12 @@ describe('CompareEntryPoint', () => {
     jest.clearAllMocks();
   });
 
-  it('opens the Browse compare picker with this item as the left side', () => {
+  it('opens the root compare picker with this item as the left side', () => {
     render(<CompareEntryPoint itemId="vocab-1" itemType="vocabulary" />);
 
     fireEvent.press(screen.getByTestId('compare-entry-point'));
     expect(mockPush).toHaveBeenCalledWith({
-      pathname: '/browse/compare',
+      pathname: '/compare',
       params: { left: 'vocab-1', leftType: 'vocabulary' },
     });
   });
@@ -44,7 +44,11 @@ describe('CompareEntryPoint', () => {
       </ItemLinkProvider>,
     );
 
-    expect(screen.getByTestId('compare-entry-point')).toBeTruthy();
+    fireEvent.press(screen.getByTestId('compare-entry-point'));
+    expect(mockPush).toHaveBeenCalledWith({
+      pathname: '/browse/compare',
+      params: { left: 'vocab-1', leftType: 'vocabulary' },
+    });
   });
 
   it('renders nothing for grammar, even on the Browse details surface', () => {

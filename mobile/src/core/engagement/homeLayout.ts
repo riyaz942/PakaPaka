@@ -4,7 +4,6 @@ export type HomeSectionId =
   | 'lesson-cta'
   | 'level-progress'
   | 'review-forecast'
-  | 'reading-readiness'
   | 'at-risk';
 
 export type HomeSectionEntry = {
@@ -25,7 +24,6 @@ export const HOME_SECTION_CATALOG: readonly HomeSectionDefinition[] = [
   { id: 'lesson-cta', required: true },
   { id: 'level-progress', required: false },
   { id: 'review-forecast', required: false },
-  { id: 'reading-readiness', required: false },
   { id: 'at-risk', required: false },
 ];
 
