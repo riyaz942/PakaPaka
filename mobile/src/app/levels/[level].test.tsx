@@ -114,27 +114,27 @@ describe('LevelDetailScreen', () => {
     expect(screen.queryByTestId('level-detail-item-3')).toBeNull();
   });
 
-  it('an item row pushes /browse/item/{id} and remembers the level to return to', async () => {
+  it('an item row pushes the root /item/{id} route', async () => {
     render(<LevelDetailScreen />);
     await waitFor(() => expect(screen.getByTestId('level-detail-item-21')).toBeTruthy());
 
     fireEvent.press(screen.getByTestId('level-detail-item-21'));
 
     expect(mockPush).toHaveBeenCalledWith({
-      pathname: '/browse/item/[id]',
-      params: { id: '21', returnTo: '/levels/2' },
+      pathname: '/item/[id]',
+      params: { id: '21' },
     });
   });
 
-  it('a passage row pushes /browse/passage/{id} and remembers the level to return to', async () => {
+  it('a passage row pushes the root /passage/{id} route', async () => {
     render(<LevelDetailScreen />);
     await waitFor(() => expect(screen.getByTestId('level-detail-passage-200')).toBeTruthy());
 
     fireEvent.press(screen.getByTestId('level-detail-passage-200'));
 
     expect(mockPush).toHaveBeenCalledWith({
-      pathname: '/browse/passage/[id]',
-      params: { id: '200', returnTo: '/levels/2' },
+      pathname: '/passage/[id]',
+      params: { id: '200' },
     });
   });
 

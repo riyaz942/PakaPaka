@@ -6,6 +6,7 @@ import { AnnotatedText } from '@/components/common/AnnotatedText';
 import { Button } from '@/components/common/Button';
 import { ContentTypeBadge } from '@/components/common/ContentTypeBadge';
 import { FuriganaText } from '@/components/common/FuriganaText';
+import { useItemHref } from '@/components/learn/ItemLinkContext';
 import { CONTENT_TYPE_ACCENT } from '@/constants/contentType';
 import { conjugatedFormNote, type WordInflection } from '@/core/content/inflection';
 import type { CurriculumItemDetail } from '@/data/curriculum/itemRepository';
@@ -40,6 +41,7 @@ export function PassageWordDetailSheet({
   onDismiss,
 }: PassageWordDetailSheetProps) {
   const sheetFrame = useSheetFrame();
+  const itemHref = useItemHref();
   const { modeForItem, knownKanji } = useFuriganaPreference();
   // The sheet heroes the dictionary form, so a conjugated tap needs the bridge
   // back to what the learner actually pressed (14.1).
@@ -108,7 +110,7 @@ export function PassageWordDetailSheet({
               accessibilityLabel={`Open the full entry for ${item.primaryForm}`}
               onPress={() => {
                 onDismiss();
-                router.push(`/browse/item/${item.id}` as Href);
+                router.push(itemHref(item.id) as Href);
               }}
               testID="passage-word-detail-open-item"
             />

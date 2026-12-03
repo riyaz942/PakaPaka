@@ -69,13 +69,13 @@ describe('GrammarReadCard', () => {
   it('links every word before answering', () => {
     render(<GrammarReadCard item={grammarItem('meaning')} answered={false} />);
     fireEvent.press(screen.getByTestId('grammar-read-word-20-0'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/20');
+    expect(mockPush).toHaveBeenCalledWith('/item/20');
   });
 
   it('after answering shows the English and unlocks the grammar', () => {
     render(<GrammarReadCard item={grammarItem('meaning')} answered />);
     expect(screen.getByText(SENTENCE.english)).toBeTruthy();
     fireEvent.press(screen.getByTestId('grammar-read-grammar'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/99');
+    expect(mockPush).toHaveBeenCalledWith('/item/99');
   });
 });

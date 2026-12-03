@@ -16,13 +16,11 @@ jest.mock('@/utils/radicalImages', () => ({
 }));
 
 const mockBack = jest.fn();
-const mockDismissTo = jest.fn();
 const mockUseLocalSearchParams = jest.fn();
 
 jest.mock('expo-router', () => ({
   router: {
     back: () => mockBack(),
-    dismissTo: (href: string) => mockDismissTo(href),
   },
   useLocalSearchParams: () => mockUseLocalSearchParams(),
   useFocusEffect: (callback: () => void | (() => void)) => {
@@ -62,7 +60,6 @@ describe('BrowseItemDetailRoute', () => {
   beforeEach(() => {
     __mockResetSqlite();
     mockBack.mockClear();
-    mockDismissTo.mockClear();
     mockUseLocalSearchParams.mockReturnValue({ id: '1' });
   });
 
@@ -213,21 +210,6 @@ describe('BrowseItemDetailRoute', () => {
     fireEvent.press(screen.getByTestId('learn-item-back'));
 
     expect(mockBack).toHaveBeenCalledTimes(1);
-  });
-
-  it('goes back to the level screen when it was opened from one', async () => {
-    mockUseLocalSearchParams.mockReturnValue({ id: '1', returnTo: '/levels/3' });
-    const { curriculumDb, userDb } = await createCurriculumDb();
-    renderDetailScreen(curriculumDb, userDb);
-
-    await waitFor(() => {
-      expect(screen.getByTestId('learn-item-back')).toBeTruthy();
-    });
-
-    fireEvent.press(screen.getByTestId('learn-item-back'));
-
-    expect(mockDismissTo).toHaveBeenCalledWith('/levels/3');
-    expect(mockBack).not.toHaveBeenCalled();
   });
 
   it('shows not found state for unknown id', async () => {

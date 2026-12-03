@@ -22,7 +22,6 @@ import {
   AtRiskSection,
   GoalRing,
   LevelProgressBar,
-  ReadingReadiness,
   ReviewForecast,
 } from '@/components/engagement';
 import {
@@ -37,7 +36,6 @@ import {
   PREVIEW_LEVEL_JLPT_LABEL,
   PREVIEW_LEVEL_OVERALL_PERCENT,
   PREVIEW_LEVEL_PER_TYPE,
-  PREVIEW_READING_TARGET,
 } from '@/components/engagement/homeLayoutPreviewData';
 import { SPRING } from '@/constants/motion';
 import { MaxContentWidth } from '@/constants/theme';
@@ -95,8 +93,6 @@ function renderSectionPreview(id: HomeSectionId) {
       );
     case 'review-forecast':
       return <ReviewForecast forecast={PREVIEW_FORECAST} />;
-    case 'reading-readiness':
-      return <ReadingReadiness target={PREVIEW_READING_TARGET} onPress={() => {}} />;
     case 'at-risk':
       return (
         <AtRiskSection

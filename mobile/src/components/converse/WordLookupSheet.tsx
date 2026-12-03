@@ -119,7 +119,7 @@ export function WordLookupSheet({
 
   function handleOpenDetails(itemId: string) {
     handleClose();
-    router.push(`/browse/item/${itemId}`);
+    router.push(`/item/${itemId}`);
   }
 
   return (

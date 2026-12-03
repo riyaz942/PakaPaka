@@ -15,6 +15,5 @@ export { LevelUpCard } from './LevelUpCard';
 export { WelcomeBackCard } from './WelcomeBackCard';
 export { ShadowModeComparison } from './ShadowModeComparison';
 export { ShadowModeSwitchPrompt } from './ShadowModeSwitchPrompt';
-export { ReadingReadiness } from './ReadingReadiness';
 export { ReviewForecast } from './ReviewForecast';
 export { SessionSummaryCard } from './SessionSummaryCard';

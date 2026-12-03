@@ -69,15 +69,15 @@ describe('GrammarBuildCard', () => {
   it('before answering, every word is a link', () => {
     render(<GrammarBuildCard item={grammarItem('production')} answered={false} />);
     fireEvent.press(screen.getByTestId('grammar-build-vocab-20'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/20');
+    expect(mockPush).toHaveBeenCalledWith('/item/20');
     fireEvent.press(screen.getByTestId('grammar-build-vocab-21'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/21');
+    expect(mockPush).toHaveBeenCalledWith('/item/21');
   });
 
   it('after answering, every word links and the correct sentence is shown', () => {
     render(<GrammarBuildCard item={grammarItem('production')} answered />);
     fireEvent.press(screen.getByTestId('grammar-build-vocab-20'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/20');
+    expect(mockPush).toHaveBeenCalledWith('/item/20');
     expect(screen.getByTestId(`grammar-build-answer-${SENTENCE.sentenceKey}-linked`)).toBeTruthy();
   });
 });

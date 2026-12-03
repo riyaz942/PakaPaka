@@ -3,15 +3,15 @@ import React from 'react';
 import { View } from 'react-native';
 
 import { Button } from '@/components/common/Button';
-import { useItemLinkBase } from '@/components/learn/ItemLinkContext';
+import { useComparePathname, useItemLinkBase } from '@/components/learn/ItemLinkContext';
 import type { ItemType } from '@/data/curriculum/itemRepository';
 
 /**
  * "Compare with…" entry from item details (FR80, AC #4).
  *
- * Only rendered on the Browse details surface: inside a review the same body is
- * mounted under `/review/item`, and pushing a `/browse/*` route from there
- * would leave the review Stack and destroy the session. The review surface
+ * Only rendered on the Browse and root item surfaces: inside a review or lesson
+ * the same body is mounted under `/review/item` or `/lesson/item`, and pushing
+ * a compare route from there would leave that Stack and its session. The review surface
  * already reaches Compare through the answer-collision link in `AnswerReveal`.
  *
  * Not offered for grammar — grammar has no comparable siblings, so it neither
@@ -25,8 +25,9 @@ export function CompareEntryPoint({
   itemType: ItemType;
 }) {
   const base = useItemLinkBase();
+  const comparePathname = useComparePathname();
 
-  if (base !== '/browse/item' || itemType === 'grammar') {
+  if ((base !== '/browse/item' && base !== '/item') || itemType === 'grammar') {
     return null;
   }
 
@@ -37,7 +38,7 @@ export function CompareEntryPoint({
         variant="secondary"
         accessibilityLabel="Compare this item with another"
         onPress={() =>
-          router.push({ pathname: '/browse/compare', params: { left: itemId, leftType: itemType } })
+          router.push({ pathname: comparePathname, params: { left: itemId, leftType: itemType } })
         }
         testID="compare-entry-point"
       />

@@ -57,7 +57,7 @@ describe('GrammarMnemonicBlock', () => {
 
     fireEvent.press(screen.getByTestId('grammar-mnemonic-word-9-2'));
 
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/9');
+    expect(mockPush).toHaveBeenCalledWith('/item/9');
   });
 
   it('passes the surface for a stem span', () => {
@@ -69,7 +69,7 @@ describe('GrammarMnemonicBlock', () => {
 
     fireEvent.press(screen.getByTestId('grammar-mnemonic-word-4-0'));
 
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/4');
+    expect(mockPush).toHaveBeenCalledWith('/item/4');
   });
 
   it('renders text with no Japanese example as plain annotated prose', () => {

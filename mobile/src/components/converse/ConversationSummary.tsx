@@ -112,7 +112,7 @@ export function ConversationSummary({
                 key={word.text}
                 accessibilityRole="button"
                 accessibilityLabel={`Open details for ${word.text}`}
-                onPress={() => router.push(`/browse/item/${word.itemId}`)}
+                onPress={() => router.push(`/item/${word.itemId}`)}
                 className="min-h-[44px] justify-center rounded-radius-sm bg-content-vocabulary-soft px-space-md py-space-sm">
                 <Text className="text-body font-jp-medium text-content-vocabulary-deep">
                   {word.text}

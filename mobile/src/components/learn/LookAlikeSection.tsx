@@ -4,7 +4,7 @@ import { View } from 'react-native';
 
 import { LinkedItemTile } from '@/components/common/LinkedItemTile';
 import { SectionHeading } from '@/components/common/SectionHeading';
-import { useItemLinkBase } from '@/components/learn/ItemLinkContext';
+import { useComparePathname } from '@/components/learn/ItemLinkContext';
 import type {
   CurriculumItemDetail,
   VisuallySimilarItem,
@@ -26,13 +26,11 @@ type LookAlikeSectionProps = {
  * would leave the review Stack and destroy the session.
  */
 export function LookAlikeSection({ item, lookAlikes }: LookAlikeSectionProps) {
-  const base = useItemLinkBase();
+  const comparePathname = useComparePathname();
 
   if (lookAlikes.length === 0) {
     return null;
   }
-
-  const comparePathname = base === '/review/item' ? '/review/compare' : '/browse/compare';
 
   return (
     <View className="mt-space-md" testID="look-alike-section">

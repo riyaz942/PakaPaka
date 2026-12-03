@@ -69,7 +69,7 @@ describe('WordLookupSheet', () => {
     expect(screen.getByText(/not studied it yet/i)).toBeTruthy();
 
     fireEvent.press(screen.getByTestId('word-open-details'));
-    expect(mockPush).toHaveBeenCalledWith('/browse/item/42');
+    expect(mockPush).toHaveBeenCalledWith('/item/42');
     expect(mockTranslate).not.toHaveBeenCalled();
   });
 
