@@ -8,7 +8,7 @@ This guide covers how to create, commit, and wire radical mnemonic images for th
 
 Radical mnemonic images are **stored in this repository and bundled into the app binary**. There is no CDN, R2 bucket, or remote image host — learners get images offline on first install.
 
-Rationale: the taught radical set is small and finite (~150 for N5+N4; Kangxi ceiling 214), art changes rarely, and bundling matches the offline-first product better than HTTPS fetch + disk cache.
+Rationale: the radical set is small and finite (817 across the 60 ladder levels), art changes rarely, and bundling matches the offline-first product better than HTTPS fetch + disk cache.
 
 ## Purpose
 
@@ -39,7 +39,7 @@ Examples:
 | --- | --- |
 | Format | **WebP only** — the schema pattern and the asset-map generator both reject anything else, so convert generated PNGs before committing |
 | Aspect ratio | Square or 4:3 |
-| **Hard size budget** | **≤80 KB per image** (aim 30–80 KB). Pack target: ~150 radicals ≈ **5–12 MB** total |
+| **Hard size budget** | **≤80 KB per image** (aim 30–80 KB). Pack target: all 817 radicals ≈ **12–65 MB** worst case; the 285 shipped on 2026-12-03 total 4.1 MB (about 14 KB each) |
 | Soft ceiling (reject in review) | Do not ship images that push the radical pack toward tens of MB; recompress or simplify before merging |
 | Transparency | OK |
 | Naming | `{slug}.webp` (matches curriculum `slug`) |
@@ -74,7 +74,7 @@ the destination off the item's own `visual_mnemonic_url`.
 
    This rewrites `src/utils/radicalImages.ts` with one literal `require()` per file — Metro
    cannot resolve a path built at runtime, so the map has to be checked in. The script exits
-   non-zero on anything that is not `{n1-n5,k}/{slug}.webp`.
+   non-zero on anything that is not `{slug}.webp` directly under `assets/radicals/` (no subfolders), or over 80 KB.
 
 3. If you changed any curriculum JSON, from repo root:
 
@@ -87,8 +87,8 @@ the destination off the item's own `visual_mnemonic_url`.
    - Regenerated `mobile/src/utils/radicalImages.ts`
    - Any updated JSON under `curriculum/radicals/` + recompiled `mobile/assets/curriculum-seed/curriculum.db` (Git LFS)
 
-5. CI `compile-curriculum.yml` must pass. The validator does **not** yet cross-check that a
-   radical's ref has a matching file on disk — a typo'd slug shows text, not an error.
+5. CI `compile-curriculum.yml` must pass. The validator does **not** cross-check that a
+   radical's ref has a matching file on disk (checked 2026-12-03) — a radical with no file, or a typo'd slug, shows the "Illustration coming soon" box in the lesson, not an error. To list radicals with no art, run Step 0 of the art workflow without its `reviewed` filter.
 
 `MnemonicImage` resolves refs through `getRadicalImage()` in `src/utils/radicalImages.ts`. There is no URL path left in the component — a ref with no entry in the map renders the mnemonic text.
 
@@ -105,7 +105,7 @@ the destination off the item's own `visual_mnemonic_url`.
 Both tiers are **radicals only** — same paths and size budget.
 
 - **Tier 1 — deterministic KanjiVG cards:** render radical stroke SVGs into card images (theme-consistent backgrounds, readable at 140 px). Ships coverage quickly; visually consistent.
-- **Tier 2 — curated AI art (~150):** prompted from each radical's established mnemonic/description; human-review every image. Replaces or supersedes Tier 1 per radical when ready. Process: [`docs/workflows/radical-art-web-chat-workflow.md`](../workflows/radical-art-web-chat-workflow.md).
+- **Tier 2 — curated AI art (all radicals, by ladder level):** prompted from each radical's established mnemonic/description; human-review every image. Replaces or supersedes Tier 1 per radical when ready. Process: [`docs/workflows/radical-art-web-chat-workflow.md`](../workflows/radical-art-web-chat-workflow.md).
 
 ## Verification
 

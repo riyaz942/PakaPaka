@@ -63,32 +63,44 @@ Prerequisites: `cwebp` on PATH (`brew install webp libtiff`).
 ## Step 0 — agent: pick the run's radicals
 
 Radicals are **auto-selected**, never hand-picked: the next `<batch-size>` in curriculum
-order that have no art yet and whose mnemonic is reviewed. From the repo root:
+order whose mnemonic is reviewed and whose art is **missing or marked for regeneration**.
+The mark is `visual_mnemonic_url` in the radical's sidecar `_meta.regenerate` list (see
+"Marking art for regeneration" below). From the repo root:
 
 ```bash
 python3 - <<'PY'
-import json, os
+import json, os, sys
+sys.path.insert(0, 'curriculum/_build')
+from regenerate import marked
 LEVEL, BATCH_SIZE = 6, 5   # LEVEL: one ladder level, 1-60
+redo = set(marked('radicals', 'visual_mnemonic_url'))
 items = json.load(open('curriculum/radicals/items.json'))['items']
 todo = [i for i in items
         if i['level'] == LEVEL
         and i.get('_meta', {}).get('review_status') == 'reviewed'
         and i.get('visual_mnemonic_url')
-        and not os.path.exists(os.path.join('mobile/assets', i['visual_mnemonic_url']))]
-print(f'{len(todo)} level {LEVEL} radicals still need art\n')
+        and (i['slug'] in redo
+             or not os.path.exists(os.path.join('mobile/assets', i['visual_mnemonic_url'])))]
+print(f'{len(todo)} level {LEVEL} radicals need art ({sum(i["slug"] in redo for i in todo)} marked for regeneration)\n')
 for i in todo[:BATCH_SIZE]:
-    print(f"--- {i['slug']}  {i['primary_form']}  ({i['meaning']})")
+    tag = '  [REGENERATE]' if i['slug'] in redo else ''
+    print(f"--- {i['slug']}  {i['primary_form']}  ({i['meaning']}){tag}")
     print(f"    install to: mobile/assets/{i['visual_mnemonic_url']}")
     print(i['mnemonic_text'], '\n')
 PY
 ```
+
+For a `[REGENERATE]` radical the old image is still on disk and stays until the new one
+overwrites it. Look up its row in `curriculum/_build/reports/radical-art-audit.md` when
+it exists: the "what the image shows" column says what went wrong, so the new scene
+prompt can avoid it.
 
 **Art is keyed by slug, not by level.** Every radical's art is at
 `mobile/assets/radicals/{slug}.webp`, the path its own `visual_mnemonic_url` names, so a
 radical that moves to another level keeps its art. Select on that field and on whether the
 file it names exists.
 
-If it selects nothing, that level's mnemonics aren't reviewed yet, or every reviewed radical already has art — stop and say so. If it
+If it selects nothing, that level's mnemonics aren't reviewed yet, or every reviewed radical already has art and none is marked — stop and say so. If it
 selects fewer than `<batch-size>`, the level is running out; use what it found.
 
 Auto-selection is what makes stopping and resuming free: the next run picks up exactly
@@ -257,6 +269,10 @@ STAGE=curriculum/_build/generate_content/web/radical-art
 python3 - <<'PY'
 import json, os, subprocess
 STAGE = 'curriculum/_build/generate_content/web/radical-art'
+import sys
+sys.path.insert(0, 'curriculum/_build')
+from regenerate import clear, marked
+redo, installed = set(marked('radicals', 'visual_mnemonic_url')), []
 urls = {}
 for i in json.load(open('curriculum/radicals/items.json'))['items']:
     if i.get('visual_mnemonic_url'):
@@ -273,6 +289,8 @@ for f in sorted(os.listdir(STAGE)):
                     src, '-o', dest], check=True)
     print(f'{os.path.getsize(dest):>7} bytes  {dest}')
     os.remove(src)  # staged PNG is now installed as WebP — don't leave it under web/radical-art/
+    installed.append(slug)
+clear('radicals', 'visual_mnemonic_url', [s for s in installed if s in redo])  # the art is redone
 PY
 cd mobile && npm run generate-radical-assets && npm run typecheck && cd -
 ```
@@ -285,6 +303,20 @@ far inside the 80 KB budget in `docs/content/radical-mnemonic-images.md`.
 `{slug}.webp` (lowercase letters, digits and hyphens) and on anything over 80 KB. If it fails on size, the image isn't
 flat — re-roll it rather than dropping quality, because grain is a style failure, not a
 compression problem.
+
+### Marking art for regeneration
+
+Mark a radical whose installed image is wrong; the next Step 0 run for its level picks it
+up with the radicals that have no art yet. From the repo root:
+
+```bash
+python3 curriculum/_build/regenerate.py mark  radicals visual_mnemonic_url <slug> [<slug> ...]
+python3 curriculum/_build/regenerate.py clear radicals visual_mnemonic_url <slug> [<slug> ...]
+python3 curriculum/_build/regenerate.py list  radicals visual_mnemonic_url
+```
+
+Step 4 clears the mark when the new image installs. Other lanes use the same mechanism
+with their own field names — see `docs/workflows/README.md`.
 
 ## Step 5 — you: review each image
 

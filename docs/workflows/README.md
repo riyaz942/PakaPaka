@@ -121,3 +121,28 @@ Curriculum Studio's **Guide** tab (`npm run studio` → <http://localhost:4701/g
 interactive index over this folder: the same stages and commands, with live gap counts per level
 and links from every completeness percentage and audit finding into the step that fixes it. These
 files stay the full detail; the Guide is the summary you work from.
+
+## Redo one field: the regenerate mark
+
+`review_status` says whether a whole item is draft or reviewed. To redo **one field** of an
+item, mark that field in the item's sidecar `_meta.regenerate` list:
+
+```bash
+python3 curriculum/_build/regenerate.py mark  <kind> <field> <slug> [<slug> ...]
+python3 curriculum/_build/regenerate.py clear <kind> <field> <slug> [<slug> ...]
+python3 curriculum/_build/regenerate.py list  <kind> <field>
+```
+
+| Kind | Fields you can mark | Sidecar |
+| --- | --- | --- |
+| `radicals` | `mnemonic_text`, `visual_mnemonic_url` (the art) | `radicals/mnemonics.json` |
+| `kanji` | `meaning_mnemonic`, `reading_mnemonic` | `kanji/mnemonics.json` |
+| `vocabulary` | `meaning_mnemonic`, `reading_mnemonic`, `example_sentences` | `vocabulary/mnemonics.json`, `vocabulary/examples.json` |
+| `grammar` | `mnemonic_text` | `grammar/mnemonics.json` |
+
+A lane selects on the mark for the field it writes, so one lane never redoes another lane's
+work, and it clears the mark when the new content installs. Today only the radical art lane
+reads a mark (`visual_mnemonic_url`). The other lanes' selectors must add the same check
+before a mark on their field has any effect. The mark lives in the sidecar and is the source
+of truth: `generate.py` does not copy it into the level files. Grammar lessons keep their
+metadata in lesson frontmatter, so they cannot be marked yet.

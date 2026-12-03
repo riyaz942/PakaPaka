@@ -1,0 +1,106 @@
+# Radical art: MISMATCH and WEAK (from radical-art-audit.md, 2026-12-03)
+
+### MISMATCH
+
+- **ichi** (L1) — image: A long dachshund sleeping flat on a pillow. No line. | text: One flat line lying on the floor. No dog.
+- **can** (L1) — image: A road shaped like the bar, a man running on it, a laughing face hanging below. No pull-up, no gasp of "I can". | text: A pull-up bar with a mouth hanging below, gasping "I can!" after one pull-up.
+- **buddhist-temple** (L1) — image: A wooden cross on a dirt mound over a ruler, a monk beside it. No pagoda, no roofs. | text: A pagoda: two wide roofs stacked on one tall post.
+- **thousand** (L2) — image: A short wooden signpost with a tilted board on top and a pile of gold coins at its foot. No flagpole, no flag, no climber, no steps. | text: A very tall flagpole with a slanted flag; climbing it takes a thousand steps.
+- **shikabane** (L3) — image: A man in a robe standing upright, arm out, one leg kicked back. Not lying down. No party, no guests. | text: A man lying face down on the floor at a party; guests step around the body.
+- **reason** (L3) — image: A wooden crate with a green sprout growing up through it. No spring, no toy, no puzzled people. | text: A jack-in-the-box: a spring bursts out of a box, people ask for the reason.
+- **sell** (L3) — image: A walking TV screen with a red cross on top, a girl running beside it. No stall, no goods. | text: A market stall with a sign, awning and two legs; goods for sale.
+- **heavy** (L3) — image: A green fist holds a dumbbell; the weight cracks a wooden table. No village, no rice sacks. | text: A thousand rice sacks piled on a small village; the houses sink.
+- **opposite** (L4) — image: A large rock slab held up by two crossed arms. No pan, no spatula, no pancake. | text: A spatula flips a pancake; it lands with the opposite side up.
+- **lord** (L4) — image: A grim grey face wearing a yellow triangle hat. No king, no robe, no throne, no round pot lid, no servants. | text: A king wears a pot lid as a hat; servants bow; he is still lord.
+- **madare** (L5) — image: Only a bent orange beam and a nail. No cliff, no rock, no roof, no shelter. | text: A lean-to roof built into a cliff face, sloping over open air.
+- **someone** (L5) — image: A wooden frame with a cardboard box under it and a shovel. No old man, no bench, no sun. | text: An old man naps on a park bench in the sun; nobody knows his name.
+- **ruler** (L6) — image: A green tape measure over a pile of pencils and paper clips. No giant, no tailor, no number eight. | text: A tailor measures an eight-foot giant with a very long ruler.
+- **once-upon** (L7) — image: Two brown bars over a box with a small sun inside. No book, no page. | text: An old storybook lying open; the page starts "once upon a time".
+- **center** (L9) — image: A happy alpaca with limbs spread inside a square, a spirit level on its head. No tent frame, no centre pole. | text: A tent frame with one pole pushed up through its exact middle.
+- **renew** (L9) — image: A wooden stake splits a block of soil, with a crossbar on top. No sun, no farmer, no mowing, no grass. | text: Sun rises over the ground; a farmer mows old grass so new grass can grow.
+- **every** (L11) — image: A smiling grandmother with a bar on her head holds a card of ticks. No gate, no "do not" sign, no chevron, no line of people. | text: A red chevron on a big "do not" sign at a gate; the rule is for every person.
+- **beginning** (L18) — image: Matchsticks and two flames shaped like the glyph. No baby. | text: A baby stands on little legs and takes its first two steps.
+- **bun-writing** (L20) — image: A torso under a flat bar, with an orange sash crossed on the chest. No gardener, mower or lawn. | text: Under a lid, a gardener mows two crossing lines in the grass.
+- **wind** (L20) — image: A blue cloth shaped like the glyph hangs on a clothesline. No table, no insect. | text: An insect hides under a table. A gust hits in one quick slash.
+- **style** (L22) — image: A pole with a crossbar, a hammer hangs off it. A small stool beside it. No coat stand, no hat. | text: A coat stand with a hooked top, a hat hanging off it, a neat base.
+
+### WEAK
+
+- **katana** (L1) — image: Sword stuck in a white ice-like block. A long ice shard breaks off the blade. No clear rice cake. | text: Blade stuck in a frozen rice cake, with a small chip broken off the top.
+- **kome** (L1) — image: A rice stalk hit by a wooden mallet, grains flying off. No single grain in the middle. | text: One grain in the middle with husks flying off up and down.
+- **nine** (L2) — image: Rod, line curling into a hook, and a bucket full of fish. The bucket holds about ten or more, not clearly nine. | text: His bucket holds nine fish, one short of ten.
+- **shita** (L2) — image: Open mouth, long tongue, wooden stick and a torch. No doctor, no sign of many patients. | text: A doctor sees a thousand patients; each sticks out a long tongue to say ahh.
+- **frontier-gate** (L2) — image: A wooden barricade in the shape of the strokes, a dog asleep beside it. No road, no guard, nothing shows you must stop. | text: Two posts on a wide bar across the way; you cannot pass without asking.
+- **furutori** (L2) — image: A grumpy brown bird standing on the ground. No perch, no missing feathers, no dust. It does not look old. | text: A scruffy old bird on a perch, rows of feathers with some missing.
+- **mongamae** (L2) — image: An empty frame with two small panels hanging at the top. No tall doors, nothing swinging open. | text: Two tall doors side by side, each with a small window, creaking open.
+- **circumference** (L2) — image: A wall shape with two crowds of people inside and a turtle walking on top. No garden. | text: A fence around a small garden; walk the whole fence to trace its circumference.
+- **wakanmuri** (L3) — image: A long blanket draped over a flat, bench-like shape. Nothing suggests a curled cat under it. | text: A blanket thrown over a sleeping cat, edges tucked in.
+- **gyouninben** (L3) — image: A post with two flat steps. The post is on the right side, steps stick out to the left. | text: A stair rail on the left with two short steps; the rail is always on the left.
+- **itoko** (L3) — image: A thick red cord in a figure-8 with a worried alpaca beside it. The cord is thick, not tiny. | text: A thread so thin you must squint to see it.
+- **net** (L3) — image: A pigeon standing inside a blue frame with three tall cells. It reads as a bench or shelf, not a mesh. No dropping, no platform. | text: A mesh frame dropped over a calm pigeon on a train platform.
+- **kai-shell** (L3) — image: A barrel-like shell with one eye; many coins pour out. Not eight coins, no legs. | text: A clam shell with an eye tips open and exactly eight gold coins spill out.
+- **ame** (L3) — image: A window with a flat roof. Only glass shine lines. No falling rain dashes, no grey sky. | text: A window with a flat roof; rain dashes fall behind the glass.
+- **ono** (L4) — image: An axe stands beside a split stump. It is not stuck in the block, and no woodcutter pulls at it. | text: An axe stuck in a chopping block; the woodcutter cannot pull it out.
+- **perfect** (L4) — image: A builder with crossed arms under a roof shape and two red bars. No real cottage, nothing neat or finished. | text: A tidy new house with a flat roof; the proud builder stands below.
+- **men-exempt** (L4) — image: One man crawls from under a heavy slab, in pain. No crowd left stuck under it; he is not walking free. | text: One person squeezes out from under a heavy lid; the others stay stuck; he walks away free.
+- **twenty** (L5) — image: Two icicles hang from a branch. No drops fall from them. | text: Two icicles each drip ten drops; ten and ten make twenty.
+- **ya** (L5) — image: Arrow through a pumpkin, but the point is at the top and the feathers at the bottom. No fence, no fair. | text: Feathers at the top, sharp point at the bottom, stuck in a pumpkin.
+- **before** (L5) — image: A boy running with one leg kicked high. No earth patch, no finish line, the head does not lean ahead. | text: A runner whose head leans far ahead and crosses the line before the legs.
+- **army** (L5) — image: One covered wagon and one soldier with a spear. No long line of trucks. | text: A long line of covered trucks with soldiers is an army.
+- **music** (L5) — image: A drum tied to a tree, wind lines, two wooden sticks swinging. No ice pieces, no notes. | text: A white drum in a tree; ice on each side taps it in the wind to make music.
+- **mata** (L6) — image: A dog lifts the jar lid and reaches into a cookie jar with its paw. Not a human right hand; no sense of coming back again. | text: A right hand reaches into a cookie jar; the lid shuts; the same hand comes back again.
+- **horns** (L6) — image: A goat skeleton with two huge long horns butts a post. Not a small goat, not little horns. | text: A small goat headbutts a post with two little horns.
+- **yumi** (L6) — image: A wooden strip bending back and forth, a small man tugging one end. No string. | text: A bending strip of wood with a tight string tied top to bottom: a bow.
+- **family-name** (L6) — image: A wax seal stamp with a long red wax tail. No hand, no letter, no mark on paper. | text: A wax seal pressed on a letter leaves one mark: your family name.
+- **condolences** (L6) — image: A bow with an arrow straight down through it. No funeral, no bow laid down. | text: A stick through a bow so no one can shoot it; the bow is laid down at a funeral.
+- **yamaidare** (L6) — image: Slanted roof shape with a thermometer snapping in two. No shaking man. | text: Under the roof, a man shakes so hard his thermometer snaps.
+- **daybreak** (L6) — image: Plain orange box on a flat line with steam. No bar in the box, no spreading light, does not read as a sun. | text: A square sun dropped on a griddle; light spreads along the line.
+- **amai** (L6) — image: A frame shape with a tongue and a wrapped candy inside. No clear mouth. | text: An open mouth holding a candy on the tongue.
+- **market** (L6) — image: One roof with a cloth hanging below. No street of stalls, no goods for sale. | text: A roof over cloth for sale; a street full of stalls is a market.
+- **miru** (L6) — image: A walking box on legs with small eyes peeking out of a slot. No single big eye, no room. | text: A big eye on wobbly legs walks around your room to see everything.
+- **kubi** (L6) — image: Giraffe head on a long neck over a suit-like cabinet. No high shelf, no stretching up. | text: A face stretches up to a high shelf on a very long neck.
+- **ukanmuri** (L7) — image: Pigeon lying on a flat roof under a floating chimney. Roof has no slope, the bird is not sliding. | text: A pigeon slides down the slope of the roof.
+- **pedestal** (L7) — image: Open mouth holding up a green pointed object. It reads as a bamboo shoot, not a cocoon. | text: A small cocoon sits on an open mouth, like a statue on a base.
+- **substitute** (L7) — image: Worker stands next to a wooden post shaped like 弋 with a ribbon. No scarecrow, worker is not walking away. | text: Worker walks off; a scarecrow with a bent arm takes his place.
+- **koromo** (L7) — image: A hanger with a blue glyph-shaped cloth. It does not read as a shirt with sleeves. | text: A shirt on a hanger: hook on top, sleeves and bottom below.
+- **fit** (L7) — image: A jar with a pointed lid on it. No person putting the lid on. | text: A person puts one pointed lid on a jar's mouth; perfect fit.
+- **sit** (L7) — image: Two people sit on a wooden beam on a post. No mound of dirt, no movers or truck. | text: Two people sit on a mound of dirt and will not get up for the movers.
+- **formerly** (L7) — image: A tall brick chimney tower with split smoke. It has a door and window. No rice field, no sun, no sign a house is gone. | text: Lone chimney with split smoke in a rice field under the sun; a house formerly stood there.
+- **kokorohen** (L8) — image: Unlit candle with two red strokes beside it and praying hands below. No flames. | text: A thin candle with a tiny flame on each side, lit for a wish.
+- **inoko** (L8) — image: Pig on its side getting a belly rub, legs out, calm face. Not on its back, not kicking, not angry. | text: A pig on its back, four legs kicking in the air, angry.
+- **hashiru-run** (L8) — image: Running legs under a wooden 土-shaped sign. Dust only at the feet. No earth flying up at the top. | text: Loose earth flies up at the top; below, legs run and will not stop.
+- **warifu** (L9) — image: Kneeling official with a flag presses a tall wooden stake into the ground. It reads as a post, not a stamp block. | text: A kneeling man presses a wooden block into soft ground to make a stamp.
+- **kougatsu** (L9) — image: Steel beam between two concrete slabs, a hard hat beside it. No workers or crane lowering it. | text: Workers lower a steel beam between two slabs at a construction site.
+- **inu** (L9) — image: Dog with legs spread snaps at a leaf near its face. No dot on its shoulder, no spinning. | text: A big animal spins and snaps at a drop on its shoulder.
+- **bureaucrat** (L9) — image: Roof over a filing cabinet; an arm stamps papers. No clerk's face, no mouth shouting "Next!". | text: Under an office roof, a clerk stamps forms and opens his mouth only to shout "Next!".
+- **tool** (L9) — image: A wooden box with one eye inside, on a stand with split legs. It does not read as a telescope. | text: An eye looks through a telescope on legs split wide apart.
+- **right** (L9) — image: Orange square on a straight post; a man kneels at the base. No foot sweeping out as a tick mark. | text: An answer box on a stand whose foot sweeps out like a big tick mark.
+- **bristles** (L10) — image: Four teal bars on a red block; the two outer bars lean out. Does not read as a brush. | text: Short stiff lines on a bar, all the same height, none bend, like a brush.
+- **shallow** (L10) — image: Two curved knives float above a wood pile. No cuts in the wood. | text: Two knives each cut only a little into the wood; the cuts are shallow.
+- **ao** (L10) — image: A green glyph-shaped stand with a teal striped ball hanging below. No sprout or moon can be read. | text: A small sprout climbs up, a round moon hangs below; both glow blue-green.
+- **fly** (L10) — image: Bird perched on a branch, wings half open. It is not rising or flying. | text: A bird with wings out, beating hard; it can fly.
+- **beforehand** (L11) — image: A hook on a long line hangs from a bracket; a folded jacket lies nearby. No angler, no night, no sign it was set up ahead. | text: An angler ties the fishing hook the night beforehand.
+- **mingle** (L11) — image: A father jumps with arms up under a tent roof while two people clap. He is not chatting or shaking hands. | text: Under a party tent, a father walks around and chats with every guest.
+- **i** (L11) — image: Robot with a flat head, crossed wires and a speaker mouth gives a thumbs-up. It does not point at its chest or shout. | text: A square robot points a thumb at its own chest and shouts "I!".
+- **ten-thousand** (L12) — image: A red machine with a long paper ticket rolling out. No number on the ticket. | text: A deli ticket machine; one ticket rolls out with the number ten thousand.
+- **hoko** (L12) — image: A halberd crossing a flat bar, a torn red cloth near the tip. No gate, no guard, no fall. | text: A halberd leans on a gate; a guard's scarf snags the tip and it falls.
+- **karai** (L13) — image: Crying man holds a tall skewer with only three peppers. Not ten. | text: A man must stand and eat ten peppers on a skewer; he cries.
+- **deceased** (L14) — image: A round grated lid like a manhole cover, an animal tail poking out from under it. No enclosure; the tail suggests something hiding, not gone. | text: A lid closes over a hiding enclosure; whoever is inside never comes out.
+- **bestow** (L14) — image: Alpaca holds a long bar out with a gift box on the end. No person to receive it. | text: A hook holds one flat bar out to a person and keeps nothing.
+- **husband** (L14) — image: Big man, arms and legs spread, a wooden beam behind his shoulders and a small upright pin in his topknot. No long pin across his hair. | text: A big man wears one long pin across his hair when he becomes a husband.
+- **well** (L14) — image: Four beams in a grid over a stone well, bucket on a rope. No hands gripping the beams. | text: Two beams across a hole; two hands grip them to pull up a bucket.
+- **prairie** (L14) — image: Grassy bridge between two cliffs, a vending machine hangs under it. Reads as a canyon arch, not open flat land; machine does not stand on the land. | text: Flat horizon, land falling away on both sides, one lone vending machine standing in the middle.
+- **ashi-foot** (L15) — image: A plain square box over glyph-shaped legs, one foot mid-step. The box is not a shouting mouth. | text: A mouth on top shouts "stop!"; below, a foot stops mid-step.
+- **flat-top** (L17) — image: Board on two legs, with two cups stacked on top. The cups stick up above the board. | text: Two legs hold one flat board. Nothing sticks up above it.
+- **mochiiru** (L17) — image: Rack with tools on shelves. A hand grips the frame. No hand takes a tool out. | text: Each box holds a tool. You pick one up and use it.
+- **uo** (L18) — image: Fish face behind a square field, glyph strokes, a frying pan below. No crouching man. No fire. | text: A man crouches in a rice field, grabs a fish, cooks it over a fire.
+- **ma-hook** (L22) — image: Two dark abstract strokes, a small yellow thing in the point. It does not read as a hook catching something. | text: Two strokes meet in a sharp inward point. Anything that slides past gets caught.
+- **head** (L22) — image: A skull in a hat, on two twigs. No shelf. Not a round head with a big chin. | text: A round head in a flat helmet, alone on a shelf line.
+- **halberd** (L23) — image: A hooked halberd smashes through a wooden glyph-shaped frame, a boar runs off. No guard. | text: A guard fixes a hooked blade on top, the long shaft slashes down.
+- **shou-esteem** (L25) — image: A shrine with an offering box. No wide prairie. No people. | text: A small shrine stands alone on a wide prairie. People esteem it.
+- **and-yet** (L32) — image: A man pulls strands that hang from a big glyph sign. The beard is not on his face. He is not old. | text: An old man strokes his long beard while he thinks of an answer.
+- **tooth** (L33) — image: Open mouth with one row of teeth. A small grain floats in the mouth, not stuck on the teeth. | text: Tight rows of teeth stop a grain of rice.
+- **kuro** (L40) — image: A black glyph-shaped frame on legs over four flames. No village houses. No smoke. | text: A fire burns under a small village. Smoke turns every house black.
+- **hidari** (L60) — image: A snake curled in the glyph shape. An empty box sits beside it. The snake is not in the box. | text: A snake curled tight in a box, head poking out of a gap at the top.
+
+### UNREADABLE

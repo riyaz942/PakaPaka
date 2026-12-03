@@ -83,14 +83,17 @@ Do NOT hand-pick radicals. From the repository root, substituting <level>,
 <images-per-session> and <session-count>:
 
 python3 - <<'PY'
-import json, os
+import json, os, sys
+sys.path.insert(0, 'curriculum/_build')
+from regenerate import marked
 LEVEL, IMAGES_PER_SESSION, SESSION_COUNT = <level>, <images-per-session>, <session-count>
 items = [i for i in json.load(open('curriculum/radicals/items.json'))['items']
          if i['level'] == LEVEL]
 art_dir = 'mobile/assets/radicals'
 have = {f[:-5] for f in os.listdir(art_dir) if f.endswith('.webp')}
+redo = set(marked('radicals', 'visual_mnemonic_url'))  # art marked for regeneration
 todo = [i for i in items
-        if i['slug'] not in have
+        if (i['slug'] not in have or i['slug'] in redo)
         and i.get('_meta', {}).get('review_status') == 'reviewed']
 total = IMAGES_PER_SESSION * SESSION_COUNT
 selected = todo[:total]
@@ -101,7 +104,8 @@ print(f'{len(todo)} level {LEVEL} radicals still need art; taking {len(selected)
 for n, s in enumerate(sessions, 1):
     print(f'=== SESSION {n}: {",".join(i["slug"] for i in s)}')
     for i in s:
-        print(f'\n--- {i["slug"]}  {i["primary_form"]}  ({i["meaning"]})')
+        print(f'\n--- {i["slug"]}  {i["primary_form"]}  ({i["meaning"]})'
+              + ('  [REGENERATE]' if i['slug'] in redo else ''))
         print(i['mnemonic_text'])
     print()
 PY
@@ -306,6 +310,7 @@ for f in "$STAGE"/*.png; do
 done
 stat -f "%z bytes  %N" "$DEST"/*.webp
 cd mobile && npm run generate-radical-assets && npm run typecheck && npm run lint && cd -
+python3 curriculum/_build/regenerate.py clear radicals visual_mnemonic_url <the [REGENERATE] slugs installed above>
 
 640 px at q80 is the standard — the app displays these at 144 pt, so 640 covers 3×
 density with headroom, and flat art lands at 4–20 KB against an 80 KB budget.
