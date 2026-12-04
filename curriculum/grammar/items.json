@@ -3533,21 +3533,26 @@
     {
       "slug": "conjugation-primer",
       "primary_form": "活用",
-      "meaning": "How words change",
-      "structure": "Word group → ending",
+      "meaning": "Conjugation",
+      "structure": "Verb + ending",
       "sort_order": 6,
       "conjugation_rules": {},
       "accepted_forms": [],
       "example_sentences": [],
       "vocabulary_slugs": [
-        "taberu"
+        "taberu",
+        "miru-v",
+        "kaku",
+        "hanasu-v",
+        "wakaru",
+        "suru",
+        "kuru-v"
       ],
       "family": "conjugations",
       "read_once": true,
-      "explanation_markdown": "You are about to learn ます, and soon after it ない, た and the adjective endings. Each of those lessons teaches one ending. This card shows you the whole map first.\n\nJapanese has only two tenses. **Past** is for things that already happened. **Non-past** covers now and the future: {{taberu|masu|食[た]べます}} means \"I eat\" and also \"I will eat\". There is no separate future form.\n\n## The word groups\n\nVerbs and adjectives change their endings to show past or non-past, positive or negative, casual or polite. How a word changes depends on its group. Every word page in the app shows the group as a tag.\n\n### Ichidan verbs\n\nThey end in an e- or i-sound + る. Drop the る and add the ending.\n\n```jp\n{{taberu||食[た]べる}} → {{taberu|nai|食[た]べない}} · {{taberu|ta|食[た]べた}}\n```\n\n### Godan verbs\n\nThe last sound shifts. For ない it moves to the a-sound.\n\n```jp\n飲[の]む → 飲[の]まない · 飲[の]んだ\n```\n\n### Irregular verbs: {{suru||する}} and {{kuru-v||来[く]る}}\n\nThere are only two. Every {{suru||する}} verb, like 勉[べん]強[きょう]{{suru||する}}, follows {{suru||する}}.\n\n```jp\n{{suru||する}} → {{suru|nai|しない}} · {{suru|ta|した}}\n{{kuru-v||来[く]る}} → {{kuru-v|nai|来[こ]ない}} · {{kuru-v|ta|来[き]た}}\n```\n\n### い adjectives\n\nDrop the い and add the ending.\n\n```jp\n高[たか]い → 高[たか]くない · 高[たか]かった\n```\n\n### な adjectives\n\nThe word itself never changes. The helper after it changes.\n\n```jp\n静[しず]かだ → 静[しず]かじゃない · 静[しず]かだった\n```\n\n### How to tell the group\n\nLook at the tag on the word's page. Watch for two traps.\n\n> Some verbs look ichidan but are godan. 知[し]る ends in an i-sound + る, but its negative is 知[し]らない, not `知ない`. 帰[かえ]る, 入[はい]る and 走[はし]る work the same way.\n\n> きれい and 嫌[きら]い end in い, but they are な adjectives: きれいじゃない, not きれくない.\n\n### The full grid\n\nHere is one verb in all eight forms. Each form gets its own full lesson later.\n\n|  | Non-past | Past |\n|---|---|---|\n| Positive, casual | {{taberu||食[た]べる}} | {{taberu|ta|食[た]べた}} |\n| Negative, casual | {{taberu|nai|食[た]べない}} | {{taberu|nai|食[た]べなかった}} |\n| Positive, polite | {{taberu|masu|食[た]べます}} | {{taberu|masu|食[た]べました}} |\n| Negative, polite | {{taberu|masu|食[た]べません}} | {{taberu|masu|食[た]べませんでした}} |\n",
+      "explanation_markdown": "活[かつ]用[よう] means **conjugation**: you change the end of a word to change what it says. English does this a little: *eat*, *eats*, *ate*. Japanese does it a lot. The front of the verb stays the same, and only the ending changes.\n\n```jp\n{{taberu||食[た]べる}} → {{taberu|masu|食[た]べます}} · {{taberu|masu|食[た]べません}} · {{taberu|masu|食[た]べました}}\n```\n*eat → eat (polite) · do not eat (polite) · ate (polite)*\n\n## Endings and verb groups\n\nA verb ending tells you three things:\n\n- **Time.** Japanese has only two tenses. **Past** is for things that already happened. **Non-past** is for now and the future: {{taberu|masu|食[た]べます}} means \"I eat\" and also \"I will eat\".\n- **Yes or no.** The ending makes the verb positive or negative.\n- **Polite or casual.** ます endings are polite. You learn them first.\n\nHow you attach the ending depends on the verb's group. There are three groups. Every verb page in the app shows its group as a tag.\n\n### Ichidan verbs: drop る\n\nThese verbs end in an e-sound or an i-sound + る. Drop the る, then add the ending.\n\n```jp\n{{taberu||食[た]べる}} → {{taberu|masu|食[た]べます}}\n{{miru-v||見[み]る}} → {{miru-v|masu|見[み]ます}}\n```\n\n### Godan verbs: the last sound changes\n\nThe last sound changes before the ending. For ます, the u-sound changes to an i-sound: く → き, す → し.\n\n```jp\n{{kaku||書[か]く}} → {{kaku|masu|書[か]きます}}\n{{hanasu-v||話[はな]す}} → {{hanasu-v|masu|話[はな]します}}\n```\n\nSome godan verbs also end in る, for example {{wakaru||分[わ]かる}} → {{wakaru|masu|分[わ]かります}}. You cannot always see the group in the word, so check the tag.\n\n### Irregular verbs: {{suru||する}} and {{kuru-v||来[く]る}}\n\nOnly these two verbs are irregular. Learn their forms as they are.\n\n```jp\n{{suru||する}} → {{suru|masu|します}}\n{{kuru-v||来[く]る}} → {{kuru-v|masu|来[き]ます}}\n```\n\nAdjectives also change their endings. You learn how in their own lessons.\n",
       "caution_notes": [
-        "Some verbs that end in an e- or i-sound + る are godan, not ichidan: 知る, 帰る, 入る, 走る.",
-        "きれい and 嫌い end in い, but they are な adjectives: きれいじゃない, not きれくない."
+        "分かる ends in る, but it is godan: 分かります, not 分かます. Check the group tag on the word's page."
       ],
       "related_grammar_slugs": [
         "masu",

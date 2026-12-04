@@ -75,7 +75,9 @@ export function GrammarDetail({
 
       <AcceptedAnswersDisclosure acceptedAnswers={acceptedAnswers} />
 
-      <GrammarMnemonicBlock mnemonicText={item.mnemonicText} />
+      {grammarRule?.readOnce && !item.mnemonicText ? null : (
+        <GrammarMnemonicBlock mnemonicText={item.mnemonicText} />
+      )}
 
       <DevLessonPreviewButton itemId={item.id} />
 
@@ -172,7 +174,7 @@ export function GrammarDetail({
         <ExampleSentencesSection
           sentences={exampleSentences}
           testIDPrefix="grammar-example"
-          emptyPlaceholder="Examples coming soon"
+          emptyPlaceholder={grammarRule?.readOnce ? undefined : 'Examples coming soon'}
         />
       )}
 

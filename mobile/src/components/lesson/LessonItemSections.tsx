@@ -267,7 +267,9 @@ export function LessonMnemonicSectionView({
 
     return (
       <View testID="lesson-section-mnemonic">
-        <GrammarMnemonicBlock mnemonicText={item.mnemonicText} />
+        {grammarRule?.readOnce && !item.mnemonicText ? null : (
+          <GrammarMnemonicBlock mnemonicText={item.mnemonicText} />
+        )}
 
         {rules ? <GrammarRulesSection markdown={rules} /> : null}
 

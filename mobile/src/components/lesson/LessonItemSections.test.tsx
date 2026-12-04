@@ -60,6 +60,7 @@ const grammarRule: GrammarRule = {
   ].join('\n'),
   cautionNotes: ['は is pronounced wa, not ha.'],
   uses: [],
+  readOnce: false,
 };
 
 const props: LessonSectionProps = {

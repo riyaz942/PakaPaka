@@ -535,6 +535,8 @@ export type GrammarRule = {
   cautionNotes: string[];
   /** Distinct uses of a multi-use pattern; [] for single-use grammar or on older DBs. */
   uses: GrammarUse[];
+  /** Read-once overview card: no mnemonic or examples by design; false on older DBs. */
+  readOnce: boolean;
 };
 
 /** One use of a grammar point that does more than one job (e.g. もの). */
@@ -827,6 +829,7 @@ type OptionalGrammarColumns = {
   explanation_markdown?: string | null;
   caution_notes?: string | null;
   uses?: string | null;
+  read_once?: number | null;
 };
 
 export function getGrammarRule(
@@ -835,10 +838,11 @@ export function getGrammarRule(
 ): GrammarRule | null {
   // Newer columns arrived over time (`family` in Plan 09,
   // `explanation_markdown`/`caution_notes` in the content pipeline Phase 0,
-  // `uses` for multi-use patterns);
+  // `uses` for multi-use patterns, `read_once` for overview cards);
   // installed devices may still carry a curriculum.db compiled before any of
   // them existed, so fall back column set by column set.
   const columnVariants = [
+    `structure, conjugation_rules, accepted_forms, family, explanation_markdown, caution_notes, uses, read_once`,
     `structure, conjugation_rules, accepted_forms, family, explanation_markdown, caution_notes, uses`,
     `structure, conjugation_rules, accepted_forms, family, explanation_markdown, caution_notes`,
     `structure, conjugation_rules, accepted_forms, family`,
@@ -868,6 +872,7 @@ export function getGrammarRule(
     explanationMarkdown: row.explanation_markdown ?? null,
     cautionNotes: parseCautionNotes(row.caution_notes),
     uses: parseGrammarUses(row.uses),
+    readOnce: row.read_once === 1,
   };
 }
 
