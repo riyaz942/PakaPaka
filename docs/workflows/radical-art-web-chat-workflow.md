@@ -16,7 +16,7 @@ A run is two asks and one manual stretch:
 
 | | Who | What |
 | --- | --- | --- |
-| **1. Build the batch** | Agent | *"Generate radical art prompts for the next `<batch-size>`."* It picks the radicals, writes one **self-contained prompt per radical** — style block and scene in a single copyable block — and saves them to a batch file. |
+| **1. Build the batch** | Agent | *"Generate radical art prompts for the next `<batch-size>`, up to level `<max-level>`."* It picks the radicals, writes one **self-contained prompt per radical** — style block and scene in a single copyable block — and saves them to a batch file. |
 | **2. Generate** | You | One **fresh chat per radical**, in whichever tool you're using. Paste that radical's whole prompt as the only message, generate, download. Leave the downloads where they land. |
 | **3. Install** | Agent | *"Images are downloaded, install them."* It collects them from `~/Downloads`, matches each to its radical, converts to WebP, installs, runs the gates, and reports. |
 | **4. Judge** | You | Open the installed images. Reply "all good", or name the slugs to redo and why. |
@@ -41,7 +41,7 @@ STYLE block.
 | --- | --- |
 | `<batch-size>` | How many radicals one run covers. Each gets its own chat, so this is purely how much you want to paste in one sitting |
 | Sessions | **One fresh chat per radical**, single message. No chat is reused, and chat history carries nothing |
-| Levels | Ladder levels, 1–60 (`level` on each radical). Run Step 0 for the live number of radicals that still need art |
+| `<max-level>` | The highest ladder level (1–60) this run may draw from. Step 0 starts at level 1 and fills the batch from the lowest levels first, up to this one |
 | Model | Any web chat tool with image generation — Gemini, ChatGPT, whatever is working well that day. Not pinned to one; switch freely between runs |
 | Style carrier | The STYLE block, embedded in every prompt. **No reference image is attached** |
 | Staging | `curriculum/_build/generate_content/web/radical-art/` (gitignored) |
@@ -53,8 +53,9 @@ no such ceiling. Pick whatever you want to sit and paste.
 
 **Text first, art second.** A radical's `mnemonic_text` must be `review_status: reviewed`
 before its art is generated — the prose ships to the learner alongside the picture, so
-the picture is drawn *from* the prose, never the other way round. Art for a level is
-blocked until that level's radical mnemonics are reviewed.
+the picture is drawn *from* the prose, never the other way round. A radical whose text is
+still a draft is skipped, and the run takes the next eligible one, so one unreviewed
+radical does not block the rest.
 
 Prerequisites: `cwebp` on PATH (`brew install webp libtiff`).
 
@@ -62,8 +63,11 @@ Prerequisites: `cwebp` on PATH (`brew install webp libtiff`).
 
 ## Step 0 — agent: pick the run's radicals
 
-Radicals are **auto-selected**, never hand-picked: the next `<batch-size>` in curriculum
-order whose mnemonic is reviewed and whose art is **missing or marked for regeneration**.
+Radicals are **auto-selected**, never hand-picked. Start at level 1 and walk up through
+`<max-level>` in curriculum order (`level`, then `sort_order`). Take the first
+`<batch-size>` radicals whose mnemonic is reviewed and whose art is **missing or marked
+for regeneration**. A batch can span levels: with `<batch-size>` 5, if level 1 has 3
+left and level 2 has plenty, the batch is 3 from level 1 and 2 from level 2.
 The mark is `visual_mnemonic_url` in the radical's sidecar `_meta.regenerate` list (see
 "Marking art for regeneration" below). From the repo root:
 
@@ -72,19 +76,20 @@ python3 - <<'PY'
 import json, os, sys
 sys.path.insert(0, 'curriculum/_build')
 from regenerate import marked
-LEVEL, BATCH_SIZE = 6, 5   # LEVEL: one ladder level, 1-60
+MAX_LEVEL, BATCH_SIZE = 6, 5   # MAX_LEVEL: highest ladder level to draw from, 1-60
 redo = set(marked('radicals', 'visual_mnemonic_url'))
 items = json.load(open('curriculum/radicals/items.json'))['items']
-todo = [i for i in items
-        if i['level'] == LEVEL
+todo = sorted((i for i in items
+        if i['level'] <= MAX_LEVEL
         and i.get('_meta', {}).get('review_status') == 'reviewed'
         and i.get('visual_mnemonic_url')
         and (i['slug'] in redo
-             or not os.path.exists(os.path.join('mobile/assets', i['visual_mnemonic_url'])))]
-print(f'{len(todo)} level {LEVEL} radicals need art ({sum(i["slug"] in redo for i in todo)} marked for regeneration)\n')
+             or not os.path.exists(os.path.join('mobile/assets', i['visual_mnemonic_url'])))),
+              key=lambda i: (i['level'], i['sort_order']))
+print(f'{len(todo)} radicals up to level {MAX_LEVEL} need art ({sum(i["slug"] in redo for i in todo)} marked for regeneration)\n')
 for i in todo[:BATCH_SIZE]:
     tag = '  [REGENERATE]' if i['slug'] in redo else ''
-    print(f"--- {i['slug']}  {i['primary_form']}  ({i['meaning']}){tag}")
+    print(f"--- L{i['level']}  {i['slug']}  {i['primary_form']}  ({i['meaning']}){tag}")
     print(f"    install to: mobile/assets/{i['visual_mnemonic_url']}")
     print(i['mnemonic_text'], '\n')
 PY
@@ -100,11 +105,12 @@ prompt can avoid it.
 radical that moves to another level keeps its art. Select on that field and on whether the
 file it names exists.
 
-If it selects nothing, that level's mnemonics aren't reviewed yet, or every reviewed radical already has art and none is marked — stop and say so. If it
-selects fewer than `<batch-size>`, the level is running out; use what it found.
+If it selects nothing, the radicals up to `<max-level>` are either not reviewed yet or all have art with none marked — stop and say so. If it
+selects fewer than `<batch-size>`, the levels up to `<max-level>` are running out; use what it found.
 
 Auto-selection is what makes stopping and resuming free: the next run picks up exactly
-where the last one left off, with no list to keep.
+where the last one left off (installed radicals drop out of the next run's list), with
+no list to keep.
 
 ## Step 1 — agent: write the scene prompts
 
@@ -176,8 +182,8 @@ can be pasted into a fresh chat as a single message with nothing sent before it.
 
 Extract the STYLE block from this file's appendix rather than retyping it; retyping is how
 rules go missing. Then write
-`curriculum/_build/generate_content/web/radical-art/<level-dir>-batch.md` with one section per
-radical (`<level-dir>` is `level-` and two digits, so level 6 is `level-06`):
+`curriculum/_build/generate_content/web/radical-art/up-to-level-<NN>-batch.md` with one section per
+radical (`<NN>` is `<max-level>` in two digits, so max level 6 is `up-to-level-06`; a new run overwrites the old file):
 
     ## sanzui
 
