@@ -99,12 +99,12 @@ N5_GRAMMAR = [
     {
         "slug": "conjugation-primer",
         "primary_form": "活用",
-        "meaning": "How words change",
-        "structure": "Word group → ending",
+        "meaning": "Conjugation",
+        "structure": "Verb + ending",
         "conjugation_rules": {},
         "accepted_forms": [],
         "examples": [],
-        "vocabulary_slugs": ["taberu"],
+        "vocabulary_slugs": ["taberu", "miru-v", "kaku", "hanasu-v", "wakaru", "suru", "kuru-v"],
         "family": "conjugations",
         # Read once, never reviewed: no pool, no Read/Build cards.
         "read_once": True,
