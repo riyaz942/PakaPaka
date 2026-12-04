@@ -713,6 +713,7 @@ describe('itemRepository', () => {
       explanationMarkdown: null,
       cautionNotes: [],
       uses: [],
+      readOnce: false,
     });
     expect(getGrammarRule(db, '999')).toBeNull();
   });
@@ -730,6 +731,7 @@ describe('itemRepository', () => {
         family: 'copula',
         explanation_markdown: '# です\n\nThe polite copula.',
         caution_notes: '["Never attaches directly to verbs."]',
+        read_once: 1,
       },
     ]);
 
@@ -741,6 +743,7 @@ describe('itemRepository', () => {
       explanationMarkdown: '# です\n\nThe polite copula.',
       cautionNotes: ['Never attaches directly to verbs.'],
       uses: [],
+      readOnce: true,
     });
   });
 
