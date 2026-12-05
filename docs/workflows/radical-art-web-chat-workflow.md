@@ -135,13 +135,15 @@ thumbnail size. Stay faithful to the prose; the learner reads both.
 
 **Work out the shape before writing the scene.** Read `primary_form` and note its
 skeleton first — how many strokes, which are long and which short, vertical, horizontal
-or diagonal, where they touch and where they deliberately don't. Then bend the scene so
-the subject's own lines land on that skeleton: pose the figure, tilt the object, re-stack
-the props, swap in a different member of the same family. Bending is expected, not a
-liberty — the mnemonic prose decides *what* is in the picture, the radical's shape decides
-*how it is arranged*, and when the two pull against each other the arrangement wins.
-Absurd is fine and always was; a charming scene that doesn't trace the shape is a failed
-image, however good it looks.
+or diagonal, where they touch and where they deliberately don't. Then arrange the scene
+so its overall layout *echoes* that skeleton: the long lines fall where the long strokes
+are, the parts sit where the parts are. **Close to the shape, not an exact copy.** Every
+object must still look like a real thing in a believable pose — a kid has two legs, a
+pencil is held by a hand or lies on a surface. Never cut, merge or deform an object to hit
+a stroke exactly, and never map a small stroke to an object that has no reason to be
+there. When the shape and a natural scene pull against each other, keep the scene natural
+and let the shape be approximate. An image that is only the shape coloured in is a failed
+image.
 
 Hard rules for writing scene prompts:
 
@@ -154,8 +156,8 @@ Hard rules for writing scene prompts:
   what the objects *are* — a striding figure's legs, a tree's roots — not through a drawn
   sign. Don't say "the character", "kanji", "Japanese", or "strokes" as writing.
 - **Say where things sit** wherever the position *is* the shape — "three drops stacked
-  down the left edge, none touching", "one long horizontal arm with two short strokes
-  hanging under it". That is the stroke layout and it has to be stated. Framing that
+  down the left edge, none touching", "arms stretched out flat to both sides". Give the
+  rough layout of the main parts only; do not describe every small stroke. Framing that
   isn't carrying a stroke — camera angle, lighting, what's in the background — leave
   alone.
 - One subject. Name at most two supporting props, and say they're drawn smaller.
@@ -340,8 +342,9 @@ acceptable images and keep bad ones. A re-roll round costs one chat; a wrong ima
 
 The checklist is yours:
 
-- [ ] **Is the stroke shape actually readable in the picture?** Not "is it a nice
-      drawing" — can you trace the radical's shape in the subject's main lines?
+- [ ] **Does the shape come through, and does the scene still look real?** Squinted at,
+      the main lines should recall the radical. Unsquinted, every object should look
+      like a real thing — no one-legged kid, no object that is only a stroke coloured in.
 - [ ] **Does it match the `mnemonic_text`?** The learner reads both. A picture that
       contradicts the prose is worse than no picture.
 - [ ] **Does it belong to the set?** Same line weight, same solid fills, same palette,
@@ -412,6 +415,7 @@ than assuming it.
 | Whole batch is stiff, cluttered or off-mnemonic | Scene prompts over-specified — too many clauses about angles, framing and omissions | Rewrite shorter, one paragraph, and re-roll |
 | Subject looks like nothing in particular | Heading line missing the radical's character — words alone can't pin an abstract radical down | Put `primary_form` back in the heading and re-roll |
 | Good drawing, but you can't trace the radical in it | Scene was written straight from the mnemonic prose and never bent onto the stroke skeleton | Rewrite the scene around the shape — repose, tilt or re-stack the subject — and re-roll |
+| Image is the radical's outline coloured in; objects are unnatural (a one-legged kid, a pencil floating with a dash) | Scene mapped every small stroke to an object, so the model copied the glyph instead of drawing a scene | Rewrite the scene as a real moment with only the rough layout of the main parts; drop per-stroke objects and re-roll |
 | Shape is right but the subject changed — water became pipes, a tree became scaffolding | Asked to match the shape, the model swapped in an object that bends more easily instead of reposing the one it was given | Re-roll in a **fresh** chat with the scene rewritten so the named subject itself lands on the shape; never ask a chat to "fix the shape" of an image it already drew |
 | The character is drawn as a glyph or label | Character moved out of the heading into the prose as an instruction | Return it to the heading; naming it inline reads as "draw this" |
 | WebP over 80 KB | Grain in nominally flat fills | Re-roll for flatter art; don't lower quality |
@@ -421,8 +425,8 @@ than assuming it.
 
 You are generating illustrations for a Japanese-learning app. They are mnemonic
 images for *radicals* — the shape-components kanji are built from. Each image has
-one job: make the learner remember a specific written shape by seeing a scene whose
-composition traces that shape.
+one job: make the learner remember a specific written shape by seeing a natural,
+real-looking scene whose composition resembles that shape.
 
 Hold this style fixed for every image in this conversation:
 
@@ -444,17 +448,16 @@ Hold this style fixed for every image in this conversation:
   at 140 pixels tall on a phone. If a detail disappears at thumbnail size, remove it.
 - **Nothing that isn't asked for.** Draw only what the scene describes. No extra props,
   no decorative objects, no incidental details.
-- **The shape is the point:** the subject's main lines must trace the stroke shape
-  described in each prompt, at roughly the same angles and proportions, including which
-  strokes touch and which stay separate. Squinted at, the finished image should read as
-  the character shown in the scene's heading — same skeleton, same proportions — drawn
-  out of the scene's own objects. The shape must be carried by the *drawn strokes*
-  of the subject itself — never by the boundary between two colour fields. If the scene as
-  written won't sit on that shape, change the pose, tilt or arrangement until it does —
-  the shape is fixed, the staging is not. An odd or absurd pose in service of the shape is
-  correct; a natural pose that loses the shape is wrong. Get the shape right first, then
-  make the scene charming.
-- **Keep the subject the scene names.** Reposing, tilting or re-stacking it onto the shape
+- **Echo the shape, keep it real:** arrange the scene so its main lines roughly follow
+  the character shown in the scene's heading — the big parts in the right places, the
+  long lines where the long strokes are. Close to the shape is enough; it does not have
+  to match stroke for stroke. Every object must still look like a real, recognisable
+  thing in a believable pose: people and animals keep all their limbs, objects keep
+  their normal form, and nothing is cut, merged or deformed just to copy a stroke. Do
+  not simply draw the character's outline and colour it in. If matching the shape
+  exactly would make the scene unnatural, keep the scene natural and let the shape be
+  approximate.
+- **Keep the subject the scene names.** Posing or arranging it naturally toward the shape
   is expected; substituting a different object or material because it bends more easily is
   not. If the scene says water, the shape has to be traced in water — not in pipework that
   happens to have the right silhouette.
