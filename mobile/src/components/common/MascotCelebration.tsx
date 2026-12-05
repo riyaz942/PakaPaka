@@ -1,4 +1,5 @@
 import { Image } from 'expo-image';
+import LottieView from 'lottie-react-native';
 import React, { useEffect } from 'react';
 import { View } from 'react-native';
 import Animated, {
@@ -6,25 +7,24 @@ import Animated, {
   useAnimatedStyle,
   useSharedValue,
   withDelay,
-  withRepeat,
-  withSequence,
-  withSpring,
   withTiming,
 } from 'react-native-reanimated';
 
-import { SPRING } from '@/constants/motion';
 import { useReducedMotion } from '@/data/hooks/useReducedMotion';
+import '@/platform/lottieWasm';
 
 export type MascotPose = 'goal-achieved' | 'yay';
 
 const POSES = {
   'goal-achieved': {
     source: require('@/assets/images/mascot/alpi-goal-achieved.png'),
+    animation: require('@/assets/images/mascot/alpi-goal-achieved.json'),
     width: 160,
     height: 138,
   },
   yay: {
     source: require('@/assets/images/mascot/alpi-yay.png'),
+    animation: require('@/assets/images/mascot/alpi-review-wave.json'),
     width: 128,
     height: 134,
   },
@@ -45,26 +45,24 @@ type MascotCelebrationProps = {
 };
 
 /**
- * Alpi celebrates a finished session: jumps in with a squash, then bobs while a
+ * Alpi celebrates a finished session: the pose's Lottie loop plays while a
  * one-shot confetti burst falls behind. Reduced motion shows the still pose.
  */
 export function MascotCelebration({ pose }: MascotCelebrationProps) {
   const { reducedMotion } = useReducedMotion();
-  const { source, width, height } = POSES[pose];
-
-  const image = (
-    <Image
-      testID="mascot-celebration"
-      source={source}
-      style={{ width, height }}
-      contentFit="contain"
-      accessible
-      accessibilityLabel="Alpi the alpaca cheering"
-    />
-  );
+  const { source, animation, width, height } = POSES[pose];
 
   if (reducedMotion) {
-    return image;
+    return (
+      <Image
+        testID="mascot-celebration"
+        source={source}
+        style={{ width, height }}
+        contentFit="contain"
+        accessible
+        accessibilityLabel="Alpi the alpaca cheering"
+      />
+    );
   }
 
   return (
@@ -72,50 +70,21 @@ export function MascotCelebration({ pose }: MascotCelebrationProps) {
       {Array.from({ length: CONFETTI_COUNT }, (_, i) => (
         <ConfettiPiece key={i} index={i} />
       ))}
-      <Bouncing>{image}</Bouncing>
+      <View
+        testID="mascot-celebration"
+        accessible
+        accessibilityRole="image"
+        accessibilityLabel="Alpi the alpaca cheering">
+        <LottieView
+          source={animation}
+          autoPlay
+          loop
+          style={{ width, height }}
+          webStyle={{ width, height }}
+        />
+      </View>
     </View>
   );
-}
-
-function Bouncing({ children }: { children: React.ReactNode }) {
-  const translateY = useSharedValue(60);
-  const scaleX = useSharedValue(0.6);
-  const scaleY = useSharedValue(0.6);
-
-  useEffect(() => {
-    // Jump in, land with a squash, then keep a gentle hop going.
-    translateY.value = withSequence(
-      withSpring(0, SPRING),
-      withDelay(
-        300,
-        withRepeat(
-          withSequence(
-            withTiming(-10, { duration: 360, easing: Easing.out(Easing.quad) }),
-            withTiming(0, { duration: 360, easing: Easing.in(Easing.quad) }),
-          ),
-          -1,
-        ),
-      ),
-    );
-    scaleX.value = withSequence(
-      withTiming(1.15, { duration: 260 }),
-      withSpring(1, SPRING),
-    );
-    scaleY.value = withSequence(
-      withTiming(0.85, { duration: 260 }),
-      withSpring(1, SPRING),
-    );
-  }, [translateY, scaleX, scaleY]);
-
-  const style = useAnimatedStyle(() => ({
-    transform: [
-      { translateY: translateY.value },
-      { scaleX: scaleX.value },
-      { scaleY: scaleY.value },
-    ],
-  }));
-
-  return <Animated.View style={style}>{children}</Animated.View>;
 }
 
 function ConfettiPiece({ index }: { index: number }) {
