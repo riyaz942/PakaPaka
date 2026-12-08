@@ -23,7 +23,7 @@
     "@expo-google-fonts/noto-sans-jp": "^0.4.3",
     "@expo-google-fonts/plus-jakarta-sans": "^0.4.2",
     "@expo-google-fonts/zen-kaku-gothic-new": "^0.4.1",
-    "@lottiefiles/dotlottie-react": "^0.13.5",
+    "@lottiefiles/dotlottie-react": "^0.22.3",
     "@noble/curves": "^2.4.0",
     "@react-navigation/elements": "^2.9.10",
     "@react-navigation/native": "^7.1.33",
@@ -133,6 +133,11 @@
       "^react-native-executorch-expo-resource-fetcher$": "<rootDir>/__mocks__/react-native-executorch-expo-resource-fetcher.ts",
       "^react-native-audio-api$": "<rootDir>/__mocks__/react-native-audio-api.ts",
       "^react-native-nitro-google-signin$": "<rootDir>/__mocks__/react-native-nitro-google-signin.ts"
+    }
+  },
+  "overrides": {
+    "lottie-react-native": {
+      "@lottiefiles/dotlottie-react": "$@lottiefiles/dotlottie-react"
     }
   }
 }
