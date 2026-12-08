@@ -12,6 +12,7 @@ import {
   ActionCard,
   AtRiskSection,
   BackupNudgeCard,
+  DailyWelcome,
   GoalRing,
   ImportNudgeCard,
   LevelChangeNotice,
@@ -785,6 +786,8 @@ export default function HomeScreen() {
           ) : (
             sections.map((section) => section.node)
           )}
+          {/* Last child, so Alpi runs over the header and the first cards. */}
+          <DailyWelcome />
         </ScrollView>
       </SafeAreaView>
     </View>

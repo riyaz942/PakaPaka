@@ -3,6 +3,7 @@ export { ActionCard } from './ActionCard';
 export { AtRiskSection } from './AtRiskSection';
 export { BackupNudgeCard } from './BackupNudgeCard';
 export { DailyThresholdNotice } from './DailyThresholdNotice';
+export { DailyWelcome } from './DailyWelcome';
 export { DaysStudiedStat } from './DaysStudiedStat';
 export { GoalRing } from './GoalRing';
 export { ImportNudgeCard } from './ImportNudgeCard';
