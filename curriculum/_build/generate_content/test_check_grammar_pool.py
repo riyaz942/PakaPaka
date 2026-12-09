@@ -138,15 +138,15 @@ class SentenceRulesTest(unittest.TestCase):
 
 
 class GrammarOrderTest(unittest.TestCase):
-    """Rule 8: a sentence uses only grammar the learner has met (or the core)."""
+    """Rule 8: a sentence uses only grammar the learner has met."""
 
     def rule8(self, allowed):
         errors = pool.sentence_errors(GOOD, item([GOOD], slug="kara-because"), ALLOWED, OTHER,
                                       VOCAB, allowed_grammar=frozenset(allowed))
         return [e for e in errors if "rule 8" in e]
 
-    def test_core_and_earlier_grammar_pass(self):
-        self.assertEqual(self.rule8(pool.CORE_GRAMMAR | {"kara-because"}), [])
+    def test_earlier_grammar_passes(self):
+        self.assertEqual(self.rule8(pool.allowed_grammar_for(pool.context.grammar_item("kara-because"))), [])
 
     def test_later_grammar_is_an_error(self):
         errors = self.rule8({"kara-because", "masu"})
@@ -161,18 +161,21 @@ class GrammarOrderTest(unittest.TestCase):
                       {"vocabulary_slug": "kiru-wear", "start": 11, "end": 14, "inflection": "masu"}],
                      {"start": 4, "end": 6})
         errors = pool.sentence_errors(s, item([s], slug="kara-because"), ALLOWED, OTHER, VOCAB,
-                                      allowed_grammar=pool.CORE_GRAMMAR | {"kara-because"})
+                                      allowed_grammar=pool.allowed_grammar_for(
+                                          pool.context.grammar_item("kara-because")))
         later = [e for e in errors if "rule 8" in e]
         self.assertEqual(len(later), 1)
         self.assertIn("寒かっ", later[0])
 
     def test_allowed_grammar_follows_lesson_order(self):
         first = pool.allowed_grammar_for(pool.context.grammar_item("desu"))
-        self.assertEqual(first, {"desu"})     # level 1 gets no core grammar
+        self.assertEqual(first, {"desu"})
         topic = pool.allowed_grammar_for(pool.context.grammar_item("wa-topic"))
         self.assertEqual(topic, {"desu", "ka-question", "wa-topic"})
         masu = pool.allowed_grammar_for(pool.context.grammar_item("masu"))   # level 2
-        self.assertIn("wo", masu)             # core
+        self.assertIn("conjugation-primer", masu)   # earlier in level 2
+        self.assertNotIn("wo", masu)          # later in level 2
+        self.assertIn("masu", pool.allowed_grammar_for(pool.context.grammar_item("wo")))
         self.assertNotIn("te-form", masu)     # a later lesson
         teoku = pool.context.grammar_item("teoku")   # level 16
         self.assertIn("te-form", pool.allowed_grammar_for(teoku))

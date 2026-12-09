@@ -469,57 +469,6 @@
         ]
       },
       {
-        "japanese": "今日は何を食べますか。",
-        "english": "What are you eating today?",
-        "vocabulary_slugs": [
-          "kyou",
-          "nani",
-          "taberu"
-        ],
-        "alternates": [
-          {
-            "japanese": "今日何を食べますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは今日、何を食べますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今日、あなたは何を食べますか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "誰が来ますか。",
-        "english": "Who is coming?",
-        "vocabulary_slugs": [
-          "dare",
-          "kuru-v"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "今週は何をしますか。",
-        "english": "What are you doing this week?",
-        "vocabulary_slugs": [
-          "konshuu",
-          "nani",
-          "suru"
-        ],
-        "alternates": [
-          {
-            "japanese": "今週何をしますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは今週、何をしますか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "分かりますか。",
         "english": "Do you understand?",
         "vocabulary_slugs": [
@@ -533,89 +482,99 @@
         ]
       },
       {
-        "japanese": "あそこに誰がいますか。",
-        "english": "Who is over there?",
+        "japanese": "今日は来ますか。",
+        "english": "Are you coming today?",
         "vocabulary_slugs": [
-          "asoko",
-          "dare",
-          "iru-exist"
+          "kyou",
+          "kuru-v"
         ],
         "alternates": [
           {
-            "japanese": "誰があそこにいますか。",
+            "japanese": "今日、来ますか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "時間がありますか。",
+        "japanese": "今、食べます。",
+        "english": "I'll eat now.",
+        "vocabulary_slugs": [
+          "ima",
+          "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "今食べます。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来月、書きます。",
+        "english": "I'll write it next month.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "来月書きます。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "いつ見ますか。",
+        "english": "When will you watch it?",
+        "vocabulary_slugs": [
+          "itsu",
+          "miru-v"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "時間はありますか。",
         "english": "Do you have time?",
         "vocabulary_slugs": [
           "jikan",
           "aru"
         ],
-        "alternates": [
-          {
-            "japanese": "時間はありますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは時間がありますか。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       },
       {
-        "japanese": "これを書きます。",
-        "english": "I'll write this one.",
+        "japanese": "来年、行きますか。",
+        "english": "Are you going next year?",
         "vocabulary_slugs": [
-          "kore",
-          "kaku"
-        ],
-        "alternates": [
-          {
-            "japanese": "これを書きました。",
-            "kind": "other_grammar"
-          }
-        ]
-      },
-      {
-        "japanese": "来月、あそこへ行きます。",
-        "english": "Next month I'm going over there.",
-        "vocabulary_slugs": [
-          "raigetsu",
-          "asoko",
+          "rainen",
           "iku-v"
         ],
         "alternates": [
           {
-            "japanese": "来月あそこへ行きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来月、あそこに行きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこへ来月行きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこに来月行きます。",
+            "japanese": "来年行きますか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "誰と話しますか。",
-        "english": "Who are you going to talk with?",
+        "japanese": "あなたはいつ来ますか。",
+        "english": "When are you coming?",
         "vocabulary_slugs": [
-          "dare",
+          "anata",
+          "itsu",
+          "kuru-v"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "今週、話します。",
+        "english": "I'll talk to them this week.",
+        "vocabulary_slugs": [
+          "konshuu",
           "hanasu-v"
         ],
         "alternates": [
           {
-            "japanese": "あなたは誰と話しますか。",
+            "japanese": "今週話します。",
             "kind": "valid"
           }
         ]
@@ -624,11 +583,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "masen": {
@@ -668,34 +623,6 @@
         ]
       },
       {
-        "japanese": "時間がありません。",
-        "english": "I don't have time.",
-        "vocabulary_slugs": [
-          "jikan",
-          "aru"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "ここには誰もいません。",
-        "english": "There's nobody here.",
-        "vocabulary_slugs": [
-          "koko",
-          "dare",
-          "iru-exist"
-        ],
-        "alternates": [
-          {
-            "japanese": "ここに誰もいません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "誰もここにいません。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "来週は来ません。",
         "english": "They aren't coming next week.",
         "vocabulary_slugs": [
@@ -719,21 +646,6 @@
         "alternates": [
           {
             "japanese": "それを食べません。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "今年は何もしません。",
-        "english": "I'm not doing anything this year.",
-        "vocabulary_slugs": [
-          "kotoshi",
-          "nani",
-          "suru"
-        ],
-        "alternates": [
-          {
-            "japanese": "今年、何もしません。",
             "kind": "valid"
           }
         ]
@@ -779,16 +691,39 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "時間はありません。",
+        "english": "I don't have time.",
+        "vocabulary_slugs": [
+          "jikan",
+          "aru"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "今年はしません。",
+        "english": "I'm not doing it this year.",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "suru"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "今月は行きません。",
+        "english": "I'm not going this month.",
+        "vocabulary_slugs": [
+          "kongetsu",
+          "iku-v"
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mashita": {
@@ -813,122 +748,6 @@
         ]
       },
       {
-        "japanese": "今日は何を食べましたか。",
-        "english": "What did you eat today?",
-        "vocabulary_slugs": [
-          "kyou",
-          "nani",
-          "taberu"
-        ],
-        "alternates": [
-          {
-            "japanese": "今日何を食べましたか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは今日、何を食べましたか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "誰が来ましたか。",
-        "english": "Who came?",
-        "vocabulary_slugs": [
-          "dare",
-          "kuru-v"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "今週、あそこへ行きました。",
-        "english": "I went over there this week.",
-        "vocabulary_slugs": [
-          "konshuu",
-          "asoko",
-          "iku-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "今週あそこへ行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今週、あそこに行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこへ今週行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこに今週行きました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "それを見ましたか。",
-        "english": "Did you see that?",
-        "vocabulary_slugs": [
-          "sore",
-          "miru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "あなたはそれを見ましたか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "これを書きました。",
-        "english": "I wrote this.",
-        "vocabulary_slugs": [
-          "kore",
-          "kaku"
-        ],
-        "alternates": [
-          {
-            "japanese": "これを書きます。",
-            "kind": "other_grammar"
-          }
-        ]
-      },
-      {
-        "japanese": "誰と話しましたか。",
-        "english": "Who did you talk to?",
-        "vocabulary_slugs": [
-          "dare",
-          "hanasu-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "あなたは誰と話しましたか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "今月は何をしましたか。",
-        "english": "What did you do this month?",
-        "vocabulary_slugs": [
-          "kongetsu",
-          "nani",
-          "suru"
-        ],
-        "alternates": [
-          {
-            "japanese": "今月何をしましたか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは今月、何をしましたか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "今日は来ませんでした。",
         "english": "They didn't come today.",
         "vocabulary_slugs": [
@@ -943,28 +762,92 @@
         ]
       },
       {
-        "japanese": "どこにいましたか。",
-        "english": "Where were you?",
+        "japanese": "今週、行きました。",
+        "english": "I went this week.",
         "vocabulary_slugs": [
-          "doko",
-          "iru-exist"
+          "konshuu",
+          "iku-v"
         ],
         "alternates": [
           {
-            "japanese": "あなたはどこにいましたか。",
+            "japanese": "今週行きました。",
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "それは見ましたか。",
+        "english": "Did you see that one?",
+        "vocabulary_slugs": [
+          "sore",
+          "miru-v"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "今日、書きました。",
+        "english": "I wrote it today.",
+        "vocabulary_slugs": [
+          "kyou",
+          "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "今日書きました。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "今、話しました。",
+        "english": "I talked to them just now.",
+        "vocabulary_slugs": [
+          "ima",
+          "hanasu-v"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "いつ来ましたか。",
+        "english": "When did you come?",
+        "vocabulary_slugs": [
+          "itsu",
+          "kuru-v"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "時間はありましたか。",
+        "english": "Did you have time?",
+        "vocabulary_slugs": [
+          "jikan",
+          "aru"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "今日は食べましたか。",
+        "english": "Did you eat today?",
+        "vocabulary_slugs": [
+          "kyou",
+          "taberu"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "あれは見ませんでした。",
+        "english": "I didn't watch that one.",
+        "vocabulary_slugs": [
+          "are",
+          "miru-v"
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wo": {
@@ -1126,61 +1009,6 @@
     ],
     "sentences": [
       {
-        "japanese": "今日はここで食べましょう。",
-        "english": "Let's eat here today.",
-        "vocabulary_slugs": [
-          "kyou",
-          "koko",
-          "taberu"
-        ],
-        "alternates": [
-          {
-            "japanese": "今日ここで食べましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今日はここで食べませんか。",
-            "kind": "other_grammar"
-          }
-        ]
-      },
-      {
-        "japanese": "来週、あそこへ行きましょう。",
-        "english": "Let's go over there next week.",
-        "vocabulary_slugs": [
-          "raishuu",
-          "asoko",
-          "iku-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "来週あそこへ行きましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来週、あそこに行きましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこへ来週行きましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこに来週行きましょう。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "これを書きましょうか。",
-        "english": "Shall I write this?",
-        "vocabulary_slugs": [
-          "kore",
-          "kaku"
-        ],
-        "alternates": []
-      },
-      {
         "japanese": "今、話しましょうか。",
         "english": "Shall we talk now?",
         "vocabulary_slugs": [
@@ -1195,84 +1023,6 @@
         ]
       },
       {
-        "japanese": "あれを見ましょう。",
-        "english": "Let's look at that one over there.",
-        "vocabulary_slugs": [
-          "are",
-          "miru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "あれを見ませんか。",
-            "kind": "other_grammar"
-          }
-        ]
-      },
-      {
-        "japanese": "来年、ここへ来ましょう。",
-        "english": "Let's come here next year.",
-        "vocabulary_slugs": [
-          "rainen",
-          "koko",
-          "kuru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "来年ここへ来ましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来年、ここに来ましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここへ来年来ましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここに来年来ましょう。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "何を食べましょうか。",
-        "english": "What shall we eat?",
-        "vocabulary_slugs": [
-          "nani",
-          "taberu"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "どこで話しましょうか。",
-        "english": "Where shall we talk?",
-        "vocabulary_slugs": [
-          "doko",
-          "hanasu-v"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "今週、それをしましょう。",
-        "english": "Let's do that this week.",
-        "vocabulary_slugs": [
-          "konshuu",
-          "sore",
-          "suru"
-        ],
-        "alternates": [
-          {
-            "japanese": "今週それをしましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "それを今週しましょう。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "いつ行きましょうか。",
         "english": "When shall we go?",
         "vocabulary_slugs": [
@@ -1280,16 +1030,119 @@
           "iku-v"
         ],
         "alternates": []
+      },
+      {
+        "japanese": "今、食べましょう。",
+        "english": "Let's eat now.",
+        "vocabulary_slugs": [
+          "ima",
+          "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "今食べましょう。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来週、行きましょう。",
+        "english": "Let's go next week.",
+        "vocabulary_slugs": [
+          "raishuu",
+          "iku-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "来週行きましょう。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "今日、書きましょうか。",
+        "english": "Shall I write it today?",
+        "vocabulary_slugs": [
+          "kyou",
+          "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "今日書きましょうか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来月、見ましょう。",
+        "english": "Let's watch it next month.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "miru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "来月見ましょう。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来年、来ましょう。",
+        "english": "Let's come next year.",
+        "vocabulary_slugs": [
+          "rainen",
+          "kuru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "来年来ましょう。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "いつ食べましょうか。",
+        "english": "When shall we eat?",
+        "vocabulary_slugs": [
+          "itsu",
+          "taberu"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "今週、話しましょう。",
+        "english": "Let's talk this week.",
+        "vocabulary_slugs": [
+          "konshuu",
+          "hanasu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "今週話しましょう。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "今週、しましょう。",
+        "english": "Let's do it this week.",
+        "vocabulary_slugs": [
+          "konshuu",
+          "suru"
+        ],
+        "alternates": [
+          {
+            "japanese": "今週しましょう。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "masen-ka": {
@@ -1301,93 +1154,6 @@
       "shall we"
     ],
     "sentences": [
-      {
-        "japanese": "今日、ここで食べませんか。",
-        "english": "Why don't we eat here today?",
-        "vocabulary_slugs": [
-          "kyou",
-          "koko",
-          "taberu"
-        ],
-        "alternates": [
-          {
-            "japanese": "今日ここで食べませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今日、ここで食べましょう。",
-            "kind": "other_grammar"
-          }
-        ]
-      },
-      {
-        "japanese": "来月、あそこへ行きませんか。",
-        "english": "Won't you go over there with me next month?",
-        "vocabulary_slugs": [
-          "raigetsu",
-          "asoko",
-          "iku-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "来月あそこへ行きませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来月、あそこに行きませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこへ来月行きませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこに来月行きませんか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "それを見ませんか。",
-        "english": "Would you like to take a look at that?",
-        "vocabulary_slugs": [
-          "sore",
-          "miru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "それを見ましょう。",
-            "kind": "other_grammar"
-          }
-        ]
-      },
-      {
-        "japanese": "来週、ここへ来ませんか。",
-        "english": "Won't you come here next week?",
-        "vocabulary_slugs": [
-          "raishuu",
-          "koko",
-          "kuru-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "来週ここへ来ませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来週、ここに来ませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここへ来週来ませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここに来週来ませんか。",
-            "kind": "valid"
-          }
-        ]
-      },
       {
         "japanese": "分かりました。今、話しませんか。",
         "english": "Got it. Why don't we talk now?",
@@ -1404,84 +1170,127 @@
         ]
       },
       {
-        "japanese": "これを書きませんか。",
-        "english": "Would you like to write this one?",
+        "japanese": "今、食べませんか。",
+        "english": "Why don't we eat now?",
         "vocabulary_slugs": [
-          "kore",
-          "kaku"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "今年、あれをしませんか。",
-        "english": "Why don't we do that this year?",
-        "vocabulary_slugs": [
-          "kotoshi",
-          "are",
-          "suru"
+          "ima",
+          "taberu"
         ],
         "alternates": [
           {
-            "japanese": "今年あれをしませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あれを今年しませんか。",
+            "japanese": "今食べませんか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "来年、あちらへ行きませんか。",
-        "english": "Won't you go over there with me next year?",
+        "japanese": "来月、行きませんか。",
+        "english": "Why don't we go next month?",
         "vocabulary_slugs": [
-          "rainen",
-          "achira",
+          "raigetsu",
           "iku-v"
         ],
         "alternates": [
           {
-            "japanese": "来年あちらへ行きませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来年、あちらに行きませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あちらへ来年行きませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あちらに来年行きませんか。",
+            "japanese": "来月行きませんか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "こちらで食べませんか。",
-        "english": "Won't you eat over here?",
-        "vocabulary_slugs": [
-          "kochira",
-          "taberu"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "来週、これを見ませんか。",
-        "english": "Would you like to watch this next week?",
+        "japanese": "来週、来ませんか。",
+        "english": "Won't you come next week?",
         "vocabulary_slugs": [
           "raishuu",
-          "kore",
+          "kuru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "来週来ませんか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "今日、見ませんか。",
+        "english": "Why don't we watch it today?",
+        "vocabulary_slugs": [
+          "kyou",
           "miru-v"
         ],
         "alternates": [
           {
-            "japanese": "来週これを見ませんか。",
+            "japanese": "今日見ませんか。",
             "kind": "valid"
-          },
+          }
+        ]
+      },
+      {
+        "japanese": "今週、しませんか。",
+        "english": "Why don't we do it this week?",
+        "vocabulary_slugs": [
+          "konshuu",
+          "suru"
+        ],
+        "alternates": [
           {
-            "japanese": "これを来週見ませんか。",
+            "japanese": "今週しませんか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "今年、来ませんか。",
+        "english": "Won't you come this year?",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "kuru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "今年来ませんか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "今日、書きませんか。",
+        "english": "Why don't we write it today?",
+        "vocabulary_slugs": [
+          "kyou",
+          "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "今日書きませんか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来週、話しませんか。",
+        "english": "Why don't we talk next week?",
+        "vocabulary_slugs": [
+          "raishuu",
+          "hanasu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "来週話しませんか。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "来月、見ませんか。",
+        "english": "Why don't we watch it next month?",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "miru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "来月見ませんか。",
             "kind": "valid"
           }
         ]
@@ -1490,11 +1299,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ga": {
@@ -1543,36 +1348,6 @@
         ]
       },
       {
-        "japanese": "あそこに何がありますか。",
-        "english": "What is over there?",
-        "vocabulary_slugs": [
-          "asoko",
-          "nani",
-          "aru"
-        ],
-        "alternates": [
-          {
-            "japanese": "何があそこにありますか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "ここに誰がいますか。",
-        "english": "Who is here?",
-        "vocabulary_slugs": [
-          "koko",
-          "dare",
-          "iru-exist"
-        ],
-        "alternates": [
-          {
-            "japanese": "誰がここにいますか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "誰が書きましたか。",
         "english": "Who wrote it?",
         "vocabulary_slugs": [
@@ -1601,21 +1376,6 @@
         ]
       },
       {
-        "japanese": "そこに何がいますか。",
-        "english": "What is there? (a living thing)",
-        "vocabulary_slugs": [
-          "soko",
-          "nani",
-          "iru-exist"
-        ],
-        "alternates": [
-          {
-            "japanese": "何がそこにいますか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "どこが分かりませんか。",
         "english": "Which part don't you understand?",
         "vocabulary_slugs": [
@@ -1638,16 +1398,39 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "何がありますか。",
+        "english": "What is there?",
+        "vocabulary_slugs": [
+          "nani",
+          "aru"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "誰がいますか。",
+        "english": "Who is there?",
+        "vocabulary_slugs": [
+          "dare",
+          "iru-exist"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "誰が見ましたか。",
+        "english": "Who saw it?",
+        "vocabulary_slugs": [
+          "dare",
+          "miru-v"
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ni-direction": {
@@ -2323,20 +2106,6 @@
         "alternates": []
       },
       {
-        "japanese": "どこに行くの？",
-        "english": "Where are you going?",
-        "vocabulary_slugs": [
-          "doko",
-          "iku-v"
-        ],
-        "alternates": [
-          {
-            "japanese": "どこへ行くの？",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "何を食べるんですか。",
         "english": "What is it that you're eating?",
         "vocabulary_slugs": [
@@ -2466,16 +2235,26 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "今日、行くの？",
+        "english": "Are you going today?",
+        "vocabulary_slugs": [
+          "kyou",
+          "iku-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "今日行くの？",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "to-and": {

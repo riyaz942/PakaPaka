@@ -74,7 +74,7 @@ class ReplyShapeTest(unittest.TestCase):
 class SelectTest(unittest.TestCase):
     def test_skips_sidecar_points_in_sort_order(self):
         slugs = gp.select_slugs([1], 3, sidecar={"wa-topic": {}})
-        self.assertEqual(slugs, ["desu", "dewa-arimasen", "no-possessive"])
+        self.assertEqual(slugs, ["desu", "ka-question", "no-possessive"])
 
     def test_takes_a_range_of_levels(self):
         slugs = gp.select_slugs([1, 2], 20, sidecar={})
