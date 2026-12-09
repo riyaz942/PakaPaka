@@ -266,7 +266,7 @@
       },
       {
         "japanese": "ここではありません。",
-        "english": "It's not here. Where is it?",
+        "english": "It's not here.",
         "vocabulary_slugs": [
           "koko"
         ],
@@ -478,6 +478,14 @@
           {
             "japanese": "分かりましたか。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "あなたは分かりますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは分かりましたか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -491,6 +499,14 @@
         "alternates": [
           {
             "japanese": "今日、来ますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは今日来ますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日あなたは来ますか。",
             "kind": "valid"
           }
         ]
@@ -530,7 +546,12 @@
           "itsu",
           "miru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あなたはいつ見ますか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "時間はありますか。",
@@ -552,6 +573,10 @@
           {
             "japanese": "来年行きますか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは来年行きますか。",
+            "kind": "valid"
           }
         ]
       },
@@ -563,7 +588,12 @@
           "itsu",
           "kuru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "いつ来ますか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "今週、話します。",
@@ -583,7 +613,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "masen": {
@@ -708,7 +742,12 @@
           "kotoshi",
           "suru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "今年しません。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "今月は行きません。",
@@ -717,13 +756,22 @@
           "kongetsu",
           "iku-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "今月行きません。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mashita": {
@@ -814,7 +862,12 @@
           "itsu",
           "kuru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あなたはいつ来ましたか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "時間はありましたか。",
@@ -832,7 +885,16 @@
           "kyou",
           "taberu"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "今日食べましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは今日食べましたか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "あれは見ませんでした。",
@@ -847,7 +909,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "wo": {
@@ -1142,7 +1208,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "masen-ka": {
@@ -1299,7 +1369,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ga": {
@@ -1430,7 +1504,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ni-direction": {
@@ -2134,6 +2212,10 @@
           {
             "japanese": "いつ来るのですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたはいつ来るんですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -2254,7 +2336,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-5",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "to-and": {
