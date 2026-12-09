@@ -1,19 +1,23 @@
-import type { WaniKaniAssignment } from '@/core/import/import.types';
+import type { WaniKaniAssignment, WaniKaniSubject } from '@/core/import/import.types';
 import type { AppError, Result } from '@/types/result.types';
 
 const WANIKANI_API_BASE = 'https://api.wanikani.com/v2';
 const DEFAULT_PAGE_SIZE = 500;
 const MAX_RETRIES = 3;
+// Keeps each `/subjects?ids=` URL short (about 3 KB).
+const SUBJECT_IDS_PER_REQUEST = 500;
 
 type FetchLike = typeof fetch;
 type SleepFn = (ms: number) => Promise<void>;
+
+type WaniKaniResource<T> = { id: number; object: string; data: T };
 
 type WaniKaniCollection<T> = {
   object: string;
   pages?: {
     next_url?: string | null;
   };
-  data: T[];
+  data: WaniKaniResource<T>[];
 };
 
 export type WaniKaniClientDeps = {
@@ -102,32 +106,58 @@ export class WaniKaniClient {
     private readonly apiKey: string,
     deps: WaniKaniClientDeps = {},
   ) {
-    this.fetchImpl = deps.fetchImpl ?? fetch;
+    // Wrapped: the browser's fetch throws "Illegal invocation" when called as a method.
+    this.fetchImpl = deps.fetchImpl ?? ((input, init) => fetch(input, init));
     this.sleep = deps.sleep ?? defaultSleep;
   }
 
   async fetchAllAssignments(): Promise<Result<WaniKaniAssignment[], AppError>> {
-    const assignments: WaniKaniAssignment[] = [];
-    let nextUrl: string | null = `${WANIKANI_API_BASE}/assignments?limit=${DEFAULT_PAGE_SIZE}`;
+    const result = await this.fetchAllPages<WaniKaniAssignment>(
+      `${WANIKANI_API_BASE}/assignments?limit=${DEFAULT_PAGE_SIZE}`,
+    );
+    return result.ok ? { ok: true, value: result.value.map((entry) => entry.data) } : result;
+  }
+
+  /** The subjects (radical / kanji / vocabulary) behind the given ids, for matching by characters. */
+  async fetchSubjects(subjectIds: number[]): Promise<Result<WaniKaniSubject[], AppError>> {
+    const subjects: WaniKaniSubject[] = [];
+    for (let start = 0; start < subjectIds.length; start += SUBJECT_IDS_PER_REQUEST) {
+      const ids = subjectIds.slice(start, start + SUBJECT_IDS_PER_REQUEST).join(',');
+      const result = await this.fetchAllPages<{ characters?: string | null }>(
+        `${WANIKANI_API_BASE}/subjects?ids=${ids}`,
+      );
+      if (!result.ok) {
+        return result;
+      }
+      for (const entry of result.value) {
+        subjects.push({ id: entry.id, object: entry.object, characters: entry.data.characters ?? null });
+      }
+    }
+    return { ok: true, value: subjects };
+  }
+
+  private async fetchAllPages<T>(firstUrl: string): Promise<Result<WaniKaniResource<T>[], AppError>> {
+    const resources: WaniKaniResource<T>[] = [];
+    let nextUrl: string | null = firstUrl;
 
     while (nextUrl) {
-      const pageResult: Result<{ data: WaniKaniAssignment[]; nextUrl: string | null }, AppError> =
-        await this.fetchCollection<WaniKaniAssignment>(nextUrl);
+      const pageResult: Result<{ data: WaniKaniResource<T>[]; nextUrl: string | null }, AppError> =
+        await this.fetchCollection<T>(nextUrl);
       if (!pageResult.ok) {
         return pageResult;
       }
 
-      assignments.push(...pageResult.value.data);
+      resources.push(...pageResult.value.data);
       nextUrl = pageResult.value.nextUrl;
     }
 
-    return { ok: true, value: assignments };
+    return { ok: true, value: resources };
   }
 
   private async fetchCollection<T>(
     url: string,
     attempt = 0,
-  ): Promise<Result<{ data: T[]; nextUrl: string | null }, AppError>> {
+  ): Promise<Result<{ data: WaniKaniResource<T>[]; nextUrl: string | null }, AppError>> {
     await this.waitForRateLimit();
 
     try {
@@ -173,8 +203,8 @@ export class WaniKaniClient {
         };
       }
 
-      const payload = (await response.json()) as WaniKaniCollection<{ object: string; data: T }>;
-      const data = payload.data.map((entry) => entry.data);
+      const payload = (await response.json()) as WaniKaniCollection<T>;
+      const data = payload.data;
       const nextUrl = payload.pages?.next_url ?? null;
 
       return { ok: true, value: { data, nextUrl } };

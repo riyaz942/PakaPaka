@@ -18,7 +18,7 @@ import {
   previewWaniKaniImport,
 } from '@/data/user/importRepository';
 import { previewRestore } from '@/data/user/restoreBackup';
-import { setOnboardingPath } from '@/data/user/preferencesRepository';
+import { isOnboardingCompleted, setOnboardingPath } from '@/data/user/preferencesRepository';
 import { usePaintedColorScheme } from '@/hooks/use-painted-color-scheme';
 import { supportsThirdPartyImport } from '@/platform/capabilities';
 
@@ -41,6 +41,8 @@ export default function ImportScreen() {
   const insets = useSafeAreaInsets();
   const colors = getSemanticColors(usePaintedColorScheme());
   const { curriculumDb, userDb } = useDatabase();
+  // Home's import nudge opens this screen after onboarding; the onboarding-only choices hide then.
+  const [onboardingDone] = useState(() => isOnboardingCompleted(userDb));
   const [selectedSource, setSelectedSource] = useState<ImportSource>('wanikani');
   const [wanikaniApiKey, setWanikaniApiKey] = useState('');
   const [bunproToken, setBunproToken] = useState('');
@@ -66,13 +68,7 @@ export default function ImportScreen() {
     setIsImporting(true);
 
     try {
-      const saveResult = await saveImportCredential('wanikani', wanikaniApiKey);
-      if (!saveResult.ok) {
-        setStatusMessage(getImportErrorMessage(saveResult.error));
-        return;
-      }
-
-      const previewResult = await previewWaniKaniImport(curriculumDb);
+      const previewResult = await previewWaniKaniImport(curriculumDb, wanikaniApiKey);
       if (!previewResult.ok) {
         setStatusMessage(getImportErrorMessage(previewResult.error));
         return;
@@ -193,9 +189,11 @@ export default function ImportScreen() {
     }
   }
 
-  // Web has no secure storage or file system for WaniKani / Bunpro / Anki: only the
-  // backup restore below is offered there.
-  const source = supportsThirdPartyImport() ? selectedSource : null;
+  const source = selectedSource;
+  // Web has no secure storage (Bunpro token) or file system (Anki deck): WaniKani only.
+  const sourceOptions = supportsThirdPartyImport()
+    ? SOURCE_OPTIONS
+    : SOURCE_OPTIONS.filter((option) => option.value === 'wanikani');
 
   return (
     // Scrolls because the fourth option (restore) pushes the tallest source
@@ -211,19 +209,19 @@ export default function ImportScreen() {
         Import my progress
       </Text>
       <Text className="mt-space-sm text-body-sm font-ui text-muted">
-        {source
-          ? 'Bring SRS progress from another study tool. Credentials stay in secure storage only for the import and are removed after a successful import.'
-          : 'Bring your progress back from a backup file exported by this app.'}
+        {supportsThirdPartyImport()
+          ? 'Bring SRS progress from another study tool. Your WaniKani key is not saved. A Bunpro token stays in secure storage until the import is done.'
+          : 'Bring SRS progress from WaniKani, or restore a backup file exported by this app. Your WaniKani key is not saved.'}
       </Text>
 
-      {source ? (
+      {sourceOptions.length > 1 ? (
         <SegmentedPill
           accessibilityLabel="Import source"
           className="mt-space-lg"
           disabled={isImporting}
           expand
           onChange={handleSourceChange}
-          options={SOURCE_OPTIONS}
+          options={sourceOptions}
           value={source}
         />
       ) : null}
@@ -341,13 +339,11 @@ export default function ImportScreen() {
         <View className="mt-space-lg items-center">
           <ActivityIndicator
             accessibilityLabel={
-              source === null
-                ? 'Restoring backup'
-                : source === 'wanikani'
-                  ? 'Importing WaniKani progress'
-                  : source === 'bunpro'
-                    ? 'Importing Bunpro progress'
-                    : 'Processing Anki deck'
+              source === 'wanikani'
+                ? 'Importing WaniKani progress'
+                : source === 'bunpro'
+                  ? 'Importing Bunpro progress'
+                  : 'Processing Anki deck'
             }
           />
           {source === 'anki' ? (
@@ -380,12 +376,14 @@ export default function ImportScreen() {
             onPress={handleAnkiImportPress}
           />
         ) : null}
-        <Button
-          disabled={isImporting}
-          label="Mark manually instead"
-          onPress={handleSkipImport}
-          variant="secondary"
-        />
+        {onboardingDone ? null : (
+          <Button
+            disabled={isImporting}
+            label="Mark manually instead"
+            onPress={handleSkipImport}
+            variant="secondary"
+          />
+        )}
         <Button label="Back" onPress={() => router.back()} variant="ghost" />
       </View>
     </ScrollView>

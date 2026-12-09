@@ -1,7 +1,7 @@
 import { openDatabaseAsync } from 'expo-sqlite';
 
 import { __mockResetSecureStore } from '../../../__mocks__/expo-secure-store';
-import { __mockResetSqlite } from '../../../__mocks__/expo-sqlite';
+import { __mockResetSqlite, __mockSetItems } from '../../../__mocks__/expo-sqlite';
 
 import { migration001Initial } from '@/data/migrations/001_initial';
 import { migration002ItemStudyStatus } from '@/data/migrations/002_item_study_status';
@@ -64,6 +64,36 @@ describe('importRepository', () => {
     };
   }
 
+  type TestAssignment = { id: number; subject_id: number; srs_stage: number; burned_at?: string | null };
+
+  function wanikaniFetch(
+    assignments: TestAssignment[],
+    subjects: { id: number; object: string; characters: string | null }[],
+  ) {
+    return jest.fn().mockImplementation((url: string) => {
+      const data = url.includes('/subjects')
+        ? subjects.map(({ id, object, characters }) => ({ id, object, data: { characters } }))
+        : assignments.map((assignment) => ({
+            id: assignment.id,
+            object: 'assignment',
+            data: { burned_at: null, subject_id: assignment.subject_id, srs_stage: assignment.srs_stage, ...(assignment.burned_at ? { burned_at: assignment.burned_at } : {}) },
+          }));
+      return Promise.resolve({
+        ok: true,
+        status: 200,
+        headers: new Headers({ 'RateLimit-Remaining': '59' }),
+        json: async () => ({ object: 'collection', pages: { next_url: null }, data }),
+      });
+    });
+  }
+
+  function seedCurriculumItems() {
+    __mockSetItems('curriculum.db', [
+      { id: 1, item_type: 'kanji', primary_form: '人', level: 1 },
+      { id: 2, item_type: 'vocabulary', primary_form: '大人', level: 1 },
+    ]);
+  }
+
   it('persists mapped items and import metadata in one transaction', async () => {
     const { userDb } = await createDatabases();
     const mapped = [buildMappedItem('1'), buildMappedItem('2', true)];
@@ -104,68 +134,24 @@ describe('importRepository', () => {
     expect(countImportMetadataRows(userDb)).toBe(0);
   });
 
-  it('runs WaniKani import end-to-end and discards the credential', async () => {
+  it('runs WaniKani import end-to-end, matching subjects by type and characters', async () => {
     const { userDb, curriculumDb } = await createDatabases();
+    seedCurriculumItems();
 
-    await saveImportCredential('wanikani', apiKey);
-    curriculumDb.runSync(
-      'INSERT INTO external_id_mappings (source, external_id, item_id) VALUES (?, ?, ?)',
-      'wanikani',
-      '42',
-      1,
+    const fetchImpl = wanikaniFetch(
+      [
+        { id: 1, subject_id: 42, srs_stage: 2 },
+        { id: 2, subject_id: 43, srs_stage: 9, burned_at: '2026-01-01T00:00:00.000Z' },
+        { id: 3, subject_id: 999, srs_stage: 4 },
+      ],
+      [
+        { id: 42, object: 'kanji', characters: '人' },
+        { id: 43, object: 'vocabulary', characters: '大人' },
+        { id: 999, object: 'radical', characters: null },
+      ],
     );
-    curriculumDb.runSync(
-      'INSERT INTO external_id_mappings (source, external_id, item_id) VALUES (?, ?, ?)',
-      'wanikani',
-      '43',
-      2,
-    );
 
-    const fetchImpl = jest.fn().mockResolvedValue({
-      ok: true,
-      status: 200,
-      headers: new Headers({
-        'RateLimit-Remaining': '59',
-      }),
-      json: async () => ({
-        object: 'collection',
-        pages: { next_url: null },
-        data: [
-          {
-            object: 'assignment',
-            data: {
-              id: 1,
-              subject_id: 42,
-              srs_stage: 2,
-              srs_stage_name: 'apprentice',
-              burned_at: null,
-            },
-          },
-          {
-            object: 'assignment',
-            data: {
-              id: 2,
-              subject_id: 43,
-              srs_stage: 9,
-              srs_stage_name: 'burned',
-              burned_at: '2026-01-01T00:00:00.000Z',
-            },
-          },
-          {
-            object: 'assignment',
-            data: {
-              id: 3,
-              subject_id: 999,
-              srs_stage: 4,
-              srs_stage_name: 'apprentice',
-              burned_at: null,
-            },
-          },
-        ],
-      }),
-    });
-
-    const result = await runWaniKaniImport(userDb, curriculumDb, { fetchImpl });
+    const result = await runWaniKaniImport(userDb, curriculumDb, apiKey, { fetchImpl });
 
     expect(result.ok).toBe(true);
     if (result.ok) {
@@ -177,12 +163,14 @@ describe('importRepository', () => {
 
     expect(countSrsStates(userDb)).toBe(2);
     expect(countImportMetadataRows(userDb)).toBe(1);
+    expect(fetchImpl).toHaveBeenCalledWith(
+      'https://api.wanikani.com/v2/subjects?ids=42,43,999',
+      expect.objectContaining({ headers: expect.objectContaining({ Authorization: `Bearer ${apiKey}` }) }),
+    );
 
+    // The key is passed in, never stored.
     const credentialResult = await getImportCredential('wanikani');
-    expect(credentialResult.ok).toBe(true);
-    if (credentialResult.ok) {
-      expect(credentialResult.value).toBeNull();
-    }
+    expect(credentialResult.ok && credentialResult.value).toBeNull();
   });
 
   it('runs Bunpro import end-to-end and discards the credential', async () => {
@@ -583,101 +571,51 @@ describe('importRepository', () => {
 
   it('previewWaniKaniImport returns mapped data without writing to user.db', async () => {
     const { userDb, curriculumDb } = await createDatabases();
+    seedCurriculumItems();
 
-    await saveImportCredential('wanikani', apiKey);
-    curriculumDb.runSync(
-      'INSERT INTO external_id_mappings (source, external_id, item_id) VALUES (?, ?, ?)',
-      'wanikani',
-      '42',
-      1,
+    const fetchImpl = wanikaniFetch(
+      [
+        { id: 1, subject_id: 42, srs_stage: 2 },
+        { id: 2, subject_id: 999, srs_stage: 4 },
+        { id: 3, subject_id: 500, srs_stage: 0 },
+      ],
+      [
+        { id: 42, object: 'kanji', characters: '人' },
+        // Same characters, other type: must not match the kanji.
+        { id: 999, object: 'radical', characters: '人' },
+      ],
     );
 
-    const fetchImpl = jest.fn().mockResolvedValue({
-      ok: true,
-      status: 200,
-      headers: new Headers({ 'RateLimit-Remaining': '59' }),
-      json: async () => ({
-        object: 'collection',
-        pages: { next_url: null },
-        data: [
-          {
-            object: 'assignment',
-            data: {
-              id: 1,
-              subject_id: 42,
-              srs_stage: 2,
-              srs_stage_name: 'apprentice',
-              burned_at: null,
-            },
-          },
-          {
-            object: 'assignment',
-            data: {
-              id: 2,
-              subject_id: 999,
-              srs_stage: 4,
-              srs_stage_name: 'apprentice',
-              burned_at: null,
-            },
-          },
-        ],
-      }),
-    });
-
-    const result = await previewWaniKaniImport(curriculumDb, { fetchImpl });
+    const result = await previewWaniKaniImport(curriculumDb, apiKey, { fetchImpl });
 
     expect(result.ok).toBe(true);
     if (result.ok) {
       expect(result.value.source).toBe('wanikani');
       expect(result.value.mapped).toHaveLength(1);
+      expect(result.value.mapped[0]?.itemId).toBe('1');
       expect(result.value.unmatched).toHaveLength(1);
       expect(result.value.summary.mappedCount).toBe(1);
     }
+    // Unstarted assignment 500 is not looked up.
+    expect(fetchImpl).toHaveBeenCalledWith(
+      'https://api.wanikani.com/v2/subjects?ids=42,999',
+      expect.anything(),
+    );
 
     expect(countSrsStates(userDb)).toBe(0);
     expect(countImportMetadataRows(userDb)).toBe(0);
-
-    const credentialResult = await getImportCredential('wanikani');
-    expect(credentialResult.ok).toBe(true);
-    if (credentialResult.ok) {
-      expect(credentialResult.value).toBe(apiKey);
-    }
   });
 
-  it('confirmImport persists preview data and confirmCredentialedImport discards credential', async () => {
+  it('confirmCredentialedImport persists a WaniKani preview', async () => {
     const { userDb, curriculumDb } = await createDatabases();
+    seedCurriculumItems();
 
-    await saveImportCredential('wanikani', apiKey);
-    curriculumDb.runSync(
-      'INSERT INTO external_id_mappings (source, external_id, item_id) VALUES (?, ?, ?)',
-      'wanikani',
-      '42',
-      1,
+    const fetchImpl = wanikaniFetch(
+      [{ id: 1, subject_id: 42, srs_stage: 2 }],
+      [{ id: 42, object: 'kanji', characters: '人' }],
     );
 
-    const fetchImpl = jest.fn().mockResolvedValue({
-      ok: true,
-      status: 200,
-      headers: new Headers({ 'RateLimit-Remaining': '59' }),
-      json: async () => ({
-        object: 'collection',
-        pages: { next_url: null },
-        data: [
-          {
-            object: 'assignment',
-            data: {
-              id: 1,
-              subject_id: 42,
-              srs_stage: 2,
-              srs_stage_name: 'apprentice',
-              burned_at: null,
-            },
-          },
-        ],
-      }),
-    });
-
-    const previewResult = await previewWaniKaniImport(curriculumDb, { fetchImpl });
+    const previewResult = await previewWaniKaniImport(curriculumDb, apiKey, { fetchImpl });
     expect(previewResult.ok).toBe(true);
     if (!previewResult.ok) {
       return;
@@ -689,12 +627,6 @@ describe('importRepository', () => {
     expect(confirmResult.ok).toBe(true);
     expect(countSrsStates(userDb)).toBe(1);
     expect(countImportMetadataRows(userDb)).toBe(1);
-
-    const credentialResult = await getImportCredential('wanikani');
-    expect(credentialResult.ok).toBe(true);
-    if (credentialResult.ok) {
-      expect(credentialResult.value).toBeNull();
-    }
   });
 
   it('previewBunproImport does not write to user.db or discard credential', async () => {

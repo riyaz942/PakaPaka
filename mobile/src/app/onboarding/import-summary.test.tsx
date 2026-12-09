@@ -15,6 +15,7 @@ import {
   getActiveLevel,
   getCompletedLevels,
   getOnboardingPath,
+  setOnboardingCompleted,
 } from '@/data/user/preferencesRepository';
 import {
   clearBackupPreview,
@@ -163,6 +164,22 @@ describe('ImportSummaryScreen', () => {
       expect(mockConfirmCredentialedImport).toHaveBeenCalled();
       expect(mockReplace).toHaveBeenCalledWith('/onboarding/intensity');
     });
+  });
+
+  it('returns Home after an import from the Home nudge, when onboarding is already done', async () => {
+    setImportPreview(preview);
+    mockConfirmCredentialedImport.mockResolvedValue({ ok: true, value: undefined });
+
+    const userDb = await createUserDb();
+    setOnboardingCompleted(userDb);
+    renderImportSummaryScreen(userDb);
+
+    fireEvent.press(screen.getByRole('button', { name: 'Confirm import' }));
+
+    await waitFor(() => {
+      expect(mockReplace).toHaveBeenCalledWith('/dashboard');
+    });
+    expect(mockReplace).not.toHaveBeenCalledWith('/onboarding/intensity');
   });
 
   describe('suggested start level', () => {

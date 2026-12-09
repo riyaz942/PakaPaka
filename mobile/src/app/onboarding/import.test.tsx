@@ -12,6 +12,7 @@ import { runMigrations } from '@/data/migrations/migrationRunner';
 import {
   getActiveLevel,
   getOnboardingPath,
+  setOnboardingCompleted,
   setOnboardingPath,
 } from '@/data/user/preferencesRepository';
 import { clearBackupPreview, getBackupPreview } from '@/data/import/importPreviewStore';
@@ -41,12 +42,15 @@ jest.mock('@/data/user/restoreBackup', () => ({
   previewRestore: (db: unknown, uri: string) => mockPreviewRestore(db, uri),
 }));
 
+const mockSaveImportCredential = jest.fn();
+const mockPreviewWaniKaniImport = jest.fn();
+
 jest.mock('@/data/user/credentialStore', () => ({
-  saveImportCredential: jest.fn(),
+  saveImportCredential: (...args: unknown[]) => mockSaveImportCredential(...args),
 }));
 
 jest.mock('@/data/user/importRepository', () => ({
-  previewWaniKaniImport: jest.fn(),
+  previewWaniKaniImport: (...args: unknown[]) => mockPreviewWaniKaniImport(...args),
   previewBunproImport: jest.fn(),
   previewAnkiImport: jest.fn(),
 }));
@@ -98,6 +102,35 @@ describe('ImportScreen', () => {
     renderImportScreen(db);
 
     expect(screen.getByText(NETWORK_NOTICE)).toBeTruthy();
+  });
+
+  it('sends the WaniKani key straight to the preview and never stores it', async () => {
+    mockPreviewWaniKaniImport.mockResolvedValue({
+      ok: true,
+      value: {
+        source: 'wanikani',
+        mapped: [],
+        unmatched: [],
+        summary: { source: 'wanikani', mappedCount: 0, unmatchedCount: 0, burnedCount: 0, apprenticeCount: 0 },
+      },
+    });
+    const db = await createUserDb();
+    renderImportScreen(db);
+
+    fireEvent.changeText(screen.getByLabelText('WaniKani API key'), 'wk-key');
+    fireEvent.press(screen.getByText('Import from WaniKani'));
+
+    await waitFor(() => expect(mockPush).toHaveBeenCalledWith('./import-summary'));
+    expect(mockPreviewWaniKaniImport).toHaveBeenCalledWith(db, 'wk-key');
+    expect(mockSaveImportCredential).not.toHaveBeenCalled();
+  });
+
+  it('hides "Mark manually instead" when onboarding is already done', async () => {
+    const db = await createUserDb();
+    setOnboardingCompleted(db);
+    renderImportScreen(db);
+
+    expect(screen.queryByText('Mark manually instead')).toBeNull();
   });
 
   it('shows FR50 network notice on the Bunpro panel', async () => {
@@ -261,16 +294,15 @@ describe('ImportScreen', () => {
       expect(screen.getByText('Anki')).toBeTruthy();
     });
 
-    it('offers only the backup restore, not the third-party sources', async () => {
+    it('offers WaniKani and the backup restore, not Bunpro or Anki', async () => {
       Object.defineProperty(Platform, 'OS', { value: 'web', configurable: true });
       const db = await createUserDb();
       renderImportScreen(db);
 
-      expect(screen.queryByText('WaniKani')).toBeNull();
       expect(screen.queryByText('Bunpro')).toBeNull();
       expect(screen.queryByText('Anki')).toBeNull();
-      expect(screen.queryByText(NETWORK_NOTICE)).toBeNull();
-      expect(screen.queryByText('Import from WaniKani')).toBeNull();
+      expect(screen.getByLabelText('WaniKani API key')).toBeTruthy();
+      expect(screen.getByText('Import from WaniKani')).toBeTruthy();
       expect(screen.getByTestId('onboarding-import-restore-backup')).toBeTruthy();
       expect(screen.queryByText(/secure storage/)).toBeNull();
     });

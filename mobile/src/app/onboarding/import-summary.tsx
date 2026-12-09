@@ -23,6 +23,7 @@ import { confirmCredentialedImport } from '@/data/user/importRepository';
 import { restoreBackup } from '@/data/user/restoreBackup';
 import {
   getCompletedLevels,
+  isOnboardingCompleted,
   setActiveLevel,
   setOnboardingPath,
 } from '@/data/user/preferencesRepository';
@@ -145,8 +146,13 @@ function ImportSummary() {
 
     clearImportPreview();
     setCardState('confirmed');
-    setOnboardingPath(userDb, 'import');
     startAfterImport(curriculumDb, userDb);
+    // Opened from Home's import nudge: onboarding is already answered, so go back Home.
+    if (isOnboardingCompleted(userDb)) {
+      router.replace('/dashboard');
+      return;
+    }
+    setOnboardingPath(userDb, 'import');
     router.replace('/onboarding/intensity');
   }, [cardState, curriculumDb, preview, userDb]);
 

@@ -35,6 +35,29 @@ describe('wanikaniClient', () => {
     }
   }
 
+  it('calls the global fetch unbound, as the browser requires', async () => {
+    const originalFetch = global.fetch;
+    // Chrome throws "Illegal invocation" when fetch runs with a `this` other than window.
+    global.fetch = jest.fn(function (this: unknown) {
+      if (this !== undefined && this !== globalThis) {
+        return Promise.reject(new TypeError("Failed to execute 'fetch' on 'Window': Illegal invocation"));
+      }
+      return Promise.resolve({
+        ok: true,
+        status: 200,
+        headers: new Headers(),
+        json: async () => ({ object: 'collection', pages: { next_url: null }, data: [] }),
+      });
+    }) as unknown as typeof fetch;
+
+    try {
+      const result = await fetchWaniKaniAssignments(apiKey, { sleep: async () => {} });
+      expect(result).toEqual({ ok: true, value: [] });
+    } finally {
+      global.fetch = originalFetch;
+    }
+  });
+
   it('paginates assignments successfully', async () => {
     const fetchImpl = jest
       .fn()

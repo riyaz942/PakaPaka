@@ -69,22 +69,23 @@ export default function WelcomeScreen() {
             description={
               supportsThirdPartyImport()
                 ? "Import from WaniKani, Bunpro, or Anki — keep everything you've learned."
-                : 'Restore a backup from this app — keep everything you\'ve learned.'
+                : "Import from WaniKani, or restore a backup from this app — keep everything you've learned."
             }
             onPress={() => {
               setOnboardingPath(userDb, 'import');
               router.push('/onboarding/import');
             }}
             testID="path-import">
-            {supportsThirdPartyImport() ? (
-              <View className="mt-space-sm flex-row flex-wrap gap-space-md">
-                {['WaniKani API', 'Bunpro', 'Anki (.apkg)'].map((label) => (
-                  <Text key={label} className="text-caption font-ui-medium text-secondary">
-                    {label}
-                  </Text>
-                ))}
-              </View>
-            ) : null}
+            <View className="mt-space-sm flex-row flex-wrap gap-space-md">
+              {(supportsThirdPartyImport()
+                ? ['WaniKani API', 'Bunpro', 'Anki (.apkg)']
+                : ['WaniKani API']
+              ).map((label) => (
+                <Text key={label} className="text-caption font-ui-medium text-secondary">
+                  {label}
+                </Text>
+              ))}
+            </View>
           </LevelPathCard>
         </FadeSlideIn>
 

@@ -7,7 +7,7 @@ const headersFile = readFileSync(join(publicDir, '_headers'), 'utf8');
 const landingHtml = readFileSync(join(publicDir, 'landing', 'index.html'), 'utf8');
 
 const SPA_CSP =
-  "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob:; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'";
+  "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: https://api.wanikani.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'";
 
 // Parse a Cloudflare `_headers` file: a path line, then indented header lines.
 function parseRules(text: string): Map<string, string[]> {
