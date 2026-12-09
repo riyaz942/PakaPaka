@@ -167,10 +167,13 @@ class GrammarOrderTest(unittest.TestCase):
         self.assertIn("寒かっ", later[0])
 
     def test_allowed_grammar_follows_lesson_order(self):
-        first = pool.allowed_grammar_for(pool.context.grammar_item("wa-topic"))
-        self.assertIn("wa-topic", first)
-        self.assertIn("wo", first)            # core
-        self.assertNotIn("te-form", first)    # a later lesson
+        first = pool.allowed_grammar_for(pool.context.grammar_item("desu"))
+        self.assertEqual(first, {"desu"})     # level 1 gets no core grammar
+        topic = pool.allowed_grammar_for(pool.context.grammar_item("wa-topic"))
+        self.assertEqual(topic, {"desu", "ka-question", "wa-topic"})
+        masu = pool.allowed_grammar_for(pool.context.grammar_item("masu"))   # level 2
+        self.assertIn("wo", masu)             # core
+        self.assertNotIn("te-form", masu)     # a later lesson
         teoku = pool.context.grammar_item("teoku")   # level 16
         self.assertIn("te-form", pool.allowed_grammar_for(teoku))
 

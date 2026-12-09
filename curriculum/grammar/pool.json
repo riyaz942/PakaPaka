@@ -123,18 +123,18 @@
     ],
     "sentences": [
       {
-        "japanese": "いくらですか。",
-        "english": "How much is it?",
+        "japanese": "これです。",
+        "english": "This is the one.",
         "vocabulary_slugs": [
-          "ikura"
+          "kore"
         ],
         "alternates": []
       },
       {
-        "japanese": "どなたですか。",
-        "english": "Who is it?",
+        "japanese": "あれでした。",
+        "english": "It was that one over there.",
         "vocabulary_slugs": [
-          "donata"
+          "are"
         ],
         "alternates": []
       },
@@ -163,35 +163,26 @@
         "alternates": []
       },
       {
-        "japanese": "あれではありません。",
-        "english": "It isn't that one over there.",
+        "japanese": "そこです。",
+        "english": "It's there.",
         "vocabulary_slugs": [
-          "are"
-        ],
-        "alternates": [
-          {
-            "japanese": "あれじゃないです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あれではないです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "いつですか。",
-        "english": "When is it?",
-        "vocabulary_slugs": [
-          "itsu"
+          "soko"
         ],
         "alternates": []
       },
       {
-        "japanese": "どうしてですか。",
-        "english": "Why is that?",
+        "japanese": "そちらでした。",
+        "english": "It was that way.",
         "vocabulary_slugs": [
-          "doushite"
+          "sochira"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "あちらです。",
+        "english": "It's that way over there.",
+        "vocabulary_slugs": [
+          "achira"
         ],
         "alternates": []
       },
@@ -204,10 +195,10 @@
         "alternates": []
       },
       {
-        "japanese": "どれでしたか。",
-        "english": "Which one was it?",
+        "japanese": "あなたです。",
+        "english": "It's you.",
         "vocabulary_slugs": [
-          "dore"
+          "anata"
         ],
         "alternates": []
       }
@@ -275,7 +266,7 @@
       },
       {
         "japanese": "ここではありません。",
-        "english": "It's not here.",
+        "english": "It's not here. Where is it?",
         "vocabulary_slugs": [
           "koko"
         ],
@@ -358,27 +349,45 @@
         ]
       },
       {
-        "japanese": "そこじゃありませんでした。",
-        "english": "It wasn't there.",
+        "japanese": "ここではありません。どこですか。",
+        "english": "It's not here. Where is it?",
         "vocabulary_slugs": [
-          "soko"
+          "koko",
+          "doko"
         ],
         "alternates": [
           {
-            "japanese": "そこではありませんでした。",
+            "japanese": "ここじゃありません。どこですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここじゃないです。どこですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここではないです。どこですか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "あれではありませんでした。",
-        "english": "It wasn't that one over there.",
+        "japanese": "あれではありません。どれですか。",
+        "english": "It's not that one over there. Which one is it?",
         "vocabulary_slugs": [
-          "are"
+          "are",
+          "dore"
         ],
         "alternates": [
           {
-            "japanese": "あれじゃありませんでした。",
+            "japanese": "あれじゃありません。どれですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれじゃないです。どれですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれではないです。どれですか。",
             "kind": "valid"
           }
         ]
@@ -405,14 +414,23 @@
         ]
       },
       {
-        "japanese": "こちらではありませんでした。",
-        "english": "It wasn't this way.",
+        "japanese": "こちらではありません。どちらですか。",
+        "english": "It's not this way. Which way is it?",
         "vocabulary_slugs": [
-          "kochira"
+          "kochira",
+          "dochira"
         ],
         "alternates": [
           {
-            "japanese": "こちらじゃありませんでした。",
+            "japanese": "こちらじゃありません。どちらですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "こちらじゃないです。どちらですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "こちらではないです。どちらですか。",
             "kind": "valid"
           }
         ]
@@ -4912,10 +4930,9 @@
     ],
     "sentences": [
       {
-        "japanese": "これは何ですか。",
-        "english": "What is this?",
+        "japanese": "何ですか。",
+        "english": "What is it?",
         "vocabulary_slugs": [
-          "kore",
           "nan"
         ],
         "alternates": []
@@ -4929,28 +4946,25 @@
         "alternates": []
       },
       {
-        "japanese": "ここはどこですか。",
-        "english": "Where am I?",
+        "japanese": "どこでしたか。",
+        "english": "Where was it?",
         "vocabulary_slugs": [
-          "koko",
           "doko"
         ],
         "alternates": []
       },
       {
-        "japanese": "あちらはどなたですか。",
-        "english": "Who is that person over there?",
+        "japanese": "どなたですか。",
+        "english": "Who is it?",
         "vocabulary_slugs": [
-          "achira",
           "donata"
         ],
         "alternates": []
       },
       {
-        "japanese": "それはいつですか。",
-        "english": "When is that?",
+        "japanese": "いつですか。",
+        "english": "When is it?",
         "vocabulary_slugs": [
-          "sore",
           "itsu"
         ],
         "alternates": []
@@ -4964,12 +4978,12 @@
         "alternates": []
       },
       {
-        "japanese": "あれは何ですか。",
-        "english": "What is that over there?",
+        "japanese": "これですか。",
+        "english": "Is it this one?",
         "vocabulary_slugs": [
-          "are",
-          "nan"
-        ]
+          "kore"
+        ],
+        "alternates": []
       },
       {
         "japanese": "どうしてですか。",
@@ -4980,21 +4994,12 @@
         "alternates": []
       },
       {
-        "japanese": "あなたはいくつですか。",
+        "japanese": "いくつですか。",
         "english": "How old are you?",
         "vocabulary_slugs": [
-          "anata",
           "ikutsu"
         ],
         "alternates": [
-          {
-            "japanese": "いくつですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたはおいくつですか。",
-            "kind": "valid"
-          },
           {
             "japanese": "おいくつですか。",
             "kind": "valid"
@@ -5002,12 +5007,12 @@
         ]
       },
       {
-        "japanese": "それはいくらでしたか。",
-        "english": "How much was that?",
+        "japanese": "あそこでしたか。",
+        "english": "Was it over there?",
         "vocabulary_slugs": [
-          "sore",
-          "ikura"
-        ]
+          "asoko"
+        ],
+        "alternates": []
       }
     ],
     "_meta": {

@@ -1,11 +1,828 @@
 {
   "items": [
     {
+      "slug": "desu",
+      "primary_form": "です",
+      "meaning": "copula (to be)",
+      "structure": "Noun / na-adj + です",
+      "sort_order": 1,
+      "conjugation_rules": {
+        "polite": true,
+        "past": "でした",
+        "negative": "ではありません"
+      },
+      "accepted_forms": [
+        "です",
+        "だ",
+        "でした",
+        "ではありません"
+      ],
+      "example_sentences": [
+        {
+          "japanese": "これです。",
+          "english": "This is the one.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kore"
+          ],
+          "furigana": "これです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 2,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "これです",
+              "reading": "これです",
+              "role": "word",
+              "vocabulary_slug": "kore",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "あれでした。",
+          "english": "It was that one over there.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "are"
+          ],
+          "furigana": "あれでした。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "are",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 2,
+            "end": 5
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "あれでした",
+              "reading": "あれでした",
+              "role": "word",
+              "vocabulary_slug": "are",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "ここです。",
+          "english": "It's here.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "koko"
+          ],
+          "furigana": "ここです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "koko",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 2,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "ここです",
+              "reading": "ここです",
+              "role": "word",
+              "vocabulary_slug": "koko",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "あそこでした。",
+          "english": "It was over there.",
+          "sort_order": 3,
+          "vocabulary_slugs": [
+            "asoko"
+          ],
+          "furigana": "あそこでした。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "asoko",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 6
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "あそこでした",
+              "reading": "あそこでした",
+              "role": "word",
+              "vocabulary_slug": "asoko",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "それです。",
+          "english": "That's the one.",
+          "sort_order": 4,
+          "vocabulary_slugs": [
+            "sore"
+          ],
+          "furigana": "それです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "sore",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 2,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "それです",
+              "reading": "それです",
+              "role": "word",
+              "vocabulary_slug": "sore",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "そこです。",
+          "english": "It's there.",
+          "sort_order": 5,
+          "vocabulary_slugs": [
+            "soko"
+          ],
+          "furigana": "そこです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "soko",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 2,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "そこです",
+              "reading": "そこです",
+              "role": "word",
+              "vocabulary_slug": "soko",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "そちらでした。",
+          "english": "It was that way.",
+          "sort_order": 6,
+          "vocabulary_slugs": [
+            "sochira"
+          ],
+          "furigana": "そちらでした。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "sochira",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 6
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "そちらでした",
+              "reading": "そちらでした",
+              "role": "word",
+              "vocabulary_slug": "sochira",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "あちらです。",
+          "english": "It's that way over there.",
+          "sort_order": 7,
+          "vocabulary_slugs": [
+            "achira"
+          ],
+          "furigana": "あちらです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "achira",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 5
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "あちらです",
+              "reading": "あちらです",
+              "role": "word",
+              "vocabulary_slug": "achira",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "こちらです。",
+          "english": "It's this way.",
+          "sort_order": 8,
+          "vocabulary_slugs": [
+            "kochira"
+          ],
+          "furigana": "こちらです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kochira",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 5
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "こちらです",
+              "reading": "こちらです",
+              "role": "word",
+              "vocabulary_slug": "kochira",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "あなたです。",
+          "english": "It's you.",
+          "sort_order": 9,
+          "vocabulary_slugs": [
+            "anata"
+          ],
+          "furigana": "あなたです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "anata",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 5
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "あなたです",
+              "reading": "あなたです",
+              "role": "word",
+              "vocabulary_slug": "anata",
+              "in_grammar": true
+            }
+          ]
+        }
+      ],
+      "vocabulary_slugs": [
+        "kore"
+      ],
+      "family": "copula",
+      "accepted_answers": [
+        {
+          "answer_type": "meaning",
+          "answer_text": "is",
+          "is_primary": true
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "to be",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "am / is / are",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "it is",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "copula",
+          "is_primary": false
+        }
+      ],
+      "explanation_markdown": "You're looking at a photo with a friend, or pointing at something on a table, and you need to identify it. In English, you connect things to reality with \"is\", \"am\", or \"are\". In Japanese, you use one small word at the very end of your sentence: です—the copula (the word that works like *is/am/are*).\n\n## How it works\n\nJapanese sentences build backward compared to English. The core action or state always anchors the end. When you want to declare what something is, です lands at the finish line.\n\n```jp\n{{kore||これ}}はお茶[ちゃ]です。\n```\n*This is tea.*\n\n```jp\n私[わたくし]は学[がく]生[せい]です。\n```\n*I am a student.*\n\nYou don't always need to include the \"This is\" or \"I am\" part. If you're both looking right at a dog, you don't need to specify what you're talking about. You just say the noun and wrap it up with です.\n\n```jp\n犬[いぬ]です。\n```\n*It is a dog.*\n\n## Time and truth\n\nIn English, \"is\" changes to \"was\" or \"is not\" depending on when it happened or if it's true. Japanese does the same thing, changing the shape of です.\n\nTo talk about the past, です becomes でした.\n\n```jp\n昨日[きのう]は学[がっ]校[こう]でした。\n```\n*Yesterday was school.*\n\nTo say something *isn't* the case, です becomes ではありません. We will give this negative form its own dedicated spotlight later, but you should start recognizing it now as the standard way to say \"is not\".\n\n```jp\n肉[にく]ではありません。\n```\n*It is not meat.*\n\n## Rules and exceptions\n\nThe copula です attaches directly to nouns. You don't need any extra linking words between the noun and です.\n\n> **Watch out:** You cannot stick です onto verbs to make them polite. Verbs have their own polite rules. Saying `食べるです` to mean \"I politely eat\" is a classic beginner trap.\n\n## Casual speech\n\nです is polite. You use it with teachers, strangers, and coworkers. But if you're talking to a close friend, です drops its polite suit and becomes だ.\n\n```jp\n水[みず]だ。\n```\n*It is water.*\n\nJust be careful with it. だ sounds a bit punchy and emphatic. Often, in casual speech, people drop it entirely and just say the noun. But when you need to make a firm statement, だ is the actual casual equivalent of です.\n\nThat is the foundation of Japanese right there. Once you know how to declare that something *is*, you have the basic structure down. Hold onto this—soon we'll swap the ending for words like でしょう to say \"It's probably water, right?\"\n",
+      "caution_notes": [
+        "Do not attach です directly to verbs like 食べる; verbs have their own separate polite forms.",
+        "だ is the casual form of です, but it can sound very punchy, so friends often just drop it completely."
+      ],
+      "related_grammar_slugs": [
+        "dewa-arimasen",
+        "deshou"
+      ],
+      "_meta": {
+        "generator_model": "gemini-web",
+        "prompt_version": "2",
+        "review_status": "draft"
+      },
+      "mnemonic_text": "Toto the turtle slides a flat door off his shell, lays it across two crates and declares \"<reading>Des</reading>k!\", and from that moment it <grammar>is</grammar> one. {{asoko||あそこ}}<reading>です</reading>。",
+      "level": 1
+    },
+    {
+      "slug": "ka-question",
+      "primary_form": "か",
+      "meaning": "question marker",
+      "structure": "Sentence + か",
+      "sort_order": 2,
+      "conjugation_rules": {
+        "particle": "question"
+      },
+      "accepted_forms": [
+        "か"
+      ],
+      "example_sentences": [
+        {
+          "japanese": "何ですか。",
+          "english": "What is it?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "nan"
+          ],
+          "furigana": "何[なに]ですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "nan",
+              "start": 0,
+              "end": 1
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 4
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "何です",
+              "reading": "なにです",
+              "role": "word",
+              "vocabulary_slug": "nan",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "いくらですか。",
+          "english": "How much is it?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ikura"
+          ],
+          "furigana": "いくらですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "ikura",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 5,
+            "end": 6
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "いくらです",
+              "reading": "いくらです",
+              "role": "word",
+              "vocabulary_slug": "ikura",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "どこでしたか。",
+          "english": "Where was it?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "doko"
+          ],
+          "furigana": "どこでしたか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "doko",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 5,
+            "end": 6
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "どこでした",
+              "reading": "どこでした",
+              "role": "word",
+              "vocabulary_slug": "doko",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "どなたですか。",
+          "english": "Who is it?",
+          "sort_order": 3,
+          "vocabulary_slugs": [
+            "donata"
+          ],
+          "furigana": "どなたですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "donata",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 5,
+            "end": 6
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "どなたです",
+              "reading": "どなたです",
+              "role": "word",
+              "vocabulary_slug": "donata",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "いつですか。",
+          "english": "When is it?",
+          "sort_order": 4,
+          "vocabulary_slugs": [
+            "itsu"
+          ],
+          "furigana": "いつですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "itsu",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 4,
+            "end": 5
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "いつです",
+              "reading": "いつです",
+              "role": "word",
+              "vocabulary_slug": "itsu",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "どれですか。",
+          "english": "Which one is it?",
+          "sort_order": 5,
+          "vocabulary_slugs": [
+            "dore"
+          ],
+          "furigana": "どれですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "dore",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 4,
+            "end": 5
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "どれです",
+              "reading": "どれです",
+              "role": "word",
+              "vocabulary_slug": "dore",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "これですか。",
+          "english": "Is it this one?",
+          "sort_order": 6,
+          "vocabulary_slugs": [
+            "kore"
+          ],
+          "furigana": "これですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "grammar_span": {
+            "start": 4,
+            "end": 5
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "これです",
+              "reading": "これです",
+              "role": "word",
+              "vocabulary_slug": "kore",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "どうしてですか。",
+          "english": "Why is that?",
+          "sort_order": 7,
+          "vocabulary_slugs": [
+            "doushite"
+          ],
+          "furigana": "どうしてですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "doushite",
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "grammar_span": {
+            "start": 6,
+            "end": 7
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "どうしてです",
+              "reading": "どうしてです",
+              "role": "word",
+              "vocabulary_slug": "doushite",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
+          "japanese": "いくつですか。",
+          "english": "How old are you?",
+          "sort_order": 8,
+          "vocabulary_slugs": [
+            "ikutsu"
+          ],
+          "furigana": "いくつですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "ikutsu",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 5,
+            "end": 6
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "いくつです",
+              "reading": "いくつです",
+              "role": "word",
+              "vocabulary_slug": "ikutsu",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "おいくつですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "お",
+                  "reading": "お",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いくつです",
+                  "reading": "いくつです",
+                  "role": "word",
+                  "vocabulary_slug": "ikutsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "あそこでしたか。",
+          "english": "Was it over there?",
+          "sort_order": 9,
+          "vocabulary_slugs": [
+            "asoko"
+          ],
+          "furigana": "あそこでしたか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "asoko",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 6,
+            "end": 7
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "あそこでした",
+              "reading": "あそこでした",
+              "role": "word",
+              "vocabulary_slug": "asoko",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "other",
+              "in_grammar": true
+            }
+          ]
+        }
+      ],
+      "vocabulary_slugs": [
+        "nani",
+        "doko",
+        "dore"
+      ],
+      "family": "particles",
+      "accepted_answers": [
+        {
+          "answer_type": "meaning",
+          "answer_text": "question marker",
+          "is_primary": true
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "question particle",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "question",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "?",
+          "is_primary": false
+        }
+      ],
+      "explanation_markdown": "You're at a market stall. A small wooden object sits on the counter, you have no idea what it is, and the owner is already smiling at you. You point, and you need one sentence that gets you a price.\n\nHere it is.\n\n```jp\n{{kore||これ}}は{{ikura||いくら}}ですか。\n```\n\n*How much is this?*\n\nLook at the very end. That small か is the whole trick. Everything before it is a plain statement: {{kore||これ}}は{{ikura||いくら}}です would mean 'This is how much.' Add か and the sentence turns into something you hand over for the other person to answer.\n\nOut loud, your voice also lifts a little on か. But the か itself does the work, so you never have to rely on tone alone. That is a relief when you are nervous and your pitch is all over the place.\n\n## How it works\n\nThe rule has one step: take a finished sentence and put か at the end. Nothing moves and nothing changes shape. English flips the order ('this is' becomes 'is this'). Japanese keeps the order exactly as it was.\n\nThere is a reason for this. A Japanese sentence keeps its verdict for the last moment, so the listener holds everything in their head until the final word tells them what kind of sentence it was. か is that final word. It says: this was a thing to answer, not a thing to nod at.\n\nQuick gloss before we go on. です is the copula (the word that works like *is/am/are*), and in polite speech it sits at the end of the sentence. Because か comes after it, the polite question ending you will hear all day long is ですか. Watch the change as one single step.\n\n```jp\n{{kore||これ}}は十[じゅう]です → {{kore||これ}}は十[じゅう]ですか。\n```\n\n*This is ten → Is this ten?*\n\nThat means every statement you can already build is also a question you can already build. Same words, same order, one extra syllable.\n\nNow the question words: {{nani||何[なに]}}, {{doko||どこ}}, {{itsu||いつ}}, {{dore||どれ}}, {{donata||どなた}}, {{ikura||いくら}} and the rest of that family. They do not jump to the front the way *what* and *where* do in English. They stand exactly where the answer would stand, and か still closes the sentence.\n\n```jp\n{{koko||ここ}}は{{doko||どこ}}ですか。\n```\n\n*Where is this place?*\n\nThe answer would simply take the spot of {{doko||どこ}}. Nothing else in the sentence has to change.\n\nThat gives you two kinds of question from one tool. Without a question word, you get a yes-or-no question: {{kore||これ}}は十[じゅう]ですか expects a yes or a no. With a question word, the listener fills in the missing piece instead.\n\nSentences can also shrink to almost nothing. If the situation already tells everyone what you are talking about, Japanese happily drops the topic.\n\n```jp\n{{dochira||どちら}}ですか。\n```\n\n*Which way is it?*\n\nPicture yourself standing in a hallway with a map in your hand. That one short sentence is complete, polite, and perfectly normal.\n\nOne handy trick: when someone answers a {{dore||どれ}}ですか by pointing, you can repeat the pointed-at word with か to check. {{kore||これ}}ですか means 'This one?' It is the quickest way to confirm you understood.\n\nA note on punctuation. In careful written Japanese, a か sentence ends with 。 and not with ？. The question mark shows up mostly in casual writing, which is why you will only meet it in the casual section below.\n\n## Rules and exceptions\n\n1. **か goes at the very end.** Putting it in the middle, as in `これか十です`, does not build a question. It breaks the sentence. (A か between two words can mean *or*, which is a story for a later lesson.)\n2. **One か per question.** The sentence is finished once, so it is marked once. Piling up extra か marks, as in `これは十ですかか`, only makes the sentence wrong.\n3. **ですか is the safe polite ending.** With a stranger, a shopkeeper, or anyone senior, keep ですか. A か stuck straight onto a blunt, plain ending can sound like a challenge, as if you were picking a fight.\n4. **The word order never flips.** Do not move the question word to the front to copy English. `何これは` is not how Japanese asks it; the question word stays in its slot.\n\n> A か that sits right after {{nani||何[なに]}} inside a sentence, as in {{nani||何[なに]}}か, usually means *something*, not a question. Sentence-final か asks. A か glued to a question word in the middle makes a vague 'some-thing' out of it. You will meet that properly later, so do not be surprised when you see it.\n\nHere is the honest mess: the か you hear at the end of a sentence is not always a request for information. Sometimes it is a reaction, like 'Oh, is that so?' Context and tone decide, and that part you pick up from listening, not from rules.\n\n## Casual speech\n\nWith friends, Japanese drops both the polite です and the か. The voice rises at the end instead, and in writing that rise becomes ？. This is casual, so do not use it with someone you have just met.\n\n```jp\n{{kore||これ}}は{{nani||何[なに]}}？\n{{sore||それ}}は{{ikura||いくら}}？\n```\n\n*What's this?*\n*How much is that?*\n\nNotice that the rising voice is now the whole signal. That is why a friend can ask with a single raised syllable, while a stranger would expect the full ですか.\n\nWith a shopkeeper, dropping か and ですか makes you sound abrupt, even if you only meant to be quick. Save the short forms for people who already like you.\n\n## Contrast\n\nか and は meet in the same sentence all the time, and they never compete. は opens the sentence by saying what it is about. か closes it by saying it needs an answer. Take a statement and a question built from the same pieces.\n\n```jp\n{{kore||これ}}は{{futatsu||二[ふた]つ}}です。\n{{kore||これ}}は{{futatsu||二[ふた]つ}}ですか。\n```\n\n*This is two.*\n*Is this two?*\n\nThe only difference is the final か. Add it and the sentence flips from reporting to asking.\n\nの is the other sibling you know, and it does a different job entirely. の ties an owner to a thing, and when the thing is clear it can stand alone: {{anata||あなた}}の means *yours*. か cannot link anything. It only closes. You can see all three in one sentence.\n\n```jp\n{{kore||これ}}は{{anata||あなた}}のですか。\n```\n\n*Is this yours?*\n\nHere は sets the topic {{kore||これ}}, の turns {{anata||あなた}} into *yours*, and か closes the whole sentence. Each small word has its own place and its own job.\n\nOne warning about {{anata||あなた}}. Textbooks love it, but in real life people usually use the other person's name, and a bare {{anata||あなた}} can sound pointed. It is fine for practice, and you will learn the more natural habits as you go.\n\n## Closing thought\n\nAdd か to the end of any sentence, keep the order, and let the question word sit where the answer will go. That already lets you ask what, where, when, which, how many and how much. Hold onto this: soon you will learn を and に, and then you will be able to ask what someone does to what, and where they go, with か waiting at the end of those sentences too.\n",
+      "caution_notes": [
+        "Put か only at the very end of the sentence, never in the middle.",
+        "Do not move the question word to the front the way English does; it stays where the answer would go.",
+        "Dropping か and ですか is casual speech, so keep ですか with strangers, shopkeepers and anyone senior.",
+        "A か right after 何 inside a sentence, as in 何か, usually means something, not a question."
+      ],
+      "related_grammar_slugs": [
+        "wa-topic",
+        "no-possessive",
+        "wo",
+        "ni-direction"
+      ],
+      "_meta": {
+        "generator_model": "sonnet-5",
+        "prompt_version": "2",
+        "review_status": "draft"
+      },
+      "mnemonic_text": "Kaa the crow lands on the bus-stop clock, taps its face with his beak and croaks a rising \"<reading>Caw?</reading>\"; the whole queue checks their watches, because that caw is <grammar>a question</grammar>. {{itsu||いつ}}です<reading>か</reading>。",
+      "level": 1
+    },
+    {
       "slug": "wa-topic",
       "primary_form": "は",
       "meaning": "topic marker",
       "structure": "Noun + は + comment",
-      "sort_order": 1,
+      "sort_order": 3,
       "conjugation_rules": {
         "particle": "topic"
       },
@@ -648,1363 +1465,6 @@
         "review_status": "draft"
       },
       "mnemonic_text": "On the mountain trail, Jin the giant stops at the top, points at the lone vending machine and booms \"<reading>Wha</reading>t's THIS?\", so the hikers know <grammar>the topic</grammar> before he says one more word. {{koko||ここ}}<reading>は</reading>{{doko||どこ}}。",
-      "level": 1
-    },
-    {
-      "slug": "desu",
-      "primary_form": "です",
-      "meaning": "copula (to be)",
-      "structure": "Noun / na-adj + です",
-      "sort_order": 2,
-      "conjugation_rules": {
-        "polite": true,
-        "past": "でした",
-        "negative": "ではありません"
-      },
-      "accepted_forms": [
-        "です",
-        "だ",
-        "でした",
-        "ではありません"
-      ],
-      "example_sentences": [
-        {
-          "japanese": "いくらですか。",
-          "english": "How much is it?",
-          "sort_order": 0,
-          "vocabulary_slugs": [
-            "ikura"
-          ],
-          "furigana": "いくらですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "ikura",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 5
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "いくらです",
-              "reading": "いくらです",
-              "role": "word",
-              "vocabulary_slug": "ikura",
-              "in_grammar": true
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
-            }
-          ]
-        },
-        {
-          "japanese": "どなたですか。",
-          "english": "Who is it?",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "donata"
-          ],
-          "furigana": "どなたですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "donata",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 5
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "どなたです",
-              "reading": "どなたです",
-              "role": "word",
-              "vocabulary_slug": "donata",
-              "in_grammar": true
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
-            }
-          ]
-        },
-        {
-          "japanese": "ここです。",
-          "english": "It's here.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "koko"
-          ],
-          "furigana": "ここです。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "koko",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 4
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "ここです",
-              "reading": "ここです",
-              "role": "word",
-              "vocabulary_slug": "koko",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "あそこでした。",
-          "english": "It was over there.",
-          "sort_order": 3,
-          "vocabulary_slugs": [
-            "asoko"
-          ],
-          "furigana": "あそこでした。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "asoko",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 6
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "あそこでした",
-              "reading": "あそこでした",
-              "role": "word",
-              "vocabulary_slug": "asoko",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "それです。",
-          "english": "That's the one.",
-          "sort_order": 4,
-          "vocabulary_slugs": [
-            "sore"
-          ],
-          "furigana": "それです。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "sore",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 4
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "それです",
-              "reading": "それです",
-              "role": "word",
-              "vocabulary_slug": "sore",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "あれではありません。",
-          "english": "It isn't that one over there.",
-          "sort_order": 5,
-          "vocabulary_slugs": [
-            "are"
-          ],
-          "furigana": "あれではありません。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "are",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 9
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "あれ",
-              "reading": "あれ",
-              "role": "word",
-              "vocabulary_slug": "are",
-              "in_grammar": false
-            },
-            {
-              "surface": "ではありません",
-              "reading": "ではありません",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "あれじゃないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あれじゃ",
-                  "reading": "あれじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "are",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ないです",
-                  "reading": "ないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "あれではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あれ",
-                  "reading": "あれ",
-                  "role": "word",
-                  "vocabulary_slug": "are",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ないです",
-                  "reading": "ないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "いつですか。",
-          "english": "When is it?",
-          "sort_order": 6,
-          "vocabulary_slugs": [
-            "itsu"
-          ],
-          "furigana": "いつですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "itsu",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 4
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "いつです",
-              "reading": "いつです",
-              "role": "word",
-              "vocabulary_slug": "itsu",
-              "in_grammar": true
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
-            }
-          ]
-        },
-        {
-          "japanese": "どうしてですか。",
-          "english": "Why is that?",
-          "sort_order": 7,
-          "vocabulary_slugs": [
-            "doushite"
-          ],
-          "furigana": "どうしてですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "doushite",
-              "start": 0,
-              "end": 4
-            }
-          ],
-          "grammar_span": {
-            "start": 4,
-            "end": 6
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "どうしてです",
-              "reading": "どうしてです",
-              "role": "word",
-              "vocabulary_slug": "doushite",
-              "in_grammar": true
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
-            }
-          ]
-        },
-        {
-          "japanese": "こちらです。",
-          "english": "It's this way.",
-          "sort_order": 8,
-          "vocabulary_slugs": [
-            "kochira"
-          ],
-          "furigana": "こちらです。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "kochira",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 5
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "こちらです",
-              "reading": "こちらです",
-              "role": "word",
-              "vocabulary_slug": "kochira",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "どれでしたか。",
-          "english": "Which one was it?",
-          "sort_order": 9,
-          "vocabulary_slugs": [
-            "dore"
-          ],
-          "furigana": "どれでしたか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "dore",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 5
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "どれでした",
-              "reading": "どれでした",
-              "role": "word",
-              "vocabulary_slug": "dore",
-              "in_grammar": true
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
-            }
-          ]
-        }
-      ],
-      "vocabulary_slugs": [
-        "kore"
-      ],
-      "family": "copula",
-      "accepted_answers": [
-        {
-          "answer_type": "meaning",
-          "answer_text": "is",
-          "is_primary": true
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "to be",
-          "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "am / is / are",
-          "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "it is",
-          "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "copula",
-          "is_primary": false
-        }
-      ],
-      "explanation_markdown": "You're looking at a photo with a friend, or pointing at something on a table, and you need to identify it. In English, you connect things to reality with \"is\", \"am\", or \"are\". In Japanese, you use one small word at the very end of your sentence: です—the copula (the word that works like *is/am/are*).\n\n## How it works\n\nJapanese sentences build backward compared to English. The core action or state always anchors the end. When you want to declare what something is, です lands at the finish line.\n\n```jp\n{{kore||これ}}はお茶[ちゃ]です。\n```\n*This is tea.*\n\n```jp\n私[わたくし]は学[がく]生[せい]です。\n```\n*I am a student.*\n\nYou don't always need to include the \"This is\" or \"I am\" part. If you're both looking right at a dog, you don't need to specify what you're talking about. You just say the noun and wrap it up with です.\n\n```jp\n犬[いぬ]です。\n```\n*It is a dog.*\n\n## Time and truth\n\nIn English, \"is\" changes to \"was\" or \"is not\" depending on when it happened or if it's true. Japanese does the same thing, changing the shape of です.\n\nTo talk about the past, です becomes でした.\n\n```jp\n昨日[きのう]は学[がっ]校[こう]でした。\n```\n*Yesterday was school.*\n\nTo say something *isn't* the case, です becomes ではありません. We will give this negative form its own dedicated spotlight later, but you should start recognizing it now as the standard way to say \"is not\".\n\n```jp\n肉[にく]ではありません。\n```\n*It is not meat.*\n\n## Rules and exceptions\n\nThe copula です attaches directly to nouns. You don't need any extra linking words between the noun and です.\n\n> **Watch out:** You cannot stick です onto verbs to make them polite. Verbs have their own polite rules. Saying `食べるです` to mean \"I politely eat\" is a classic beginner trap.\n\n## Casual speech\n\nです is polite. You use it with teachers, strangers, and coworkers. But if you're talking to a close friend, です drops its polite suit and becomes だ.\n\n```jp\n水[みず]だ。\n```\n*It is water.*\n\nJust be careful with it. だ sounds a bit punchy and emphatic. Often, in casual speech, people drop it entirely and just say the noun. But when you need to make a firm statement, だ is the actual casual equivalent of です.\n\nThat is the foundation of Japanese right there. Once you know how to declare that something *is*, you have the basic structure down. Hold onto this—soon we'll swap the ending for words like でしょう to say \"It's probably water, right?\"\n",
-      "caution_notes": [
-        "Do not attach です directly to verbs like 食べる; verbs have their own separate polite forms.",
-        "だ is the casual form of です, but it can sound very punchy, so friends often just drop it completely."
-      ],
-      "related_grammar_slugs": [
-        "dewa-arimasen",
-        "deshou"
-      ],
-      "_meta": {
-        "generator_model": "gemini-web",
-        "prompt_version": "2",
-        "review_status": "draft"
-      },
-      "mnemonic_text": "Toto the turtle slides a flat door off his shell, lays it across two crates and declares \"<reading>Des</reading>k!\", and from that moment it <grammar>is</grammar> one. {{asoko||あそこ}}<reading>です</reading>。",
-      "level": 1
-    },
-    {
-      "slug": "dewa-arimasen",
-      "primary_form": "ではありません",
-      "meaning": "negative copula (is not)",
-      "structure": "Noun + ではありません / じゃないです",
-      "sort_order": 3,
-      "conjugation_rules": {
-        "polite": true,
-        "negative": true
-      },
-      "accepted_forms": [
-        "ではありません",
-        "じゃないです",
-        "じゃありません",
-        "ではない"
-      ],
-      "example_sentences": [
-        {
-          "japanese": "これではありません。",
-          "english": "It's not this one.",
-          "sort_order": 0,
-          "vocabulary_slugs": [
-            "kore"
-          ],
-          "furigana": "これではありません。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "kore",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 9
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "これ",
-              "reading": "これ",
-              "role": "word",
-              "vocabulary_slug": "kore",
-              "in_grammar": false
-            },
-            {
-              "surface": "ではありません",
-              "reading": "ではありません",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "これじゃありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "これじゃ",
-                  "reading": "これじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "kore",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "これじゃないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "これじゃ",
-                  "reading": "これじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "kore",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ないです",
-                  "reading": "ないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "これではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "これ",
-                  "reading": "これ",
-                  "role": "word",
-                  "vocabulary_slug": "kore",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではないです",
-                  "reading": "ではないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "それじゃないです。",
-          "english": "It's not that one.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "sore"
-          ],
-          "furigana": "それじゃないです。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "sore",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 8
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "それじゃ",
-              "reading": "それじゃ",
-              "role": "word",
-              "vocabulary_slug": "sore",
-              "in_grammar": true
-            },
-            {
-              "surface": "ないです",
-              "reading": "ないです",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "それではありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "それ",
-                  "reading": "それ",
-                  "role": "word",
-                  "vocabulary_slug": "sore",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではありません",
-                  "reading": "ではありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "それじゃありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "それじゃ",
-                  "reading": "それじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "sore",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "それではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "それ",
-                  "reading": "それ",
-                  "role": "word",
-                  "vocabulary_slug": "sore",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではないです",
-                  "reading": "ではないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "ここではありません。",
-          "english": "It's not here.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "koko"
-          ],
-          "furigana": "ここではありません。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "koko",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 9
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "ここ",
-              "reading": "ここ",
-              "role": "word",
-              "vocabulary_slug": "koko",
-              "in_grammar": false
-            },
-            {
-              "surface": "ではありません",
-              "reading": "ではありません",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "ここじゃありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "ここじゃ",
-                  "reading": "ここじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "koko",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "ここじゃないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "ここじゃ",
-                  "reading": "ここじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "koko",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ないです",
-                  "reading": "ないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "ここではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "ここ",
-                  "reading": "ここ",
-                  "role": "word",
-                  "vocabulary_slug": "koko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではないです",
-                  "reading": "ではないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "あそこじゃありません。",
-          "english": "It's not over there.",
-          "sort_order": 3,
-          "vocabulary_slugs": [
-            "asoko"
-          ],
-          "furigana": "あそこじゃありません。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "asoko",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 10
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "あそこじゃ",
-              "reading": "あそこじゃ",
-              "role": "word",
-              "vocabulary_slug": "asoko",
-              "in_grammar": true
-            },
-            {
-              "surface": "ありません",
-              "reading": "ありません",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "あそこではありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あそこ",
-                  "reading": "あそこ",
-                  "role": "word",
-                  "vocabulary_slug": "asoko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではありません",
-                  "reading": "ではありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "あそこじゃないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あそこじゃ",
-                  "reading": "あそこじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "asoko",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ないです",
-                  "reading": "ないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "あそこではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あそこ",
-                  "reading": "あそこ",
-                  "role": "word",
-                  "vocabulary_slug": "asoko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではないです",
-                  "reading": "ではないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "そちらではありません。",
-          "english": "It's not that way.",
-          "sort_order": 4,
-          "vocabulary_slugs": [
-            "sochira"
-          ],
-          "furigana": "そちらではありません。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "sochira",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 10
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "そちら",
-              "reading": "そちら",
-              "role": "word",
-              "vocabulary_slug": "sochira",
-              "in_grammar": false
-            },
-            {
-              "surface": "ではありません",
-              "reading": "ではありません",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "そちらじゃありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "そちらじゃ",
-                  "reading": "そちらじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "sochira",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "そちらじゃないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "そちらじゃ",
-                  "reading": "そちらじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "sochira",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ないです",
-                  "reading": "ないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "そちらではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "そちら",
-                  "reading": "そちら",
-                  "role": "word",
-                  "vocabulary_slug": "sochira",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではないです",
-                  "reading": "ではないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "あちらじゃないです。",
-          "english": "It's not that way over there.",
-          "sort_order": 5,
-          "vocabulary_slugs": [
-            "achira"
-          ],
-          "furigana": "あちらじゃないです。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "achira",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 9
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "あちらじゃ",
-              "reading": "あちらじゃ",
-              "role": "word",
-              "vocabulary_slug": "achira",
-              "in_grammar": true
-            },
-            {
-              "surface": "ないです",
-              "reading": "ないです",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "あちらではありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あちら",
-                  "reading": "あちら",
-                  "role": "word",
-                  "vocabulary_slug": "achira",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではありません",
-                  "reading": "ではありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "あちらじゃありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あちらじゃ",
-                  "reading": "あちらじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "achira",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "あちらではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あちら",
-                  "reading": "あちら",
-                  "role": "word",
-                  "vocabulary_slug": "achira",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではないです",
-                  "reading": "ではないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "そこじゃありませんでした。",
-          "english": "It wasn't there.",
-          "sort_order": 6,
-          "vocabulary_slugs": [
-            "soko"
-          ],
-          "furigana": "そこじゃありませんでした。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "soko",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 9
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "そこじゃ",
-              "reading": "そこじゃ",
-              "role": "word",
-              "vocabulary_slug": "soko",
-              "in_grammar": true
-            },
-            {
-              "surface": "ありませんでした",
-              "reading": "ありませんでした",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "そこではありませんでした。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "そこ",
-                  "reading": "そこ",
-                  "role": "word",
-                  "vocabulary_slug": "soko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではありませんでした",
-                  "reading": "ではありませんでした",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "あれではありませんでした。",
-          "english": "It wasn't that one over there.",
-          "sort_order": 7,
-          "vocabulary_slugs": [
-            "are"
-          ],
-          "furigana": "あれではありませんでした。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "are",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 2,
-            "end": 9
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "あれ",
-              "reading": "あれ",
-              "role": "word",
-              "vocabulary_slug": "are",
-              "in_grammar": false
-            },
-            {
-              "surface": "ではありませんでした",
-              "reading": "ではありませんでした",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "あれじゃありませんでした。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あれじゃ",
-                  "reading": "あれじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "are",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありませんでした",
-                  "reading": "ありませんでした",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "あなたではありません。",
-          "english": "It's not you.",
-          "sort_order": 8,
-          "vocabulary_slugs": [
-            "anata"
-          ],
-          "furigana": "あなたではありません。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "anata",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 10
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "あなた",
-              "reading": "あなた",
-              "role": "word",
-              "vocabulary_slug": "anata",
-              "in_grammar": false
-            },
-            {
-              "surface": "ではありません",
-              "reading": "ではありません",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "あなたじゃありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなたじゃ",
-                  "reading": "あなたじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "anata",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "あなたじゃないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなたじゃ",
-                  "reading": "あなたじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "anata",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ないです",
-                  "reading": "ないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "あなたではないです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "word",
-                  "vocabulary_slug": "anata",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ではないです",
-                  "reading": "ではないです",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "japanese": "こちらではありませんでした。",
-          "english": "It wasn't this way.",
-          "sort_order": 9,
-          "vocabulary_slugs": [
-            "kochira"
-          ],
-          "furigana": "こちらではありませんでした。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "kochira",
-              "start": 0,
-              "end": 3
-            }
-          ],
-          "grammar_span": {
-            "start": 3,
-            "end": 10
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "こちら",
-              "reading": "こちら",
-              "role": "word",
-              "vocabulary_slug": "kochira",
-              "in_grammar": false
-            },
-            {
-              "surface": "ではありませんでした",
-              "reading": "ではありませんでした",
-              "role": "other",
-              "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "こちらじゃありませんでした。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "こちらじゃ",
-                  "reading": "こちらじゃ",
-                  "role": "word",
-                  "vocabulary_slug": "kochira",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ありませんでした",
-                  "reading": "ありませんでした",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "vocabulary_slugs": [
-        "kore"
-      ],
-      "family": "copula",
-      "accepted_answers": [
-        {
-          "answer_type": "meaning",
-          "answer_text": "is not",
-          "is_primary": true
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "isn't",
-          "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "am not / are not",
-          "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "not",
-          "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "negative copula",
-          "is_primary": false
-        }
-      ],
-      "explanation_markdown": "You are at a friend's house. They hand you a glass of clear liquid and you take a big gulp, expecting water. It burns. It is definitely not water. How do you tell them that?\n\n## How it works\n\nYou already know the copula です (the little word that works like *is, am, or are*). In English, you negate a sentence by tossing \"not\" next to the verb. In Japanese, the copula itself shape-shifts to carry the negative meaning.\n\nTo say \"is not\" politely, you take a noun and attach either じゃないです or ではありません to it.\n\n```jp\n{{kore||これ}}は水[みず]じゃないです。\nお酒[さけ]です。\n```\n*This is not water.*\n*It is alcohol.*\n\nBoth じゃないです and ではありません mean the **exact same thing**, but they carry slightly different vibes. じゃないです is the standard, everyday polite form. It sounds natural in almost any spoken conversation. ではありません is much more formal and crisp. You will see it constantly in writing, but in speech, it sounds like you are giving a presentation or speaking to a strict boss.\n\n```jp\n私[わたくし]は学[がく]生[せい]ではありません。\n```\n*I am not a student.*\n\nThere is also a middle-ground spoken form: じゃありません. It feels a bit softer and slightly more traditional, but it is just as useful to recognize in daily life.\n\n```jp\n彼[かれ]は先[せん]生[せい]じゃありません。\n```\n*He is not a teacher.*\n\n## Rules and exceptions\n\nThis pattern is incredibly common, but it has a strict diet: right now, you can only attach it to nouns.\n\n> Do not try to attach じゃないです to a verb. If you want to say you aren't going to eat, you cannot say `食べるじゃないです`. Verbs have their own completely separate rules for becoming negative!\n\n## Casual speech\n\nWhen you are speaking casually with friends, the polite padding falls away completely. You drop the です or ありません and are left with just じゃない (or ではない in formal writing).\n\n```jp\n{{kore||これ}}は肉[にく]じゃない。\n```\n*This is not meat.*\n\nNotice how the sentence ends abruptly. In casual Japanese, じゃない does all the heavy lifting on its own.\n\n## Contrast\n\nLet's line this up right next to what you already know. The structure of the sentence stays exactly the same; only the ending flips.\n\n```jp\n{{are||あれ}}は学[がっ]校[こう]です。\n{{are||あれ}}は学[がっ]校[こう]じゃないです。\n```\n*That is a school.*\n*That is not a school.*\n\nHold onto じゃない. You will see it pop up again later, attached to questions like じゃないですか to seek agreement and mean \"isn't it?\".\n",
-      "caution_notes": [
-        "You can only attach ではありません or じゃないです to nouns (and na-adjectives, which you will learn later).",
-        "Never attach this pattern directly to a verb like 食べる."
-      ],
-      "related_grammar_slugs": [
-        "desu",
-        "janai-desu-ka"
-      ],
-      "_meta": {
-        "generator_model": "gemini-web",
-        "prompt_version": "2",
-        "review_status": "draft"
-      },
-      "mnemonic_text": "Sei gets her test back with the wrong name on top and reads it aloud in disgust: \"<reading>Deb Walla Rima Sen</reading>?\" That girl <grammar>is not</grammar> her, so the paper goes straight back. {{kore||これ}}<reading>ではありません</reading>。",
       "level": 1
     },
     {
@@ -2891,42 +2351,40 @@
       "level": 1
     },
     {
-      "slug": "ka-question",
-      "primary_form": "か",
-      "meaning": "question marker",
-      "structure": "Sentence + か",
+      "slug": "dewa-arimasen",
+      "primary_form": "ではありません",
+      "meaning": "negative copula (is not)",
+      "structure": "Noun + ではありません / じゃないです",
       "sort_order": 5,
       "conjugation_rules": {
-        "particle": "question"
+        "polite": true,
+        "negative": true
       },
       "accepted_forms": [
-        "か"
+        "ではありません",
+        "じゃないです",
+        "じゃありません",
+        "ではない"
       ],
       "example_sentences": [
         {
-          "japanese": "これは何ですか。",
-          "english": "What is this?",
+          "japanese": "これではありません。",
+          "english": "It's not this one.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kore",
-            "nan"
+            "kore"
           ],
-          "furigana": "これは何[なに]ですか。",
+          "furigana": "これではありません。",
           "word_spans": [
             {
               "vocabulary_slug": "kore",
               "start": 0,
               "end": 2
-            },
-            {
-              "vocabulary_slug": "nan",
-              "start": 3,
-              "end": 4
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 7
+            "start": 2,
+            "end": 9
           },
           "register": "polite",
           "answer_units": [
@@ -2938,86 +2396,185 @@
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "何です",
-              "reading": "なにです",
-              "role": "word",
-              "vocabulary_slug": "nan",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
+              "surface": "ではありません",
+              "reading": "ではありません",
               "role": "other",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "これじゃありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "これじゃ",
+                  "reading": "これじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "kore",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "これじゃないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "これじゃ",
+                  "reading": "これじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "kore",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "これではないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "これ",
+                  "reading": "これ",
+                  "role": "word",
+                  "vocabulary_slug": "kore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
         {
-          "japanese": "いくらですか。",
-          "english": "How much is it?",
+          "japanese": "それじゃないです。",
+          "english": "It's not that one.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "ikura"
+            "sore"
           ],
-          "furigana": "いくらですか。",
+          "furigana": "それじゃないです。",
           "word_spans": [
             {
-              "vocabulary_slug": "ikura",
+              "vocabulary_slug": "sore",
               "start": 0,
-              "end": 3
+              "end": 2
             }
           ],
           "grammar_span": {
-            "start": 5,
-            "end": 6
+            "start": 2,
+            "end": 8
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "いくらです",
-              "reading": "いくらです",
+              "surface": "それじゃ",
+              "reading": "それじゃ",
               "role": "word",
-              "vocabulary_slug": "ikura",
-              "in_grammar": false
+              "vocabulary_slug": "sore",
+              "in_grammar": true
             },
             {
-              "surface": "か",
-              "reading": "か",
+              "surface": "ないです",
+              "reading": "ないです",
               "role": "other",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "それではありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "それ",
+                  "reading": "それ",
+                  "role": "word",
+                  "vocabulary_slug": "sore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではありません",
+                  "reading": "ではありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "それじゃありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "それじゃ",
+                  "reading": "それじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "sore",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "それではないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "それ",
+                  "reading": "それ",
+                  "role": "word",
+                  "vocabulary_slug": "sore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
         {
-          "japanese": "ここはどこですか。",
-          "english": "Where am I?",
+          "japanese": "ここではありません。",
+          "english": "It's not here. Where is it?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "koko",
-            "doko"
+            "koko"
           ],
-          "furigana": "ここはどこですか。",
+          "furigana": "ここではありません。",
           "word_spans": [
             {
               "vocabulary_slug": "koko",
               "start": 0,
               "end": 2
-            },
-            {
-              "vocabulary_slug": "doko",
-              "start": 3,
-              "end": 5
             }
           ],
           "grammar_span": {
-            "start": 7,
-            "end": 8
+            "start": 2,
+            "end": 9
           },
           "register": "polite",
           "answer_units": [
@@ -3029,10 +2586,396 @@
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
+              "surface": "ではありません",
+              "reading": "ではありません",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "ここじゃありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここじゃ",
+                  "reading": "ここじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "ここじゃないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここじゃ",
+                  "reading": "ここじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "ここではないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここ",
+                  "reading": "ここ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "あそこじゃありません。",
+          "english": "It's not over there.",
+          "sort_order": 3,
+          "vocabulary_slugs": [
+            "asoko"
+          ],
+          "furigana": "あそこじゃありません。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "asoko",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 10
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "あそこじゃ",
+              "reading": "あそこじゃ",
+              "role": "word",
+              "vocabulary_slug": "asoko",
+              "in_grammar": true
+            },
+            {
+              "surface": "ありません",
+              "reading": "ありません",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "あそこではありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あそこ",
+                  "reading": "あそこ",
+                  "role": "word",
+                  "vocabulary_slug": "asoko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではありません",
+                  "reading": "ではありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あそこじゃないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あそこじゃ",
+                  "reading": "あそこじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "asoko",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あそこではないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あそこ",
+                  "reading": "あそこ",
+                  "role": "word",
+                  "vocabulary_slug": "asoko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "そちらではありません。",
+          "english": "It's not that way.",
+          "sort_order": 4,
+          "vocabulary_slugs": [
+            "sochira"
+          ],
+          "furigana": "そちらではありません。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "sochira",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 10
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "そちら",
+              "reading": "そちら",
+              "role": "word",
+              "vocabulary_slug": "sochira",
               "in_grammar": false
+            },
+            {
+              "surface": "ではありません",
+              "reading": "ではありません",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "そちらじゃありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "そちらじゃ",
+                  "reading": "そちらじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "sochira",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "そちらじゃないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "そちらじゃ",
+                  "reading": "そちらじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "sochira",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "そちらではないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "そちら",
+                  "reading": "そちら",
+                  "role": "word",
+                  "vocabulary_slug": "sochira",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "あちらじゃないです。",
+          "english": "It's not that way over there.",
+          "sort_order": 5,
+          "vocabulary_slugs": [
+            "achira"
+          ],
+          "furigana": "あちらじゃないです。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "achira",
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 9
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "あちらじゃ",
+              "reading": "あちらじゃ",
+              "role": "word",
+              "vocabulary_slug": "achira",
+              "in_grammar": true
+            },
+            {
+              "surface": "ないです",
+              "reading": "ないです",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "あちらではありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あちら",
+                  "reading": "あちら",
+                  "role": "word",
+                  "vocabulary_slug": "achira",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではありません",
+                  "reading": "ではありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あちらじゃありません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あちらじゃ",
+                  "reading": "あちらじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "achira",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あちらではないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あちら",
+                  "reading": "あちら",
+                  "role": "word",
+                  "vocabulary_slug": "achira",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "ここではありません。どこですか。",
+          "english": "It's not here. Where is it?",
+          "sort_order": 6,
+          "vocabulary_slugs": [
+            "koko",
+            "doko"
+          ],
+          "furigana": "ここではありません。どこですか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "koko",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 10,
+              "end": 12
+            }
+          ],
+          "grammar_span": {
+            "start": 2,
+            "end": 9
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "role": "word",
+              "vocabulary_slug": "koko",
+              "in_grammar": false
+            },
+            {
+              "surface": "ではありません",
+              "reading": "ではありません",
+              "role": "other",
+              "in_grammar": true
             },
             {
               "surface": "どこです",
@@ -3044,166 +2987,118 @@
             {
               "surface": "か",
               "reading": "か",
-              "role": "other",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "あちらはどなたですか。",
-          "english": "Who is that person over there?",
-          "sort_order": 3,
-          "vocabulary_slugs": [
-            "achira",
-            "donata"
-          ],
-          "furigana": "あちらはどなたですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "achira",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "donata",
-              "start": 4,
-              "end": 7
-            }
-          ],
-          "grammar_span": {
-            "start": 9,
-            "end": 10
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "あちら",
-              "reading": "あちら",
-              "role": "word",
-              "vocabulary_slug": "achira",
-              "in_grammar": false
-            },
-            {
-              "surface": "は",
-              "reading": "は",
               "role": "particle",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "ここじゃありません。どこですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここじゃ",
+                  "reading": "ここじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どこです",
+                  "reading": "どこです",
+                  "role": "word",
+                  "vocabulary_slug": "doko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             },
             {
-              "surface": "どなたです",
-              "reading": "どなたです",
-              "role": "word",
-              "vocabulary_slug": "donata",
-              "in_grammar": false
+              "furigana": "ここじゃないです。どこですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここじゃ",
+                  "reading": "ここじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どこです",
+                  "reading": "どこです",
+                  "role": "word",
+                  "vocabulary_slug": "doko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             },
             {
-              "surface": "か",
-              "reading": "か",
-              "role": "other",
-              "in_grammar": true
+              "furigana": "ここではないです。どこですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここ",
+                  "reading": "ここ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どこです",
+                  "reading": "どこです",
+                  "role": "word",
+                  "vocabulary_slug": "doko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
         {
-          "japanese": "それはいつですか。",
-          "english": "When is that?",
-          "sort_order": 4,
-          "vocabulary_slugs": [
-            "sore",
-            "itsu"
-          ],
-          "furigana": "それはいつですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "sore",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "itsu",
-              "start": 3,
-              "end": 5
-            }
-          ],
-          "grammar_span": {
-            "start": 7,
-            "end": 8
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "それ",
-              "reading": "それ",
-              "role": "word",
-              "vocabulary_slug": "sore",
-              "in_grammar": false
-            },
-            {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "いつです",
-              "reading": "いつです",
-              "role": "word",
-              "vocabulary_slug": "itsu",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "other",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "どれですか。",
-          "english": "Which one is it?",
-          "sort_order": 5,
-          "vocabulary_slugs": [
-            "dore"
-          ],
-          "furigana": "どれですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "dore",
-              "start": 0,
-              "end": 2
-            }
-          ],
-          "grammar_span": {
-            "start": 4,
-            "end": 5
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "どれです",
-              "reading": "どれです",
-              "role": "word",
-              "vocabulary_slug": "dore",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "other",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "あれは何ですか。",
-          "english": "What is that over there?",
-          "sort_order": 6,
+          "japanese": "あれではありません。どれですか。",
+          "english": "It's not that one over there. Which one is it?",
+          "sort_order": 7,
           "vocabulary_slugs": [
             "are",
-            "nan"
+            "dore"
           ],
-          "furigana": "あれは何[なに]ですか。",
+          "furigana": "あれではありません。どれですか。",
           "word_spans": [
             {
               "vocabulary_slug": "are",
@@ -3211,14 +3106,14 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "nan",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "dore",
+              "start": 10,
+              "end": 12
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 7
+            "start": 2,
+            "end": 9
           },
           "register": "polite",
           "answer_units": [
@@ -3230,85 +3125,141 @@
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
+              "surface": "ではありません",
+              "reading": "ではありません",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "どれです",
+              "reading": "どれです",
+              "role": "word",
+              "vocabulary_slug": "dore",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
               "role": "particle",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "あれじゃありません。どれですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あれじゃ",
+                  "reading": "あれじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "are",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どれです",
+                  "reading": "どれです",
+                  "role": "word",
+                  "vocabulary_slug": "dore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             },
             {
-              "surface": "何です",
-              "reading": "なにです",
-              "role": "word",
-              "vocabulary_slug": "nan",
-              "in_grammar": false
+              "furigana": "あれじゃないです。どれですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あれじゃ",
+                  "reading": "あれじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "are",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どれです",
+                  "reading": "どれです",
+                  "role": "word",
+                  "vocabulary_slug": "dore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             },
             {
-              "surface": "か",
-              "reading": "か",
-              "role": "other",
-              "in_grammar": true
+              "furigana": "あれではないです。どれですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あれ",
+                  "reading": "あれ",
+                  "role": "word",
+                  "vocabulary_slug": "are",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どれです",
+                  "reading": "どれです",
+                  "role": "word",
+                  "vocabulary_slug": "dore",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
         {
-          "japanese": "どうしてですか。",
-          "english": "Why is that?",
-          "sort_order": 7,
-          "vocabulary_slugs": [
-            "doushite"
-          ],
-          "furigana": "どうしてですか。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "doushite",
-              "start": 0,
-              "end": 4
-            }
-          ],
-          "grammar_span": {
-            "start": 6,
-            "end": 7
-          },
-          "register": "polite",
-          "answer_units": [
-            {
-              "surface": "どうしてです",
-              "reading": "どうしてです",
-              "role": "word",
-              "vocabulary_slug": "doushite",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "other",
-              "in_grammar": true
-            }
-          ]
-        },
-        {
-          "japanese": "あなたはいくつですか。",
-          "english": "How old are you?",
+          "japanese": "あなたではありません。",
+          "english": "It's not you.",
           "sort_order": 8,
           "vocabulary_slugs": [
-            "anata",
-            "ikutsu"
+            "anata"
           ],
-          "furigana": "あなたはいくつですか。",
+          "furigana": "あなたではありません。",
           "word_spans": [
             {
               "vocabulary_slug": "anata",
               "start": 0,
               "end": 3
-            },
-            {
-              "vocabulary_slug": "ikutsu",
-              "start": 4,
-              "end": 7
             }
           ],
           "grammar_span": {
-            "start": 9,
+            "start": 3,
             "end": 10
           },
           "register": "polite",
@@ -3321,47 +3272,53 @@
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "いくつです",
-              "reading": "いくつです",
-              "role": "word",
-              "vocabulary_slug": "ikutsu",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
+              "surface": "ではありません",
+              "reading": "ではありません",
               "role": "other",
               "in_grammar": true
             }
           ],
           "build_alternates": [
             {
-              "furigana": "いくつですか。",
+              "furigana": "あなたじゃありません。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "いくつです",
-                  "reading": "いくつです",
+                  "surface": "あなたじゃ",
+                  "reading": "あなたじゃ",
                   "role": "word",
-                  "vocabulary_slug": "ikutsu",
-                  "in_grammar": false
+                  "vocabulary_slug": "anata",
+                  "in_grammar": true
                 },
                 {
-                  "surface": "か",
-                  "reading": "か",
+                  "surface": "ありません",
+                  "reading": "ありません",
                   "role": "other",
                   "in_grammar": true
                 }
               ]
             },
             {
-              "furigana": "あなたはおいくつですか。",
+              "furigana": "あなたじゃないです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなたじゃ",
+                  "reading": "あなたじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "anata",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あなたではないです。",
               "kind": "valid",
               "units": [
                 {
@@ -3372,52 +3329,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "お",
-                  "reading": "お",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いくつです",
-                  "reading": "いくつです",
-                  "role": "word",
-                  "vocabulary_slug": "ikutsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "おいくつですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "お",
-                  "reading": "お",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いくつです",
-                  "reading": "いくつです",
-                  "role": "word",
-                  "vocabulary_slug": "ikutsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
+                  "surface": "ではないです",
+                  "reading": "ではないです",
                   "role": "other",
                   "in_grammar": true
                 }
@@ -3426,108 +3339,205 @@
           ]
         },
         {
-          "japanese": "それはいくらでしたか。",
-          "english": "How much was that?",
+          "japanese": "こちらではありません。どちらですか。",
+          "english": "It's not this way. Which way is it?",
           "sort_order": 9,
           "vocabulary_slugs": [
-            "sore",
-            "ikura"
+            "kochira",
+            "dochira"
           ],
-          "furigana": "それはいくらでしたか。",
+          "furigana": "こちらではありません。どちらですか。",
           "word_spans": [
             {
-              "vocabulary_slug": "sore",
+              "vocabulary_slug": "kochira",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "ikura",
-              "start": 3,
-              "end": 6
+              "vocabulary_slug": "dochira",
+              "start": 11,
+              "end": 14
             }
           ],
           "grammar_span": {
-            "start": 9,
+            "start": 3,
             "end": 10
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "それ",
-              "reading": "それ",
+              "surface": "こちら",
+              "reading": "こちら",
               "role": "word",
-              "vocabulary_slug": "sore",
+              "vocabulary_slug": "kochira",
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
-              "in_grammar": false
+              "surface": "ではありません",
+              "reading": "ではありません",
+              "role": "other",
+              "in_grammar": true
             },
             {
-              "surface": "いくらでした",
-              "reading": "いくらでした",
+              "surface": "どちらです",
+              "reading": "どちらです",
               "role": "word",
-              "vocabulary_slug": "ikura",
+              "vocabulary_slug": "dochira",
               "in_grammar": false
             },
             {
               "surface": "か",
               "reading": "か",
-              "role": "other",
-              "in_grammar": true
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "こちらじゃありません。どちらですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "こちらじゃ",
+                  "reading": "こちらじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "kochira",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ありません",
+                  "reading": "ありません",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どちらです",
+                  "reading": "どちらです",
+                  "role": "word",
+                  "vocabulary_slug": "dochira",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "こちらじゃないです。どちらですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "こちらじゃ",
+                  "reading": "こちらじゃ",
+                  "role": "word",
+                  "vocabulary_slug": "kochira",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ないです",
+                  "reading": "ないです",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どちらです",
+                  "reading": "どちらです",
+                  "role": "word",
+                  "vocabulary_slug": "dochira",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "こちらではないです。どちらですか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "こちら",
+                  "reading": "こちら",
+                  "role": "word",
+                  "vocabulary_slug": "kochira",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ではないです",
+                  "reading": "ではないです",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "どちらです",
+                  "reading": "どちらです",
+                  "role": "word",
+                  "vocabulary_slug": "dochira",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         }
       ],
       "vocabulary_slugs": [
-        "nani",
-        "doko",
-        "dore"
+        "kore"
       ],
-      "family": "particles",
+      "family": "copula",
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "question marker",
+          "answer_text": "is not",
           "is_primary": true
         },
         {
           "answer_type": "meaning",
-          "answer_text": "question particle",
+          "answer_text": "isn't",
           "is_primary": false
         },
         {
           "answer_type": "meaning",
-          "answer_text": "question",
+          "answer_text": "am not / are not",
           "is_primary": false
         },
         {
           "answer_type": "meaning",
-          "answer_text": "?",
+          "answer_text": "not",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "negative copula",
           "is_primary": false
         }
       ],
-      "explanation_markdown": "You're at a market stall. A small wooden object sits on the counter, you have no idea what it is, and the owner is already smiling at you. You point, and you need one sentence that gets you a price.\n\nHere it is.\n\n```jp\n{{kore||これ}}は{{ikura||いくら}}ですか。\n```\n\n*How much is this?*\n\nLook at the very end. That small か is the whole trick. Everything before it is a plain statement: {{kore||これ}}は{{ikura||いくら}}です would mean 'This is how much.' Add か and the sentence turns into something you hand over for the other person to answer.\n\nOut loud, your voice also lifts a little on か. But the か itself does the work, so you never have to rely on tone alone. That is a relief when you are nervous and your pitch is all over the place.\n\n## How it works\n\nThe rule has one step: take a finished sentence and put か at the end. Nothing moves and nothing changes shape. English flips the order ('this is' becomes 'is this'). Japanese keeps the order exactly as it was.\n\nThere is a reason for this. A Japanese sentence keeps its verdict for the last moment, so the listener holds everything in their head until the final word tells them what kind of sentence it was. か is that final word. It says: this was a thing to answer, not a thing to nod at.\n\nQuick gloss before we go on. です is the copula (the word that works like *is/am/are*), and in polite speech it sits at the end of the sentence. Because か comes after it, the polite question ending you will hear all day long is ですか. Watch the change as one single step.\n\n```jp\n{{kore||これ}}は十[じゅう]です → {{kore||これ}}は十[じゅう]ですか。\n```\n\n*This is ten → Is this ten?*\n\nThat means every statement you can already build is also a question you can already build. Same words, same order, one extra syllable.\n\nNow the question words: {{nani||何[なに]}}, {{doko||どこ}}, {{itsu||いつ}}, {{dore||どれ}}, {{donata||どなた}}, {{ikura||いくら}} and the rest of that family. They do not jump to the front the way *what* and *where* do in English. They stand exactly where the answer would stand, and か still closes the sentence.\n\n```jp\n{{koko||ここ}}は{{doko||どこ}}ですか。\n```\n\n*Where is this place?*\n\nThe answer would simply take the spot of {{doko||どこ}}. Nothing else in the sentence has to change.\n\nThat gives you two kinds of question from one tool. Without a question word, you get a yes-or-no question: {{kore||これ}}は十[じゅう]ですか expects a yes or a no. With a question word, the listener fills in the missing piece instead.\n\nSentences can also shrink to almost nothing. If the situation already tells everyone what you are talking about, Japanese happily drops the topic.\n\n```jp\n{{dochira||どちら}}ですか。\n```\n\n*Which way is it?*\n\nPicture yourself standing in a hallway with a map in your hand. That one short sentence is complete, polite, and perfectly normal.\n\nOne handy trick: when someone answers a {{dore||どれ}}ですか by pointing, you can repeat the pointed-at word with か to check. {{kore||これ}}ですか means 'This one?' It is the quickest way to confirm you understood.\n\nA note on punctuation. In careful written Japanese, a か sentence ends with 。 and not with ？. The question mark shows up mostly in casual writing, which is why you will only meet it in the casual section below.\n\n## Rules and exceptions\n\n1. **か goes at the very end.** Putting it in the middle, as in `これか十です`, does not build a question. It breaks the sentence. (A か between two words can mean *or*, which is a story for a later lesson.)\n2. **One か per question.** The sentence is finished once, so it is marked once. Piling up extra か marks, as in `これは十ですかか`, only makes the sentence wrong.\n3. **ですか is the safe polite ending.** With a stranger, a shopkeeper, or anyone senior, keep ですか. A か stuck straight onto a blunt, plain ending can sound like a challenge, as if you were picking a fight.\n4. **The word order never flips.** Do not move the question word to the front to copy English. `何これは` is not how Japanese asks it; the question word stays in its slot.\n\n> A か that sits right after {{nani||何[なに]}} inside a sentence, as in {{nani||何[なに]}}か, usually means *something*, not a question. Sentence-final か asks. A か glued to a question word in the middle makes a vague 'some-thing' out of it. You will meet that properly later, so do not be surprised when you see it.\n\nHere is the honest mess: the か you hear at the end of a sentence is not always a request for information. Sometimes it is a reaction, like 'Oh, is that so?' Context and tone decide, and that part you pick up from listening, not from rules.\n\n## Casual speech\n\nWith friends, Japanese drops both the polite です and the か. The voice rises at the end instead, and in writing that rise becomes ？. This is casual, so do not use it with someone you have just met.\n\n```jp\n{{kore||これ}}は{{nani||何[なに]}}？\n{{sore||それ}}は{{ikura||いくら}}？\n```\n\n*What's this?*\n*How much is that?*\n\nNotice that the rising voice is now the whole signal. That is why a friend can ask with a single raised syllable, while a stranger would expect the full ですか.\n\nWith a shopkeeper, dropping か and ですか makes you sound abrupt, even if you only meant to be quick. Save the short forms for people who already like you.\n\n## Contrast\n\nか and は meet in the same sentence all the time, and they never compete. は opens the sentence by saying what it is about. か closes it by saying it needs an answer. Take a statement and a question built from the same pieces.\n\n```jp\n{{kore||これ}}は{{futatsu||二[ふた]つ}}です。\n{{kore||これ}}は{{futatsu||二[ふた]つ}}ですか。\n```\n\n*This is two.*\n*Is this two?*\n\nThe only difference is the final か. Add it and the sentence flips from reporting to asking.\n\nの is the other sibling you know, and it does a different job entirely. の ties an owner to a thing, and when the thing is clear it can stand alone: {{anata||あなた}}の means *yours*. か cannot link anything. It only closes. You can see all three in one sentence.\n\n```jp\n{{kore||これ}}は{{anata||あなた}}のですか。\n```\n\n*Is this yours?*\n\nHere は sets the topic {{kore||これ}}, の turns {{anata||あなた}} into *yours*, and か closes the whole sentence. Each small word has its own place and its own job.\n\nOne warning about {{anata||あなた}}. Textbooks love it, but in real life people usually use the other person's name, and a bare {{anata||あなた}} can sound pointed. It is fine for practice, and you will learn the more natural habits as you go.\n\n## Closing thought\n\nAdd か to the end of any sentence, keep the order, and let the question word sit where the answer will go. That already lets you ask what, where, when, which, how many and how much. Hold onto this: soon you will learn を and に, and then you will be able to ask what someone does to what, and where they go, with か waiting at the end of those sentences too.\n",
+      "explanation_markdown": "You are at a friend's house. They hand you a glass of clear liquid and you take a big gulp, expecting water. It burns. It is definitely not water. How do you tell them that?\n\n## How it works\n\nYou already know the copula です (the little word that works like *is, am, or are*). In English, you negate a sentence by tossing \"not\" next to the verb. In Japanese, the copula itself shape-shifts to carry the negative meaning.\n\nTo say \"is not\" politely, you take a noun and attach either じゃないです or ではありません to it.\n\n```jp\n{{kore||これ}}は水[みず]じゃないです。\nお酒[さけ]です。\n```\n*This is not water.*\n*It is alcohol.*\n\nBoth じゃないです and ではありません mean the **exact same thing**, but they carry slightly different vibes. じゃないです is the standard, everyday polite form. It sounds natural in almost any spoken conversation. ではありません is much more formal and crisp. You will see it constantly in writing, but in speech, it sounds like you are giving a presentation or speaking to a strict boss.\n\n```jp\n私[わたくし]は学[がく]生[せい]ではありません。\n```\n*I am not a student.*\n\nThere is also a middle-ground spoken form: じゃありません. It feels a bit softer and slightly more traditional, but it is just as useful to recognize in daily life.\n\n```jp\n彼[かれ]は先[せん]生[せい]じゃありません。\n```\n*He is not a teacher.*\n\n## Rules and exceptions\n\nThis pattern is incredibly common, but it has a strict diet: right now, you can only attach it to nouns.\n\n> Do not try to attach じゃないです to a verb. If you want to say you aren't going to eat, you cannot say `食べるじゃないです`. Verbs have their own completely separate rules for becoming negative!\n\n## Casual speech\n\nWhen you are speaking casually with friends, the polite padding falls away completely. You drop the です or ありません and are left with just じゃない (or ではない in formal writing).\n\n```jp\n{{kore||これ}}は肉[にく]じゃない。\n```\n*This is not meat.*\n\nNotice how the sentence ends abruptly. In casual Japanese, じゃない does all the heavy lifting on its own.\n\n## Contrast\n\nLet's line this up right next to what you already know. The structure of the sentence stays exactly the same; only the ending flips.\n\n```jp\n{{are||あれ}}は学[がっ]校[こう]です。\n{{are||あれ}}は学[がっ]校[こう]じゃないです。\n```\n*That is a school.*\n*That is not a school.*\n\nHold onto じゃない. You will see it pop up again later, attached to questions like じゃないですか to seek agreement and mean \"isn't it?\".\n",
       "caution_notes": [
-        "Put か only at the very end of the sentence, never in the middle.",
-        "Do not move the question word to the front the way English does; it stays where the answer would go.",
-        "Dropping か and ですか is casual speech, so keep ですか with strangers, shopkeepers and anyone senior.",
-        "A か right after 何 inside a sentence, as in 何か, usually means something, not a question."
+        "You can only attach ではありません or じゃないです to nouns (and na-adjectives, which you will learn later).",
+        "Never attach this pattern directly to a verb like 食べる."
       ],
       "related_grammar_slugs": [
-        "wa-topic",
-        "no-possessive",
-        "wo",
-        "ni-direction"
+        "desu",
+        "janai-desu-ka"
       ],
       "_meta": {
-        "generator_model": "sonnet-5",
+        "generator_model": "gemini-web",
         "prompt_version": "2",
         "review_status": "draft"
       },
-      "mnemonic_text": "Kaa the crow lands on the bus-stop clock, taps its face with his beak and croaks a rising \"<reading>Caw?</reading>\"; the whole queue checks their watches, because that caw is <grammar>a question</grammar>. {{itsu||いつ}}です<reading>か</reading>。",
+      "mnemonic_text": "Sei gets her test back with the wrong name on top and reads it aloud in disgust: \"<reading>Deb Walla Rima Sen</reading>?\" That girl <grammar>is not</grammar> her, so the paper goes straight back. {{kore||これ}}<reading>ではありません</reading>。",
       "level": 1
     },
     {
