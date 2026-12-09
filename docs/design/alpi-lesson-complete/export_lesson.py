@@ -13,10 +13,10 @@ assert still.getchannel('A').getbbox(), 'last frame is empty'
 still.crop(still.getchannel('A').getbbox()).save(folder / 'alpi-lesson-complete.png', optimize=True)
 
 # One adaptive palette for the clip; entry 255 is reserved for transparency.
-thumbs = [im.resize((400, 300), Image.Resampling.LANCZOS) for im in frames]
-samples = Image.new('RGB', (400, 300 * 8), '#fff8f2')
-for j, t in enumerate((0, 9, 30, 48, 59, 78, 88, 119)):
-    samples.paste(thumbs[t], (0, j * 300), thumbs[t].getchannel('A'))
+thumbs = [im.resize((400, 362), Image.Resampling.LANCZOS) for im in frames]
+samples = Image.new('RGB', (400, 362 * 8), '#fff8f2')
+for j, t in enumerate((0, 12, 30, 41, 51, 63, 88, 119)):
+    samples.paste(thumbs[t], (0, j * 362), thumbs[t].getchannel('A'))
 palette = samples.quantize(64)
 indexed = []
 for im in thumbs:
@@ -47,18 +47,16 @@ with Image.open(out) as gif:
     assert elapsed == 4000, elapsed
 print('Exported still and', FRAMES, 'frame GIF')
 
-# Compare poses at one scale (board × .75), on a shared ground line.
+# Compare native-size poses on the original camera and ground line.
 from PIL import ImageDraw
 board = Image.open(folder / 'storyboard.png').convert('RGB')
-comparison = Image.new('RGB', (1720, 1120), '#f5eee8')
+comparison = Image.new('RGB', (2172, 1500), '#f8f3ed')
 draw = ImageDraw.Draw(comparison)
-for j, (frame, cx, name) in enumerate(((9, 254.267, 'Run'), (30, 449.918, 'Crouch'),
-                                      (48, 450, 'Hop'), (119, 450, 'Final'))):
-    panel = board.crop((543*j, 0, 543*(j+1), 724)).resize((407, 543), Image.Resampling.LANCZOS)
-    comparison.paste(panel, (j*430+11, 17))
-    tile = Image.new('RGBA', (430, 543), '#fff8f2')
-    tile.alpha_composite(frames[frame], (round(215-cx), -62))
-    comparison.paste(tile.convert('RGB'), (j*430, 577))
-    draw.text((j*430+14, 560), f'{name} / rendered frame {frame}', fill='#281509')
-    draw.line((j*430, 1065, (j+1)*430, 1065), fill='#ddc8b9', width=1)
-comparison.save(folder / 'pose-comparison.jpg', quality=90)
+for j, (frame, offset, name) in enumerate(((12, 0, 'Run'), (30, 128, 'Crouch'),
+                                          (51, 128, 'Hop'), (119, 128, 'Final'))):
+    comparison.paste(board.crop((543*j, 0, 543*(j+1), 724)), (j*543, 0))
+    tile = Image.new('RGBA', (543, 724), '#fffdf9')
+    tile.alpha_composite(frames[frame].crop((offset, 0, offset+543, 724)))
+    comparison.paste(tile.convert('RGB'), (j*543, 776))
+    draw.text((j*543+14, 742), f'{name} / actual render frame {frame} / native scale', fill='#281509')
+comparison.save(folder / 'pose-comparison.jpg', quality=92)

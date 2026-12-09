@@ -18,7 +18,7 @@ const clip = JSON.parse(fs.readFileSync(path.join(__dirname, 'alpi-lesson-comple
   try {
     const page = await browser.newPage({ viewport: { width: clip.w, height: clip.h } });
     page.on('pageerror', error => { throw error; });
-    await page.setContent('<style>*{margin:0}</style><div id="stage" style="width:800px;height:600px"></div>');
+    await page.setContent('<style>*{margin:0}</style><div id="stage" style="width:800px;height:724px"></div>');
     await page.addScriptTag({path: player});
     const playback = await page.evaluate(async animationData => {
       const a = window.clip = lottie.loadAnimation({
@@ -48,8 +48,17 @@ const clip = JSON.parse(fs.readFileSync(path.join(__dirname, 'alpi-lesson-comple
       }, frame);
       fs.writeFileSync(path.join(scratch, String(frame) + '.png'), Buffer.from(png, 'base64'));
     }
+    if (process.env.LOTTIE_FRAMES_DIR) {
+      fs.mkdirSync(process.env.LOTTIE_FRAMES_DIR, {recursive:true});
+      for (let f=0; f<clip.op; f++) fs.copyFileSync(path.join(scratch,f+'.png'), path.join(process.env.LOTTIE_FRAMES_DIR,f+'.png'));
+    }
     fs.mkdirSync(path.join(__dirname, 'check-frames'), {recursive:true});
-    for (const f of [9,21,22,30,39,40,48,58,59,60,77,78,88,119]) {
+    const checkedFrames = [0,12,18,21,22,23,24,30,38,39,40,41,42,48,51,60,62,63,64,75,76,88,119];
+    for (const file of fs.readdirSync(path.join(__dirname, 'check-frames'))) {
+      const match = /^frame-(\d{3})\.png$/.exec(file);
+      if (match && !checkedFrames.includes(Number(match[1]))) fs.rmSync(path.join(__dirname,'check-frames',file));
+    }
+    for (const f of checkedFrames) {
       fs.copyFileSync(path.join(scratch, f+'.png'), path.join(__dirname, 'check-frames', 'frame-'+String(f).padStart(3,'0')+'.png'));
     }
     // Also exercise the exact WASM player used in this checkout, if installed.
@@ -59,7 +68,7 @@ const clip = JSON.parse(fs.readFileSync(path.join(__dirname, 'alpi-lesson-comple
         const webCanvas = document.querySelector('canvas');
         const sample = document.createElement('canvas');
         sample.width = 400;
-        sample.height = 300;
+        sample.height = 362;
         const ctx = sample.getContext('2d', {willReadFrequently:true});
         function pixels(canvas) {
           ctx.clearRect(0,0,sample.width,sample.height);
@@ -78,7 +87,7 @@ const clip = JSON.parse(fs.readFileSync(path.join(__dirname, 'alpi-lesson-comple
         DotLottie.setWasmUrl(URL.createObjectURL(new Blob([bytes], {type:'application/wasm'})));
         const canvas = document.createElement('canvas');
         canvas.width = 800;
-        canvas.height = 600;
+        canvas.height = 724;
         document.body.replaceChildren(canvas);
         const dot = new DotLottie({canvas, data: animation, autoplay: false, loop: false,
           renderConfig: {autoResize:false, freezeOnOffscreen:false, devicePixelRatio:1}});

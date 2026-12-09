@@ -1,55 +1,61 @@
 # Alpi · Lesson Complete
 
-[Storyboard](storyboard.png) → [Lottie JSON](alpi-lesson-complete.json) · [GIF preview](alpi-lesson-complete.gif) · [Reduced-motion still](alpi-lesson-complete.png)
+[Storyboard comparison](pose-comparison.jpg) · [GIF](alpi-lesson-complete.gif) · [Lottie](alpi-lesson-complete.json) · [Reduced-motion still](alpi-lesson-complete.png)
 
-Transparent, shape-only Lottie 5.7.4; 800 × 600; 30 fps; 120 frames; four seconds.
-Frames are 0–119, with exclusive out-point 120. Play once (`loop=false`), then hold
-frame 119. The final confident raised-hoof pose is also the reduced-motion PNG.
-The PNG is cropped to its visible bounds; the animation retains its full stage.
+This replacement traces the **four storyboard drawings themselves**. It replaces
+the earlier atlas-based head and generic limb shapes. Head, ears, pupils, brows,
+body, bent legs, hooves and scarf contours come from the source PNG. The original
+学ぶ lettering is traced rather than re-typeset. Paper texture and soft shading
+are flattened into a small palette for vector playback.
 
-## Motion and contacts
+The comparison shows the original panels above actual rendered frames at native
+scale, using the same camera and floor line. The run, crouch, hop and final
+comparison frames are 12, 30, 51 and 119.
 
-| Frames | Action | Face and contact |
+## Motion
+
+Transparent, shape-only Lottie 5.7.4; 800 × 724; 30 fps; four seconds. Frames 0–119
+have an exclusive out-point of 120. Play once (`loop=false`) and hold frame 119.
+The PNG comes from that actual rendered last frame and is cropped to visible bounds.
+
+This is limited animation using the four source drawings: travel, small run-leg
+motion, drawing substitutions at the actions, a jump arc, landing compression and
+a final hold. It does not introduce newly illustrated transition drawings or morph
+incompatible silhouettes. Head and body substitutions are synchronized to keep the
+original neckline joined. White eye glints, scarf print and pink tongues remain
+visible; enclosed paper pockets between the legs are transparent.
+
+| Frames | Drawing and action | Contact / expression |
 | --- | --- | --- |
-| 0–21 | Run in from screen-left and brake toward centre. | Both eyes open with determined brows; closed smile. Alternate forehoof and hindhoof contacts. Ears trail the head. |
-| 22–33 | Drop into the surprised crouch, forehooves raised. | Both wide eyes and O mouth switch together at 22. Hind legs support the crouch. Skid dust clears by 37. |
-| 34–39 | Gather for the hop. | Hold the surprised expression through 39; hind hooves push away from the ground. |
-| 40–58 | Jump, with apex at 48. | Both happy eyes and laughing mouth switch at 40. All hooves clear the floor. The ground shadow narrows and fades. |
-| 59–65 | Land on four hooves and compress. | Hooves contact at 59. Happy face remains through contact; open eyes and closed smile return at 60. Supporting soles stay fixed while the torso recovers. |
-| 66–88 | Rise and lift the screen-right forehoof. | Three hooves support the pose. Confident half-lidded eyes and smirk switch together at 78. Ears and scarf settle by 88. |
-| 89–119 | Hold the final storyboard pose. | Character, scarf lettering, raised hoof and ground shadow remain visible. |
-
-The rig uses the existing transparent atlas cuts and traced Alpi palette, following
-[the animation guide](../alpi-animation-guide.md). Limbs have separate shoulder,
-wrist and rigid-hoof transforms. Head features share one coordinate system and
-one timing sheet; no bitmap, external font, expression or external asset is required.
+| 0–23 | First drawing runs in from screen-left and brakes. | Determined brows and smile; small limb motion around the drawn stance. Hoof outlines translate rigidly within their local regions. |
+| 24–40 | Second drawing crouches, anticipates and begins takeoff. | Raised forehooves, open eyes and O mouth with pink tongue. |
+| 41–62 | Third drawing travels through the jump. | Happy closed eyes and laughing mouth. Apex at 51; all hooves off the floor. Shadow stays on the floor and narrows. |
+| 63–75 | Fourth drawing lands and settles. | Three planted hooves, screen-right forehoof raised, confident eyes and smile. Compression uses the floor as pivot. |
+| 76–119 | Hold the original final drawing. | Character and readable scarf stay on screen. This is also the reduced-motion pose. |
 
 ## Rebuild
 
-Use the same tools environment as the other Alpi clips; project dependencies do not change.
+Use a separate tools environment; app dependencies do not change.
 
 ```sh
-python3 -m pip install Pillow fonttools 'vtracer==1.0.0'
+python3 -m pip install Pillow fonttools 'vtracer==1.0.0' numpy scipy
 python3 docs/design/alpi-lesson-complete/build_lesson.py
 ```
 
-Install `lottie-web` and `playwright-core` in a tools directory, then expose its
+Install `lottie-web` and `playwright-core` in a tools directory and expose its
 `node_modules` through `NODE_PATH` if they are not installed in the project.
 
 ```sh
 CHROME_PATH='/path/to/chromium' node docs/design/alpi-lesson-complete/render_lesson.cjs
 ```
 
-The renderer plays to completion in lottie-web, renders all 120 frames, and, when
-installed, compares every frame against the checkout's dotLottie web player.
-It checks alpha and dark ink separately, then exports the actual final frame and
-a four-second, single-play GIF. Selected renders in `check-frames/` cover the four
-poses, landing and both sides of the face switches.
+The renderer plays to completion, renders all 120 frames and compares alpha and
+dark ink with the checkout's installed dotLottie player. It then exports a
+four-second, single-play GIF, reduced-motion PNG and native-size comparison.
+Set `LOTTIE_FRAMES_DIR` to retain every rendered frame for motion inspection.
+Selected pose and transition frames are kept in `check-frames/`.
 
-The asset has not been wired into a mobile screen or checked in lottie-react-native
-on an iOS/Android device; those integration checks remain for app integration.
-
-[Same-scale pose comparison](pose-comparison.jpg) shows the reference drawings
-above their corresponding rendered frames. Final JSON size: 282,005 bytes,
-below the guide's 500 KB budget. All 120 frames passed the dotLottie comparison:
-maximum alpha difference 0.44%; maximum dark-ink difference 5.65%.
+See [the animation guide](../alpi-animation-guide.md) for the source workflow.
+This fidelity pass is approximately 1 MB rather than the guide's conditional
+500 KB target. It is not integrated into a mobile screen, and native iOS/Android
+playback has not been checked.
