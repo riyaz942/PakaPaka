@@ -10,7 +10,7 @@ jest.mock('@/data/hooks/useReducedMotion', () => ({
 describe('MascotCelebration', () => {
   it('plays the Alpi Lottie with a confetti burst', () => {
     mockReducedMotion = false;
-    const { toJSON } = render(<MascotCelebration pose="yay" />);
+    const { toJSON } = render(<MascotCelebration pose="review-complete" />);
 
     expect(screen.getByLabelText('Alpi the alpaca cheering')).toBeTruthy();
     expect(screen.getByTestId('mock-lottie-view')).toBeTruthy();

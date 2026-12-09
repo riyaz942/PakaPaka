@@ -13,7 +13,7 @@ import Animated, {
 import { useReducedMotion } from '@/data/hooks/useReducedMotion';
 import '@/platform/lottieWasm';
 
-export type MascotPose = 'goal-achieved' | 'yay';
+export type MascotPose = 'goal-achieved' | 'review-complete';
 
 const POSES = {
   'goal-achieved': {
@@ -21,12 +21,15 @@ const POSES = {
     animation: require('@/assets/images/mascot/alpi-goal-achieved.json'),
     width: 160,
     height: 138,
+    loop: true,
   },
-  yay: {
-    source: require('@/assets/images/mascot/alpi-yay.png'),
-    animation: require('@/assets/images/mascot/alpi-review-wave.json'),
-    width: 128,
-    height: 134,
+  // Plays once and holds the closing wink and thumbs-up.
+  'review-complete': {
+    source: require('@/assets/images/mascot/alpi-review-complete.png'),
+    animation: require('@/assets/images/mascot/alpi-review-complete.json'),
+    width: 225,
+    height: 240,
+    loop: false,
   },
 } as const;
 
@@ -45,12 +48,12 @@ type MascotCelebrationProps = {
 };
 
 /**
- * Alpi celebrates a finished session: the pose's Lottie loop plays while a
+ * Alpi celebrates a finished session: the pose's Lottie plays while a
  * one-shot confetti burst falls behind. Reduced motion shows the still pose.
  */
 export function MascotCelebration({ pose }: MascotCelebrationProps) {
   const { reducedMotion } = useReducedMotion();
-  const { source, animation, width, height } = POSES[pose];
+  const { source, animation, width, height, loop } = POSES[pose];
 
   if (reducedMotion) {
     return (
@@ -66,7 +69,8 @@ export function MascotCelebration({ pose }: MascotCelebrationProps) {
   }
 
   return (
-    <View className="items-center justify-center" style={{ width: width * 2, height }}>
+    // The confetti is absolute and centred, so it needs no wider box (a 2× box overflows phones).
+    <View className="items-center justify-center" style={{ width, height }}>
       {Array.from({ length: CONFETTI_COUNT }, (_, i) => (
         <ConfettiPiece key={i} index={i} />
       ))}
@@ -78,7 +82,7 @@ export function MascotCelebration({ pose }: MascotCelebrationProps) {
         <LottieView
           source={animation}
           autoPlay
-          loop
+          loop={loop}
           style={{ width, height }}
           webStyle={{ width, height }}
         />

@@ -63,7 +63,8 @@ export function AccuracyRing({ percent, size = 82, testID }: AccuracyRingProps) 
         />
       </Svg>
 
-      <Text style={{ fontSize: 20 }} className="font-ui-extrabold text-primary">
+      {/* Scales with the ring: 20 at the default 82, so "100%" stays inside the band. */}
+      <Text style={{ fontSize: Math.round(size * 0.24) }} className="font-ui-extrabold text-primary">
         {`${value}%`}
       </Text>
     </View>

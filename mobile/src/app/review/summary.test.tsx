@@ -1,7 +1,7 @@
-import { fireEvent, render, screen } from '@testing-library/react-native';
+import { act, fireEvent, render, screen } from '@testing-library/react-native';
 import { router } from 'expo-router';
 
-import ReviewSummaryScreen from './summary';
+import ReviewSummaryScreen, { CLIP_MS } from './summary';
 
 const mockSessionSummary = {
   domainCounts: { radical: 0, kanji: 8, vocabulary: 5, grammar: 2 },
@@ -20,8 +20,9 @@ jest.mock('expo-router', () => ({
   router: { dismissAll: jest.fn(), canDismiss: jest.fn(), replace: jest.fn() },
 }));
 
+let mockReducedMotion = true;
 jest.mock('@/data/hooks/useReducedMotion', () => ({
-  useReducedMotion: () => ({ reducedMotion: true }),
+  useReducedMotion: () => ({ reducedMotion: mockReducedMotion }),
 }));
 
 jest.mock('@/providers/ReviewSessionProvider', () => ({
@@ -34,9 +35,25 @@ jest.mock('@/data/hooks/useShadowMode', () => ({
 
 describe('ReviewSummaryScreen', () => {
   beforeEach(() => {
+    mockReducedMotion = true;
     mockShadowModeEnabled = false;
     mockSessionSummary.goalPercent = 120;
     mockSessionSummary.slipped = [];
+  });
+
+  it('shows the cards and Done only after Alpi finishes the clip', () => {
+    mockReducedMotion = false;
+    jest.useFakeTimers();
+    render(<ReviewSummaryScreen />);
+
+    expect(screen.getByText('Session complete')).toBeTruthy();
+    expect(screen.queryByText('13 of 15 right the first time')).toBeNull();
+    expect(screen.queryByLabelText('Done, return to home')).toBeNull();
+
+    act(() => jest.advanceTimersByTime(CLIP_MS));
+    expect(screen.getByText('13 of 15 right the first time')).toBeTruthy();
+    expect(screen.getByLabelText('Done, return to home')).toBeTruthy();
+    jest.useRealTimers();
   });
 
   it('never renders streak UI (R2 / UX-DR27)', () => {
