@@ -29,6 +29,8 @@ type ContentListRowProps = {
   trailing?: React.ReactNode;
   /** Names the type on its own pill, where the caption does not already say it. */
   showTypeBadge?: boolean;
+  /** Greys the row out but keeps it pressable — e.g. a burned item. */
+  dimmed?: boolean;
   onPress: () => void;
   accessibilityLabel: string;
   testID?: string;
@@ -67,6 +69,7 @@ export function ContentListRow({
   trailingTestID,
   trailing,
   showTypeBadge = false,
+  dimmed = false,
   onPress,
   accessibilityLabel,
   testID,
@@ -80,7 +83,10 @@ export function ContentListRow({
       accessibilityLabel={accessibilityLabel}
       onPress={onPress}
       testID={testID}
-      className="min-h-[56px] flex-row items-stretch border-b border-border bg-surface">
+      className={cn(
+        'min-h-[56px] flex-row items-stretch border-b border-border bg-surface',
+        dimmed && 'opacity-50',
+      )}>
       <View testID={testID ? `${testID}-edge` : undefined} className={cn('w-[5px]', accent.edge)} />
 
       <View className="flex-1 flex-row items-center gap-space-sm px-space-md py-space-sm">

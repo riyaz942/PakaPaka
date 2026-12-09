@@ -8,7 +8,9 @@ import {
   __mockResetSqlite,
   __mockSetItems,
   __mockSetLevelJlptEquivalence,
+  __mockSetItemStudyStatuses,
   __mockSetReadingPassages,
+  __mockSetSrsStates,
 } from '../../../__mocks__/expo-sqlite';
 
 import {
@@ -112,6 +114,43 @@ describe('LevelDetailScreen', () => {
     expect(screen.getByTestId('level-detail-passage-200')).toBeTruthy();
     expect(screen.queryByTestId('level-detail-item-1')).toBeNull();
     expect(screen.queryByTestId('level-detail-item-3')).toBeNull();
+  });
+
+  it('shows each item\'s stage, Known or Not started, and greys out burned and known items', async () => {
+    const srsRow = (itemId: number, stage: string) => ({
+      item_id: itemId,
+      stability: 5,
+      difficulty: 5,
+      due_date: '2026-01-01T00:00:00.000Z',
+      fsrs_state: 'review',
+      reps: 4,
+      lapses: 0,
+      is_burned: stage === 'burned' ? 1 : 0,
+      srs_stage_label: stage,
+      updated_at: '2026-01-01T00:00:00.000Z',
+    });
+    __mockSetSrsStates('user.db', [srsRow(21, 'guru'), srsRow(22, 'burned')]);
+    __mockSetItemStudyStatuses('user.db', [
+      // Burning in review also marks the item known; it must still read Burned.
+      { item_id: 22, status: 'known', updated_at: '2026-01-01T00:00:00.000Z' },
+      { item_id: 23, status: 'known', updated_at: '2026-01-01T00:00:00.000Z' },
+    ]);
+
+    render(<LevelDetailScreen />);
+    await waitFor(() => expect(screen.getByTestId('level-detail-item-21-stage')).toBeTruthy());
+
+    expect(screen.getByText('Guru')).toBeTruthy();
+    expect(screen.getByText('Burned')).toBeTruthy();
+    expect(screen.queryByTestId('level-detail-item-20-stage')).toBeNull();
+    expect(screen.getByTestId('level-detail-item-20-status')).toHaveTextContent('Not started');
+    expect(screen.getByTestId('level-detail-item-23-status')).toHaveTextContent('Known');
+    expect(screen.getByTestId('level-detail-item-23').props.className).toContain('opacity-50');
+    expect(screen.getByTestId('level-detail-item-20').props.className).not.toContain('opacity-50');
+    expect(screen.getByTestId('level-detail-item-22').props.className).toContain('opacity-50');
+    expect(screen.getByTestId('level-detail-item-21').props.className).not.toContain('opacity-50');
+
+    fireEvent.press(screen.getByTestId('level-detail-item-22'));
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/item/[id]', params: { id: '22' } });
   });
 
   it('an item row pushes the root /item/{id} route', async () => {
