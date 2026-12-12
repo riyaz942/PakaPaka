@@ -3,7 +3,11 @@ import type { SQLiteDatabase } from 'expo-sqlite';
 import type { ImportPreview, ImportSummary, MappedImportItem } from '@/core/import/import.types';
 import { mapAnkiCards } from '@/core/import/ankiMapper';
 import { mapBunproGrammarItems } from '@/core/import/bunproMapper';
-import { mapWaniKaniAssignments } from '@/core/import/wanikaniMapper';
+import {
+  mapWaniKaniAssignments,
+  matchWaniKaniSubjects,
+  type CurriculumItemForm,
+} from '@/core/import/wanikaniMapper';
 import { getExternalIdMappings } from '@/data/curriculum/externalIdMappingRepository';
 import {
   cleanupAnkiImportFile,
@@ -11,9 +15,9 @@ import {
   type AnkiFileReaderDeps,
 } from '@/data/import/ankiFileReader';
 import { fetchBunproGrammarProgress, type BunproClientDeps } from '@/data/import/bunproClient';
-import { fetchWaniKaniAssignments, type WaniKaniClientDeps } from '@/data/import/wanikaniClient';
+import { WaniKaniClient, type WaniKaniClientDeps } from '@/data/import/wanikaniClient';
 import { discardImportCredential, getImportCredential } from '@/data/user/credentialStore';
-import { bulkSetStudyStatusKnown, setStudyStatus } from '@/data/user/itemStudyStatusRepository';
+import { setStudyStatus } from '@/data/user/itemStudyStatusRepository';
 import type { AppError, Result } from '@/types/result.types';
 
 const BUNPRO_PARTIAL_IMPORT_WARNING =
@@ -39,7 +43,6 @@ export function persistMappedImportItems(
 ): Result<void, AppError> {
   try {
     const updatedAt = new Date().toISOString();
-    const burnedItemIds: string[] = [];
 
     userDb.withTransactionSync(() => {
       for (const [index, item] of mapped.entries()) {
@@ -75,15 +78,8 @@ export function persistMappedImportItems(
           updatedAt,
         );
 
-        if (item.fsrsState.isBurned) {
-          burnedItemIds.push(item.itemId);
-        } else {
-          setStudyStatus(userDb, item.itemId, 'in_progress');
-        }
-      }
-
-      if (burnedItemIds.length > 0) {
-        bulkSetStudyStatusKnown(userDb, burnedItemIds);
+        // Not bulkSetStudyStatusKnown: it opens its own transaction, and SQLite cannot nest one.
+        setStudyStatus(userDb, item.itemId, item.fsrsState.isBurned ? 'known' : 'in_progress');
       }
 
       userDb.runSync(
@@ -110,33 +106,31 @@ export function persistMappedImportItems(
   }
 }
 
+/** The WaniKani key is used for this call only and is never stored. */
 export async function previewWaniKaniImport(
   curriculumDb: SQLiteDatabase,
+  apiKey: string,
   deps: WaniKaniClientDeps = {},
 ): Promise<Result<ImportPreview, AppError>> {
-  const credentialResult = await getImportCredential('wanikani');
-  if (!credentialResult.ok) {
-    return credentialResult;
-  }
-
-  if (!credentialResult.value) {
-    return {
-      ok: false,
-      error: {
-        code: 'import_credential_missing',
-        message: 'WaniKani API key is not stored',
-        userMessage: 'Add your WaniKani API key before importing.',
-      },
-    };
-  }
-
-  const assignmentsResult = await fetchWaniKaniAssignments(credentialResult.value, deps);
+  const client = new WaniKaniClient(apiKey.trim(), deps);
+  const assignmentsResult = await client.fetchAllAssignments();
   if (!assignmentsResult.ok) {
     return assignmentsResult;
   }
 
-  const externalIds = assignmentsResult.value.map((assignment) => String(assignment.subject_id));
-  const mappingLookup = getExternalIdMappings(curriculumDb, 'wanikani', externalIds);
+  // Unstarted assignments are skipped by the mapper, so their subjects are not fetched.
+  const startedSubjectIds = assignmentsResult.value
+    .filter((assignment) => assignment.srs_stage > 0)
+    .map((assignment) => assignment.subject_id);
+  const subjectsResult = await client.fetchSubjects(startedSubjectIds);
+  if (!subjectsResult.ok) {
+    return subjectsResult;
+  }
+
+  const items = curriculumDb.getAllSync<CurriculumItemForm>(
+    'SELECT id, item_type, primary_form FROM items ORDER BY id',
+  );
+  const mappingLookup = matchWaniKaniSubjects(subjectsResult.value, items);
   const mapResult = mapWaniKaniAssignments(assignmentsResult.value, mappingLookup);
 
   return {
@@ -239,7 +233,7 @@ export async function confirmCredentialedImport(
     return persistResult;
   }
 
-  if (preview.source === 'wanikani' || preview.source === 'bunpro') {
+  if (preview.source === 'bunpro') {
     return discardImportCredential(preview.source);
   }
 
@@ -249,9 +243,10 @@ export async function confirmCredentialedImport(
 export async function runWaniKaniImport(
   userDb: SQLiteDatabase,
   curriculumDb: SQLiteDatabase,
+  apiKey: string,
   deps: WaniKaniClientDeps = {},
 ): Promise<Result<ImportSummary, AppError>> {
-  const previewResult = await previewWaniKaniImport(curriculumDb, deps);
+  const previewResult = await previewWaniKaniImport(curriculumDb, apiKey, deps);
   if (!previewResult.ok) {
     return previewResult;
   }

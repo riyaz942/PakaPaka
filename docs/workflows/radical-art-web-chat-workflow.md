@@ -16,7 +16,7 @@ A run is two asks and one manual stretch:
 
 | | Who | What |
 | --- | --- | --- |
-| **1. Build the batch** | Agent | *"Generate radical art prompts for the next `<batch-size>`."* It picks the radicals, writes one **self-contained prompt per radical** — style block and scene in a single copyable block — and saves them to a batch file. |
+| **1. Build the batch** | Agent | *"Generate radical art prompts for the next `<batch-size>`, up to level `<max-level>`."* It picks the radicals, writes one **self-contained prompt per radical** — style block and scene in a single copyable block — and saves them to a batch file. |
 | **2. Generate** | You | One **fresh chat per radical**, in whichever tool you're using. Paste that radical's whole prompt as the only message, generate, download. Leave the downloads where they land. |
 | **3. Install** | Agent | *"Images are downloaded, install them."* It collects them from `~/Downloads`, matches each to its radical, converts to WebP, installs, runs the gates, and reports. |
 | **4. Judge** | You | Open the installed images. Reply "all good", or name the slugs to redo and why. |
@@ -41,7 +41,7 @@ STYLE block.
 | --- | --- |
 | `<batch-size>` | How many radicals one run covers. Each gets its own chat, so this is purely how much you want to paste in one sitting |
 | Sessions | **One fresh chat per radical**, single message. No chat is reused, and chat history carries nothing |
-| Levels | Ladder levels, 1–60 (`level` on each radical). Run Step 0 for the live number of radicals that still need art |
+| `<max-level>` | The highest ladder level (1–60) this run may draw from. Step 0 starts at level 1 and fills the batch from the lowest levels first, up to this one |
 | Model | Any web chat tool with image generation — Gemini, ChatGPT, whatever is working well that day. Not pinned to one; switch freely between runs |
 | Style carrier | The STYLE block, embedded in every prompt. **No reference image is attached** |
 | Staging | `curriculum/_build/generate_content/web/radical-art/` (gitignored) |
@@ -53,8 +53,9 @@ no such ceiling. Pick whatever you want to sit and paste.
 
 **Text first, art second.** A radical's `mnemonic_text` must be `review_status: reviewed`
 before its art is generated — the prose ships to the learner alongside the picture, so
-the picture is drawn *from* the prose, never the other way round. Art for a level is
-blocked until that level's radical mnemonics are reviewed.
+the picture is drawn *from* the prose, never the other way round. A radical whose text is
+still a draft is skipped, and the run takes the next eligible one, so one unreviewed
+radical does not block the rest.
 
 Prerequisites: `cwebp` on PATH (`brew install webp libtiff`).
 
@@ -62,8 +63,11 @@ Prerequisites: `cwebp` on PATH (`brew install webp libtiff`).
 
 ## Step 0 — agent: pick the run's radicals
 
-Radicals are **auto-selected**, never hand-picked: the next `<batch-size>` in curriculum
-order whose mnemonic is reviewed and whose art is **missing or marked for regeneration**.
+Radicals are **auto-selected**, never hand-picked. Start at level 1 and walk up through
+`<max-level>` in curriculum order (`level`, then `sort_order`). Take the first
+`<batch-size>` radicals whose mnemonic is reviewed and whose art is **missing or marked
+for regeneration**. A batch can span levels: with `<batch-size>` 5, if level 1 has 3
+left and level 2 has plenty, the batch is 3 from level 1 and 2 from level 2.
 The mark is `visual_mnemonic_url` in the radical's sidecar `_meta.regenerate` list (see
 "Marking art for regeneration" below). From the repo root:
 
@@ -72,19 +76,20 @@ python3 - <<'PY'
 import json, os, sys
 sys.path.insert(0, 'curriculum/_build')
 from regenerate import marked
-LEVEL, BATCH_SIZE = 6, 5   # LEVEL: one ladder level, 1-60
+MAX_LEVEL, BATCH_SIZE = 6, 5   # MAX_LEVEL: highest ladder level to draw from, 1-60
 redo = set(marked('radicals', 'visual_mnemonic_url'))
 items = json.load(open('curriculum/radicals/items.json'))['items']
-todo = [i for i in items
-        if i['level'] == LEVEL
+todo = sorted((i for i in items
+        if i['level'] <= MAX_LEVEL
         and i.get('_meta', {}).get('review_status') == 'reviewed'
         and i.get('visual_mnemonic_url')
         and (i['slug'] in redo
-             or not os.path.exists(os.path.join('mobile/assets', i['visual_mnemonic_url'])))]
-print(f'{len(todo)} level {LEVEL} radicals need art ({sum(i["slug"] in redo for i in todo)} marked for regeneration)\n')
+             or not os.path.exists(os.path.join('mobile/assets', i['visual_mnemonic_url'])))),
+              key=lambda i: (i['level'], i['sort_order']))
+print(f'{len(todo)} radicals up to level {MAX_LEVEL} need art ({sum(i["slug"] in redo for i in todo)} marked for regeneration)\n')
 for i in todo[:BATCH_SIZE]:
     tag = '  [REGENERATE]' if i['slug'] in redo else ''
-    print(f"--- {i['slug']}  {i['primary_form']}  ({i['meaning']}){tag}")
+    print(f"--- L{i['level']}  {i['slug']}  {i['primary_form']}  ({i['meaning']}){tag}")
     print(f"    install to: mobile/assets/{i['visual_mnemonic_url']}")
     print(i['mnemonic_text'], '\n')
 PY
@@ -100,11 +105,12 @@ prompt can avoid it.
 radical that moves to another level keeps its art. Select on that field and on whether the
 file it names exists.
 
-If it selects nothing, that level's mnemonics aren't reviewed yet, or every reviewed radical already has art and none is marked — stop and say so. If it
-selects fewer than `<batch-size>`, the level is running out; use what it found.
+If it selects nothing, the radicals up to `<max-level>` are either not reviewed yet or all have art with none marked — stop and say so. If it
+selects fewer than `<batch-size>`, the levels up to `<max-level>` are running out; use what it found.
 
 Auto-selection is what makes stopping and resuming free: the next run picks up exactly
-where the last one left off, with no list to keep.
+where the last one left off (installed radicals drop out of the next run's list), with
+no list to keep.
 
 ## Step 1 — agent: write the scene prompts
 
@@ -129,13 +135,15 @@ thumbnail size. Stay faithful to the prose; the learner reads both.
 
 **Work out the shape before writing the scene.** Read `primary_form` and note its
 skeleton first — how many strokes, which are long and which short, vertical, horizontal
-or diagonal, where they touch and where they deliberately don't. Then bend the scene so
-the subject's own lines land on that skeleton: pose the figure, tilt the object, re-stack
-the props, swap in a different member of the same family. Bending is expected, not a
-liberty — the mnemonic prose decides *what* is in the picture, the radical's shape decides
-*how it is arranged*, and when the two pull against each other the arrangement wins.
-Absurd is fine and always was; a charming scene that doesn't trace the shape is a failed
-image, however good it looks.
+or diagonal, where they touch and where they deliberately don't. Then arrange the scene
+so its overall layout *echoes* that skeleton: the long lines fall where the long strokes
+are, the parts sit where the parts are. **Close to the shape, not an exact copy.** Every
+object must still look like a real thing in a believable pose — a kid has two legs, a
+pencil is held by a hand or lies on a surface. Never cut, merge or deform an object to hit
+a stroke exactly, and never map a small stroke to an object that has no reason to be
+there. When the shape and a natural scene pull against each other, keep the scene natural
+and let the shape be approximate. An image that is only the shape coloured in is a failed
+image.
 
 Hard rules for writing scene prompts:
 
@@ -148,8 +156,8 @@ Hard rules for writing scene prompts:
   what the objects *are* — a striding figure's legs, a tree's roots — not through a drawn
   sign. Don't say "the character", "kanji", "Japanese", or "strokes" as writing.
 - **Say where things sit** wherever the position *is* the shape — "three drops stacked
-  down the left edge, none touching", "one long horizontal arm with two short strokes
-  hanging under it". That is the stroke layout and it has to be stated. Framing that
+  down the left edge, none touching", "arms stretched out flat to both sides". Give the
+  rough layout of the main parts only; do not describe every small stroke. Framing that
   isn't carrying a stroke — camera angle, lighting, what's in the background — leave
   alone.
 - One subject. Name at most two supporting props, and say they're drawn smaller.
@@ -176,8 +184,8 @@ can be pasted into a fresh chat as a single message with nothing sent before it.
 
 Extract the STYLE block from this file's appendix rather than retyping it; retyping is how
 rules go missing. Then write
-`curriculum/_build/generate_content/web/radical-art/<level-dir>-batch.md` with one section per
-radical (`<level-dir>` is `level-` and two digits, so level 6 is `level-06`):
+`curriculum/_build/generate_content/web/radical-art/up-to-level-<NN>-batch.md` with one section per
+radical (`<NN>` is `<max-level>` in two digits, so max level 6 is `up-to-level-06`; a new run overwrites the old file):
 
     ## sanzui
 
@@ -334,8 +342,9 @@ acceptable images and keep bad ones. A re-roll round costs one chat; a wrong ima
 
 The checklist is yours:
 
-- [ ] **Is the stroke shape actually readable in the picture?** Not "is it a nice
-      drawing" — can you trace the radical's shape in the subject's main lines?
+- [ ] **Does the shape come through, and does the scene still look real?** Squinted at,
+      the main lines should recall the radical. Unsquinted, every object should look
+      like a real thing — no one-legged kid, no object that is only a stroke coloured in.
 - [ ] **Does it match the `mnemonic_text`?** The learner reads both. A picture that
       contradicts the prose is worse than no picture.
 - [ ] **Does it belong to the set?** Same line weight, same solid fills, same palette,
@@ -406,6 +415,7 @@ than assuming it.
 | Whole batch is stiff, cluttered or off-mnemonic | Scene prompts over-specified — too many clauses about angles, framing and omissions | Rewrite shorter, one paragraph, and re-roll |
 | Subject looks like nothing in particular | Heading line missing the radical's character — words alone can't pin an abstract radical down | Put `primary_form` back in the heading and re-roll |
 | Good drawing, but you can't trace the radical in it | Scene was written straight from the mnemonic prose and never bent onto the stroke skeleton | Rewrite the scene around the shape — repose, tilt or re-stack the subject — and re-roll |
+| Image is the radical's outline coloured in; objects are unnatural (a one-legged kid, a pencil floating with a dash) | Scene mapped every small stroke to an object, so the model copied the glyph instead of drawing a scene | Rewrite the scene as a real moment with only the rough layout of the main parts; drop per-stroke objects and re-roll |
 | Shape is right but the subject changed — water became pipes, a tree became scaffolding | Asked to match the shape, the model swapped in an object that bends more easily instead of reposing the one it was given | Re-roll in a **fresh** chat with the scene rewritten so the named subject itself lands on the shape; never ask a chat to "fix the shape" of an image it already drew |
 | The character is drawn as a glyph or label | Character moved out of the heading into the prose as an instruction | Return it to the heading; naming it inline reads as "draw this" |
 | WebP over 80 KB | Grain in nominally flat fills | Re-roll for flatter art; don't lower quality |
@@ -415,8 +425,8 @@ than assuming it.
 
 You are generating illustrations for a Japanese-learning app. They are mnemonic
 images for *radicals* — the shape-components kanji are built from. Each image has
-one job: make the learner remember a specific written shape by seeing a scene whose
-composition traces that shape.
+one job: make the learner remember a specific written shape by seeing a natural,
+real-looking scene whose composition resembles that shape.
 
 Hold this style fixed for every image in this conversation:
 
@@ -438,17 +448,16 @@ Hold this style fixed for every image in this conversation:
   at 140 pixels tall on a phone. If a detail disappears at thumbnail size, remove it.
 - **Nothing that isn't asked for.** Draw only what the scene describes. No extra props,
   no decorative objects, no incidental details.
-- **The shape is the point:** the subject's main lines must trace the stroke shape
-  described in each prompt, at roughly the same angles and proportions, including which
-  strokes touch and which stay separate. Squinted at, the finished image should read as
-  the character shown in the scene's heading — same skeleton, same proportions — drawn
-  out of the scene's own objects. The shape must be carried by the *drawn strokes*
-  of the subject itself — never by the boundary between two colour fields. If the scene as
-  written won't sit on that shape, change the pose, tilt or arrangement until it does —
-  the shape is fixed, the staging is not. An odd or absurd pose in service of the shape is
-  correct; a natural pose that loses the shape is wrong. Get the shape right first, then
-  make the scene charming.
-- **Keep the subject the scene names.** Reposing, tilting or re-stacking it onto the shape
+- **Echo the shape, keep it real:** arrange the scene so its main lines roughly follow
+  the character shown in the scene's heading — the big parts in the right places, the
+  long lines where the long strokes are. Close to the shape is enough; it does not have
+  to match stroke for stroke. Every object must still look like a real, recognisable
+  thing in a believable pose: people and animals keep all their limbs, objects keep
+  their normal form, and nothing is cut, merged or deformed just to copy a stroke. Do
+  not simply draw the character's outline and colour it in. If matching the shape
+  exactly would make the scene unnatural, keep the scene natural and let the shape be
+  approximate.
+- **Keep the subject the scene names.** Posing or arranging it naturally toward the shape
   is expected; substituting a different object or material because it bends more easily is
   not. If the scene says water, the shape has to be traced in water — not in pipework that
   happens to have the right silhouette.

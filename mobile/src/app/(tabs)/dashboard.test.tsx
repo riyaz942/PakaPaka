@@ -390,17 +390,18 @@ describe('HomeScreen', () => {
 
     expect(screen.getByTestId('import-nudge-card')).toBeTruthy();
     fireEvent.press(screen.getByTestId('import-nudge-open'));
-    expect(mockRouterPush).toHaveBeenCalledWith('/settings');
+    expect(mockRouterPush).toHaveBeenCalledWith('/onboarding/import');
   });
 
-  it('hides the import nudge on web, where WaniKani, Bunpro and Anki import is not offered', () => {
+  it('shows a WaniKani-only import nudge on web', () => {
     setPlatform('web');
     mockImportCount = 0;
     // A recent backup, so the web backup nudge does not take the slot first.
     mockLastBackedUpAt = new Date().toISOString();
     render(<HomeScreen />);
 
-    expect(screen.queryByTestId('import-nudge-card')).toBeNull();
+    expect(screen.getByTestId('import-nudge-card')).toBeTruthy();
+    expect(screen.getByText('Coming from WaniKani?')).toBeTruthy();
   });
 
   it('curriculum update card outranks the import nudge', () => {

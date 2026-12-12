@@ -4,6 +4,7 @@ import { SectionList, Text, View } from 'react-native';
 
 import { ContentListRow } from '@/components/common/ContentListRow';
 import { ScreenHeader } from '@/components/common/ScreenHeader';
+import { SRSStagePill } from '@/components/common/SRSStageIndicator';
 import { LevelDetailSummary } from '@/components/engagement';
 import {
   LEVEL_CATEGORY_LABELS,
@@ -23,6 +24,8 @@ import {
 import { useDatabase } from '@/data/hooks/useDatabase';
 import { useLevelContents } from '@/data/hooks/useLevelContents';
 import { pickActiveLevel } from '@/data/level/levelGate';
+import { listKnownItemIds } from '@/data/user/itemStudyStatusRepository';
+import { getSrsStatesForItems } from '@/data/user/srsStateRepository';
 import { useSync } from '@/providers/SyncProvider';
 
 const WIDE_MAX_WIDTH = 1100;
@@ -115,6 +118,10 @@ export default function LevelDetailScreen() {
   const jlptLabel = jlptLabelForLevel(jlptRows, level);
   const state = levelState(level, activeLevel ?? 1, completedLevels);
   const canMakeActive = state !== 'completed' && state !== 'active';
+  // Read on every render so a refetch (focus, sync) also refreshes the stages; batched queries.
+  const itemIds = Object.values(itemsByType).flatMap((items) => items.map((item) => item.id));
+  const stateByItemId = getSrsStatesForItems(userDb, itemIds);
+  const knownIds = listKnownItemIds(userDb, itemIds);
 
   const summaryBlock = (
     <LevelDetailSummary
@@ -149,23 +156,40 @@ export default function LevelDetailScreen() {
           {section.title}
         </Text>
       )}
-      renderItem={({ item: row }) =>
-        row.kind === 'item' ? (
-          <ContentListRow
-            rowType={row.item.itemType}
-            glyph={row.item.primaryForm}
-            title={row.item.meaning}
-            caption={LEVEL_CATEGORY_LABELS[row.item.itemType]}
-            onPress={() =>
-              router.push({
-                pathname: '/item/[id]',
-                params: { id: row.item.id },
-              } as Href)
-            }
-            accessibilityLabel={`${LEVEL_CATEGORY_LABELS[row.item.itemType]}: ${row.item.primaryForm}, ${row.item.meaning}`}
-            testID={`level-detail-item-${row.item.id}`}
-          />
-        ) : (
+      renderItem={({ item: row }) => {
+        if (row.kind === 'item') {
+          // Burning also marks an item known, so Burned wins; otherwise a known item is never
+          // reviewed, so "Known" wins over any stage it still has.
+          const srsStage = stateByItemId.get(row.item.id)?.srsStageLabel;
+          const known = srsStage !== 'burned' && knownIds.has(row.item.id);
+          const stage = known ? undefined : srsStage;
+          const statusLabel = known ? 'Known' : stage ? undefined : 'Not started';
+          return (
+            <ContentListRow
+              rowType={row.item.itemType}
+              glyph={row.item.primaryForm}
+              title={row.item.meaning}
+              caption={LEVEL_CATEGORY_LABELS[row.item.itemType]}
+              trailing={
+                stage ? (
+                  <SRSStagePill stage={stage} testID={`level-detail-item-${row.item.id}-stage`} />
+                ) : undefined
+              }
+              trailingLabel={statusLabel}
+              trailingTestID={`level-detail-item-${row.item.id}-status`}
+              dimmed={known || stage === 'burned'}
+              onPress={() =>
+                router.push({
+                  pathname: '/item/[id]',
+                  params: { id: row.item.id },
+                } as Href)
+              }
+              accessibilityLabel={`${LEVEL_CATEGORY_LABELS[row.item.itemType]}: ${row.item.primaryForm}, ${row.item.meaning}, ${stage ?? statusLabel?.toLowerCase()}`}
+              testID={`level-detail-item-${row.item.id}`}
+            />
+          );
+        }
+        return (
           <ContentListRow
             rowType="passage"
             title={row.passage.title}
@@ -179,8 +203,8 @@ export default function LevelDetailScreen() {
             accessibilityLabel={`Passage: ${row.passage.title}, ${row.passage.questionCount} questions`}
             testID={`level-detail-passage-${row.passage.id}`}
           />
-        )
-      }
+        );
+      }}
     />
   );
 

@@ -45,6 +45,7 @@ const grammarRule: GrammarRule = {
   explanationMarkdown: null,
   cautionNotes: [],
   uses: [],
+  readOnce: false,
 };
 
 const exampleSentences: ExampleSentence[] = [
@@ -187,5 +188,19 @@ describe('GrammarDetail — content-not-generated placeholders', () => {
 
     expect(screen.getByTestId('grammar-example-placeholder')).toBeTruthy();
     expect(screen.getByText('Examples coming soon')).toBeTruthy();
+  });
+
+  it('shows no mnemonic or examples placeholder on a read-once overview card', () => {
+    render(
+      <GrammarDetail
+        item={{ ...baseItem, mnemonicText: null }}
+        acceptedAnswers={acceptedAnswers}
+        grammarRule={{ ...grammarRule, readOnce: true }}
+        exampleSentences={[]}
+      />,
+    );
+
+    expect(screen.queryByTestId('grammar-mnemonic-placeholder')).toBeNull();
+    expect(screen.queryByTestId('grammar-example-placeholder')).toBeNull();
   });
 });

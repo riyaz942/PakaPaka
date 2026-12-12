@@ -164,17 +164,16 @@ describe('WelcomeScreen', () => {
       expect(screen.getByText('Anki (.apkg)')).toBeTruthy();
     });
 
-    it('hides the pills on web, where only a backup restore is possible', async () => {
+    it('shows only the WaniKani pill on web', async () => {
       Object.defineProperty(Platform, 'OS', { value: 'web', configurable: true });
       const db = await createUserDb();
       renderWelcomeScreen(db);
 
-      expect(screen.queryByText('WaniKani API')).toBeNull();
+      expect(screen.getByText('WaniKani API')).toBeTruthy();
       expect(screen.queryByText('Bunpro')).toBeNull();
       expect(screen.queryByText('Anki (.apkg)')).toBeNull();
       expect(screen.getByTestId('path-import')).toBeTruthy();
-      expect(screen.queryByText(/WaniKani/)).toBeNull();
-      expect(screen.getByText(/backup/i)).toBeTruthy();
+      expect(screen.getByText(/restore a backup/i)).toBeTruthy();
     });
   });
 

@@ -2,6 +2,7 @@ import React from 'react';
 import { Text, View } from 'react-native';
 import Animated, { ZoomIn } from 'react-native-reanimated';
 
+import { FadeSlideIn } from '@/components/common/FadeSlideIn';
 import { Icon } from '@/components/common/Icon';
 import { MascotCelebration, type MascotPose } from '@/components/common/MascotCelebration';
 import { soft } from '@/constants/motion';
@@ -42,17 +43,19 @@ export function SessionCompleteHeader({ title, caption, testID, mascot }: Sessio
         <Animated.View entering={soft(ZoomIn)}>{disc}</Animated.View>
       )}
 
-      <Text
-        accessibilityRole="header"
-        className="mt-space-md text-center text-title-lg font-ui-semibold text-primary">
-        {title}
-      </Text>
-
-      {caption ? (
-        <Text className="mt-space-xs text-center text-caption font-ui-medium tabular-nums text-muted">
-          {caption}
+      <FadeSlideIn index={4} className="items-center">
+        <Text
+          accessibilityRole="header"
+          className="mt-space-md text-center text-title-lg font-ui-semibold text-primary">
+          {title}
         </Text>
-      ) : null}
+
+        {caption ? (
+          <Text className="mt-space-xs text-center text-caption font-ui-medium tabular-nums text-muted">
+            {caption}
+          </Text>
+        ) : null}
+      </FadeSlideIn>
     </View>
   );
 }

@@ -1,0 +1,38 @@
+# Animating Alpi from a storyboard
+
+Keep all three existing storyboards. Daily Welcome already has a working animation to show how its poses connect. Perfect Review and Review Complete each need a short motion note alongside the art. A rough extra pose is worthwhile where a hoof changes grip or takes weight. The four finished drawings can stay as they are.
+
+## Notes for the existing boards
+
+| Board | What the drawings establish | What to carry into animation |
+| --- | --- | --- |
+| [Daily Welcome](alpi-daily-welcome/storyboard.png) | Leftward run with an open profile smile, skid and recognition, two waves toward the viewer, rightward exit with a wink. | Use the finished clip as the timing reference. The four panels depict moments within the action. Frame 12 is already airborne, frame 42 is mid-wave, and the actual last frame is empty. [Preview](alpi-daily-welcome/alpi-daily-welcome.gif) · [Same-scale pose comparison](alpi-daily-welcome/pose-comparison.jpg) |
+| [Perfect Review](alpi-perfect-review/storyboard.png) | Alpi spots an overhead star, hugs it with both forehooves, turns upside down with it, then stands with the star raised on screen-right. | Add a curved arrow showing the intended somersault direction and mark takeoff, apex and first hoof contact. A useful staging choice is to keep the star against the chest through the turn, land with a small compression, then release the screen-left grip and lift the star. Sketch the landing with the hooves and star visible if adding one drawing. The final star-raised pose is a good reduced-motion still. |
+| [Review Complete](alpi-review-complete/storyboard.png) | Alpi struggles with a wobbling stack, steadies it, wipes the brow with the stack on the floor at screen-left, then winks and gives a thumbs-up. | Add a set-down between panels 2 and 3. Show the stack touching the floor while the forehooves still grip it. Then release and lift the wiping hoof. Keep the stack’s count and dimensions consistent as its top pieces settle. In the final pose the **screen-right eye winks and the screen-right hoof gives the thumbs-up**. That pose also works as the still. |
+
+Both review boards show Alpi upright on the hind legs. Start by posing that stance from the boards. It needs a different shoulder height, supporting footprint and foreleg reach from the four-legged Daily Welcome rig. Allow for star pupils and tears in Perfect Review. Review Complete needs a strained mouth, a tongue, sweat drops and a thumbs-up hoof.
+
+## What saved rework on Daily Welcome
+
+1. **Match the pose before tuning motion.** Assemble a still for each key drawing. Compare the render and board at one scale on one ground line. Check the width of the head against the torso, the ear bases, pupil centres, nose, scarf tip and supporting hooves. Fitting every crop to the same box hides proportion errors. Use the board as the reference for the assembled character and the parts sheet for the actual curves and colours. [Parts sheet](alpi-rig/parts.png) · [Comparison example](alpi-daily-welcome/pose-comparison.jpg)
+
+2. **Give the face a single timing sheet.** Record the head angle, screen-left eye, screen-right eye and muzzle together at each change. A profile smile in the first board shows one lip and a tongue. The closed frontal smile from the atlas read as the wrong expression even when placed at the nose. On frame 21 the head turns and *both* wide eyes must already be visible. Scrub the frame before, the switch itself and the following frames. Use the same check when star pupils become closed eyes or when the wink begins. [Face poses and profile mouth](alpi-daily-welcome/build_welcome.py)
+
+3. **Draw contacts before choosing easing.** Mark the hoof that bears weight, its position on the floor, and the frame it releases. For the welcome run, close the spacing as the body compresses, accelerate out of the push, carry the body in an arc and stagger the next two hoof contacts. Match velocity across adjoining travel curves so Alpi keeps moving through the intermediate keys. Let ears, tail and scarf catch up after the body. In Review Complete, apply the same principle to the stack. Once the bottom touches the floor, it stays put while the body rises.
+
+4. **Keep volume through bends and turns.** Pin the foreleg at the shoulder, bend at the wrist and keep the hoof rigid. Shortening the whole leg made it look like a stump on the exit. To change facing, move the head and pupils first, pass through a front view, shift weight and let the far leg pass behind the chest. Squeezing the entire rig through zero width produced the paper-flip effect. In Perfect Review, keep the star’s grip points fixed relative to the hooves during the airborne rotation. Keep 学ぶ attached to the scarf and readable again on landing. [Joint, depth and travel tracks](alpi-daily-welcome/build_welcome.py)
+
+## Brief for generating a new board
+
+Supply the parts sheet and one finished Alpi pose as visual references. Fill in the bracketed details for the next clip. A short note under a panel is enough for timing or contact information.
+
+> Draw [action] in [number] panels using the same camera, character scale and floor line. Show the whole silhouette, including ear tips, hooves and the prop at its highest point. Preserve Alpi’s cream fleece, dark-brown outline, hoof shape and purple 学ぶ bandana. For each beat, specify the facing direction, each visible eye, the mouth shape, the supporting hoof and who holds the prop. Mark [quick action], [held expression] and [settle]. Show the pose immediately before or after [difficult turn, landing or release]. Identify what remains on screen at the end and which pose should be the reduced-motion still.
+
+Keep timing labels, arrows and registration marks outside the character silhouette. Compose sparkles, sweat, motion lines and dust as separate, simple vector shapes. This leaves clean outlines to compare and lets the effects follow the action in playback.
+
+## Build and playback checks
+
+- Start with the existing transparent cuts. When adding a part, remove the connected exterior white so eye glints and scarf lettering survive. Trace flat colours, place the pivot at the joint and overlap the wool there. Preview the resting and most extended poses on a tinted background to expose gaps. [Cut parts](alpi-daily-welcome/parts/) · [Trace script](alpi-daily-welcome/trace_parts.py)
+- Make a rough playback with Alpi and the prop first. Watch once at phone size and normal speed for weight, rhythm and a readable held expression. Then step through grip changes, face switches, landings and changes in which limb is in front. Add secondary motion and accents once those beats read.
+- Daily Welcome used transparent, shape-only Lottie 5.7.4 at 1600 × 800 and 30 fps. Its 75 frames occupy **0–74** with an exclusive out-point of **75**. Choose the duration and end hold for each new celebration. Daily Welcome reached 488,677 bytes, so measure the JSON early if the next clip shares its 500 KB budget. Reuse static paths and transforms, and reserve animated path vertices for visible bends.
+- Adapt the renderer to the new clip’s filename, frame count and expected ending. Play it to completion in lottie-web and compare every frame with the app’s dotLottie web player, including dark ink as well as transparency. A silhouette check alone misses disappearing pupils. Also inspect the integrated animation in lottie-react-native at its intended screen size. Export the chosen still from the actual render and check the GIF’s duration, last frame and single-play setting. [Playback and frame comparison](alpi-daily-welcome/render_welcome.cjs) · [Still and GIF export](alpi-daily-welcome/export_preview.py)

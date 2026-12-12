@@ -98,19 +98,11 @@ def _alternate_errors(sentence, item, other_family_forms, vocab_forms, pronoun_s
     return errors
 
 
-#: Grammar any pool sentence may use before its lesson: without these
-#: particles and the です/ます forms the first lessons cannot make a sentence.
-CORE_GRAMMAR = frozenset({
-    "wa-topic", "desu", "dewa-arimasen", "masu", "masen", "mashita", "wo", "ga",
-    "no-possessive", "ni-direction", "ni-indirect", "he-direction", "de-location",
-    "to-and", "mo-also", "ka-question",
-})
-
-
 def allowed_grammar_for(item):
     """Slugs a sentence for `item` may use: every point up to and including
-    `item` in ladder order, and CORE_GRAMMAR."""
-    return CORE_GRAMMAR | frozenset(
+    `item` in ladder order. No whitelist: the ladder orders each level so a
+    point needs only earlier ones."""
+    return frozenset(
         g["slug"] for g in context.load_grammar() if g["sort_order"] <= item["sort_order"]
     )
 

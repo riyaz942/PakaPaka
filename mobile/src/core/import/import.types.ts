@@ -15,12 +15,18 @@ export type FsrsImportState = {
   srsStageLabel: string;
 };
 
+/** The fields the import reads. The live API sends no `srs_stage_name`, and `id` is outside `data`. */
 export type WaniKaniAssignment = {
-  id: number;
   subject_id: number;
   srs_stage: number;
-  srs_stage_name: string;
   burned_at: string | null;
+};
+
+/** A WaniKani subject: `object` is radical, kanji, vocabulary or kana_vocabulary. */
+export type WaniKaniSubject = {
+  id: number;
+  object: string;
+  characters: string | null;
 };
 
 export type MappedImportItem = {

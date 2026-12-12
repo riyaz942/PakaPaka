@@ -1,6 +1,7 @@
 import { Text, View } from 'react-native';
 
 import { Button } from '@/components/common/Button';
+import { supportsThirdPartyImport } from '@/platform/capabilities';
 
 type ImportNudgeCardProps = {
   onImport: () => void;
@@ -14,7 +15,9 @@ export function ImportNudgeCard({ onImport, onDismiss }: ImportNudgeCardProps) {
       testID="import-nudge-card"
       className="rounded-radius-lg border border-border bg-surface p-space-md shadow-e1">
       <Text className="text-body font-ui-semibold text-primary">
-        Coming from WaniKani, Bunpro, or Anki?
+        {supportsThirdPartyImport()
+          ? 'Coming from WaniKani, Bunpro, or Anki?'
+          : 'Coming from WaniKani?'}
       </Text>
       <Text className="mt-space-xs text-body-sm font-ui-medium text-secondary">
         Import your review history so your queue starts where you left off.
@@ -25,7 +28,7 @@ export function ImportNudgeCard({ onImport, onDismiss }: ImportNudgeCardProps) {
             label="Import history"
             variant="secondary"
             onPress={onImport}
-            accessibilityLabel="Open import in settings"
+            accessibilityLabel="Open import"
             testID="import-nudge-open"
           />
         </View>

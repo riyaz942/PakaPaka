@@ -12,6 +12,7 @@ import {
   ActionCard,
   AtRiskSection,
   BackupNudgeCard,
+  DailyWelcome,
   GoalRing,
   ImportNudgeCard,
   LevelChangeNotice,
@@ -89,7 +90,6 @@ import { useAccount } from '@/providers/AccountProvider';
 import { useCurriculumUpdateBanner } from '@/providers/CurriculumUpdateContext';
 import { useSync } from '@/providers/SyncProvider';
 import { cn } from '@/utils/cn';
-import { supportsThirdPartyImport } from '@/platform/capabilities';
 
 /**
  * Desktop web splits Home into two columns: today's work on the left, progress
@@ -373,8 +373,7 @@ export default function HomeScreen() {
       }
       try {
         setShowImportNudge(
-          supportsThirdPartyImport() &&
-            countImportMetadataRows(userDb) === 0 &&
+          countImportMetadataRows(userDb) === 0 &&
             isOnboardingCompleted(userDb),
         );
       } catch {
@@ -750,7 +749,7 @@ export default function HomeScreen() {
           ) : !isLoading && showImportNudge && !importNudgeDismissed ? (
             <FadeSlideIn key="import-nudge" index={1} exit>
               <ImportNudgeCard
-                onImport={() => router.push('/settings')}
+                onImport={() => router.push('/onboarding/import')}
                 onDismiss={() => setImportNudgeDismissed(true)}
               />
             </FadeSlideIn>
@@ -785,6 +784,8 @@ export default function HomeScreen() {
           ) : (
             sections.map((section) => section.node)
           )}
+          {/* Last child, so Alpi runs over the header and the first cards. */}
+          <DailyWelcome />
         </ScrollView>
       </SafeAreaView>
     </View>

@@ -1,5 +1,6 @@
 import { Text, View } from 'react-native';
 
+import { FadeSlideIn } from '@/components/common/FadeSlideIn';
 import { GlyphText } from '@/components/common/GlyphText';
 import { Icon } from '@/components/common/Icon';
 import { AccuracyRing } from '@/components/engagement/AccuracyRing';
@@ -70,53 +71,57 @@ export function SessionSummaryCard({
 
   return (
     <View className="gap-space-sm">
-      <View
-        accessible
-        accessibilityLabel={`First-try accuracy: ${correctCount} of ${itemsReviewed} right the first time`}
-        className="flex-row items-center gap-space-md rounded-radius-xl border border-border bg-surface p-space-lg shadow-e1">
-        <AccuracyRing percent={accuracy} testID="session-accuracy-ring" />
-        <View className="flex-1">
-          <Text className="text-body font-ui-semibold text-primary">First-try accuracy</Text>
-          <Text className="mt-space-xs text-caption font-ui-medium tabular-nums text-muted">
-            {`${correctCount} of ${itemsReviewed} right the first time`}
-          </Text>
-        </View>
-      </View>
-
-      {goalPercent !== null ? (
+      <FadeSlideIn index={0}>
         <View
           accessible
-          accessibilityLabel={`Goal contribution: this session added ${Math.round(goalDeltaPercent ?? 0)} percent. ${goalStateLine(goalPercent)}`}
-          testID="session-goal-state"
-          className="gap-space-sm rounded-radius-xl border border-border bg-surface p-space-lg shadow-e1">
-          {/* A plain surface like the accuracy card: jade stays on the bar, so
-              the card does not compete with the Done button below. */}
-          <Text className="text-caption font-ui-medium text-muted">
-            Goal contribution
-          </Text>
-          <View className="flex-row items-baseline gap-space-sm">
-            {goalDeltaPercent !== null ? (
-              <Text className="text-title-lg font-ui-semibold tabular-nums text-primary">
-                {`+${Math.round(goalDeltaPercent)}%`}
-              </Text>
-            ) : null}
-            <Text className="text-body font-ui-medium tabular-nums text-secondary">
-              {goalStateLine(goalPercent)}
+          accessibilityLabel={`First-try accuracy: ${correctCount} of ${itemsReviewed} right the first time`}
+          className="flex-row items-center gap-space-sm rounded-radius-lg border border-border bg-surface px-space-md py-space-sm shadow-e1">
+          <AccuracyRing percent={accuracy} size={48} testID="session-accuracy-ring" />
+          <View className="flex-1">
+            <Text className="text-body-sm font-ui-semibold text-primary">First-try accuracy</Text>
+            <Text className="mt-space-xs text-caption font-ui-medium tabular-nums text-muted">
+              {`${correctCount} of ${itemsReviewed} right the first time`}
             </Text>
           </View>
-          {/* The bar fills against the goal itself, so a beaten goal reads as a
-              full bar rather than running off the card. */}
-          <View className="h-2 overflow-hidden rounded-radius-full bg-surface-elevated">
-            <View
-              testID="session-goal-bar-fill"
-              style={{ width: `${clampedGoal}%` }}
-              className="h-full rounded-radius-full bg-brand-500"
-            />
-          </View>
         </View>
+      </FadeSlideIn>
+
+      {goalPercent !== null ? (
+        <FadeSlideIn index={1}>
+          <View
+            accessible
+            accessibilityLabel={`Goal contribution: this session added ${Math.round(goalDeltaPercent ?? 0)} percent. ${goalStateLine(goalPercent)}`}
+            testID="session-goal-state"
+            className="gap-space-xs rounded-radius-lg border border-border bg-surface px-space-md py-space-sm shadow-e1">
+            {/* A plain surface like the accuracy card: jade stays on the bar, so
+              the card does not compete with the Done button below. */}
+            <Text className="text-caption font-ui-medium text-muted">
+              Goal contribution
+            </Text>
+            <View className="flex-row items-baseline gap-space-sm">
+              {goalDeltaPercent !== null ? (
+                <Text className="text-body-lg font-ui-semibold tabular-nums text-primary">
+                  {`+${Math.round(goalDeltaPercent)}%`}
+                </Text>
+              ) : null}
+              <Text className="text-body-sm font-ui-medium tabular-nums text-secondary">
+                {goalStateLine(goalPercent)}
+              </Text>
+            </View>
+            {/* The bar fills against the goal itself, so a beaten goal reads as a
+              full bar rather than running off the card. */}
+            <View className="h-1.5 overflow-hidden rounded-radius-full bg-surface-elevated">
+              <View
+                testID="session-goal-bar-fill"
+                style={{ width: `${clampedGoal}%` }}
+                className="h-full rounded-radius-full bg-brand-500"
+              />
+            </View>
+          </View>
+        </FadeSlideIn>
       ) : null}
 
-      <View className="flex-row gap-space-sm">
+      <FadeSlideIn index={2} className="flex-row gap-space-sm">
         {TILE_ORDER.filter((itemType) => domainCounts[itemType] > 0).map((itemType) => {
           const accent = CONTENT_TYPE_ACCENT[itemType];
           return (
@@ -125,8 +130,8 @@ export function SessionSummaryCard({
               accessible
               accessibilityLabel={`${CONTENT_TYPE_LABEL[itemType]}: ${domainCounts[itemType]} items reviewed`}
               testID={`session-count-${itemType}`}
-              className={cn('flex-1 items-center rounded-radius-md p-space-sm', accent.soft)}>
-              <Text className={cn('text-title font-ui-semibold tabular-nums', accent.deep)}>
+              className={cn('flex-1 items-center rounded-radius-md p-space-xs', accent.soft)}>
+              <Text className={cn('text-body-lg font-ui-semibold tabular-nums', accent.deep)}>
                 {domainCounts[itemType]}
               </Text>
               <Text className={cn('text-caption font-ui-semibold', accent.deep)}>
@@ -135,23 +140,25 @@ export function SessionSummaryCard({
             </View>
           );
         })}
-      </View>
+      </FadeSlideIn>
 
       {slipped.length > 0 ? (
-        <View
-          accessible
-          accessibilityLabel={slippedLine(slipped)}
-          testID="session-slipped-note"
-          className="flex-row items-center gap-space-sm rounded-radius-md bg-feedback-incorrect-soft px-space-md py-space-sm">
-          <Icon name="weakness" size={16} strokeWidth={2} className="text-feedback-incorrect" />
-          <Text className="flex-1 text-caption font-ui-semibold text-feedback-incorrect-deep">
-            {/* The line opens on the first slipped form; it may be one no font can draw. */}
-            <GlyphText className="text-caption font-jp-bold text-feedback-incorrect-deep">
-              {slipped[0].primaryForm}
-            </GlyphText>
-            {slippedLine(slipped).slice(slipped[0].primaryForm.length)}
-          </Text>
-        </View>
+        <FadeSlideIn index={3}>
+          <View
+            accessible
+            accessibilityLabel={slippedLine(slipped)}
+            testID="session-slipped-note"
+            className="flex-row items-center gap-space-sm rounded-radius-md bg-feedback-incorrect-soft px-space-md py-space-sm">
+            <Icon name="weakness" size={16} strokeWidth={2} className="text-feedback-incorrect" />
+            <Text className="flex-1 text-caption font-ui-semibold text-feedback-incorrect-deep">
+              {/* The line opens on the first slipped form; it may be one no font can draw. */}
+              <GlyphText className="text-caption font-jp-bold text-feedback-incorrect-deep">
+                {slipped[0].primaryForm}
+              </GlyphText>
+              {slippedLine(slipped).slice(slipped[0].primaryForm.length)}
+            </Text>
+          </View>
+        </FadeSlideIn>
       ) : null}
     </View>
   );

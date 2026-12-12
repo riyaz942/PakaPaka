@@ -31,6 +31,8 @@ export const PREFERENCE_KEYS = {
    * (never synced).
    */
   levelChangeNotice: 'level_change_notice',
+  /** Local date (YYYY-MM-DD) Alpi's daily welcome last played on Home. Device only (never synced). */
+  dailyWelcomeShownOn: 'daily_welcome_shown_on',
   sessionIntensity: 'session_intensity',
   lessonItemCount: 'lesson_item_count',
   onboardingCompleted: 'onboarding_completed',
