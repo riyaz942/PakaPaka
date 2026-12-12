@@ -1,35 +1,37 @@
 ---
-title: 'Rebuild Alpi Lesson Complete from the storyboard artwork'
+title: 'Rebuild Alpi Lesson Complete as a jointed puppet'
 type: 'feature'
 created: '2026-12-09'
 status: 'done'
 route: 'one-shot'
 ---
 
-# Rebuild Alpi Lesson Complete from the storyboard artwork
+# Rebuild Alpi Lesson Complete as a jointed puppet
 
 ## Intent
 
-**Problem:** The first animation used an atlas-based head and generic limb shapes that failed to match the supplied storyboard's character, proportions and poses.
+**Problem:** The storyboard-trace version matched Alpi's look and proportions, but it moved four whole drawings: it slid one, then swapped it for the next at frames 24, 41 and 63. Nothing bent or followed through, so it looked like paper cut-outs, not alive like Daily Welcome.
 
-**Approach:** Replace the artwork with vector traces of the four original drawings. Preserve the original head and ear silhouettes, face placements, scarf print, bent legs and hooves. Use synchronized drawing substitutions, travel, a small run cycle, a jump arc, landing compression and a final hold. Supply a native-scale reference/render comparison, GIF and actual-render still. This is limited animation from four source drawings; no newly illustrated transition drawings are included.
+**Approach (approved 2026-12-09):** Build it the Daily Welcome way. Pose the Daily Welcome parts (body, four legs, ears, tail, scarf, skull) against landmarks measured on the four storyboard panels, at native scale on one floor line, so proportions stay. Cut the expressions from the storyboard, because the parts sheet has no determined brows or smug half-closed eyes. Keep the story beats: run in, crouch with raised hooves, hop, land, flex.
 
-Validation: all 120 frames rendered and compared with the checkout's dotLottie player (maximum alpha difference 0.34%, dark ink 3.15%). GIF has 120 frames, four-second duration and no loop extension. JSON is shape-only, 1,001,773 bytes. The source fidelity pass exceeds the guide's conditional 500 KB budget. Python/JavaScript syntax and whitespace checks passed. Native-device playback remains unchecked.
+**Approaches considered:** (1) puppet from the parts sheet with storyboard faces — chosen; (2) keep the whole traced drawings and only cut ears and tail free — still stiff legs and visible drawing swaps; (3) puppet with parts-sheet faces only — loses the storyboard's determined and smug expressions.
 
-Independent visual review found three defects, all patched and rechecked in the final renders: retained paper cavities between legs, tongue colours lost during muzzle cleanup, and exposed neck seams during mixed-drawing substitutions. All three are resolved. Renderer parity is a compatibility check and does not establish artistic quality; the native-scale comparison and motion preview are the review artifacts.
+**Refinement (2026-12-09, operator review):** four defects fixed. (1) The neck showed a gap: the sheet's scarf neckline sags, so the cloth is pinned lower on the cut and a shaded neck sits behind it. (2) Hooves skated from 0.7–1.3 s: the body drifted back 18 px after the skid and planted hind hooves slid. Now the skid stops dead at 22, the hind hooves hop off the skid marks in the turn and kick off the crouch marks at the jump; the build asserts no planted hoof slides outside the skid. (3, 4) Legs, hooves and ears were small and their outlines thin, because those parts are drawn at 55–90% to fit the storyboard's bigger head. Each such cut now gets an outer ink ring that lands at the skull's 8.5 px, and the legs are widened toward a stretched, bigger hoof.
+
+Validation: all 120 frames play to completion in lottie-web and match the checkout's dotLottie player (max alpha difference 4.35%, dark ink 3.72%). Filled-silhouette overlap with the storyboard: crouch 0.89, hop 0.89, final 0.91. GIF has 120 frames, four seconds, single play. JSON is shape-only, 492,460 bytes. Native-device playback remains unchecked; not integrated into a screen.
 
 ## Suggested Review Order
 
-- Compare the supplied drawings against actual renders at native scale and one ground line.
+- Compare the storyboard against actual renders at native scale.
   [pose-comparison.jpg](../../docs/design/alpi-lesson-complete/pose-comparison.jpg)
-- Watch the revised celebration and inspect drawing changes during motion.
+- Watch the motion.
   [alpi-lesson-complete.gif](../../docs/design/alpi-lesson-complete/alpi-lesson-complete.gif)
-- Read the motion choices, limits, playback and rebuild instructions.
+- Read the beat sheet, limits and rebuild steps.
   [README.md:1](../../docs/design/alpi-lesson-complete/README.md#L1)
-- Inspect the source tracing, white preservation and palette cleanup.
-  [trace_storyboard.py:1](../../docs/design/alpi-lesson-complete/trace_storyboard.py#L1)
-- Inspect motion and synchronized head/body drawings.
+- Poses, gallop, keys and secondary motion.
   [build_lesson.py:1](../../docs/design/alpi-lesson-complete/build_lesson.py#L1)
-- Review player comparison and actual-frame exports.
+- Expression cuts from the storyboard.
+  [trace_faces.py:1](../../docs/design/alpi-lesson-complete/trace_faces.py#L1)
+- Player comparison and exports.
   [render_lesson.cjs:1](../../docs/design/alpi-lesson-complete/render_lesson.cjs#L1)
   [export_lesson.py:1](../../docs/design/alpi-lesson-complete/export_lesson.py#L1)

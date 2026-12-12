@@ -52,8 +52,9 @@ from PIL import ImageDraw
 board = Image.open(folder / 'storyboard.png').convert('RGB')
 comparison = Image.new('RGB', (2172, 1500), '#f8f3ed')
 draw = ImageDraw.Draw(comparison)
-for j, (frame, offset, name) in enumerate(((12, 0, 'Run'), (30, 128, 'Crouch'),
-                                          (51, 128, 'Hop'), (119, 128, 'Final'))):
+# Offsets are travel(frame) in build_lesson.py: the actor's x position on the stage.
+for j, (frame, offset, name) in enumerate(((12, -111, 'Run'), (30, 120, 'Crouch'),
+                                          (51, 120, 'Hop'), (119, 120, 'Final'))):
     comparison.paste(board.crop((543*j, 0, 543*(j+1), 724)), (j*543, 0))
     tile = Image.new('RGBA', (543, 724), '#fffdf9')
     tile.alpha_composite(frames[frame].crop((offset, 0, offset+543, 724)))

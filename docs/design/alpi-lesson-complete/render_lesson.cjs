@@ -53,7 +53,7 @@ const clip = JSON.parse(fs.readFileSync(path.join(__dirname, 'alpi-lesson-comple
       for (let f=0; f<clip.op; f++) fs.copyFileSync(path.join(scratch,f+'.png'), path.join(process.env.LOTTIE_FRAMES_DIR,f+'.png'));
     }
     fs.mkdirSync(path.join(__dirname, 'check-frames'), {recursive:true});
-    const checkedFrames = [0,12,18,21,22,23,24,30,38,39,40,41,42,48,51,60,62,63,64,75,76,88,119];
+    const checkedFrames = [0,8,12,16,19,21,23,25,30,35,38,40,45,51,57,61,63,66,69,72,75,78,82,88,103,119];
     for (const file of fs.readdirSync(path.join(__dirname, 'check-frames'))) {
       const match = /^frame-(\d{3})\.png$/.exec(file);
       if (match && !checkedFrames.includes(Number(match[1]))) fs.rmSync(path.join(__dirname,'check-frames',file));
