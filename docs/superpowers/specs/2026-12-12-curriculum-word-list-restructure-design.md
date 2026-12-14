@@ -121,7 +121,7 @@ What is wrong today (measured 2026-12-09 to 12-12):
   scope, because the migration needs them:
   - the due-review queries skip retired items (§5.11);
   - catch-up lessons get a share of the daily lessons, with a priority order (§5.6);
-  - "Mark all as Known" on the Browse filter "Added below your level" (§5.6);
+  - "Mark all as Known" on the Browse filter "Below your level, not started" (§5.6);
   - a one-time step that copies progress for merges (§5.6), and a level test that counts a
     regenerated passage as passed when its old passage was passed;
   - a schema check when the app installs a curriculum (§5.11);
@@ -516,8 +516,9 @@ same word, and keeps different words apart:
      learner has not started, because a passage can be taken only when all its words are learned
      (`canTakePassageAsTest`), and the radicals and kanji that these words need.
   3. Then the other catch-up items, by level, then by order inside the level.
-- **Skip known words.** Browse gets a filter, "Added below your level", that lists the catch-up
-  items. Each item page already has the "Known" control (`StudyStatusControl`). Revision 3 adds
+- **Skip known words.** Browse gets a filter, "Below your level, not started", that lists the
+  catch-up items (the app cannot tell an added item from a left-over one, so the label says what
+  it shows). Each item page already has the "Known" control (`StudyStatusControl`). Revision 3 adds
   **"Mark all as Known"** on that filtered list: the learner can narrow the list (type, level,
   search) first. A confirm sheet (not a system alert) shows the count. One transaction writes
   `known` for every listed item that is not started. Each item can go back with its own control. A
@@ -580,11 +581,11 @@ Preview numbers (the work list's size):
 
 | Content | Total | Links a retired word | Uses a later word, or moves up |
 | --- | ---: | ---: | ---: |
-| Passages | 60 | 13 | 33 move to a later level |
-| Grammar example sentences | 1,554 | 60 | 139 |
-| Word example sentences (words that stay) | 3,479 | 156 | 1,599 |
+| Passages | 60 | 11 | 30 move to a later level |
+| Grammar example sentences | 1,554 | 61 | 168 |
+| Word example sentences (words that stay) | 3,452 | 175 | 1,462 |
 
-Levels 1–10 hold 1,255 words. 350 of them are new, with no content. 509 move down from later
+Levels 1–10 hold 1,263 words. 338 of them are new, with no content. 644 move down from later
 levels and have content that needs the "later word" check. All passages in levels 1–20 are
 planned for regeneration (decision 8).
 
@@ -620,8 +621,8 @@ Add to Studio:
   learner who saw the level change already has `seen`.
 - Text (to be finalised in the build, in plain English): "We updated the word list. You may get
   lessons for new words below your level. Mark words 'Known' to skip them, one at a time or all
-  at once in Browse. Some words in levels 11–20 do not have mnemonics yet. They show a 'No
-  mnemonic' mark."
+  at once in Browse. Some words in levels 11–20 do not have mnemonics yet. They show 'Meaning
+  mnemonic coming soon'." (The app already shows this placeholder; there is no new mark.)
 - The trigger: the app replaces an installed **schema 2** curriculum with its schema 3 seed
   (§5.11), and the learner finished onboarding. A new install gets no notice (§5.6). A curriculum
   release from `main` (schema 2) can never trigger it.
@@ -710,8 +711,8 @@ overrides by their own judgement. The overrides never take WaniKani words in bul
   - every level 2–20 has its test passages;
   - **every grammar sentence in levels 1–20 uses only words at or below its point's level**
     (operator, 2026-12-13);
-  - levels 11–20 may have words without mnemonics or examples, with the "No mnemonic" mark and the
-    notice.
+  - levels 11–20 may have words without mnemonics or examples, with the "Meaning mnemonic coming
+    soon" placeholder and the notice.
 - **Gate A: review-queue compatibility** (mandatory). The problem today:
   - `getDueSrsStates` reads the 100 oldest due rows from `user.db` and does not check the
     curriculum. `useReviewQueue` then skips each row that has no curriculum item.
