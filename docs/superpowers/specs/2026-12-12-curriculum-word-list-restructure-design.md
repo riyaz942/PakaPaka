@@ -535,9 +535,8 @@ What a learner gets (preview; a learner at level L who has started everything be
 | 45 | 3,476 | 332 | 2,437 | 54 | 847 |
 
 Above level 20, many started items retire, because levels 21–60 change the most (the newspaper
-words go). The plan's first task counts the real learners at each level with the
-`app-usage-report` skill. If there are learners above level 20, the operator decides whether
-they need more than the notice.
+words go). A learner can be at any level, so each row above is **a scenario, not a maximum**. Count
+the learners at each level again before the release; the counts stay out of the repository.
 
 **Passages.** A passage that is regenerated gets a new slug and a new id (operator, 2026-12-14).
 The old passage retires, as above, and the learner sees the new one as unread. A passage that is
@@ -953,8 +952,6 @@ The operator chose A (2026-12-12). These were not used:
 
 ## 10. Not checked yet
 
-- **How many real learners are at each level.** The `app-usage-report` skill can tell. The
-  plan's first task runs it, because the catch-up load in §5.6 depends on it.
 - The anime check: no source is chosen yet (§5.10). The Jiten list's key (dictionary form and
   reading?) and its values (rank or count) are not stated on its pages.
 - The OPUS v2024 Japanese text beyond the test count (3.1 M lines, 9.5 M content words): duplicate
