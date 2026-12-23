@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Build the derived kanji corpus (plan v2 Phase A).
 
-The curriculum ships a 2,000-kanji ladder. 192 of them are hand-authored in
+The curriculum ships a 2,050-kanji ladder. 192 of them are hand-authored in
 `n5_kanji.py` / `n4_kanji.py`; the rest are derived here from KANJIDIC2 and
 KRADFILE and written to `curriculum/_build/skeleton.json`, which `generate.py`
 and `generate_deps.py` read.
@@ -19,16 +19,16 @@ survives as the `jlpt` field: a rank input the band sorts on, not a level it
 copies.
 
 Corpus selection, in priority order:
-  1. every kanji a shipped N5/N4 word is written with — dropping one would
-     orphan a word that is already authored;
-  2. the most frequent jōyō kanji, by KANJIDIC2 frequency rank, until 2,000.
+  1. every kanji that a word of `word_list.json` is written with, and the
+     hand-authored N5/N4 kanji;
+  2. the most frequent jōyō kanji, by KANJIDIC2 frequency rank, until 2,050.
 
 Sources (EDRDG, CC BY-SA 4.0; see repo-root NOTICE):
   - KANJIDIC2 — meanings, on'/kun'yomi, old-JLPT level, grade and frequency rank
   - KRADFILE  — the component decomposition behind radical -> kanji edges
 
 The output is checked in, so a graph rebuild never needs the source archives.
-Re-run after the shipped vocabulary changes:
+Re-run after `wordlist/build.py` changes the word list:
 
     python3 curriculum/_build/import/build_skeleton.py
 """
@@ -51,7 +51,7 @@ import sources  # noqa: E402
 
 #: Total kanji on the ladder (plan v2, "The ladder"): 150 + 150 + 400 + 300 +
 #: 1,000. 2,136 kanji carry a jōyō grade, so 136 of the rarest are left out.
-CORPUS_SIZE = 2000
+CORPUS_SIZE = 2050
 
 #: New radicals for the skeleton levels.
 #:
@@ -177,24 +177,22 @@ def authored_chars():
 
 
 def vocabulary_uses():
-    """{char: [vocab slug, ...]} — kanji the shipped N5/N4 words are written
-    with. Every one of these must be in the corpus, however rare: 蜘 ranks
-    nowhere in KANJIDIC's frequency list and 蜘蛛 is still a shipped word."""
-    from n4_vocab import N4_VOCAB
-    from n5_vocab import N5_VOCAB
-
+    """{char: [vocab slug, ...]} — the kanji that the word list is written with.
+    Every one of these must be in the corpus, however rare."""
+    with open(os.path.join(BUILD_DIR, "word_list.json"), encoding="utf-8") as f:
+        words = json.load(f)["words"]
     uses = {}
-    for item in list(N5_VOCAB) + list(N4_VOCAB):
-        for ch in dict.fromkeys(item["form"]):
+    for word in words:
+        for ch in dict.fromkeys(word["form"]):
             if is_kanji_char(ch):
-                uses.setdefault(ch, []).append(item["slug"])
+                uses.setdefault(ch, []).append(word["slug"])
     return uses
 
 
-def select_corpus(kanjidic, required):
-    """The CORPUS_SIZE kanji the ladder teaches.
+def select_corpus(kanjidic, required, size=CORPUS_SIZE):
+    """The `size` kanji the ladder teaches.
 
-    `required` first — a shipped word may not lose a parent — then jōyō kanji by
+    `required` first — a word of the list may not lose a parent — then jōyō kanji by
     KANJIDIC frequency rank. Frequency, not grade: grade is the order Japanese
     schools teach in, which tracks stroke count and school year rather than what
     a learner meets in text."""
@@ -206,19 +204,19 @@ def select_corpus(kanjidic, required):
         raw = kanjidic[char].get("grade")
         return int(raw) if raw else 99
 
-    if len(required) > CORPUS_SIZE:
+    if len(required) > size:
         raise SystemExit(
-            f"{len(required)} kanji are required by shipped content but the corpus is "
-            f"{CORPUS_SIZE}; raise CORPUS_SIZE or cut vocabulary."
+            f"{len(required)} kanji are required by the word list but the corpus is "
+            f"{size}; raise CORPUS_SIZE or cut vocabulary."
         )
     joyo = sorted(
         (c for c in kanjidic if grade(c) <= 8 and c not in required),
         key=lambda c: (freq(c), grade(c), c),
     )
-    corpus = sorted(required) + joyo[: CORPUS_SIZE - len(required)]
-    if len(corpus) < CORPUS_SIZE:
+    corpus = sorted(required) + joyo[: size - len(required)]
+    if len(corpus) < size:
         raise SystemExit(
-            f"only {len(corpus)} kanji available for a corpus of {CORPUS_SIZE}"
+            f"only {len(corpus)} kanji available for a corpus of {size}"
         )
     return corpus
 
@@ -247,27 +245,18 @@ def clean_kunyomi(reading):
 
 
 def load_previous_slugs():
-    """{char: slug} from the checked-in skeleton.json.
+    """{char: slug} of the released kanji and of the checked-in skeleton.json.
 
     A slug is an identity: `user.db` rows and the mnemonic sidecars are keyed by
     it, and the gloss a slug is minted from can shift when KANJIDIC is refreshed.
     So a char that already has a slug keeps it, and only new corpus entries mint
-    one."""
-    path = os.path.join(BUILD_DIR, "skeleton.json")
-    if not os.path.exists(path):
-        return {}
-    with open(path, encoding="utf-8") as f:
-        kanji = json.load(f).get("kanji", [])
-    if isinstance(kanji, dict):
-        # v1 shape: {level: [{suffix, char, ...}]}, slug "n3-<suffix>". The
-        # suffix is the identity and survives; the level prefix was the label
-        # v2 deleted, so it is dropped rather than frozen.
-        return {
-            entry["char"]: entry["suffix"]
-            for entries in kanji.values()
-            for entry in entries
-        }
-    return {k["char"]: k["slug"] for k in kanji}
+    one. A kanji that retired keeps its slug too: no other kanji can take it."""
+    from wordlist.baseline import load_baseline
+
+    slugs = {i["form"]: i["slug"] for i in load_baseline().items if i["kind"] == "kanji"}
+    with open(os.path.join(BUILD_DIR, "skeleton.json"), encoding="utf-8") as f:
+        slugs.update({k["char"]: k["slug"] for k in json.load(f)["kanji"]})
+    return slugs
 
 
 def build_kanji_entries(corpus, authored, uses, kanjidic):

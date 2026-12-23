@@ -226,9 +226,9 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
 - Consumes: `word_list.json` display forms (Task 5).
 - Produces: `select_corpus(kanjidic, required: set[str], size: int = 2050) -> list[str]` — every required kanji, then Jōyō by KANJIDIC frequency to `size`; a non-Jōyō kanji only when required. `skeleton.json` as today; `required` now comes from `word_list.json` plus the kept N5/N4 kanji datasets.
 
-- [ ] **Step 1: Write the failing test:** with a fake KANJIDIC, a required non-Jōyō kanji is in the result; an unrequired non-Jōyō kanji with a high frequency is not; the result length is `size`.
-- [ ] **Step 2: Run** → FAIL. **Step 3: Implement.** **Step 4: Run** → PASS; run the script; check about 56 non-Jōyō kanji.
-- [ ] **Step 5: Commit** `feat(curriculum): kanji set follows the word list`.
+- [x] **Step 1: Write the failing test:** with a fake KANJIDIC, a required non-Jōyō kanji is in the result; an unrequired non-Jōyō kanji with a high frequency is not; the result length is `size`.
+- [x] **Step 2: Run** → FAIL. **Step 3: Implement.** **Step 4: Run** → PASS; run the script; check about 56 non-Jōyō kanji.
+- [x] **Step 5: Commit** `feat(curriculum): kanji set follows the word list`.
 
 ### Task 7: Fewer radicals
 
