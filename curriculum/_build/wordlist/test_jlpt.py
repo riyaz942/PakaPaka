@@ -1,12 +1,10 @@
 # curriculum/_build/wordlist/test_jlpt.py
 # -*- coding: utf-8 -*-
 import unittest
-from pathlib import Path
 
-from wordlist import jlpt
+from wordlist import jlpt, testing
 from wordlist.jlpt import JlptRow
 
-DATA = Path(__file__).resolve().parents[1] / "data"
 
 
 def index(entries, common=()):
@@ -188,16 +186,13 @@ class Equivalences(unittest.TestCase):
             self.assertEqual(self.status(seq, target, self.NEW_CARDS), 'pending')
 
 
-@unittest.skipUnless((DATA / "JMdict_e.gz").exists() and (DATA / "jlpt/n5.csv").exists(), "needs fetch_sources.sh --wordlist")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class RealRows(unittest.TestCase):
     """The real JMdict and tanos rows."""
 
     @classmethod
     def setUpClass(cls):
-        import fugashi
-        from wordlist.index import JmdictIndex
-        cls.index = JmdictIndex()
-        cls.found = jlpt.match(jlpt.load_rows(DATA / "jlpt"), jlpt.lookup(cls.index, fugashi.Tagger()), jlpt.load_reviewed())
+        cls.index, cls.found = testing.index(), testing.jlpt_found()
         cls.row = {(u.level, u.expression): u for u in cls.found.units}
 
     def test_the_row_names_the_entry(self):
@@ -210,7 +205,7 @@ class RealRows(unittest.TestCase):
 
     def test_the_words_equal_the_approved_preview(self):
         import json
-        audit = DATA.parents[2] / '.workbench/level-preview/data/jlpt_audit.json'
+        audit = testing.PREVIEW / 'data/jlpt_audit.json'
         if not audit.exists(): self.skipTest('the local preview is not on this machine')
         want = [(a['level'], a['expression'], a['reading'], a['seq'], a['sense'], a['reason'].replace('a grammar point teaches it', 'affix')) for a in json.loads(audit.read_text(encoding='utf-8'))]
         self.assertEqual([(u.level, u.expression, u.reading, u.seq, u.sense, u.reason) for u in self.found.units], want)

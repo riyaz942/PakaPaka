@@ -143,16 +143,16 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
 - Consumes: `JmdictIndex` (Task 2).
 - Produces:
   - `CurrentWord(slug, form, reading, meaning, level, sort_order)`; `load_current(baseline) -> list[CurrentWord]` (from the Task 0 baseline; revision 5: never from the working `vocabulary/items.json` or `ladder.json`, which Tasks 8–9 overwrite).
-  - `match_current(words, index) -> dict[str, int]` (slug → seq). Sense match like Task 2; a する verb maps to its noun only when it has no entry of its own.
+  - `match_current(words, index, jlpt_words, use) -> dict[str, int]` (slug → seq). Sense match like Task 2; a する verb maps to its noun only when it has no entry of its own.
   - `display_form(word: CurrentWord | None, entry, kanji_set: set[str]) -> str` — kept word: today's spelling; new word: JMdict spelling (kana when the first sense is "usually kana"); any spelling with a kanji outside `kanji_set` → JMdict spelling.
   - `merge_kind(a: CurrentWord, b: CurrentWord, seq: int, index) -> str` → `'merge' | 'reading' | 'kanji' | 'meaning'`.
   - `review_merges(words, matches, index) -> list[MergePair]`, `MergePair(kept: str, other: str, kind: str)`; kept = earlier `(level, sort_order)`. A pair of kind `reading`, `kanji` or `meaning` keeps both slugs as list items with the same seq (Task 5 places and counts each).
 
-- [ ] **Step 1: Write the failing tests** (real data, `skipUnless`): `load_current` gives the same words after the working `vocabulary/items.json` is replaced by a stub (it reads the baseline); おす "male" → not the seq of 押す; わた "cotton" → seq of 綿; 制する → its own entry; pairs: 電話/電話する `merge`, こと/事 `merge`, メガネ/眼鏡 `merge`, 十 とお/十 じゅう `reading`, 四 し/四 よん `merge` (revision 7: listed in `multi_reading.json`, one item with both readings), 速い/早い `kanji`, 本 "book"/本 "counter" `meaning`, 上げる/あげる `meaning`; `display_form` keeps 要る for the kept word; `match_current` gives `hon` and `hon-counter` the same seq and both slugs survive (no dict keyed by seq loses one); `review_merges` on the real list gives 61 `merge` and 9 others (revisions 7 and 8; revision 6: 58 and 12; assert `50 <= merges <= 66` to allow the POS-aware counts to move numbers a little).
-- [ ] **Step 2: Run** → FAIL.
-- [ ] **Step 3: Implement.** Port `cur_seq`, `form_of`, `same_sense`, `merge_kind` from `gen.py` (hiragana-normalise readings before comparing; a する pair needs different forms).
-- [ ] **Step 4: Run** → PASS.
-- [ ] **Step 5: Commit** `feat(curriculum): match today's words by sense and review merges`.
+- [x] **Step 1: Write the failing tests** (real data, `skipUnless`): `load_current` gives the same words after the working `vocabulary/items.json` is replaced by a stub (it reads the baseline); おす "male" → not the seq of 押す; わた "cotton" → seq of 綿; 制する → its own entry; pairs: 電話/電話する `merge`, こと/事 `merge`, メガネ/眼鏡 `merge`, 十 とお/十 じゅう `reading`, 四 し/四 よん `merge` (revision 7: listed in `multi_reading.json`, one item with both readings), 速い/早い `kanji`, 本 "book"/本 "counter" `meaning`, 上げる/あげる `meaning`; `display_form` keeps 要る for the kept word; `match_current` gives `hon` and `hon-counter` the same seq and both slugs survive (no dict keyed by seq loses one); `review_merges` on the real list gives 61 `merge` and 9 others (revisions 7 and 8; revision 6: 58 and 12; assert `50 <= merges <= 66` to allow the POS-aware counts to move numbers a little).
+- [x] **Step 2: Run** → FAIL.
+- [x] **Step 3: Implement.** Port `cur_seq`, `form_of`, `same_sense`, `merge_kind` from `gen.py` (hiragana-normalise readings before comparing; a する pair needs different forms).
+- [x] **Step 4: Run** → PASS.
+- [x] **Step 5: Commit** `feat(curriculum): match today's words by sense and review merges`.
 
 ### Task 4: Beginner layer data and sentence check
 

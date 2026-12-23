@@ -4,23 +4,21 @@ import copy
 import json
 import unittest
 from collections import Counter
-from pathlib import Path
 
 from wordlist import n1_review as n1
+from wordlist import testing
 
-BUILD = Path(__file__).resolve().parents[1]
-AUDIT = BUILD.parents[1] / ".workbench/level-preview/data/jlpt_audit.json"
+AUDIT = testing.PREVIEW / "data/jlpt_audit.json"
 
 
-@unittest.skipUnless(AUDIT.exists() and (BUILD / "data/JMdict_e.gz").exists(), "needs the local preview and JMdict")
+@unittest.skipUnless(AUDIT.exists() and testing.HAS_SOURCES, "needs the local preview and JMdict")
 class N1ReviewTest(unittest.TestCase):
     """The reviewed N1 decisions against the audit of the approved list."""
 
     @classmethod
     def setUpClass(cls):
-        from wordlist.index import JmdictIndex
         cls.audit = json.loads(AUDIT.read_text(encoding="utf-8"))
-        cls.pins, cls.index = n1.load_pins(), JmdictIndex()
+        cls.pins, cls.index = n1.load_pins(), testing.index()
         cls.units = n1.n1_units(cls.audit)
 
     def recount(self, audit=None, pins=None):

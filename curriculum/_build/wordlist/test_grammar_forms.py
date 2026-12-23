@@ -1,20 +1,16 @@
 # curriculum/_build/wordlist/test_grammar_forms.py
 # -*- coding: utf-8 -*-
 import unittest
-from pathlib import Path
 
+from wordlist import testing
 from wordlist.grammar_forms import grammar_form
 
-DATA = Path(__file__).resolve().parents[1] / "data"
 
-
-@unittest.skipUnless((DATA / "JMdict_e.gz").exists(), "needs fetch_sources.sh")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class GrammarFormTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        import fugashi
-        from wordlist.index import JmdictIndex
-        cls.index, cls.tagger = JmdictIndex(), fugashi.Tagger()
+        cls.index, cls.tagger = testing.index(), testing.tagger()
 
     def form(self, spelling, reading=None, gloss=None, listed=False, named=False):
         found = self.index.by_key(spelling, reading or spelling)

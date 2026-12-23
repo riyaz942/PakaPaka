@@ -14,6 +14,11 @@ BAD_SPELLING = ("search-only", "rarely", "irregular", "out-dated", "outdated")
 KANA_SPELLING = {"ＯＵＴ"}  # アウト is the normal spelling; the dictionary puts the letters first
 
 
+def kanji_of(text):
+    """The different kanji of a text, in order; the repeat mark 々 is not one."""
+    return [c for c in dict.fromkeys(text) if HAS_KANJI.match(c) and c != "々"]
+
+
 def _displayed(e):
     """The spelling, the reading, the first meaning and the part of speech that a card shows."""
     first = e["senses"][0] if e["senses"] else {"glosses": [], "pos": [], "misc": []}
