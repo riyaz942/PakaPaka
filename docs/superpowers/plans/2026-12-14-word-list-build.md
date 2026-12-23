@@ -90,19 +90,19 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
 ### Task 1: Sources and subtitle counts with part of speech
 
 **Files:**
-- Modify: `curriculum/_build/import/fetch_sources.sh` (new `--wordlist` flag; `--all` includes it)
+- Modify: `curriculum/_build/import/fetch_sources.sh` (new `--wordlist` flag; `--all` includes it; `--wordlist` alone leaves the dictionary files unchanged)
 - Create: `curriculum/_build/import/count_subtitles.py`
 - Test: `curriculum/_build/import/test_count_subtitles.py`
 - Modify: `NOTICE`
 
 **Interfaces:**
-- Produces: `count_lines(lines: Iterable[str], tagger, headwords: set[str]) -> Counter[tuple[str, str, str]]` keyed `(dictionary form, hiragana reading, pos)`; `UNIDIC_TO_JMDICT_POS: dict[str, str]`; CLI `count_subtitles.py <ja.txt.gz> <out.json>` writing `[[form, reading, pos, count], …]` to `_build/data/subtitle_counts.json`.
+- Produces: `count_lines(lines: Iterable[str], tagger, headwords: set[str]) -> Counter[tuple[str, str, str, str]]` keyed `(dictionary form, hiragana reading, lemma, pos)` (the approved preview needs the lemma: すごい → 凄い); `UNIDIC_TO_JMDICT_POS: dict[str, str]`; CLI `count_subtitles.py <ja.txt.gz> <out.json>` writing `[[form, reading, lemma, pos, count], …]` to `_build/data/subtitle_counts.json`.
 
-- [ ] **Step 1: Write the failing test** `test_pos_splits_adverb_and_auxiliary`: count `["そうですね。", "雨が降りそうだ。"]`; assert the keys with form `そう` carry two different `pos` values. `test_compound_run_counts_as_one`: `["日本語を話します。"]` gives a key with form `日本語` (pos `''` for runs is allowed). `test_particles_skipped`: no key has form `を`.
-- [ ] **Step 2: Run** `cd curriculum/_build && .venv/bin/python -m unittest import.test_count_subtitles -v` → FAIL (module missing).
-- [ ] **Step 3: Implement** by porting `.workbench/level-preview/count_subs.py`, adding pos1 to the key. `UNIDIC_TO_JMDICT_POS`: 名詞→`n`, 代名詞→`pn`, 動詞→`v`, 形容詞→`adj-i`, 形状詞→`adj-na`, 副詞→`adv`, 連体詞→`adj-pn`, 接続詞→`conj`, 感動詞→`int`, 助動詞→`aux`. `--wordlist` fetches `https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/mono/ja.txt.gz` and `src/n1.csv`…`n5.csv` from `jamsinclair/open-anki-jlpt-decks` at a pinned commit sha (record the sha in the script) into `data/jlpt/`. NOTICE: tanos (Jonathan Waller, CC BY), OPUS OpenSubtitles v2024 (cite Lison & Tiedemann 2016).
-- [ ] **Step 4: Run the tests** → PASS. Run the fetch and the count once; check the printed line count is about 3.1 M.
-- [ ] **Step 5: Commit** `feat(curriculum): fetch JLPT and subtitle sources, count subtitles by part of speech`.
+- [x] **Step 1: Write the failing test** `test_pos_splits_adverb_and_auxiliary`: count `["そうですね。", "雨が降りそうだ。"]`; assert the keys with form `そう` carry two different `pos` values. `test_compound_run_counts_as_one`: `["日本語を話します。"]` gives a key with form `日本語` (pos `''` for runs is allowed). `test_particles_skipped`: no key has form `を`.
+- [x] **Step 2: Run** `cd curriculum/_build && .venv/bin/python -m unittest import.test_count_subtitles -v` → FAIL (module missing).
+- [x] **Step 3: Implement** by porting `.workbench/level-preview/count_subs.py`, adding pos1 to the key. `UNIDIC_TO_JMDICT_POS`: 名詞→`n`, 代名詞→`pn`, 動詞→`v`, 形容詞→`adj-i`, 形状詞→`adj-na`, 副詞→`adv`, 連体詞→`adj-pn`, 接続詞→`conj`, 感動詞→`int`, 助動詞→`aux`. `--wordlist` fetches `https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/mono/ja.txt.gz` and `src/n1.csv`…`n5.csv` from `jamsinclair/open-anki-jlpt-decks` at a pinned commit sha (record the sha in the script) into `data/jlpt/`. NOTICE: tanos (Jonathan Waller, CC BY), OPUS OpenSubtitles v2024 (cite Lison & Tiedemann 2016).
+- [x] **Step 4: Run the tests** → PASS. Run the fetch and the count once; check the printed line count is about 3.1 M.
+- [x] **Step 5: Commit** `feat(curriculum): fetch JLPT and subtitle sources, count subtitles by part of speech`.
 
 ### Task 2: Strict JLPT matching and grammar-form rules
 
