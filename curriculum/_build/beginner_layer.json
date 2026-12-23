@@ -1,0 +1,112 @@
+{
+"names": {"スミス": "すみす", "山田": "やまだ"},
+"starter": ["こんにちは", "はじめまして", "よろしく", "ありがとう", "すみません", "はい", "いいえ", "そうです", "さようなら", "これ"],
+"exact_levels": {
+  "1": ["これ", "それ", "あれ", "何(なん)", "私(わたし)", "あなた", "はい", "いいえ", "本(ほん)", "人(ひと)", "一", "二", "三"],
+  "2": ["何(なに)", "この", "その", "あの", "どの", "ここ", "そこ", "あそこ", "どこ", "どれ", "違う", "四(よん)", "五", "六", "七(なな)", "八", "九(きゅう)", "十(じゅう)", "ある", "ない", "いい", "いくら", "一つ", "二つ", "時(じ)"],
+  "3": ["こちら", "そちら", "あちら", "どちら", "いつ", "いくつ", "三つ", "四つ", "五つ", "六つ", "七つ", "八つ", "九つ", "十(とお)"],
+  "4": ["こんな", "そんな", "あんな", "どんな", "どう", "どうして", "なぜ", "いかが", "どなた", "ゼロ"]
+},
+"not_beginner": ["時分(じぶん)"],
+"wait_for_grammar": {"よう": "youni"},
+"objectives": [
+{"id": "hello", "can_do": "say hello, say who they are, ask what something is, and say thanks and sorry (level 1; the first lessons teach the greetings, the rest of the exchange comes over level 1, see the first-month simulation)", "by_level": 1, "groups": [], "add": ["おはよう", "こんばんは", "いいえ", "あれ", "人(ひと)", "一", "二", "三", "先生", "名前", "日本", "ペン", "ノート", "かばん", "テレビ", "カメラ", "トイレ", "コーヒー", "パン", "水", "お茶", "どうぞ", "どうも", "ラジオ", "ボールペン", "テーブル", "ドア", "レストラン"], "sentences": [
+    {"ja": "こんにちは。はじめまして。", "grammar": []},
+    {"ja": "私はスミスです。よろしく。", "grammar": ["wa-topic", "desu"]},
+    {"ja": "あなたは学生ですか。はい、そうです。", "grammar": ["wa-topic", "desu", "ka-question"]},
+    {"ja": "すみません、これは何ですか。それは日本語の本です。", "grammar": ["wa-topic", "desu", "ka-question", "no-possessive"]},
+    {"ja": "ありがとう。さようなら。", "grammar": []},
+    {"ja": "これ、ください。", "grammar": []},
+    {"ja": "コーヒー、ください。", "grammar": []},
+    {"ja": "水、ください。", "grammar": []}]},
+{"id": "greet", "can_do": "greet people, thank them, say sorry, and answer yes or no", "by_level": 2, "groups": ["GREETINGS_EXPR"], "add": [], "sentences": [
+    {"ja": "おはようございます。", "grammar": []},
+    {"ja": "ありがとうございます。", "grammar": []},
+    {"ja": "すみません。", "grammar": []},
+    {"ja": "はじめまして。よろしくお願いします。", "grammar": []},
+    {"ja": "はい、そうです。いいえ、ちがいます。", "grammar": ["desu", "masu"]}]},
+{"id": "point", "can_do": "point at things and places, and ask what and who", "by_level": 3, "groups": ["PRONOUNS_DEMONSTRATIVES"], "add": ["何(なに)", "ない"], "sentences": [
+    {"ja": "これは何ですか。", "grammar": ["wa-topic", "desu", "ka-question"]},
+    {"ja": "それは私の本です。", "grammar": ["wa-topic", "no-possessive", "desu"]},
+    {"ja": "あの人はだれですか。", "grammar": ["wa-topic", "desu", "ka-question"]},
+    {"ja": "トイレはどこですか。", "grammar": ["wa-topic", "desu", "ka-question"]},
+    {"ja": "こちらは山田さんです。", "grammar": ["wa-topic", "desu"]}]},
+{"id": "ask", "can_do": "ask when, how, why, how many and how much", "by_level": 4, "groups": ["QUESTION_WORDS"], "add": [], "sentences": [
+    {"ja": "いつ日本に来ましたか。", "grammar": ["ni-direction", "mashita", "ka-question"]},
+    {"ja": "これはいくらですか。", "grammar": ["wa-topic", "desu", "ka-question"]},
+    {"ja": "どんな本ですか。", "grammar": ["desu", "ka-question"]},
+    {"ja": "りんごはいくつありますか。", "grammar": ["wa-topic", "masu", "ka-question"]},
+    {"ja": "なぜですか。", "grammar": ["desu", "ka-question"]}]},
+{"id": "numbers", "can_do": "say numbers, prices and ages", "by_level": 4, "groups": ["NUMBERS"], "add": ["ゼロ"], "sentences": [
+    {"ja": "三百円です。", "grammar": ["desu"], "readings": {"三百円": "さんびゃくえん"}},
+    {"ja": "全部で千二百円です。", "grammar": ["de-location", "desu"], "readings": {"千二百円": "せんにひゃくえん"}},
+    {"ja": "何歳ですか。", "grammar": ["desu", "ka-question"]},
+    {"ja": "私は二十五歳です。", "grammar": ["wa-topic", "desu"], "readings": {"二十五歳": "にじゅうごさい"}}]},
+{"id": "time", "can_do": "say the time, the day and the date", "by_level": 5, "groups": ["TIME_WORDS", "DATE_COUNTERS"], "add": ["一日(いちにち)", "一月(ひとつき)"], "sentences": [
+    {"ja": "今、何時ですか。", "grammar": ["desu", "ka-question"]},
+    {"ja": "七時半です。", "grammar": ["desu"], "readings": {"七時": "しちじ"}},
+    {"ja": "今日は月曜日です。", "grammar": ["wa-topic", "desu"]},
+    {"ja": "今日は五月三日です。", "grammar": ["wa-topic", "desu"], "readings": {"五月": "ごがつ", "三日": "みっか"}},
+    {"ja": "九時から五時まで働きます。", "grammar": ["kara-from", "made-until", "masu"], "readings": {"九時": "くじ", "五時": "ごじ"}}]},
+{"id": "people", "can_do": "introduce themselves and their family", "by_level": 5, "groups": ["FAMILY", "PEOPLE"], "add": ["一人", "二人", "人(じん)"], "sentences": [
+    {"ja": "私の名前はスミスです。", "grammar": ["no-possessive", "wa-topic", "desu"]},
+    {"ja": "学生です。", "grammar": ["desu"]},
+    {"ja": "アメリカから来ました。", "grammar": ["kara-from", "mashita"]},
+    {"ja": "家族は四人です。", "grammar": ["wa-topic", "desu"], "readings": {"四人": "よにん"}},
+    {"ja": "父と母と姉がいます。", "grammar": ["to-and", "ga", "masu"]}]},
+{"id": "actions", "can_do": "talk about daily actions", "by_level": 6, "groups": ["VERBS"], "add": [], "sentences": [
+    {"ja": "毎朝七時に起きます。", "grammar": ["masu"], "readings": {"七時": "しちじ"}},
+    {"ja": "朝ご飯を食べます。", "grammar": ["wo", "masu"]},
+    {"ja": "電車で会社に行きます。", "grammar": ["de-location", "ni-direction", "masu"]},
+    {"ja": "夜、テレビを見ます。", "grammar": ["wo", "masu"]},
+    {"ja": "友達に会いました。", "grammar": ["ni-indirect", "mashita"]}]},
+{"id": "food", "can_do": "order food and drinks", "by_level": 6, "groups": ["FOOD_DRINK"], "add": [], "sentences": [
+    {"ja": "コーヒーをください。", "grammar": ["wo"]},
+    {"ja": "水をお願いします。", "grammar": ["wo", "masu"]},
+    {"ja": "ご飯を食べます。", "grammar": ["wo", "masu"]},
+    {"ja": "コーヒーとお茶、どちらですか。", "grammar": ["to-and", "desu", "ka-question"]},
+    {"ja": "お茶を飲みます。", "grammar": ["wo", "masu"]}]},
+{"id": "places", "can_do": "find places and get around town", "by_level": 7, "groups": ["PLACES"], "add": ["左", "上(うえ)", "下(した)"], "sentences": [
+    {"ja": "駅はどこですか。", "grammar": ["wa-topic", "ka-question"]},
+    {"ja": "まっすぐ行って、右に曲がってください。", "grammar": ["te-form", "te-kudasai"]},
+    {"ja": "銀行は駅の前にあります。", "grammar": ["no-possessive", "ni-direction", "masu"]},
+    {"ja": "駅までバスで行きます。", "grammar": ["made-until", "de-location", "masu"]},
+    {"ja": "バスで空港に行きます。", "grammar": ["de-location", "ni-direction", "masu"]}]},
+{"id": "describe", "can_do": "describe things: size, colour, likes", "by_level": 8, "groups": ["ADJECTIVES_I", "ADJECTIVES_NA", "COLORS"], "add": [], "sentences": [
+    {"ja": "この部屋は大きいです。", "grammar": ["wa-topic", "desu"]},
+    {"ja": "赤い車が好きです。", "grammar": ["ga", "desu"]},
+    {"ja": "この本は高くないです。", "grammar": ["adj-i-conjugation"]},
+    {"ja": "静かな町です。", "grammar": ["adj-na-conjugation"]},
+    {"ja": "日本語は難しいですが、おもしろいです。", "grammar": ["wa-topic", "desu"]}]},
+{"id": "count", "can_do": "count things when they shop", "by_level": 8, "groups": ["COUNTERS"], "add": [], "sentences": [
+    {"ja": "りんごを三つください。", "grammar": ["wo"]},
+    {"ja": "切手を五枚ください。", "grammar": ["wo"], "readings": {"五枚": "ごまい"}},
+    {"ja": "本を二冊買いました。", "grammar": ["wo", "mashita"], "readings": {"二冊": "にさつ"}},
+    {"ja": "犬が一匹います。", "grammar": ["ga", "masu"], "readings": {"一匹": "いっぴき"}},
+    {"ja": "全部でいくらですか。", "grammar": ["ka-question"]}]},
+{"id": "body", "can_do": "talk about the body and feeling ill", "by_level": 9, "groups": ["BODY"], "add": [], "sentences": [
+    {"ja": "頭が痛いです。", "grammar": ["ga", "desu"]},
+    {"ja": "熱があります。", "grammar": ["ga", "masu"]},
+    {"ja": "病院に行きたいです。", "grammar": ["ni-direction", "tai"]},
+    {"ja": "薬を飲みました。", "grammar": ["wo", "mashita"]},
+    {"ja": "かぜをひきました。", "grammar": ["wo", "mashita"]}]},
+{"id": "weather", "can_do": "talk about the weather and nature", "by_level": 9, "groups": ["NATURE_WEATHER"], "add": [], "sentences": [
+    {"ja": "今日はいい天気ですね。", "grammar": ["wa-topic", "ne-tag"]},
+    {"ja": "雨が降っています。", "grammar": ["te-iru"]},
+    {"ja": "明日は寒いです。", "grammar": ["wa-topic", "desu"]},
+    {"ja": "夏は暑いです。", "grammar": ["wa-topic", "desu"]},
+    {"ja": "空が青くてきれいです。", "grammar": ["adj-i-conjugation"]}]},
+{"id": "things", "can_do": "name things at home, school and work", "by_level": 10, "groups": ["HOME_OBJECTS", "STUDY_WORK", "SCHOOL_SUBJECTS"], "add": [], "sentences": [
+    {"ja": "机の上に本があります。", "grammar": ["no-possessive", "ga", "masu"]},
+    {"ja": "学校で日本語を勉強します。", "grammar": ["de-location", "wo", "masu"]},
+    {"ja": "会社で働いています。", "grammar": ["te-iru"]},
+    {"ja": "ペンを貸してください。", "grammar": ["te-kudasai"]},
+    {"ja": "宿題がたくさんあります。", "grammar": ["ga", "masu"]}]},
+{"id": "connect", "can_do": "say how often, and link ideas", "by_level": 10, "groups": ["ADVERBS_CONNECTORS"], "add": [], "sentences": [
+    {"ja": "よく映画を見ます。", "grammar": ["wo", "masu"]},
+    {"ja": "時々図書館に行きます。", "grammar": ["ni-direction", "masu"]},
+    {"ja": "それから、昼ご飯を食べました。", "grammar": ["mashita"]},
+    {"ja": "でも、時間がありません。", "grammar": ["masen"]},
+    {"ja": "だから、早く寝ます。", "grammar": ["adj-i-adverb", "masu"]}]}
+]
+}

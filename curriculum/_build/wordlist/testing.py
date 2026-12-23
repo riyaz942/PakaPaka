@@ -41,3 +41,21 @@ def preview():
     """The data of the approved preview page (local only), or None."""
     page = PREVIEW / "preview.html"
     return json.loads(page.read_text(encoding="utf-8").split("const D = ")[1].split(";\n")[0]) if page.exists() else None
+
+
+@lru_cache(maxsize=None)
+def golden():
+    """The inner state of the approved list (Shopping B), saved by the local preview; or None."""
+    path = PREVIEW / "golden/shopB.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
+@lru_cache(maxsize=None)
+def items():
+    """Today's words and the dictionary, with the kanji set of the approved list."""
+    from wordlist.baseline import load_baseline
+    from wordlist.current_words import load_current, match_current
+    from wordlist.items import Items
+    words = load_current(load_baseline())
+    matches = match_current(words, index(), jlpt_found().words, subtitle_use())
+    return Items(words, matches, index(), set(golden()["allowed"]))

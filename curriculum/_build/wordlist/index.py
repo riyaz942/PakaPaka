@@ -35,9 +35,13 @@ class JmdictIndex:
     def __init__(self, entries=None):
         self._entries, self._keys = {}, defaultdict(list)
         self._best, self._by_form = {}, {}
+        self.headwords = set()  # what a run of tokens may form: 日本+語, お+願い+し+ます
         for e in sources.load_jmdict_entries() if entries is None else entries:
             seq = e["seq"]
             self._entries[seq] = {**e, **_displayed(e), "common": any(h["pri"] for h in e["kanji"] + e["readings"])}
+            self.headwords.update(k["form"] for k in e["kanji"] if len(k["form"]) >= 2)
+            if e["senses"] and any(p.startswith(("expressions", "interjection")) for p in e["senses"][0]["pos"]):
+                self.headwords.update(r["form"] for r in e["readings"] if len(r["form"]) >= 3)
             for r in e["readings"]:
                 for key in [(k, r["form"]) for k in r["restr"] or [k["form"] for k in e["kanji"]]] + [(r["form"], r["form"])]:
                     self._keys[key].append(seq)
