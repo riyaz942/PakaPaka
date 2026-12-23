@@ -27,8 +27,8 @@ independent reviewer after each task, then a whole-branch review. **One owner** 
 session) is responsible for the order of the migration and rebuild steps across Parts A and B:
 Task 0 before any task that writes `vocabulary/items.json` or `ladder.json`; Task 7a before the
 first `ladder.py` run; Part B Task 11's fixture made from the baseline before Task 9 overwrites the
-old data. Implementation starts only after the operator approves the current preview **and** gives explicit
-approval to start this plan (not given yet, 2026-12-23).
+old data. The operator approved the preview (Shopping B, revision 16) and the start of this plan on 23 December 2026.
+This does not approve content regeneration, a push or a release.
 
 **Reference code (local only, not in git):** `.workbench/level-preview/gen.py` and
 `objective_sentences.py` hold a working prototype of almost every rule below (function names are
@@ -80,12 +80,12 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
 
 **Interfaces:**
 - Produces: `capture(commit: str, repo_root: Path) -> dict` — reads every file through `git show <commit>:<path>`, never the working tree: `id-registry.json`, `vocabulary/items.json`, `kanji/items.json`, `radicals/items.json`, `grammar/items.json`, `ladder.json`, the passages and their questions, the grammar and word examples' links, and `_build/jlpt_reference.json`. Output: `{"source_commit", "items": [{"id", "slug", "kind", "level", "sort_order", "form", "reading", "meaning", "deps"}], "passages": [{"id", "slug", "level", "question_ids", "vocabulary_slugs"}], "links": [{"where", "slug", "text"}], "jlpt_reference": {...}}`, sorted by kind, then slug. `load_baseline(path=…) -> Baseline`. CLI `baseline.py --commit <sha>` writes the file once; it refuses to overwrite a file with another `source_commit` unless `--replace` is given.
-- The commit is the release commit of the last schema-2 curriculum (the operator names it; record it in the file).
+- The commit is `7c7e67dd` (found 2026-12-23). The live web app holds curriculum version 70 from `00c82d19`, and there is no schema-2 update release. Both commits have the same ids, words, kanji, levels and passages; `7c7e67dd` also has the newest grammar examples, whose links Task 7a needs.
 
-- [ ] **Step 1: Write the failing tests:** in a temporary git repo with two commits, `capture(first)` returns the first commit's items although the working tree holds the second; two captures of one commit are byte-identical; a second run of the CLI with another commit and no `--replace` exits 1; every retiring word of the preview (4,874) matches exactly one baseline row by spelling, meaning and level (real data, `skipUnless`).
-- [ ] **Step 2: Run** `.venv/bin/python -m unittest wordlist.test_baseline -v` → FAIL.
-- [ ] **Step 3: Implement.** **Step 4: Run** → PASS. Run the CLI with the commit the operator names; commit the file.
-- [ ] **Step 5: Commit** `feat(curriculum): pinned baseline of the released curriculum`.
+- [x] **Step 1: Write the failing tests:** in a temporary git repo with two commits, `capture(first)` returns the first commit's items although the working tree holds the second; two captures of one commit are byte-identical; a second run of the CLI with another commit and no `--replace` exits 1; every retiring word of the preview (4,820 in revision 16) matches exactly one baseline row by spelling, meaning and level (real data, `skipUnless`).
+- [x] **Step 2: Run** `.venv/bin/python -m unittest wordlist.test_baseline -v` → FAIL.
+- [x] **Step 3: Implement.** **Step 4: Run** → PASS. Run the CLI with the commit the operator names; commit the file.
+- [x] **Step 5: Commit** `feat(curriculum): pinned baseline of the released curriculum`.
 
 ### Task 1: Sources and subtitle counts with part of speech
 

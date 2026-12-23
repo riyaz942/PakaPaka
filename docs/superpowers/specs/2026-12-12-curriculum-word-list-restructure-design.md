@@ -25,7 +25,7 @@ decisions 60–63 (§22.8) as recommended on 22 December 2026. Implementation is
 **19 December 2026 · Current decision (§21).** The operator chose **Shopping B** for the preview
 (decision 57). Open `.workbench/level-preview/preview.html` to read the words in teaching order.
 The unchanged `rampB` list is available for comparison. The migration fix remains a proposal.
-The exact list, cues, implementation, content regeneration and release still await approval.
+The exact list, cues, content regeneration and release still await approval. The build (Part A) started on 23 December 2026.
 Earlier references to an unselected candidate describe the review on that date.
 
 **19 December 2026 · Radical correction (§5.5).** The preview now retains 气 in 気 and 汽.
@@ -34,8 +34,9 @@ The earlier timing and workload simulations used the previous prerequisites. The
 Steady comparison in §5.5 was repeated with the corrected prerequisites.
 
 Status: **approved for implementation planning** (operator, 2026-12-14). Revisions 6–12 are design and
-preview refinements only. **Implementation is not approved**: neither plan starts before the
-operator's explicit approval, and every new rule in revisions 6–12 is a proposal until then, except
+preview refinements only. **Part A (the build) is approved to start** (operator, 23 December 2026), after
+the operator accepted the word order of the preview. The approval does not cover content regeneration, a
+push or a release. Every new rule in revisions 6–12 stays a proposal that the operator reviews in Studio, except
 where a decision is recorded as made (57 in §21; 63 in §22.8; 64–66 in §23.5; 67–68 in §24.5; 69 in §25; 70–71 in §26). Content regeneration
 starts only after the operator approves the final preview in Studio.
 
