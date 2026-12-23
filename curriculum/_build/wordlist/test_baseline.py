@@ -75,7 +75,9 @@ class CaptureTest(unittest.TestCase):
     def setUp(self):
         example = {"japanese": "一つと本。", "vocabulary_slugs": ["hitotsu", "hon"],
                    "word_spans": [{"vocabulary_slug": "hitotsu", "start": 0, "end": 2}]}
-        self.repo = TempRepo(files([word("hitotsu", "一つ", "ひとつ", "one thing", 2, [example])]),
+        one = word("hitotsu", "一つ", "ひとつ", "one thing", 2, [example])
+        one["accepted_answers"].append({"answer_type": "meaning", "answer_text": "one item"})
+        self.repo = TempRepo(files([one]),
                              files([word("futatsu", "二つ", "ふたつ", "two things", 3)]))
         self.addCleanup(self.repo.dir.cleanup)
 
@@ -84,7 +86,7 @@ class CaptureTest(unittest.TestCase):
         self.assertEqual(got["source_commit"], self.repo.first)
         words = [i for i in got["items"] if i["kind"] == "vocabulary"]
         self.assertEqual(words, [{"id": 10, "slug": "hitotsu", "kind": "vocabulary", "level": 2, "sort_order": 0, "form": "一つ",
-                                  "reading": "ひとつ", "meaning": "one thing", "deps": ["kanji:one"]}])
+                                  "reading": "ひとつ", "meaning": "one thing", "accepted": ["one item"], "deps": ["kanji:one"]}])
 
     def test_items_are_sorted_by_kind_then_slug_and_keep_their_parts(self):
         got = baseline.capture(self.repo.first, self.repo.root)

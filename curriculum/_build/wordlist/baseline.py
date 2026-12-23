@@ -59,9 +59,10 @@ def capture(commit, repo_root):
     for kind, folder in KINDS.items():
         for x in read(f"{folder}/items.json")["items"]:
             key = f"{kind}:{x['slug']}"
+            answers = [a["answer_text"] for a in x.get("accepted_answers", []) if a["answer_type"] == "meaning" and a["answer_text"] != x["meaning"]]
             items.append({"id": registry["items"]["ids"][key], "slug": x["slug"], "kind": kind, "level": x["level"],
                           "sort_order": x["sort_order"], "form": x["primary_form"], "reading": reading_of(x),
-                          "meaning": x["meaning"], "deps": sorted(deps[key])})
+                          "meaning": x["meaning"], **({"accepted": answers} if kind == "vocabulary" else {}), "deps": sorted(deps[key])})
             for i, e in enumerate(x.get("example_sentences", [])):
                 links += _links(f"{key}#{i}", e["japanese"], e["vocabulary_slugs"], e.get("word_spans", []))
     passages = []

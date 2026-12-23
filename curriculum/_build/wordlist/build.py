@@ -9,7 +9,7 @@ reports/word-list-report.json. Exits 1 when a rule is broken, 2 when the source 
 import argparse
 import json
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 from typing import NamedTuple, Optional
 
@@ -257,7 +257,7 @@ def _jlpt_card(seq, found, index):
 
 
 def _accepted(card, seq, index):
-    """More right answers of a new word: short glosses of the sense on its card."""
+    """More right answers of a new card: short glosses of the sense on it."""
     glosses = next((g for g in index.glosses(seq) if card.split("; ")[0] in g), [])
     return [g for g in glosses if g not in card.split("; ") and len(g) <= MAX_ACCEPTED_LEN and "(" not in g][:MAX_ACCEPTED]
 
@@ -340,6 +340,17 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
                                                       or index.entry(items.seq(key))["meaning"])
 
     cards = {k: card(k) for k in order}
+    merged = {w.slug: items.key(src.matches[w.slug]) for w in src.words
+              if w.slug in src.matches and w.slug not in cards and items.key(src.matches[w.slug]) in cards}
+    others = defaultdict(list)  # a kept word also takes the answers of the words that merge into it
+    for slug, k in merged.items():
+        others[k] += [items.today(slug).meaning, *items.today(slug).accepted]
+
+    def accepted(key):
+        word = items.today(key)
+        own = word.accepted if word and word.meaning == cards[key] else _accepted(cards[key], items.seq(key), index)
+        return [a for a in dict.fromkeys([*own, *others[key]]) if a != cards[key] and "(alt)" not in a]
+
     also_read = {(x["form"], x["readings"][0]): x["readings"][1:] for x in dec.multi_reading}
     group_of, shared = prompt_group(groups), {k: g.shared for g in groups for k in g.words}
     starter = {items.named(w): i for i, w in enumerate(dec.layer.starter, 1)}
@@ -356,7 +367,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
         plain = k in items.apart  # its entry's label belongs to the first word
         rows.append({
             "slug": slugs[seq] if new else k, "seq": seq, "form": form, "reading": reading, "meaning": cards[k],
-            "accepted": _accepted(cards[k], seq, index) if new else [], "also_read": also_read.get((form, reading), []),
+            "accepted": accepted(k), "also_read": also_read.get((form, reading), []),
             "jlpt": level_of(k), "sub_rank": ranks.get(seq),
             "source": f"layer:{why[k]}" if k in why else f"apart:{items.apart[k].first.slug}" if plain else
                       "override" if k in extra else "jlpt" if seq in jlpt_words else "subtitles",
@@ -377,8 +388,6 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     groups = [g._replace(words=[rename(k) for k in g.words], names={rename(k): n for k, n in g.names.items()},
                          cards={rename(k): c for k, c in g.cards.items()}) for g in groups]
     in_list = {r["slug"]: r for r in rows}
-    merged = {w.slug: items.key(src.matches[w.slug]) for w in src.words
-              if w.slug in src.matches and w.slug not in in_list and items.key(src.matches[w.slug]) in in_list}
     entry_items = {}
     for r in sorted(rows, key=lambda r: r["slug"] in items.apart):
         entry_items.setdefault(r["seq"], []).append(r["slug"])

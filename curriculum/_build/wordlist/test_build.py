@@ -120,6 +120,15 @@ class RealBuildTest(unittest.TestCase):
         self.assertTrue(set(merged.values()) <= kept)
         self.assertEqual(len(self.list.today) - len(kept), 4820)
 
+    def test_a_kept_word_keeps_its_right_answers(self):
+        today = {w.slug: w for w in testing.sources().words}
+        for r in self.list.words:
+            if r["kept"] and r["meaning"] == today[r["slug"]].meaning:
+                self.assertEqual([a for a in today[r["slug"]].accepted if a not in r["accepted"]], [], r["slug"])
+        self.assertIn("shopping", self.words["kaimono-suru"]["accepted"])  # 買い物 is now 買い物する
+        self.assertNotIn("to suspend", self.words["v-sageru"]["accepted"])  # the card is now "to lower"
+        self.assertEqual(self.words["yon-v"]["accepted"], [])  # "four (alt)" is a label
+
     def test_no_card_holds_a_label_and_no_slug_repeats(self):
         self.assertEqual([w["slug"] for w in self.list.words if "(alt)" in w["meaning"] or not w["meaning"]], [])
         self.assertEqual(len(self.words), 8994)

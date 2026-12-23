@@ -22,6 +22,7 @@ class CurrentWord(NamedTuple):
     meaning: str
     level: int
     sort_order: int
+    accepted: tuple = ()  # more right answers
 
 
 class MergePair(NamedTuple):
@@ -32,7 +33,7 @@ class MergePair(NamedTuple):
 
 def load_current(baseline) -> list:
     """Today's words in teaching order. They come from the baseline, because the build overwrites the working files."""
-    words = [CurrentWord(i["slug"], i["form"], i["reading"], i["meaning"], i["level"], i["sort_order"])
+    words = [CurrentWord(i["slug"], i["form"], i["reading"], i["meaning"], i["level"], i["sort_order"], tuple(i["accepted"]))
              for i in baseline.items if i["kind"] == "vocabulary"]
     return sorted(words, key=lambda w: (w.level, w.sort_order))
 
