@@ -7,6 +7,7 @@ Revision 9 (eighth review): **2026-12-15**. Revision 10 (ninth review): **2026-1
 Revision 11 (focused review): **2026-12-16**. Revision 12 (migration safety): **2026-12-22**.
 Revision 13 (simpler and earlier basics): **2026-12-23**. Revision 14 (radical shapes): **2026-12-23**.
 Revision 15 (basic words first inside a level): **2026-12-23**.
+Revision 16 (each radical has its own name): **2026-12-23**.
 
 **23 December 2026 · Radical shapes (§24).** Each part on a kanji card now looks like the shape in the
 kanji. 91 kanji get corrected parts, with 5 new radicals. The build stops on a shape that nobody has
@@ -35,7 +36,7 @@ Steady comparison in §5.5 was repeated with the corrected prerequisites.
 Status: **approved for implementation planning** (operator, 2026-12-14). Revisions 6–12 are design and
 preview refinements only. **Implementation is not approved**: neither plan starts before the
 operator's explicit approval, and every new rule in revisions 6–12 is a proposal until then, except
-where a decision is recorded as made (57 in §21; 63 in §22.8; 64–66 in §23.5; 67–68 in §24.5; 69 in §25). Content regeneration
+where a decision is recorded as made (57 in §21; 63 in §22.8; 64–66 in §23.5; 67–68 in §24.5; 69 in §25; 70–71 in §26). Content regeneration
 starts only after the operator approves the final preview in Studio.
 
 **Figures.** Where a section shows numbers, the revision 8 figures are the current ones (§17 holds
@@ -4118,8 +4119,7 @@ stroke less in 即, 既, 郷, 爵, 郎 and 朗. 者 has one dot more in 箸 and 
     names, on 23 December 2026. This does not approve the implementation or new content.
 68. **One radical ⺍ for ⺍ and ⺌** (operator, 23 December 2026).
 
-Still open: the mnemonics of the new radicals and the 91 kanji (content work, not approved), and the pairs
-with the same name below.
+Still open: the mnemonics of the new radicals and the 91 kanji (content work, not approved).
 
 **Names that belong together.** 羊 is “sheep” and ⺷ “sheep (top)”; 爪 “claw” and ⺤ “claw (top)”; 心 “heart”, 忄
 “heart (left)” and ⺗ “heart (bottom)”. They are separate radicals, and none of them retires. The answer check
@@ -4128,7 +4128,7 @@ ignores the words in brackets, so “sheep” is a correct answer for both. This
 
 **24 pairs have exactly the same name**, for example 几 and 枼 “table”, 罒 and 罔 “net”, 戈 and 矛 “halberd”. In 23 of
 them both radicals are in today's app. Two radicals may not share a name (`build_decomposition.py`), so
-each pair needs a new name before its mnemonics are written.
+one radical of each pair gets a new name (revision 16, §26).
 
 ## 25. Revision 15: basic words first inside a level (23 December 2026)
 
@@ -4145,3 +4145,60 @@ level (before: 57%). The pace does not change (level 15 on day 356 in both). To 
 these words first too was tested and rejected: 45%, but level 15 comes 6 days later.
 
 **Spelling.** アウト was shown as ＯＵＴ, because the dictionary puts the letters first. It is now アウト.
+
+## 26. Revision 16: each radical has its own name (23 December 2026)
+
+**Rule** (decision 70, operator, 23 December 2026). No two radicals have the same full name. The words in brackets
+are part of the full name, so “heart” and “heart (bottom)” are different. The build stops if two radicals
+have the same full name.
+
+In 24 pairs one radical keeps the name and the other gets a new one. The operator approved these names:
+
+| Name today | Keeps it | Changes | New name | Why |
+|---|---|---|---|---|
+| not | 非 | 勿 | ban | it means “do not” |
+| old | 古 | 耂 | old man | the top of 老 |
+| net | 罒 | 罔 | fishing net | used in 網 |
+| right | 右 | 是 | tick mark | already in its story |
+| divination | 卜 | 彖 | boar | an older meaning |
+| water | 水 | 氺 | water (bottom) | the same pattern as heart (bottom) |
+| table | 几 | 枼 | leaf | used in 葉 |
+| sword | 刀 | 戠 | war cry | sound 音 and weapon 戈 |
+| roof | 宀 | 屋 | shop | a real meaning |
+| put together | 并 | 冓 | scaffold | its shape |
+| return | 戻 | 复 | round trip | used in 往復 |
+| two hands | 廾 | 𦥑 | grasping hands | a hand on each side |
+| three | 三 | 彡 | scratches | its story has claw marks |
+| false | 叚 | 辟 | punishment | a real meaning |
+| exchange | 兑 | 替 | swap | the same idea |
+| halberd | 戈 | 矛 | spear | a real meaning |
+| cloud | 云 | 雲 | rain cloud | 雨 “rain” is on top |
+| wrap | 勹 | 包 | package | a wrapped thing |
+| think | 思 | 侖 | bookshelf | its shape |
+| warrior | 武 | 戉 | battle axe | a real meaning |
+| wide | 広 | 曼 | mandala | 曼荼羅; also the sound まん |
+| dragon | 竜 | 龍 | great dragon | the older form |
+| soldier | 兵 | 卆 | ninety | 九 (9) and 十 (10) |
+| round | 丸 | 睘 | stare | a real meaning |
+
+**Shorter names** (decision 71, operator, 23 December 2026). For seven radicals the name was a note from the
+dictionary. The new names:
+
+| Radical | Name before | New name |
+|---|---|---|
+| 尢 | crooked-big radical (no. 43) | crooked leg |
+| 舛 | dancing radical (no. 136) | dancing feet |
+| 廴 | long stride or stretching | long stride |
+| 卯 | sign of the hare or rabbit | rabbit |
+| 㕣 | a marsh at the foot of the hills | marsh |
+| 丩 | to join or connect the vine | vine |
+| 禹 | name of a Chinese emperor | emperor Yu |
+
+**What stays.** Only names change. Each radical keeps its slug, its level, its place in the order and the
+learner's progress.
+
+**Content work, not approved yet.** Ten of these radicals have a story that says the old name: 勿, 耂, 是, 枼, 复,
+彡, 矛, 戉, 卯 and 㕣. The story of 廴 already says “long stride”. Each needs a small text edit. Do not generate these stories again.
+
+**Kanji cards.** 屋, 替, 矛, 雲 and 包 are also kanji. Their kanji cards keep today's meaning (雲 “cloud”), so there the
+radical and the kanji have slightly different names.
