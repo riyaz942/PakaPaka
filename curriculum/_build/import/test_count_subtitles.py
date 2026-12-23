@@ -47,9 +47,13 @@ class CountLinesTest(unittest.TestCase):
 
 
 class RowsTest(unittest.TestCase):
-    def test_rows_are_in_a_fixed_order(self):
-        a = cs.Counter({("b", "b", "", "n"): 2, ("a", "a", "", "n"): 2, ("c", "c", "", "v"): 5})
-        self.assertEqual(cs.rows(a), [["c", "c", "", "v", 5], ["a", "a", "", "n", 2], ["b", "b", "", "n", 2]])
+    def test_rows_are_in_the_order_of_first_use(self):
+        lines = ["水を飲む。", "覚えた。", "水。"]
+        parts = cs.Counter()
+        for x in lines:
+            parts.update(count(x))
+        self.assertEqual([(r[0], r[-1]) for r in cs.rows(parts)], [("水", 2), ("飲む", 1), ("覚える", 1)])
+        self.assertEqual(cs.rows(parts), cs.rows(count(*lines)))
 
 
 if __name__ == "__main__":

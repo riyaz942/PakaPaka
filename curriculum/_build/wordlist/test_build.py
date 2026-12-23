@@ -1,0 +1,165 @@
+# curriculum/_build/wordlist/test_build.py
+# -*- coding: utf-8 -*-
+import copy
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+from wordlist import build, report, testing
+from wordlist.build import BuildError, check_exceptions, count_word, merge_queues, n1_target, replacements
+
+
+class QueueTest(unittest.TestCase):
+    def test_three_of_four_places_go_to_the_jlpt_words(self):
+        order = merge_queues([1, 2, 3, 4, 5, 6], [91, 92], sizes=[8], early_share=0.75, late_share=0.7)
+        self.assertEqual(order, [1, 2, 91, 3, 4, 92, 5, 6])
+
+    def test_a_word_in_both_queues_comes_once(self):
+        self.assertEqual(merge_queues([1, 2, 3], [2, 9], sizes=[4], early_share=0.75, late_share=0.7), [1, 2, 9, 3])
+
+    def test_the_late_share_starts_after_level_20(self):
+        order = merge_queues(list(range(100)), list(range(100, 200)), sizes=[1] * 20 + [10], early_share=1.0, late_share=0.5)
+        self.assertEqual((sum(x >= 100 for x in order[:20]), sum(x >= 100 for x in order[20:])), (0, 5))
+
+    def test_the_n1_target_is_never_rounded_down(self):
+        self.assertEqual((n1_target(2666), n1_target(2657), n1_target(10)), (2133, 2126, 8))
+
+
+class ExceptionTest(unittest.TestCase):
+    missing = {"飴(あめ)": "N5"}
+
+    def test_a_missing_word_needs_an_entry(self):
+        self.assertEqual(check_exceptions(self.missing, {}), (["N5 飴(あめ)"], []))
+
+    def test_a_pending_decision_is_reported(self):
+        self.assertEqual(check_exceptions(self.missing, {"飴(あめ)": {"decision": "pending"}}), ([], ["N5 飴(あめ)"]))
+        self.assertEqual(check_exceptions(self.missing, {"飴(あめ)": {"decision": "leave-out"}}), ([], []))
+
+    def test_a_decision_that_did_not_work_fails(self):
+        for decision in ("kana", "add-kanji"):
+            self.assertEqual(check_exceptions(self.missing, {"飴(あめ)": {"decision": decision}})[0], [f"N5 飴(あめ): the decision is {decision}, but the list does not teach it"])
+
+
+class CountWordTest(unittest.TestCase):
+    def test_a_regular_count_leaves_and_the_others_stay(self):
+        got = {w: count_word(*w, jlpt=False, keep={"何時": "a question word"}) for w in
+               (("七時", "しちじ"), ("一人", "ひとり"), ("四月", "しがつ"), ("何時", "なんじ"), ("三人", "さんにん"), ("五時", "ごじ"), ("十分", "じゅうぶん"))}
+        self.assertEqual({w[0]: (c.kind, c.keep) for w, c in got.items()},
+                         {"七時": ("change", True), "一人": ("lexical", True), "四月": ("change", True), "何時": ("regular", True),
+                          "三人": ("regular", False), "五時": ("regular", False), "十分": ("not a count", True)})
+        self.assertIsNone(count_word("一生", "いっしょう", jlpt=False, keep={}))
+        self.assertTrue(count_word("三人", "さんにん", jlpt=True, keep={}).keep)
+
+
+class ReplacementTest(unittest.TestCase):
+    def test_the_passages_of_the_content_project_stay(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "replacements.json"
+            path.write_text(json.dumps({"items": {"vocabulary:x": "vocabulary:y"}, "passages": {"a": "b"}}))
+            self.assertEqual(replacements({"shi": "yon"}, path), {"items": {"vocabulary:shi": "vocabulary:yon"}, "passages": {"a": "b"}})
+
+    def test_two_words_cannot_give_their_progress_to_one_word(self):
+        with self.assertRaisesRegex(BuildError, "yon"):
+            replacements({"shi": "yon", "yo": "yon"}, Path("/nonexistent"))
+
+
+class CommandTest(unittest.TestCase):
+    def test_missing_sources_give_exit_2_and_the_command(self):
+        with tempfile.TemporaryDirectory() as d:
+            got = subprocess.run([sys.executable, str(testing.BUILD / "wordlist/build.py"), "--data", d], capture_output=True, text=True)
+        self.assertEqual(got.returncode, 2)
+        self.assertIn("fetch_sources.sh --wordlist", got.stderr)
+
+
+@unittest.skipUnless(testing.HAS_SOURCES and testing.golden(), "needs the sources and the saved state of the approved list")
+class RealBuildTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.golden, cls.list = testing.golden(), testing.word_list()
+        cls.words = {w["slug"]: w for w in cls.list.words}
+        cls.by_name = {f"{w['form']}({w['reading']})": w for w in cls.list.words}
+
+    def old_key(self, slug):
+        w = self.words[slug]
+        return slug if w["kept"] else f"seq:{w['seq']}"
+
+    def test_the_kanji_set_equals_the_approved_list(self):
+        self.assertEqual(sorted(self.list.kanji_set), self.golden["allowed"])
+
+    def test_the_words_and_their_order_equal_the_approved_list(self):
+        got = [self.old_key(w["slug"]) for w in self.list.words]
+        self.assertEqual(len(got), 8994)
+        self.assertEqual(sorted(got), sorted(self.golden["order"]))
+        self.assertEqual(got, self.golden["order"])
+
+    def test_the_pins_equal_the_approved_list(self):
+        self.assertEqual({self.old_key(s): w["pin"] for s, w in self.words.items() if w["pin"]}, self.golden["hard"])
+
+    def test_spelling_reading_card_and_label_equal_the_approved_list(self):
+        for slug, w in self.words.items():
+            want = self.golden["items"][self.old_key(slug)]
+            self.assertEqual((w["form"], w["reading"], w["meaning"], w["register_label"]),
+                             (want["form"], want["reading"], want["card"], want["register"]), slug)
+
+    def test_the_jlpt_numbers(self):
+        self.assertEqual({lv: got[:2] for lv, got in self.list.credit.items()},
+                         {5: (680, 705), 4: (628, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
+        self.assertEqual(self.list.missing, [])
+        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (185, 37))
+
+    def test_kept_merged_and_retired_words(self):
+        kept = {w["kept"] for w in self.list.words if w["kept"]}
+        merged = {k.split(":")[1]: v.split(":")[1] for k, v in self.list.replacements["items"].items()}
+        self.assertTrue({"hon", "hon-counter"} <= kept)
+        self.assertEqual([merged[s] for s in ("shi-num", "shichi-num", "ku-num")], ["yon-v", "nana-v", "kyuu-v"])
+        self.assertFalse({"v-yuube", "mainen"} & set(merged))
+        self.assertTrue(set(merged.values()) <= kept)
+        self.assertEqual(len(self.list.today) - len(kept), 4820)
+
+    def test_no_card_holds_a_label_and_no_slug_repeats(self):
+        self.assertEqual([w["slug"] for w in self.list.words if "(alt)" in w["meaning"] or not w["meaning"]], [])
+        self.assertEqual(len(self.words), 8994)
+        new = {w["slug"] for w in self.list.words if not w["kept"]}
+        registry = json.loads((testing.BUILD.parent / "id-registry.json").read_text(encoding="utf-8"))["items"]["ids"]
+        self.assertFalse({f"vocabulary:{s}" for s in new} & set(registry))
+
+    def test_hand_decisions(self):
+        for gone in ("来た(きた)", "何を(なにを)", "体(たい)", "三人(さんにん)"):
+            self.assertNotIn(gone, self.by_name)
+        self.assertEqual(self.by_name["お前(おまえ)"]["wait"]["level"], 15)
+        self.assertEqual(self.by_name["よう(よう)"]["wait"]["grammar"], "youni")
+        self.assertEqual(self.by_name["四(よん)"]["also_read"], ["し"])
+        self.assertEqual((self.by_name["一日(ついたち)"]["meaning"], self.by_name["一日(いちにち)"]["meaning"]), ("first day of the month", "one day; all day"))
+        self.assertEqual((self.by_name["私(わたくし)"]["register_label"], self.by_name["私(わたくし)"]["formal"]), ("formal", True))
+        self.assertTrue(self.by_name["申す(もうす)"]["formal"])
+        self.assertFalse(self.by_name["奥さん(おくさん)"]["formal"])
+        self.assertEqual([w["form"] for w in sorted((w for w in self.list.words if w["starter"]), key=lambda w: w["starter"])], build.load_layer().starter)
+
+    def test_a_removed_word_is_still_taught_by_another_one(self):
+        self.assertIn("体重(たいじゅう)", report.taught_by("体(たい)", self.list.words))
+        self.assertEqual(report.untaught_readings({"体(たい)": "compound reading"}, [w for w in self.list.words if w["form"] == "体"]), ["体(たい)"])
+
+    def test_an_unread_subtitle_word_stops_the_build(self):
+        decisions = copy.deepcopy(testing.decisions())
+        word = decisions.subtitles["kept"].pop()
+        with self.assertRaisesRegex(BuildError, word.split("(")[0]):
+            build.assemble(testing.sources(), decisions)
+
+    def test_an_override_cannot_remove_an_n5_word(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["remove"]["魚(さかな)"] = "test"
+        with self.assertRaisesRegex(BuildError, "魚"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_two_builds_are_equal_and_keep_the_slugs(self):
+        again = build.assemble(testing.sources(), testing.decisions(), {w["seq"]: w["slug"] for w in self.list.words if not w["kept"]})
+        self.assertEqual(json.dumps(again.words, ensure_ascii=False), json.dumps(self.list.words, ensure_ascii=False))
+        self.assertEqual(again.report, self.list.report)
+
+
+if __name__ == "__main__":
+    unittest.main()

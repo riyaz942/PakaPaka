@@ -19,9 +19,11 @@ class Apart(NamedTuple):
 
 
 class Items:
-    def __init__(self, words, matches, index, kanji_set):
-        """words: today's words in teaching order; matches: slug -> entry; kanji_set: the kanji that a word may use."""
-        self.index, self.kanji_set, self.matches = index, kanji_set, matches
+    def __init__(self, words, matches, index, kanji_set, in_kana=()):
+        """words: today's words in teaching order; matches: slug -> entry; kanji_set: the kanji that a word may use;
+        in_kana: entries that the operator teaches in kana."""
+        self.index, self.kanji_set, self.matches, self.in_kana = index, kanji_set, matches, set(in_kana)
+        self._new, self._new_seq = {}, {}  # entry -> the slug of a new word, and back
         self.first, self.apart = {}, {}  # entry -> today's first word; slug -> Apart
         self._spelling = {}              # (form, reading) or form -> key: the word that a beginner knows
         words = [w for w in words if w.slug in matches]
@@ -40,12 +42,16 @@ class Items:
                 self._spelling[(w.form, w.reading)] = w.slug  # 人 にん is its own item
         self._word = {w.slug: w for w in words}
 
+    def name_new(self, slugs):
+        """slugs: entry -> the slug of its new word. From now on these words have slugs, not 'seq:<n>' keys."""
+        self._new, self._new_seq = dict(slugs), {slug: seq for seq, slug in slugs.items()}
+
     def key(self, seq):
         """The item of an entry: today's first word for it, else the new word."""
-        return self.first[seq].slug if seq in self.first else f"seq:{seq}"
+        return self.first[seq].slug if seq in self.first else self._new.get(seq, f"seq:{seq}")
 
     def seq(self, key):
-        return int(key[4:]) if key.startswith("seq:") else self.matches[key]
+        return int(key[4:]) if key.startswith("seq:") else self._new_seq.get(key) or self.matches[key]
 
     def today(self, key):
         """Today's word, or None for a new one."""
@@ -56,7 +62,9 @@ class Items:
 
     def form(self, key):
         word = self.today(key)
-        return word.form if key in self.apart else display_form(word, self.index.entry(self.seq(key)), self.kanji_set)
+        if key in self.apart:
+            return word.form
+        return self.reading(key) if self.seq(key) in self.in_kana else display_form(word, self.index.entry(self.seq(key)), self.kanji_set)
 
     def reading(self, key):
         word = self.today(key)
@@ -64,6 +72,10 @@ class Items:
 
     def pos(self, key):
         return self.index.entry(self.seq(key))["pos"]
+
+    def name(self, key):
+        """'本(ほん)', as the hand-kept files write a word."""
+        return f"{self.form(key)}({self.reading(key)})"
 
     def kanji(self, key):
         return kanji_of(self.form(key))

@@ -67,9 +67,28 @@ class Pin(NamedTuple):
     why: str               # 'textbook' or the objective
 
 
-class Pins(NamedTuple):
-    pins: dict             # item -> Pin
-    skipped: list
+class PinBook:
+    """The pinned items. Pins may use only a part of the kanji slots; the frequency rule needs the rest."""
+
+    def __init__(self, items, kanji_slots):
+        """kanji_slots: new kanji per level."""
+        self.items, self.pins, self.skipped = items, {}, []
+        self._slots_to = [sum(kanji_slots[:n + 1]) for n in range(len(kanji_slots))]
+        self._deadline = {}  # kanji -> the first level that needs it
+
+    def fits(self, key, level):
+        ks = self.items.kanji(key)
+        if any(k not in self.items.kanji_set for k in ks) or \
+                sum(p.level == level for p in self.pins.values()) >= PIN_CAP.get(level, PIN_CAP_LATER):
+            return False
+        need = {**self._deadline, **{k: min(self._deadline.get(k, NEVER), level) for k in ks}}
+        return all(sum(d <= lv for d in need.values()) <= PIN_KANJI_BUDGET * self._slots_to[lv - 1]
+                   for lv in range(level, len(self._slots_to) + 1))
+
+    def pin(self, key, level, why):
+        self.pins[key] = Pin(level, why)
+        for k in self.items.kanji(key):
+            self._deadline[k] = min(self._deadline.get(k, NEVER), level)
 
 
 class SentenceResult(NamedTuple):
@@ -254,28 +273,14 @@ def objective_words(layer, reader) -> dict:
     return out
 
 
-def layer_pins(layer, reader, kanji_slots, textbook) -> Pins:
+def layer_pins(layer, reader, kanji_slots, textbook) -> PinBook:
     """The level of each beginner word: the textbook pins, the exact levels, the sentence words, then the topic groups.
 
-    kanji_slots: new kanji per level. textbook: slug -> level (levels.json)."""
+    textbook: slug -> level (levels.json)."""
     import n5_vocab  # the hand lists: their groups are the topics of the objectives
     items, index = reader.items, reader.index
-    pins, skipped, deadline = {}, [], {}
-    per_level = defaultdict(int)
-    slots_to = [sum(kanji_slots[:n + 1]) for n in range(len(kanji_slots))]
-
-    def fits(key, level):
-        ks = items.kanji(key)
-        if any(k not in items.kanji_set for k in ks) or per_level[level] >= PIN_CAP.get(level, PIN_CAP_LATER):
-            return False
-        need = {**deadline, **{k: min(deadline.get(k, NEVER), level) for k in ks}}
-        return all(sum(d <= lv for d in need.values()) <= PIN_KANJI_BUDGET * slots_to[lv - 1] for lv in range(level, len(slots_to) + 1))
-
-    def pin(key, level, why):
-        pins[key] = Pin(level, why)
-        per_level[level] += 1
-        for k in items.kanji(key):
-            deadline[k] = min(deadline.get(k, NEVER), level)
+    book = PinBook(items, kanji_slots)
+    fits, pin, pins, skipped = book.fits, book.pin, book.pins, book.skipped
 
     for slug, level in textbook.items():
         key = items.key(items.matches[slug]) if slug in items.matches else None
@@ -329,7 +334,7 @@ def layer_pins(layer, reader, kanji_slots, textbook) -> Pins:
                 break
         else:
             skipped.append(f"{items.form(key)}: the kanji or size budget is full ({kinds[priority]})")
-    return Pins(pins, skipped)
+    return book
 
 
 @lru_cache(maxsize=None)  # detect() reads the grammar file again on each call
@@ -340,23 +345,30 @@ def _grammar(text):
     return grammar_detect.detect(text, 60)["matches"]
 
 
-def check_text(reader, text, level, item_level, grammar_level, readings=None, grammar=()):
+def spans(text, sentence):
+    """The (start, end) of each unit."""
+    starts = _starts(text, sentence.tokens)
+    return [(starts[min(u.at)], starts[max(u.at)] + len(sentence.tokens[max(u.at)].surface)) for u in sentence.units]
+
+
+def check_text(reader, text, level, item_level, grammar_level, readings=None, grammar=(), skip=None):
     """(words above the level, grammar above the level, matches that the operator must read). Every unit must be taught by
-    itself. A grammar match inside a taught set phrase (すみません) is that word; an ambiguous one goes to the third list."""
-    tokens, units, problems = reader.read(text, readings or {})
+    itself. A grammar match inside a taught set phrase (すみません) is that word; an ambiguous one goes to the third list.
+    skip: a (start, end) whose word a person read, because the tokenizer reads it wrongly."""
+    sentence = reader.read(text, readings or {})
+    units, problems, places = sentence.units, sentence.problems, spans(text, sentence)
     at = lambda key: item_level.get(key, NEVER) if key else NEVER  # noqa: E731
     name = lambda u: f"{reader.items.form(u.key) if u.key else u.label}·{item_level.get(u.key, '—')}"  # noqa: E731
     late = []
-    for u in units:
-        if at(u.key) <= level:
+    for u, (start, end) in zip(units, places):
+        if at(u.key) <= level or (skip and start < skip[1] and skip[0] < end):
             continue
         parts = [name(p) for p in u.parts if at(p.key) > level] + u.part_problems
         if not u.parts:
             late.append(name(u))
         elif parts:
             late.append(f"{name(u)} (parts: {' '.join(parts)})")
-    starts = _starts(text, tokens)
-    phrases = [(starts[min(u.at)], starts[max(u.at)] + len(tokens[max(u.at)].surface)) for u in units if len(u.at) > 1 and at(u.key) <= level]
+    phrases = [place for u, place in zip(units, places) if len(u.at) > 1 and at(u.key) <= level]
     points, unsure = set(grammar), defaultdict(list)
     for m in _grammar(text):
         if any(a <= m["start"] and m["end"] <= b for a, b in phrases):

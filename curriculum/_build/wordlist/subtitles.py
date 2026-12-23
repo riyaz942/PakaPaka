@@ -25,10 +25,13 @@ def token_entry(form, reading, lemma, index):
 
 
 def load_use(index, path=COUNTS) -> Counter:
-    """entry -> number of uses, over all parts of speech."""
-    use = Counter()
+    """entry -> number of uses, over all parts of speech. Of two entries with equal counts, the one whose word the subtitles
+    use first comes first."""
+    words, use = Counter(), Counter()
     for form, reading, lemma, _, n in json.loads(Path(path).read_text(encoding="utf-8")):
-        seq = token_entry(form, reading, lemma, index)
+        words[(form, reading, lemma)] += n
+    for word, n in words.most_common():
+        seq = token_entry(*word, index)
         if seq:
             use[seq] += n
     return use

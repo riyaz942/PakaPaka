@@ -92,7 +92,7 @@ def load_jmdict_entries():
       seq      JMdict's ent_seq, a stable id across releases
       kanji    [{form, pri, inf}]   — pri is ke_pri (ichi1, news1, nf12, …)
       readings [{form, pri, restr}] — restr is the kebs the reading applies to
-      senses   [{glosses, pos, misc, stagr}] — stagr is the readings the sense is limited to
+      senses   [{glosses, pos, misc, stagr, info}] — stagr is the readings the sense is limited to
 
     XML entities are expanded to their descriptive text by the parser, so a
     tag reads "word usually written using kana alone" rather than "uk".
@@ -130,6 +130,7 @@ def load_jmdict_entries():
                         "pos": [p.text for p in s.iter("pos")],
                         "misc": [m.text for m in s.iter("misc")],
                         "stagr": [r.text for r in s.iter("stagr")],
+                        "info": [i.text for i in s.iter("s_inf")],
                     }
                     for s in elem.iter("sense")
                 ],

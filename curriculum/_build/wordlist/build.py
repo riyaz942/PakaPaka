@@ -1,0 +1,463 @@
+# curriculum/_build/wordlist/build.py
+# -*- coding: utf-8 -*-
+"""Build the word list: the JLPT words and the most used subtitle words, with the beginner layer pinned (spec §5).
+
+    curriculum/_build/.venv/bin/python curriculum/_build/wordlist/build.py
+
+Writes word_list.json (the words in teaching order, before the ladder gives levels), curriculum/replacements.json and
+reports/word-list-report.json. Exits 1 when a rule is broken, 2 when the source data is missing."""
+import argparse
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+from typing import NamedTuple, Optional
+
+BUILD = Path(__file__).resolve().parents[1]
+sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.path]
+
+from wordlist import counters, register, report  # noqa: E402
+from wordlist.beginner import Layer, SentenceReader, layer_pins, load_layer  # noqa: E402
+from wordlist.current_words import display_form, load_current, match_current  # noqa: E402
+from wordlist.grammar_forms import grammar_form  # noqa: E402
+from wordlist.index import kanji_of  # noqa: E402
+from wordlist.items import Items  # noqa: E402
+from wordlist.jlpt import card_teaches, entry_status  # noqa: E402
+from wordlist.same_spelling import load_decisions, prompt_group, pull_pins, spelling_groups  # noqa: E402
+
+FREQUENCY_SIZES = [45, 70, 90] + [154] * 46 + [155] * 11  # an even spread; the ladder then smooths the real sizes
+LAST_LEVEL = len(FREQUENCY_SIZES)
+KANJI_SLOTS = [18, 24, 28] + [30] * 17  # new kanji per level, 1-20
+EARLY_LEVELS, EARLY_SHARE = 20, 0.75    # levels 1-20: three of four places go to the JLPT words
+LATE_SHARE = 0.70                       # the approved list; a higher share only when the N1 target fails
+SOFT_PIN_LEVEL = 20                     # today's words of levels 1-20 stay in levels 1-20
+ROUGH_LEVEL = 15
+FORMAL_LEVEL = 20                       # a point before this level can teach a formal word: てください teaches ください
+NOT_WORDS = ("particle", "auxiliary", "suffix", "prefix", "copula", "counter", "numeric")  # a JLPT row can still name one
+CREDITED = ("verified", "equivalent")
+MAX_ACCEPTED, MAX_ACCEPTED_LEN = 2, 24
+
+
+class BuildError(Exception):
+    pass
+
+
+class Sources(NamedTuple):
+    index: object
+    tagger: object
+    words: list        # today's words, in teaching order
+    matches: dict      # slug -> entry
+    grammar: list      # today's grammar points: (slug, form, level)
+    found: object      # the JLPT match
+    use: Counter       # entry -> uses in the subtitles
+    joyo: set
+    todays_kanji: set
+    textbook: dict     # slug -> level (levels.json)
+    taken: set         # every slug that a word has or had
+
+
+class Decisions(NamedTuple):
+    """The hand-kept files."""
+    layer: Layer
+    overrides: dict
+    subtitles: dict      # {'out': {name: reason}, 'kept': {name}}
+    spelling: dict
+    multi_reading: list
+    equivalences: dict
+    exceptions: dict     # {'words': {name: decision}, 'rows': {...}}
+
+
+class CountWord(NamedTuple):
+    number: str
+    counter: str
+    kind: str
+    keep: bool
+    why: str
+
+
+class WordList(NamedTuple):
+    words: list          # the rows of word_list.json
+    groups: list         # same_spelling.Group
+    items: Items
+    layer: Layer
+    jlpt_words: dict     # entry -> easiest JLPT level
+    today: dict          # slug -> CurrentWord
+    kanji_set: set
+    replacements: dict
+    credit: dict         # JLPT level -> (credited, all rows, in the list)
+    exceptions: list     # the N5-N2 words and rows that the list does not teach
+    missing: list        # those that jlpt_exceptions.json does not name
+    report: dict
+
+    def card(self, slug):
+        return next(w["meaning"] for w in self.words if w["slug"] == slug)
+
+
+def merge_queues(jlpt, subtitles, *, sizes, early_share, late_share, same=lambda s: s) -> list:
+    """One order from two queues. In each level a fixed share of the places goes to the JLPT queue. `same` names a word: a
+    subtitle word with the name of a taken word is skipped, because the counts cannot tell the two apart."""
+    queues, at, taken, order = {"j": jlpt, "s": subtitles}, {"j": 0, "s": 0}, set(), []
+
+    def take(q):
+        while at[q] < len(queues[q]) and (queues[q][at[q]] in taken or (q == "s" and ("name", same(queues[q][at[q]])) in taken)):
+            at[q] += 1
+        if at[q] < len(queues[q]):
+            s = queues[q][at[q]]
+            taken.update((s, ("name", same(s))))
+            order.append(s)
+
+    for level, size in enumerate(sizes, 1):
+        share = early_share if level <= EARLY_LEVELS else late_share
+        for i in range(size):
+            take("j" if round((i + 1) * share) > round(i * share) else "s")
+    return order
+
+
+def n1_target(rows) -> int:
+    """80% of the rows, never rounded down."""
+    return -(-rows * 8 // 10)
+
+
+def check_exceptions(missing, exceptions):
+    """missing: name -> list. -> (the ones without a working decision, the pending ones)."""
+    unnamed, pending = [], []
+    for name, level in missing.items():
+        decision = exceptions.get(name, {}).get("decision")
+        if decision == "pending":
+            pending.append(f"{level} {name}")
+        elif decision in ("kana", "add-kanji"):
+            unnamed.append(f"{level} {name}: the decision is {decision}, but the list does not teach it")
+        elif decision != "leave-out":
+            unnamed.append(f"{level} {name}")
+    return unnamed, pending
+
+
+def count_word(form, reading, *, jlpt, keep) -> Optional[CountWord]:
+    """A number + counter word (七時). A regular reading is predictable, so the word leaves; the number words and the counter
+    teach it. None when the word is not one."""
+    parts = counters.split_count(form)
+    if parts is None:
+        return None
+    checked = counters.check(*parts, reading)
+    if not checked.ok:
+        return CountWord(*parts, "not a count", True, "the reading is not the count: a word of its own")
+    why = ("a word of its own" if checked.kind == "lexical" else "a JLPT word" if jlpt else keep.get(form)
+           or ("a month name" if parts[1] == "月" else "an irregular reading, which the reviews practise" if checked.kind == "change" else None))
+    return CountWord(*parts, checked.kind, bool(why), why or "predictable from the number words and the counter")
+
+
+def replacements(merged, path) -> dict:
+    """merged: retiring slug -> kept slug. The content project writes `passages`, so they stay."""
+    twice = [k for k, n in Counter(merged.values()).items() if n > 1]
+    if twice:
+        raise BuildError(f"two retiring words give their progress to one word: {', '.join(twice)}")
+    before = json.loads(Path(path).read_text(encoding="utf-8")) if Path(path).exists() else {}
+    return {"items": {f"vocabulary:{a}": f"vocabulary:{b}" for a, b in sorted(merged.items())}, "passages": before.get("passages", {})}
+
+
+def _kanji_set(src, exceptions) -> set:
+    """The Jōyō kanji, today's kanji, the kanji that the operator adds, and a kanji that the subtitles need: two of the
+    15,000 most used words have it as their only other kanji, or one of the 3,000 most used words."""
+    base = src.joyo | src.todays_kanji
+    today = {}
+    for w in src.words:
+        today.setdefault(src.matches.get(w.slug), w)
+    need = {}
+    for rank, (seq, _) in enumerate(src.use.most_common(15000), 1):
+        out = [k for k in kanji_of(display_form(today.get(seq), src.index.entry(seq), base)) if k not in base]
+        if len(out) == 1:
+            need.setdefault(out[0], []).append(rank)
+    added = {k for name, d in exceptions.items() if d.get("decision") == "add-kanji" for k in kanji_of(name)}
+    return base | added | {k for k, ranks in need.items() if len(ranks) >= 2 or ranks[0] <= 3000}
+
+
+def _new_slugs(seqs, index, known, taken) -> dict:
+    """entry -> 'v-<romaji>'. A slug is an identity, so an entry that has one in the last list keeps it."""
+    from build_vocab_skeleton import romaji
+    taken, slugs = set(taken) | set(known.values()), {}
+    for seq in seqs:
+        slug = known.get(seq)
+        if not slug:
+            stem = slug = f"v-{romaji(index.entry(seq)['reading'])}"
+            if stem == "v-":
+                raise BuildError(f"no romaji for {index.entry(seq)['reading']}")
+            n = 1
+            while slug in taken:
+                n += 1
+                slug = f"{stem}-{n}"
+        taken.add(slug)
+        slugs[seq] = slug
+    return slugs
+
+
+class _Rules:
+    """Which entries can be a word of the list, and why the others leave."""
+
+    def __init__(self, src, dec, items):
+        self.src, self.dec, self.items = src, dec, items
+        self.jlpt = src.found.words
+        self.out = {name: why for why, names in dec.subtitles["out"].items() for name in names}
+
+    def count(self, key):
+        return count_word(self.items.form(key), self.items.reading(key), jlpt=self.items.seq(key) in self.jlpt, keep=self.dec.overrides["keep_counts"])
+
+    def left_out(self, key):
+        name, seq = self.items.name(key), self.items.seq(key)
+        if seq not in self.jlpt and name in self.out:
+            return self.out[name]
+        if name in self.dec.overrides["remove"]:
+            return self.dec.overrides["remove"][name]
+        c = self.count(key)
+        return c.why if c and not c.keep else None
+
+    def is_word(self, seq):
+        key, listed = self.items.key(seq), seq in self.jlpt
+        if seq in self.dec.equivalences or self.left_out(key) or grammar_form(seq, self.src.index, self.src.tagger, listed=listed, named=False):
+            return False
+        if not listed and any(p.startswith(NOT_WORDS) for p in self.items.pos(key)):
+            return False
+        return all(k in self.items.kanji_set for k in self.items.kanji(key))
+
+
+def _check_decisions(src, dec, items):
+    """An override that takes away a beginner word, or an N5-N2 word that jlpt_exceptions.json does not name, is a mistake."""
+    layer = {split for o in dec.layer.objectives for split in o["add"]} | set(dec.layer.exact)
+    second = {f"{x['form']}({r})" for x in dec.multi_reading for r in x["readings"][1:]}
+    for name in dec.overrides["remove"]:
+        key = items.named(name)
+        seq = items.seq(key) if key and items.name(key) == name else None  # なんだ is also an old reading of 涙
+        if name in layer or (src.found.words.get(seq, 0) >= 2 and name not in second and seq not in dec.equivalences
+                             and name not in dec.exceptions["words"]):
+            raise BuildError(f"{name}: an override removes a beginner or N{src.found.words.get(seq)} word")
+    both = set(dec.subtitles["kept"]) & {n for names in dec.subtitles["out"].values() for n in names}
+    if both:
+        raise BuildError(f"subtitle_review.json keeps and removes {', '.join(sorted(both))}")
+
+
+def _wait(key, items, dec, entry, pinned):
+    """Why a word waits for a later level: {'level' or 'grammar', 'why'}; None when it does not wait."""
+    if pinned:
+        return None
+    name, o = items.name(key), dec.overrides
+    waits = [o["wait"][name]] if name in o["wait"] else []
+    if name in o["rough"] or (key not in items.apart and register.ROUGH & set(register.labels(entry))):
+        waits.append({"level": ROUGH_LEVEL, "why": "rough or slang"})
+    if items.form(key) in dec.layer.wait_for_grammar:
+        waits.append({"grammar": dec.layer.wait_for_grammar[items.form(key)], "why": "its grammar point teaches it"})
+    return max(waits, key=lambda w: w.get("level", LAST_LEVEL)) if waits else None
+
+
+def _jlpt_card(seq, found, index):
+    """The card of a new word that comes for a JLPT row: the sense of the row, when the first gloss does not show it."""
+    rows = [m for m in found.by_entry.get(seq, []) if m.level == found.words[seq] and m.sense is not None]
+    if not rows or all(card_teaches(index.entry(seq)["meaning"], m) for m in rows):
+        return None
+    senses = sorted({(m.sense, m.gloss) for m in rows})
+    return "; ".join(dict.fromkeys(g for _, text in senses for g in text.split("; ")[:3 if len(senses) == 1 else 2]))
+
+
+def _accepted(card, seq, index):
+    """More right answers of a new word: short glosses of the sense on its card."""
+    glosses = next((g for g in index.glosses(seq) if card.split("; ")[0] in g), [])
+    return [g for g in glosses if g not in card.split("; ") and len(g) <= MAX_ACCEPTED_LEN and "(" not in g][:MAX_ACCEPTED]
+
+
+def assemble(src, dec, known_slugs=None) -> WordList:
+    """known_slugs: entry -> slug of the new words in the last list."""
+    share = LATE_SHARE
+    while True:
+        got = _assemble(src, dec, known_slugs or {}, share)
+        credited, rows, _ = got.credit[1]
+        if credited >= n1_target(rows):
+            return got
+        share = round(share + 0.01, 2)
+        if share > 1:
+            raise BuildError(f"{credited} of {rows} N1 rows are taught, and the target is {n1_target(rows)}")
+
+
+def _assemble(src, dec, known_slugs, late_share) -> WordList:
+    index, found = src.index, src.found
+    jlpt_words, kanji_set = found.words, _kanji_set(src, dec.exceptions["words"])
+    in_kana = [s for s in jlpt_words if dec.exceptions["words"].get(f"{index.entry(s)['form']}({index.entry(s)['reading']})", {}).get("decision") == "kana"]
+    items = Items(src.words, src.matches, index, kanji_set, in_kana)
+    rules = _Rules(src, dec, items)
+    _check_decisions(src, dec, items)
+
+    jlpt_queue = sorted((s for s in jlpt_words if rules.is_word(s)), key=lambda s: (-jlpt_words[s], -src.use.get(s, 0)))
+    subtitle_queue = [s for s, _ in src.use.most_common() if rules.is_word(s)]
+    picked = merge_queues(jlpt_queue, subtitle_queue, sizes=FREQUENCY_SIZES, early_share=EARLY_SHARE, late_share=late_share,
+                          same=lambda s: (index.entry(s)["form"], index.entry(s)["reading"]))
+    order = [items.key(s) for s in picked]
+
+    def level_of(key):
+        return None if key in items.apart else jlpt_words.get(items.seq(key))
+
+    # the beginner layer and the hand pins; the least used rule words give their places to them
+    reader = SentenceReader(items, src.tagger, jlpt_words, dec.layer.names, set(order) | set(items.todays_keys()))
+    book = layer_pins(dec.layer, reader, KANJI_SLOTS, {**src.textbook, **dec.overrides["pin"]})
+    why = {k: p.why for k, p in book.pins.items()}
+    in_order = set(order)
+    apart = [k for k, a in items.apart.items() if k not in book.pins and (a.first.slug in in_order or a.first.slug in book.pins)]
+    extra = [k for k in map(items.named, dec.overrides["add"]) if k not in in_order and k not in book.pins]
+    free = [k for k in order if k not in book.pins]
+    too_many = max(0, len(free) + len(book.pins) + len(apart) + len(extra) - sum(FREQUENCY_SIZES))
+    last_first = free[::-1]
+    cut = set(([k for k in last_first if level_of(k) is None] + [k for k in last_first if level_of(k) == 1])[:too_many])
+    free = [k for k in free if k not in cut] + extra
+    order = free + list(book.pins) + apart
+    unread = [items.name(k) for k in free if level_of(k) is None and k not in extra and items.name(k) not in dec.subtitles["kept"]]
+    if unread:
+        raise BuildError(f"{len(unread)} words come only from the subtitles, and no person read them. Put each one in subtitle_review.json: {' '.join(unread)}")
+
+    # each word's place: the level that its frequency gives
+    slots = [max(0, size - sum(p.level == lv for p in book.pins.values())) for lv, size in enumerate(FREQUENCY_SIZES, 1)]
+    levels = [lv for lv, n in enumerate(slots, 1) for _ in range(n)]
+    place = {k: levels[i] if i < len(levels) else LAST_LEVEL for i, k in enumerate(free)}
+    for k in apart:
+        first = items.apart[k].first.slug
+        place[k] = book.pins[first].level if first in book.pins else place.get(first, LAST_LEVEL)
+
+    groups = spelling_groups(order, items, jlpt_words, dec.spelling)
+    conflicts = pull_pins(groups, book)
+    if conflicts:
+        raise BuildError("; ".join(conflicts))
+    soft = {w.slug for w in src.words if w.slug in place and w.level <= SOFT_PIN_LEVEL}
+    for k in soft:
+        place[k] = min(place[k], SOFT_PIN_LEVEL)
+    for k in free:  # 七時 しちじ comes with 時 じ, whose lesson shows the change of the reading
+        c = rules.count(k)
+        counter = items.find(c.counter, counters.COUNTERS[c.counter]["citation"], counter=True) if c and c.kind == "change" else None
+        if counter in book.pins and items.seq(k) not in jlpt_words:
+            place[k] = min(place[k], book.pins[counter].level)
+
+    fixed = {items.named(name): card for name, card in dec.overrides["cards"].items()}
+    fixed.update({items.key(e.target): e.card for e in dec.equivalences.values() if e.card})
+    spelled = {k: card for g in groups for k, card in g.cards.items()}
+
+    def card(key):
+        word = items.today(key)
+        return fixed.get(key) or spelled.get(key) or (word.meaning if word else _jlpt_card(items.seq(key), found, index)
+                                                      or index.entry(items.seq(key))["meaning"])
+
+    cards = {k: card(k) for k in order}
+    also_read = {(x["form"], x["readings"][0]): x["readings"][1:] for x in dec.multi_reading}
+    group_of, shared = prompt_group(groups), {k: g.shared for g in groups for k in g.words}
+    starter = {items.named(w): i for i, w in enumerate(dec.layer.starter, 1)}
+    if not_first := [w for w in dec.layer.starter if (p := book.pins.get(items.named(w))) is None or p.level != 1]:
+        raise BuildError(f"a starter word must be a level 1 pin: {' '.join(not_first)}")
+    early_points = [form for _, form, level in src.grammar if level < FORMAL_LEVEL]
+    ranks = {s: i for i, (s, _) in enumerate(src.use.most_common(), 1)}
+    seqs = [items.seq(k) for k in order if k.startswith("seq:")]
+    slugs = _new_slugs(seqs, index, known_slugs, src.taken)
+    rows = []
+    for k in order:
+        seq, form, reading = items.seq(k), items.form(k), items.reading(k)
+        entry, new, pinned = index.entry(seq), k.startswith("seq:"), book.pins.get(k)
+        plain = k in items.apart  # its entry's label belongs to the first word
+        rows.append({
+            "slug": slugs[seq] if new else k, "seq": seq, "form": form, "reading": reading, "meaning": cards[k],
+            "accepted": _accepted(cards[k], seq, index) if new else [], "also_read": also_read.get((form, reading), []),
+            "jlpt": level_of(k), "sub_rank": ranks.get(seq),
+            "source": f"layer:{why[k]}" if k in why else f"apart:{items.apart[k].first.slug}" if plain else
+                      "override" if k in extra else "jlpt" if seq in jlpt_words else "subtitles",
+            "pin": pinned.level if pinned else None, "soft_pin": k in soft and not pinned, "place": pinned.level if pinned else place[k],
+            "wait": _wait(k, items, dec, entry, pinned),
+            "formal": not plain and not pinned and register.formal_speech(entry) and not any(form in p or reading in p for p in early_points),
+            "kept": None if new else k,
+            "register_label": dec.overrides["labels"].get(items.name(k)) or ("" if plain else register.card_label(entry)),
+            "register_note": "" if plain else register.note(entry),
+            "prompt_group": group_of.get(k), "shared_answers": shared.get(k, []), "starter": starter.get(k),
+        })
+    if labels := [r["slug"] for r in rows if "(alt)" in r["meaning"]]:
+        raise BuildError(f"a card holds a label, not a meaning: {' '.join(labels)}")
+
+    items.name_new(slugs)
+    slug_of = {f"seq:{s}": slug for s, slug in slugs.items()}
+    rename = lambda k: slug_of.get(k, k)  # noqa: E731
+    groups = [g._replace(words=[rename(k) for k in g.words], names={rename(k): n for k, n in g.names.items()},
+                         cards={rename(k): c for k, c in g.cards.items()}) for g in groups]
+    in_list = {r["slug"]: r for r in rows}
+    merged = {w.slug: items.key(src.matches[w.slug]) for w in src.words
+              if w.slug in src.matches and w.slug not in in_list and items.key(src.matches[w.slug]) in in_list}
+    entry_items = {}
+    for r in sorted(rows, key=lambda r: r["slug"] in items.apart):
+        entry_items.setdefault(r["seq"], []).append(r["slug"])
+    status = entry_status(found, entry_items, lambda slug: in_list[slug]["meaning"], dec.equivalences, index.glosses)
+    lost = [u for u in found.units if u.status in ("unmatched", "unresolved") and "(て)" not in u.expression]
+    credit = {}
+    for lv in (5, 4, 3, 2, 1):
+        entries = [s for s, level in jlpt_words.items() if level == lv]
+        credit[lv] = (sum(status[s] in CREDITED for s in entries), len(entries) + sum(u.level == lv for u in lost), sum(s in entry_items for s in entries))
+    exceptions = report.jlpt_exceptions(status, jlpt_words, lost, items, in_list, found)
+    missing = []
+    for kind in ("word", "row"):
+        names = {x["name"]: x["list"] for x in exceptions if x["kind"] == kind}
+        missing += check_exceptions(names, dec.exceptions[f"{kind}s"])[0]
+    out = WordList(rows, groups, items, dec.layer, jlpt_words, {w.slug: w for w in src.words}, kanji_set,
+                   replacements(merged, BUILD.parent / "replacements.json"), credit, exceptions, missing, {})
+    if untaught := report.untaught_readings(dec.overrides["remove"], rows):
+        raise BuildError(f"no list word teaches the reading of a removed word: {' '.join(untaught)}")
+    return out._replace(report=report.tables(out, src, dec, rules, status))
+
+
+def load_sources(data) -> Sources:
+    import fugashi
+
+    import levels
+    import sources
+    from wordlist import jlpt
+    from wordlist.baseline import load_baseline
+    from wordlist.index import JmdictIndex
+    from wordlist.subtitles import load_use
+    index, tagger, baseline = JmdictIndex(), fugashi.Tagger(), load_baseline()
+    found = jlpt.match(jlpt.load_rows(data / "jlpt"), jlpt.lookup(index, tagger), jlpt.load_reviewed())
+    return sources_from(index, tagger, found, load_use(index, data / "subtitle_counts.json"), baseline, sources.load_kanjidic2(), levels.load_overrides("vocabulary"))
+
+
+def sources_from(index, tagger, found, use, baseline, kanjidic, textbook) -> Sources:
+    words = load_current(baseline)
+    registry = json.loads((BUILD.parent / "id-registry.json").read_text(encoding="utf-8"))["items"]["ids"]
+    return Sources(index, tagger, words, match_current(words, index, found.words, use),
+                   [(i["slug"], i["form"], i["level"]) for i in baseline.items if i["kind"] == "grammar"], found, use,
+                   {c for c, x in kanjidic.items() if x.get("grade") and int(x["grade"]) <= 8},
+                   {i["form"] for i in baseline.items if i["kind"] == "kanji"}, textbook,
+                   {name.split(":", 1)[1] for name in registry if name.startswith("vocabulary:")})
+
+
+def load_all_decisions() -> Decisions:
+    from wordlist.jlpt import load_equivalences
+    read = lambda name: json.loads((BUILD / name).read_text(encoding="utf-8"))  # noqa: E731
+    return Decisions(load_layer(), read("word_list_overrides.json"), read("subtitle_review.json"), load_decisions(),
+                     read("multi_reading.json"), load_equivalences(), read("jlpt_exceptions.json"))
+
+
+def _dump(rows):
+    return "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]"
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--data", type=Path, default=BUILD / "data")
+    args = ap.parse_args(argv)
+    if gone := [p for p in ("JMdict_e.gz", "kanjidic2.xml.gz", "jlpt/n5.csv", "subtitle_counts.json") if not (args.data / p).exists()]:
+        print(f"missing in {args.data}: {', '.join(gone)}\nrun curriculum/_build/import/fetch_sources.sh --wordlist", file=sys.stderr)
+        return 2
+    path = BUILD / "word_list.json"
+    before = json.loads(path.read_text(encoding="utf-8"))["words"] if path.exists() else []
+    try:
+        got = assemble(load_sources(args.data), load_all_decisions(), {w["seq"]: w["slug"] for w in before if not w["kept"]})
+    except BuildError as e:
+        print(f"word list: {e}", file=sys.stderr)
+        return 1
+    if got.missing:
+        print("jlpt_exceptions.json does not name these words and rows:\n" + "\n".join(got.missing), file=sys.stderr)
+        return 1
+    path.write_text('{"_about": "Generated by wordlist/build.py. Do not edit.",\n"words": ' + _dump(got.words) + "}\n", encoding="utf-8")
+    (BUILD.parent / "replacements.json").write_text(json.dumps(got.replacements, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (BUILD / "reports/word-list-report.json").write_text('{"tables": ' + _dump(got.report["tables"]) + "}\n", encoding="utf-8")
+    print(f"{len(got.words)} words; " + "; ".join(f"N{lv} {c}/{n}" for lv, (c, n, _) in got.credit.items()))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

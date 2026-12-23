@@ -51,11 +51,28 @@ def golden():
 
 
 @lru_cache(maxsize=None)
+def sources():
+    import levels
+    import sources as archives
+    from wordlist.baseline import load_baseline
+    from wordlist.build import sources_from
+    return sources_from(index(), tagger(), jlpt_found(), subtitle_use(), load_baseline(), archives.load_kanjidic2(), levels.load_overrides("vocabulary"))
+
+
+@lru_cache(maxsize=None)
+def decisions():
+    from wordlist.build import load_all_decisions
+    return load_all_decisions()
+
+
+@lru_cache(maxsize=None)
+def word_list():
+    from wordlist.build import assemble
+    return assemble(sources(), decisions())
+
+
+@lru_cache(maxsize=None)
 def items():
     """Today's words and the dictionary, with the kanji set of the approved list."""
-    from wordlist.baseline import load_baseline
-    from wordlist.current_words import load_current, match_current
     from wordlist.items import Items
-    words = load_current(load_baseline())
-    matches = match_current(words, index(), jlpt_found().words, subtitle_use())
-    return Items(words, matches, index(), set(golden()["allowed"]))
+    return Items(sources().words, sources().matches, index(), set(golden()["allowed"]))

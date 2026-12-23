@@ -54,8 +54,8 @@ def count_lines(lines, tagger, headwords):
 
 
 def rows(counts):
-    """The most used first; equal counts in the order of their keys, so two runs give the same file."""
-    return [[*key, n] for key, n in sorted(counts.items(), key=lambda x: (-x[1], x[0]))]
+    """In the order of first use, so words with equal counts always have the same order."""
+    return [[*key, n] for key, n in counts.items()]
 
 
 def _start():
@@ -71,7 +71,7 @@ def _count_batch(lines):
 def main(src, out):
     total, counts = 0, Counter()
     with gzip.open(src, "rt", encoding="utf-8", errors="replace") as f, Pool(WORKERS, _start) as pool:
-        for n, part in pool.imap_unordered(_count_batch, iter(lambda: list(islice(f, BATCH)), [])):
+        for n, part in pool.imap(_count_batch, iter(lambda: list(islice(f, BATCH)), [])):
             total += n
             counts.update(part)
     Path(out).write_text(json.dumps(rows(counts), ensure_ascii=False), encoding="utf-8")
