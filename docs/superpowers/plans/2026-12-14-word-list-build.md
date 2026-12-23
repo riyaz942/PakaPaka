@@ -252,7 +252,7 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
   - `SLUG_MOVES`: ⺦ takes the slug of 爿, so its reviews stay. It needs a new mnemonic.
   - `shape_check.require(pieces)` runs before `decomposition.json` is written. It exits 1 and names each kanji with an unread shape.
 
-- [ ] **Step 1.** Write tests for §5.5. Require 気 = 气 + 乂, 汽 = 氵 + 气, 物 = 牛 + 勿 and
+- [x] **Step 1.** Write tests for §5.5. Require 気 = 气 + 乂, 汽 = 氵 + 气, 物 = 牛 + 勿 and
   準 = 氵 + 隹 + 十. Verify that 气 stays active and precedes both dependent kanji.
   Test missing paths at the root and nested levels, the explicit splits of 乞, 膝 and 塞,
   numbered fragments in separate groups and a missing child name. Check that 林 displays
@@ -261,10 +261,10 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
   Shapes: 学 = ⺍ + 冖 + 子, 光 = ⺍ + 一 + 儿, 着 = ⺷ + 丿 + 目, 尊 = 丷 + 酉 + 寸, 冬 = 夂 + 丶 + 丶 with one 丶 lesson. With the 91
   splits switched off, the check names exactly these 91. An unread hand split (尊 = 八 + 酉 + 寸) stops the build. ⺦ has the
   slug of 爿. Every radical has a glyph in a bundled font or in `DRAWN_GLYPH_PATHS`, or is listed as drawn by the device.
-- [ ] **Step 2: Run** → FAIL. **Step 3: Implement** per spec §5.5; unused radicals are left out of `decomposition.json` (they retire through the registry), not parked at level 60. Add proposed `NEW_PART_NAMES` and list them in the report for the operator.
-- [ ] **Step 4.** Run the tests and rebuild. Compare with the preview's 704 radicals
+- [x] **Step 2: Run** → FAIL. **Step 3: Implement** per spec §5.5; unused radicals are left out of `decomposition.json` (they retire through the registry), not parked at level 60. Add proposed `NEW_PART_NAMES` and list them in the report for the operator.
+- [x] **Step 4.** Run the tests and rebuild. Compare with the preview's 704 radicals
   and 142 retirements (revision 14). Investigate any differences. Coverage takes priority over the count.
-- [ ] **Step 5: Commit** `feat(curriculum): split rare radical parts, retire unused radicals`.
+- [x] **Step 5: Commit** `feat(curriculum): split rare radical parts, retire unused radicals`.
 
 ### Task 7a: Resolve old references before the ladder (revision 5)
 

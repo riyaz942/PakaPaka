@@ -56,7 +56,6 @@ VISUALLY_SIMILAR_PAIRS = [
     # --- radical ↔ radical ---
     ("radical:hito", "radical:ireru"),               # 人 / 入
     ("radical:hachigashira", "radical:hito"),        # 八 / 人
-    ("radical:hi-sun", "radical:iwaku"),             # 日 / 曰
     ("radical:hi-sun", "radical:me"),                # 日 / 目
     ("radical:hi-sun", "radical:shiro"),             # 日 / 白
     ("radical:hi-sun", "radical:ta"),                # 日 / 田

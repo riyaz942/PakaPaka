@@ -39,7 +39,7 @@ N4_RADICALS = [
     # the N4 skeleton pass (2026-08-10) alongside the removal of 13 entries
     # that re-taught an N5 form (口 小 弓 月 水 示 立 竹 舌 貝 辶 門 高).
     {"slug": "mu", "form": "厶", "meaning": "private / cocoon", "mnemonic": "A shape curled in on itself, keeping something private."},
-    {"slug": "oigashira", "form": "耂", "meaning": "old", "mnemonic": "A bent back over a walking stick: old age."},
+    {"slug": "oigashira", "form": "耂", "meaning": "old man", "mnemonic": "A bent back over a walking stick: old age."},
     {"slug": "ya", "form": "矢", "meaning": "arrow", "mnemonic": "A shaft with a notched tail and a sharp head: an arrow."},
     {"slug": "mata", "form": "又", "meaning": "again / right hand", "mnemonic": "A right hand reaching out to do it again."},
     {"slug": "nisui", "form": "冫", "meaning": "ice", "mnemonic": "Two frozen ticks clinging to the left: ice."},

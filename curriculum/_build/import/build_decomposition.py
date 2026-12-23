@@ -16,11 +16,8 @@ tree is the split a human would draw on a whiteboard:
     便 -> 亻 更          休 -> 亻 木          映 -> 日 央
     輸 -> 車 兪          増 -> 土 曽          昨 -> 日 乍
 
-1,597 of the 2,000 corpus kanji land on exactly two components that way.
-
-The cost is new radicals: a top-level piece like 更 or 兪 is not in the taught
-238. That is the deliberate trade — see `_build/reports/decomposition.py` for
-the authoring queue this produces.
+A top-level piece like 兪 that only one or two kanji use is split again
+(`radical_split.py`), so a learner does not meet a radical for one kanji.
 
 KanjiVG does not label every group, though, and an unlabelled region holding no
 labelled child leaves its strokes with nowhere to go — which is how 前 shipped
@@ -28,14 +25,13 @@ as 八 + 月 + 刂 with no ground, and 右 as a mouth with no hand. Every split 
 now checked against the glyph's own stroke count, and one that does not account
 for the whole character is not used: it is replaced by `KANJI_OVERRIDES` where
 the missing region has a name, and by the kanji itself as a single radical
-(140 of them — 白, 立, 鳥, 馬) where it has none.
+(白, 立, 鳥, 馬) where it has none. `SHAPE_PARTS` holds the splits that a person
+corrected by eye, and `shape_check.py` stops the build on a part whose shape in
+the kanji no person has read.
 
 Sources:
   - KanjiVG (CC BY-SA 3.0; see repo-root NOTICE) — the component tree
   - KANJIDIC2 (EDRDG, CC BY-SA 4.0) — a starting meaning for a new component
-
-KRADFILE is left as the fallback for a kanji KanjiVG has no glyph for. No kanji
-in the current corpus needs it.
 
 Output is checked in, so a graph rebuild never needs the source archives:
 
@@ -56,11 +52,11 @@ CURRICULUM_DIR = os.path.dirname(BUILD_DIR)
 sys.path.insert(0, IMPORT_DIR)
 sys.path.insert(0, BUILD_DIR)
 
+import shape_check  # noqa: E402
 import sources  # noqa: E402
 from build_skeleton import MANUAL_COMPONENT_MEANINGS, clean_gloss, slugify  # noqa: E402
+from radical_split import KVG_NS, KVG_ZIP, SVG_NS, build_pieces  # noqa: E402
 
-KVG_NS = "{http://kanjivg.tagaini.net}"
-KVG_ZIP = os.path.join(BUILD_DIR, "data", "kanjivg-main.zip")
 OUT_PATH = os.path.join(BUILD_DIR, "decomposition.json")
 
 #: KanjiVG writes positional variants from the CJK Radical blocks (U+2E80..).
@@ -78,16 +74,10 @@ OUT_PATH = os.path.join(BUILD_DIR, "decomposition.json")
 FORM_ALIASES = {
     "⻌": "辶",   # SIMPLIFIED WALK -> road / advance
     "⻏": "阝",   # CITY            -> village (right)
-    "⺍": "小",   # SMALL TWO       -> small
-    "⺌": "小",   # SMALL ONE       -> small
+    "⺌": "⺍",   # SMALL ONE       -> sparks: three short strokes on top
     "⺨": "犭",   # DOG             -> animal
-    "⺗": "忄",   # HEART TWO       -> heart (left)
-    "⺷": "羊",   # RAM             -> sheep
     "⻞": "食",   # EAT TWO         -> eat
-    "龰": "止",   # unnamed variant -> stop
     "ハ": "八",   # KanjiVG writes the katakana for 八 in a few glyphs
-    "⺤": "爪",   # PAW ONE -> the taught "claw"; folding keeps its reviewed prose
-    "⺦": "爿",   # SIMPLIFIED HALF TREE TRUNK -> the taught "left-side kata"
     # KanjiVG writes the 八-topped 兌 in 説 税 脱 鋭 悦 閲, but every one of
     # them is drawn with the 丷 horns of 兑 — the form the learner sees.
     "兌": "兑",
@@ -127,7 +117,7 @@ HAND_NAMED = {
     "显": "conspicuous",       # the simplified 顯, in 顕
     "䩗": "leather strap",     # in 韓
     "駦": "leaping horse",     # in 騰
-    "𦥑": "two hands",         # the grasping pair in 興 挙
+    "𦥑": "grasping hands",
     "亚": "second",            # the simplified 亞, in 悪
     "桼": "lacquer tree",      # 漆
     "甶": "ghost head",        # the top of 鬼 魔
@@ -173,7 +163,7 @@ HAND_NAMED = {
     "翟": "pheasant",          # KANJIDIC "surname"; 羽 over 隹
     "尺": "ruler",             # KANJIDIC "shaku", a unit nobody pictures
     "由": "reason",            # KANJIDIC "wherefore"
-    "是": "right",             # KANJIDIC "just so"
+    "是": "tick mark",
     "巴": "swirl",             # KANJIDIC "comma-design"
     "兀": "flat top",          # KANJIDIC "high & level"
     "冋": "prairie",           # KANJIDIC "desert, border prairie"
@@ -183,6 +173,45 @@ HAND_NAMED = {
     "帚": "sweeper",           # collides with the taught ヨ "broom"
     "云": "cloud",             # collides with the taught 曰 "say"; 云 is old 雲
     "己": "oneself",           # collides with the taught 自 "self"
+
+    # Shapes that the kanji show in another form than the full character.
+    "⺍": "sparks",
+    "⺤": "claw (top)",
+    "⺷": "sheep (top)",
+    "⺦": "plank (left)",
+    "⺗": "heart (bottom)",
+
+    # Two radicals had one name, or a dictionary note was the name (operator, 23 December 2026). A kanji story borrows the
+    # name of the radical, so each name belongs to one radical.
+    "勿": "ban",
+    "耂": "old man",
+    "罔": "fishing net",
+    "彖": "boar",
+    "氺": "water (bottom)",
+    "枼": "leaf",
+    "戠": "war cry",
+    "屋": "shop",
+    "冓": "scaffold",
+    "复": "round trip",
+    "彡": "scratches",
+    "辟": "punishment",
+    "替": "swap",
+    "矛": "spear",
+    "雲": "rain cloud",
+    "包": "package",
+    "侖": "bookshelf",
+    "戉": "battle axe",
+    "曼": "mandala",
+    "龍": "great dragon",
+    "卆": "ninety",
+    "睘": "stare",
+    "尢": "crooked leg",
+    "舛": "dancing feet",
+    "廴": "long stride",
+    "卯": "rabbit",
+    "㕣": "marsh",
+    "丩": "vine",
+    "禹": "emperor Yu",
 }
 
 #: A component KanjiVG labels as one piece that the curriculum teaches as two.
@@ -194,10 +223,10 @@ FORM_EXPANSIONS = {
 }
 
 #: A radical whose *shape* was re-cut keeps its slug, and with it the review
-#: history in `user.db` and the prose in the mnemonic sidecar keyed by it. The
-#: only move so far is "horns", which named 䒑 and now names the two strokes
-#: alone; `frozen_slugs` seeds it so the re-cut shape inherits the address.
-SLUG_MOVES = {"丷": "horns", "兑": "exchange"}
+#: history in `user.db` and the prose in the mnemonic sidecar keyed by it: "horns"
+#: named 䒑 and now names the two strokes alone, and "left-side" named 爿 and now
+#: names ⺦. `frozen_slugs` seeds it so the re-cut shape inherits the address.
+SLUG_MOVES = {"丷": "horns", "兑": "exchange", "⺦": "left-side"}
 
 #: Stroke counts for components KanjiVG ships no glyph of. Every other count is
 #: read off the glyph itself; these are the ones that would otherwise be
@@ -213,7 +242,7 @@ HAND_STROKES = {
 #: Kanji whose decomposition writes one component that the glyph draws twice.
 #: The repeat is dropped (first position wins, as everywhere else), so their
 #: strokes deliberately do not add up and the completeness check skips them.
-REPEATED_COMPONENT = set("楽率塁摂渋官興麗衆")
+REPEATED_COMPONENT = set("官興麗衆")
 
 #: Kanji whose components are stated here rather than read off KanjiVG's tree.
 #:
@@ -233,53 +262,64 @@ KANJI_OVERRIDES = {
     # N5
     "円": "冂丨一", "左": "𠂇工", "右": "𠂇口", "南": "十冂丷干", "前": "丷一月刂",
     "本": "木一", "半": "丷一十", "先": "丿土儿", "来": "一米", "電": "雨电",
-    "風": "几丿虫", "楽": "白冫木", "旅": "方𠂉亻人", "年": "𠂉干一",
+    "風": "几丿虫", "旅": "方𠂉亻人", "年": "𠂉干一",
     # 七 and 九 are 一/丿 + 乙 by stroke shape, but "ground plus the latter" is a
     # spelling, not a story. Each is a taught radical of its own; so are 万 北 今 大.
     "七": "七", "九": "九", "万": "万", "北": "北", "今": "今",
     # N4
     "事": "一口⺕亅", "不": "一丿丨丶", "直": "十目乚", "乗": "𠂉艹木",
     "県": "目乚小", "有": "𠂇月", "声": "士尸丿", "夜": "亠亻夕丶",
-    "寒": "宀井一八冫", "以": "以", "民": "民",
+    "以": "以", "民": "民",
     # N3
     "共": "龷八", "具": "目一八", "権": "木𠂉一隹", "象": "𠂊口豕",
     "段": "丿丨三殳", "央": "冂大", "官": "宀口", "断": "米乚斤", "平": "一丷十",
     "求": "一氺丶", "散": "龷月攵", "観": "𠂉一隹見", "収": "丨乚又",
     "昔": "龷日", "専": "一由寸", "在": "才土", "存": "才子", "夫": "一大",
-    "印": "丿丨二卩", "率": "玄冫十", "未": "一木", "末": "一木", "号": "口丂",
+    "印": "丿丨二卩", "未": "一木", "末": "一木", "号": "口丂",
     "祭": "月又示", "候": "候", "師": "師", "展": "展", "与": "与", "司": "司",
     "了": "了",
     # N2
     "恵": "一由心", "良": "丶艮", "布": "𠂇巾", "余": "人二小", "善": "羊丷一口",
     "汚": "氵一丂", "喜": "吉丷一口", "妻": "一⺕丨女", "舞": "舞", "兆": "兆",
     # N1
-    "帝": "亠丷冖巾", "塁": "田冫土", "華": "艹龷二丨", "隊": "⻖丷豕",
-    "貴": "中一貝", "虐": "虍⺕", "益": "丷一八皿", "摂": "扌耳冫",
-    "覧": "臣𠂉一見", "抑": "扌丿乚卩", "麗": "一冂丶鹿", "挙": "小一八手",
+    "帝": "亠丷冖巾", "華": "艹龷二丨", "隊": "⻖丷豕",
+    "貴": "中一貝", "益": "丷一八皿",
+    "覧": "臣𠂉一見", "抑": "扌丿乚卩", "麗": "一冂丶鹿",
     "勧": "𠂉一隹力", "監": "臣𠂉一皿", "拳": "丷二人手", "衆": "血亻丿人",
-    "獣": "小田一口犬", "衰": "衣口一", "従": "彳丷疋", "遂": "丷豕辶",
-    "丹": "冂丶一", "継": "糸米乚", "誉": "小一八言", "興": "𦥑同一八",
+    "衰": "衣口一", "従": "彳丷疋", "遂": "丷豕辶",
+    "丹": "冂丶一", "継": "糸米乚", "興": "𦥑同一八",
     "賓": "宀一少貝", "憲": "宀龶罒心", "唐": "广⺕丨口", "垂": "𠂉艹土",
-    "渋": "氵止冫", "歓": "𠂉一隹欠", "后": "厂一口", "曹": "一曲日",
+    "歓": "𠂉一隹欠", "后": "厂一口", "曹": "一曲日",
     "寡": "宀一自分", "眉": "尸丿目",
     "我": "我", "倉": "倉", "亜": "亜", "敢": "敢", "粛": "粛", "帥": "帥",
     "為": "為", "薦": "薦", "兼": "兼", "慶": "慶", "幻": "幻", "那": "那",
     "奉": "奉", "呉": "呉", "凸": "凸", "凹": "凹", "遣": "遣", "己": "己",
+    # New kanji of the word list
+    "乞": "𠂉乙", "塞": "宀井一八土", "膝": "月桼",
 }
 
-#: Only a KanjiVG *placeholder* — a "CDP-8BC4" with no codepoint at all — is
-#: expanded a level. A real character with no KANJIDIC gloss (㑒, 兪, 曽) is
-#: kept and queued for a hand-written name instead.
-#:
-#: Expanding those instead cost more than it saved: 験 came out as
-#: 馬 + 人 + 一 + 口 + 人 because 㑒 has no gloss, when the honest split is
-#: 馬 + 㑒 and the only missing piece is one radical name. Shredding a kanji to
-#: avoid naming five components is the KRADFILE failure in a new coat.
-#: Expansion is capped at MAX_DEPTH so a chain of placeholders terminates.
-MAX_DEPTH = 3
-
-
-SVG_NS = "{http://www.w3.org/2000/svg}"
+#: The splits that a person corrected by eye in the app's fonts. They replace a
+#: folded shape (学 showed 小 for ⺍), a wrong piece (欄 showed 束 for 東) or a piece
+#: counted twice (章 = 音 + 早). They apply last, after the rare radicals are split.
+SHAPE_PARTS = {
+    "学": "⺍冖子", "覚": "⺍冖見", "厳": "⺍厂敢", "悩": "忄⺍凶", "単": "⺍甲一", "労": "⺍冖力",
+    "脳": "月⺍凶", "栄": "⺍冖木", "営": "⺍冖呂", "獣": "⺍田一口犬", "挙": "⺍一八手",
+    "巣": "⺍果", "誉": "⺍一八言", "桜": "木⺍女", "蛍": "⺍冖虫", "当": "⺍⺕", "光": "⺍一儿",
+    "鎖": "金⺍貝", "尚": "⺍冂口", "肖": "⺍月", "乳": "⺤子乚", "将": "⺦⺤寸", "浮": "氵⺤子",
+    "受": "⺤冖又", "鶏": "⺤夫鳥", "揺": "扌⺤干凵", "愛": "⺤冖心夂", "隠": "⻖⺤⺕心",
+    "瞬": "目⺤冖舛", "謡": "言⺤干凵", "妥": "⺤女", "穏": "禾⺤⺕心", "稲": "禾⺤旧",
+    "爵": "⺤罒艮寸", "美": "⺷大", "着": "⺷丿目", "差": "⺷丿工", "義": "⺷我", "養": "⺷食",
+    "羨": "⺷氵欠", "状": "⺦犬", "寝": "宀⺦⺕冖又", "壮": "⺦士", "添": "氵夭⺗", "慕": "莫⺗",
+    "恭": "共⺗", "礼": "礻乚", "乱": "舌乚", "札": "木乚", "訊": "言卂", "迅": "卂辶",
+    "範": "竹車㔾", "宛": "宀夕㔾", "厄": "厂㔾", "氾": "氵㔾", "走": "走", "足": "足",
+    "才": "才", "尺": "尺", "曲": "曲", "成": "成", "屯": "屯", "図": "囗丶丶乂",
+    "虐": "虍匚一", "別": "口刀刂", "欄": "木門東", "藤": "艹月𠔉氺", "網": "糸罔", "猟": "犭鼡",
+    "章": "立早", "克": "十兄", "党": "尚儿", "常": "尚巾", "嗅": "口自犬", "並": "丷一业",
+    "尊": "丷酉寸", "弟": "丷弔丿", "猶": "犭丷酉", "曽": "丷田日", "主": "丶王", "亡": "亠乚",
+    "延": "丿止廴", "卵": "卯丶丶", "冬": "夂丶丶", "尽": "尺丶丶", "寒": "宀井一八丶丶",
+    "楽": "白丶丶丶丶木", "率": "玄丶丶丶丶十", "渋": "氵止丶丶丶丶", "塁": "田丶丶丶丶土",
+    "摂": "扌耳丶丶丶丶",
+}
 
 
 def load_kanjivg():
@@ -336,22 +376,25 @@ def load_kanjivg():
 
 
 def load_corpus():
-    """[(slug, char)] for every kanji the curriculum ships, in level order."""
-    with open(os.path.join(CURRICULUM_DIR, "kanji", "items.json"), encoding="utf-8") as f:
-        return [(item["slug"], item["primary_form"]) for item in json.load(f)["items"]]
+    """[(slug, char)] for every kanji of the ladder: the hand-authored ones, then `skeleton.json`."""
+    from n4_kanji import N4_KANJI
+    from n5_kanji import N5_KANJI
+
+    with open(os.path.join(BUILD_DIR, "skeleton.json"), encoding="utf-8") as f:
+        kanji = [*N5_KANJI, *N4_KANJI, *json.load(f)["kanji"]]
+    return [(k["slug"], k["char"]) for k in kanji]
 
 
 def load_taught():
-    """{form: {slug, meaning}} for every radical already taught.
+    """{form: {slug, meaning}} for every released radical.
 
     The meaning is carried, not just the slug: a radical minted by an earlier
-    run may have been re-glossed by hand since, and several (𠂉 "chevron",
-    マ "hook") never had a KANJIDIC gloss to begin with. Re-deriving their
-    wording from KANJIDIC would either drop them or silently rename a radical
-    whose mnemonic is already written against the old word."""
-    with open(os.path.join(CURRICULUM_DIR, "radicals", "items.json"), encoding="utf-8") as f:
-        return {item["primary_form"]: {"slug": item["slug"], "meaning": item["meaning"]}
-                for item in json.load(f)["items"]}
+    run may have been re-glossed by hand since, and its mnemonic is written
+    against that word."""
+    from wordlist.baseline import load_baseline
+
+    return {i["form"]: {"slug": i["slug"], "meaning": i["meaning"]}
+            for i in load_baseline().items if i["kind"] == "radical"}
 
 
 def load_authored():
@@ -373,137 +416,49 @@ def frozen_slugs():
     against it and the mnemonic sidecars are keyed by it. Re-deriving a slug
     from a re-glossed meaning would silently orphan both, so an existing form
     keeps the slug it already has no matter what this run would have named it.
+    A retired radical keeps its slug too, so no other radical can take it.
     """
-    out = dict(SLUG_MOVES)
-    for path, key in ((os.path.join(BUILD_DIR, "skeleton.json"), "radicals"),
-                      (OUT_PATH, "radicals")):
-        if not os.path.exists(path):
-            continue
-        with open(path, encoding="utf-8") as f:
-            for entry in json.load(f).get(key, []):
-                out.setdefault(entry["form"], entry["slug"])
+    out = {**{form: t["slug"] for form, t in load_taught().items()}, **SLUG_MOVES}
+    with open(OUT_PATH, encoding="utf-8") as f:
+        for entry in json.load(f)["radicals"]:
+            out.setdefault(entry["form"], entry["slug"])
     return out
 
 
-def main():
-    tree, strokes = load_kanjivg()
-    corpus = load_corpus()
-    taught = load_taught()
-    kanjidic = sources.load_kanjidic2()
-    kradfile = sources.load_kradfile()
-
-    def meanings(form):
-        return kanjidic.get(form, {}).get("meanings") or []
+def glosses():
+    """gloss(form) -> the name of a radical, or None when it has none."""
+    taught, kanjidic = load_taught(), sources.load_kanjidic2()
 
     def gloss(form):
-        """The meaning a learner is shown for this component, or None.
-
-        An already-taught wording outranks KANJIDIC: it is what the radical's
-        own mnemonic and every kanji story that borrows it were written
-        against."""
+        """A released name outranks KANJIDIC: the radical's own mnemonic and
+        every kanji story that borrows it were written against it."""
         for candidate in (HAND_NAMED.get(form),
                           MANUAL_COMPONENT_MEANINGS.get(form),
                           taught.get(form, {}).get("meaning")):
             if candidate:
                 return candidate
-        found = meanings(form)
+        found = kanjidic.get(form, {}).get("meanings")
         return clean_gloss(found[0]) if found else None
 
-    def nameable(form):
-        """Can a learner be told what this piece is?"""
-        return len(form) == 1 and gloss(form) is not None
+    return gloss
 
-    def opaque(form):
-        """A placeholder with no codepoint. Nothing can ever name it."""
-        return len(form) != 1
 
-    decomposition = {}
-    fallback = []
-    identities = []
-    incomplete = []
-    unresolved = collections.Counter()
+def main():
+    _, strokes = load_kanjivg()
+    corpus = load_corpus()
+    gloss = glosses()
+    pieces = build_pieces([c for _, c in corpus], lambda c: gloss(c) is not None, SHAPE_PARTS)
+    shape_check.require(pieces, SHAPE_PARTS)
+    shown = {char: [p.form for p in parts] for char, parts in pieces.items()}
+    decomposition = {char: list(dict.fromkeys(parts)) for char, parts in shown.items()}
 
-    def from_kradfile(char):
-        """KRADFILE's flat list, aliased, with the kanji itself dropped.
-
-        Worse than a real tree, but better than teaching the kanji as one blob —
-        and it goes through the same aliasing as the tree does, or 金 ships
-        built from a katakana ハ that no other kanji in the corpus references.
-        """
-        components, seen = [], set()
-        for comp in kradfile.get(char, []):
-            comp = FORM_ALIASES.get(comp, comp)
-            if comp == char or comp in seen:
-                continue
-            seen.add(comp)
-            if not nameable(comp):
-                unresolved[comp] += 1
-            components.append(comp)
-        return components
-
-    for _slug, char in corpus:
-        nodes = tree(char)
-
-        override = KANJI_OVERRIDES.get(char)
-        if override:
-            for form in override:
-                if not nameable(form):
-                    unresolved[form] += 1
-            decomposition[char] = list(override)
-            if override == char:
-                identities.append(char)
-            continue
-
-        if nodes is None:
-            # KanjiVG has no glyph for this kanji at all.
-            components = from_kradfile(char)
-            if components:
-                fallback.append(char)
-                decomposition[char] = components
-            continue
-
-        out = []
-
-        def walk(items, depth):
-            """Append each component, and return the strokes they account for."""
-            covered = 0
-            for form, kids, count in items:
-                form = FORM_ALIASES.get(form, form)
-                if opaque(form) and kids and depth < MAX_DEPTH:
-                    covered += walk(kids, depth + 1)
-                    continue
-                covered += count
-                for piece in FORM_EXPANSIONS.get(form, [form]):
-                    if not nameable(piece):
-                        unresolved[piece] += 1
-                    out.append(piece)
-            return covered
-
-        covered = walk(nodes, 0)
-        # 州 is 丶川 written three times and 弱 is 弓冫 written twice. The
-        # learner is taught one chip per piece, so a repeat is not a second
-        # component — first position wins, which keeps reading order.
-        seen = set()
-        out = [f for f in out if not (f in seen or seen.add(f))]
-
-        if out == [char]:
-            # A single component identical to the kanji is not a decomposition.
-            out = []
-
-        # Every stroke KanjiVG did not label belongs to a region it never named,
-        # and a component list that skips one is a lie about the character.
-        if out and covered == strokes(char):
-            decomposition[char] = out
-        elif nameable(char):
-            decomposition[char] = [char]
-            identities.append(char)
-        else:
-            decomposition[char] = out or from_kradfile(char)
-            incomplete.append(char)
-
-    freq = collections.Counter()
-    for components in decomposition.values():
-        freq.update(components)
+    names = collections.defaultdict(list)
+    freq = collections.Counter(form for parts in decomposition.values() for form in parts)
+    for form in freq:
+        names[gloss(form).strip().lower()].append(form)
+    twice = {n: forms for n, forms in names.items() if len(forms) > 1}
+    if twice:
+        raise SystemExit(f"radicals with the same name; add one to HAND_NAMED: {twice}")
 
     # Mint an identity for every component the authored datasets do not already
     # teach. Ordered by how many kanji need it, so the busiest piece takes the
@@ -517,8 +472,6 @@ def main():
         if form in authored:
             continue
         meaning = gloss(form)
-        if meaning is None:
-            continue  # unnameable; reported below, no radical minted
         slug = frozen.get(form)
         if not slug:
             base = slugify(meaning)
@@ -529,68 +482,36 @@ def main():
         used_slugs.add(slug)
         minted.append({"slug": slug, "form": form, "meaning": meaning})
 
-    components = {}
-    for form, count in freq.most_common():
-        components[form] = {
-            "used_by": count,
-            "taught_slug": (taught.get(form) or {}).get("slug"),
-            "kanjidic_meanings": meanings(form)[:4],
-            "needs_name": not nameable(form),
-        }
-
     # The check the hand-written table cannot make for itself: its components
-    # have to account for every stroke of the kanji they describe. A split read
-    # off the tree is stroke-checked where it is built; this table exists
-    # precisely because those strokes did not add up, so an entry that still
-    # does not add up is a typo, not a decomposition.
+    # have to account for every stroke of the kanji they describe.
     def stroke_count(form):
         return HAND_STROKES.get(form) or strokes(form)
 
-    short = []
-    for char, forms in ((c, decomposition[c]) for c in KANJI_OVERRIDES):
-        if len(forms) < 2 or char in REPEATED_COMPONENT:
+    for char in KANJI_OVERRIDES:
+        parts = shown.get(char, [])
+        if len(parts) < 2 or char in REPEATED_COMPONENT:
             continue
-        counts = [stroke_count(f) for f in forms]
-        if None in counts or sum(counts) == strokes(char):
-            continue
-        short.append(f"{char} {''.join(forms)} "
-                     f"({sum(counts)} of {strokes(char)} strokes)")
+        counts = [stroke_count(f) for f in parts]
+        if None not in counts and sum(counts) != strokes(char):
+            raise SystemExit(f"{char} = {''.join(parts)} has {sum(counts)} of {strokes(char)} strokes")
 
     payload = {
         "radicals": minted,
         "_generated_by": "curriculum/_build/import/build_decomposition.py",
-        "source": "KanjiVG component tree, top level (KRADFILE fallback)",
+        "source": "KanjiVG component tree",
         "corpus_size": len(corpus),
         "decomposition": decomposition,
-        "components": components,
-        "kradfile_fallback": fallback,
+        # Only the kanji that show a part more than once: 林 = 木 木.
+        "display": {char: parts for char, parts in shown.items() if len(parts) > len(decomposition[char])},
     }
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
         f.write("\n")
 
-    sizes = collections.Counter(len(v) for v in decomposition.values())
-    new = [f for f, c in components.items() if not c["taught_slug"]]
+    released = set(load_taught())
     print(f"{OUT_PATH}")
-    print(f"  {len(corpus)} kanji, {len(fallback)} on the KRADFILE fallback")
-    print(f"  components per kanji: "
-          f"{', '.join(f'{n}x{sizes[n]}' for n in sorted(sizes))}")
-    print(f"  {len(components)} distinct components, "
-          f"{len(components) - len(new)} already taught, {len(new)} new")
-    print(f"  {len(minted)} radical identities minted "
-          f"({sum(1 for r in minted if r['form'] in frozen)} keeping a frozen slug)")
-    print(f"  {len(identities)} kanji taught as their own radical, "
-          f"{len(incomplete)} left with an incomplete split")
-    if incomplete:
-        print(f"    {' '.join(incomplete)}")
-    if short:
-        print(f"  {len(short)} decompositions do not account for every stroke:")
-        for line in short:
-            print(f"    {line}")
-    nameless = [f for f in unresolved if gloss(f) is None]
-    if nameless:
-        print(f"  {len(nameless)} components still have no name; add them to "
-              f"HAND_NAMED: {', '.join(repr(f) for f in nameless)}")
+    print(f"  {len(corpus)} kanji, {len(freq)} radicals, {len(set(freq) - released - set(SLUG_MOVES))} new, "
+          f"{len(released - set(freq)) - ('⺦' in freq)} of the released ones leave")
 
 
 if __name__ == "__main__":
