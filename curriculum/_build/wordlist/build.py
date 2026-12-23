@@ -23,6 +23,7 @@ from wordlist.grammar_forms import grammar_form  # noqa: E402
 from wordlist.index import kanji_of  # noqa: E402
 from wordlist.items import Items  # noqa: E402
 from wordlist.jlpt import card_teaches, entry_status  # noqa: E402
+from wordlist.romaji import romaji  # noqa: E402
 from wordlist.same_spelling import load_decisions, prompt_group, pull_pins, spelling_groups  # noqa: E402
 
 FREQUENCY_SIZES = [45, 70, 90] + [154] * 46 + [155] * 11  # an even spread; the ladder then smooths the real sizes
@@ -173,7 +174,6 @@ def _kanji_set(src, exceptions) -> set:
 
 def _new_slugs(seqs, index, known, taken) -> dict:
     """entry -> 'v-<romaji>'. A slug is an identity, so an entry that has one in the last list keeps it."""
-    from build_vocab_skeleton import romaji
     taken, slugs = set(taken) | set(known.values()), {}
     for seq in seqs:
         slug = known.get(seq)

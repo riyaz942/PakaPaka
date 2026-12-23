@@ -372,4 +372,11 @@ def derive_spans(text, forms_by_slug, base_spans=None):
         for slug, form in forms_by_slug.items():
             span_forms.setdefault(form, slug)
         base_spans = build_word_spans(text, span_forms, tokens)
-    return merge_spans(base_spans, build_inflected_spans(text, forms_by_slug, tokens))
+    spans = merge_spans(base_spans, build_inflected_spans(text, forms_by_slug, tokens))
+    # 旅行 and 旅行する are one item, so 旅行 alone links it too.
+    nouns = {form[:-2]: slug for slug, form in forms_by_slug.items() if form.endswith("する") and len(form) > 2}
+    nouns = {noun: slug for noun, slug in nouns.items() if noun not in forms_by_slug.values()}
+    return merge_spans(spans, [
+        {**span, "surface_form": text[span["start"]:span["end"]], "inflection": STEM}
+        for span in build_word_spans(text, nouns, tokens)
+    ])

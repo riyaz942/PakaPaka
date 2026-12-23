@@ -305,27 +305,18 @@ def load_kanji():
 
 
 def load_words(kanji):
-    """The authored N5 list, then N4, then the derived words by rank (the
-    order `generate._vocab_sources()` gives)."""
-    from n4_vocab import N4_VOCAB
-    from n5_vocab import N5_VOCAB
+    """The words of word_list.json in teaching order."""
+    from wordlist.entries import load_words as rows
 
     slug_of = {k["form"]: k["slug"] for k in kanji}
-    derived = load(os.path.join(BUILD_DIR, "vocab_skeleton.json"))["words"]
-    sources = [(True, N5_VOCAB), (True, N4_VOCAB)] + [
-        (False, [w for w in derived if w["level"] == level])
-        for level in ("n3", "n2", "n1")
-    ]
-    return [
-        {"slug": w["slug"], "authored": authored,
-         "kanji": list(dict.fromkeys(slug_of[ch] for ch in w["form"] if ch in slug_of))}
-        for authored, entries in sources for w in entries
-    ]
+    return [{**w, "kanji": list(dict.fromkeys(slug_of[ch] for ch in w["form"] if ch in slug_of))} for w in rows()]
 
 
 def main():
     from readings import READINGS
+    from wordlist.references import draft_ids
 
+    draft = draft_ids()
     reference = load(os.path.join(BUILD_DIR, "jlpt_reference.json"))
     pool = load(os.path.join(CURRICULUM_DIR, "grammar", "pool.json"))
     grammar = [
@@ -336,7 +327,7 @@ def main():
     ]
     passages = [
         {"slug": p["slug"], "vocabulary": p["vocabulary_slugs"], "grammar": p["grammar_slugs"]}
-        for p in READINGS
+        for p in READINGS if f"passage:{p['slug']}" not in draft
     ]
     kanji, radicals, stroke_sources = load_kanji()
     result = build_ladder(

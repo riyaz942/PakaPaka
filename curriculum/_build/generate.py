@@ -44,6 +44,8 @@ from generate_content import spans as spans_lib  # noqa: E402
 from generate_content.mnemonic_context import reading_composition  # noqa: E402
 from levels import MAX_LEVEL, load_ladder, slugs_at_or_below  # noqa: E402
 from visually_similar import build_similar_map  # noqa: E402
+from wordlist.entries import vocab_entries  # noqa: E402
+from wordlist.references import draft_ids  # noqa: E402
 
 #: Rev 1 look-alike pairs (R1.3), emitted as `visually_similar_slugs` on
 #: radical/kanji items, keyed and valued by "<kind>:<slug>". compile-curriculum
@@ -64,12 +66,13 @@ def load_pool_sidecar():
         return json.load(f)
 
 
-def _pool_examples(pool_entry):
+def _pool_examples(slug, pool_entry, draft):
+    """The sentences of a point, without those that wait in the reference draft."""
     return [
         {"jp": s["japanese"], "en": s["english"], "vocab": s["vocabulary_slugs"],
          "form": s.get("form"),
          "alts": [(a["japanese"], a["kind"]) for a in s.get("alternates", [])]}
-        for s in pool_entry["sentences"]
+        for i, s in enumerate(pool_entry["sentences"]) if f"grammar:{slug}#{i}" not in draft
     ]
 
 #: Phase 2b/2d mnemonic sidecars (generate_content/generate_mnemonics.py),
@@ -172,13 +175,14 @@ def _example_word_spans(japanese, vocabulary_slugs, vocab_forms):
     return spans_lib.derive_spans(japanese, forms_by_slug)
 
 
-def _inline_examples(item, entry, known_readings, vocab_forms, label, errors):
+def _inline_examples(item, entry, known_readings, vocab_forms, label, errors, draft):
     """Inlines a 2c example-sentence sidecar entry into a vocab item.
     Furigana comes from the tokenizer at build time (never the LLM); the 2c
     gate already rejected drafts the tokenizer can't annotate, so a failure
     here means a hand edit needs fixing and is only warned about."""
     sentences = []
-    for j, s in enumerate(entry.get("example_sentences", [])):
+    ready = [s for i, s in enumerate(entry.get("example_sentences", [])) if f"vocabulary:{item['slug']}#{i}" not in draft]
+    for j, s in enumerate(ready):
         for vs in s.get("vocabulary_slugs", []):
             if vs not in vocab_forms:
                 errors.append(f"{label} example {j} references unknown vocab '{vs}'")
@@ -356,6 +360,7 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
     word_types = _load_vocab_word_types()
     conjugation_classes = _load_vocab_conjugation_classes()
     transitivity_pairs = _load_vocab_transitivity_pairs()
+    draft = draft_ids()
     vocab_forms = {**(extra_vocab_forms or {}),
                    **{v["slug"]: v["form"] for v in vocab_entries}}
     errors = []
@@ -364,7 +369,9 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
         accepted = [{"answer_type": "meaning", "answer_text": v["meaning"], "is_primary": True}]
         if v["reading"]:
             accepted.append({"answer_type": "reading", "answer_text": v["reading"]})
-        for extra in v.get("extra_meanings", []):
+        for reading in v["also_read"]:
+            accepted.append({"answer_type": "reading", "answer_text": reading})
+        for extra in v["accepted"]:
             accepted.append({"answer_type": "meaning", "answer_text": extra})
         item = {
             "slug": v["slug"],
@@ -410,7 +417,7 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
         example_entry = examples.get(v["slug"])
         if example_entry:
             _inline_examples(item, example_entry, known_readings, vocab_forms,
-                             f"vocabulary {v['slug']}", errors)
+                             f"vocabulary {v['slug']}", errors, draft)
         items.append(item)
     if errors:
         raise ValueError(f"{label} vocabulary reference errors:\n" + "\n".join(errors))
@@ -730,13 +737,14 @@ def _build_grammar_level(label, grammar_entries, vocab_forms, known_readings=Non
     items = []
     forms = known_vocab_forms or {}
     known_slugs = {g["slug"] for g in grammar_entries} | set(all_grammar_slugs)
+    draft = draft_ids()
     for slug in mnemonic_entries or {}:
         if slug not in known_slugs:
             errors.append(f"grammar mnemonic sidecar has an entry for unknown slug '{slug}'")
     for i, g in enumerate(grammar_entries, start=1):
         pool_entry = (pool_entries or {}).get(g["slug"])
         if pool_entry:
-            examples = _pool_examples(pool_entry)
+            examples = _pool_examples(g["slug"], pool_entry, draft)
         else:
             examples = list(g["examples"]) + _cloze_derived_examples(g, known_vocab_forms or {})
         example_sentences = [
@@ -954,12 +962,7 @@ def build_n4_kanji():
 # ---------------------------------------------------------------------------
 
 SKELETON_PATH = os.path.join(BUILD_DIR, "skeleton.json")
-VOCAB_SKELETON_PATH = os.path.join(BUILD_DIR, "vocab_skeleton.json")
 DECOMPOSITION_PATH = os.path.join(BUILD_DIR, "decomposition.json")
-
-#: Frequency tiers of the derived vocabulary (plan v2 Phase D), in rank order.
-#: They ship words, readings and meanings — no mnemonics, no examples.
-SKELETON_VOCAB_LEVELS = ["n3", "n2", "n1"]
 
 
 def load_skeleton():
@@ -1023,33 +1026,11 @@ def _by_level(entries, raw_entries):
     return by_level
 
 
-def _vocab_sources():
-    """[(source, entries)] for every word: the hand-authored N5/N4 datasets,
-    then the derived corpus by frequency tier. The corpus is written
-    most-frequent-first (`import/build_vocab_skeleton.py` owns the rank), and
-    this order is the frequency order ladder.py spreads words by."""
-    from n4_vocab import N4_VOCAB
-    from n5_vocab import N5_VOCAB
-
-    with open(VOCAB_SKELETON_PATH, encoding="utf-8") as f:
-        words = json.load(f)["words"]
-    sources = [("n5", N5_VOCAB), ("n4", N4_VOCAB)]
-    for level in SKELETON_VOCAB_LEVELS:
-        entries = [w for w in words if w["level"] == level]
-        if not entries:
-            raise ValueError(
-                f"no {level.upper()} words in vocab_skeleton.json; run "
-                "import/build_vocab_skeleton.py"
-            )
-        sources.append((level, entries))
-    return sources
-
-
 def _grammar_inputs():
     from n4_grammar import N4_GRAMMAR
     from n5_grammar import N5_GRAMMAR
 
-    words = [v for _, entries in _vocab_sources() for v in entries]
+    words = vocab_entries()
     grammar = list(N5_GRAMMAR) + list(N4_GRAMMAR)
     return {
         "words": words,
@@ -1106,7 +1087,8 @@ def generate():
 
     inputs = _grammar_inputs()
     words, grammar = inputs["words"], inputs["grammar"]
-    passages = list(READINGS)
+    draft = draft_ids()
+    passages = [p for p in READINGS if f"passage:{p['slug']}" not in draft]
     vocab_ladder = ladder_entries(ladder, "vocabulary", words)
     grammar_ladder = ladder_entries(ladder, "grammar", grammar)
     passage_ladder = ladder_entries(ladder, "passage", passages)
@@ -1137,7 +1119,8 @@ def generate():
     write_items(os.path.join(CURRICULUM_DIR, "readings", "items.json"), "passages",
                 passage_ladder, passage_items)
     print(f"Generated {len(radicals)} radicals, {len(kanji)} kanji, {len(vocab_items)} words, "
-          f"{len(grammar_items)} grammar points and {len(passage_items)} passages.")
+          f"{len(grammar_items)} grammar points and {len(passage_items)} passages. "
+          f"{len(draft)} sentences and passages wait in reports/reference-draft.json.")
     check_pool()
 
 

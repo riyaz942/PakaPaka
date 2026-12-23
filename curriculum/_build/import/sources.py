@@ -83,8 +83,8 @@ def load_jmdict_entries():
     """Returns [entry, ...] in JMdict order, keeping the element structure.
 
     `load_jmdict` below flattens an entry into one bag of kebs, rebs and
-    glosses, which is all the audits need. Frequency-ranked selection
-    (import/build_vocab_skeleton.py) needs the structure instead: the priority
+    glosses, which is all the audits need. The word list
+    (wordlist/index.py) needs the structure instead: the priority
     tags belong to a *particular* headword, a reading may be restricted to some
     of them, and "usually kana" is a sense-level tag.
 

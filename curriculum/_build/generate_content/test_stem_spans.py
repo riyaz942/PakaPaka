@@ -17,6 +17,13 @@ class StemSpanTest(unittest.TestCase):
               "surface_form": "行き", "inflection": "stem"}],
         )
 
+    def test_the_noun_of_a_suru_word_links_the_word(self):
+        forms = {"ryokou-suru": "旅行する", "iku-v": "行く"}
+        self.assertEqual(spans.derive_spans("旅行に行く。", forms), [
+            {"vocabulary_slug": "ryokou-suru", "start": 0, "end": 2, "surface_form": "旅行", "inflection": "stem"},
+            {"vocabulary_slug": "iku-v", "start": 3, "end": 5}])
+        self.assertEqual(spans.derive_spans("旅行しました。", forms)[0]["surface_form"], "旅行しました")
+
     def test_adjective_adverb_form(self):
         result = spans.build_stem_spans("早く起きます。", {"hayai": "早い"})
         self.assertEqual(result[0]["surface_form"], "早く")

@@ -279,9 +279,9 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
 - Produces: `resolve(baseline, word_list, replacements) -> Resolution` with `.remap: dict[str, str]` (old slug → new slug) and `.draft: list[{"where", "id", "old_slug", "text", "reason"}]`. A link to a merged word goes to the kept word only when the span text is a spelling or an accepted form of the kept word; else it goes to the draft. A link to a retired word with no equivalent goes to the draft. `apply(resolution)` rewrites only the slugs of remapped links (no text change, no content regeneration); a passage or example in the draft stays in its source file and `generate.py` leaves it out of `items.json` until the content project rewrites it.
 - Expected (preview): links in 11 passages, 61 grammar examples and 175 examples of kept words; 16 N5 and 100 N4 slugs in the JLPT reference.
 
-- [ ] **Step 1: Write the failing tests:** a span 「メガネ」 that links `megane` goes to the kept `megane-kanji` item (its accepted forms hold メガネ); a span whose text is no longer a form of the kept word goes to the draft; a grammar example that links a retired word with no equivalent goes to the draft and is not in `grammar/items.json` after `generate.py`; `ladder.py` runs with a nonempty draft; `content_marks.py --release` (Task 10) exits 1 while the draft is nonempty; no file reads `vocab_skeleton.json` (`grep` in the test).
-- [ ] **Step 2: Run** → FAIL. **Step 3: Implement.** **Step 4: Run** → PASS; run it on the real build; compare the counts with the figures above and write the real ones into spec §5.6.
-- [ ] **Step 5: Commit** `feat(curriculum): resolve old references before the ladder, draft report`.
+- [x] **Step 1: Write the failing tests:** a span 「メガネ」 that links `megane` goes to the kept `megane-kanji` item (its accepted forms hold メガネ); a span whose text is no longer a form of the kept word goes to the draft; a grammar example that links a retired word with no equivalent goes to the draft and is not in `grammar/items.json` after `generate.py`; `ladder.py` runs with a nonempty draft; `content_marks.py --release` (Task 10) exits 1 while the draft is nonempty; no file reads `vocab_skeleton.json` (`grep` in the test).
+- [x] **Step 2: Run** → FAIL. **Step 3: Implement.** **Step 4: Run** → PASS; run it on the real build; compare the counts with the figures above and write the real ones into spec §5.6.
+- [x] **Step 5: Commit** `feat(curriculum): resolve old references before the ladder, draft report`.
 
 ### Task 8: Ladder — kanji deadlines, soft pins, word fill
 

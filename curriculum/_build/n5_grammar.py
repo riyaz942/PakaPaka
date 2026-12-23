@@ -1673,7 +1673,7 @@ N5_GRAMMAR = [
             ex("千円ぐらいです。", "It's about a thousand yen.", ["sen-v", "en-money"]),
             ex("十人ぐらい来ました。", "About ten people came.", ["kuru-v"]),
         ],
-        "vocabulary_slugs": ["fun-counter", "kuru-v"],
+        "vocabulary_slugs": ["fun", "kuru-v"],
         "family": "particles",
         "cloze_variants": [
             {"jp_cloze": "一時間＿＿＿待ちます。", "english": "I will wait for about one hour.", "answer": "ぐらい", "nudge": "One hour is a rough estimate of the wait."},

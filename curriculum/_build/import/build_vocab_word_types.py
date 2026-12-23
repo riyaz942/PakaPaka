@@ -17,23 +17,17 @@ all of JMdict: the key is our slug, and a map of every JMdict headword would be
 333,000 pairs and ~13 MB. The staleness that buys is visible rather than silent —
 a word added after the last run has no word type at all, which the prompt says
 out loud and the app renders as an absent row. Re-run it after
-`build_vocab_skeleton.py` or a hand edit to the N5/N4 lists.
+`wordlist/build.py`.
 
 Three ways a word gets its type, in order:
 
-  1. **JMdict `seq`** — the derived corpus records the entry it came from, so
-     those 8,500 words match exactly.
-  2. **(form, reading)** — the hand-authored N5/N4 words, matched against every
-     headword/reading pair in JMdict.
+  1. **JMdict `seq`** — word_list.json records the entry of each word.
+  2. **(form, reading)** — a word written as `X する` that has its own entry.
   3. **`X する`** — 勉強する is not a JMdict headword; 勉強 is, tagged "takes the
      aux. verb suru". Strip the する, look the noun up, and the word is a する
      verb.
 
-Anything still unmatched gets **no entry**, deliberately. The residue is the
-compound forms the curriculum teaches as grammar — て-form auxiliaries
-(教えてもらう), potential/passive/causative (書ける, 叱られる) and set phrases
-(どうしましたか) — and the honest label for those is silence, not a guess that
-puts "ichidan verb" under 書ける.
+Anything still unmatched gets **no entry**, deliberately.
 
 It also writes `vocab_conjugation_classes.json`: the fine-grained class the app's
 conjugator needs ({slug: "godan" | "godan-iku" | "adj-ii" | ...}), derived from the
@@ -272,7 +266,7 @@ def _jmdict_indexes():
     """(by_seq, by_pair, suru_nouns) over JMdict's first sense of each entry.
 
     The first sense is the one the rest of the pipeline already teaches from:
-    `build_vocab_skeleton.py` selects and glosses on `senses[0]`, so the word
+    `wordlist/index.py` glosses on `senses[0]`, so the word
     type has to describe that same sense or it would contradict the meaning
     shown on the card.
     """
@@ -297,24 +291,11 @@ def _jmdict_indexes():
 
 
 def _curriculum_words():
-    """(slug, form, reading, seq) for every word the curriculum teaches.
+    """(slug, form, reading, seq) for every word the curriculum teaches. An `X する` word has no seq here:
+    its entry is the noun X."""
+    from wordlist.entries import load_words
 
-    Read from the same three sources `generate.py` builds vocabulary from, not
-    from the shipped JSON: the shipped files are this script's *downstream*, and
-    reading them would make the artifact depend on its own output.
-    """
-    from n4_vocab import N4_VOCAB
-    from n5_vocab import N5_VOCAB
-
-    words = []
-    for entries in (N5_VOCAB, N4_VOCAB):
-        for v in entries:
-            words.append((v["slug"], v["form"], v["reading"], None))
-    skeleton_path = os.path.join(BUILD_DIR, "vocab_skeleton.json")
-    with open(skeleton_path, encoding="utf-8") as f:
-        for w in json.load(f)["words"]:
-            words.append((w["slug"], w["form"], w["reading"], w.get("seq")))
-    return words
+    return [(w["slug"], w["form"], w["reading"], None if w["form"].endswith("する") else w["seq"]) for w in load_words()]
 
 
 def main():

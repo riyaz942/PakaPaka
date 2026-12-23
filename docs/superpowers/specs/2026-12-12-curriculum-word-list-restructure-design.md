@@ -1127,6 +1127,12 @@ spelling, meaning and level):
   the strict build until the content project rewrites it; Studio shows the report (Part A Task
   13) without regenerating content.
 
+Real build (23 December 2026): 11 passages, 65 grammar sentences and 138 examples of kept words had
+an old link. The resolver moved 151 of the 223 links, from 16 old words, and 7 passages, 24 grammar sentences and
+40 examples wait in the draft report (`_build/reports/reference-draft.json`). 旅行 and 旅行する are now
+one item, so the noun alone (旅行に行く) links the word 旅行する. 電話する is now 電話, so 電話します links
+電話 and する.
+
 Release validation stays strict: gate B fails on any unresolved reference. The checked-in coverage
 report holds no anime match details (§5.10).
 

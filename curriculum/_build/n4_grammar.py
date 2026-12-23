@@ -135,7 +135,7 @@ N4_GRAMMAR = [
             ex("薬を飲めば、治ります。", "If you take medicine, you'll recover.", ["kusuri", "naoru"]),
             ex("急げば、間に合います。", "If you hurry, you'll make it in time.", ["isogu"]),
         ],
-        "vocabulary_slugs": ["okane", "ryokou"],
+        "vocabulary_slugs": ["okane", "ryokou-suru"],
         # Drafted variants blanked the inflected stem (せば/れば/すれば); the app grades
         # against accepted_forms, so the blank stops at ば.
         "cloze_variants": [
@@ -912,7 +912,7 @@ N4_GRAMMAR = [
             ex("彼に会うたびに、元気をもらいます。", "Every time I meet him, I get energized.", ["kare", "genki"]),
             ex("旅行のたびに、写真を撮ります。", "Every time I travel, I take photos.", ["ryokou", "shashin"]),
         ],
-        "vocabulary_slugs": ["kare", "ryokou", "shashin"],
+        "vocabulary_slugs": ["kare", "ryokou-suru", "shashin"],
         "cloze_variants": [
             {"jp_cloze": "妹が来る＿＿＿、猫が逃げる。", "english": "Every time my little sister comes over, the cat runs away.", "answer": "たびに", "nudge": "The cat's exit isn't a one-off — what tiny word signals this keeps happening?"},
             {"jp_cloze": "彼が来る＿＿＿、猫が逃げた。", "english": "Every time he came, the cat ran away.", "answer": "たびに", "nudge": "The ending is past tense, but check the verb right before the blank — did that shift too, or stay put?"},
@@ -1497,7 +1497,7 @@ N4_GRAMMAR = [
         "examples": [
             ex("この件に関して、質問があります。", "Regarding this matter, I have a question.", ["shitsumon"]),
         ],
-        "vocabulary_slugs": ["shitsumon"],
+        "vocabulary_slugs": ["shitsumon-suru"],
         "cloze_variants": [
             {"jp_cloze": "会議で、部長は文化＿＿＿質問した。", "english": "At the meeting, the department head asked a question about culture.", "answer": "に関して", "nudge": "The department head is asking something specific — what word is doing the pointing toward 文化?"},
             {"jp_cloze": "環境＿＿＿、色々な意見があります。", "english": "There are various opinions regarding the environment.", "answer": "に関して", "nudge": "色々な意見 belongs to some subject — what links 環境 to the rest of the sentence?"},
@@ -1981,7 +1981,7 @@ N4_GRAMMAR = [
         "examples": [
             ex("買い物のついでに、郵便局へ行きました。", "While shopping, I went to the post office.", ["kaimono", "yuubinkyoku"]),
         ],
-        "vocabulary_slugs": ["kaimono", "yuubinkyoku"],
+        "vocabulary_slugs": ["kaimono-suru", "yuubinkyoku"],
         "cloze_variants": [
             {"jp_cloze": "コンビニに行く＿＿＿、牛乳を買ってくる。", "english": "While I'm going to the convenience store, I'll pick up some milk.", "answer": "ついでに", "nudge": "Two stops, one trip — which errand is the speaker actually leaving the house for?"},
             {"jp_cloze": "買い物の＿＿＿、図書館で本を返す。", "english": "While I'm out shopping, I'll return the books at the library.", "answer": "ついでに", "nudge": "There is a の right before the blank, so the word ahead of it is being treated as a noun."},

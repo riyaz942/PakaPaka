@@ -39,8 +39,8 @@ class CandidatesTest(unittest.TestCase):
 class VocabLevelTest(unittest.TestCase):
     def test_vocab_item_carries_transitivity_partner(self):
         entries = [
-            {"slug": "x-akeru", "form": "開ける", "reading": "あける", "meaning": "to open"},
-            {"slug": "x-aku", "form": "開く", "reading": "あく", "meaning": "to be open"},
+            {"slug": "x-akeru", "form": "開ける", "reading": "あける", "meaning": "to open", "accepted": [], "also_read": []},
+            {"slug": "x-aku", "form": "開く", "reading": "あく", "meaning": "to be open", "accepted": [], "also_read": []},
         ]
         with mock.patch.object(generate, "_load_vocab_transitivity_pairs",
                                return_value={"x-akeru": "x-aku", "x-aku": "x-akeru"}):

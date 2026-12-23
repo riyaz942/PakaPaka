@@ -6369,7 +6369,7 @@ READINGS = [
         ],
         "vocabulary_slugs": [
             "amari",
-            "benkyou",
+            "benkyou-suru",
             "chooku",
             "dou",
             "gakusei",
@@ -6420,9 +6420,11 @@ READINGS = [
                 "end": 17
             },
             {
-                "vocabulary_slug": "benkyou",
+                "vocabulary_slug": "benkyou-suru",
                 "start": 18,
-                "end": 20
+                "end": 20,
+                "surface_form": "勉強",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "dou",
@@ -7330,7 +7332,7 @@ READINGS = [
             "wo"
         ],
         "vocabulary_slugs": [
-            "benkyou",
+            "benkyou-suru",
             "demo",
             "doushite",
             "haha",
@@ -7374,9 +7376,11 @@ READINGS = [
                 "end": 9
             },
             {
-                "vocabulary_slug": "benkyou",
+                "vocabulary_slug": "benkyou-suru",
                 "start": 9,
-                "end": 11
+                "end": 11,
+                "surface_form": "勉強",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "ongaku",
@@ -7394,9 +7398,11 @@ READINGS = [
                 "end": 36
             },
             {
-                "vocabulary_slug": "benkyou",
+                "vocabulary_slug": "benkyou-suru",
                 "start": 42,
-                "end": 44
+                "end": 44,
+                "surface_form": "勉強",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "maiban",
@@ -7404,9 +7410,11 @@ READINGS = [
                 "end": 51
             },
             {
-                "vocabulary_slug": "benkyou",
+                "vocabulary_slug": "benkyou-suru",
                 "start": 51,
-                "end": 53
+                "end": 53,
+                "surface_form": "勉強",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "tesuto",
@@ -7514,9 +7522,11 @@ READINGS = [
                 "end": 156
             },
             {
-                "vocabulary_slug": "benkyou",
+                "vocabulary_slug": "benkyou-suru",
                 "start": 156,
-                "end": 158
+                "end": 158,
+                "surface_form": "勉強",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "demo",
@@ -14481,7 +14491,7 @@ READINGS = [
             "onnanoko",
             "otokonoko",
             "raishuu",
-            "ryokou",
+            "ryokou-suru",
             "saigo",
             "saisho",
             "seito",
@@ -14521,9 +14531,11 @@ READINGS = [
                 "end": 16
             },
             {
-                "vocabulary_slug": "ryokou",
+                "vocabulary_slug": "ryokou-suru",
                 "start": 17,
-                "end": 19
+                "end": 19,
+                "surface_form": "旅行",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "iku-v",
@@ -14543,9 +14555,11 @@ READINGS = [
                 "end": 30
             },
             {
-                "vocabulary_slug": "ryokou",
+                "vocabulary_slug": "ryokou-suru",
                 "start": 32,
-                "end": 34
+                "end": 34,
+                "surface_form": "旅行",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "kami-paper",
@@ -15918,7 +15932,7 @@ READINGS = [
             "okuru",
             "ookii",
             "owari",
-            "setsumei",
+            "setsumei-suru",
             "shachou",
             "shain",
             "shigoto",
@@ -15969,9 +15983,11 @@ READINGS = [
                 "end": 21
             },
             {
-                "vocabulary_slug": "setsumei",
+                "vocabulary_slug": "setsumei-suru",
                 "start": 25,
-                "end": 27
+                "end": 27,
+                "surface_form": "説明",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "kono",
@@ -17336,14 +17352,13 @@ READINGS = [
             "aru",
             "basho",
             "chikaku",
-            "chuumon",
+            "chuumon-suru",
             "dakara",
             "demo",
             "eki",
             "hairu-v",
             "ichiban",
             "iku-v",
-            "issho-ni",
             "itsumo",
             "iu-v",
             "kao",
@@ -17369,7 +17384,7 @@ READINGS = [
             "onaka",
             "ooi",
             "ookii",
-            "saigo-ni",
+            "saigo",
             "senshuu",
             "sono",
             "sugu",
@@ -17377,6 +17392,7 @@ READINGS = [
             "taberu",
             "tomodachi",
             "totemo",
+            "v-issho",
             "warau",
             "watashi",
             "zenbu"
@@ -17393,9 +17409,9 @@ READINGS = [
                 "end": 5
             },
             {
-                "vocabulary_slug": "issho-ni",
+                "vocabulary_slug": "v-issho",
                 "start": 6,
-                "end": 9
+                "end": 8
             },
             {
                 "vocabulary_slug": "karee",
@@ -17531,9 +17547,11 @@ READINGS = [
                 "end": 96
             },
             {
-                "vocabulary_slug": "chuumon",
+                "vocabulary_slug": "chuumon-suru",
                 "start": 97,
-                "end": 99
+                "end": 99,
+                "surface_form": "注文",
+                "inflection": "stem"
             },
             {
                 "vocabulary_slug": "akai",
@@ -17729,9 +17747,9 @@ READINGS = [
                 "inflection": "masu"
             },
             {
-                "vocabulary_slug": "saigo-ni",
+                "vocabulary_slug": "saigo",
                 "start": 259,
-                "end": 262
+                "end": 261
             },
             {
                 "vocabulary_slug": "tomodachi",

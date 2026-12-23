@@ -30,7 +30,7 @@ export type FieldSpec = FieldBase &
 export const GENERATED_FIELD_NOTE: Record<ContentType, string> = {
   radical: 'Locked fields come from curriculum/_build/{n5,n4}_radicals.py (or skeleton.json) and are rebuilt by generate.py.',
   kanji: 'Locked fields come from curriculum/_build/{n5,n4}_kanji.py (or skeleton.json) and are rebuilt by generate.py.',
-  vocabulary: 'Locked fields come from curriculum/_build/{n5,n4}_vocab.py (or vocab_skeleton.json) and are rebuilt by generate.py.',
+  vocabulary: 'Locked fields come from curriculum/_build/word_list.json and are rebuilt by generate.py.',
   grammar: 'Grammar is rebuilt from curriculum/_build/{n5,n4}_grammar.py, curriculum/grammar/lessons/<slug>.md and curriculum/grammar/mnemonics.json — only the mnemonic is editable here.',
   reading: 'Reading passages are rebuilt from curriculum/_build/{n5,n4}_readings.py — edit that dataset, not this form.',
 };

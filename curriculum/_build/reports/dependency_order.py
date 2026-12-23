@@ -325,8 +325,8 @@ def render_markdown(per_level, untaught_uses, reading_per_level, blocking, findi
     else:
         lines.append(
             "Every kanji any taught word is written with is on the ladder. Word "
-            "selection enforces it: `build_vocab_skeleton.py` drops a candidate "
-            "written with a kanji outside the 2,000."
+            "selection enforces it: `wordlist/build.py` drops a candidate "
+            "written with a kanji outside the kanji set."
         )
     lines.append("")
 
