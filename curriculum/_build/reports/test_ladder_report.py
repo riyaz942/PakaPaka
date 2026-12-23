@@ -188,7 +188,7 @@ class WorklistTest(unittest.TestCase):
 
     def test_report_prints_each_worklist_count(self):
         data = self.data()
-        ladder = dict(LADDER, jlpt_equivalence=[], breaches=[], unused_radicals=[])
+        ladder = dict(LADDER, jlpt_equivalence=[], breaches=[])
         text = ladder_report.render(ladder, data, NAMES)
         for area, slugs in ladder_report.worklist(ladder, data).items():
             self.assertIn(f"| `{area}` | {len(slugs)} |", text)

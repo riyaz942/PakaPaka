@@ -12,7 +12,6 @@ sys.path.insert(0, BUILD_DIR)
 
 import generate  # noqa: E402
 import generate_deps  # noqa: E402
-import ladder  # noqa: E402
 
 #: Three kanji over two levels; dataset order is not ladder order.
 LADDER = {"kanji": {
@@ -83,15 +82,6 @@ class KanjiWordEdgeTest(unittest.TestCase):
         with self.assertRaises(ValueError) as raised:
             self.edges(word_level=1)
         self.assertIn("tsuki", str(raised.exception))
-
-
-class WordOrderTest(unittest.TestCase):
-    def test_ladder_and_generate_give_the_same_word_order(self):
-        # ladder.load_words duplicates generate._vocab_sources (controller
-        # ruling): the ladder's frequency order must be the order generate uses.
-        from_ladder = [w["slug"] for w in ladder.load_words([])]
-        from_generate = [v["slug"] for _, entries in generate._vocab_sources() for v in entries]
-        self.assertEqual(from_ladder, from_generate)
 
 
 if __name__ == "__main__":

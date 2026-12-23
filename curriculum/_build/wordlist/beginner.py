@@ -261,16 +261,18 @@ class SentenceReader:
         return SentenceWords(tokens, units, problems)
 
 
+def sentence_words(objective, reader) -> list:
+    """The items of an objective's sentences, in order."""
+    words = []
+    for s in objective["sentences"]:
+        for u in sorted(reader.read(s["ja"], s.get("readings", {})).units, key=lambda u: min(u.at)):
+            words += [p.key for p in u.parts] if u.parts and not u.part_problems else [u.key]
+    return [k for k in dict.fromkeys(words) if k]
+
+
 def objective_words(layer, reader) -> dict:
     """objective -> its items: the words of its sentences in order, then the words that the operator adds. They pin first."""
-    out = {}
-    for o in layer.objectives:
-        words = []
-        for s in o["sentences"]:
-            for u in sorted(reader.read(s["ja"], s.get("readings", {})).units, key=lambda u: min(u.at)):
-                words += [p.key for p in u.parts] if u.parts and not u.part_problems else [u.key]
-        out[o["id"]] = [k for k in dict.fromkeys(words) if k] + [reader.items.named(w) for w in o["add"]]
-    return out
+    return {o["id"]: sentence_words(o, reader) + [reader.items.named(w) for w in o["add"]] for o in layer.objectives}
 
 
 def layer_pins(layer, reader, kanji_slots, textbook) -> PinBook:

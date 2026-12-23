@@ -324,11 +324,6 @@ def render(ladder, sidecars, names):
     out.append(f"## Breaches ({len(ladder['breaches'])})\n")
     out += [f"- {b}" for b in ladder["breaches"]] or ["None."]
     out.append("")
-    out.append(f"## Unused radicals (level {MAX_LEVEL})\n")
-    out += [f"- {names[('radical', s)][0]} {names[('radical', s)][1]} (`{s}`)"
-            for s in ladder["unused_radicals"]] or ["None."]
-    out.append("")
-
     out += ["## Content breaks\n",
             "| Type | What breaks | Count | When |", "| --- | --- | ---: | --- |"]
     for key, (kind, what, when) in BREAKS.items():
