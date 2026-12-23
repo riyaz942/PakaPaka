@@ -6,6 +6,7 @@ Revision 7 (sixth review): **2026-12-15**. Revision 8 (seventh review): **2026-1
 Revision 9 (eighth review): **2026-12-15**. Revision 10 (ninth review): **2026-12-15**.
 Revision 11 (focused review): **2026-12-16**. Revision 12 (migration safety): **2026-12-22**.
 Revision 13 (simpler and earlier basics): **2026-12-23**. Revision 14 (radical shapes): **2026-12-23**.
+Revision 15 (basic words first inside a level): **2026-12-23**.
 
 **23 December 2026 · Radical shapes (§24).** Each part on a kanji card now looks like the shape in the
 kanji. 91 kanji get corrected parts, with 5 new radicals. The build stops on a shape that nobody has
@@ -34,7 +35,7 @@ Steady comparison in §5.5 was repeated with the corrected prerequisites.
 Status: **approved for implementation planning** (operator, 2026-12-14). Revisions 6–12 are design and
 preview refinements only. **Implementation is not approved**: neither plan starts before the
 operator's explicit approval, and every new rule in revisions 6–12 is a proposal until then, except
-where a decision is recorded as made (57 in §21; 63 in §22.8; 64–66 in §23.5; 67–68 in §24.5). Content regeneration
+where a decision is recorded as made (57 in §21; 63 in §22.8; 64–66 in §23.5; 67–68 in §24.5; 69 in §25). Content regeneration
 starts only after the operator approves the final preview in Studio.
 
 **Figures.** Where a section shows numbers, the revision 8 figures are the current ones (§17 holds
@@ -4068,7 +4069,7 @@ these parts are also wrong in today's app.
 **A part must look like the shape in the kanji.** The same radical may be shorter, narrower or flatter
 because of its place (足 in 路, 竹 in 筆, 雨 in 雪).
 
-Five new radicals. The names are proposals:
+Five new radicals (names approved by the operator, 23 December 2026):
 
 | Shape | Name | The card showed | Kanji |
 | --- | --- | --- | ---: |
@@ -4113,8 +4114,34 @@ stroke less in 即, 既, 郷, 爵, 郎 and 朗. 者 has one dot more in 箸 and 
 
 67. **A part must look like the shape in the kanji**, with the 91 splits, the 5 new radicals and the check
     (operator, 23 December 2026). The nine splits of 並, 尊, 弟, 猶, 曽, 主, 亡, 延 and 卵 came from the check after
-    the operator approved the first 82. They need no new radical, and the operator still has to see them.
+    the first 82. They need no new radical. The operator approved the radicals, with these nine and the five
+    names, on 23 December 2026. This does not approve the implementation or new content.
 68. **One radical ⺍ for ⺍ and ⺌** (operator, 23 December 2026).
 
-Still open: the five names, and the mnemonics of the new radicals and the 91 kanji (content work, not
-approved).
+Still open: the mnemonics of the new radicals and the 91 kanji (content work, not approved), and the pairs
+with the same name below.
+
+**Names that belong together.** 羊 is “sheep” and ⺷ “sheep (top)”; 爪 “claw” and ⺤ “claw (top)”; 心 “heart”, 忄
+“heart (left)” and ⺗ “heart (bottom)”. They are separate radicals, and none of them retires. The answer check
+ignores the words in brackets, so “sheep” is a correct answer for both. This is the pattern of today's
+手 “hand” and 扌 “hand (left)”.
+
+**24 pairs have exactly the same name**, for example 几 and 枼 “table”, 罒 and 罔 “net”, 戈 and 矛 “halberd”. In 23 of
+them both radicals are in today's app. Two radicals may not share a name (`build_decomposition.py`), so
+each pair needs a new name before its mnemonics are written.
+
+## 25. Revision 15: basic words first inside a level (23 December 2026)
+
+**Problem.** Inside a level, the order followed the kanji and then the merged frequency. So in level 5, 部下
+“subordinate” and 夫人 “Mrs.” came before 大きい and 人.
+
+**Rule** (decision 69, operator, 23 December 2026). From level 4, the N5 words lead their level. Inside the N5 words, and
+inside the other words, the old order stays. No word changes its level. Levels 1–3 keep their reviewed
+order. The lesson planner still waits until the kanji of a word are at Guru, so another word can come
+before an N5 word whose kanji are not ready.
+
+**Result** (20 simulated learners, Steady, levels 4–13). On average a learner meets an N5 word after 46% of its
+level (before: 57%). The pace does not change (level 15 on day 356 in both). To move the kanji of
+these words first too was tested and rejected: 45%, but level 15 comes 6 days later.
+
+**Spelling.** アウト was shown as ＯＵＴ, because the dictionary puts the letters first. It is now アウト.
