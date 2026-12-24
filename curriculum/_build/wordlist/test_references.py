@@ -44,13 +44,23 @@ class ResolveTest(unittest.TestCase):
 
 class ApplyTest(unittest.TestCase):
     def test_a_sentence_with_denwa_suru_links_denwa_and_suru(self):
-        sources = refs.Sources({"p": {"sentences": [{"vocabulary_slugs": ["denwa-suru", "ryokou"]}]}}, {}, [
+        sources = refs.Sources({"p": {"sentences": [{"japanese": "旅行の電話をします。", "vocabulary_slugs": ["denwa-suru", "ryokou"]}]}}, {}, [
             {"slug": "a", "body": "電話します", "vocabulary_slugs": ["denwa-suru"], "word_spans": [{"vocabulary_slug": "denwa-suru", "start": 0, "end": 5}]}])
         words = [*WORDS, {"slug": "suru", "form": "する", "reading": "する", "also_read": []}]
         refs.apply(sources, refs.resolve(TODAY, words, MERGED, refs.links(sources, set())), words)
         self.assertEqual(sources.pool["p"]["sentences"][0]["vocabulary_slugs"], ["denwa", "suru", "ryokou-suru"])
         self.assertEqual((sources.passages[0]["vocabulary_slugs"], sources.passages[0]["word_spans"]),
                          (["denwa", "suru"], [{"vocabulary_slug": "denwa", "start": 0, "end": 2}]))
+
+    def test_a_sentence_drops_suru_when_the_kept_word_holds_it(self):
+        def linked(japanese):
+            sources = refs.Sources({"p": {"sentences": [{"japanese": japanese, "vocabulary_slugs": ["ryokou", "suru"]}]}}, {}, [])
+            words = [*WORDS, {"slug": "suru", "form": "する", "reading": "する", "also_read": []}]
+            refs.apply(sources, resolve(link("旅行", "ryokou")), words)
+            return sources.pool["p"]["sentences"][0]["vocabulary_slugs"]
+
+        self.assertEqual(linked("旅行しません。"), ["ryokou-suru"])
+        self.assertEqual(linked("旅行をします。"), ["ryokou-suru", "suru"])
 
 
 class SpanTest(unittest.TestCase):

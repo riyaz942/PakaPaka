@@ -112,6 +112,12 @@ def links(sources, live) -> list:
     return out
 
 
+def _holds_suru(text, forms) -> bool:
+    """勉強しません has 勉強する and no する of its own; 勉強をします has both."""
+    spans = spans_lib.merge_spans(spans_lib.derive_spans(text, forms), spans_lib.build_stem_spans(text, forms))
+    return any(s["vocabulary_slug"] == "suru" for s in spans)
+
+
 def apply(sources, resolution, words):
     """Write the new slugs of the links into `sources`. An item in the draft keeps its dead links and gets its live ones."""
     live, waiting, remap = {w["slug"]: w for w in words}, {(d["id"], d["old_slug"]) for d in resolution.draft}, resolution.remap
@@ -121,7 +127,11 @@ def apply(sources, resolution, words):
 
     for where, s in _sentences(sources, live):
         if "vocabulary_slugs" in s:
-            s["vocabulary_slugs"] = list(dict.fromkeys(n for slug in s["vocabulary_slugs"] for n in new(where, slug)))
+            slugs = list(dict.fromkeys(n for slug in s["vocabulary_slugs"] for n in new(where, slug)))
+            forms = {n: live[n]["form"] for n in slugs if n in live}
+            if "suru" in forms and any(f != "する" and f.endswith("する") for f in forms.values()) and not _holds_suru(s["japanese"], forms):
+                slugs.remove("suru")
+            s["vocabulary_slugs"] = slugs
     for p in sources.passages:
         where, spans = f"passage:{p['slug']}", []
         for span in p["word_spans"]:

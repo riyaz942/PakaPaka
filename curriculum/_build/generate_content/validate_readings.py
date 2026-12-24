@@ -222,7 +222,7 @@ def enrich(draft, ctx):
     artifact reviewable *with* readings, the way the app will show it."""
     body = draft["body"].strip()
     word_spans = build_passage_spans(body, ctx["span_forms"])
-    known_readings = _known_readings(ctx["level"])
+    known_readings = _known_readings()
     passage = {
         "title": draft["title"].strip(),
         "body": body,
@@ -437,7 +437,7 @@ def validate_draft(level, slug, draft, ctx=None):
     if errors:
         return errors
 
-    known_readings = _known_readings(level)
+    known_readings = _known_readings()
     body = draft["body"].strip()
 
     # 3. length band, on words rather than characters

@@ -22,6 +22,9 @@ export function resolveValidatorKey(relativePath: string): string {
   if (relativePath === 'id-registry.json') {
     return 'idRegistry';
   }
+  if (relativePath === 'replacements.json') {
+    return 'replacements';
+  }
   if (relativePath.startsWith('radicals/')) {
     return 'radicalsFile';
   }

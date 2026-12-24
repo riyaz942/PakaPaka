@@ -62,7 +62,7 @@ class SelectTest(unittest.TestCase):
 
     def test_candidate_fields(self):
         polish = next(c for c in self.cands if c["slug"] == "polish")
-        self.assertEqual(polish["level"], 25)
+        self.assertEqual(polish["level"], 26)
         self.assertEqual(polish["form"], "研")
         self.assertEqual(polish["reading"], "けん")
         self.assertIn("けん: Ken, the sword-collecting dog", polish["cast"])

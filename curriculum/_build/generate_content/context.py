@@ -20,6 +20,7 @@ Deterministic, and it does not consult the dependency graph or the lesson
 planner.
 """
 
+import functools
 import json
 import os
 import sys
@@ -68,12 +69,20 @@ def add_level_args(parser):
     return pick
 
 
+@functools.lru_cache(maxsize=None)
+def _parse(path, _mtime_ns, _size):
+    """The pool check asks for the grammar file several times for each sentence."""
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def load_items(kind):
     """Every item of `curriculum/<kind>/items.json` (for `readings`, the
-    passages), in teaching order: by level, then sort_order."""
-    key = "passages" if kind == "readings" else "items"
-    with open(os.path.join(CURRICULUM_DIR, kind, "items.json"), encoding="utf-8") as f:
-        return json.load(f)[key]
+    passages), in teaching order: by level, then sort_order. The items are
+    shared between calls: do not change them."""
+    path = os.path.join(CURRICULUM_DIR, kind, "items.json")
+    stat = os.stat(path)
+    return list(_parse(path, stat.st_mtime_ns, stat.st_size)["passages" if kind == "readings" else "items"])
 
 
 def load_vocab():

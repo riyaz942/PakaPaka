@@ -180,6 +180,12 @@ def _fused_to_previous(tokens, i, primary_by_word):
     return (tokens[i - 1].surface + tokens[i].surface) in primary_by_word
 
 
+#: 何 is なに before these particles, and なん before です, と, の, で and a counter.
+_NANI_BEFORE = frozenset("をもかがにはへ") | {"から", "まで", "より"}
+
+_THIS_PERSON = frozenset({"この", "その", "あの", "どの"})
+
+
 def _known_reading(tokens, i, known_readings, primary_by_word):
     """The curriculum's own reading for this token, where it legitimately wins.
 
@@ -212,6 +218,15 @@ def _known_reading(tokens, i, known_readings, primary_by_word):
             return None
     if i > 0 and getattr(tokens[i - 1].feature, "pos2", None) == "数詞":
         return None
+    # 来 of 来ました is a form of 来る, not the taught 来 (らい).
+    if getattr(feature, "orthBase", None) not in (None, "*", tokens[i].surface):
+        return None
+    after = tokens[i + 1].surface if i + 1 < len(tokens) else None
+    if tokens[i].surface == "何" and after:
+        return "なに" if after in _NANI_BEFORE else "なん"
+    # あの方は先生です is a person (かた); その方がいい compares two things (ほう).
+    if tokens[i].surface == "方" and i > 0 and tokens[i - 1].surface in _THIS_PERSON and after != "が":
+        return "かた"
     return known_readings.get(tokens[i].surface)
 
 

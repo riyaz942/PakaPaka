@@ -44,6 +44,7 @@ from generate_content import spans as spans_lib  # noqa: E402
 from generate_content.mnemonic_context import reading_composition  # noqa: E402
 from levels import MAX_LEVEL, load_ladder, slugs_at_or_below  # noqa: E402
 from visually_similar import build_similar_map  # noqa: E402
+from wordlist.cues import load_cues  # noqa: E402
 from wordlist.entries import vocab_entries  # noqa: E402
 from wordlist.references import draft_ids  # noqa: E402
 
@@ -210,14 +211,19 @@ def _inline_examples(item, entry, known_readings, vocab_forms, label, errors, dr
         _merge_sidecar_meta(item, _sidecar_meta(entry))
 
 
-def _vocab_reading_map(*vocab_entry_lists):
-    """Builds a {primary_form: reading} map from raw vocab entries, for
-    annotate_sentence's known_readings override (see furigana.py)."""
+def _first_words_first(words):
+    """The first word of a spelling (家 いえ) comes before its other words (家 か)."""
+    return sorted(words, key=lambda v: v["after"] is not None)
+
+
+def _vocab_reading_map(words):
+    """{form: reading} of the whole word list, for annotate_sentence's
+    known_readings override (see furigana.py). All levels: how a word sounds
+    does not depend on the level of the sentence."""
     mapping = {}
-    for vocab_entries in vocab_entry_lists:
-        for v in vocab_entries:
-            if v["reading"] and v["form"] not in mapping:
-                mapping[v["form"]] = v["reading"]
+    for v in _first_words_first(words):
+        if v["reading"]:
+            mapping.setdefault(v["form"], v["reading"])
     return mapping
 
 
@@ -353,6 +359,11 @@ def _load_vocab_transitivity_pairs():
         return json.load(f)
 
 
+#: Optional field of a vocabulary item -> its column in word_list.json.
+WORD_FIELDS = {"register_label": "register_label", "register_note": "register_note", "prompt_group": "prompt_group",
+               "shared_answers": "shared_answers", "starter_order": "starter"}
+
+
 def _build_vocab_level(label, vocab_entries, known_readings=None,
                        extra_vocab_forms=None):
     mnemonics = _load_sidecar(VOCAB_MNEMONICS_PATH)
@@ -360,6 +371,7 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
     word_types = _load_vocab_word_types()
     conjugation_classes = _load_vocab_conjugation_classes()
     transitivity_pairs = _load_vocab_transitivity_pairs()
+    cues = load_cues()
     draft = draft_ids()
     vocab_forms = {**(extra_vocab_forms or {}),
                    **{v["slug"]: v["form"] for v in vocab_entries}}
@@ -378,6 +390,14 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
             "primary_form": v["form"],
             "meaning": v["meaning"],
         }
+        cue = cues.get(v["slug"])
+        if cue:
+            item["review_cue"] = cue["text"]
+            if cue["readings"]:
+                item["review_cue_readings"] = cue["readings"]
+        for field, column in WORD_FIELDS.items():
+            if v[column]:
+                item[field] = v[column]
         word_type = word_types.get(v["slug"])
         if word_type:
             item["word_type"] = word_type
@@ -416,7 +436,9 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
             _merge_sidecar_meta(item, _sidecar_meta(mnemonic))
         example_entry = examples.get(v["slug"])
         if example_entry:
-            _inline_examples(item, example_entry, known_readings, vocab_forms,
+            # Not for one kanji: 人 (にん) counts people in 人が五人いる, and the first 人 is ひと.
+            own = {**(known_readings or {}), v["form"]: v["reading"]} if v["reading"] and len(v["form"]) > 1 else known_readings
+            _inline_examples(item, example_entry, own, vocab_forms,
                              f"vocabulary {v['slug']}", errors, draft)
         items.append(item)
     if errors:
@@ -1041,10 +1063,10 @@ def _grammar_inputs():
 
 
 def _known(words, level):
-    """The words a learner knows at `level`: every word at or below it, in
-    dataset order (so an earlier dataset's reading of a shared form wins)."""
+    """The words a learner knows at `level`: every word at or below it, the
+    first word of a spelling first, so it gets the links of that spelling."""
     at_or_below = set(slugs_at_or_below("vocabulary", level))
-    return [v for v in words if v["slug"] in at_or_below]
+    return _first_words_first(v for v in words if v["slug"] in at_or_below)
 
 
 def build_grammar_point(slug, pool_entry):
@@ -1058,7 +1080,7 @@ def build_grammar_point(slug, pool_entry):
     known = _known(inputs["words"], ladder[slug]["level"])
     item = _build_grammar_level(
         f"level {ladder[slug]['level']}", entries, inputs["all_vocab_forms"],
-        _vocab_reading_map(known), inputs["all_grammar_slugs"],
+        _vocab_reading_map(inputs["words"]), inputs["all_grammar_slugs"],
         known_vocab_forms={v["slug"]: v["form"] for v in known},
         pool_entries={slug: pool_entry},
         mnemonic_entries=_load_sidecar(GRAMMAR_MNEMONICS_PATH),
@@ -1076,6 +1098,8 @@ def generate():
         + build_n4_radicals()
         + _build_radical_items(load_decomposition()["radicals"])
     )
+    used = {form for parts in load_decomposition()["decomposition"].values() for form in parts}
+    radicals = [r for r in radicals if r["primary_form"] in used]
     kanji = (
         build_n5_kanji()
         + build_n4_kanji()
@@ -1097,10 +1121,10 @@ def generate():
     passages_at = _by_level(passage_ladder, passages)
     pool_entries = load_pool_sidecar()
     mnemonic_entries = _load_sidecar(GRAMMAR_MNEMONICS_PATH)
+    known_readings = _vocab_reading_map(words)
     vocab_items, grammar_items, passage_items = [], [], []
     for level in range(1, MAX_LEVEL + 1):
         known = _known(words, level)
-        known_readings = _vocab_reading_map(known)
         known_forms = {v["slug"]: v["form"] for v in known}
         label = f"level {level}"
         vocab_items += _build_vocab_level(label, words_at.get(level, []), known_readings,

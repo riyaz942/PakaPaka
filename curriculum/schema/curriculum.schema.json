@@ -155,6 +155,22 @@
         "primary_form": { "type": "string", "minLength": 1 },
         "furigana": { "type": "string", "minLength": 1 },
         "meaning": { "type": "string", "minLength": 1 },
+        "review_cue": { "type": "string", "pattern": "【.+】" },
+        "review_cue_readings": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "type": "string", "minLength": 1 }
+        },
+        "register_label": { "type": "string", "minLength": 1 },
+        "register_note": { "type": "string", "minLength": 1 },
+        "prompt_group": { "type": "string", "minLength": 1 },
+        "shared_answers": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["meaning", "reading"] }
+        },
+        "starter_order": { "type": "integer", "minimum": 1, "maximum": 10 },
         "word_type": { "type": "string", "minLength": 1 },
         "conjugation_class": {
           "enum": ["ichidan", "godan", "godan-iku", "godan-ru-irregular", "godan-honorific", "godan-u-special", "kuru", "suru", "adj-i", "adj-ii", "adj-na"]
@@ -474,6 +490,22 @@
         "items": { "$ref": "#/$defs/idRegistrySection" },
         "passages": { "$ref": "#/$defs/idRegistrySection" },
         "passage_questions": { "$ref": "#/$defs/idRegistrySection" }
+      }
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["items", "passages"],
+      "properties": {
+        "items": {
+          "type": "object",
+          "propertyNames": { "pattern": "^vocabulary:[a-z0-9-]+$" },
+          "additionalProperties": { "type": "string", "pattern": "^vocabulary:[a-z0-9-]+$" }
+        },
+        "passages": {
+          "type": "object",
+          "additionalProperties": { "type": "string", "minLength": 1 }
+        }
       }
     }
   }

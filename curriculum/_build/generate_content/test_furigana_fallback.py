@@ -60,5 +60,31 @@ class FallbackAlignmentTest(unittest.TestCase):
         )
 
 
+class KnownReadingTest(unittest.TestCase):
+    """The taught reading of a spelling, and the tokens it must not touch."""
+
+    def check(self, known, *pairs):
+        for text, want in pairs:
+            self.assertEqual(furigana.annotate_sentence(text, known), want)
+
+    def test_an_inflected_form_of_another_word_keeps_its_own_reading(self):
+        self.check({"来": "らい", "着": "ちゃく", "高": "こう", "入り": "いり", "怒り": "いかり"},
+                   ("来ました。", "来[き]ました。"), ("来ない。", "来[こ]ない。"), ("着ました。", "着[き]ました。"),
+                   ("高すぎる。", "高[たか]すぎる。"), ("部屋に入りました。", "部屋[へや]に入[はい]りました。"),
+                   ("先生が怒りました。", "先[せん]生[せい]が怒[おこ]りました。"))
+
+    def test_the_taught_reading_wins_for_the_word_itself(self):
+        self.check({"私": "わたし", "今": "いま"}, ("私は今行く。", "私[わたし]は今[いま]行[い]く。"))
+
+    def test_nani_and_nan_follow_the_next_word(self):
+        self.check({"何": "なん", "言う": "いう"}, ("何を食べる。", "何[なに]を食[た]べる。"), ("何か食べる。", "何[なに]か食[た]べる。"),
+                   ("何も食べない。", "何[なに]も食[た]べない。"), ("何について書く。", "何[なに]について書[か]く。"),
+                   ("何ですか。", "何[なん]ですか。"), ("何と言う。", "何[なん]と言[い]う。"), ("何", "何[なん]"))
+
+    def test_hou_and_kata_follow_the_sentence(self):
+        self.check({"方": "ほう"}, ("この方は誰。", "この方[かた]は誰[だれ]。"), ("あの方は先生です。", "あの方[かた]は先[せん]生[せい]です。"),
+                   ("その方がいい。", "その方[ほう]がいい。"), ("飲んだ方がいい。", "飲[の]んだ方[ほう]がいい。"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -252,14 +252,15 @@ def fix_gate_errors(slug, entry):
 
 def gate_context(slug):
     """What candidate_errors needs, built once per point: the words at or below
-    the point's level — the same words as check_point, and the same known
-    readings as generate.build_grammar_point."""
+    the point's level — the same words as check_point, and the same readings as
+    generate.build_grammar_point."""
     level = context.grammar_item(slug)["level"]
-    known = generate._known(generate._grammar_inputs()["words"], level)
+    words = generate._grammar_inputs()["words"]
+    known = generate._known(words, level)
     return {
         "vocab_forms": {v["slug"]: v["form"] for v in known},
         "pronouns": pool_check.pronoun_slugs_through(level),
-        "known_readings": generate._vocab_reading_map(known),
+        "known_readings": generate._vocab_reading_map(words),
     }
 
 

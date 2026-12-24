@@ -67,8 +67,8 @@ def decisions():
 
 @lru_cache(maxsize=None)
 def word_list():
-    from wordlist.build import assemble
-    return assemble(sources(), decisions())
+    from wordlist.build import build
+    return build(sources())
 
 
 @lru_cache(maxsize=None)

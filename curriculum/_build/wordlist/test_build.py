@@ -10,6 +10,7 @@ import unittest
 from pathlib import Path
 
 from wordlist import build, report, testing
+from wordlist.baseline import load_baseline
 from wordlist.build import BuildError, check_exceptions, count_word, merge_queues, n1_target, replacements
 
 
@@ -133,8 +134,7 @@ class RealBuildTest(unittest.TestCase):
         self.assertEqual([w["slug"] for w in self.list.words if "(alt)" in w["meaning"] or not w["meaning"]], [])
         self.assertEqual(len(self.words), 8994)
         new = {w["slug"] for w in self.list.words if not w["kept"]}
-        registry = json.loads((testing.BUILD.parent / "id-registry.json").read_text(encoding="utf-8"))["items"]["ids"]
-        self.assertFalse({f"vocabulary:{s}" for s in new} & set(registry))
+        self.assertFalse(new & {i["slug"] for i in load_baseline().items if i["kind"] == "vocabulary"})
 
     def test_hand_decisions(self):
         for gone in ("来た(きた)", "何を(なにを)", "体(たい)", "三人(さんにん)"):

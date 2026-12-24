@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """The mnemonic lane reads ladder levels (level-ladder plan, Task 6a).
 
-Real slugs: pain (痛) is a level 6 kanji and younger-of (尗) a level 6 radical
+Real slugs: pain (痛) is a level 6 kanji and inside (尗) a level 6 radical
 (they had no mnemonic when this was written; no test depends on that — the
 selection and sidecar tests use patched data, so they stay green as Task 8
 fills the sidecars); kinou (昨日) is a word whose 昨 was banded after the word
@@ -37,14 +37,14 @@ PAIN_DRAFT = {
     ),
 }
 
-YOUNGER_OF_DRAFT = {
+INSIDE_DRAFT = {
     "mnemonic_text": (
-        "A tiny sprout pokes up beside a tall stalk, the little one of the pair, "
-        "so it reads as <radical form=\"尗\">younger of</radical> the two."
+        "A <part form=\"人\">person</part> squeezes into a <part form=\"冂\">wide box</part>, "
+        "warm and dry <radical form=\"内\">inside</radical> at last."
     ),
     "image_prompt": (
-        "A tall green bean stalk with a tiny new sprout pushing up from the soil "
-        "right beside it, the small one leaning toward the big one."
+        "A tall open door frame with a small person stepping through the middle of it, "
+        "their head just poking out above the top bar."
     ),
 }
 
@@ -80,8 +80,8 @@ class ContextTest(unittest.TestCase):
         self.assertTrue(ctx["components"])
 
     def test_radical_context_takes_a_slug_and_carries_its_level(self):
-        ctx = mc.radical_context("younger-of")
-        self.assertEqual((ctx["form"], ctx["level"]), ("尗", 6))
+        ctx = mc.radical_context("inside")
+        self.assertEqual((ctx["form"], ctx["level"]), ("内", 6))
 
     def test_radical_context_names_no_part_taught_later(self):
         """寺 sits at level 1; its parts 土 and 寸 sit at levels 3 and 9."""
@@ -145,8 +145,8 @@ class LaneTest(unittest.TestCase):
             os.path.relpath(gm._draft_path(6, "kanji", "pain"), gm.DRAFTS_DIR),
             os.path.join("level-06", "kanji", "pain.json"))
         self.assertEqual(
-            os.path.relpath(gm.staging_path(6, "radical", "younger-of", "reply"), gm.WEB_DIR),
-            os.path.join("level-06", "radical", "younger-of.reply.md"))
+            os.path.relpath(gm.staging_path(6, "radical", "inside", "reply"), gm.WEB_DIR),
+            os.path.join("level-06", "radical", "inside.reply.md"))
 
     def test_kanji_request_for_a_new_level_6_kanji(self):
         req = gm.build_request("kanji", "pain", 1, mc.kanji_context("pain"))
@@ -156,9 +156,9 @@ class LaneTest(unittest.TestCase):
         self.assertIn("痛", prompt)
 
     def test_radical_web_prompt_for_a_new_level_6_radical(self):
-        text = gm._web_prompt_text("radical", mc.radical_context("younger-of"))
-        self.assertIn("web/mnemonics/level-06/radical/younger-of.reply.md", text)
-        self.assertIn("ingest \\\n         --type radical --slug younger-of", text)
+        text = gm._web_prompt_text("radical", mc.radical_context("inside"))
+        self.assertIn("web/mnemonics/level-06/radical/inside.reply.md", text)
+        self.assertIn("ingest \\\n         --type radical --slug inside", text)
         self.assertIn("# Write the mnemonic for one level 6 radical", text)
 
     def test_custom_id_round_trips(self):
@@ -170,7 +170,7 @@ class LaneTest(unittest.TestCase):
 
     def test_gate_accepts_a_valid_fresh_radical_draft(self):
         self.assertEqual(
-            validate_draft("radical", "younger-of", YOUNGER_OF_DRAFT, enforce_readability=True), [])
+            validate_draft("radical", "inside", INSIDE_DRAFT, enforce_readability=True), [])
 
 
 class SidecarMergeTest(unittest.TestCase):

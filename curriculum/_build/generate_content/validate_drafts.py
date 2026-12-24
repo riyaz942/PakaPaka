@@ -241,7 +241,7 @@ def validate_draft(slug, draft, ctx=None):
         )
 
     # 2. + 4. level-check and furigana on every Japanese surface
-    known_readings = _known_readings(ctx["level"])
+    known_readings = _known_readings()
     checked = [(f"example line {text!r}", text) for text in example_lines]
     checked += [(f"prose run {run!r}", run) for run in prose_jp_runs(prose_lines)]
     for label, text in checked:
@@ -285,18 +285,10 @@ def validate_draft(slug, draft, ctx=None):
     return errors
 
 
-def _known_readings(level):
-    """{form: reading} of every word at or below ladder `level`."""
-    mapping = {}
-    for v in context.vocab_through(level):
-        reading = next(
-            (a["answer_text"] for a in v.get("accepted_answers", [])
-             if a.get("answer_type") == "reading"),
-            None,
-        )
-        if reading and v["primary_form"] not in mapping:
-            mapping[v["primary_form"]] = reading
-    return mapping
+def _known_readings():
+    """{form: reading} as generate.py uses it for the furigana."""
+    import generate  # noqa: PLC0415 — slow, and only the gates need it
+    return generate._vocab_reading_map(generate._grammar_inputs()["words"])
 
 
 def main():

@@ -126,7 +126,7 @@ def validate_draft(kind, slug, draft, ctx=None):
     if not lo <= len(sentences) <= hi:
         errors.append(f"expected {lo}-{hi} example sentences, got {len(sentences)}")
 
-    known_readings = _known_readings(ctx["level"])
+    known_readings = _known_readings()
     target_label = ctx["form"]
 
     for i, sentence in enumerate(sentences):
