@@ -180,8 +180,8 @@ def _fused_to_previous(tokens, i, primary_by_word):
     return (tokens[i - 1].surface + tokens[i].surface) in primary_by_word
 
 
-#: 何 is なに before these particles, and なん before です, と, の, で and a counter.
-_NANI_BEFORE = frozenset("をもかがにはへ") | {"から", "まで", "より"}
+#: 何 is なん before these particles, before です, だ and their forms, and before a counter. In all other places it is なに.
+_NAN_BEFORE = frozenset({"と", "の", "で", "て", "って", "なん"})
 
 _THIS_PERSON = frozenset({"この", "その", "あの", "どの"})
 
@@ -222,8 +222,10 @@ def _known_reading(tokens, i, known_readings, primary_by_word):
     if getattr(feature, "orthBase", None) not in (None, "*", tokens[i].surface):
         return None
     after = tokens[i + 1].surface if i + 1 < len(tokens) else None
-    if tokens[i].surface == "何" and after:
-        return "なに" if after in _NANI_BEFORE else "なん"
+    if tokens[i].surface == "何" and len(tokens) > 1:
+        is_nan = getattr(feature, "pos2", None) == "数詞" or after in _NAN_BEFORE or (
+            after and getattr(tokens[i + 1].feature, "pos1", None) == "助動詞")
+        return "なん" if is_nan else "なに"
     # あの方は先生です is a person (かた); その方がいい compares two things (ほう).
     if tokens[i].surface == "方" and i > 0 and tokens[i - 1].surface in _THIS_PERSON and after != "が":
         return "かた"

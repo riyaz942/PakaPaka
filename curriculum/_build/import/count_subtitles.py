@@ -69,6 +69,10 @@ def _count_batch(lines):
 
 
 def main(src, out):
+    try:
+        sources._data_path("JMdict_e.gz")  # an error inside the pool would start its workers again without end
+    except FileNotFoundError as e:
+        sys.exit(str(e))
     total, counts = 0, Counter()
     with gzip.open(src, "rt", encoding="utf-8", errors="replace") as f, Pool(WORKERS, _start) as pool:
         for n, part in pool.imap(_count_batch, iter(lambda: list(islice(f, BATCH)), [])):

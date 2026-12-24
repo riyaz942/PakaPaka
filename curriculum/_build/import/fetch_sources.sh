@@ -9,6 +9,7 @@
 #   --kanjivg  also fetch KanjiVG stroke-order SVGs (Phase 3 image cards)
 #   --wordlist fetch only the word-list sources: the JLPT lists and the subtitle counts.
 #              It leaves the dictionary files alone: a newer JMdict can change the word list.
+#              On a new computer, run the script with no flag first.
 #   --all      everything
 set -euo pipefail
 

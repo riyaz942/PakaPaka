@@ -54,7 +54,7 @@ class Sources(NamedTuple):
     joyo: set
     todays_kanji: set
     textbook: dict     # slug -> level (levels.json)
-    taken: set         # every slug that a word has or had
+    taken: set         # every slug that a word has or had: the id of a slug never goes to another word
 
 
 class Decisions(NamedTuple):
@@ -219,11 +219,23 @@ class _Rules:
         return all(k in self.items.kanji_set for k in self.items.kanji(key))
 
 
+def _check_pins(layer, reader, book, remove):
+    """A word that the operator adds must get a place by its level, and no override may remove a word that is pinned."""
+    late = [f"{o['id']}: {name} (by level {o['by_level']})" for o in layer.objectives for name in o["add"]
+            if (key := reader.items.named(name)) not in book.pins or book.pins[key].level > o["by_level"]]
+    if late:
+        raise BuildError(f"beginner_layer.json has words with no free place: {', '.join(late)}. Remove another word of that level, or choose a later objective")
+    if both := [name for name in remove if (key := reader.items.named(name)) in book.pins and reader.items.name(key) == name]:
+        raise BuildError(f"an override removes a beginner or pinned word: {', '.join(both)}")
+
+
 def _check_decisions(src, dec, items):
     """An override that takes away a beginner word, or an N5-N2 word that jlpt_exceptions.json does not name, is a mistake."""
     if unknown := [f"{o['id']}: {name}" for o in dec.layer.objectives for name in o["add"] if items.named(name) is None]:
         raise BuildError(f"beginner_layer.json has words with no dictionary entry: {', '.join(unknown)}")
     layer = {split for o in dec.layer.objectives for split in o["add"]} | set(dec.layer.exact)
+    if bare := [name for name in dec.overrides["remove"] if "(" not in name]:
+        raise BuildError(f"word_list_overrides.json removes {', '.join(bare)}: write the reading too, 魚(さかな)")
     second = {f"{x['form']}({r})" for x in dec.multi_reading for r in x["readings"][1:]}
     for name in dec.overrides["remove"]:
         key = items.named(name)
@@ -297,6 +309,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     # the beginner layer and the hand pins; the least used rule words give their places to them
     reader = SentenceReader(items, src.tagger, jlpt_words, dec.layer.names, set(order) | set(items.todays_keys()))
     book = layer_pins(dec.layer, reader, KANJI_SLOTS, {**src.textbook, **dec.overrides["pin"]})
+    _check_pins(dec.layer, reader, book, dec.overrides["remove"])
     why = {k: p.why for k, p in book.pins.items()}
     in_order = set(order)
     apart = [k for k, a in items.apart.items() if k not in book.pins and (a.first.slug in in_order or a.first.slug in book.pins)]
@@ -434,12 +447,12 @@ def load_sources(data) -> Sources:
 
 def sources_from(index, tagger, found, use, baseline, kanjidic, textbook) -> Sources:
     words = load_current(baseline)
-    registry = json.loads((BUILD.parent / "id-registry.json").read_text(encoding="utf-8"))["items"]["ids"]
+    registry = json.loads((BUILD.parent / "id-registry.json").read_text(encoding="utf-8"))["items"]
     return Sources(index, tagger, words, match_current(words, index, found.words, use),
                    [(i["slug"], i["form"], i["level"]) for i in baseline.items if i["kind"] == "grammar"], found, use,
                    {c for c, x in kanjidic.items() if x.get("grade") and int(x["grade"]) <= 8},
                    {i["form"] for i in baseline.items if i["kind"] == "kanji"}, textbook,
-                   {name.split(":", 1)[1] for name in registry if name.startswith("vocabulary:")})
+                   {name.split(":", 1)[1] for part in ("ids", "retired", "aliases") for name in registry[part] if name.startswith("vocabulary:")})
 
 
 def load_all_decisions() -> Decisions:
@@ -449,11 +462,19 @@ def load_all_decisions() -> Decisions:
                      read("multi_reading.json"), load_equivalences(), read("jlpt_exceptions.json"))
 
 
+def known_slugs(path=BUILD / "word_list.json") -> dict:
+    """entry -> the slug that it has, or had before it left the list. Only new words: today's words keep their own."""
+    before = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"words": []}
+    return {**{int(seq): slug for seq, slug in before.get("left", {}).items()}, **{w["seq"]: w["slug"] for w in before["words"] if not w["kept"]}}
+
+
+def slugs_that_left(known, words) -> dict:
+    now = {w["seq"] for w in words}
+    return {seq: slug for seq, slug in sorted(known.items()) if seq not in now}
+
+
 def build(src) -> WordList:
-    """The word list; a new word keeps the slug that word_list.json gives it."""
-    path = BUILD / "word_list.json"
-    before = json.loads(path.read_text(encoding="utf-8"))["words"] if path.exists() else []
-    return assemble(src, load_all_decisions(), {w["seq"]: w["slug"] for w in before if not w["kept"]})
+    return assemble(src, load_all_decisions(), known_slugs())
 
 
 def _dump(rows):
@@ -465,7 +486,8 @@ def main(argv=None):
     ap.add_argument("--data", type=Path, default=BUILD / "data")
     args = ap.parse_args(argv)
     if gone := [p for p in ("JMdict_e.gz", "kanjidic2.xml.gz", "jlpt/n5.csv", "subtitle_counts.json") if not (args.data / p).exists()]:
-        print(f"missing in {args.data}: {', '.join(gone)}\nrun curriculum/_build/import/fetch_sources.sh --wordlist", file=sys.stderr)
+        steps = ["fetch_sources.sh"] * any(p.endswith(".gz") for p in gone) + ["fetch_sources.sh --wordlist"] * any(not p.endswith(".gz") for p in gone)
+        print(f"missing in {args.data}: {', '.join(gone)}\nrun in curriculum/_build/import: {', then '.join(steps)}", file=sys.stderr)
         return 2
     try:
         got = build(load_sources(args.data))
@@ -475,7 +497,8 @@ def main(argv=None):
     if got.missing:
         print("jlpt_exceptions.json does not name these words and rows:\n" + "\n".join(got.missing), file=sys.stderr)
         return 1
-    (BUILD / "word_list.json").write_text('{"_about": "Generated by wordlist/build.py. Do not edit.",\n"words": ' + _dump(got.words) + "}\n", encoding="utf-8")
+    left = json.dumps(slugs_that_left(known_slugs(), got.words))
+    (BUILD / "word_list.json").write_text('{"_about": "Generated by wordlist/build.py. Do not edit.",\n"left": ' + left + ',\n"words": ' + _dump(got.words) + "}\n", encoding="utf-8")
     (BUILD.parent / "replacements.json").write_text(json.dumps(got.replacements, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (BUILD / "reports/word-list-report.json").write_text('{"tables": ' + _dump(got.report["tables"]) + "}\n", encoding="utf-8")
     print(f"{len(got.words)} words; " + "; ".join(f"N{lv} {c}/{n}" for lv, (c, n, _) in got.credit.items()))

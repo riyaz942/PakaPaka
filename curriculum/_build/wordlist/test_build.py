@@ -73,7 +73,7 @@ class CommandTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             got = subprocess.run([sys.executable, str(testing.BUILD / "wordlist/build.py"), "--data", d], capture_output=True, text=True)
         self.assertEqual(got.returncode, 2)
-        self.assertIn("fetch_sources.sh --wordlist", got.stderr)
+        self.assertIn("fetch_sources.sh, then fetch_sources.sh --wordlist", got.stderr)
 
 
 @unittest.skipUnless(testing.HAS_SOURCES and testing.golden(), "needs the sources and the saved state of the approved list")
@@ -168,6 +168,44 @@ class RealBuildTest(unittest.TestCase):
         decisions = copy.deepcopy(testing.decisions())
         decisions.layer.objectives[0]["add"].append("ぬるぽん")
         with self.assertRaisesRegex(BuildError, "hello: ぬるぽん"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_a_new_word_never_gets_the_slug_of_a_word_that_left(self):
+        registry = json.loads((build.BUILD.parent / "id-registry.json").read_text(encoding="utf-8"))["items"]
+        self.assertIn("vocabulary:v-kou-2", registry["retired"])  # 稿 "manuscript"
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["add"].append("公(こう)")
+        words = build.assemble(testing.sources(), decisions, build.known_slugs()).words
+        slug = next(w["slug"] for w in words if (w["form"], w["reading"]) == ("公", "こう"))
+        self.assertNotIn(f"vocabulary:{slug}", {**registry["retired"], **registry["ids"]})
+
+    def test_a_word_that_leaves_and_returns_keeps_its_slug(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "word_list.json"
+            word = {"seq": 5, "slug": "v-kou-9", "kept": None}
+            path.write_text(json.dumps({"words": [word, {"seq": 6, "slug": "mizu", "kept": "mizu"}], "left": {"7": "v-old"}}))
+            self.assertEqual(build.known_slugs(path), {5: "v-kou-9", 7: "v-old"})
+            self.assertEqual(build.slugs_that_left(build.known_slugs(path), [{**word, "seq": 7}]), {5: "v-kou-9"})
+
+    def test_a_beginner_word_that_gets_no_place_stops_the_build(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.layer.objectives[0]["add"].append("犬")
+        with self.assertRaisesRegex(BuildError, "hello: 犬.*level 1"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_an_override_cannot_remove_a_word_of_the_beginner_layer(self):
+        pinned = [w for w in self.list.words if w["source"].startswith("layer:") and (w["jlpt"] or 0) < 2]
+        self.assertGreater(len(pinned), 10)
+        for w in (pinned[0], pinned[-1]):
+            decisions = copy.deepcopy(testing.decisions())
+            decisions.overrides["remove"][f"{w['form']}({w['reading']})"] = "test"
+            with self.subTest(w["slug"]), self.assertRaisesRegex(BuildError, w["form"]):
+                build.assemble(testing.sources(), decisions)
+
+    def test_a_removed_word_needs_its_reading(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["remove"]["日本語"] = "test"
+        with self.assertRaisesRegex(BuildError, "日本語.*reading"):
             build.assemble(testing.sources(), decisions)
 
     def test_the_review_tables(self):

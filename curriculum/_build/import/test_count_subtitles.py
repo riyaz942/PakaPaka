@@ -3,6 +3,7 @@
 import os
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -14,6 +15,12 @@ TAGGER = fugashi.Tagger()
 
 def count(*lines, headwords=()):
     return cs.count_lines(lines, TAGGER, set(headwords))
+
+
+class NoDictionaryTest(unittest.TestCase):
+    def test_it_stops_at_once_and_names_the_command(self):
+        with mock.patch.object(cs.sources, "DATA_DIR", "/no/such"), self.assertRaisesRegex(SystemExit, "JMdict_e.gz.*fetch_sources.sh"):
+            cs.main("/no/such/ja.txt.gz", "/no/such/out.json")
 
 
 class CountLinesTest(unittest.TestCase):
