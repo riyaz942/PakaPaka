@@ -597,6 +597,13 @@ def _references(text, words):
     return any(re.search(rf"\b{re.escape(w)}", lowered) for w in words)
 
 
+def radical_tags_outside_parts(mnemonic, part_meanings):
+    """The <radical> texts that name none of the kanji's own parts: 語 is 言 +
+    吾, so a story with <radical>five</radical> points at a part it lacks."""
+    words = _meaning_words(part_meanings)
+    return [text for text in _tagged_spans(mnemonic, "radical") if not _references(text, words)]
+
+
 def _component_errors(field, text, tag, components, noun, why):
     """Rev 2: a taught component must be *highlighted* where the story uses it,
     not merely mentioned somewhere in the paragraph. The tag is what lets the
@@ -752,6 +759,10 @@ def validate_kanji(slug, draft, ctx=None, enforce_readability=False):
         "meaning_mnemonic", draft["meaning_mnemonic"], "radical", ctx["components"],
         "the taught component",
         "the story must be built from the taught decomposition")
+    errors += [
+        f"meaning_mnemonic tags “{text}” as a radical, but it is not a part of {ctx['char']}"
+        for text in radical_tags_outside_parts(
+            draft["meaning_mnemonic"], {m for c in ctx["components"] for m in c["meaning_synonyms"]})]
 
     # 3b. the kanji's own meaning is the landing word, distinct from any
     # borrowed component: when a <kanji> tag is present it must actually wrap

@@ -1355,6 +1355,19 @@ Preview numbers (the work list's size):
 | Grammar example sentences | 1,554 | 61 | 165 |
 | Word example sentences (words that stay) | 3,452 | 175 | 1,439 |
 
+Numbers of the real build (24 December 2026, `reports/content_marks.py`). A link to a merged word now
+goes to the word that keeps it, so fewer items link a word that left:
+
+| Content | Total | Waits in the draft (links a word that left) | Uses a later word, or moves up |
+| --- | ---: | ---: | ---: |
+| Passages | 60 | 7 | 15 move to a later level; none is below its words |
+| Grammar example sentences | 1,554 | 24 | 113 (92 of them in levels 1–20) |
+| Word example sentences (words that stay) | 3,389 | 40 | 1,259 |
+
+Kanji: 58 have other parts and 96 name a part that they do not have (103 kanji together). Cards with a
+changed meaning: 5 words and 12 radicals. Reading notes that point to a later word: 14. Counters with
+no counting table: 17. Starter words with other words in their examples: 9 of 10 (そうです is new).
+
 Levels 1–10 hold 1,184 words. 305 of them are new, with no content. 596 move down from later
 levels and have content that needs the "later word" check. All passages in levels 1–20 are
 planned for regeneration (decision 8).

@@ -168,6 +168,11 @@ class LaneTest(unittest.TestCase):
     def test_gate_accepts_a_valid_fresh_kanji_draft(self):
         self.assertEqual(validate_draft("kanji", "pain", PAIN_DRAFT, enforce_readability=True), [])
 
+    def test_gate_rejects_a_radical_tag_that_names_no_part(self):
+        draft = {**PAIN_DRAFT, "meaning_mnemonic": PAIN_DRAFT["meaning_mnemonic"].replace(
+            "every step", "every <radical form=\"疒\">waterfall</radical> step")}
+        self.assertTrue(any("waterfall" in e and "is not a part" in e for e in validate_draft("kanji", "pain", draft)))
+
     def test_gate_accepts_a_valid_fresh_radical_draft(self):
         self.assertEqual(
             validate_draft("radical", "inside", INSIDE_DRAFT, enforce_readability=True), [])
