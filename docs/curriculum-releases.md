@@ -47,6 +47,12 @@ Never put a private key in git, in the Worker, in a Wrangler secret, in CI or in
 
 Run these on your Mac, at the repo root. First make sure that the seed is committed and that `git lfs pull` is done.
 
+0. Content check. It compares the committed seed with the curriculum files and lists everything that is still open. The release script does not run it. Do not release while it exits 1.
+
+   ```bash
+   cd curriculum/_build && .venv/bin/python reports/content_marks.py --release
+   ```
+
 1. Dry run. It signs, checks and prints the plan. It uploads nothing.
 
    ```bash

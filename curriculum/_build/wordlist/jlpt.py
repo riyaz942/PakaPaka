@@ -255,6 +255,22 @@ def entry_status(found: Found, entry_items: dict, card, equiv, senses) -> dict:
             for s, ms in found.by_entry.items()}
 
 
+def audit(found: Found, entry_items: dict, card, equiv, index, status: dict, name) -> list:
+    """One row for each JLPT unit: the row, its dictionary entry and sense, the list word that teaches it, and the credit.
+    status: entry -> the status that the selection counts. name(item) -> the word as a reviewer reads it."""
+    out = []
+    for m in found.units:
+        row = m.status == 'word'
+        st, item = unit_item(m, entry_items, card, equiv, index.glosses) if row else (m.status, None)
+        entry = index.entry(m.seq) if m.seq else None
+        out.append({'level': m.level, 'expression': m.expression, 'reading': m.reading, 'meaning': m.meaning, 'seq': m.seq,
+                    'entry': f"{entry['form']} ({entry['reading']})" if entry else '', 'item': name(item) if item else '',
+                    'card': card(item) if item else '', 'sense': m.sense, 'sense_gloss': m.gloss,
+                    'card_evidence': card_evidence(m, card(item), index.glosses) if item else '', 'status': st,
+                    'entry_status': '' if not row else status[m.seq] if found.words[m.seq] == m.level else f'counted at N{found.words[m.seq]}'})
+    return out
+
+
 def lookup(index, tagger) -> Lookup:
     """The matcher's view of JMdict. A JLPT row names its words, so a set phrase (気をつける) stays a word."""
     return Lookup(lambda f, k: [e['seq'] for e in index.by_key(f, k)], index.by_form, index.senses, index.is_common,

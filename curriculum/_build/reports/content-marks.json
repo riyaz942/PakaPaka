@@ -37505,14 +37505,40 @@
    ]
   },
   {
-   "check": "test passages that do not match their level",
-   "count": 4,
+   "check": "passages with words or grammar above their level",
+   "count": 6,
    "examples": [
+    "tabemasen-ka (level 2): summary_ja: grammar above level 2: に (ni-direction)",
     "tabemasen-ka (level 2): question 1: grammar above level 2: に (ni-direction)",
     "kamera-no-mise (level 5): question 2: grammar above level 5: に (ni-iku)",
+    "kagi-ga-kakete-aru (level 15): summary_ja: grammar above level 15: うちに (uchi-ni)",
     "kagi-ga-kakete-aru (level 15): question 3: grammar above level 15: うちに (uchi-ni)",
     "kado-no-ie-no-yuumeijin (level 15): text: words above level 15: 嬉し (嬉しい)"
    ]
+  },
+  {
+   "check": "passages that use words or grammar that they do not declare",
+   "count": 13,
+   "examples": [
+    "konbini-kara-denwa (level 4): uses but does not declare the words: はい",
+    "kamera-no-mise (level 5): uses but does not declare the words: 私",
+    "sofu-no-unten (level 11): uses but does not declare the words: はい",
+    "hoteru-no-heya (level 15): uses but does not declare the words: では, でも",
+    "kado-no-ie-no-yuumeijin (level 15): uses but does not declare the words: 本当",
+    "erebeetaa-to-kaidan (level 16): uses but does not declare the words: だから, そして",
+    "mainichi-sanpo (level 16): uses but does not declare the words: 一匹",
+    "umi-de-obentou (level 17): uses but does not declare the words: でも",
+    "yama-ni-noboru-tsumori (level 17): uses but does not declare the words: 行き",
+    "chichi-no-piano (level 17): uses but does not declare the words: 一ヶ月",
+    "zenzen-wakarimasen (level 19): uses but does not declare the words: そして",
+    "neko-ga-tabenaku-natta (level 20): uses but does not declare the words: 帰り",
+    "gomi-no-hi (level 20): uses but does not declare the words: 一週間"
+   ]
+  },
+  {
+   "check": "passages that declare words or grammar that they do not use",
+   "count": 0,
+   "examples": []
   },
   {
    "check": "levels with no test passage",
@@ -37522,22 +37548,19 @@
    ]
   },
   {
+   "check": "beginner items that differ from the reviewed words",
+   "count": 0,
+   "examples": []
+  },
+  {
    "check": "JLPT words with no exception",
    "count": 0,
    "examples": []
   },
   {
    "check": "JLPT exceptions without a decision",
-   "count": 205,
+   "count": 197,
    "examples": [
-    "嫌(いや)",
-    "そう(そう)",
-    "鳥(とり)",
-    "文章(ぶんしょう)",
-    "本当(ほんとう)",
-    "また(また)",
-    "休み(やすみ)",
-    "横(よこ)",
     "月(つき)",
     "通る(とおる)",
     "起こす(おこす)",
@@ -37549,14 +37572,22 @@
     "旅館(りょかん)",
     "連れる(つれる)",
     "おる(おる)",
-    "泊まる(とまる)"
+    "泊まる(とまる)",
+    "入学する(にゅうがくする)",
+    "部長(ぶちょう)",
+    "一杯(いっぱい)",
+    "周り(まわり)",
+    "以上(いじょう)",
+    "合う(あう)",
+    "汽車(きしゃ)",
+    "回す(まわす)"
    ]
   },
   {
    "check": "beginner words that nobody approved",
    "count": 1,
    "examples": [
-    "beginner_manifest.json has the status proposal"
+    "beginner_manifest.json has no release approval"
    ]
   },
   {
@@ -37618,6 +37649,32 @@
    "check": "levels with different word counts",
    "count": 0,
    "examples": []
+  },
+  {
+   "check": "levels with other counts in the compiled curriculum",
+   "count": 157,
+   "examples": [
+    "kanji level 21: 37 in items.json, 36 in curriculum.db",
+    "kanji level 22: 37 in items.json, 36 in curriculum.db",
+    "kanji level 23: 37 in items.json, 36 in curriculum.db",
+    "kanji level 24: 37 in items.json, 36 in curriculum.db",
+    "kanji level 25: 37 in items.json, 36 in curriculum.db",
+    "kanji level 26: 37 in items.json, 36 in curriculum.db",
+    "kanji level 27: 37 in items.json, 36 in curriculum.db",
+    "kanji level 28: 37 in items.json, 36 in curriculum.db",
+    "kanji level 29: 37 in items.json, 36 in curriculum.db",
+    "kanji level 30: 37 in items.json, 36 in curriculum.db",
+    "kanji level 31: 37 in items.json, 36 in curriculum.db",
+    "kanji level 32: 37 in items.json, 36 in curriculum.db",
+    "kanji level 33: 37 in items.json, 36 in curriculum.db",
+    "kanji level 34: 37 in items.json, 36 in curriculum.db",
+    "kanji level 35: 37 in items.json, 36 in curriculum.db",
+    "kanji level 36: 37 in items.json, 36 in curriculum.db",
+    "kanji level 37: 37 in items.json, 36 in curriculum.db",
+    "kanji level 38: 37 in items.json, 36 in curriculum.db",
+    "kanji level 39: 37 in items.json, 36 in curriculum.db",
+    "kanji level 40: 37 in items.json, 36 in curriculum.db"
+   ]
   }
  ],
  "tables": [

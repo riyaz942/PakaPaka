@@ -77,6 +77,23 @@ def tables(word_list, src, dec, rules, status) -> dict:
     return {"tables": [{"id": i, "title": t, "cols": c, "rows": r} for i, t, c, r in out]}
 
 
+N1_DECISION = {"C": "counts", "R": "would count", "P": "pending", "X": "would not count any more", "E": "does not count"}
+
+
+def n1_tables(n1) -> list:
+    """The evidence of the N1 count (n1_review.recount). The proposals never select words."""
+    rows = [[u["expression"], u["reading"], u["meaning"], u["entry"], u["card"], u["sense_gloss"], u["card_evidence"] or u["entry_status"],
+             "a person" if r["basis"] == "manual" else "rule: one dictionary sense", N1_DECISION[r["verdict"]], r["why"]] for r in n1["rows"] for u in r["requirements"]]
+    out = [
+        ("n1-counts", "N1 rows that a card teaches: the count that selects words, and the proposals", ["Count", "N1 rows", "Over the target", "Use"],
+         [["Target: 80% of the rows", n1["target"], 0, ""], ["Baseline", n1["baseline"], n1["baseline"] - n1["target"], "selects the words"],
+          ["Proposal: all decisions", n1["r10"], n1["r10"] - n1["target"], "for the operator; selects no word"],
+          ["Proposal: without the decisions on hold", n1["r11"], n1["r11"] - n1["target"], "for the operator; selects no word"]]),
+        ("n1-review", "The reviewed N1 evidence", ["Word", "Reading", "JLPT meaning", "Dictionary entry", "Card", "Dictionary sense", "Evidence", "Decided by", "Decision", "Why"], rows),
+    ]
+    return [{"id": i, "title": t, "cols": c, "rows": r} for i, t, c, r in out]
+
+
 def _why_retired(word, word_list, rules):
     items = word_list.items
     if word.slug not in items.matches:

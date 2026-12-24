@@ -5,11 +5,16 @@
     .venv/bin/python reports/content_marks.py             writes reports/content-marks.json and shows the counts
     .venv/bin/python reports/content_marks.py --release   the same, and exits 1 when one count is not zero
 
-An item gets the first mark that is true, and `reasons` names all of them. A kept item with no content gets no mark.
+    .venv/bin/python reports/content_marks.py --release --db /tmp/curriculum.db     checks this compiled file, not the bundled one
+
+An item gets the first mark that is true, and `reasons` names all of them: a new item keeps the mark `new`, and its content
+is checked like all other content. A kept item with no content gets no mark.
 """
 import argparse
+import contextlib
 import json
 import re
+import sqlite3
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -21,18 +26,23 @@ sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.p
 
 from generate_content import grammar_detect, level_check  # noqa: E402
 from generate_content.reading_seeds import SEEDS  # noqa: E402
+from generate_content.spans import tokens_with_offsets  # noqa: E402
 from generate_content.validate_mnemonics import radical_tags_outside_parts  # noqa: E402
+from generate_content.validate_readings import build_passage_spans  # noqa: E402
 from levels import MAX_LEVEL, load_ladder  # noqa: E402
+from wordlist import final_checks  # noqa: E402
 from wordlist.beginner import starter_example_check  # noqa: E402
 from wordlist.index import HAS_KANJI, kanji_of  # noqa: E402
 
 OUT = BUILD / "reports/content-marks.json"
+SEED = CURRICULUM.parent / "mobile/assets/curriculum-seed/curriculum.db"  # a release publishes this file
 FOLDER = {"radical": "radicals", "kanji": "kanji", "vocabulary": "vocabulary", "grammar": "grammar"}
 CONTENT = ("mnemonic_text", "meaning_mnemonic", "reading_mnemonic", "example_sentences")
 #: In the order of importance.
 MARKS = ("new", "regenerate-retired-link", "regenerate-parts", "regenerate-wrong-part", "regenerate-meaning", "regenerate-starter-example",
          "needs-counting-table", "regenerate-later-word", "regenerate-later-pointer")
 TEST_LEVELS = range(2, 21)  # each of these levels has test passages
+ABOVE, UNDECLARED, UNUSED = "above level", "uses but does not declare", "declares but does not use"  # the problems of a passage
 JAPANESE = re.compile(r"[぀-ヿ㐀-䶿一-鿿々ー]+")
 
 
@@ -43,6 +53,8 @@ class Data(NamedTuple):
     parts: dict     # kanji slug -> its radicals
     draft: list     # the rows of reference-draft.json
     counters: dict
+    needs: dict     # word slug -> the kanji slugs that it requires
+    manifest: dict  # beginner_manifest.json
 
 
 def _readings(item):
@@ -59,8 +71,8 @@ def _place(item):
 
 def _kanji_marks(item, old, data):
     parts, text = data.parts.get(item["slug"], []), item.get("meaning_mnemonic", "")
-    before = [data.old["radical", d.split(":", 1)[1]] for d in old["deps"] if d.startswith("radical:")]
-    if {p["primary_form"] for p in parts} != {p["form"] for p in before}:
+    before = [data.old["radical", d.split(":", 1)[1]] for d in old["deps"] if d.startswith("radical:")] if old else []
+    if old and {p["primary_form"] for p in parts} != {p["form"] for p in before}:
         yield "regenerate-parts", f"{' '.join(p['form'] for p in before)} -> {' '.join(p['primary_form'] for p in parts)}"
     if wrong := radical_tags_outside_parts(text, {m for p in parts for m in _meanings(p)}):
         yield "regenerate-wrong-part", f"no part is called {', '.join(wrong)}"
@@ -132,11 +144,9 @@ def content_marks(data) -> dict:
     for kind, items in data.items.items():
         for i in items:
             key, old = f"{kind}:{i['slug']}", data.old.get((kind, i["slug"]))
-            if not old:
-                put(key, [("new", "")])
-            elif kind == "grammar" or any(i.get(f) for f in CONTENT) or key in waiting:
-                found = [*_example_marks(i, words)]
-                if old["meaning"] != i["meaning"]:
+            if not old or kind == "grammar" or any(i.get(f) for f in CONTENT) or key in waiting:
+                found = [*([] if old else [("new", "")]), *_example_marks(i, words)]
+                if old and old["meaning"] != i["meaning"]:
                     found.append(("regenerate-meaning", f"the card was \"{old['meaning']}\" and is now \"{i['meaning']}\""))
                 if kind == "kanji":
                     found += _kanji_marks(i, old, data)
@@ -151,27 +161,53 @@ def content_marks(data) -> dict:
 
 
 def level_test_problems(p, words, points, names=()) -> list:
-    """The texts of a level-test passage against its declared words and grammar, in both directions. names: the people in it."""
-    known = [w for w in words if w["level"] <= p["level"]]
+    """What a passage uses against its level and its declarations, in both directions. Each problem holds ABOVE, UNDECLARED
+    or UNUSED. The declarations describe the body; the other texts must stay at the level. names: the people in it."""
+    known = sorted((w for w in words if w["level"] <= p["level"]), key=_place)
+    form = {w["slug"]: w["primary_form"] for w in words}
     taught = {g["slug"] for g in points if g["level"] <= p["level"]}
     index = level_check.build_allowed_index(known)
     extra = {*names, *level_check.pattern_words([g for g in points if g["slug"] in taught])}
-    out, used = [], set()
-    for name, text in [("text", p["body"]), *((f"question {i}", q["prompt"]) for i, q in enumerate(p["questions"], 1))]:
+    out, found = [], {}
+    for name, text in [("text", p["body"]), *((f, p[f]) for f in ("title", "summary_ja") if p.get(f)),
+                       *((f"question {i}", q["prompt"]) for i, q in enumerate(p["questions"], 1))]:
         if late := level_check.find_violations(text, index, extra):
-            out.append(f"{name}: words above level {p['level']}: {', '.join(late)}")
+            out.append(f"{name}: words {ABOVE} {p['level']}: {', '.join(late)}")
         at = defaultdict(set)
         for m in grammar_detect.detect(text, MAX_LEVEL)["matches"]:
             at[m["start"], m["end"]].add(m["slug"])
         for (a, b), slugs in at.items():
             if not slugs & taught:
-                out.append(f"{name}: grammar above level {p['level']}: {text[a:b]} ({'/'.join(sorted(slugs))})")
-        used |= set().union(*at.values()) if name == "text" else set()
-    if missing := sorted(set(p["vocabulary_slugs"]) - {s["vocabulary_slug"] for s in p["word_spans"]}):
-        out.append(f"declares words that the text does not use: {', '.join(missing)}")
-    if missing := sorted(set(p["grammar_slugs"]) - used - set(grammar_detect.MANUAL_SLUGS)):
-        out.append(f"declares grammar that the text does not use: {', '.join(missing)}")
+                out.append(f"{name}: grammar {ABOVE} {p['level']}: {text[a:b]} ({'/'.join(sorted(slugs))})")
+        if name == "text":
+            found = at
+    # a link counts only when its word is at that place; a word inside a grammar form (てください) belongs to the grammar
+    links = [s for s in p["word_spans"] if p["body"][s["start"]:s["end"]] == s.get("surface_form", form.get(s["vocabulary_slug"]))]
+    linked, points_used = {s["vocabulary_slug"] for s in links}, set().union(*found.values())
+    by_form = {}
+    for w in known:
+        by_form.setdefault(w["primary_form"], w["slug"])
+    endings = {t["start"] for t in tokens_with_offsets(p["body"]) if t["pos2"] == "助動詞語幹"}  # 楽しそう, not the word そう
+    free = [form[s["vocabulary_slug"]] for s in build_passage_spans(p["body"], by_form)
+            if s["start"] not in endings and not any(x["start"] < s["end"] and s["start"] < x["end"] for x in links) and not any(a <= s["start"] and s["end"] <= b for a, b in found)]
+    words_missing = dict.fromkeys([*free, *(form.get(s, s) for s in sorted(linked - set(p["vocabulary_slugs"])))])
+    points_missing = sorted({"/".join(sorted(slugs & taught)) for slugs in found.values() if slugs & taught and not slugs & set(p["grammar_slugs"])})
+    out += [f"{UNDECLARED} {what}: {', '.join(xs)}" for what, xs in (("the words", words_missing), ("the grammar", points_missing)) if xs]
+    out += [f"{UNUSED} {what}: {', '.join(xs)}" for what, xs in (("the words", sorted(set(p["vocabulary_slugs"]) - linked)),
+                                                              ("the grammar", sorted(set(p["grammar_slugs"]) - points_used - set(grammar_detect.MANUAL_SLUGS)))) if xs]
     return out
+
+
+def database_problems(items, path) -> list:
+    """The levels where the compiled curriculum holds another number of items than items.json."""
+    try:
+        with contextlib.closing(sqlite3.connect(f"file:{path}?mode=ro", uri=True)) as db:
+            compiled = {(kind, level): n for kind, level, n in db.execute("SELECT item_type, level, count(*) FROM items GROUP BY 1, 2")}
+    except sqlite3.Error as e:
+        return [f"{path} is not a compiled curriculum: {e}"]
+    now = Counter((kind, i["level"]) for kind, rows in items.items() for i in rows)
+    return [f"{kind} level {level}: {now[kind, level]} in items.json, {compiled.get((kind, level), 0)} in {path.name}"
+            for kind, level in sorted({*now, *compiled}) if now[kind, level] != compiled.get((kind, level), 0)]
 
 
 def content_gate(data, marks) -> dict:
@@ -181,7 +217,9 @@ def content_gate(data, marks) -> dict:
     marked = lambda mark: [f"{key}: {r.split(': ', 1)[1]}" for key, m in marks.items() for r in m["reasons"] if r.startswith(mark)]  # noqa: E731
     points = {g["slug"]: g["level"] for g in data.items["grammar"]}
     names = {s["slug"]: s.get("extra_allowed", []) for s in SEEDS}
-    tests = [(p, level_test_problems(p, data.items["vocabulary"], data.items["grammar"], names.get(p["slug"], ()))) for p in data.passages if p["level"] in TEST_LEVELS]
+    problems = [(p, level_test_problems(p, data.items["vocabulary"], data.items["grammar"], names.get(p["slug"], ()))) for p in data.passages]
+    passages = lambda kind: [f"{p['slug']} (level {p['level']}): {x}" for p, found in problems for x in found if kind in x]  # noqa: E731
+    beginner = final_checks.generated_items(data.items["vocabulary"], data.items["kanji"], data.needs)
     return {
         "content that uses a later word": marked("regenerate-later-word"),
         "content that links a word that left": marked("regenerate-retired-link"),
@@ -193,8 +231,11 @@ def content_gate(data, marks) -> dict:
         "kept words that gain a kanji": [f"{o['form']} -> {words[s]['primary_form']}" for s, o in old_words.items()
                                         if s in words and set(kanji_of(words[s]["primary_form"])) - set(kanji_of(o["form"]))],
         "references that wait in the draft": [f"{d['id']}: {d['text']}" for d in data.draft],
-        "test passages that do not match their level": [f"{p['slug']} (level {p['level']}): {x}" for p, found in tests for x in found],
-        "levels with no test passage": [f"level {n}" for n in TEST_LEVELS if n not in {p["level"] for p, _ in tests}],
+        "passages with words or grammar above their level": passages(ABOVE),
+        "passages that use words or grammar that they do not declare": passages(UNDECLARED),
+        "passages that declare words or grammar that they do not use": passages(UNUSED),
+        "levels with no test passage": [f"level {n}" for n in TEST_LEVELS if n not in {p["level"] for p in data.passages}],
+        "beginner items that differ from the reviewed words": final_checks.manifest_drift(data.manifest, beginner),
     }
 
 
@@ -215,7 +256,7 @@ def decision_gate(exceptions, missing, manifest, cues) -> dict:
     return {
         "JLPT words with no exception": list(missing),
         "JLPT exceptions without a decision": [name for kind in ("words", "rows") for name, x in exceptions[kind].items() if x["decision"] == "pending"],
-        "beginner words that nobody approved": [] if manifest["status"] == "approved" else [f"beginner_manifest.json has the status {manifest['status']}"],
+        "beginner words that nobody approved": final_checks.approval_problems(manifest, "release"),
         "review cues that nobody read": unread,
     }
 
@@ -223,7 +264,6 @@ def decision_gate(exceptions, missing, manifest, cues) -> dict:
 def list_gate(got, tagger, ladder, items, cues) -> dict:
     """The checks that need a fresh build of the word list."""
     from ladder import load_kanji
-    from wordlist import final_checks
     kanji_level = {k["form"]: ladder["kanji"][k["slug"]]["level"] for k in load_kanji()[0]}
     counts = [Counter(e["level"] for e in rows) for rows in (ladder["vocabulary"].values(), items["vocabulary"], [ladder["vocabulary"][w["slug"]] for w in got.words])]
     return {
@@ -276,18 +316,21 @@ def load_data() -> Data:
     read = lambda path: json.loads(path.read_text(encoding="utf-8"))  # noqa: E731
     from wordlist.baseline import load_baseline
     items = {kind: read(CURRICULUM / folder / "items.json")["items"] for kind, folder in FOLDER.items()}
-    radicals, parts = {r["slug"]: r for r in items["radical"]}, defaultdict(list)
+    radicals, parts, needs = {r["slug"]: r for r in items["radical"]}, defaultdict(list), defaultdict(list)
     for e in read(CURRICULUM / "dependencies/graph.json")["edges"]:
         if (e["from_type"], e["to_type"], e["relationship_type"]) == ("radical", "kanji", "builds_on"):
             parts[e["to_slug"]].append(radicals[e["from_slug"]])
+        elif (e["from_type"], e["to_type"], e["relationship_type"]) == ("kanji", "vocabulary", "requires"):
+            needs[e["to_slug"]].append(e["from_slug"])
     return Data(items, read(CURRICULUM / "readings/items.json")["passages"], {(i["kind"], i["slug"]): i for i in load_baseline().items}, parts,
-                read(BUILD / "reports/reference-draft.json")["references"], read(BUILD / "counters.json"))
+                read(BUILD / "reports/reference-draft.json")["references"], read(BUILD / "counters.json"), needs, final_checks.load_manifest())
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--release", action="store_true", help="exit 1 when one check is not zero")
-    release = ap.parse_args(argv).release
+    ap.add_argument("--db", type=Path, default=SEED, help="the compiled curriculum to compare; default: the file that a release publishes")
+    args = ap.parse_args(argv)
     from wordlist.build import build, load_sources
     from wordlist.cues import load_cues
     data, cues = load_data(), load_cues()
@@ -296,15 +339,15 @@ def main(argv=None):
     got = build(src)
     read = lambda name: json.loads((BUILD / name).read_text(encoding="utf-8"))  # noqa: E731
     ladder = load_ladder()
-    gate = {**content_gate(data, marks), **decision_gate(read("jlpt_exceptions.json"), got.missing, read("beginner_manifest.json"), cues),
-            **list_gate(got, src.tagger, ladder, data.items, cues)}
+    gate = {**content_gate(data, marks), **decision_gate(read("jlpt_exceptions.json"), got.missing, data.manifest, cues),
+            **list_gate(got, src.tagger, ladder, data.items, cues), "levels with other counts in the compiled curriculum": database_problems(data.items, args.db)}
     OUT.write_text(json.dumps({"_about": "Written by reports/content_marks.py. Do not edit.", "marks": marks,
                                "gate": [{"check": name, "count": len(found), "examples": found[:20]} for name, found in gate.items()],
                                "tables": [*review_tables(got, src.tagger, ladder, cues), retired_parts(data)]},
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for kind in (*FOLDER, "passage"):
         print(f"{kind}: " + ", ".join(f"{m} {n}" for m, n in Counter(m["mark"] for k, m in marks.items() if k.startswith(kind + ":")).most_common()))
-    return finish(gate, release)
+    return finish(gate, args.release)
 
 
 if __name__ == "__main__":

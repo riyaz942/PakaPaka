@@ -12,6 +12,7 @@ import {
 /** The order of review: what a person must decide comes first. A table that is not named here comes last. */
 const SECTIONS: { title: string; tables: string[] }[] = [
   { title: 'JLPT words that no card teaches', tables: ['jlpt-exc', 'jlpt-cov'] },
+  { title: 'N1 evidence', tables: ['n1-counts', 'n1-review'] },
   { title: 'Words with the same spelling', tables: ['same-spelling', 'cues', 'cues-missing'] },
   { title: 'Old references', tables: ['reference-draft'] },
   { title: 'Merged and retired items', tables: ['merges', 'retired', 'retired-parts'] },

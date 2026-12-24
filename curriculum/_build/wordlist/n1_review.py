@@ -4,8 +4,9 @@
 checked: an entry with one dictionary sense passes by rule, every other one has a decision in jlpt_n1_pins.json.
 
 A decision is bound to the exact row, card, sense and glosses that the reviewer read. Any change stops the build:
-a stale decision never counts, and it is never written again from the current data. Only `baseline` selects words;
-`r10` and `r11` are counts for the operator."""
+a stale decision never counts, and it is never written again from the current data. wordlist/build.py makes the audit from
+its own list and checks each decision before it accepts the list. Only `baseline` selects words; `r10` and `r11` are
+proposals that wait for the operator."""
 import json
 from collections import defaultdict
 from pathlib import Path

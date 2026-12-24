@@ -3,10 +3,13 @@
 """The checks of the word list that need the final levels. ladder.py runs them after it places the words.
 
 beginner_manifest.json holds the reviewed words of levels 1-3 in teaching order. A word list or a ladder that changes one
-of them stops the build, so new counts cannot swap a reviewed beginner word. After a change on purpose, write the new
-proposal, read it, and set its status to "approved" (a release needs that):
+of them stops the build, so new counts cannot swap a reviewed beginner word. After a change on purpose, write the new text:
 
     .venv/bin/python -m wordlist.final_checks --propose
+
+Then a person reads it and records the approval in `approvals`: "content" (content work can start; the build needs it) and
+later "release" (a release needs it). An approval names the list (beginner_layer.json) and the hash of the words that the
+person read, so it does not count for another list or another text.
 """
 import argparse
 import hashlib
@@ -41,6 +44,40 @@ def items_hash(items) -> str:
     return hashlib.sha256(json.dumps(items, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
+def generated_items(vocabulary, kanji, needs) -> list:
+    """The words of levels 1-3 in the form of manifest_items, from the generated items. needs: word slug -> its kanji slugs."""
+    char, level = ({k["slug"]: k[f] for k in kanji} for f in ("primary_form", "level"))
+    out = []
+    for n in range(1, MANIFEST_LEVELS + 1):
+        for order, w in enumerate(sorted((w for w in vocabulary if w["level"] == n), key=lambda w: w["sort_order"]), 1):
+            form = w["primary_form"]
+            required = sorted(needs.get(w["slug"], []), key=lambda k: (char[k] not in form, form.find(char[k])))
+            out.append({"slug": w["slug"], "form": form, "reading": next((a["answer_text"] for a in w["accepted_answers"] if a["answer_type"] == "reading"), None),
+                        "card": w["meaning"], "register": w.get("register_label", ""), "level": n, "order": order,
+                        "kanji": [[char[k], level[k]] for k in required], "starter": w.get("starter_order")})
+    return out
+
+
+def load_manifest() -> dict:
+    return json.loads(MANIFEST.read_text(encoding="utf-8"))
+
+
+def selected_list() -> str:
+    return json.loads((BUILD / "beginner_layer.json").read_text(encoding="utf-8"))["list"]
+
+
+def approval_problems(manifest, phase) -> list:
+    """Why the approval of this phase ("content" or "release") does not count for the selected list and the words in the manifest."""
+    want = {"list": selected_list(), "items_sha256": items_hash(manifest["items"])}
+    if manifest.get("list") != want["list"]:
+        return [f"beginner_manifest.json is for the list {manifest.get('list')}, and the selected list is {want['list']}"]
+    approval = manifest.get("approvals", {}).get(phase)
+    if not approval:
+        return [f"beginner_manifest.json has no {phase} approval"]
+    return [f"the {phase} approval in beginner_manifest.json is for another {what}" for what, key in (("list", "list"), ("text of the words", "items_sha256"))
+            if approval.get(key) != want[key]]
+
+
 def manifest_drift(manifest, now) -> list:
     """What differs from the reviewed words, one line for each word."""
     if manifest["items_sha256"] != items_hash(manifest["items"]):
@@ -72,13 +109,16 @@ def problems(got, tagger, ladder, kanji_level) -> list:
     out += [f"the sentence check does not work: {w}" for w in run_negative_cases(got.layer, reader, level, grammar)]
     for slug, cue in load_cues().items():
         out += [f"review cue {cue['text']} ({slug}): {p}" for p in check_cue(cue, slug, got, tagger, level, grammar)]
-    return out + manifest_drift(json.loads(MANIFEST.read_text(encoding="utf-8")), manifest_items(got.words, ladder, kanji_level))
+    manifest = load_manifest()
+    return out + manifest_drift(manifest, manifest_items(got.words, ladder, kanji_level)) + approval_problems(manifest, "content")
 
 
 def propose(items):
+    """The old approvals stay as a record. They name the hash of the old text, so they do not count for a new one."""
     MANIFEST.write_text(json.dumps({
-        "_about": "The words of levels 1-3 in teaching order. Written by wordlist/final_checks.py --propose; a person sets the status to approved.",
-        "status": "proposal", "items_sha256": items_hash(items), "items": items}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        "_about": "The words of levels 1-3 in teaching order. Written by wordlist/final_checks.py --propose; a person records the approvals.",
+        "list": selected_list(), "items_sha256": items_hash(items), "approvals": load_manifest().get("approvals", {}),
+        "items": items}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def main():

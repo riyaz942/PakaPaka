@@ -16,13 +16,13 @@ from typing import NamedTuple, Optional
 BUILD = Path(__file__).resolve().parents[1]
 sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.path]
 
-from wordlist import counters, register, report  # noqa: E402
+from wordlist import counters, n1_review, register, report  # noqa: E402
 from wordlist.beginner import Layer, SentenceReader, layer_pins, load_layer, sentence_words, split_name  # noqa: E402
 from wordlist.current_words import display_form, load_current, match_current  # noqa: E402
 from wordlist.grammar_forms import grammar_form  # noqa: E402
-from wordlist.index import kanji_of  # noqa: E402
+from wordlist.index import HAS_KANJI, kanji_of  # noqa: E402
 from wordlist.items import Items  # noqa: E402
-from wordlist.jlpt import card_teaches, entry_status  # noqa: E402
+from wordlist.jlpt import audit, card_teaches, entry_status  # noqa: E402
 from wordlist.romaji import romaji  # noqa: E402
 from wordlist.same_spelling import load_decisions, prompt_group, pull_pins, spelling_groups  # noqa: E402
 
@@ -66,6 +66,7 @@ class Decisions(NamedTuple):
     multi_reading: list
     equivalences: dict
     exceptions: dict     # {'words': {name: decision}, 'rows': {...}}
+    n1_pins: dict        # entry -> the reviewed N1 decision
 
 
 class CountWord(NamedTuple):
@@ -88,6 +89,7 @@ class WordList(NamedTuple):
     credit: dict         # JLPT level -> (credited, all rows, in the list)
     exceptions: list     # the N5-N2 words and rows that the list does not teach
     missing: list        # those that jlpt_exceptions.json does not name
+    audit: list          # one row for each JLPT unit (jlpt.audit)
     report: dict
 
     def card(self, slug):
@@ -230,7 +232,7 @@ def _names(keys, items) -> dict:
 def _check_names(dec, items, book, by_name):
     """A hand decision that names no word has no effect, and nobody sees it. So it stops the build."""
     o, forms = dec.overrides, {name.split("(")[0] for name in by_name}
-    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "rough") for name in o[table] if name not in by_name]
+    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "rough", "not_accepted") for name in o[table] if name not in by_name]
     wrong += [f"keep_counts: {name}" for name in o["keep_counts"] if name not in forms]
     wrong += [f"remove: {name}" for name in o["remove"] if not items.index.by_key(*split_name(name))]
     wrong += [f"entries: {slug}" for slug in o["entries"] if not items.today(slug)]
@@ -312,9 +314,13 @@ def assemble(src, dec, known_slugs=None) -> WordList:
     share = LATE_SHARE
     while True:
         got = _assemble(src, dec, known_slugs or {}, share)
+        try:  # before a new selection: a larger share must not hide a decision that is missing or stale
+            n1 = n1_review.recount(got.audit, dec.n1_pins, src.index.glosses)
+        except ValueError as e:
+            raise BuildError(f"the reviewed N1 evidence does not fit this list. A person must read this entry again and correct jlpt_n1_pins.json: {e}") from e
         credited, rows, _ = got.credit[1]
         if credited >= n1_target(rows):
-            return got
+            return got._replace(report={"tables": [*got.report["tables"], *report.n1_tables(n1)]})
         share = round(share + 0.01, 2)
         if share > 1:
             raise BuildError(f"{credited} of {rows} N1 rows are taught, and the target is {n1_target(rows)}")
@@ -406,8 +412,12 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     def accepted(key):
         word = items.today(key)
         own = word.accepted if word and word.meaning == cards[key] else _accepted(cards[key], items.seq(key), index)
-        return [a for a in dict.fromkeys([*own, *others[key]]) if a != cards[key] and "(alt)" not in a]
+        found, wrong = [a for a in dict.fromkeys([*own, *others[key]]) if a != cards[key] and "(alt)" not in a], wrong_answers.get(key, [])
+        if unknown := [a for a in wrong if a not in found]:
+            raise BuildError(f"not_accepted: {items.name(key)} does not accept {', '.join(unknown)} (word_list_overrides.json)")
+        return [a for a in found if a not in wrong]
 
+    wrong_answers = {by_name[name]: answers for name, answers in dec.overrides["not_accepted"].items()}
     also_read = {(x["form"], x["readings"][0]): x["readings"][1:] for x in dec.multi_reading}
     group_of, shared = prompt_group(groups), {k: g.shared for g in groups for k in g.words}
     starter = {items.named(w): i for i, w in enumerate(dec.layer.starter, 1)}
@@ -472,8 +482,13 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     for kind in ("word", "row"):
         names = {x["name"]: x["list"] for x in exceptions if x["kind"] == kind}
         missing += check_exceptions(names, dec.exceptions[f"{kind}s"])[0]
+    def as_reviewed(slug):  # 給う(たまう)[honorific]; a word in kana has no reading
+        r = in_list[slug]
+        return r["form"] + (f"({r['reading']})" if HAS_KANJI.search(r["form"]) else "") + (f"[{r['register_label']}]" if r["register_label"] else "")
+
+    rows_audit = audit(found, entry_items, lambda slug: in_list[slug]["meaning"], dec.equivalences, index, status, as_reviewed)
     out = WordList(rows, groups, items, dec.layer, jlpt_words, {w.slug: w for w in src.words}, kanji_set,
-                   replacements(merged, BUILD.parent / "replacements.json"), credit, exceptions, missing, {})
+                   replacements(merged, BUILD.parent / "replacements.json"), credit, exceptions, missing, rows_audit, {})
     if untaught := report.untaught_readings(dec.overrides["remove"], rows):
         raise BuildError(f"no list word teaches the reading of a removed word: {' '.join(untaught)}")
     return out._replace(report=report.tables(out, src, dec, rules, status))
@@ -508,7 +523,7 @@ def load_all_decisions() -> Decisions:
     from wordlist.jlpt import load_equivalences
     read = lambda name: json.loads((BUILD / name).read_text(encoding="utf-8"))  # noqa: E731
     return Decisions(load_layer(), read("word_list_overrides.json"), read("subtitle_review.json"), load_decisions(),
-                     read("multi_reading.json"), load_equivalences(), read("jlpt_exceptions.json"))
+                     read("multi_reading.json"), load_equivalences(), read("jlpt_exceptions.json"), n1_review.load_pins())
 
 
 def known_slugs(path=BUILD / "word_list.json") -> dict:

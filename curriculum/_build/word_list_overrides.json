@@ -1,5 +1,5 @@
 {
-"_about": "Hand decisions for the word list. A word is written as spelling(reading). remove: not a word to teach. wait: not before a level, or the level of a grammar point. rough: rough or slang words with no dictionary tag; they wait with the tagged ones. keep_counts: number + counter words that stay although their reading is regular. cards and labels: the text on the card. entries: the JMdict entry of a word of today, when the choice by its card meaning is wrong.",
+"_about": "Hand decisions for the word list. A word is written as spelling(reading). remove: not a word to teach. wait: not before a level, or the level of a grammar point. rough: rough or slang words with no dictionary tag; they wait with the tagged ones. keep_counts: number + counter words that stay although their reading is regular. cards and labels: the text on the card. not_accepted: dictionary answers that the card must not accept. entries: the JMdict entry of a word of today, when the choice by its card meaning is wrong.",
 "entries": {"uchi": 1191740},
 "add": [],
 "pin": {},
@@ -72,7 +72,9 @@
 },
 "rough": ["あんた(あんた)", "おい(おい)", "お前(おまえ)", "お前たち(おまえたち)", "お前ら(おまえら)", "くそ(くそ)", "ばか(ばか)", "まじ(まじ)", "やつ(やつ)", "ら(ら)", "君ら(きみら)", "食う(くう)", "飯(めし)"],
 "cards": {
-  "ない(ない)": "there is no; not",
+  "それでは(それでは)": "well then / in that case",
+  "アパート(アパート)": "apartment / apartment building",
+  "ない(ない)": "there is no / don't have / not",
   "後(あと)": "after; later",
   "下げる(さげる)": "to lower",
   "あの人(あのひと)": "that person",
@@ -83,15 +85,18 @@
   "どうも(どうも)": "thanks (casual); very",
   "キロ(キロ)": "kilo (kilogram; kilometre)",
   "うち(うち)": "home / house (my own)",
-  "嫌(いや)": "unpleasant; not wanting",
+  "嫌(いや)": "unpleasant / unwilling",
   "鳥(とり)": "bird; chicken (meat)",
-  "本当(ほんとう)": "truth; real",
+  "本当(ほんとう)": "true / real / truth",
   "また(また)": "again; also",
   "休み(やすみ)": "rest; day off; holiday",
   "横(よこ)": "side; beside; horizontal",
   "そう(そう)": "so; in that way",
   "文章(ぶんしょう)": "writing; text",
   "あめ(あめ)": "candy"
+},
+"not_accepted": {
+  "そうです(そうです)": ["it looks to me"]
 },
 "labels": {
   "ください(ください)": "polite request",

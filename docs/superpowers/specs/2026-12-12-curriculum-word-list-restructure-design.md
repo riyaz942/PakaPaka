@@ -11,7 +11,8 @@ Revision 16 (each radical has its own name): **2026-12-23**.
 Revision 17 (the operator's review of the build): **2026-12-24**.
 
 **24 December 2026 · Review of the build (§27).** Shopping B is approved for the content phase, not for a release. The four open
-spellings are decided. **Where §27 differs from an earlier section, §27 applies.**
+spellings are decided. N5 is decided (§28, §29), and four gaps in the checks are closed (§29). **Where §27–§29 differ from an earlier
+section, §27–§29 apply.**
 
 **23 December 2026 · Radical shapes (§24).** Each part on a kanji card now looks like the shape in the
 kanji. 91 kanji get corrected parts, with 5 new radicals. The build stops on a shape that nobody has
@@ -4257,7 +4258,7 @@ radical and the kanji have slightly different names.
 
 **Shopping B** (decision 72, operator). The words of levels 1–3 and their order are approved for the content phase. All 205
 positions and the shared card fields match the selected preview. This is not the approval for a release:
-`beginner_manifest.json` keeps the status `proposal`, so the release check still stops.
+`beginner_manifest.json` has no release approval, so the release check still stops (§29).
 
 **The four open spellings** (decision 73, operator). No spelling is open now.
 
@@ -4296,3 +4297,36 @@ read these two cues yet.
 **A hand decision with no effect stops the build.** A card text for そう(そう) had no effect before, because the build looked for the name in the
 whole dictionary. Now each name in `cards`, `labels`, `wait`, `rough`, `keep_counts`, `remove`, `entries`, `pin`, `exact_levels` and
 `wait_for_grammar` must have its effect.
+
+## 29. The last N5 cards, and four gaps in the checks (24 December 2026)
+
+**Decision 76 (operator).** The final words of the N5 cards. All 25 exceptions of N5 are decided, and N5 counts 704 of 705.
+
+| Word | Level | Card before | Card now |
+|---|---|---|---|
+| アパート | 3 | apartment building | apartment / apartment building |
+| それでは | 8 | well, ... | well then / in that case |
+| ない | 2 | there is no; not | there is no / don't have / not |
+| 嫌 | 12 | unpleasant; not wanting | unpleasant / unwilling |
+| 本当 | 9 | truth; real | true / real / truth |
+| そうです | 1 | that is so | that is so; the answer “it looks to me” is not accepted any more |
+
+The other six cards (鳥, また, 休み, 横, そう, 文章) stay as proposed. The new table `not_accepted` in `word_list_overrides.json` holds the answers that a
+card must not accept. The appearance and hearsay meanings of そうです belong to their grammar points.
+
+**Two of these cards are in the reviewed levels 1–3:** ない and アパート. The selection, the order and all other fields stay equal.
+`beginner_manifest.json` records both changes with the hash of the text that was approved before.
+
+**Four gaps in the checks are closed.** Each one has tests that failed before the correction.
+
+1. **New items are checked.** They keep the mark `new`, and the report adds every other reason. The release check counts these reasons.
+2. **An approval belongs to one list and one text.** `beginner_layer.json` names the selected list (`rampB_shopB`). The manifest names its list and has two
+   approvals, `content` and `release`. Each one holds the list and the SHA-256 of the words. The build needs the content approval, and a release
+   needs the release approval, which nobody has given. The field `status` is gone. The release check also compares the generated items of levels 1–3
+   (form, reading, card, label, level, order, starter place, required kanji) with the manifest, and the counts of each level with the compiled
+   database (`--db`; without it, the bundled file that a release publishes).
+3. **Passages are checked in both directions.** The report shows three separate lists: above the level, used but not declared, declared but not used. The title, the
+   Japanese summary and the questions must also stay at the level. The declarations describe the body only, because the app links only the body.
+4. **The build checks the N1 evidence.** `wordlist/build.py` makes the audit from its own list. It checks every decision in `jlpt_n1_pins.json` before it accepts the
+   list or selects again with a larger N1 share. A decision that is missing, stale or not needed stops the build. Only the baseline (2,158) selects words. The two
+   proposals (2,195, and 2,192 without the decisions on hold) are separate. Studio shows the counts and the evidence.

@@ -1,23 +1,20 @@
 # curriculum/_build/wordlist/test_n1_review.py
 # -*- coding: utf-8 -*-
 import copy
-import json
 import unittest
 from collections import Counter
 
 from wordlist import n1_review as n1
 from wordlist import testing
 
-AUDIT = testing.PREVIEW / "data/jlpt_audit.json"
 
-
-@unittest.skipUnless(AUDIT.exists() and testing.HAS_SOURCES, "needs the local preview and JMdict")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class N1ReviewTest(unittest.TestCase):
-    """The reviewed N1 decisions against the audit of the approved list."""
+    """The reviewed N1 decisions against the audit of the word list that the build makes now."""
 
     @classmethod
     def setUpClass(cls):
-        cls.audit = json.loads(AUDIT.read_text(encoding="utf-8"))
+        cls.audit = testing.word_list().audit
         cls.pins, cls.index = n1.load_pins(), testing.index()
         cls.units = n1.n1_units(cls.audit)
 
@@ -32,6 +29,18 @@ class N1ReviewTest(unittest.TestCase):
         self.assertEqual(Counter(r["verdict"] for r in got["rows"]), {"C": 191, "X": 4, "P": 21, "R": 40, "E": 29})
         self.assertEqual(got["held"], [1204570, 1236080, 1636530])
         self.assertEqual((len(got["removed"]), len(got["recovered"])), (6, 43))
+
+    def test_the_audit_and_the_selection_count_the_same_rows(self):
+        got, (credited, rows, _) = self.recount(), testing.word_list().credit[1]
+        self.assertEqual((got["baseline"], got["denominator"]), (credited, rows))
+
+    def test_the_evidence_is_in_the_report(self):
+        tables = {t["id"]: t for t in testing.word_list().report["tables"]}
+        rows = [dict(zip(tables["n1-review"]["cols"], r)) for r in tables["n1-review"]["rows"]]
+        self.assertEqual(len(rows), sum(len(r["requirements"]) for r in self.recount()["rows"]))
+        tahou = next(r for r in rows if r["Word"] == "他方")
+        self.assertEqual((tahou["Card"], tahou["Decided by"], tahou["Decision"]), ("one (esp. of two) / the other / one way", "a person", "counts"))
+        self.assertEqual([r[1] for r in tables["n1-counts"]["rows"]], [2133, 2158, 2195, 2192])
 
     def test_a_changed_card_stops_the_review(self):
         audit = copy.deepcopy(self.audit)

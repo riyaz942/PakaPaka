@@ -1,5 +1,6 @@
 # curriculum/_build/wordlist/test_build.py
 # -*- coding: utf-8 -*-
+import contextlib
 import copy
 import json
 import os
@@ -9,8 +10,9 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
-from wordlist import build, report, testing
+from wordlist import build, n1_review, report, testing
 from wordlist.baseline import load_baseline
 from wordlist.build import BuildError, check_exceptions, count_word, merge_queues, n1_target, replacements
 
@@ -115,9 +117,9 @@ class RealBuildTest(unittest.TestCase):
 
     def test_the_jlpt_numbers(self):
         self.assertEqual({lv: got[:2] for lv, got in self.list.credit.items()},
-                         {5: (701, 705), 4: (628, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
+                         {5: (704, 705), 4: (628, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
         self.assertEqual(self.list.missing, [])
-        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (164, 37))
+        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (161, 37))
 
     def test_kept_merged_and_retired_words(self):
         kept = {w["kept"] for w in self.list.words if w["kept"]}
@@ -224,12 +226,17 @@ class RealBuildTest(unittest.TestCase):
 
     def test_a_hand_decision_that_names_no_word_stops_the_build(self):
         wrong = {"cards": ("そお(そう)", "so"), "labels": ("ばか(ばが)", "rude"), "wait": ("やる(やろ)", {"level": 6, "why": "x"}), "pin": ("no-such-slug", 5),
-                 "remove": ("魚(さかま)", "x"), "keep_counts": ("何秒間", "x"), "entries": ("no-such-slug", 1191740)}
+                 "remove": ("魚(さかま)", "x"), "keep_counts": ("何秒間", "x"), "entries": ("no-such-slug", 1191740),
+                 "not_accepted": ("そお(そう)", ["so"])}
         for table, (name, value) in wrong.items():
             decisions = copy.deepcopy(testing.decisions())
             decisions.overrides[table][name] = value
             with self.subTest(table), self.assertRaisesRegex(BuildError, f"{table}: {re.escape(name)}"):
                 build.assemble(testing.sources(), decisions)
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["not_accepted"]["そうです(そうです)"].append("it looks to you")
+        with self.assertRaisesRegex(BuildError, "not_accepted: .*it looks to you"):
+            build.assemble(testing.sources(), decisions)
         decisions = copy.deepcopy(testing.decisions())
         decisions.overrides["rough"].append("くそ(くさ)")
         with self.assertRaisesRegex(BuildError, r"rough: くそ\(くさ\)"):
@@ -252,9 +259,15 @@ class RealBuildTest(unittest.TestCase):
         card = lambda name: self.by_name[name]["meaning"]  # noqa: E731
         self.assertIn("so", card("そう(そう)").split("; "))
         self.assertEqual((card("あめ(あめ)"), card("しょうゆ(しょうゆ)"), card("鳥(とり)")), ("candy", "soy sauce", "bird; chicken (meat)"))
+        self.assertEqual([card(n) for n in ("アパート(アパート)", "それでは(それでは)", "ない(ない)", "嫌(いや)", "本当(ほんとう)")],
+                         ["apartment / apartment building", "well then / in that case", "there is no / don't have / not", "unpleasant / unwilling", "true / real / truth"])
         self.assertIn("day off", card("休み(やすみ)"))
         self.assertNotIn("飴(あめ)", self.by_name)
-        self.assertEqual([x["name"] for x in self.list.exceptions if x["list"] == "N5"], ["鳥(とり)", "また(また)", "休み(やすみ)", "ラジオカセ(ラジオカセ)"])
+        self.assertEqual([x["name"] for x in self.list.exceptions if x["list"] == "N5"], ["ラジオカセ(ラジオカセ)"])
+        self.assertEqual([n for n, x in testing.decisions().exceptions["words"].items() if x["list"] == "N5" and x["decision"] == "pending"], [])
+
+    def test_the_affirmation_card_does_not_accept_the_appearance_meaning(self):
+        self.assertEqual((self.by_name["そうです(そうです)"]["meaning"], self.by_name["そうです(そうです)"]["accepted"]), ("that is so", ["that is right"]))
 
     def test_a_kana_word_and_the_word_with_its_sound_are_one_prompt_group(self):
         rain, candy = self.by_name["雨(あめ)"], self.by_name["あめ(あめ)"]
@@ -271,6 +284,26 @@ class RealBuildTest(unittest.TestCase):
     def test_the_list_grows_and_no_word_leaves_for_the_two_new_ones(self):
         self.assertEqual(len(self.list.words), 8996)
         self.assertTrue({"内臓(ないぞう)", "足し算(たしざん)", "あめ(あめ)", "しょうゆ(しょうゆ)"} <= set(self.by_name))
+
+    def test_a_missing_n1_decision_stops_the_build(self):
+        pins = json.loads(n1_review.PINS.read_text(encoding="utf-8"))
+        del pins["1407370"]
+        with self.other_pins(pins), self.assertRaisesRegex(BuildError, "1407370 他方"):
+            build.build(testing.sources())
+
+    def test_a_stale_n1_decision_stops_the_build(self):
+        pins = json.loads(n1_review.PINS.read_text(encoding="utf-8"))
+        pins["1407370"]["requirements"][0]["card"] = "one party"
+        with self.other_pins(pins), self.assertRaisesRegex(BuildError, "1407370 他方"):
+            build.build(testing.sources())
+
+    @contextlib.contextmanager
+    def other_pins(self, pins):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder, "pins.json")
+            path.write_text(json.dumps(pins, ensure_ascii=False), encoding="utf-8")
+            with mock.patch.object(n1_review, "PINS", path):
+                yield
 
     def test_the_review_tables(self):
         tables = {t["id"]: t for t in self.list.report["tables"]}
