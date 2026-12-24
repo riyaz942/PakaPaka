@@ -65,7 +65,7 @@ KANJI_PER_LEVEL = [18, 24, 28] + [30] * 17 + [37] * 30 + [36] * 10
 LEVEL_SIZES = {1: 45, 2: 70, 3: 90, 4: 115, 5: 125, 6: 135, 7: 145}
 LEVEL_MIN, LEVEL_MAX = 150, 170
 
-REVIEWED_LEVELS = 3        # a person read these levels word by word; no rule below moves them
+REVIEWED_LEVELS = 3        # the operator approved these levels; no rule below moves them
 SOFT_PIN_LAST_LEVEL = 20   # today's words of levels 1-20 stay there
 N5_COMMON_RANK = 3000      # an N5 word of this subtitle rank comes by N5_COMMON_LEVEL, any other by N5_LEVEL
 N5_COMMON_LEVEL, N5_LEVEL = 16, 22

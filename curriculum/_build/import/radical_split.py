@@ -83,7 +83,7 @@ def expand(pieces, form, named):
 
 
 def build_pieces(kanji, named, shapes) -> dict:
-    """kanji -> [Piece] in writing order. `named` says if a part has a name; `shapes` holds the splits that a person read."""
+    """kanji -> [Piece] in writing order. `named` says if a part has a name; `shapes` holds the splits that the review accepted."""
     from build_decomposition import KANJI_OVERRIDES
     pieces = {}
     with ZipFile(KVG_ZIP) as archive:

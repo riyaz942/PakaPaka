@@ -356,7 +356,7 @@ def spans(text, sentence):
 def check_text(reader, text, level, item_level, grammar_level, readings=None, grammar=(), skip=None):
     """(words above the level, grammar above the level, matches that the operator must read). Every unit must be taught by
     itself. A grammar match inside a taught set phrase (すみません) is that word; an ambiguous one goes to the third list.
-    skip: a (start, end) whose word a person read, because the tokenizer reads it wrongly."""
+    skip: a (start, end) whose word was read by hand, because the tokenizer reads it wrongly."""
     sentence = reader.read(text, readings or {})
     units, problems, places = sentence.units, sentence.problems, spans(text, sentence)
     at = lambda key: item_level.get(key, NEVER) if key else NEVER  # noqa: E731

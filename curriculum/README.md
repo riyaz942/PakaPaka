@@ -36,7 +36,8 @@ out the reports, about 1 minute). `_build/tests.sh` runs every Python test (abou
 The rules and each decision: `docs/superpowers/specs/2026-12-12-curriculum-word-list-restructure-design.md` and
 `docs/superpowers/specs/2026-12-24-curriculum-decision-ledger.md`.
 
-**The decisions of a person** are in tables that no script writes: `word_list_overrides.json` (words to add or remove, cards,
+**The hand decisions** are in tables that no script writes. The operator approved levels 1–3, the N5 and N4 exceptions and the radical
+names of 23 December 2026; AI review made the others (design §37.3). The tables: `word_list_overrides.json` (words to add or remove, cards,
 right and wrong answers, spellings, register labels, places), `jlpt_reviewed.json`, `jlpt_equivalences.json`, `jlpt_exceptions.json`
 and `jlpt_n1_pins.json` (the JLPT rows), `same_spelling.json`, `subtitle_review.json`, `beginner_layer.json`,
 `beginner_manifest.json` (levels 1–3 as approved), `kanji_cards.json` (kanji meanings, answers and on'yomi), `levels.json`. A row

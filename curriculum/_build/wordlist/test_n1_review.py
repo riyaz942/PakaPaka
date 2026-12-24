@@ -39,7 +39,7 @@ class N1ReviewTest(unittest.TestCase):
         rows = [dict(zip(tables["n1-review"]["cols"], r)) for r in tables["n1-review"]["rows"]]
         self.assertEqual(len(rows), sum(len(r["requirements"]) for r in self.recount()["rows"]))
         pot = next(r for r in rows if r["Word"] == "ポット")
-        self.assertEqual((pot["Card"], pot["Decided by"], pot["Decision"]), ("thermos / teapot / coffee pot", "a person", "counts"))
+        self.assertEqual((pot["Card"], pot["Decided by"], pot["Decision"]), ("thermos / teapot / coffee pot", "AI review", "counts"))
         self.assertEqual([r[1] for r in tables["n1-counts"]["rows"]], [2132, 2173, 2226, 2225])
 
     def test_a_changed_card_stops_the_review(self):

@@ -281,7 +281,7 @@ def _build_radical_items(radical_entries):
 
 
 def apply_kanji_cards(items):
-    """The meanings and on'yomi that a person corrected (kanji_cards.json). The first on'yomi is the one that the
+    """The meanings and on'yomi of the reviewed cards (kanji_cards.json, AI review). The first on'yomi is the one that the
     reading mnemonic teaches; the app accepts each of them. A slug never changes."""
     with open(KANJI_CARDS_PATH, encoding="utf-8") as f:
         cards = json.load(f)

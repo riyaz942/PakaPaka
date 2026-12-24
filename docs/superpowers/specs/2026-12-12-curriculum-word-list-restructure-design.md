@@ -10,6 +10,11 @@ Revision 15 (basic words first inside a level): **2026-12-23**.
 Revision 16 (each radical has its own name): **2026-12-23**.
 Revision 17 (the operator's review of the build): **2026-12-24**.
 Revision 18 (the final skeleton, §31–§36): **2026-12-24**.
+Revision 19 (answers against the app, 礻, who reviewed what, §37): **2026-12-25**.
+
+**Who reviewed what.** The operator is the only human who read parts of this work. In this document “read by hand”, “reviewed by hand”, “read by
+eye” and “independent reviewers” mean **AI review** (Claude), unless the text names the operator. No native speaker has read the list. The
+approvals of the operator are listed in §37.3. Everything else is AI review.
 
 **24 December 2026 · Review of the build (§27).** Shopping B is approved for the content phase, not for a release. The four open
 spellings are decided. N5 and N4 are decided (§28–§30), and four gaps in the checks are closed (§29). **Where §27–§30 differ from an earlier
@@ -153,7 +158,7 @@ only; no production code or data:
   revision 6 are decided one by one, with evidence (§5.1, §16.2);
 - level 1 gives simple requests: ください moves to level 1 (これ、ください。 / 水、ください。), ない
   moves to level 2 with ある, 時分 to level 6 (§5.2);
-- levels 1–3 reviewed by hand, word by word; rough and slang words wait for level 15; fragments and
+- levels 1–3 reviewed word by word (AI review; the operator approved them later, decision 72); rough and slang words wait for level 15; fragments and
   mechanical inflections leave the list (§5.2, §16.4);
 - practical milestones, each measured alone at three stages (introduced, recalled, Guru) (§5.2, §16.5);
 - days without new lessons: measured, and design options compared (§16.6);
@@ -444,7 +449,7 @@ The ~960 subtitle words that the coverage target leaves out are mostly film word
 - every kanji in it is in the kanji set (§5.3);
 - it is not a grammar form or a phrase (the grammar-form rules above), and it is not a proper noun
   or a name;
-- when only the subtitles bring it, a person read it and kept it (revision 13, §23.2);
+- when only the subtitles bring it, the review read it and kept it (AI review; revision 13, §23.2);
 - its spelling is the normal one (existing JMdict rules: no search-only, rare or irregular
   spellings; the kana spelling when JMdict marks the word "usually kana").
 
@@ -513,7 +518,7 @@ The three cases of shared answers:
 | 何 なに / なん, 十 じゅう / とお | meaning | One meaning; the reading depends on the context (なん before です and counters, とお when counting things), so the cue tells it. |
 | 一日, 年, 町, 女, 道, 値, 市場, 杯, 証, and every other spelling | none | Different words with one spelling. (Revision 6: 体, 子, 姉, 店, 星 and 琴 have one word each in the preview, below.) |
 
-**The 21 "pair" groups, reviewed by hand (revision 5).** The review's 8 pair spellings and the 13
+**The 21 "pair" groups, reviewed one by one (AI review, revision 5).** The review's 8 pair spellings and the 13
 that revision 4's default called "pair":
 
 | Spelling | Words and the meaning on each card | Placement | Shared |
@@ -2444,7 +2449,7 @@ target. The N1 share is now searched in 1-point steps (late share 0.69).
   5's preview" and planned 四 し / よん as two items; Part B Task 11 step (11) had the old starter order.
   All fixed.
 
-### 16.4 Levels 1–3, by hand
+### 16.4 Levels 1–3, word by word (AI review)
 
 Every word of levels 1–3 (205 items) was read. The preview's `r7-levels-1-3-changes` table lists
 each change against revision 6, with its reason. Summary: level 1 gains ください and loses ない (to level 2);
@@ -2845,7 +2850,7 @@ of 70, level 3 54 of 90. The other 55 come from the frequency rule (31) and toda
 1–3 item in teaching order: identity (the JMdict entry; today's slug for an item that stays
 apart), reading, card, register label, level, order, reason, JLPT level and prerequisites (each
 kanji and its level; radicals come with the kanji). `beginner_manifest_reviewed.json` is the copy
-that was read by hand (status: proposal, not approved). **Guard:** the build fails when levels 1–3
+that AI review read (status: proposal, not approved). **Guard:** the build fails when levels 1–3
 differ from the reviewed copy (an item in or out, or a new level, reading, card or label) and
 `review_notes.MANIFEST_CHANGES` does not name the item with a reason. A change in the subtitle
 counts or the JLPT lists can no longer replace a reviewed beginner word silently. A shopping
@@ -2860,7 +2865,7 @@ variant (A or B) only reports its changes. Part A gets the same guard (decision 
 | 時分 | no pin (revision 7 pinned it to level 6) | Without the pin, the frequency rule does not pick it (subtitle rank 19,335, no JLPT row), so it leaves the list (today's item retires). Revision 7 said "its soft pin keeps it by level 20": wrong, a soft pin holds only words that the rule picks (decision 26). |
 | お父 おとう | leaves the list | A tokenizer fragment of お父さん (the existing fragment rule). |
 
-**Read by hand (proposals, not applied):** all 205 level 1–3 cards; seven small changes are
+**Read by AI review (proposals, not applied):** all 205 level 1–3 cards; seven small changes are
 proposed (`r8-l13-cards`: お願いします and さん labels; 時 とき "time; when"; ころ, どちら, タバコ,
 着物). The questionable level 4–10 words (68) each have a verdict in `r7-levels-4-10-questionable`: keep, card, later (a floor) or out.
 Proposed "out": the four number + counter items in full-width digits (１０分, ３０分, ７時, ９時;
@@ -2874,7 +2879,7 @@ levels 1–3 (ある, そば, 事, 君 きみ, 後 あと, 時 とき, 時 じ).
 | Word | Cue |
 | --- | --- |
 | ある | ペンが【ある】 |
-| そば (near) | ドアの【そば】 (checked by hand: the tokenizer reads kana そば as 蕎麦 "soba"; the check skips only that misreading) |
+| そば (near) | ドアの【そば】 (checked by AI review: the tokenizer reads kana そば as 蕎麦 "soba"; the check skips only that misreading) |
 | 事 こと | 日本の【事】 |
 | 君 きみ | 【君】は学生ですか |
 | 後 あと | 【後】五分 (あと五分 "five more minutes") |
@@ -4026,13 +4031,13 @@ an N5 or N4 word, and only when that frees a kanji. The kanji of levels 1–3 st
 The seven “later” proposals of decision 37 are applied: 所 しょ and 上 うわ wait for level 15, 下 もと, 医
 and 院 for level 20, 父上 and 祖 for level 30.
 
-### 23.2 The subtitle words are read by a person
+### 23.2 The subtitle words are read one by one (AI review)
 
 **Problem.** 1,712 words came from the subtitles only. No JLPT list has them, and the counts have no
 part of speech. So names (サム, フィンチ), pieces of English (ザ, アンド), letters and wrong matches (蛾
 “moth” from the particle が) entered the list.
 
-**Rule.** Every subtitle-only word needs a verdict by hand, kept or out. The build stops and names each
+**Rule.** Every subtitle-only word needs a verdict, kept or out. AI review gave the verdicts; no human read this list. The build stops and names each
 word that has none. So a new count, or the word that fills a gap, can never enter unread.
 
 170 words left. 144 subtitle words and 26 N1 words took their places, so N1 credit is 2,158 (before:
@@ -4152,9 +4157,10 @@ the page.
 
 The build compares each part, as KanjiVG draws it inside the kanji, with the radical's own glyph: the
 source name, the stroke count, the stroke types and the place of each stroke. A difference stops the
-build and names the kanji, until a person has looked at it. The person then corrects the split or
+build and names the kanji, until a review has looked at it. The review then corrects the split or
 adds the drawing to `shape_reviewed.json`. That file starts with 484 drawings and 81 hand-made splits,
-all read by eye in the app's fonts (Zen Kaku Gothic New, then Noto Sans JP).
+all compared as pictures by AI review in the app's fonts (Zen Kaku Gothic New, then Noto Sans JP). The operator approved the radicals
+and the splits (decision 67), not each drawing.
 
 With the 91 corrections switched off, the check finds all 91 and nothing else.
 
@@ -4292,8 +4298,8 @@ move by one or two levels.
 **A word in kana gets a place of its own.** The list has 8,996 words now (was 8,994), and no word leaves for the two new ones. 71 words
 move: 67 of them by one or two levels, and the largest move is nine levels. Levels 1–3 and the levels of all kanji do not change.
 
-**あめ and 雨 are one prompt group** (§5.1), with 雨 first (level 9). Each has a review cue: 今日は【雨】です and 【あめ】を食べます. No person has
-read these two cues yet.
+**あめ and 雨 are one prompt group** (§5.1), with 雨 first (level 9). Each has a review cue: 今日は【雨】です and 【あめ】を食べます. No human has
+read these two cues, or any other cue (§37.3).
 
 **A hand decision with no effect stops the build.** A card text for そう(そう) had no effect before, because the build looked for the name in the
 whole dictionary. Now each name in `cards`, `labels`, `wait`, `rough`, `keep_counts`, `remove`, `entries`, `pin`, `exact_levels` and
@@ -4381,7 +4387,7 @@ Every decision of §31–§35 is a row in the ledger: `2026-12-24-curriculum-dec
 
 ## 32. The audit of the words (24 December 2026)
 
-Nine independent reviewers read the whole list, in parts. A tenth read the kanji and radicals, and an eleventh the build code. Each proposal was checked before it went in.
+Nine independent AI reviewers read the whole list, in parts. A tenth read the kanji and radicals, and an eleventh the build code. No human read it. Each proposal was checked before it went in.
 
 - **Decision 80: cards and answers.** 2,949 words get a better card, more right answers, or both. 211 words have answers that they must not accept.
 - **Decision 81: spellings.** 26 words get their normal spelling (`spellings` in `word_list_overrides.json`): full-width digits, old okurigana, kanji for a word that is written in kana.
@@ -4390,7 +4396,7 @@ Nine independent reviewers read the whole list, in parts. A tenth read the kanji
 - **Decision 84: JLPT matches.** The card of each matched row was compared again. 58 cards teach the sense in other words (`card-ok` keeps the exact card). 6 teach another sense, and
   their row does not count. 4 rows are grammar patterns, and 3 rows had the wrong dictionary entry.
 - **Decision 85: words with the same sound.** 18 more kana words share a prompt group with a kanji word (よる and 夜, かける and 賭ける). The pairs with a word of levels 1–3
-  (やめる / 辞める, かく / 書く, いる / 要る, かえる / 帰る, つく / 着く) wait for the cue project, because those levels need a cue that a person has read.
+  (やめる / 辞める, かく / 書く, いる / 要る, かえる / 帰る, つく / 着く) wait for the cue project, because those levels need a cue that the operator has read.
 
 ## 33. The build stops on more mistakes (24 December 2026)
 
@@ -4416,7 +4422,7 @@ of the 113 had a level of 19 or 25–26 only because a slot was free there. The 
 
 ## 35. Kanji cards and radicals (24 December 2026)
 
-**Decision 87: kanji cards.** `kanji_cards.json` holds the decisions of a person for 595 kanji: the everyday meaning first, more right answers, and a second on'yomi for 31 kanji (人 じん and にん). A
+**Decision 87: kanji cards.** `kanji_cards.json` holds the decisions of the AI review for 595 kanji: the everyday meaning first, more right answers, and a second on'yomi for 31 kanji (人 じん and にん). A
 kanji with a reviewed story keeps the word of its story on the card. In levels 1–3 only right answers were added.
 
 **Decision 88: radicals.** 30 radicals get a new name, and 26 kanji get corrected parts, each one drawn and compared. There are 701 radicals (704 before). 112 radicals that few kanji use stay, because
@@ -4457,3 +4463,61 @@ The goals of the first month (introduce yourself, ask the price, buy something, 
 temporary file) equal the ladder. The bundled database is not replaced.
 
 **Not done, by the operator's decision:** content, review cues, Part B, release.
+
+## 37. Answers against the app, 礻, and who reviewed what (25 December 2026)
+
+### 37.1 Answers against the app
+
+The app compares the typed text with each stored text as a whole (`mobile/src/core/answer/meaningEvaluator.ts`). It ignores case and dots at the
+**end** of a text, but not dots at the start or in the middle. The generator counted parts such as “... or more” as taken, and the app did not
+take “or more”. All 12,045 cards were compared with the app's own evaluator:
+
+- 29 cards showed a part that the app did not take (11 words, 16 grammar points, and 贯 and 厘, whose numbers are not a fault).
+- 7 stored answers were broken pieces (“how !”, “lady (of high social status”).
+- About 290 cards have words in brackets at the start or in the middle. The app refused “my father” for “(my) father”.
+
+**The rule now** (`_build/wordlist/answers.py`): the dots at the edge of a part mark a missing word, and nobody types them, so the part is stored without
+them. Dots **in the middle** (“either ... or”) stay as they are. No piece of such a pattern becomes an answer by itself; a right short form is a decision
+by hand. Words in brackets at the start or in the middle are optional, so the text with them and the text without them are right. 330 words have other
+answers now (15,147 → 15,457 stored texts). No word card, level, order or id changed.
+
+| Word | Also right now | Still wrong |
+|---|---|---|
+| または “or / either ... or” | either or | either |
+| 以降 “on and after / from ... onward” | onward, onwards, from then on, and later, and after | from onward, after |
+| 並びに “and / both ... and” | and also, as well as | both and, both |
+
+`scripts/meaning-answers.test.ts` runs the app's evaluator on the generated cards in `npm test`. `mobile/` is not changed. Ideas for Part B, not
+decided: the evaluator could ignore a first “to”, “the” or “a”, and read a curly apostrophe as a straight one.
+
+### 37.2 礻 is “offering table”
+
+**Decision 89 (operator).** 示 is “altar / show”. 礻 was “cult” and is now “offering table”. The slug (`cult`) and the id stay. The picture shows a thin
+offering table with incense and rice, so it stays. These texts name the old word and are `flagged_for_rewrite`: the story and the image prompt of 礻, and
+the stories of 社, 祖, 祈, 祝 and 福. 礼, 神, 視, 禅, 祉 and 祥 have no story yet; a new one must use the new name.
+
+**No text keeps “reviewed” when its card or its parts changed.** 11 radicals (勿 礻 ⺦ 是 复 枼 彡 㓁 戉 矛 疋), 43 kanji (the five of 礻 are in this
+number) and the word ええ had a story that no longer fits. They are `flagged_for_rewrite` now. `reports/content_marks.py` has a new check for this.
+
+### 37.3 Who reviewed what
+
+| What | Who |
+|---|---|
+| The design, the choice of Shopping B, ramp B and the radical limit | the operator |
+| The words and the order of levels 1–3, and two new card texts, for the content phase (decision 72) | the operator |
+| Four spellings, the N5 and N4 exceptions, the rule for earlier answers, the way of work (decisions 73–79) | the operator |
+| The radicals, their names and the splits of 23 December (decisions 67–71), and 礻 (decision 89) | the operator |
+| Each other row of the decision ledger: N3, N2 and N1 rows, cards, answers, 595 kanji cards, 30 radical names of 24 December | AI review |
+| The verdict on each subtitle word (`subtitle_review.json`) | AI review |
+| The comparison of each drawing (`shape_reviewed.json`) | AI review |
+| **All 32 review cues** | AI review (19) or nobody (13). **No human read a cue** |
+| Content with `review_status: reviewed` | the operator, for the batches that `docs/working-history.md` names. The files hold no name (`reviewed_by` is empty) |
+
+Earlier text said that a person read 19 cues. There is no record of that, so it is corrected. Each reviewed cue has a `by` field now, and the release
+check counts each cue that the operator did not read (32).
+
+### 37.4 What is next
+
+- The proposed cards of levels 1–3: [`2026-12-25-beginner-card-proposals.md`](2026-12-25-beginner-card-proposals.md). They wait for the operator.
+- The content: [`../plans/2026-12-25-content-generation.md`](../plans/2026-12-25-content-generation.md). It also holds the five deferred pairs. The release
+  check names them until each pair has a prompt group.

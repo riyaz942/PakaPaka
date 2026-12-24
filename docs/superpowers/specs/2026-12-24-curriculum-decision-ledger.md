@@ -1,23 +1,26 @@
 # Curriculum decision ledger — the final skeleton (24 December 2026)
 
-Every decision that was made without the operator, after the N4 review, with its reason. The operator approved this way of work: routine dictionary and
+Every decision that was made without the operator, after the N4 review, with its reason. **AI review (Claude) made all of them. No human read the rows, and no native speaker.** The operator approved this way of work: routine dictionary and
 wording decisions are made with judgment, and only a doubtful decision with an effect on the learner goes to the operator.
 
-**The rows are in [`2026-12-24-curriculum-decision-ledger.tsv`](2026-12-24-curriculum-decision-ledger.tsv)** (4,438 rows: batch, item, level, card before, card now,
+**The rows are in [`2026-12-24-curriculum-decision-ledger.tsv`](2026-12-24-curriculum-decision-ledger.tsv)** (4,467 rows: batch, item, level, card before, card now,
 answers that are also right, answers that are wrong, reason). This file holds the rules and the decisions about the design. The design is in
-`2026-12-12-curriculum-word-list-restructure-design.md`, §31–§36.
+`2026-12-12-curriculum-word-list-restructure-design.md`, §31–§37.
 
 | Batch | Rows |
 |---|---|
 | N3 and N2 exceptions | 185 |
 | Cards and answers of the audit | 2,949 |
 | Everyday words that films seldom use (added, with a place) | 318 |
-| N1 rows that a person read | 187 |
+| N1 rows read by AI review | 187 |
 | JLPT rows compared again with the card | 65 |
 | Register labels | 54 |
 | Spellings and readings, places, word types | 38 |
 | Words that leave, duplicates, grammar patterns, corrected matches, words that come in | 46 |
 | Kanji cards | 595 |
+| Answers against the app, 25 December (words) | 12 |
+| Answers against the app, 25 December (grammar points) | 16 |
+| Radical name 礻, by the operator | 1 |
 
 ## The rules
 
@@ -42,7 +45,7 @@ answers that are also right, answers that are wrong, reason). This file holds th
 | No word left to make room for them | the operator allows a modest growth: 8,997 → 9,133 |
 | 21 fragments and 15 second forms leave; 60 merged words keep the progress of the learner (`replacements.json`) | 刑務, 馳走 and し続ける are pieces of words; 信ずる is the old form of 信じる |
 | 18 more kana words are in a prompt group with a kanji word that has the same sound (よる, なる, つける, かける, さす …) | the prompt in kana can mean both; the cue project must tell them apart |
-| やめる / 辞める, かく / 書く, いる / 要る, かえる / 帰る and つく / 着く are not in a group | one of the two is in levels 1–3, and such a group needs a cue that a person has read. They are first on the list of the cue project |
+| やめる / 辞める, かく / 書く, いる / 要る, かえる / 帰る and つく / 着く are not in a group | one of the two is in levels 1–3, and such a group needs a cue that the operator has read. They are task 5 of the [content plan](../plans/2026-12-25-content-generation.md) |
 | 意味 and 椅子 are not pinned by the beginner layer | a kanji slot of level 9 became free, and the layer moved 傘 and 耳. Now each approved word of the layer keeps its level; 花 comes one level earlier, and 鍵 is new at level 10 |
 | The kanji 来 後 上 変 are pinned to levels 2–3, 韓 to level 21 | the added words changed their order; the approved levels 1–3 must not change |
 | 112 radicals with few kanji stay | the approved rule: a radical that is also a kanji of the course stays |
@@ -69,7 +72,7 @@ answers that are also right, answers that are wrong, reason). This file holds th
 | 壬 | 9th calendar sign | carrying pole | | 豸 | snake | badger |
 | 𢦏 | to cut | chop | | 丘 | hill | hilltop |
 
-26 kanji have corrected parts. Each one was drawn and compared with the kanji (`shape_reviewed.json`).
+26 kanji have corrected parts. AI review drew each one and compared it with the kanji (`shape_reviewed.json`).
 
 | Kanji | Before | Now | | Kanji | Before | Now |
 |---|---|---|---|---|---|---|
@@ -90,8 +93,6 @@ answers that are also right, answers that are wrong, reason). This file holds th
 
 ## Proposals for the operator
 
-Nothing here is in the build.
-
-- **Cards in levels 1–3.** 違う, さあ, ころ, そば, タバコ, ズボン and 着物, and the kanji 私 (“I / private”), 僕 (“I / me (male)”), 曜 (“day of the week”), 違, 君, 彼, 会, 変 and 帰 could have better cards.
-  The operator approved these levels, so only more right answers were added.
-- **礻 “cult”.** 11 kanji use this radical, and its story is reviewed. “Altar” is a better image. A change is cheap only before the stories of these kanji are written.
+- **Cards in levels 1–3.** Seven words and nine kanji could have better cards. The full table is in
+  [`2026-12-25-beginner-card-proposals.md`](2026-12-25-beginner-card-proposals.md). Nothing of it is in the build.
+- **礻 “cult”.** Decided by the operator on 25 December 2026: the name is now “offering table” (design §37.2).

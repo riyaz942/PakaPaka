@@ -8,7 +8,7 @@ from wordlist.index import HAS_KANJI, kanji_of
 
 CREDITED = ("verified", "equivalent")
 WHY = {"pending": "a list word teaches it after its card changes", "sense-not-on-card": "the card lacks this sense",
-       "weak-match": "a person must compare the card and the row", "needs-review": "a person must compare the card and the row",
+       "weak-match": "the card and the row need a comparison", "needs-review": "the card and the row need a comparison",
        "not-in-list": "the list has no place for it"}
 
 
@@ -83,7 +83,7 @@ N1_DECISION = {"C": "counts", "R": "would count", "P": "pending", "X": "would no
 def n1_tables(n1) -> list:
     """The evidence of the N1 count (n1_review.recount). The proposals never select words."""
     rows = [[u["expression"], u["reading"], u["meaning"], u["entry"], u["card"], u["sense_gloss"], u["card_evidence"] or u["entry_status"],
-             "a person" if r["basis"] == "manual" else "rule: one dictionary sense", N1_DECISION[r["verdict"]], r["why"]] for r in n1["rows"] for u in r["requirements"]]
+             "AI review" if r["basis"] == "manual" else "rule: one dictionary sense", N1_DECISION[r["verdict"]], r["why"]] for r in n1["rows"] for u in r["requirements"]]
     out = [
         ("n1-counts", "N1 rows that a card teaches: the count that selects words, and the proposals", ["Count", "N1 rows", "Over the target", "Use"],
          [["Target: 80% of the rows", n1["target"], 0, ""], ["Baseline", n1["baseline"], n1["baseline"] - n1["target"], "selects the words"],

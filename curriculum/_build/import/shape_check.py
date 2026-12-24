@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Every part on a kanji card must look like the shape in the kanji. The build stops on a shape that no person has read.
+"""Every part on a kanji card must look like the shape in the kanji. The build stops on a shape that no review has accepted.
 
 shape_reviewed.json is hand-kept. A part passes when its strokes match the radical's own glyph, or when the file lists it:
   names  the stroke source's name -> the radical, for two names of one shape (⻌ -> 辶)
-  drawn  radical -> the ways it is drawn inside kanji (stroke types), each read by eye (竹 is shorter on top of 筆)
-  hand   kanji -> the split that a person wrote, read by eye
+  drawn  radical -> the ways it is drawn inside kanji (stroke types), each compared as a picture (竹 is shorter on top of 筆)
+  hand   kanji -> the split that the review wrote, compared as a picture
 """
 import json
 import math
@@ -64,7 +64,7 @@ def far(a, b):
 
 
 def unread(pieces, reviewed, shapes):
-    """[(kanji, radical, reason, the entry that would accept it)]. shapes: the splits that a person wrote and read."""
+    """[(kanji, radical, reason, the entry that would accept it)]. shapes: the splits that the review wrote and compared."""
     out, own = [], {}
     with ZipFile(rs.KVG_ZIP) as z:
         files = set(z.namelist())

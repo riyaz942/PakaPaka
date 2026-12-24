@@ -10,7 +10,7 @@ from wordlist.jlpt import CREDIT
 from wordlist.jlpt_sense import card_credit
 
 BUILD = Path(__file__).resolve().parents[1]
-REVIEWED_LEVELS = 3  # up to this level a person reads the meaning that each cue shows
+REVIEWED_LEVELS = 3  # up to this level each cue names the meaning that it shows (`reviewed`; `by` says who read it)
 
 
 def load_cues():
@@ -47,7 +47,7 @@ def check_cue(cue, slug, word_list, tagger, levels, grammar_level) -> list:
     if level <= REVIEWED_LEVELS:
         reviewed = cue.get("reviewed")
         if not reviewed:
-            out.append("no person read the meaning of this cue")
+            out.append("nobody reviewed the meaning of this cue")
         else:
             if (reviewed["text"], reviewed["readings"]) != (cue["text"], readings):
                 out.append("the cue changed after its review: read it again")

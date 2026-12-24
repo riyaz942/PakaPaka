@@ -141,7 +141,7 @@ None.
 | Grammar | Mnemonics whose Japanese example uses a word above the point's level (`grammar/mnemonics.json`) (`grammar_mnemonics_above_level`) | 7 | Before release |
 | Vocabulary | Example sentences that use a word above the word's level (`vocabulary/examples.json`) (`vocab_sentences_above_level`) | 1273 | Later phase |
 | Vocabulary | Mnemonics that do not name every kanji of the word (`vocab_mnemonics_without_kanji`) | 357 | Later phase |
-| Kanji | Mnemonics that name a radical no radical is called, or one taught at a later level than the kanji (`kanji_mnemonics_radical_mismatch`) | 42 | Before release |
+| Kanji | Mnemonics that name a radical no radical is called, or one taught at a later level than the kanji (`kanji_mnemonics_radical_mismatch`) | 45 | Before release |
 | Radicals | Mnemonics built from a part radical taught at a later level (`radical_mnemonics_part_later`) | 12 | Before release |
 | Kanji | Kanji in levels 1-20 with no mnemonic (`kanji_1_20_without_mnemonic`) | 23 | Before release |
 | Radicals | Radicals in levels 1-20 with no mnemonic (`radicals_1_20_without_mnemonic`) | 17 | Before release |
@@ -157,7 +157,7 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 | `radical_mnemonics` | 17 |
 | `kanji_mnemonics` | 23 |
 | `radical_mnemonics_part_later` | 12 |
-| `kanji_mnemonics_radical_mismatch` | 42 |
+| `kanji_mnemonics_radical_mismatch` | 45 |
 | `grammar_pool_points` | 40 |
 | `grammar_links_above_level` | 3 |
 | `grammar_mnemonics_above_level` | 7 |
@@ -241,10 +241,11 @@ None.
 - level 3: kiru-wear
 - … and 347 more
 
-### `kanji_mnemonics_radical_mismatch` (42)
+### `kanji_mnemonics_radical_mismatch` (45)
 
 - level 1: study
 - level 3: thing
+- level 4: company
 - level 4: zero
 - level 5: music
 - level 5: someone
@@ -252,8 +253,7 @@ None.
 - level 6: sit
 - level 6: use
 - level 7: consider
-- level 7: harbor
-- … and 32 more
+- … and 35 more
 
 ### `radical_mnemonics_part_later` (12)
 
