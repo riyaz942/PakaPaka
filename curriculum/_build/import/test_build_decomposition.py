@@ -21,9 +21,9 @@ from wordlist import testing  # noqa: E402
 PREVIEW = Path(BUILD_DIR).parents[1] / ".workbench/level-preview/preview.html"
 MOBILE = Path(BUILD_DIR).parents[1] / "mobile"
 FONT = MOBILE / "node_modules/@expo-google-fonts/noto-sans-jp/500Medium/NotoSansJP_500Medium.ttf"
-# The radical review of 24 December 2026 (spec §35): the parts that it corrected, and the radicals that it named again.
+# The radical review of 24 December 2026 (spec §35): the parts that it corrected, and the radicals that it named again. 礻: the operator, §37.2.
 CORRECTED_PARTS = set("感減威笑妖茂抑収拳勝騰舗挿互蒸声眉繊亀縄蝿壺確鶴師候")
-NEW_NAMES = set("召参倉申甫尃尞氐壬戊禹莫𢦏支丞蒦辟卂戍亶豸丘耒必之乃疋㓁广斗")
+NEW_NAMES = set("召参倉申甫尃尞氐壬戊禹莫𢦏支丞蒦辟卂戍亶豸丘耒必之乃疋㓁广斗礻")
 DRAWN_BY_THE_DEVICE = set("㑒业乡戋电龶龷")  # no bundled font has them; the released app shows them with the device's font
 HAS_KANJIVG = os.path.exists(rs.KVG_ZIP)
 

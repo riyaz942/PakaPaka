@@ -182,6 +182,18 @@ class GateTest(unittest.TestCase):
         d.old[("vocabulary", "megane")]["form"] = "メガネ"
         self.assertEqual(self.rows(d)["kept words that gain a kanji"][1], ["メガネ -> 眼鏡"])
 
+    def test_a_story_that_no_longer_fits_is_not_reviewed(self):
+        for status, want in (("reviewed", ["vocabulary:mizu: the card was \"cold water\" and is now \"mizu\""]), ("flagged_for_rewrite", [])):
+            d = words(item("mizu", "水", 5, meaning_mnemonic="x", _meta={"review_status": status}), old=("mizu",))
+            d.old[("vocabulary", "mizu")]["meaning"] = "cold water"
+            self.assertEqual(self.rows(d)["reviewed stories that no longer fit their card"][1], want)
+
+    def test_a_deferred_pair_stays_open_until_it_is_one_prompt_group(self):
+        name, stop, resign = "deferred pairs with no prompt group", *cm.DEFERRED_PAIRS["やめる / 辞める"]
+        pair = lambda *groups: words(*(item(s, s, 3, prompt_group=g) for s, g in zip((stop, resign), groups)))  # noqa: E731
+        self.assertEqual(self.rows(data())[name][0], 5)
+        self.assertEqual([self.rows(pair(*g))[name][0] for g in ((None, None), ("やめる", None), ("やめる", "やめる"))], [5, 5, 4])
+
     def test_exceptions_that_nobody_decided(self):
         rows = cm.decision_gate({"words": {"飴(あめ)": {"decision": "pending"}, "x(x)": {"decision": "leave-out"}}, "rows": {}}, missing=[],
                                 manifest=approved(), cues={})
@@ -190,8 +202,10 @@ class GateTest(unittest.TestCase):
     def test_the_manifest_and_the_cues_need_a_person(self):
         cue = {"text": "これは【本】です", "readings": {}}
         rows = cm.decision_gate({"words": {}, "rows": {}}, missing=[], manifest=final_checks.load_manifest(), cues={"hon": cue})
-        self.assertEqual((len(rows["beginner words that nobody approved"]), rows["review cues that nobody read"]), (1, ["これは【本】です (hon)"]))
-        read = {**cue, "reviewed": {"text": cue["text"], "readings": {}, "meaning": "book"}}
+        self.assertEqual((len(rows["beginner words that nobody approved"]), rows["review cues that no human read"]), (1, ["これは【本】です (hon)"]))
+        by = lambda who: {**cue, "reviewed": {"text": cue["text"], "readings": {}, "meaning": "book", "by": who}}  # noqa: E731
+        read = by("operator")
+        self.assertEqual(cm.decision_gate({"words": {}, "rows": {}}, [], approved(), {"hon": by("AI review")})["review cues that no human read"], ["これは【本】です (hon)"])
         rows = cm.decision_gate({"words": {}, "rows": {}}, missing=[], manifest=approved(), cues={"hon": read})
         self.assertFalse(any(rows.values()))
 
@@ -321,8 +335,8 @@ class ReviewTablesTest(unittest.TestCase):
 
     def test_each_cue_has_its_check(self):
         rows = {r["Cue"]: r for r in self.rows("cues")}
-        self.assertEqual((rows["これは【本】です"]["Check"], rows["これは【本】です"]["Read by a person"]), ("ok", "yes"))
-        self.assertEqual(rows["ペンを二【本】"]["Read by a person"], "no")
+        self.assertEqual((rows["これは【本】です"]["Check"], rows["これは【本】です"]["Reviewed by"]), ("ok", "AI review"))
+        self.assertEqual(rows["ペンを二【本】"]["Reviewed by"], "nobody")
         self.assertIn("words above level", {r["Cue"]: r for r in self.rows("cues", late=["taberu"])}["【何】を食べますか"]["Check"])
 
     def test_the_words_with_no_cue(self):

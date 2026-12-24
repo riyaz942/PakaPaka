@@ -25,9 +25,9 @@ as 八 + 月 + 刂 with no ground, and 右 as a mouth with no hand. Every split 
 now checked against the glyph's own stroke count, and one that does not account
 for the whole character is not used: it is replaced by `KANJI_OVERRIDES` where
 the missing region has a name, and by the kanji itself as a single radical
-(白, 立, 鳥, 馬) where it has none. `SHAPE_PARTS` holds the splits that a person
-corrected by eye, and `shape_check.py` stops the build on a part whose shape in
-the kanji no person has read.
+(白, 立, 鳥, 馬) where it has none. `SHAPE_PARTS` holds the splits that the
+review corrected, and `shape_check.py` stops the build on a part whose shape in
+the kanji no review has accepted.
 
 Sources:
   - KanjiVG (CC BY-SA 3.0; see repo-root NOTICE) — the component tree
@@ -243,6 +243,7 @@ HAND_NAMED = {
     "㓁": "canopy",
     "广": "shelter",          # its card is in n4_radicals.py
     "斗": "dipper",           # its card is in n4_radicals.py
+    "礻": "offering table",   # KANJIDIC "cult"; 示 keeps the name "altar"
 }
 
 #: A component KanjiVG labels as one piece that the curriculum teaches as two.
@@ -329,7 +330,7 @@ KANJI_OVERRIDES = {
     "乞": "𠂉乙", "塞": "宀井一八土", "膝": "月桼",
 }
 
-#: The splits that a person corrected by eye in the app's fonts. They replace a
+#: The splits that the review corrected from pictures in the app's fonts. They replace a
 #: folded shape (学 showed 小 for ⺍), a wrong piece (欄 showed 束 for 東) or a piece
 #: counted twice (章 = 音 + 早). They apply last, after the rare radicals are split.
 SHAPE_PARTS = {

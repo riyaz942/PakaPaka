@@ -376,8 +376,10 @@
    "reasons": []
   },
   "radical:cult": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-meaning",
+   "reasons": [
+    "regenerate-meaning: the card was \"cult\" and is now \"offering table\""
+   ]
   },
   "radical:opposite": {
    "mark": "keep",
@@ -2119,8 +2121,10 @@
    "reasons": []
   },
   "kanji:company": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-wrong-part",
+   "reasons": [
+    "regenerate-wrong-part: no part is called cult"
+   ]
   },
   "kanji:doctor": {
    "mark": "keep",
@@ -2294,8 +2298,10 @@
    "reasons": []
   },
   "kanji:ancestor": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-wrong-part",
+   "reasons": [
+    "regenerate-wrong-part: no part is called cult"
+   ]
   },
   "kanji:fee": {
    "mark": "keep",
@@ -4064,8 +4070,10 @@
    "reasons": []
   },
   "kanji:pray": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-wrong-part",
+   "reasons": [
+    "regenerate-wrong-part: no part is called cult"
+   ]
   },
   "kanji:suffering": {
    "mark": "keep",
@@ -4088,8 +4096,10 @@
    ]
   },
   "kanji:celebrate": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-wrong-part",
+   "reasons": [
+    "regenerate-wrong-part: no part is called cult"
+   ]
   },
   "kanji:second-1": {
    "mark": "regenerate-wrong-part",
@@ -4149,8 +4159,10 @@
    "reasons": []
   },
   "kanji:blessing": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-wrong-part",
+   "reasons": [
+    "regenerate-wrong-part: no part is called cult"
+   ]
   },
   "kanji:opinion": {
    "mark": "keep",
@@ -38101,6 +38113,22 @@
    "examples": []
   },
   {
+   "check": "reviewed stories that no longer fit their card",
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "deferred pairs with no prompt group",
+   "count": 5,
+   "examples": [
+    "やめる / 辞める",
+    "かく / 書く",
+    "いる / 要る",
+    "かえる / 帰る",
+    "つく / 着く"
+   ]
+  },
+  {
    "check": "references that wait in the draft",
    "count": 41,
    "examples": [
@@ -38197,11 +38225,17 @@
    ]
   },
   {
-   "check": "review cues that nobody read",
-   "count": 13,
+   "check": "review cues that no human read",
+   "count": 32,
    "examples": [
+    "【何】を食べますか (nani)",
+    "これは【何】ですか (nan)",
+    "これは【本】です (hon)",
     "ペンを二【本】 (hon-counter)",
+    "【一日】、二日 (tsuitachi)",
     "【一日】八時間 (v-ichinichi)",
+    "八、九、【十】 (juu-v)",
+    "九つ、【十】 (too)",
     "三【年】 (nen-year)",
     "【年】はいくつですか (v-toshi)",
     "静かな【町】 (machi-v)",
@@ -38211,8 +38245,9 @@
     "【値】が高い (v-ne-4)",
     "学生【証】 (v-shou-8)",
     "愛の【証】 (v-akashi)",
-    "今日は【雨】です (ame-v)",
-    "【あめ】を食べます (v-ame)"
+    "【一】、二、三 (ichi-v)",
+    "日本の【人】 (hito)",
+    "【私】は学生です (watashi)"
    ]
   },
   {
@@ -39276,7 +39311,7 @@
     "Level",
     "Cue",
     "Check",
-    "Read by a person"
+    "Reviewed by"
    ],
    "rows": [
     [
@@ -39285,7 +39320,7 @@
      2,
      "【何】を食べますか",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "何(なん)",
@@ -39293,7 +39328,7 @@
      1,
      "これは【何】ですか",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "本(ほん)",
@@ -39301,7 +39336,7 @@
      1,
      "これは【本】です",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "本(ほん)",
@@ -39309,7 +39344,7 @@
      8,
      "ペンを二【本】",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "一日(ついたち)",
@@ -39317,7 +39352,7 @@
      2,
      "【一日】、二日",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "一日(いちにち)",
@@ -39325,7 +39360,7 @@
      5,
      "【一日】八時間",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "十(じゅう)",
@@ -39333,7 +39368,7 @@
      2,
      "八、九、【十】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "十(とお)",
@@ -39341,7 +39376,7 @@
      3,
      "九つ、【十】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "年(ねん)",
@@ -39349,7 +39384,7 @@
      8,
      "三【年】",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "年(とし)",
@@ -39357,7 +39392,7 @@
      8,
      "【年】はいくつですか",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "町(まち)",
@@ -39365,7 +39400,7 @@
      8,
      "静かな【町】",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "杯(はい)",
@@ -39373,7 +39408,7 @@
      14,
      "コーヒーを二【杯】",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "杯(さかずき)",
@@ -39381,7 +39416,7 @@
      52,
      "【杯】でお酒を飲む",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "市場(いちば)",
@@ -39389,7 +39424,7 @@
      16,
      "朝の【市場】",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "値(ね)",
@@ -39397,7 +39432,7 @@
      15,
      "【値】が高い",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "証(しょう)",
@@ -39405,7 +39440,7 @@
      29,
      "学生【証】",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "証(あかし)",
@@ -39413,7 +39448,7 @@
      41,
      "愛の【証】",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "一(いち)",
@@ -39421,7 +39456,7 @@
      1,
      "【一】、二、三",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "人(ひと)",
@@ -39429,7 +39464,7 @@
      1,
      "日本の【人】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "私(わたし)",
@@ -39437,7 +39472,7 @@
      1,
      "【私】は学生です",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "今(いま)",
@@ -39445,7 +39480,7 @@
      2,
      "【今】、何時ですか",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "分(ふん)",
@@ -39453,7 +39488,7 @@
      2,
      "五【分】です",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "来る(くる)",
@@ -39461,7 +39496,7 @@
      2,
      "先生が【来る】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "間(あいだ)",
@@ -39469,7 +39504,7 @@
      2,
      "その【間】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "ある(ある)",
@@ -39477,7 +39512,7 @@
      2,
      "ペンが【ある】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "そば(そば)",
@@ -39485,7 +39520,7 @@
      3,
      "ドアの【そば】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "君(きみ)",
@@ -39493,7 +39528,7 @@
      3,
      "【君】は学生ですか",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "後(あと)",
@@ -39501,7 +39536,7 @@
      3,
      "【後】にします",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "時(とき)",
@@ -39509,7 +39544,7 @@
      2,
      "その【時】",
      "ok",
-     "yes"
+     "AI review"
     ],
     [
      "雨(あめ)",
@@ -39517,7 +39552,7 @@
      9,
      "今日は【雨】です",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "あめ(あめ)",
@@ -39525,7 +39560,7 @@
      10,
      "【あめ】を食べます",
      "ok",
-     "no"
+     "nobody"
     ],
     [
      "時(じ)",
@@ -39533,7 +39568,7 @@
      2,
      "三【時】です",
      "ok",
-     "yes"
+     "AI review"
     ]
    ]
   },

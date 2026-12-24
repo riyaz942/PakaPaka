@@ -41,8 +41,12 @@ CONTENT = ("mnemonic_text", "meaning_mnemonic", "reading_mnemonic", "example_sen
 #: In the order of importance.
 MARKS = ("new", "regenerate-retired-link", "regenerate-parts", "regenerate-wrong-part", "regenerate-meaning", "regenerate-starter-example",
          "needs-counting-table", "regenerate-later-word", "regenerate-later-pointer")
+STORY_MARKS = ("regenerate-parts", "regenerate-wrong-part", "regenerate-meaning")  # the story itself is wrong, not only an example
 TEST_LEVELS = range(2, 21)  # each of these levels has test passages
 ABOVE, UNDECLARED, UNUSED = "above level", "uses but does not declare", "declares but does not use"  # the problems of a passage
+#: The same sound, and one word is in kana only. A pair needs a prompt group, and then a cue that the operator read (levels 1-3 have one of each).
+DEFERRED_PAIRS = {"やめる / 辞める": ("v-yameru", "v-yameru-2"), "かく / 書く": ("v-kaku-3", "kaku"), "いる / 要る": ("iru-exist", "iru-need"),
+                  "かえる / 帰る": ("v-kaeru-3", "kaeru-v"), "つく / 着く": ("v-tsuku-4", "v-tsuku-2")}
 SMALL_WORDS = set("to be the an of in on for or and with at by from as something someone one".split())
 JAPANESE = re.compile(r"[぀-ヿ㐀-䶿一-鿿々ー]+")
 
@@ -237,6 +241,11 @@ def content_gate(data, marks) -> dict:
         "passages below one of their words or points": [x for x in marked("regenerate-later-word") if x.startswith("passage:")],
         "kept words that gain a kanji": [f"{o['form']} -> {words[s]['primary_form']}" for s, o in old_words.items()
                                         if s in words and set(kanji_of(words[s]["primary_form"])) - set(kanji_of(o["form"]))],
+        "reviewed stories that no longer fit their card": [
+            f"{kind}:{i['slug']}: {r.split(': ', 1)[1]}" for kind, items in data.items.items() for i in items if i.get("_meta", {}).get("review_status") == "reviewed"
+            for r in marks.get(f"{kind}:{i['slug']}", {"reasons": []})["reasons"] if r.startswith(STORY_MARKS)],
+        "deferred pairs with no prompt group": [pair for pair, slugs in DEFERRED_PAIRS.items()
+                                                if None in (groups := {words.get(s, {}).get("prompt_group") for s in slugs}) or len(groups) > 1],
         "references that wait in the draft": [f"{d['id']}: {d['text']}" for d in data.draft],
         "passages with words or grammar above their level": passages(ABOVE),
         "passages that use words or grammar that they do not declare": passages(UNDECLARED),
@@ -246,10 +255,10 @@ def content_gate(data, marks) -> dict:
     }
 
 
-def _was_read(cue):
-    """A person read this cue, and it did not change after that."""
+def _reviewer(cue) -> str:
+    """Who read this cue as it is now: "operator", "AI review" or "nobody". Only the operator is a human reader."""
     reviewed = cue.get("reviewed", {})
-    return (reviewed.get("text"), reviewed.get("readings")) == (cue["text"], cue["readings"])
+    return reviewed["by"] if (reviewed.get("text"), reviewed.get("readings")) == (cue["text"], cue["readings"]) else "nobody"
 
 
 def _without_cue(got, cues):
@@ -258,13 +267,13 @@ def _without_cue(got, cues):
 
 
 def decision_gate(exceptions, missing, manifest, cues) -> dict:
-    """What a person must still decide."""
-    unread = [f"{c['text']} ({slug})" for slug, c in cues.items() if not _was_read(c)]
+    """What the operator must still decide."""
+    unread = [f"{c['text']} ({slug})" for slug, c in cues.items() if _reviewer(c) != "operator"]
     return {
         "JLPT words with no exception": list(missing),
         "JLPT exceptions without a decision": [name for kind in ("words", "rows") for name, x in exceptions[kind].items() if x["decision"] == "pending"],
         "beginner words that nobody approved": final_checks.approval_problems(manifest, "release"),
-        "review cues that nobody read": unread,
+        "review cues that no human read": unread,
     }
 
 
@@ -301,8 +310,8 @@ def review_tables(got, tagger, ladder, cues) -> list:
           for s in check_sentences(got.layer, reader, level, grammar)]),
         ("negative-cases", "Tests of the sentence check", ["Change", "Sentence", "The sentence must", "Result"],
          [[c["case"], c["ja"], "pass" if c.get("passes") else "fail", next((w for w in wrong if w.startswith(c["case"] + ": ")), "ok")] for c in NEGATIVE_CASES]),
-        ("cues", "Review cues", ["Word", "Card", "Level", "Cue", "Check", "Read by a person"],
-         [[got.items.name(s), got.card(s), level[s], c["text"], "; ".join(check_cue(c, s, got, tagger, level, grammar)) or "ok", "yes" if _was_read(c) else "no"]
+        ("cues", "Review cues", ["Word", "Card", "Level", "Cue", "Check", "Reviewed by"],
+         [[got.items.name(s), got.card(s), level[s], c["text"], "; ".join(check_cue(c, s, got, tagger, level, grammar)) or "ok", _reviewer(c)]
           for s, c in cues.items()]),
         ("cues-missing", "Words that still need a cue", ["Word", "Card", "Level", "Id"],
          [[got.items.name(s), got.card(s), level[s], s] for s in sorted(_without_cue(got, cues), key=level.get)]),
