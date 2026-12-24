@@ -4272,7 +4272,27 @@ positions and the shared card fields match the selected preview. This is not the
 only about the home. The build had linked it to the dictionary entry 内 “inside”, and a second card うち “one's house”
 came at level 7. Now うち is the home (JLPT N5) and 内 is the inside (JLPT N4), as in the JLPT lists. 内 is a word of the
 released app that the list had merged into うち; it stays now, with its id and its progress. The second うち leaves (it was
-never released). The list still has 8,994 words, with 60 merges (was 61). Levels 1–3 do not change; 13 words of later levels
+never released). The list still had 8,994 words then (8,996 after §28), with 60 merges (was 61). Levels 1–3 do not change; 13 words of later levels
 move by one or two levels.
 
 **JLPT exceptions** (decision 74, operator). They are reviewed in small batches. The first batch is the 25 exceptions of N5.
+
+## 28. The N5 JLPT exceptions (24 December 2026)
+
+**Decision 75 (operator).** The 25 exceptions of N5 are approved, with changes to some card texts that are still to be entered.
+
+- **14 cards stay as they are.** `jlpt_exceptions.json` holds the decision `card-ok` and the text of the card. A later change of
+  that card stops the build.
+- **8 cards get a new text:** 嫌, 鳥, 本当, また, 休み, 横, そう and 文章. They keep the decision `pending` until the operator
+  confirms the final words, so a release still stops on them.
+- **2 words are taught in kana:** あめ “candy” (level 10) and しょうゆ “soy sauce” (level 8). ラジオカセ is left out.
+
+**A word in kana gets a place of its own.** The list has 8,996 words now (was 8,994), and no word leaves for the two new ones. 71 words
+move: 67 of them by one or two levels, and the largest move is nine levels. Levels 1–3 and the levels of all kanji do not change.
+
+**あめ and 雨 are one prompt group** (§5.1), with 雨 first (level 9). Each has a review cue: 今日は【雨】です and 【あめ】を食べます. No person has
+read these two cues yet.
+
+**A hand decision with no effect stops the build.** A card text for そう(そう) had no effect before, because the build looked for the name in the
+whole dictionary. Now each name in `cards`, `labels`, `wait`, `rough`, `keep_counts`, `remove`, `entries`, `pin`, `exact_levels` and
+`wait_for_grammar` must have its effect.

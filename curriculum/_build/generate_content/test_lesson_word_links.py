@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 import contextlib
 import io
+import json
 import os
 import sys
 import unittest
@@ -60,6 +61,14 @@ class LessonWordLinksTest(unittest.TestCase):
             "Say これはそれでも here.", None, "t", {"kore": "これ", "sorede": "それで"},
             ["それでも"])
         self.assertEqual(out, "Say {{kore||これ}}はそれでも here.")
+
+    def test_uchi_links_only_where_it_is_the_home(self):
+        with open(os.path.join(BUILD_DIR, "..", "grammar", "items.json"), encoding="utf-8") as f:
+            lessons = {g["slug"]: g.get("explanation_markdown") or "" for g in json.load(f)["items"]}
+        self.assertIn("{{uchi||うち}}に{{kuru-v|te|", lessons["te-kudasai"])
+        for slug in ("aida", "moraru-ageru-kureru"):  # うちに "while"; うち "the inner circle"
+            self.assertIn("うち", lessons[slug])
+            self.assertNotIn("{{uchi|", lessons[slug])
 
     def test_marker_characters_in_lesson_fail(self):
         with self.assertRaises(ValueError):

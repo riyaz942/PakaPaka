@@ -37,6 +37,10 @@ def spelling_groups(keys, items, jlpt_words, decisions) -> list:
     for k in keys:
         by_spelling[items.form(k)].append(k)
     hira = lambda k: items.reading(k).translate(KATA2HIRA)  # noqa: E731
+    in_kana = {items.form(k): k for k in keys if items.seq(k) in items.in_kana}
+    for k in keys:  # あめ "candy" in kana and 雨 あめ "rain": the prompt あめ can mean both
+        if (word := in_kana.get(hira(k))) and items.form(k) != items.form(word):
+            by_spelling[items.form(word)].append(k)
 
     def gloss(k):
         return items.today(k).meaning if k in items.apart else items.index.entry(items.seq(k))["meaning"]
@@ -88,7 +92,12 @@ def order_ok(placement, first_level, level, pinned) -> bool:
 
 def prompt_group(groups) -> dict:
     """item -> its spelling, for the words that a prompt must tell apart."""
-    return {k: g.spelling for g in groups for k in g.words}
+    out = {}
+    for g in groups:
+        for k in g.words:
+            if out.setdefault(k, g.spelling) != g.spelling:
+                raise ValueError(f"{k} is in the prompt groups {out[k]} and {g.spelling}: join them")
+    return out
 
 
 def needs_cue(group, items) -> bool:

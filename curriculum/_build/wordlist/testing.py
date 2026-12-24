@@ -43,10 +43,8 @@ def preview():
     return json.loads(page.read_text(encoding="utf-8").split("const D = ")[1].split(";\n")[0]) if page.exists() else None
 
 
-# The one decision after the approved list (2026-12-24): 内 stays a word, so the second うち goes.
-UCHI = ("v-uchi", "seq:1191740")
-# The levels that differ from the approved list after that decision and the order of 位 and 管: 来 入り 空き 高 大きくなる 私立 死人 同然 内 体制 位 基準 管.
-MOVED = {"v-uchi": 15, "seq:1547710": 7, "v-iri": 8, "v-aki": 9, "seq:2183260": 11, "seq:2840112": 12, "v-shiritsu": 13, "seq:1310900": 14, "seq:1452950": 15, "seq:2098290": 16, "v-taisei": 29, "seq:2068010": 30, "v-kijun": 30, "v-kan": 31}
+# The words that the operator's decisions of 2026-12-24 add to the approved list, and the second うち that leaves (spec §27, §28).
+DECIDED = {"v-uchi", "seq:1191740", "seq:1153520", "seq:1595020"}
 
 
 @lru_cache(maxsize=None)
@@ -54,11 +52,6 @@ def golden():
     """The inner state of the approved list (Shopping B), saved by the local preview; or None."""
     path = PREVIEW / "golden/shopB.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
-
-
-def levels_now():
-    """word -> level: the approved list with the decisions after it."""
-    return {k: lv for k, lv in {**golden()["w_level"], **MOVED}.items() if k != "seq:1191740"}
 
 
 @lru_cache(maxsize=None)

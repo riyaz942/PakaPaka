@@ -17,7 +17,7 @@ BUILD = Path(__file__).resolve().parents[1]
 sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.path]
 
 from wordlist import counters, register, report  # noqa: E402
-from wordlist.beginner import Layer, SentenceReader, layer_pins, load_layer, sentence_words  # noqa: E402
+from wordlist.beginner import Layer, SentenceReader, layer_pins, load_layer, sentence_words, split_name  # noqa: E402
 from wordlist.current_words import display_form, load_current, match_current  # noqa: E402
 from wordlist.grammar_forms import grammar_form  # noqa: E402
 from wordlist.index import kanji_of  # noqa: E402
@@ -219,6 +219,37 @@ class _Rules:
         return all(k in self.items.kanji_set for k in self.items.kanji(key))
 
 
+def _names(keys, items) -> dict:
+    """'そう(そう)' -> the word of the list with that name. Items.named also knows entries that the list does not teach."""
+    out = {}
+    for k in sorted(keys, key=lambda k: k in items.apart):  # 本(ほん) is the book, not the counter
+        out.setdefault(items.name(k), k)
+    return out
+
+
+def _check_names(dec, items, book, by_name):
+    """A hand decision that names no word has no effect, and nobody sees it. So it stops the build."""
+    o, forms = dec.overrides, {name.split("(")[0] for name in by_name}
+    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "rough") for name in o[table] if name not in by_name]
+    wrong += [f"keep_counts: {name}" for name in o["keep_counts"] if name not in forms]
+    wrong += [f"remove: {name}" for name in o["remove"] if not items.index.by_key(*split_name(name))]
+    wrong += [f"entries: {slug}" for slug in o["entries"] if not items.today(slug)]
+    wrong += [f"wait_for_grammar: {form}" for form in dec.layer.wait_for_grammar if form not in forms]
+    for slug, level in o["pin"].items():
+        key = items.key(items.matches[slug]) if slug in items.matches else None
+        if key not in book.pins or book.pins[key].level != level:
+            wrong.append(f"pin: {slug} at level {level}")
+    pinned = defaultdict(set)
+    for k, p in book.pins.items():
+        pinned[items.form(k)].add((items.reading(k), p.level))
+    for name, level in dec.layer.exact.items():
+        form, reading = split_name(name)
+        if not any(lv == level and reading in (None, r) for r, lv in pinned[form]):
+            wrong.append(f"exact_levels: {name} at level {level}")
+    if wrong:
+        raise BuildError(f"these hand decisions have no effect; correct the name or the level: {'; '.join(wrong)}")
+
+
 def _check_pins(layer, reader, book, remove):
     """A word that the operator adds must get a place by its level, and no override may remove a word that is pinned."""
     late = [f"{o['id']}: {name} (by level {o['by_level']})" for o in layer.objectives for name in o["add"]
@@ -299,8 +330,17 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
 
     jlpt_queue = sorted((s for s in jlpt_words if rules.is_word(s)), key=lambda s: (-jlpt_words[s], -src.use.get(s, 0)))
     subtitle_queue = [s for s, _ in src.use.most_common() if rules.is_word(s)]
-    picked = merge_queues(jlpt_queue, subtitle_queue, sizes=FREQUENCY_SIZES, early_share=EARLY_SHARE, late_share=late_share,
-                          same=lambda s: (index.entry(s)["form"], index.entry(s)["reading"]))
+    # a word that the operator adds in kana gets a place of its own: the list grows, and no other word leaves for it
+    kana = {s for s in jlpt_queue if s in items.in_kana}
+
+    def pick(leave, more=0):
+        return merge_queues(*([s for s in q if s not in leave] for q in (jlpt_queue, subtitle_queue)), sizes=[*FREQUENCY_SIZES, more],
+                            early_share=EARLY_SHARE, late_share=late_share, same=lambda s: (index.entry(s)["form"], index.entry(s)["reading"]))
+
+    chosen = set(pick(leave=kana)) | kana
+    picked = [s for s in pick(leave=(), more=len(kana)) if s in chosen]
+    seen = set(picked)
+    picked += [s for s in pick(leave=kana) if s not in seen]
     order = [items.key(s) for s in picked]
 
     def level_of(key):
@@ -315,11 +355,13 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     apart = [k for k, a in items.apart.items() if k not in book.pins and (a.first.slug in in_order or a.first.slug in book.pins)]
     extra = [k for k in map(items.named, dec.overrides["add"]) if k not in in_order and k not in book.pins]
     free = [k for k in order if k not in book.pins]
-    too_many = max(0, len(free) + len(book.pins) + len(apart) + len(extra) - sum(FREQUENCY_SIZES))
+    too_many = max(0, len(free) + len(book.pins) + len(apart) + len(extra) - len(kana) - sum(FREQUENCY_SIZES))
     last_first = free[::-1]
     cut = set(([k for k in last_first if level_of(k) is None] + [k for k in last_first if level_of(k) == 1])[:too_many])
     free = [k for k in free if k not in cut] + extra
     order = free + list(book.pins) + apart
+    by_name = _names(order, items)
+    _check_names(dec, items, book, by_name)
     unread = [items.name(k) for k in free if level_of(k) is None and k not in extra and items.name(k) not in dec.subtitles["kept"]]
     if unread:
         raise BuildError(f"{len(unread)} words come only from the subtitles, and no person read them. Put each one in subtitle_review.json: {' '.join(unread)}")
@@ -345,7 +387,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
         if counter in book.pins and items.seq(k) not in jlpt_words:
             place[k] = min(place[k], book.pins[counter].level)
 
-    fixed = {items.named(name): card for name, card in dec.overrides["cards"].items()}
+    fixed = {by_name[name]: card for name, card in dec.overrides["cards"].items()}
     fixed.update({items.key(e.target): e.card for e in dec.equivalences.values() if e.card})
     spelled = {k: card for g in groups for k, card in g.cards.items()}
 
@@ -414,6 +456,12 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     for r in sorted(rows, key=lambda r: r["slug"] in items.apart):
         entry_items.setdefault(r["seq"], []).append(r["slug"])
     status = entry_status(found, entry_items, lambda slug: in_list[slug]["meaning"], dec.equivalences, index.glosses)
+    for name, d in dec.exceptions["words"].items():
+        if d["decision"] == "card-ok":  # a person compared this card with the JLPT row
+            key = rename(by_name[name]) if name in by_name else None
+            if key is None or in_list[key]["meaning"] != d["card"]:
+                raise BuildError(f"{name}: the card is not the card \"{d['card']}\" of its review in jlpt_exceptions.json")
+            status[in_list[key]["seq"]] = "verified"
     lost = [u for u in found.units if u.status in ("unmatched", "unresolved") and "(て)" not in u.expression]
     credit = {}
     for lv in (5, 4, 3, 2, 1):

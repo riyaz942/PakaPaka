@@ -3,6 +3,7 @@
 import copy
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -93,26 +94,30 @@ class RealBuildTest(unittest.TestCase):
 
     def test_the_words_and_their_order_equal_the_approved_list(self):
         got = [self.old_key(w["slug"]) for w in self.list.words]
-        self.assertEqual(len(got), 8994)
-        self.assertEqual(set(got) ^ set(self.golden["order"]), set(testing.UCHI))
-        self.assertEqual([k for k in got if k not in testing.UCHI], [k for k in self.golden["order"] if k not in testing.UCHI])
+        self.assertEqual(len(got), 8996)
+        self.assertEqual(set(got) ^ set(self.golden["order"]), testing.DECIDED)
+        # an added word shifts the turns of the two queues, so a word can move a few places
+        before = {k: i for i, k in enumerate(k for k in self.golden["order"] if k not in testing.DECIDED)}
+        after = [k for k in got if k not in testing.DECIDED]
+        self.assertLessEqual(max(abs(before[k] - i) for i, k in enumerate(after)), 5)
 
     def test_the_pins_equal_the_approved_list(self):
         self.assertEqual({self.old_key(s): w["pin"] for s, w in self.words.items() if w["pin"]}, self.golden["hard"])
 
     def test_spelling_reading_card_and_label_equal_the_approved_list(self):
+        decided = testing.decisions().overrides["cards"]  # the operator's own card texts
         for slug, w in self.words.items():
-            if slug in ("uchi", "v-uchi"):
-                continue  # test_uchi_is_the_home_and_a_later_word_is_the_inside
+            if self.old_key(slug) in testing.DECIDED or f"{w['form']}({w['reading']})" in decided:
+                continue
             want = self.golden["items"][self.old_key(slug)]
             self.assertEqual((w["form"], w["reading"], w["meaning"], w["register_label"]),
                              (want["form"], want["reading"], want["card"], want["register"]), slug)
 
     def test_the_jlpt_numbers(self):
         self.assertEqual({lv: got[:2] for lv, got in self.list.credit.items()},
-                         {5: (680, 705), 4: (628, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
+                         {5: (701, 705), 4: (628, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
         self.assertEqual(self.list.missing, [])
-        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (185, 37))
+        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (164, 37))
 
     def test_kept_merged_and_retired_words(self):
         kept = {w["kept"] for w in self.list.words if w["kept"]}
@@ -134,7 +139,7 @@ class RealBuildTest(unittest.TestCase):
 
     def test_no_card_holds_a_label_and_no_slug_repeats(self):
         self.assertEqual([w["slug"] for w in self.list.words if "(alt)" in w["meaning"] or not w["meaning"]], [])
-        self.assertEqual(len(self.words), 8994)
+        self.assertEqual(len(self.words), 8996)
         new = {w["slug"] for w in self.list.words if not w["kept"]}
         self.assertFalse(new & {i["slug"] for i in load_baseline().items if i["kind"] == "vocabulary"})
 
@@ -217,13 +222,63 @@ class RealBuildTest(unittest.TestCase):
         self.assertGreater(inside["place"], home["place"])
         self.assertEqual([a for a in home["accepted"] if "inside" in a], [])
 
+    def test_a_hand_decision_that_names_no_word_stops_the_build(self):
+        wrong = {"cards": ("そお(そう)", "so"), "labels": ("ばか(ばが)", "rude"), "wait": ("やる(やろ)", {"level": 6, "why": "x"}), "pin": ("no-such-slug", 5),
+                 "remove": ("魚(さかま)", "x"), "keep_counts": ("何秒間", "x"), "entries": ("no-such-slug", 1191740)}
+        for table, (name, value) in wrong.items():
+            decisions = copy.deepcopy(testing.decisions())
+            decisions.overrides[table][name] = value
+            with self.subTest(table), self.assertRaisesRegex(BuildError, f"{table}: {re.escape(name)}"):
+                build.assemble(testing.sources(), decisions)
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["rough"].append("くそ(くさ)")
+        with self.assertRaisesRegex(BuildError, r"rough: くそ\(くさ\)"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_an_exact_level_that_does_not_happen_stops_the_build(self):
+        for name in ("これえ", "警察(けいさつ)"):  # no word; a word that no objective teaches
+            decisions = copy.deepcopy(testing.decisions())
+            decisions.layer.exact[name] = 2
+            with self.subTest(name), self.assertRaisesRegex(BuildError, f"exact_levels: {re.escape(name)}"):
+                build.assemble(testing.sources(), decisions)
+
+    def test_a_pin_that_does_not_fit_stops_the_build(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["pin"]["v-watakushi"] = 1  # level 1 is full
+        with self.assertRaisesRegex(BuildError, "pin: v-watakushi"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_the_n5_decisions(self):
+        card = lambda name: self.by_name[name]["meaning"]  # noqa: E731
+        self.assertIn("so", card("そう(そう)").split("; "))
+        self.assertEqual((card("あめ(あめ)"), card("しょうゆ(しょうゆ)"), card("鳥(とり)")), ("candy", "soy sauce", "bird; chicken (meat)"))
+        self.assertIn("day off", card("休み(やすみ)"))
+        self.assertNotIn("飴(あめ)", self.by_name)
+        self.assertEqual([x["name"] for x in self.list.exceptions if x["list"] == "N5"], ["鳥(とり)", "また(また)", "休み(やすみ)", "ラジオカセ(ラジオカセ)"])
+
+    def test_a_kana_word_and_the_word_with_its_sound_are_one_prompt_group(self):
+        rain, candy = self.by_name["雨(あめ)"], self.by_name["あめ(あめ)"]
+        self.assertEqual((rain["prompt_group"], candy["prompt_group"]), ("あめ", "あめ"))
+        self.assertEqual(candy["after"], {"slug": "ame-v", "placement": "later"})
+        self.assertIsNone(self.by_name["しょうゆ(しょうゆ)"]["prompt_group"])
+
+    def test_a_reviewed_card_that_changes_stops_the_build(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["cards"]["あれ(あれ)"] = "that thing"
+        with self.assertRaisesRegex(BuildError, "あれ.*review"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_the_list_grows_and_no_word_leaves_for_the_two_new_ones(self):
+        self.assertEqual(len(self.list.words), 8996)
+        self.assertTrue({"内臓(ないぞう)", "足し算(たしざん)", "あめ(あめ)", "しょうゆ(しょうゆ)"} <= set(self.by_name))
+
     def test_the_review_tables(self):
         tables = {t["id"]: t for t in self.list.report["tables"]}
         spelling = [dict(zip(tables["same-spelling"]["cols"], r)) for r in tables["same-spelling"]["rows"]]
         self.assertEqual([r["Word"] for r in spelling if r["Placement"] == "open"], [])  # the operator decided the last four on 2026-12-24
         self.assertIn("me", next(r for r in spelling if r["Word"] == "わたくし")["Accepted answers"])
         exceptions = [dict(zip(tables["jlpt-exc"]["cols"], r)) for r in tables["jlpt-exc"]["rows"]]
-        self.assertEqual(next(r for r in exceptions if r["Word"] == "飴(あめ)")["Proposal"], "kana")
+        self.assertEqual(next(r for r in exceptions if r["Word"] == "喧嘩(けんか)")["Proposal"], "kana")
 
     def test_two_builds_are_equal_and_keep_the_slugs(self):
         again = build.assemble(testing.sources(), testing.decisions(), {w["seq"]: w["slug"] for w in self.list.words if not w["kept"]})

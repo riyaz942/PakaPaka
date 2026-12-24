@@ -3,6 +3,7 @@
 import json
 import unittest
 
+from levels import load_ladder
 from wordlist import testing
 from wordlist.cues import check_cue, load_cues
 from wordlist.same_spelling import Group, order_ok, pull_pins
@@ -50,8 +51,7 @@ class RealGroupTest(unittest.TestCase):
         cls.list = testing.word_list()
         cls.words = {w["slug"]: w for w in cls.list.words}
         cls.groups = {g.spelling: g for g in cls.list.groups}
-        level = testing.levels_now()
-        cls.level = {s: level[s if w["kept"] else f"seq:{w['seq']}"] for s, w in cls.words.items()}
+        cls.level = {s: e["level"] for s, e in load_ladder()["vocabulary"].items()}
         grammar = json.loads((testing.BUILD.parent / "grammar/items.json").read_text(encoding="utf-8"))["items"]
         cls.grammar_level = {g["slug"]: g["level"] for g in grammar}
         cls.cues = load_cues()
@@ -80,7 +80,7 @@ class RealGroupTest(unittest.TestCase):
 
     def test_every_written_cue_passes(self):
         self.assertEqual({s: self.check(s) for s in self.cues if self.check(s)}, {})
-        self.assertEqual(len(self.cues), 30)
+        self.assertEqual(len(self.cues), 32)
 
     def test_every_word_of_levels_1_to_3_in_a_group_has_a_cue(self):
         need = {s for g in self.groups.values() if set(g.shared) != {"meaning", "reading"} for s in g.words if self.level[s] <= 3}

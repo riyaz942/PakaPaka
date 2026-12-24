@@ -649,6 +649,13 @@ def _annotate_lesson_markdown(body, known_readings, label, forms_by_slug, accept
     return "\n".join(out)
 
 
+#: Lesson -> words that look the same in its text but mean something else there, so they get no link.
+NOT_THIS_WORD = {
+    "aida": ("uchi",),  # うちに "while", a later grammar point
+    "moraru-ageru-kureru": ("uchi",),  # うち "the inner circle"
+}
+
+
 def _load_lesson(slug, known_readings, forms_by_slug, accepted_forms=()):
     """(sidecar_meta, annotated_body) for grammar/lessons/<slug>.md, or None
     when the grammar point has no long-form lesson yet."""
@@ -813,7 +820,8 @@ def _build_grammar_level(label, grammar_entries, vocab_forms, known_readings=Non
                     entry["word_spans"] = word_spans
                 uses.append(entry)
             item["uses"] = uses
-        lesson = _load_lesson(g["slug"], known_readings, forms, g["accepted_forms"])
+        lesson_forms = {s: f for s, f in forms.items() if s not in NOT_THIS_WORD.get(g["slug"], ())}
+        lesson = _load_lesson(g["slug"], known_readings, lesson_forms, g["accepted_forms"])
         if lesson:
             meta, body = lesson
             item["explanation_markdown"] = body
