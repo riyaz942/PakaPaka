@@ -9,6 +9,7 @@ Revision 13 (simpler and earlier basics): **2026-12-23**. Revision 14 (radical s
 Revision 15 (basic words first inside a level): **2026-12-23**.
 Revision 16 (each radical has its own name): **2026-12-23**.
 Revision 17 (the operator's review of the build): **2026-12-24**.
+Revision 18 (the final skeleton, §31–§36): **2026-12-24**.
 
 **24 December 2026 · Review of the build (§27).** Shopping B is approved for the content phase, not for a release. The four open
 spellings are decided. N5 and N4 are decided (§28–§30), and four gaps in the checks are closed (§29). **Where §27–§30 differ from an earlier
@@ -4369,3 +4370,90 @@ are back (本当 “reality”, 嫌 “disagreeable”, アパート “apartmen
 check lists both words as words that need a cue.
 
 **N3 is next.** The recommendations for its 74 words and 9 rows are in four batches in `2026-12-24-jlpt-n3-review.md`. None of them is in the build yet.
+
+## 31. The N3 and N2 JLPT exceptions (24 December 2026)
+
+**Decision 79 (made without the operator, with the operator's approval of this way of work).** The 74 words and 9 rows of N3 and the 65 words and 26 rows of N2 are decided. Most
+get a card that shows the sense of the row. 16 N2 and 7 N3 words come in, in kana, because their kanji are outside the set. 縒り and 艘 stay out. Grammar rows stay grammar.
+The build then counted N3 2,054 of 2,064 and N2 1,679 of 1,701. The audit (§32) made the N3 number smaller again, because it took wrong matches out.
+
+Every decision of §31–§35 is a row in the ledger: `2026-12-24-curriculum-decision-ledger.md` (rules and design decisions) and its `.tsv` file (4,438 rows with a reason).
+
+## 32. The audit of the words (24 December 2026)
+
+Nine independent reviewers read the whole list, in parts. A tenth read the kanji and radicals, and an eleventh the build code. Each proposal was checked before it went in.
+
+- **Decision 80: cards and answers.** 2,949 words get a better card, more right answers, or both. 211 words have answers that they must not accept.
+- **Decision 81: spellings.** 26 words get their normal spelling (`spellings` in `word_list_overrides.json`): full-width digits, old okurigana, kanji for a word that is written in kana.
+- **Decision 82: pieces and second forms leave.** 21 pieces of words and 15 second forms (信ずる for 信じる). A learner of the second form keeps the progress on the word that stays.
+- **Decision 83: labels.** 54 register labels, for words that can embarrass a learner (お前, 食う, 便所).
+- **Decision 84: JLPT matches.** The card of each matched row was compared again. 58 cards teach the sense in other words (`card-ok` keeps the exact card). 6 teach another sense, and
+  their row does not count. 4 rows are grammar patterns, and 3 rows had the wrong dictionary entry.
+- **Decision 85: words with the same sound.** 18 more kana words share a prompt group with a kanji word (よる and 夜, かける and 賭ける). The pairs with a word of levels 1–3
+  (やめる / 辞める, かく / 書く, いる / 要る, かえる / 帰る, つく / 着く) wait for the cue project, because those levels need a cue that a person has read.
+
+## 33. The build stops on more mistakes (24 December 2026)
+
+1. The app compares a typed answer with each stored text as a whole. The build now stores one answer in each text.
+2. The word type comes from the sense on the card: 本 “long objects (counter)” is a counter. A word with no type stops the build, and so does a hand class for a word that left.
+3. Each verb pair names two words of the list, and no pair is also in the rejected file.
+4. A chosen spelling, a same-spelling row, or a place with no effect stops the build.
+5. `ladder.json` is written only when every check passes.
+6. A changed card asks for a new story only when the story names no word of the new card.
+7. Of the kanji with equal strokes, the ones that `levels.json` pins come first. This holds levels 1–3 while the list grows.
+8. `chain.sh` builds everything and stops when a dictionary is another file than the one in `sources.sha256`. `tests.sh` runs every Python test, also in CI. The approved list is in the
+   repo (`testdata/approved_list.json.gz`), and the tests name each difference from it.
+
+## 34. Everyday words that films seldom use (24 December 2026)
+
+**Decision 86.** The subtitle counts do not know the words of shops, food, homes and polite daily speech. 106 of them come in (いらっしゃいませ, お帰りなさい, おばあちゃん, 韓国, 豆腐, 返品する), each with
+a place, and すし is now in kana. No word leaves for them. The list grows from 8,997 to 9,133 words (8,994 in the approved preview).
+
+**The effect on levels, against the approved list.** Levels 1–3 are equal. Of 8,949 common words, about 7,180 keep their level, about 1,650 move by one or two levels, and 113 move by more. About 40
+of the 113 had a level of 19 or 25–26 only because a slot was free there. The longer list fills those slots, and the words go to their natural level, about 35 (歯車, 郵送, 初歩). The intended moves: いいこと
+53 → 9, いってらっしゃい 43 → 4, しょうがない 40 → 13, 看護師 55 → 29, ちょうだい 45 → 20. 沈む goes 18 → 35, because its kanji gave its slot to an N5 word. Seven kanji move in levels 1–20 (花 連 現 説 良 沈 鍵).
+戴 leaves the 2,050, and 愁 (郷愁) comes in.
+
+## 35. Kanji cards and radicals (24 December 2026)
+
+**Decision 87: kanji cards.** `kanji_cards.json` holds the decisions of a person for 595 kanji: the everyday meaning first, more right answers, and a second on'yomi for 31 kanji (人 じん and にん). A
+kanji with a reviewed story keeps the word of its story on the card. In levels 1–3 only right answers were added.
+
+**Decision 88: radicals.** 30 radicals get a new name, and 26 kanji get corrected parts, each one drawn and compared. There are 701 radicals (704 before). 112 radicals that few kanji use stay, because
+they are also kanji of the course (§5.5).
+
+## 36. The final skeleton (24 December 2026)
+
+| | Before this project | Approved preview | Final skeleton |
+|---|---|---|---|
+| Words | 9,749 | 8,994 | 9,133 |
+| Kanji | 2,000 | 2,050 | 2,050 |
+| Radicals | 817 | 704 | 701 |
+| Grammar points | 161 | 161 | 161 |
+| Passages | 60 | (test passages only) | 58 |
+
+JLPT rows that a card teaches: N5 704 of 705, N4 648 of 649, N3 2,047 of 2,063, N2 1,679 of 1,701, N1 2,173 of 2,665.
+
+| By level | Words in Tatoeba: before | now | Whole sentences: before | now | Top 1,000 anime words: before | now | Top 5,000: before | now |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 24% | 41% | 1% | 3% | 7.4% | 18.3% | 2.7% | 6.5% |
+| 10 | 48% | 62% | 6% | 15% | 20.9% | 42.5% | 6.6% | 16.9% |
+| 20 | 61% | 76% | 16% | 32% | 40.8% | 66.7% | 15.6% | 35.1% |
+| 30 | 71% | 84% | 23% | 47% | 56.2% | 83.8% | 29.3% | 51.4% |
+| 45 | 77% | 90% | 32% | 63% | 64.1% | 92.8% | 43.9% | 68.2% |
+| 60 | 81% | 93% | 38% | 71% | 68.8% | 93.9% | 51.9% | 79.6% |
+
+**The learner simulations** (the approved method: 30 learners for a year, 300 learners for the first 90 days, realistic recall). “P” is the approved preview, “F” the final skeleton.
+
+| Pace | Day of level 5, P / F | Level 10 | Level 12 | Level 15 | Reviews a day | Words started in a year |
+|---|---|---|---|---|---|---|
+| Steady | 99 / 99 | 222 / 227 | 281 / 282 | 365 / 367 | 98 / 97 | 1,774 / 1,768 |
+| Relaxed | 109 / 103 | 236 / 240 | 297 / 298 | 379 / 382 | 95 / 94 | 1,757 / 1,693 |
+| Light | 129 / 129 | 291 / 295 | 362 / 367 | after a year | 73 / 72 | 1,324 / 1,321 |
+
+The goals of the first month (introduce yourself, ask the price, buy something, tell the time) come on the same day in both lists, or one day earlier.
+
+**Verified:** two full builds give the same files. No id changed, and no id of the released app is lost. The 60 merged words name a word that is in the list. The level counts of the compiled database (a
+temporary file) equal the ladder. The bundled database is not replaced.
+
+**Not done, by the operator's decision:** content, review cues, Part B, release.

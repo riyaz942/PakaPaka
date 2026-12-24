@@ -21,7 +21,7 @@ Authoritative curriculum content for the mobile app. JSON files here are validat
 
 ### The build
 
-`_build/chain.sh` makes the whole curriculum, from the word list to the reports (about 5 minutes; `chain.sh quick` leaves
+`_build/chain.sh` makes the whole curriculum, from the word list to the reports (about 3 minutes; `chain.sh quick` leaves
 out the reports, about 1 minute). `_build/tests.sh` runs every Python test (about 1 minute).
 
 | Step | Reads | Writes |

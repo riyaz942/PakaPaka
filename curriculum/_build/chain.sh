@@ -1,6 +1,6 @@
 #!/bin/bash
 # Builds the whole curriculum from the word list to the reports. Every step must pass.
-#   ./chain.sh          about 4 minutes, the reports included
+#   ./chain.sh          about 3 minutes, the reports included
 #   ./chain.sh quick    without the reports, about 1 minute
 # generate.py exits 1 while the grammar pool waits for new sentences (content work, not a wrong list): only that is let through.
 cd "$(dirname "$0")" || exit 1
@@ -23,4 +23,4 @@ step $PY generate_deps.py || exit 1
 [ "$1" = quick ] && exit 0
 step $PY reports/coverage.py || exit 1
 step $PY reports/content_marks.py || exit 1
-for report in ladder_report kanji_priority dependency_order ladder_page; do step $PY reports/$report.py || exit 1; done
+for report in ladder_report kanji_priority dependency_order; do step $PY reports/$report.py || exit 1; done

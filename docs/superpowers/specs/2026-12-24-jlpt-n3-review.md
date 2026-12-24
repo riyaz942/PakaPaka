@@ -1,6 +1,6 @@
 # JLPT N3: the words to decide
 
-Status: **waiting for the operator** (24 December 2026). 74 words and 9 rows, in four batches. Nothing here is in the build yet.
+Status: **decided** (24 December 2026). The operator left the N3 and N2 decisions to judgment. This file shows the recommendations; the final cards and reasons are in the [decision ledger](2026-12-24-curriculum-decision-ledger.md).
 
 “Also accepted” lists the answers of the card of today that stay right. “Not accepted” lists the ones that I would drop.
 
