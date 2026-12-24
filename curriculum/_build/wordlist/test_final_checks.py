@@ -10,7 +10,7 @@ from wordlist import final_checks as fc
 from wordlist import testing
 
 
-@unittest.skipUnless(testing.golden(), "needs the archives and the saved state of the approved list")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class ProblemsTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

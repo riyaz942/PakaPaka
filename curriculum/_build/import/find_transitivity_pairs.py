@@ -56,7 +56,7 @@ def main():
 
     with open(os.path.join(BUILD_DIR, "vocab_word_types.json"), encoding="utf-8") as f:
         word_types = json.load(f)
-    forms = {slug: form for slug, form, _reading, _seq in _curriculum_words()}
+    forms = {slug: form for slug, form, *_ in _curriculum_words()}
     pairs_path = os.path.join(BUILD_DIR, "vocab_transitivity_pairs.json")
     known = {}
     if os.path.exists(pairs_path):

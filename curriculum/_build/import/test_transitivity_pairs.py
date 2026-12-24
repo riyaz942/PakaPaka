@@ -1,5 +1,6 @@
 # curriculum/_build/import/test_transitivity_pairs.py
 # -*- coding: utf-8 -*-
+import json
 import os
 import sys
 import unittest
@@ -34,6 +35,19 @@ class CandidatesTest(unittest.TestCase):
 
     def test_candidates_skip_rejected_pairs(self):
         self.assertEqual(ftp.candidates(WORD_TYPES, FORMS, {}, {("akeru", "aku")}), [])
+
+
+class PairFileTest(unittest.TestCase):
+    """The two files against the word list of now."""
+
+    def test_each_pair_is_two_words_of_the_list_and_not_rejected(self):
+        with open(os.path.join(BUILD_DIR, "word_list.json"), encoding="utf-8") as f:
+            slugs = {w["slug"] for w in json.load(f)["words"]}
+        pairs = generate._load_vocab_transitivity_pairs()
+        self.assertEqual({s for pair in pairs.items() for s in pair} - slugs, set())
+        with open(os.path.join(BUILD_DIR, "vocab_transitivity_rejected.json"), encoding="utf-8") as f:
+            rejected = {frozenset(p) for p in json.load(f)}
+        self.assertEqual({frozenset(p) for p in pairs.items()} & rejected, set())
 
 
 class VocabLevelTest(unittest.TestCase):

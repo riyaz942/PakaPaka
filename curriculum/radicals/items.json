@@ -1416,21 +1416,6 @@
       "sort_order": 86
     },
     {
-      "slug": "ukanmuri",
-      "primary_form": "宀",
-      "meaning": "roof",
-      "mnemonic_text": "This radical looks like a dot on top of a wide line with sides that slope down. The dot is a chimney. A pigeon slides down the slope of the <radical form=\"宀\">roof</radical>.",
-      "image_prompt": "A single dot on top is a chimney. Below it, a flat line spreads wide with both edges dropping down as eaves. A pigeon has landed on the chimney, lost its balance, and is sliding on its belly down the slope of the <radical>roof</radical>.",
-      "_meta": {
-        "generator_model": "claude-web",
-        "prompt_version": "1",
-        "review_status": "reviewed"
-      },
-      "visual_mnemonic_url": "radicals/ukanmuri.webp",
-      "level": 4,
-      "sort_order": 87
-    },
-    {
       "slug": "onna",
       "primary_form": "女",
       "meaning": "woman",
@@ -1442,6 +1427,21 @@
         "review_status": "reviewed"
       },
       "visual_mnemonic_url": "radicals/onna.webp",
+      "level": 4,
+      "sort_order": 87
+    },
+    {
+      "slug": "ukanmuri",
+      "primary_form": "宀",
+      "meaning": "roof",
+      "mnemonic_text": "This radical looks like a dot on top of a wide line with sides that slope down. The dot is a chimney. A pigeon slides down the slope of the <radical form=\"宀\">roof</radical>.",
+      "image_prompt": "A single dot on top is a chimney. Below it, a flat line spreads wide with both edges dropping down as eaves. A pigeon has landed on the chimney, lost its balance, and is sliding on its belly down the slope of the <radical>roof</radical>.",
+      "_meta": {
+        "generator_model": "claude-web",
+        "prompt_version": "1",
+        "review_status": "reviewed"
+      },
+      "visual_mnemonic_url": "radicals/ukanmuri.webp",
       "level": 4,
       "sort_order": 88
     },
@@ -1947,7 +1947,7 @@
     {
       "slug": "madare",
       "primary_form": "广",
-      "meaning": "cliff / shelter",
+      "meaning": "shelter",
       "mnemonic_text": "This radical looks like a roof built into the side of a cliff. The dot is the top of the rock, and the roof slopes down over open air with no floor. It is a small <radical form=\"广\">shelter</radical>.",
       "visually_similar_slugs": [
         "radical:yamaidare",
@@ -2061,7 +2061,7 @@
     {
       "slug": "to-dipper",
       "primary_form": "斗",
-      "meaning": "dipper / measure",
+      "meaning": "dipper",
       "mnemonic_text": "This radical looks like a long ladle full of flour, with two bits of flour flying off. A tiny baker holds its long handle. He measures flour with this <radical form=\"斗\">dipper</radical>.",
       "image_prompt": "A big grey ladle lies across the picture, its scoop on the left heaped with white flour. A long grey handle stands straight up across it, and a tiny smiling baker in a white cap and blue apron holds its top. Two bits of flour fly off to the upper left. It is a measuring <radical>dipper</radical>.",
       "_meta": {
@@ -3661,6 +3661,21 @@
       "sort_order": 233
     },
     {
+      "slug": "build",
+      "primary_form": "建",
+      "meaning": "build",
+      "mnemonic_text": "This radical looks like scaffolding: flat boards stacked up, one pole down through them, and a long ramp sweeping underneath. Scaffolding goes up when you <radical form=\"建\">build</radical>.",
+      "image_prompt": "Scaffolding at a work site: a stack of flat wooden boards with one tall pole running down through them. Along the bottom, a long ramp sweeps out to the right for trucks. A worker climbs the boards carrying bricks, ready to <radical>build</radical> the next floor.",
+      "_meta": {
+        "generator_model": "claude-opus-5-5",
+        "prompt_version": "1",
+        "review_status": "reviewed"
+      },
+      "visual_mnemonic_url": "radicals/build.webp",
+      "level": 10,
+      "sort_order": 234
+    },
+    {
       "slug": "fly",
       "primary_form": "飛",
       "meaning": "fly",
@@ -3673,7 +3688,7 @@
       },
       "visual_mnemonic_url": "radicals/fly.webp",
       "level": 10,
-      "sort_order": 234
+      "sort_order": 235
     },
     {
       "slug": "false-2",
@@ -3688,7 +3703,7 @@
       },
       "visual_mnemonic_url": "radicals/false-2.webp",
       "level": 10,
-      "sort_order": 235
+      "sort_order": 236
     },
     {
       "slug": "long-kimono",
@@ -3703,7 +3718,7 @@
       },
       "visual_mnemonic_url": "radicals/long-kimono.webp",
       "level": 10,
-      "sort_order": 236
+      "sort_order": 237
     },
     {
       "slug": "how-many",
@@ -3718,7 +3733,7 @@
       },
       "visual_mnemonic_url": "radicals/how-many.webp",
       "level": 10,
-      "sort_order": 237
+      "sort_order": 238
     },
     {
       "slug": "righteousness",
@@ -3733,14 +3748,14 @@
       },
       "visual_mnemonic_url": "radicals/righteousness.webp",
       "level": 10,
-      "sort_order": 238
+      "sort_order": 239
     },
     {
       "slug": "claw-top",
       "primary_form": "⺤",
       "meaning": "claw (top)",
       "level": 11,
-      "sort_order": 239
+      "sort_order": 240
     },
     {
       "slug": "beforehand",
@@ -3755,7 +3770,7 @@
       },
       "visual_mnemonic_url": "radicals/beforehand.webp",
       "level": 11,
-      "sort_order": 240
+      "sort_order": 241
     },
     {
       "slug": "early-death",
@@ -3770,7 +3785,7 @@
       },
       "visual_mnemonic_url": "radicals/early-death.webp",
       "level": 11,
-      "sort_order": 241
+      "sort_order": 242
     },
     {
       "slug": "ishi",
@@ -3789,7 +3804,7 @@
       },
       "visual_mnemonic_url": "radicals/ishi.webp",
       "level": 11,
-      "sort_order": 242
+      "sort_order": 243
     },
     {
       "slug": "sara",
@@ -3804,7 +3819,7 @@
       },
       "visual_mnemonic_url": "radicals/sara.webp",
       "level": 11,
-      "sort_order": 243
+      "sort_order": 244
     },
     {
       "slug": "sign-of-3",
@@ -3819,7 +3834,7 @@
       },
       "visual_mnemonic_url": "radicals/sign-of-3.webp",
       "level": 11,
-      "sort_order": 244
+      "sort_order": 245
     },
     {
       "slug": "phrase",
@@ -3834,7 +3849,7 @@
       },
       "visual_mnemonic_url": "radicals/phrase.webp",
       "level": 11,
-      "sort_order": 245
+      "sort_order": 246
     },
     {
       "slug": "nikuduki",
@@ -3849,7 +3864,7 @@
       },
       "visual_mnemonic_url": "radicals/nikuduki.webp",
       "level": 11,
-      "sort_order": 246
+      "sort_order": 247
     },
     {
       "slug": "ashi-foot",
@@ -3864,7 +3879,7 @@
       },
       "visual_mnemonic_url": "radicals/ashi-foot.webp",
       "level": 11,
-      "sort_order": 247
+      "sort_order": 248
     },
     {
       "slug": "hiyominotori",
@@ -3879,7 +3894,7 @@
       },
       "visual_mnemonic_url": "radicals/hiyominotori.webp",
       "level": 11,
-      "sort_order": 248
+      "sort_order": 249
     },
     {
       "slug": "angle",
@@ -3894,7 +3909,7 @@
       },
       "visual_mnemonic_url": "radicals/angle.webp",
       "level": 11,
-      "sort_order": 249
+      "sort_order": 250
     },
     {
       "slug": "fruit",
@@ -3909,7 +3924,7 @@
       },
       "visual_mnemonic_url": "radicals/fruit.webp",
       "level": 11,
-      "sort_order": 250
+      "sort_order": 251
     },
     {
       "slug": "strange",
@@ -3924,7 +3939,7 @@
       },
       "visual_mnemonic_url": "radicals/strange.webp",
       "level": 11,
-      "sort_order": 251
+      "sort_order": 252
     },
     {
       "slug": "droop",
@@ -3939,7 +3954,7 @@
       },
       "visual_mnemonic_url": "radicals/droop.webp",
       "level": 11,
-      "sort_order": 252
+      "sort_order": 253
     },
     {
       "slug": "return",
@@ -3954,7 +3969,7 @@
       },
       "visual_mnemonic_url": "radicals/return.webp",
       "level": 11,
-      "sort_order": 253
+      "sort_order": 254
     },
     {
       "slug": "all-2",
@@ -3969,7 +3984,7 @@
       },
       "visual_mnemonic_url": "radicals/all-2.webp",
       "level": 11,
-      "sort_order": 254
+      "sort_order": 255
     },
     {
       "slug": "pledge",
@@ -3984,7 +3999,7 @@
       },
       "visual_mnemonic_url": "radicals/pledge.webp",
       "level": 11,
-      "sort_order": 255
+      "sort_order": 256
     },
     {
       "slug": "lad",
@@ -3999,7 +4014,7 @@
       },
       "visual_mnemonic_url": "radicals/lad.webp",
       "level": 11,
-      "sort_order": 256
+      "sort_order": 257
     },
     {
       "slug": "t-ang",
@@ -4014,7 +4029,7 @@
       },
       "visual_mnemonic_url": "radicals/t-ang.webp",
       "level": 11,
-      "sort_order": 257
+      "sort_order": 258
     },
     {
       "slug": "kokorohen",
@@ -4033,7 +4048,7 @@
       },
       "visual_mnemonic_url": "radicals/kokorohen.webp",
       "level": 12,
-      "sort_order": 258
+      "sort_order": 259
     },
     {
       "slug": "kemonohen",
@@ -4048,7 +4063,7 @@
       },
       "visual_mnemonic_url": "radicals/kemonohen.webp",
       "level": 12,
-      "sort_order": 259
+      "sort_order": 260
     },
     {
       "slug": "kawa",
@@ -4063,7 +4078,7 @@
       },
       "visual_mnemonic_url": "radicals/kawa.webp",
       "level": 12,
-      "sort_order": 260
+      "sort_order": 261
     },
     {
       "slug": "deceased",
@@ -4078,7 +4093,7 @@
       },
       "visual_mnemonic_url": "radicals/deceased.webp",
       "level": 12,
-      "sort_order": 261
+      "sort_order": 262
     },
     {
       "slug": "bestow",
@@ -4093,7 +4108,7 @@
       },
       "visual_mnemonic_url": "radicals/bestow.webp",
       "level": 12,
-      "sort_order": 262
+      "sort_order": 263
     },
     {
       "slug": "twin-sprouts",
@@ -4108,14 +4123,14 @@
       },
       "visual_mnemonic_url": "radicals/twin-sprouts.webp",
       "level": 12,
-      "sort_order": 263
+      "sort_order": 264
     },
     {
       "slug": "water",
       "primary_form": "氺",
       "meaning": "water (bottom)",
       "level": 12,
-      "sort_order": 264
+      "sort_order": 265
     },
     {
       "slug": "three-and",
@@ -4130,14 +4145,14 @@
       },
       "visual_mnemonic_url": "radicals/three-and.webp",
       "level": 12,
-      "sort_order": 265
+      "sort_order": 266
     },
     {
       "slug": "square-jewel",
       "primary_form": "圭",
       "meaning": "square jewel",
       "level": 12,
-      "sort_order": 266
+      "sort_order": 267
     },
     {
       "slug": "valley",
@@ -4152,7 +4167,7 @@
       },
       "visual_mnemonic_url": "radicals/valley.webp",
       "level": 12,
-      "sort_order": 267
+      "sort_order": 268
     },
     {
       "slug": "capital",
@@ -4167,7 +4182,7 @@
       },
       "visual_mnemonic_url": "radicals/capital.webp",
       "level": 12,
-      "sort_order": 268
+      "sort_order": 269
     },
     {
       "slug": "seedling",
@@ -4182,7 +4197,7 @@
       },
       "visual_mnemonic_url": "radicals/seedling.webp",
       "level": 12,
-      "sort_order": 269
+      "sort_order": 270
     },
     {
       "slug": "tool",
@@ -4197,7 +4212,7 @@
       },
       "visual_mnemonic_url": "radicals/tool.webp",
       "level": 12,
-      "sort_order": 270
+      "sort_order": 271
     },
     {
       "slug": "lead-on",
@@ -4211,21 +4226,6 @@
         "review_status": "reviewed"
       },
       "visual_mnemonic_url": "radicals/lead-on.webp",
-      "level": 12,
-      "sort_order": 271
-    },
-    {
-      "slug": "build",
-      "primary_form": "建",
-      "meaning": "build",
-      "mnemonic_text": "This radical looks like scaffolding: flat boards stacked up, one pole down through them, and a long ramp sweeping underneath. Scaffolding goes up when you <radical form=\"建\">build</radical>.",
-      "image_prompt": "Scaffolding at a work site: a stack of flat wooden boards with one tall pole running down through them. Along the bottom, a long ramp sweeps out to the right for trucks. A worker climbs the boards carrying bricks, ready to <radical>build</radical> the next floor.",
-      "_meta": {
-        "generator_model": "claude-opus-5-5",
-        "prompt_version": "1",
-        "review_status": "reviewed"
-      },
-      "visual_mnemonic_url": "radicals/build.webp",
       "level": 12,
       "sort_order": 272
     },
@@ -5192,7 +5192,7 @@
     {
       "slug": "a-net",
       "primary_form": "㓁",
-      "meaning": "a net",
+      "meaning": "canopy",
       "mnemonic_text": "This radical looks like a square frame, open at the bottom, with two little fish caught inside. Lift it out of the water and you are holding <radical form=\"㓁\">a net</radical>.",
       "image_prompt": "A square fishing frame with three sides of thin wood, open at the bottom, held up dripping above a pond. Two small silver fish are trapped flapping inside it, side by side. It is <radical>a net</radical>.",
       "_meta": {
@@ -5265,13 +5265,6 @@
       "sort_order": 345
     },
     {
-      "slug": "protection",
-      "primary_form": "戍",
-      "meaning": "protection",
-      "level": 17,
-      "sort_order": 346
-    },
-    {
       "slug": "un",
       "primary_form": "非",
       "meaning": "not",
@@ -5284,7 +5277,7 @@
       },
       "visual_mnemonic_url": "radicals/un.webp",
       "level": 17,
-      "sort_order": 347
+      "sort_order": 346
     },
     {
       "slug": "that",
@@ -5299,7 +5292,7 @@
       },
       "visual_mnemonic_url": "radicals/that.webp",
       "level": 17,
-      "sort_order": 348
+      "sort_order": 347
     },
     {
       "slug": "pierce",
@@ -5314,7 +5307,7 @@
       },
       "visual_mnemonic_url": "radicals/pierce.webp",
       "level": 17,
-      "sort_order": 349
+      "sort_order": 348
     },
     {
       "slug": "decide",
@@ -5329,7 +5322,7 @@
       },
       "visual_mnemonic_url": "radicals/decide.webp",
       "level": 18,
-      "sort_order": 350
+      "sort_order": 349
     },
     {
       "slug": "old",
@@ -5344,7 +5337,7 @@
       },
       "visual_mnemonic_url": "radicals/old.webp",
       "level": 18,
-      "sort_order": 351
+      "sort_order": 350
     },
     {
       "slug": "gone",
@@ -5359,7 +5352,7 @@
       },
       "visual_mnemonic_url": "radicals/gone.webp",
       "level": 18,
-      "sort_order": 352
+      "sort_order": 351
     },
     {
       "slug": "dollar",
@@ -5374,7 +5367,7 @@
       },
       "visual_mnemonic_url": "radicals/dollar.webp",
       "level": 18,
-      "sort_order": 353
+      "sort_order": 352
     },
     {
       "slug": "shallow",
@@ -5389,7 +5382,7 @@
       },
       "visual_mnemonic_url": "radicals/shallow.webp",
       "level": 18,
-      "sort_order": 354
+      "sort_order": 353
     },
     {
       "slug": "relax",
@@ -5404,7 +5397,7 @@
       },
       "visual_mnemonic_url": "radicals/relax.webp",
       "level": 18,
-      "sort_order": 355
+      "sort_order": 354
     },
     {
       "slug": "banner",
@@ -5419,7 +5412,7 @@
       },
       "visual_mnemonic_url": "radicals/banner.webp",
       "level": 18,
-      "sort_order": 356
+      "sort_order": 355
     },
     {
       "slug": "grove",
@@ -5434,7 +5427,7 @@
       },
       "visual_mnemonic_url": "radicals/grove.webp",
       "level": 18,
-      "sort_order": 357
+      "sort_order": 356
     },
     {
       "slug": "ability",
@@ -5449,7 +5442,7 @@
       },
       "visual_mnemonic_url": "radicals/ability.webp",
       "level": 18,
-      "sort_order": 358
+      "sort_order": 357
     },
     {
       "slug": "so-it",
@@ -5464,7 +5457,7 @@
       },
       "visual_mnemonic_url": "radicals/so-it.webp",
       "level": 18,
-      "sort_order": 359
+      "sort_order": 358
     },
     {
       "slug": "demand",
@@ -5479,7 +5472,7 @@
       },
       "visual_mnemonic_url": "radicals/demand.webp",
       "level": 18,
-      "sort_order": 360
+      "sort_order": 359
     },
     {
       "slug": "bun-writing",
@@ -5494,7 +5487,7 @@
       },
       "visual_mnemonic_url": "radicals/bun-writing.webp",
       "level": 19,
-      "sort_order": 361
+      "sort_order": 360
     },
     {
       "slug": "jammed-in",
@@ -5509,7 +5502,7 @@
       },
       "visual_mnemonic_url": "radicals/jammed-in.webp",
       "level": 19,
-      "sort_order": 362
+      "sort_order": 361
     },
     {
       "slug": "elder-brother",
@@ -5524,7 +5517,7 @@
       },
       "visual_mnemonic_url": "radicals/elder-brother.webp",
       "level": 19,
-      "sort_order": 363
+      "sort_order": 362
     },
     {
       "slug": "a-marsh",
@@ -5539,7 +5532,7 @@
       },
       "visual_mnemonic_url": "radicals/a-marsh.webp",
       "level": 19,
-      "sort_order": 364
+      "sort_order": 363
     },
     {
       "slug": "mochiiru",
@@ -5554,7 +5547,7 @@
       },
       "visual_mnemonic_url": "radicals/mochiiru.webp",
       "level": 19,
-      "sort_order": 365
+      "sort_order": 364
     },
     {
       "slug": "boat",
@@ -5569,7 +5562,7 @@
       },
       "visual_mnemonic_url": "radicals/boat.webp",
       "level": 19,
-      "sort_order": 366
+      "sort_order": 365
     },
     {
       "slug": "retainer",
@@ -5584,7 +5577,7 @@
       },
       "visual_mnemonic_url": "radicals/retainer.webp",
       "level": 19,
-      "sort_order": 367
+      "sort_order": 366
     },
     {
       "slug": "borough",
@@ -5599,7 +5592,7 @@
       },
       "visual_mnemonic_url": "radicals/borough.webp",
       "level": 19,
-      "sort_order": 368
+      "sort_order": 367
     },
     {
       "slug": "to-fill",
@@ -5614,7 +5607,7 @@
       },
       "visual_mnemonic_url": "radicals/to-fill.webp",
       "level": 19,
-      "sort_order": 369
+      "sort_order": 368
     },
     {
       "slug": "protect",
@@ -5629,7 +5622,7 @@
       },
       "visual_mnemonic_url": "radicals/protect.webp",
       "level": 19,
-      "sort_order": 370
+      "sort_order": 369
     },
     {
       "slug": "chirping-of",
@@ -5644,7 +5637,7 @@
       },
       "visual_mnemonic_url": "radicals/chirping-of.webp",
       "level": 19,
-      "sort_order": 371
+      "sort_order": 370
     },
     {
       "slug": "ladle",
@@ -5659,7 +5652,7 @@
       },
       "visual_mnemonic_url": "radicals/ladle.webp",
       "level": 20,
-      "sort_order": 372
+      "sort_order": 371
     },
     {
       "slug": "lofty",
@@ -5674,7 +5667,7 @@
       },
       "visual_mnemonic_url": "radicals/lofty.webp",
       "level": 20,
-      "sort_order": 373
+      "sort_order": 372
     },
     {
       "slug": "friend",
@@ -5689,7 +5682,7 @@
       },
       "visual_mnemonic_url": "radicals/friend.webp",
       "level": 20,
-      "sort_order": 374
+      "sort_order": 373
     },
     {
       "slug": "plump",
@@ -5704,7 +5697,7 @@
       },
       "visual_mnemonic_url": "radicals/plump.webp",
       "level": 20,
-      "sort_order": 375
+      "sort_order": 374
     },
     {
       "slug": "warrior",
@@ -5719,7 +5712,7 @@
       },
       "visual_mnemonic_url": "radicals/warrior.webp",
       "level": 20,
-      "sort_order": 376
+      "sort_order": 375
     },
     {
       "slug": "portent",
@@ -5734,7 +5727,7 @@
       },
       "visual_mnemonic_url": "radicals/portent.webp",
       "level": 20,
-      "sort_order": 377
+      "sort_order": 376
     },
     {
       "slug": "to-store",
@@ -5749,7 +5742,7 @@
       },
       "visual_mnemonic_url": "radicals/to-store.webp",
       "level": 20,
-      "sort_order": 378
+      "sort_order": 377
     },
     {
       "slug": "assembly",
@@ -5764,7 +5757,7 @@
       },
       "visual_mnemonic_url": "radicals/assembly.webp",
       "level": 20,
-      "sort_order": 379
+      "sort_order": 378
     },
     {
       "slug": "dugout-canoe",
@@ -5779,7 +5772,7 @@
       },
       "visual_mnemonic_url": "radicals/dugout-canoe.webp",
       "level": 20,
-      "sort_order": 380
+      "sort_order": 379
     },
     {
       "slug": "shoot",
@@ -5794,7 +5787,7 @@
       },
       "visual_mnemonic_url": "radicals/shoot.webp",
       "level": 20,
-      "sort_order": 381
+      "sort_order": 380
     },
     {
       "slug": "the-stalk",
@@ -5809,7 +5802,7 @@
       },
       "visual_mnemonic_url": "radicals/the-stalk.webp",
       "level": 20,
-      "sort_order": 382
+      "sort_order": 381
     },
     {
       "slug": "ritual",
@@ -5824,7 +5817,7 @@
       },
       "visual_mnemonic_url": "radicals/ritual.webp",
       "level": 20,
-      "sort_order": 383
+      "sort_order": 382
     },
     {
       "slug": "ma-hook",
@@ -5839,7 +5832,7 @@
       },
       "visual_mnemonic_url": "radicals/ma-hook.webp",
       "level": 21,
-      "sort_order": 384
+      "sort_order": 383
     },
     {
       "slug": "shikigamae",
@@ -5854,7 +5847,7 @@
       },
       "visual_mnemonic_url": "radicals/shikigamae.webp",
       "level": 21,
-      "sort_order": 385
+      "sort_order": 384
     },
     {
       "slug": "people",
@@ -5869,7 +5862,7 @@
       },
       "visual_mnemonic_url": "radicals/people.webp",
       "level": 21,
-      "sort_order": 386
+      "sort_order": 385
     },
     {
       "slug": "halberd",
@@ -5884,7 +5877,7 @@
       },
       "visual_mnemonic_url": "radicals/halberd.webp",
       "level": 21,
-      "sort_order": 387
+      "sort_order": 386
     },
     {
       "slug": "shou-esteem",
@@ -5899,42 +5892,42 @@
       },
       "visual_mnemonic_url": "radicals/shou-esteem.webp",
       "level": 21,
-      "sort_order": 388
+      "sort_order": 387
     },
     {
       "slug": "adjusted",
       "primary_form": "斉",
       "meaning": "adjusted",
       "level": 21,
-      "sort_order": 389
+      "sort_order": 388
     },
     {
       "slug": "happiness",
       "primary_form": "幸",
       "meaning": "happiness",
       "level": 21,
-      "sort_order": 390
+      "sort_order": 389
     },
     {
       "slug": "high-2",
       "primary_form": "尭",
       "meaning": "high",
       "level": 21,
-      "sort_order": 391
+      "sort_order": 390
     },
     {
       "slug": "harm",
       "primary_form": "害",
       "meaning": "harm",
       "level": 21,
-      "sort_order": 392
+      "sort_order": 391
     },
     {
       "slug": "cloud-2",
       "primary_form": "雲",
       "meaning": "rain cloud",
       "level": 21,
-      "sort_order": 393
+      "sort_order": 392
     },
     {
       "slug": "hoko",
@@ -5949,21 +5942,21 @@
       },
       "visual_mnemonic_url": "radicals/hoko.webp",
       "level": 22,
-      "sort_order": 394
+      "sort_order": 393
     },
     {
       "slug": "tile",
       "primary_form": "瓦",
       "meaning": "tile",
       "level": 22,
-      "sort_order": 395
+      "sort_order": 394
     },
     {
       "slug": "same",
       "primary_form": "同",
       "meaning": "same",
       "level": 22,
-      "sort_order": 396
+      "sort_order": 395
     },
     {
       "slug": "put-together",
@@ -5978,21 +5971,21 @@
       },
       "visual_mnemonic_url": "radicals/put-together.webp",
       "level": 22,
-      "sort_order": 397
+      "sort_order": 396
     },
     {
       "slug": "delicious",
       "primary_form": "旨",
       "meaning": "delicious",
       "level": 22,
-      "sort_order": 398
+      "sort_order": 397
     },
     {
       "slug": "early",
       "primary_form": "早",
       "meaning": "early",
       "level": 22,
-      "sort_order": 399
+      "sort_order": 398
     },
     {
       "slug": "style",
@@ -6007,77 +6000,77 @@
       },
       "visual_mnemonic_url": "radicals/style.webp",
       "level": 22,
-      "sort_order": 400
+      "sort_order": 399
     },
     {
       "slug": "intention",
       "primary_form": "志",
       "meaning": "intention",
       "level": 22,
-      "sort_order": 401
+      "sort_order": 400
     },
     {
       "slug": "simple",
       "primary_form": "単",
       "meaning": "simple",
       "level": 22,
-      "sort_order": 402
+      "sort_order": 401
     },
     {
       "slug": "sovereign",
       "primary_form": "帝",
       "meaning": "sovereign",
       "level": 22,
-      "sort_order": 403
+      "sort_order": 402
     },
     {
       "slug": "son",
       "primary_form": "郎",
       "meaning": "son",
       "level": 22,
-      "sort_order": 404
+      "sort_order": 403
     },
     {
       "slug": "to-state",
       "primary_form": "尃",
-      "meaning": "to state to",
+      "meaning": "announcement",
       "level": 22,
-      "sort_order": 405
+      "sort_order": 404
     },
     {
       "slug": "accompany",
       "primary_form": "従",
       "meaning": "accompany",
       "level": 22,
-      "sort_order": 406
+      "sort_order": 405
     },
     {
       "slug": "hemp",
       "primary_form": "麻",
       "meaning": "hemp",
       "level": 22,
-      "sort_order": 407
+      "sort_order": 406
     },
     {
       "slug": "void",
       "primary_form": "虚",
       "meaning": "void",
       "level": 22,
-      "sort_order": 408
+      "sort_order": 407
     },
     {
       "slug": "salt",
       "primary_form": "鹵",
       "meaning": "salt",
       "level": 22,
-      "sort_order": 409
+      "sort_order": 408
     },
     {
       "slug": "restore",
       "primary_form": "復",
       "meaning": "restore",
       "level": 22,
-      "sort_order": 410
+      "sort_order": 409
     },
     {
       "slug": "tsutsumu",
@@ -6092,19 +6085,19 @@
       },
       "visual_mnemonic_url": "radicals/tsutsumu.webp",
       "level": 23,
-      "sort_order": 411
+      "sort_order": 410
     },
     {
       "slug": "branch",
       "primary_form": "支",
-      "meaning": "branch",
+      "meaning": "support",
       "level": 23,
-      "sort_order": 412
+      "sort_order": 411
     },
     {
       "slug": "head",
       "primary_form": "疋",
-      "meaning": "head",
+      "meaning": "heel",
       "mnemonic_text": "This radical looks like a round head wearing a flat helmet. The head has a big chin and sits alone on a line. It rolled off a shelf. It is just a <radical form=\"疋\">head</radical>.",
       "image_prompt": "A round, bald head with a jutting chin sits alone on a flat shelf line, with no body attached. A flat helmet brim lies across the top of it. The head looks surprised, as if it just rolled off the shelf and stopped there: a <radical>head</radical>.",
       "_meta": {
@@ -6114,12 +6107,19 @@
       },
       "visual_mnemonic_url": "radicals/head.webp",
       "level": 23,
-      "sort_order": 413
+      "sort_order": 412
     },
     {
       "slug": "have-the",
       "primary_form": "申",
-      "meaning": "have the honor to",
+      "meaning": "say humbly",
+      "level": 23,
+      "sort_order": 413
+    },
+    {
+      "slug": "cupped-hands",
+      "primary_form": "𠔉",
+      "meaning": "cupped hands",
       "level": 23,
       "sort_order": 414
     },
@@ -6147,7 +6147,7 @@
     {
       "slug": "for-the",
       "primary_form": "甫",
-      "meaning": "for the first time",
+      "meaning": "debut",
       "level": 23,
       "sort_order": 418
     },
@@ -6159,16 +6159,16 @@
       "sort_order": 419
     },
     {
-      "slug": "inflammation",
-      "primary_form": "炎",
-      "meaning": "inflammation",
+      "slug": "cottage",
+      "primary_form": "舎",
+      "meaning": "cottage",
       "level": 23,
       "sort_order": 420
     },
     {
-      "slug": "cottage",
-      "primary_form": "舎",
-      "meaning": "cottage",
+      "slug": "inflammation",
+      "primary_form": "炎",
+      "meaning": "inflammation",
       "level": 23,
       "sort_order": 421
     },
@@ -6180,65 +6180,65 @@
       "sort_order": 422
     },
     {
-      "slug": "become-fatigued",
-      "primary_form": "劵",
-      "meaning": "become fatigued",
-      "level": 23,
-      "sort_order": 423
-    },
-    {
       "slug": "spring",
       "primary_form": "泉",
       "meaning": "spring",
       "level": 23,
-      "sort_order": 424
+      "sort_order": 423
     },
     {
       "slug": "ghost",
       "primary_form": "鬼",
       "meaning": "ghost",
       "level": 23,
-      "sort_order": 425
+      "sort_order": 424
     },
     {
       "slug": "false",
       "primary_form": "辟",
-      "meaning": "punishment",
+      "meaning": "banishment",
       "level": 23,
-      "sort_order": 426
+      "sort_order": 425
     },
     {
       "slug": "long-time",
       "primary_form": "久",
       "meaning": "long time",
       "level": 24,
-      "sort_order": 427
+      "sort_order": 426
     },
     {
       "slug": "one-sided",
       "primary_form": "片",
       "meaning": "one-sided",
       "level": 24,
-      "sort_order": 428
+      "sort_order": 427
     },
     {
       "slug": "seduce",
       "primary_form": "召",
-      "meaning": "seduce",
+      "meaning": "summon",
       "level": 24,
-      "sort_order": 429
+      "sort_order": 428
     },
     {
       "slug": "tiger-spots",
       "primary_form": "虍",
       "meaning": "tiger spots",
       "level": 24,
-      "sort_order": 430
+      "sort_order": 429
     },
     {
       "slug": "file",
       "primary_form": "列",
       "meaning": "file",
+      "level": 24,
+      "sort_order": 430
+    },
+    {
+      "slug": "many",
+      "primary_form": "多",
+      "meaning": "many",
       "level": 24,
       "sort_order": 431
     },
@@ -6367,102 +6367,95 @@
       "sort_order": 443
     },
     {
-      "slug": "many",
-      "primary_form": "多",
-      "meaning": "many",
-      "level": 25,
-      "sort_order": 444
-    },
-    {
       "slug": "ego",
       "primary_form": "我",
       "meaning": "ego",
       "level": 25,
-      "sort_order": 445
+      "sort_order": 444
     },
     {
       "slug": "clear",
       "primary_form": "奐",
       "meaning": "clear",
       "level": 25,
-      "sort_order": 446
+      "sort_order": 445
     },
     {
       "slug": "must-not",
       "primary_form": "莫",
-      "meaning": "must not",
+      "meaning": "sunset",
       "level": 25,
-      "sort_order": 447
+      "sort_order": 446
     },
     {
       "slug": "skeleton",
       "primary_form": "骨",
       "meaning": "skeleton",
       "level": 25,
-      "sort_order": 448
+      "sort_order": 447
     },
     {
       "slug": "wide-2",
       "primary_form": "曼",
       "meaning": "mandala",
       "level": 25,
-      "sort_order": 449
+      "sort_order": 448
     },
     {
       "slug": "dance",
       "primary_form": "舞",
       "meaning": "dance",
       "level": 25,
-      "sort_order": 450
+      "sort_order": 449
     },
     {
       "slug": "turn-into",
       "primary_form": "成",
       "meaning": "turn into",
       "level": 26,
-      "sort_order": 451
+      "sort_order": 450
     },
     {
       "slug": "prefecture",
       "primary_form": "県",
       "meaning": "prefecture",
       "level": 26,
-      "sort_order": 452
+      "sort_order": 451
     },
     {
       "slug": "unfold",
       "primary_form": "展",
       "meaning": "unfold",
       "level": 26,
-      "sort_order": 453
+      "sort_order": 452
     },
     {
       "slug": "blame",
       "primary_form": "責",
       "meaning": "blame",
       "level": 26,
-      "sort_order": 454
+      "sort_order": 453
     },
     {
       "slug": "interval",
       "primary_form": "間",
       "meaning": "interval",
       "level": 26,
-      "sort_order": 455
+      "sort_order": 454
     },
     {
       "slug": "idea",
       "primary_form": "意",
       "meaning": "idea",
       "level": 26,
-      "sort_order": 456
+      "sort_order": 455
     },
     {
       "slug": "curving-river",
       "primary_form": "巛",
       "meaning": "curving river",
       "level": 27,
-      "sort_order": 457
+      "sort_order": 456
     },
     {
       "slug": "nun",
@@ -6476,6 +6469,13 @@
         "review_status": "reviewed"
       },
       "visual_mnemonic_url": "radicals/nun.webp",
+      "level": 27,
+      "sort_order": 457
+    },
+    {
+      "slug": "both",
+      "primary_form": "両",
+      "meaning": "both",
       "level": 27,
       "sort_order": 458
     },
@@ -6501,53 +6501,46 @@
       "sort_order": 461
     },
     {
-      "slug": "sign-of-5",
-      "primary_form": "寅",
-      "meaning": "sign of the tiger",
-      "level": 27,
-      "sort_order": 462
-    },
-    {
       "slug": "sword",
       "primary_form": "戠",
       "meaning": "war cry",
       "level": 27,
-      "sort_order": 463
+      "sort_order": 462
     },
     {
       "slug": "to-measure",
       "primary_form": "蒦",
-      "meaning": "to measure",
+      "meaning": "grab",
       "level": 27,
-      "sort_order": 464
+      "sort_order": 463
     },
     {
-      "slug": "9th-calendar",
-      "primary_form": "壬",
-      "meaning": "9th calendar sign",
+      "slug": "to-join",
+      "primary_form": "丩",
+      "meaning": "vine",
       "level": 28,
-      "sort_order": 465
+      "sort_order": 464
     },
     {
       "slug": "mysterious",
       "primary_form": "玄",
       "meaning": "mysterious",
       "level": 28,
-      "sort_order": 466
+      "sort_order": 465
     },
     {
       "slug": "thirty",
       "primary_form": "丗",
       "meaning": "thirty",
       "level": 28,
-      "sort_order": 467
+      "sort_order": 466
     },
     {
       "slug": "invariably",
       "primary_form": "必",
-      "meaning": "invariably",
+      "meaning": "certain",
       "level": 28,
-      "sort_order": 468
+      "sort_order": 467
     },
     {
       "slug": "allot",
@@ -6562,26 +6555,33 @@
       },
       "visual_mnemonic_url": "radicals/allot.webp",
       "level": 28,
-      "sort_order": 469
+      "sort_order": 468
     },
     {
       "slug": "disobedient",
       "primary_form": "屰",
       "meaning": "disobedient",
       "level": 28,
-      "sort_order": 470
+      "sort_order": 469
     },
     {
-      "slug": "both",
-      "primary_form": "両",
-      "meaning": "both",
+      "slug": "sign-of-5",
+      "primary_form": "寅",
+      "meaning": "sign of the tiger",
       "level": 28,
-      "sort_order": 471
+      "sort_order": 470
     },
     {
       "slug": "kneel",
       "primary_form": "㔾",
       "meaning": "kneel",
+      "level": 29,
+      "sort_order": 471
+    },
+    {
+      "slug": "9th-calendar",
+      "primary_form": "壬",
+      "meaning": "carrying pole",
       "level": 29,
       "sort_order": 472
     },
@@ -6600,81 +6600,74 @@
       "sort_order": 474
     },
     {
-      "slug": "hill",
-      "primary_form": "丘",
-      "meaning": "hill",
-      "level": 29,
-      "sort_order": 475
-    },
-    {
       "slug": "to-cut",
       "primary_form": "𢦏",
-      "meaning": "to cut",
+      "meaning": "chop",
       "level": 29,
-      "sort_order": 476
+      "sort_order": 475
     },
     {
       "slug": "color",
       "primary_form": "色",
       "meaning": "color",
       "level": 29,
-      "sort_order": 477
+      "sort_order": 476
     },
     {
       "slug": "descendants",
       "primary_form": "昆",
       "meaning": "descendants",
       "level": 29,
-      "sort_order": 478
+      "sort_order": 477
     },
     {
       "slug": "fast",
       "primary_form": "亟",
       "meaning": "fast",
       "level": 29,
-      "sort_order": 479
+      "sort_order": 478
     },
     {
       "slug": "shining",
       "primary_form": "昭",
       "meaning": "shining",
       "level": 29,
+      "sort_order": 479
+    },
+    {
+      "slug": "employee",
+      "primary_form": "員",
+      "meaning": "employee",
+      "level": 29,
       "sort_order": 480
-    },
-    {
-      "slug": "expert",
-      "primary_form": "師",
-      "meaning": "expert",
-      "level": 29,
-      "sort_order": 481
-    },
-    {
-      "slug": "inn",
-      "primary_form": "宿",
-      "meaning": "inn",
-      "level": 29,
-      "sort_order": 482
     },
     {
       "slug": "commonplace",
       "primary_form": "凡",
       "meaning": "commonplace",
       "level": 30,
-      "sort_order": 483
+      "sort_order": 481
+    },
+    {
+      "slug": "hill",
+      "primary_form": "丘",
+      "meaning": "hilltop",
+      "level": 30,
+      "sort_order": 482
     },
     {
       "slug": "rump",
       "primary_form": "禸",
       "meaning": "rump",
       "level": 30,
-      "sort_order": 484
+      "sort_order": 483
     },
     {
       "slug": "joined-forces",
       "primary_form": "劦",
       "meaning": "joined forces",
       "level": 30,
-      "sort_order": 485
+      "sort_order": 484
     },
     {
       "slug": "robust",
@@ -6689,70 +6682,70 @@
       },
       "visual_mnemonic_url": "radicals/robust.webp",
       "level": 30,
-      "sort_order": 486
+      "sort_order": 485
     },
     {
       "slug": "help",
       "primary_form": "丞",
-      "meaning": "help",
+      "meaning": "rescue",
       "level": 30,
-      "sort_order": 487
+      "sort_order": 486
     },
     {
       "slug": "revelation",
       "primary_form": "告",
       "meaning": "revelation",
       "level": 30,
-      "sort_order": 488
+      "sort_order": 487
     },
     {
       "slug": "endure",
       "primary_form": "忍",
       "meaning": "endure",
       "level": 30,
-      "sort_order": 489
-    },
-    {
-      "slug": "employee",
-      "primary_form": "員",
-      "meaning": "employee",
-      "level": 30,
-      "sort_order": 490
+      "sort_order": 488
     },
     {
       "slug": "ballot",
       "primary_form": "票",
       "meaning": "ballot",
       "level": 30,
-      "sort_order": 491
+      "sort_order": 489
+    },
+    {
+      "slug": "inn",
+      "primary_form": "宿",
+      "meaning": "inn",
+      "level": 30,
+      "sort_order": 490
     },
     {
       "slug": "exchange-2",
       "primary_form": "替",
       "meaning": "swap",
       "level": 30,
-      "sort_order": 492
+      "sort_order": 491
     },
     {
       "slug": "outburst",
       "primary_form": "暴",
       "meaning": "outburst",
       "level": 30,
-      "sort_order": 493
+      "sort_order": 492
     },
     {
       "slug": "noon",
       "primary_form": "午",
       "meaning": "noon",
       "level": 31,
-      "sort_order": 494
+      "sort_order": 493
     },
     {
       "slug": "even",
       "primary_form": "平",
       "meaning": "even",
       "level": 31,
-      "sort_order": 495
+      "sort_order": 494
     },
     {
       "slug": "walk-slowly",
@@ -6767,19 +6760,26 @@
       },
       "visual_mnemonic_url": "radicals/walk-slowly.webp",
       "level": 31,
-      "sort_order": 496
+      "sort_order": 495
     },
     {
       "slug": "display",
       "primary_form": "呈",
       "meaning": "display",
       "level": 31,
-      "sort_order": 497
+      "sort_order": 496
     },
     {
       "slug": "set-free",
       "primary_form": "放",
       "meaning": "set free",
+      "level": 31,
+      "sort_order": 497
+    },
+    {
+      "slug": "tremendously",
+      "primary_form": "甚",
+      "meaning": "tremendously",
       "level": 31,
       "sort_order": 498
     },
@@ -6827,25 +6827,11 @@
       "sort_order": 503
     },
     {
-      "slug": "dispatch",
-      "primary_form": "遣",
-      "meaning": "dispatch",
-      "level": 31,
-      "sort_order": 504
-    },
-    {
       "slug": "public",
       "primary_form": "公",
       "meaning": "public",
       "level": 32,
-      "sort_order": 505
-    },
-    {
-      "slug": "cupped-hands",
-      "primary_form": "𠔉",
-      "meaning": "cupped hands",
-      "level": 32,
-      "sort_order": 506
+      "sort_order": 504
     },
     {
       "slug": "and-yet",
@@ -6860,204 +6846,203 @@
       },
       "visual_mnemonic_url": "radicals/and-yet.webp",
       "level": 32,
-      "sort_order": 507
+      "sort_order": 505
     },
     {
       "slug": "punish",
       "primary_form": "刑",
       "meaning": "punish",
       "level": 32,
-      "sort_order": 508
+      "sort_order": 506
     },
     {
       "slug": "give",
       "primary_form": "呉",
       "meaning": "give",
       "level": 32,
-      "sort_order": 509
+      "sort_order": 507
     },
     {
       "slug": "mister",
       "primary_form": "君",
       "meaning": "mister",
       "level": 32,
-      "sort_order": 510
+      "sort_order": 508
+    },
+    {
+      "slug": "night",
+      "primary_form": "夜",
+      "meaning": "night",
+      "level": 32,
+      "sort_order": 509
     },
     {
       "slug": "drum-stand",
       "primary_form": "壴",
       "meaning": "drum stand",
       "level": 32,
-      "sort_order": 511
+      "sort_order": 510
     },
     {
       "slug": "do",
       "primary_form": "為",
       "meaning": "do",
       "level": 32,
+      "sort_order": 511
+    },
+    {
+      "slug": "previously",
+      "primary_form": "既",
+      "meaning": "previously",
+      "level": 32,
       "sort_order": 512
     },
     {
       "slug": "fuel-used",
       "primary_form": "尞",
-      "meaning": "fuel used for sacrifices",
+      "meaning": "bonfire",
       "level": 32,
       "sort_order": 513
+    },
+    {
+      "slug": "dispatch",
+      "primary_form": "遣",
+      "meaning": "dispatch",
+      "level": 32,
+      "sort_order": 514
     },
     {
       "slug": "oversee",
       "primary_form": "監",
       "meaning": "oversee",
       "level": 32,
-      "sort_order": 514
+      "sort_order": 515
+    },
+    {
+      "slug": "storehouse",
+      "primary_form": "蔵",
+      "meaning": "storehouse",
+      "level": 32,
+      "sort_order": 516
     },
     {
       "slug": "from",
       "primary_form": "乃",
-      "meaning": "from",
+      "meaning": "staircase",
       "level": 33,
-      "sort_order": 515
+      "sort_order": 517
     },
     {
       "slug": "pig-s",
       "primary_form": "彑",
       "meaning": "pig's head",
       "level": 33,
-      "sort_order": 516
+      "sort_order": 518
     },
     {
       "slug": "crooked-leg",
       "primary_form": "尢",
       "meaning": "crooked leg",
       "level": 33,
-      "sort_order": 517
+      "sort_order": 519
+    },
+    {
+      "slug": "part",
+      "primary_form": "分",
+      "meaning": "part",
+      "level": 33,
+      "sort_order": 520
     },
     {
       "slug": "sign-of-2",
       "primary_form": "亥",
       "meaning": "sign of the hog",
       "level": 33,
-      "sort_order": 518
+      "sort_order": 521
     },
     {
       "slug": "some",
       "primary_form": "或",
       "meaning": "some",
       "level": 33,
-      "sort_order": 519
-    },
-    {
-      "slug": "night",
-      "primary_form": "夜",
-      "meaning": "night",
-      "level": 33,
-      "sort_order": 520
-    },
-    {
-      "slug": "tremendously",
-      "primary_form": "甚",
-      "meaning": "tremendously",
-      "level": 33,
-      "sort_order": 521
-    },
-    {
-      "slug": "wholesale",
-      "primary_form": "卸",
-      "meaning": "wholesale",
-      "level": 33,
       "sort_order": 522
-    },
-    {
-      "slug": "kuro",
-      "primary_form": "黒",
-      "meaning": "black",
-      "mnemonic_text": "This radical is made of <part form=\"里\">village</part> and <part form=\"灬\">fire (bottom)</part>. A big <part form=\"灬\">fire</part> burns under a small <part form=\"里\">village</part>. The smoke turns every house <radical form=\"黒\">black</radical>.",
-      "image_prompt": "A small village of houses with fields sits in the upper part of the picture. Right below it, four big flames of a fire burn. Thick smoke rises through the village, and every house and roof is covered in soot, completely <radical>black</radical>.",
-      "_meta": {
-        "generator_model": "claude-web",
-        "prompt_version": "1",
-        "review_status": "reviewed"
-      },
-      "visual_mnemonic_url": "radicals/kuro.webp",
-      "level": 33,
-      "sort_order": 523
     },
     {
       "slug": "prize",
       "primary_form": "賞",
       "meaning": "prize",
       "level": 33,
-      "sort_order": 524
+      "sort_order": 523
     },
     {
-      "slug": "storehouse",
-      "primary_form": "蔵",
-      "meaning": "storehouse",
-      "level": 33,
-      "sort_order": 525
-    },
-    {
-      "slug": "part",
-      "primary_form": "分",
-      "meaning": "part",
+      "slug": "wide",
+      "primary_form": "広",
+      "meaning": "wide",
       "level": 34,
-      "sort_order": 526
+      "sort_order": 524
     },
     {
       "slug": "left",
       "primary_form": "左",
       "meaning": "left",
       "level": 34,
-      "sort_order": 527
-    },
-    {
-      "slug": "come",
-      "primary_form": "耒",
-      "meaning": "come",
-      "level": 34,
-      "sort_order": 528
+      "sort_order": 525
     },
     {
       "slug": "death",
       "primary_form": "死",
       "meaning": "death",
       "level": 34,
-      "sort_order": 529
+      "sort_order": 526
     },
     {
       "slug": "spine",
       "primary_form": "呂",
       "meaning": "spine",
       "level": 34,
-      "sort_order": 530
+      "sort_order": 527
     },
     {
       "slug": "level",
       "primary_form": "扁",
       "meaning": "level",
       "level": 34,
-      "sort_order": 531
+      "sort_order": 528
+    },
+    {
+      "slug": "wholesale",
+      "primary_form": "卸",
+      "meaning": "wholesale",
+      "level": 34,
+      "sort_order": 529
     },
     {
       "slug": "name-of",
       "primary_form": "禹",
-      "meaning": "emperor Yu",
+      "meaning": "caged insect",
       "level": 34,
-      "sort_order": 532
+      "sort_order": 530
+    },
+    {
+      "slug": "guest",
+      "primary_form": "客",
+      "meaning": "guest",
+      "level": 34,
+      "sort_order": 531
     },
     {
       "slug": "godown",
       "primary_form": "倉",
-      "meaning": "godown",
+      "meaning": "warehouse",
       "level": 34,
-      "sort_order": 533
+      "sort_order": 532
     },
     {
       "slug": "tripod",
       "primary_form": "鬲",
       "meaning": "tripod",
       "level": 34,
-      "sort_order": 534
+      "sort_order": 533
     },
     {
       "slug": "uo",
@@ -7072,14 +7057,14 @@
       },
       "visual_mnemonic_url": "radicals/uo.webp",
       "level": 34,
-      "sort_order": 535
+      "sort_order": 534
     },
     {
       "slug": "deer",
       "primary_form": "鹿",
       "meaning": "deer",
       "level": 34,
-      "sort_order": 536
+      "sort_order": 535
     },
     {
       "slug": "flat-top",
@@ -7094,147 +7079,134 @@
       },
       "visual_mnemonic_url": "radicals/flat-top.webp",
       "level": 35,
-      "sort_order": 537
+      "sort_order": 536
     },
     {
       "slug": "soldier",
       "primary_form": "卆",
       "meaning": "ninety",
       "level": 35,
-      "sort_order": 538
+      "sort_order": 537
     },
     {
       "slug": "barracks",
       "primary_form": "屯",
       "meaning": "barracks",
       "level": 35,
-      "sort_order": 539
+      "sort_order": 538
     },
     {
       "slug": "old-times",
       "primary_form": "旧",
       "meaning": "old times",
       "level": 35,
-      "sort_order": 540
+      "sort_order": 539
     },
     {
       "slug": "exit",
       "primary_form": "出",
       "meaning": "exit",
       "level": 35,
+      "sort_order": 540
+    },
+    {
+      "slug": "come",
+      "primary_form": "耒",
+      "meaning": "plow",
+      "level": 35,
       "sort_order": 541
-    },
-    {
-      "slug": "wide",
-      "primary_form": "広",
-      "meaning": "wide",
-      "level": 35,
-      "sort_order": 542
-    },
-    {
-      "slug": "span",
-      "primary_form": "亘",
-      "meaning": "span",
-      "level": 35,
-      "sort_order": 543
     },
     {
       "slug": "excel",
       "primary_form": "秀",
       "meaning": "excel",
       "level": 35,
-      "sort_order": 544
-    },
-    {
-      "slug": "previously",
-      "primary_form": "既",
-      "meaning": "previously",
-      "level": 35,
-      "sort_order": 545
-    },
-    {
-      "slug": "climate",
-      "primary_form": "候",
-      "meaning": "climate",
-      "level": 35,
-      "sort_order": 546
+      "sort_order": 542
     },
     {
       "slug": "sash",
       "primary_form": "帯",
       "meaning": "sash",
       "level": 35,
-      "sort_order": 547
+      "sort_order": 543
     },
     {
-      "slug": "time",
-      "primary_form": "頃",
-      "meaning": "time",
+      "slug": "kuro",
+      "primary_form": "黒",
+      "meaning": "black",
+      "mnemonic_text": "This radical is made of <part form=\"里\">village</part> and <part form=\"灬\">fire (bottom)</part>. A big <part form=\"灬\">fire</part> burns under a small <part form=\"里\">village</part>. The smoke turns every house <radical form=\"黒\">black</radical>.",
+      "image_prompt": "A small village of houses with fields sits in the upper part of the picture. Right below it, four big flames of a fire burn. Thick smoke rises through the village, and every house and roof is covered in soot, completely <radical>black</radical>.",
+      "_meta": {
+        "generator_model": "claude-web",
+        "prompt_version": "1",
+        "review_status": "reviewed"
+      },
+      "visual_mnemonic_url": "radicals/kuro.webp",
       "level": 35,
-      "sort_order": 548
+      "sort_order": 544
     },
     {
       "slug": "home-town",
       "primary_form": "郷",
       "meaning": "home town",
       "level": 35,
-      "sort_order": 549
+      "sort_order": 545
     },
     {
       "slug": "scenery",
       "primary_form": "景",
       "meaning": "scenery",
       "level": 35,
-      "sort_order": 550
-    },
-    {
-      "slug": "to-join",
-      "primary_form": "丩",
-      "meaning": "vine",
-      "level": 36,
-      "sort_order": 551
+      "sort_order": 546
     },
     {
       "slug": "dispose",
       "primary_form": "処",
       "meaning": "dispose",
       "level": 36,
-      "sort_order": 552
+      "sort_order": 547
+    },
+    {
+      "slug": "span",
+      "primary_form": "亘",
+      "meaning": "span",
+      "level": 36,
+      "sort_order": 548
     },
     {
       "slug": "boast",
       "primary_form": "夸",
       "meaning": "boast",
       "level": 36,
-      "sort_order": 553
+      "sort_order": 549
     },
     {
       "slug": "fold",
       "primary_form": "折",
       "meaning": "fold",
       "level": 36,
-      "sort_order": 554
-    },
-    {
-      "slug": "in-front",
-      "primary_form": "前",
-      "meaning": "in front",
-      "level": 36,
-      "sort_order": 555
+      "sort_order": 550
     },
     {
       "slug": "house",
       "primary_form": "家",
       "meaning": "house",
       "level": 36,
-      "sort_order": 556
+      "sort_order": 551
+    },
+    {
+      "slug": "time",
+      "primary_form": "頃",
+      "meaning": "time",
+      "level": 36,
+      "sort_order": 552
     },
     {
       "slug": "of",
       "primary_form": "之",
-      "meaning": "of",
+      "meaning": "zigzag",
       "level": 37,
-      "sort_order": 557
+      "sort_order": 553
     },
     {
       "slug": "melon",
@@ -7249,337 +7221,322 @@
       },
       "visual_mnemonic_url": "radicals/melon.webp",
       "level": 37,
-      "sort_order": 558
+      "sort_order": 554
     },
     {
       "slug": "cause",
       "primary_form": "因",
       "meaning": "cause",
       "level": 37,
-      "sort_order": 559
-    },
-    {
-      "slug": "ashes",
-      "primary_form": "灰",
-      "meaning": "ashes",
-      "level": 37,
-      "sort_order": 560
+      "sort_order": 555
     },
     {
       "slug": "responsibility",
       "primary_form": "任",
       "meaning": "responsibility",
       "level": 37,
-      "sort_order": 561
-    },
-    {
-      "slug": "yield",
-      "primary_form": "屈",
-      "meaning": "yield",
-      "level": 37,
-      "sort_order": 562
+      "sort_order": 556
     },
     {
       "slug": "this",
       "primary_form": "兹",
       "meaning": "this",
       "level": 37,
-      "sort_order": 563
+      "sort_order": 557
     },
     {
-      "slug": "departure",
-      "primary_form": "発",
-      "meaning": "departure",
+      "slug": "in-front",
+      "primary_form": "前",
+      "meaning": "in front",
       "level": 37,
-      "sort_order": 564
+      "sort_order": 558
     },
     {
       "slug": "need",
       "primary_form": "要",
       "meaning": "need",
       "level": 37,
-      "sort_order": 565
+      "sort_order": 559
     },
     {
       "slug": "divination",
       "primary_form": "彖",
       "meaning": "boar",
       "level": 37,
-      "sort_order": 566
-    },
-    {
-      "slug": "guest",
-      "primary_form": "客",
-      "meaning": "guest",
-      "level": 37,
-      "sort_order": 567
+      "sort_order": 560
     },
     {
       "slug": "marking-line",
       "primary_form": "絜",
       "meaning": "marking line",
       "level": 37,
-      "sort_order": 568
+      "sort_order": 561
     },
     {
       "slug": "concerning",
       "primary_form": "就",
       "meaning": "concerning",
       "level": 37,
-      "sort_order": 569
+      "sort_order": 562
     },
     {
       "slug": "round-2",
       "primary_form": "丸",
       "meaning": "round",
       "level": 38,
-      "sort_order": 570
+      "sort_order": 563
     },
     {
       "slug": "name-of-2",
       "primary_form": "氐",
-      "meaning": "name of an ancient tribe",
+      "meaning": "foundation",
       "level": 38,
-      "sort_order": 571
+      "sort_order": 564
     },
     {
       "slug": "you",
       "primary_form": "尓",
       "meaning": "you",
       "level": 38,
-      "sort_order": 572
+      "sort_order": 565
     },
     {
-      "slug": "male",
-      "primary_form": "男",
-      "meaning": "male",
+      "slug": "protection",
+      "primary_form": "戍",
+      "meaning": "sentry",
       "level": 38,
-      "sort_order": 573
+      "sort_order": 566
+    },
+    {
+      "slug": "ashes",
+      "primary_form": "灰",
+      "meaning": "ashes",
+      "level": 38,
+      "sort_order": 567
     },
     {
       "slug": "instead",
       "primary_form": "却",
       "meaning": "instead",
       "level": 38,
-      "sort_order": 574
+      "sort_order": 568
+    },
+    {
+      "slug": "yield",
+      "primary_form": "屈",
+      "meaning": "yield",
+      "level": 38,
+      "sort_order": 569
     },
     {
       "slug": "enjoy",
       "primary_form": "享",
       "meaning": "enjoy",
       "level": 38,
-      "sort_order": 575
+      "sort_order": 570
     },
     {
       "slug": "bring-up",
       "primary_form": "育",
       "meaning": "bring up",
       "level": 38,
-      "sort_order": 576
+      "sort_order": 571
     },
     {
       "slug": "empty",
       "primary_form": "空",
       "meaning": "empty",
       "level": 38,
-      "sort_order": 577
+      "sort_order": 572
     },
     {
-      "slug": "cleverness",
-      "primary_form": "敏",
-      "meaning": "cleverness",
+      "slug": "departure",
+      "primary_form": "発",
+      "meaning": "departure",
       "level": 38,
-      "sort_order": 578
+      "sort_order": 573
     },
     {
       "slug": "decorate",
       "primary_form": "賁",
       "meaning": "decorate",
       "level": 38,
-      "sort_order": 579
+      "sort_order": 574
     },
     {
       "slug": "round",
       "primary_form": "睘",
       "meaning": "stare",
       "level": 38,
-      "sort_order": 580
+      "sort_order": 575
     },
     {
       "slug": "path",
       "primary_form": "路",
       "meaning": "path",
       "level": 38,
-      "sort_order": 581
+      "sort_order": 576
     },
     {
       "slug": "gigantic",
       "primary_form": "巨",
       "meaning": "gigantic",
       "level": 39,
-      "sort_order": 582
+      "sort_order": 577
+    },
+    {
+      "slug": "male",
+      "primary_form": "男",
+      "meaning": "male",
+      "level": 39,
+      "sort_order": 578
     },
     {
       "slug": "why",
       "primary_form": "曷",
       "meaning": "why",
       "level": 39,
-      "sort_order": 583
+      "sort_order": 579
     },
     {
       "slug": "roof",
       "primary_form": "屋",
       "meaning": "shop",
       "level": 39,
-      "sort_order": 584
+      "sort_order": 580
     },
     {
       "slug": "south",
       "primary_form": "南",
       "meaning": "south",
       "level": 39,
-      "sort_order": 585
+      "sort_order": 581
     },
     {
       "slug": "livestock",
       "primary_form": "畜",
       "meaning": "livestock",
       "level": 39,
-      "sort_order": 586
+      "sort_order": 582
+    },
+    {
+      "slug": "cleverness",
+      "primary_form": "敏",
+      "meaning": "cleverness",
+      "level": 39,
+      "sort_order": 583
     },
     {
       "slug": "guess",
       "primary_form": "察",
       "meaning": "guess",
       "level": 39,
-      "sort_order": 587
+      "sort_order": 584
     },
     {
       "slug": "dragon-2",
       "primary_form": "龍",
       "meaning": "great dragon",
       "level": 39,
-      "sort_order": 588
+      "sort_order": 585
     },
     {
       "slug": "heavens",
       "primary_form": "天",
       "meaning": "heavens",
       "level": 40,
-      "sort_order": 589
+      "sort_order": 586
     },
     {
       "slug": "guard",
       "primary_form": "守",
       "meaning": "guard",
       "level": 40,
-      "sort_order": 590
-    },
-    {
-      "slug": "laid-waste",
-      "primary_form": "荒",
-      "meaning": "laid waste",
-      "level": 40,
-      "sort_order": 591
+      "sort_order": 587
     },
     {
       "slug": "true",
       "primary_form": "真",
       "meaning": "true",
       "level": 40,
-      "sort_order": 592
+      "sort_order": 588
     },
     {
       "slug": "ward",
       "primary_form": "区",
       "meaning": "ward",
       "level": 41,
-      "sort_order": 593
+      "sort_order": 589
     },
     {
       "slug": "vermilion",
       "primary_form": "朱",
       "meaning": "vermilion",
       "level": 41,
-      "sort_order": 594
+      "sort_order": 590
     },
     {
       "slug": "tin-can",
       "primary_form": "缶",
       "meaning": "tin can",
       "level": 41,
-      "sort_order": 595
+      "sort_order": 591
     },
     {
       "slug": "walk",
       "primary_form": "歩",
       "meaning": "walk",
       "level": 41,
-      "sort_order": 596
+      "sort_order": 592
+    },
+    {
+      "slug": "laid-waste",
+      "primary_form": "荒",
+      "meaning": "laid waste",
+      "level": 41,
+      "sort_order": 593
     },
     {
       "slug": "leader",
       "primary_form": "将",
       "meaning": "leader",
       "level": 41,
-      "sort_order": 597
-    },
-    {
-      "slug": "detain",
-      "primary_form": "留",
-      "meaning": "detain",
-      "level": 41,
-      "sort_order": 598
+      "sort_order": 594
     },
     {
       "slug": "agriculture",
       "primary_form": "農",
       "meaning": "agriculture",
       "level": 41,
-      "sort_order": 599
-    },
-    {
-      "slug": "hakogamae",
-      "primary_form": "匚",
-      "meaning": "box on its side",
-      "mnemonic_text": "This radical looks like a box with a top, a bottom and a left wall, but no right side. The open side faces you. It is a <radical form=\"匚\">box on its side</radical>.",
-      "image_prompt": "A wooden box tipped over so it lies on its side. Its top, bottom and left wall are visible, and the open right side faces the viewer. A hand slides a small parcel straight into it. It is a <radical>box on its side</radical>.",
-      "_meta": {
-        "generator_model": "claude-web",
-        "prompt_version": "1",
-        "review_status": "reviewed"
-      },
-      "visual_mnemonic_url": "radicals/hakogamae.webp",
-      "level": 42,
-      "sort_order": 600
+      "sort_order": 595
     },
     {
       "slug": "heart-bottom",
       "primary_form": "⺗",
       "meaning": "heart (bottom)",
       "level": 42,
-      "sort_order": 601
+      "sort_order": 596
     },
     {
       "slug": "nonplussed",
       "primary_form": "参",
-      "meaning": "nonplussed",
+      "meaning": "participate",
       "level": 42,
-      "sort_order": 602
+      "sort_order": 597
     },
     {
       "slug": "bright",
       "primary_form": "明",
       "meaning": "bright",
       "level": 42,
-      "sort_order": 603
+      "sort_order": 598
     },
     {
       "slug": "determine",
       "primary_form": "定",
       "meaning": "determine",
       "level": 42,
-      "sort_order": 604
+      "sort_order": 599
     },
     {
       "slug": "goods",
@@ -7594,140 +7551,162 @@
       },
       "visual_mnemonic_url": "radicals/goods.webp",
       "level": 42,
-      "sort_order": 605
+      "sort_order": 600
     },
     {
-      "slug": "juvenile",
-      "primary_form": "童",
-      "meaning": "juvenile",
+      "slug": "detain",
+      "primary_form": "留",
+      "meaning": "detain",
       "level": 42,
-      "sort_order": 606
+      "sort_order": 601
     },
     {
       "slug": "ascend",
       "primary_form": "登",
       "meaning": "ascend",
       "level": 42,
-      "sort_order": 607
+      "sort_order": 602
     },
     {
       "slug": "various",
       "primary_form": "諸",
       "meaning": "various",
       "level": 42,
-      "sort_order": 608
+      "sort_order": 603
+    },
+    {
+      "slug": "hakogamae",
+      "primary_form": "匚",
+      "meaning": "box on its side",
+      "mnemonic_text": "This radical looks like a box with a top, a bottom and a left wall, but no right side. The open side faces you. It is a <radical form=\"匚\">box on its side</radical>.",
+      "image_prompt": "A wooden box tipped over so it lies on its side. Its top, bottom and left wall are visible, and the open right side faces the viewer. A hand slides a small parcel straight into it. It is a <radical>box on its side</radical>.",
+      "_meta": {
+        "generator_model": "claude-web",
+        "prompt_version": "1",
+        "review_status": "reviewed"
+      },
+      "visual_mnemonic_url": "radicals/hakogamae.webp",
+      "level": 43,
+      "sort_order": 604
     },
     {
       "slug": "add",
       "primary_form": "加",
       "meaning": "add",
       "level": 43,
-      "sort_order": 609
+      "sort_order": 605
     },
     {
       "slug": "home",
       "primary_form": "宅",
       "meaning": "home",
       "level": 43,
-      "sort_order": 610
+      "sort_order": 606
     },
     {
       "slug": "mount",
       "primary_form": "岡",
       "meaning": "mount",
       "level": 43,
-      "sort_order": 611
+      "sort_order": 607
     },
     {
       "slug": "upright",
       "primary_form": "貞",
       "meaning": "upright",
       "level": 43,
-      "sort_order": 612
+      "sort_order": 608
     },
     {
-      "slug": "carrier",
-      "primary_form": "般",
-      "meaning": "carrier",
+      "slug": "juvenile",
+      "primary_form": "童",
+      "meaning": "juvenile",
       "level": 43,
-      "sort_order": 613
+      "sort_order": 609
     },
     {
       "slug": "be-worn",
       "primary_form": "敝",
       "meaning": "be worn-out",
       "level": 43,
-      "sort_order": 614
+      "sort_order": 610
     },
     {
       "slug": "virtuous",
       "primary_form": "善",
       "meaning": "virtuous",
       "level": 43,
-      "sort_order": 615
+      "sort_order": 611
     },
     {
       "slug": "employ",
       "primary_form": "雇",
       "meaning": "employ",
       "level": 43,
-      "sort_order": 616
+      "sort_order": 612
     },
     {
       "slug": "soldier-2",
       "primary_form": "兵",
       "meaning": "soldier",
       "level": 44,
-      "sort_order": 617
+      "sort_order": 613
     },
     {
       "slug": "net-2",
       "primary_form": "罔",
       "meaning": "fishing net",
       "level": 44,
-      "sort_order": 618
+      "sort_order": 614
     },
     {
       "slug": "dragon",
       "primary_form": "竜",
       "meaning": "dragon",
       "level": 44,
-      "sort_order": 619
+      "sort_order": 615
+    },
+    {
+      "slug": "carrier",
+      "primary_form": "般",
+      "meaning": "carrier",
+      "level": 44,
+      "sort_order": 616
     },
     {
       "slug": "office",
       "primary_form": "曹",
       "meaning": "office",
       "level": 44,
-      "sort_order": 620
+      "sort_order": 617
     },
     {
       "slug": "commoner",
       "primary_form": "庶",
       "meaning": "commoner",
       "level": 44,
-      "sort_order": 621
+      "sort_order": 618
     },
     {
       "slug": "doubt",
       "primary_form": "疑",
       "meaning": "doubt",
       "level": 44,
-      "sort_order": 622
+      "sort_order": 619
+    },
+    {
+      "slug": "village-streamer",
+      "primary_form": "乡",
+      "meaning": "village streamer",
+      "level": 45,
+      "sort_order": 620
     },
     {
       "slug": "concave",
       "primary_form": "凹",
       "meaning": "concave",
       "level": 45,
-      "sort_order": 623
-    },
-    {
-      "slug": "commandment",
-      "primary_form": "戒",
-      "meaning": "commandment",
-      "level": 45,
-      "sort_order": 624
+      "sort_order": 621
     },
     {
       "slug": "extend",
@@ -7742,140 +7721,140 @@
       },
       "visual_mnemonic_url": "radicals/extend.webp",
       "level": 45,
-      "sort_order": 625
-    },
-    {
-      "slug": "uncommon",
-      "primary_form": "異",
-      "meaning": "uncommon",
-      "level": 45,
-      "sort_order": 626
+      "sort_order": 622
     },
     {
       "slug": "revered",
       "primary_form": "尊",
       "meaning": "revered",
       "level": 45,
-      "sort_order": 627
-    },
-    {
-      "slug": "village-streamer",
-      "primary_form": "乡",
-      "meaning": "village streamer",
-      "level": 46,
-      "sort_order": 628
+      "sort_order": 623
     },
     {
       "slug": "the-fore",
       "primary_form": "厷",
       "meaning": "the fore-arm",
       "level": 46,
-      "sort_order": 629
+      "sort_order": 624
     },
     {
       "slug": "ray",
       "primary_form": "光",
       "meaning": "ray",
       "level": 46,
-      "sort_order": 630
+      "sort_order": 625
     },
     {
       "slug": "return-2",
       "primary_form": "戻",
       "meaning": "return",
       "level": 46,
-      "sort_order": 631
+      "sort_order": 626
+    },
+    {
+      "slug": "commandment",
+      "primary_form": "戒",
+      "meaning": "commandment",
+      "level": 46,
+      "sort_order": 627
     },
     {
       "slug": "astray",
       "primary_form": "迷",
       "meaning": "astray",
       "level": 46,
-      "sort_order": 632
+      "sort_order": 628
     },
     {
       "slug": "weak",
       "primary_form": "弱",
       "meaning": "weak",
       "level": 46,
-      "sort_order": 633
+      "sort_order": 629
     },
     {
       "slug": "breath",
       "primary_form": "息",
       "meaning": "breath",
       "level": 46,
-      "sort_order": 634
+      "sort_order": 630
     },
     {
       "slug": "lacquer-tree",
       "primary_form": "桼",
       "meaning": "lacquer tree",
       "level": 46,
-      "sort_order": 635
+      "sort_order": 631
     },
     {
       "slug": "5th-calendar",
       "primary_form": "戊",
-      "meaning": "5th calendar sign",
+      "meaning": "hatchet",
       "level": 47,
-      "sort_order": 636
+      "sort_order": 632
+    },
+    {
+      "slug": "uncommon",
+      "primary_form": "異",
+      "meaning": "uncommon",
+      "level": 47,
+      "sort_order": 633
     },
     {
       "slug": "recommend",
       "primary_form": "薦",
       "meaning": "recommend",
       "level": 47,
-      "sort_order": 637
+      "sort_order": 634
     },
     {
       "slug": "tome",
       "primary_form": "冊",
       "meaning": "tome",
       "level": 48,
-      "sort_order": 638
+      "sort_order": 635
     },
     {
       "slug": "consider",
       "primary_form": "考",
       "meaning": "consider",
       "level": 48,
-      "sort_order": 639
+      "sort_order": 636
     },
     {
       "slug": "wish",
       "primary_form": "念",
       "meaning": "wish",
       "level": 48,
-      "sort_order": 640
+      "sort_order": 637
     },
     {
       "slug": "lowly",
       "primary_form": "卑",
       "meaning": "lowly",
       "level": 48,
-      "sort_order": 641
+      "sort_order": 638
     },
     {
       "slug": "task",
       "primary_form": "務",
       "meaning": "task",
       "level": 48,
-      "sort_order": 642
+      "sort_order": 639
     },
     {
       "slug": "regiment",
       "primary_form": "隊",
       "meaning": "regiment",
       "level": 48,
-      "sort_order": 643
+      "sort_order": 640
     },
     {
       "slug": "quantity",
       "primary_form": "量",
       "meaning": "quantity",
       "level": 48,
-      "sort_order": 644
+      "sort_order": 641
     },
     {
       "slug": "the-latter",
@@ -7890,14 +7869,14 @@
       },
       "visual_mnemonic_url": "radicals/the-latter.webp",
       "level": 49,
-      "sort_order": 645
+      "sort_order": 642
     },
     {
       "slug": "to-fly",
       "primary_form": "卂",
-      "meaning": "to fly rapidly",
+      "meaning": "swoop",
       "level": 49,
-      "sort_order": 646
+      "sort_order": 643
     },
     {
       "slug": "tsume",
@@ -7912,63 +7891,63 @@
       },
       "visual_mnemonic_url": "radicals/tsume.webp",
       "level": 49,
-      "sort_order": 647
+      "sort_order": 644
     },
     {
       "slug": "state",
       "primary_form": "州",
       "meaning": "state",
       "level": 49,
-      "sort_order": 648
+      "sort_order": 645
     },
     {
       "slug": "to-dawdle",
       "primary_form": "夌",
       "meaning": "to dawdle",
       "level": 49,
-      "sort_order": 649
-    },
-    {
-      "slug": "ride",
-      "primary_form": "乗",
-      "meaning": "ride",
-      "level": 49,
-      "sort_order": 650
+      "sort_order": 646
     },
     {
       "slug": "stomach",
       "primary_form": "胃",
       "meaning": "stomach",
       "level": 49,
-      "sort_order": 651
+      "sort_order": 647
     },
     {
       "slug": "rapidly",
       "primary_form": "疾",
       "meaning": "rapidly",
       "level": 49,
-      "sort_order": 652
+      "sort_order": 648
     },
     {
       "slug": "religion",
       "primary_form": "宗",
       "meaning": "religion",
       "level": 50,
-      "sort_order": 653
+      "sort_order": 649
+    },
+    {
+      "slug": "ride",
+      "primary_form": "乗",
+      "meaning": "ride",
+      "level": 50,
+      "sort_order": 650
     },
     {
       "slug": "scroll",
       "primary_form": "巻",
       "meaning": "scroll",
       "level": 50,
-      "sort_order": 654
+      "sort_order": 651
     },
     {
       "slug": "shield",
       "primary_form": "盾",
       "meaning": "shield",
       "level": 50,
-      "sort_order": 655
+      "sort_order": 652
     },
     {
       "slug": "takai",
@@ -7983,343 +7962,343 @@
       },
       "visual_mnemonic_url": "radicals/takai.webp",
       "level": 50,
-      "sort_order": 656
+      "sort_order": 653
     },
     {
       "slug": "military-officer",
       "primary_form": "尉",
       "meaning": "military officer",
       "level": 50,
-      "sort_order": 657
+      "sort_order": 654
     },
     {
       "slug": "below",
       "primary_form": "下",
       "meaning": "below",
       "level": 51,
-      "sort_order": 658
+      "sort_order": 655
     },
     {
       "slug": "phantasm",
       "primary_form": "幻",
       "meaning": "phantasm",
       "level": 51,
-      "sort_order": 659
+      "sort_order": 656
     },
     {
       "slug": "equal-2",
       "primary_form": "匹",
       "meaning": "equal",
       "level": 51,
-      "sort_order": 660
+      "sort_order": 657
     },
     {
       "slug": "convex",
       "primary_form": "凸",
       "meaning": "convex",
       "level": 51,
-      "sort_order": 661
+      "sort_order": 658
     },
     {
       "slug": "whole",
       "primary_form": "全",
       "meaning": "whole",
       "level": 51,
-      "sort_order": 662
+      "sort_order": 659
     },
     {
       "slug": "young",
       "primary_form": "若",
       "meaning": "young",
       "level": 51,
-      "sort_order": 663
+      "sort_order": 660
     },
     {
       "slug": "rank",
       "primary_form": "亞",
       "meaning": "rank",
       "level": 51,
-      "sort_order": 664
+      "sort_order": 661
     },
     {
       "slug": "grandchild",
       "primary_form": "孫",
       "meaning": "grandchild",
       "level": 51,
-      "sort_order": 665
+      "sort_order": 662
     },
     {
       "slug": "bountiful",
       "primary_form": "豊",
       "meaning": "bountiful",
       "level": 51,
-      "sort_order": 666
+      "sort_order": 663
     },
     {
       "slug": "possess",
       "primary_form": "有",
       "meaning": "possess",
       "level": 52,
-      "sort_order": 667
+      "sort_order": 664
     },
     {
       "slug": "grade",
       "primary_form": "段",
       "meaning": "grade",
       "level": 52,
-      "sort_order": 668
+      "sort_order": 665
     },
     {
       "slug": "outspokenly",
       "primary_form": "咢",
       "meaning": "outspokenly",
       "level": 52,
-      "sort_order": 669
-    },
-    {
-      "slug": "morning",
-      "primary_form": "朝",
-      "meaning": "morning",
-      "level": 52,
-      "sort_order": 670
+      "sort_order": 666
     },
     {
       "slug": "prohibition",
       "primary_form": "禁",
       "meaning": "prohibition",
       "level": 52,
-      "sort_order": 671
+      "sort_order": 667
     },
     {
       "slug": "trust",
       "primary_form": "頼",
       "meaning": "trust",
       "level": 52,
-      "sort_order": 672
+      "sort_order": 668
     },
     {
       "slug": "sob",
       "primary_form": "旡",
       "meaning": "sob",
       "level": 53,
-      "sort_order": 673
+      "sort_order": 669
     },
     {
       "slug": "know",
       "primary_form": "知",
       "meaning": "know",
       "level": 53,
-      "sort_order": 674
+      "sort_order": 670
+    },
+    {
+      "slug": "morning",
+      "primary_form": "朝",
+      "meaning": "morning",
+      "level": 53,
+      "sort_order": 671
     },
     {
       "slug": "blade",
       "primary_form": "刃",
       "meaning": "blade",
       "level": 54,
-      "sort_order": 675
+      "sort_order": 672
+    },
+    {
+      "slug": "cut",
+      "primary_form": "切",
+      "meaning": "cut",
+      "level": 54,
+      "sort_order": 673
     },
     {
       "slug": "empress",
       "primary_form": "后",
       "meaning": "empress",
       "level": 54,
-      "sort_order": 676
+      "sort_order": 674
     },
     {
       "slug": "profit",
       "primary_form": "利",
       "meaning": "profit",
       "level": 54,
-      "sort_order": 677
+      "sort_order": 675
     },
     {
       "slug": "reside",
       "primary_form": "居",
       "meaning": "reside",
       "level": 54,
-      "sort_order": 678
+      "sort_order": 676
     },
     {
       "slug": "universal",
       "primary_form": "普",
       "meaning": "universal",
       "level": 54,
-      "sort_order": 679
+      "sort_order": 677
     },
     {
       "slug": "indications",
       "primary_form": "徴",
       "meaning": "indications",
       "level": 54,
-      "sort_order": 680
-    },
-    {
-      "slug": "leaping-horse",
-      "primary_form": "駦",
-      "meaning": "leaping horse",
-      "level": 54,
-      "sort_order": 681
-    },
-    {
-      "slug": "cut",
-      "primary_form": "切",
-      "meaning": "cut",
-      "level": 55,
-      "sort_order": 682
+      "sort_order": 678
     },
     {
       "slug": "end-2",
       "primary_form": "末",
       "meaning": "end",
       "level": 55,
-      "sort_order": 683
+      "sort_order": 679
     },
     {
       "slug": "warrior-3",
       "primary_form": "武",
       "meaning": "warrior",
       "level": 55,
-      "sort_order": 684
+      "sort_order": 680
     },
     {
       "slug": "easy",
       "primary_form": "易",
       "meaning": "easy",
       "level": 55,
-      "sort_order": 685
+      "sort_order": 681
     },
     {
       "slug": "favor",
       "primary_form": "恵",
       "meaning": "favor",
       "level": 55,
-      "sort_order": 686
+      "sort_order": 682
     },
     {
       "slug": "truly",
       "primary_form": "亶",
-      "meaning": "truly",
+      "meaning": "granary",
       "level": 55,
-      "sort_order": 687
+      "sort_order": 683
     },
     {
       "slug": "what-2",
       "primary_form": "那",
       "meaning": "what?",
       "level": 56,
-      "sort_order": 688
+      "sort_order": 684
+    },
+    {
+      "slug": "autumn",
+      "primary_form": "秋",
+      "meaning": "autumn",
+      "level": 56,
+      "sort_order": 685
     },
     {
       "slug": "fragrant-herbs",
       "primary_form": "鬯",
       "meaning": "fragrant herbs",
       "level": 56,
-      "sort_order": 689
+      "sort_order": 686
     },
     {
       "slug": "love",
       "primary_form": "愛",
       "meaning": "love",
       "level": 56,
-      "sort_order": 690
+      "sort_order": 687
     },
     {
       "slug": "surface",
       "primary_form": "表",
       "meaning": "surface",
       "level": 57,
-      "sort_order": 691
+      "sort_order": 688
     },
     {
       "slug": "belong",
       "primary_form": "属",
       "meaning": "belong",
       "level": 57,
-      "sort_order": 692
+      "sort_order": 689
     },
     {
       "slug": "snake",
       "primary_form": "豸",
-      "meaning": "snake",
+      "meaning": "badger",
       "level": 58,
-      "sort_order": 693
+      "sort_order": 690
     },
     {
       "slug": "eminent",
       "primary_form": "卓",
       "meaning": "eminent",
       "level": 58,
-      "sort_order": 694
+      "sort_order": 691
     },
     {
       "slug": "beheading",
       "primary_form": "斬",
       "meaning": "beheading",
       "level": 58,
-      "sort_order": 695
+      "sort_order": 692
     },
     {
       "slug": "emotion",
       "primary_form": "感",
       "meaning": "emotion",
       "level": 58,
-      "sort_order": 696
+      "sort_order": 693
     },
     {
       "slug": "jubilation",
       "primary_form": "慶",
       "meaning": "jubilation",
       "level": 58,
-      "sort_order": 697
+      "sort_order": 694
     },
     {
       "slug": "mortar",
       "primary_form": "臼",
       "meaning": "mortar",
       "level": 59,
-      "sort_order": 698
+      "sort_order": 695
     },
     {
       "slug": "rat",
       "primary_form": "鼡",
       "meaning": "rat",
       "level": 59,
-      "sort_order": 699
+      "sort_order": 696
     },
     {
       "slug": "solemn",
       "primary_form": "粛",
       "meaning": "solemn",
       "level": 59,
-      "sort_order": 700
+      "sort_order": 697
     },
     {
       "slug": "char",
       "primary_form": "焦",
       "meaning": "char",
       "level": 59,
-      "sort_order": 701
+      "sort_order": 698
     },
     {
       "slug": "fiber",
       "primary_form": "維",
       "meaning": "fiber",
       "level": 59,
-      "sort_order": 702
+      "sort_order": 699
     },
     {
       "slug": "fell",
       "primary_form": "伐",
       "meaning": "fell",
       "level": 60,
-      "sort_order": 703
+      "sort_order": 700
     },
     {
       "slug": "name",
       "primary_form": "名",
       "meaning": "name",
       "level": 60,
-      "sort_order": 704
+      "sort_order": 701
     }
   ]
 }

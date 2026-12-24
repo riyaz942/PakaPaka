@@ -19,10 +19,11 @@ class Apart(NamedTuple):
 
 
 class Items:
-    def __init__(self, words, matches, index, kanji_set, in_kana=()):
+    def __init__(self, words, matches, index, kanji_set, in_kana=(), spellings=None):
         """words: today's words in teaching order; matches: slug -> entry; kanji_set: the kanji that a word may use;
-        in_kana: entries that the operator teaches in kana."""
+        in_kana: entries that the operator teaches in kana; spellings: entry -> (spelling, reading) that a person chose."""
         self.index, self.kanji_set, self.matches, self.in_kana = index, kanji_set, matches, set(in_kana)
+        self.spellings = spellings or {}
         self._new, self._new_seq = {}, {}  # entry -> the slug of a new word, and back
         self.first, self.apart = {}, {}  # entry -> today's first word; slug -> Apart
         self._spelling = {}              # (form, reading) or form -> key: the word that a beginner knows
@@ -64,10 +65,14 @@ class Items:
         word = self.today(key)
         if key in self.apart:
             return word.form
+        if self.seq(key) in self.spellings:
+            return self.spellings[self.seq(key)][0]
         return self.reading(key) if self.seq(key) in self.in_kana else display_form(word, self.index.entry(self.seq(key)), self.kanji_set)
 
     def reading(self, key):
         word = self.today(key)
+        if key not in self.apart and self.seq(key) in self.spellings:
+            return self.spellings[self.seq(key)][1]
         return word.reading if word else self.index.entry(self.seq(key))["reading"]
 
     def pos(self, key):
@@ -96,7 +101,8 @@ class Items:
 
     def shown(self, name):
         """The item that the list shows as 'ばつ(ばつ)', and not 罰, which only has this reading; or None."""
-        return next((k for e in self.index.by_key(*split_name(name)) if self.name(k := self.key(e["seq"])) == name), None)
+        keys = [self.known(*split_name(name)), *(self.key(e["seq"]) for e in self.index.by_key(*split_name(name)))]  # 返品する has the entry 返品
+        return next((k for k in keys if k and self.name(k) == name), None)
 
     def find(self, form, reading, counter=False):
         """The item with this spelling and reading. With `counter`, a counter comes first: the 本 of ペンを二本 is the

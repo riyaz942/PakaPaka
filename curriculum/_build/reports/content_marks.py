@@ -24,10 +24,10 @@ BUILD = Path(__file__).resolve().parents[1]
 CURRICULUM = BUILD.parent
 sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.path]
 
-from generate_content import grammar_detect, level_check  # noqa: E402
+from generate_content import check_grammar_pool, grammar_detect, level_check  # noqa: E402
 from generate_content.reading_seeds import SEEDS  # noqa: E402
 from generate_content.spans import tokens_with_offsets  # noqa: E402
-from generate_content.validate_mnemonics import radical_tags_outside_parts  # noqa: E402
+from generate_content.validate_mnemonics import _meaning_words, _references, _tagged_spans, radical_tags_outside_parts  # noqa: E402
 from generate_content.validate_readings import build_passage_spans  # noqa: E402
 from levels import MAX_LEVEL, load_ladder  # noqa: E402
 from wordlist import final_checks  # noqa: E402
@@ -43,6 +43,7 @@ MARKS = ("new", "regenerate-retired-link", "regenerate-parts", "regenerate-wrong
          "needs-counting-table", "regenerate-later-word", "regenerate-later-pointer")
 TEST_LEVELS = range(2, 21)  # each of these levels has test passages
 ABOVE, UNDECLARED, UNUSED = "above level", "uses but does not declare", "declares but does not use"  # the problems of a passage
+SMALL_WORDS = set("to be the an of in on for or and with at by from as something someone one".split())
 JAPANESE = re.compile(r"[぀-ヿ㐀-䶿一-鿿々ー]+")
 
 
@@ -67,6 +68,12 @@ def _meanings(item):
 
 def _place(item):
     return item["level"], item["sort_order"]
+
+
+def _story_names_the_card(item, kind):
+    """A story for "to see" still fits the card "to see / watch": it lands on a word that the card shows."""
+    named = [t for f in ("mnemonic_text", "meaning_mnemonic") for t in _tagged_spans(item.get(f) or "", kind)]
+    return bool(named) and all(_references(t, _meaning_words([item["meaning"]]) - SMALL_WORDS) for t in named)
 
 
 def _kanji_marks(item, old, data):
@@ -146,7 +153,7 @@ def content_marks(data) -> dict:
             key, old = f"{kind}:{i['slug']}", data.old.get((kind, i["slug"]))
             if not old or kind == "grammar" or any(i.get(f) for f in CONTENT) or key in waiting:
                 found = [*([] if old else [("new", "")]), *_example_marks(i, words)]
-                if old and old["meaning"] != i["meaning"]:
+                if old and old["meaning"] != i["meaning"] and not _story_names_the_card(i, kind):
                     found.append(("regenerate-meaning", f"the card was \"{old['meaning']}\" and is now \"{i['meaning']}\""))
                 if kind == "kanji":
                     found += _kanji_marks(i, old, data)
@@ -340,7 +347,8 @@ def main(argv=None):
     read = lambda name: json.loads((BUILD / name).read_text(encoding="utf-8"))  # noqa: E731
     ladder = load_ladder()
     gate = {**content_gate(data, marks), **decision_gate(read("jlpt_exceptions.json"), got.missing, data.manifest, cues),
-            **list_gate(got, src.tagger, ladder, data.items, cues), "levels with other counts in the compiled curriculum": database_problems(data.items, args.db)}
+            **list_gate(got, src.tagger, ladder, data.items, cues), "levels with other counts in the compiled curriculum": database_problems(data.items, args.db),
+            "grammar points whose sentences fail the pool check": [f"{slug}: {errors[0]}" for slug, errors in check_grammar_pool.check_level().items() if errors]}
     OUT.write_text(json.dumps({"_about": "Written by reports/content_marks.py. Do not edit.", "marks": marks,
                                "gate": [{"check": name, "count": len(found), "examples": found[:20]} for name, found in gate.items()],
                                "tables": [*review_tables(got, src.tagger, ladder, cues), retired_parts(data)]},

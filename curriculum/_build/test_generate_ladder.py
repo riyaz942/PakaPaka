@@ -129,10 +129,23 @@ class WordItemTest(unittest.TestCase):
         self.assertEqual(set(self.items), set(self.words))
 
     def test_a_word_that_left_and_a_merged_word_are_not_there(self):
-        for slug in ("ryoushuusho", "denwa-suru", "shi-num"):
+        for slug in ("denwa-suru", "shi-num"):
             self.assertNotIn(slug, self.items)
         self.assertNotEqual(self.items["hon"]["level"], None)
         self.assertIn("hon-counter", self.items)
+
+    def test_a_kanji_takes_its_corrected_card(self):
+        item = {"slug": "x", "primary_form": "参", "meaning": "nonplussed", "readings": [{"reading_type": "onyomi", "reading": "さん", "sort_order": 0}, {"reading_type": "kunyomi", "reading": "まい", "sort_order": 1}],
+                "accepted_answers": [{"answer_type": "meaning", "answer_text": "nonplussed", "is_primary": True}, {"answer_type": "reading", "answer_text": "さん"}]}
+        cards = {"参": {"meaning": "participate", "also": ["going"], "onyomi": ["しん", "さん"]}}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(generate, "KANJI_CARDS_PATH", os.path.join(d, "cards.json")):
+            with open(generate.KANJI_CARDS_PATH, "w", encoding="utf-8") as f:
+                json.dump(cards, f)
+            got = generate.apply_kanji_cards([item])[0]
+            self.assertEqual((got["slug"], got["meaning"], [a["answer_text"] for a in got["accepted_answers"]]), ("x", "participate", ["participate", "しん", "going"]))
+            self.assertEqual([(r["reading_type"], r["reading"]) for r in got["readings"]], [("onyomi", "しん"), ("onyomi", "さん"), ("kunyomi", "まい")])
+            with self.assertRaisesRegex(SystemExit, "参"):
+                generate.apply_kanji_cards([])
 
     def test_a_kept_word_keeps_its_content_and_a_new_word_has_none(self):
         self.assertTrue(self.items["taberu"]["meaning_mnemonic"] and self.items["watashi"]["mnemonic_text"])

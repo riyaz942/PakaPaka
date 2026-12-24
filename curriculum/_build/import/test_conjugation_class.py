@@ -15,6 +15,24 @@ for path in (IMPORT_DIR, BUILD_DIR):
 import build_vocab_word_types as bvwt  # noqa: E402
 
 
+class SenseTest(unittest.TestCase):
+    def test_the_card_decides_the_sense(self):
+        senses = [{"pos": ["noun"], "glosses": ["book"]}, {"pos": ["counter"], "glosses": ["counter for long objects"]}]
+        self.assertEqual(bvwt.sense_on_card(senses, "counter for long objects (pens)")["pos"], ["counter"])
+        self.assertEqual(bvwt.sense_on_card(senses, "a card with no gloss")["pos"], ["noun"])
+
+    def test_each_word_has_a_type_that_fits_its_card(self):
+        with open(os.path.join(BUILD_DIR, "vocab_word_types.json"), encoding="utf-8") as f:
+            types = json.load(f)
+        with open(os.path.join(BUILD_DIR, "word_list.json"), encoding="utf-8") as f:
+            words = json.load(f)["words"]
+        self.assertEqual({w["slug"] for w in words} - set(types), set())
+        verb = lambda w: any(t.endswith("verb") and t != "adverb" for t in types[w["slug"]])  # noqa: E731
+        to = lambda w: [p.strip().startswith("to ") for p in w["meaning"].split("/")]  # noqa: E731
+        self.assertEqual([w["form"] for w in words if all(to(w)) and not verb(w)], ["ございます", "それほど", "あんなに"])  # an expression; "to that degree"
+        self.assertEqual([w["form"] for w in words if verb(w) and not any(to(w))], [])
+
+
 class ConjugationClassTest(unittest.TestCase):
     def test_godan_ru(self):
         self.assertEqual(

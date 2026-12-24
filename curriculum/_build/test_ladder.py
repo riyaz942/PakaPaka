@@ -15,7 +15,6 @@ import ladder  # noqa: E402
 from levels import load_ladder  # noqa: E402
 from wordlist import final_checks, testing  # noqa: E402
 
-GOLDEN = Path(BUILD_DIR).parents[1] / ".workbench/level-preview/golden/shopB.json"
 
 # Equal strokes here, so sort_order shows the order of use; STROKES_* vary them.
 KANJI = [
@@ -219,6 +218,7 @@ class LadderTest(unittest.TestCase):
         self.assertEqual(ladder.KANJI_PER_LEVEL[:20], [18, 24, 28] + [30] * 17)
 
 
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class RealLadderTest(unittest.TestCase):
     """ladder.json as ladder.py wrote it."""
     @classmethod
@@ -227,18 +227,21 @@ class RealLadderTest(unittest.TestCase):
         cls.words, cls.ladder = ladder.load_words(cls.kanji), load_ladder()
         cls.level = {s: e["level"] for s, e in cls.ladder["vocabulary"].items()}
 
-    @unittest.skipUnless(GOLDEN.exists(), "needs the saved state of the approved list")
     def test_the_levels_equal_the_approved_list(self):
-        golden = json.loads(GOLDEN.read_text(encoding="utf-8"))
+        golden = testing.golden()
         now = {w["slug"] if w["kept"] else f"seq:{w['seq']}": self.level[w["slug"]] for w in self.words}
         first = lambda levels: {k: lv for k, lv in levels.items() if lv <= 3}  # noqa: E731
         self.assertEqual(first(now), first(golden["w_level"]))
-        moves = {k: now[k] - lv for k, lv in golden["w_level"].items() if k not in testing.LEFT and now[k] != lv}
-        far = {k for k, n in moves.items() if abs(n) > 1}
-        self.assertLessEqual(len(far), 30, sorted(far))  # the added words move the others by one level, and few by more
+        moves = {k: now[k] - lv for k, lv in golden["w_level"].items() if k not in testing.left() and now[k] != lv}
+        # The added words (spec §34) move most of the others by one level or two. The rest were free-slot words of levels 19-27.
+        self.assertGreater(sum(n == 0 for n in (now[k] - lv for k, lv in golden["w_level"].items() if k in now)), 7000)
+        far = {k for k, n in moves.items() if abs(n) > 2}
+        self.assertLessEqual(len(far), 115, sorted(far))
         kanji = {k["form"]: self.ladder["kanji"][k["slug"]]["level"] for k in self.kanji}
-        self.assertEqual({c for c in kanji if kanji[c] != golden["k_level"][c]}, {"堕", "茎"})  # they change places, levels 54 and 55
-        self.assertEqual(Counter(e["level"] for e in self.ladder["radical"].values()), Counter(golden["r_level"].values()))
+        self.assertEqual((set(golden["k_level"]) - set(kanji), set(kanji) - set(golden["k_level"])), ({"戴"}, {"愁"}))
+        moved = {c for c, lv in golden["k_level"].items() if c in kanji and kanji[c] != lv}
+        self.assertEqual({c for c in moved if min(kanji[c], golden["k_level"][c]) <= 20}, set("花連現説良沈鍵"))
+        self.assertEqual({c for c in moved if abs(kanji[c] - golden["k_level"][c]) > 5}, set("井韓販玉賀症肝沈胞粘豆戯雌倣"))
 
     def test_the_sizes_and_the_basic_words(self):
         self.assertEqual(ladder.size_problems(self.level), [])
@@ -247,7 +250,7 @@ class RealLadderTest(unittest.TestCase):
 
     def test_todays_early_words_that_move_past_20_are_named(self):
         tables = {t["id"]: t["rows"] for t in json.loads(Path(ladder.TABLES_PATH).read_text(encoding="utf-8"))["tables"]}
-        self.assertEqual((len(tables["n5-room"]), len(tables["formal-past-20"])), (25, 9))
+        self.assertEqual((len(tables["n5-room"]), len(tables["formal-past-20"])), (27, 11))
         self.assertEqual(ladder.moved_past_20(self.words, self.level, {w["slug"] for w in self.words if f"{w['form']}({w['reading']})" in
                                                                        {r[0] for r in tables["n5-room"]}})[2], [])
 

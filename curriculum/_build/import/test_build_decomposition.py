@@ -16,12 +16,15 @@ sys.path[:0] = [IMPORT_DIR, BUILD_DIR]
 import build_decomposition as bd  # noqa: E402
 import radical_split as rs  # noqa: E402
 import shape_check  # noqa: E402
+from wordlist import testing  # noqa: E402
 
-GOLDEN = Path(BUILD_DIR).parents[1] / ".workbench/level-preview/golden/shopB.json"
-PREVIEW = GOLDEN.parents[1] / "preview.html"
+PREVIEW = Path(BUILD_DIR).parents[1] / ".workbench/level-preview/preview.html"
 MOBILE = Path(BUILD_DIR).parents[1] / "mobile"
 FONT = MOBILE / "node_modules/@expo-google-fonts/noto-sans-jp/500Medium/NotoSansJP_500Medium.ttf"
-DRAWN_BY_THE_DEVICE = set("㑒业乡戋电駦龶龷")  # no bundled font has them; the released app shows them with the device's font
+# The radical review of 24 December 2026 (spec §35): the parts that it corrected, and the radicals that it named again.
+CORRECTED_PARTS = set("感減威笑妖茂抑収拳勝騰舗挿互蒸声眉繊亀縄蝿壺確鶴師候")
+NEW_NAMES = set("召参倉申甫尃尞氐壬戊禹莫𢦏支丞蒦辟卂戍亶豸丘耒必之乃疋㓁广斗")
+DRAWN_BY_THE_DEVICE = set("㑒业乡戋电龶龷")  # no bundled font has them; the released app shows them with the device's font
 HAS_KANJIVG = os.path.exists(rs.KVG_ZIP)
 
 
@@ -107,8 +110,8 @@ class SplitTest(unittest.TestCase):
 
     def test_every_split_accounts_for_every_stroke(self):
         tree, strokes = bd.load_kanjivg()
-        count = {"⺍": 3, "⺤": 4, "⺷": 6, "⺦": 3, "⺗": 4, "㔾": 2, "𠔉": 6, "卂": 3, "业": 5}
-        drawn = {"瞬": 1, "爵": -1}  # 舛 has one stroke more in 瞬, 艮 one less in 爵
+        count = {"⺍": 3, "⺤": 4, "⺷": 6, "⺦": 3, "⺗": 4, "㔾": 2, "𠔉": 6, "卂": 3, "业": 5, "卬": 4, "𢦏": 6, "丩": 2, "𠂤": 6}
+        drawn = {"瞬": 1, "爵": -1, "壺": -1}  # 舛 has one stroke more in 瞬, 艮 one less in 爵, 亞 one less in 壺
         bad = []
         for k, pieces in self.pieces.items():
             split = [p.form for p in pieces]
@@ -132,10 +135,10 @@ class SplitTest(unittest.TestCase):
         folded = {"学": [rs.Piece("小", p.groups) if p.form == "⺍" else p for p in self.natural["学"]]}
         self.assertEqual([(k, form) for k, form, *_ in shape_check.unread(folded, read("shape_reviewed.json"), {})][:1], [("学", "小")])
 
-    @unittest.skipUnless(GOLDEN.exists(), "needs the saved state of the approved list")
     def test_the_splits_equal_the_approved_preview(self):
-        want = json.loads(GOLDEN.read_text(encoding="utf-8"))["dec"]
-        self.assertEqual({k: list(dict.fromkeys(p.form for p in ps)) for k, ps in self.pieces.items()}, want)
+        want = testing.golden()["dec"]
+        got = {k: list(dict.fromkeys(p.form for p in ps)) for k, ps in self.pieces.items()}
+        self.assertEqual({k for k in got if got[k] != want.get(k)}, CORRECTED_PARTS | {"愁"})  # 愁 is new, for 郷愁
 
 
 class DecompositionFileTest(unittest.TestCase):
@@ -151,13 +154,14 @@ class DecompositionFileTest(unittest.TestCase):
         taught = bd.load_authored()
         names = {r["form"]: r["meaning"] for r in self.data["radicals"]}
         self.assertEqual(used, set(names) | (set(taught) & used))
-        self.assertEqual(len(used), 704)
+        self.assertEqual(len(used), 701)
         today = {i["form"]: i["slug"] for i in load_baseline().items if i["kind"] == "radical"}
-        self.assertEqual(len(set(today) - used - {"爿"}), 142)
+        self.assertEqual(len(set(today) - used - {"爿"}), 145)
         slugs = {r["form"]: r["slug"] for r in self.data["radicals"]}
         self.assertEqual({c for c, s in slugs.items() if today.get(c, s) != s}, set())
         self.assertEqual(slugs["⺦"], today["爿"])
 
+    @unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
     def test_every_radical_has_its_own_name(self):
         gloss = bd.glosses()
         used = {c for parts in self.data["decomposition"].values() for c in parts}
@@ -169,7 +173,7 @@ class DecompositionFileTest(unittest.TestCase):
     def test_the_names_equal_the_approved_preview(self):
         page = json.loads(PREVIEW.read_text(encoding="utf-8").split("const D = ")[1].split(";\n")[0])
         gloss = bd.glosses()
-        self.assertEqual({r[1]: gloss(r[1]) for r in page["rows"] if r[0] == "r"}, {r[1]: r[2] for r in page["rows"] if r[0] == "r"})
+        self.assertEqual({r[1] for r in page["rows"] if r[0] == "r" and gloss(r[1]) != r[2]}, NEW_NAMES)
 
     @unittest.skipUnless(FONT.exists(), "needs npm ci in mobile/")
     def test_the_app_can_draw_every_radical(self):

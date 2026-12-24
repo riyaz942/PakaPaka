@@ -214,7 +214,8 @@ class RealRows(unittest.TestCase):
         want = [(a['level'], a['expression'], a['reading'], a['seq'], a['sense'], a['reason'].replace('a grammar point teaches it', 'affix')) for a in json.loads(audit.read_text(encoding='utf-8'))]
         got = [(u.level, u.expression, u.reading, u.seq, u.sense, u.reason) for u in self.found.units]
         self.assertEqual(len(got), len(want))
-        named = {'田ぼ', '傾らか', 'やたらに', '×', '行っていらっしゃい'}  # their words were named after the preview (spec §31)
+        # their words were named after the preview (spec §31 and §32)
+        named = {'田ぼ', '傾らか', 'やたらに', '×', '行っていらっしゃい', '～やすい', '～(に) よると', 'かもしれない', '於いて', 'コック', '一目', 'ちょうだい'}
         self.assertEqual([g for g, w in zip(got, want) if g != w and g[1] not in named], [])
         self.assertEqual({g[1] for g, w in zip(got, want) if g != w}, named)
 

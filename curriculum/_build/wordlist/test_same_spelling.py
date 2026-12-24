@@ -52,7 +52,7 @@ class PinTest(unittest.TestCase):
         self.assertTrue(order_ok("open", 3, 1, False))
 
 
-@unittest.skipUnless(testing.HAS_SOURCES and testing.golden(), "needs the sources and the saved state of the approved list")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class RealGroupTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -80,7 +80,7 @@ class RealGroupTest(unittest.TestCase):
                 self.assertNotEqual((by_name[kanji]["after"] or {}).get("slug"), by_name[kana]["slug"])
 
     def test_the_order_that_the_operator_chose(self):
-        for spelling, order in {"管": ["くだ", "かん"], "位": ["くらい", "い"], "己": ["おのれ", "おら"]}.items():
+        for spelling, order in {"管": ["くだ", "かん"], "位": ["くらい", "い"]}.items():
             self.assertEqual((self.groups[spelling].placement, self.readings(spelling)), ("later", order))
 
     def test_the_approved_levels_keep_the_order(self):

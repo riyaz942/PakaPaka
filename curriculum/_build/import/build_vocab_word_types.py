@@ -21,7 +21,7 @@ out loud and the app renders as an absent row. Re-run it after
 
 Three ways a word gets its type, in order:
 
-  1. **JMdict `seq`** — word_list.json records the entry of each word.
+  1. **JMdict `seq`** — word_list.json records the entry of each word, and the card names the sense.
   2. **(form, reading)** — a word written as `X する` that has its own entry.
   3. **`X する`** — 勉強する is not a JMdict headword; 勉強 is, tagged "takes the
      aux. verb suru". Strip the する, look the noun up, and the word is a する
@@ -31,7 +31,7 @@ Anything still unmatched gets **no entry**, deliberately.
 
 It also writes `vocab_conjugation_classes.json`: the fine-grained class the app's
 conjugator needs ({slug: "godan" | "godan-iku" | "adj-ii" | ...}), derived from the
-same first sense, then corrected by `conjugation_class_overrides.json`. A word whose
+same sense, then corrected by `conjugation_class_overrides.json`. A word whose
 class is ambiguous or unsupported gets no entry, and so no conjugation table.
 `reports/conjugation_class_review.md` lists the words worth a human look.
 
@@ -262,22 +262,26 @@ def _labels(pos_list, is_suru_compound=False):
     return sorted(out, key=lambda label: _LABEL_RANK[label])
 
 
-def _jmdict_indexes():
-    """(by_seq, by_pair, suru_nouns) over JMdict's first sense of each entry.
+def sense_on_card(senses, card):
+    """The dictionary sense that the card teaches: 本 "long objects (counter)" is a counter, not a noun. The first answer of the
+    card that is a gloss decides. A card with no gloss gets the first sense."""
+    from wordlist.build import _parts
 
-    The first sense is the one the rest of the pipeline already teaches from:
-    `wordlist/index.py` glosses on `senses[0]`, so the word
-    type has to describe that same sense or it would contradict the meaning
-    shown on the card.
-    """
+    glosses = [{p for g in s["glosses"] for p in _parts(g)} for s in senses]
+    return next((s for part in _parts(card) for s, g in zip(senses, glosses) if part in g), senses[0])
+
+
+def _jmdict_indexes():
+    """(by_seq, by_pair, suru_nouns): the senses of each entry, and the part of speech of the first sense for a word that is
+    looked up by its spelling."""
     by_seq, by_pair, suru_nouns = {}, {}, set()
     for entry in sources.load_jmdict_entries():
         if not entry["senses"]:
             continue
         pos = entry["senses"][0]["pos"]
-        by_seq[entry["seq"]] = pos
         kanji_forms = [k["form"] for k in entry["kanji"]]
         readings = [r["form"] for r in entry["readings"]]
+        by_seq[entry["seq"]] = (entry["senses"], any(r.endswith("する") for r in readings))
         for reading in readings:
             # A kana-only word is its own written form, so it is keyed on
             # (reading, reading) as well — that is how `どれ` is looked up.
@@ -291,11 +295,10 @@ def _jmdict_indexes():
 
 
 def _curriculum_words():
-    """(slug, form, reading, seq) for every word the curriculum teaches. An `X する` word has no seq here:
-    its entry is the noun X."""
+    """(slug, form, reading, seq, card) for every word the curriculum teaches."""
     from wordlist.entries import load_words
 
-    return [(w["slug"], w["form"], w["reading"], None if w["form"].endswith("する") else w["seq"]) for w in load_words()]
+    return [(w["slug"], w["form"], w["reading"], w["seq"], w["meaning"]) for w in load_words()]
 
 
 def main():
@@ -307,10 +310,11 @@ def main():
     matched = {"seq": 0, "pair": 0, "suru": 0}
     unmatched = []
 
-    for slug, form, reading, seq in _curriculum_words():
+    for slug, form, reading, seq, card in _curriculum_words():
         pos, how = None, None
-        if seq is not None and seq in by_seq:
-            pos, how = by_seq[seq], "seq"
+        senses, suru_entry = by_seq[seq]
+        if suru_entry or not form.endswith("する"):  # the entry of 勉強する is the noun 勉強, and かする is a verb of its own
+            pos, how = sense_on_card(senses, card)["pos"], "seq"
         elif (form, reading) in by_pair:
             pos, how = by_pair[(form, reading)], "pair"
         elif form.endswith("する") and form[:-2] in suru_nouns:
@@ -337,7 +341,10 @@ def main():
         matched[how] += 1
 
     overrides, word_type_overrides = _load_overrides()
+    if gone := sorted(set(overrides) - {slug for slug, *_ in _curriculum_words()}):
+        raise ValueError(f"conjugation_class_overrides.json names words that are not in the list: {', '.join(gone)}")
     out.update(word_type_overrides)
+    unmatched = [u for u in unmatched if u not in out]
 
     path = os.path.join(BUILD_DIR, "vocab_word_types.json")
     with open(path, "w", encoding="utf-8") as f:

@@ -36,7 +36,7 @@ class LayerDataTest(unittest.TestCase):
         self.assertEqual({starter_example_check(x, i, starter) for i, x in enumerate(STARTER_EXAMPLES, 1)}, {"ok"})
 
 
-@unittest.skipUnless(testing.HAS_SOURCES and testing.golden(), "needs the sources and the saved state of the approved list")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class RealLayerTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

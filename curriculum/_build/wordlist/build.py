@@ -19,7 +19,7 @@ sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.p
 
 from wordlist import counters, n1_review, register, report  # noqa: E402
 from wordlist.beginner import Layer, SentenceReader, layer_pins, load_layer, sentence_words, split_name  # noqa: E402
-from wordlist.current_words import display_form, load_current, match_current  # noqa: E402
+from wordlist.current_words import KATA2HIRA, display_form, load_current, match_current  # noqa: E402
 from wordlist.grammar_forms import grammar_form  # noqa: E402
 from wordlist.index import HAS_KANJI, kanji_of  # noqa: E402
 from wordlist.items import Items  # noqa: E402
@@ -223,8 +223,9 @@ class _Rules:
 
 
 def _names(keys, items) -> dict:
-    """'そう(そう)' -> the word of the list with that name. Items.named also knows entries that the list does not teach."""
-    out = {}
+    """'そう(そう)' -> the word of the list with that name. Items.named also knows entries that the list does not teach.
+    Today's words have their slug as a second name, because two words can have one name: aru "there is", and ある "a certain"."""
+    out = {k: k for k in keys if not k.startswith("seq:")}
     for k in sorted(keys, key=lambda k: k in items.apart):  # 本(ほん) is the book, not the counter
         out.setdefault(items.name(k), k)
     return out
@@ -233,7 +234,7 @@ def _names(keys, items) -> dict:
 def _check_names(dec, items, book, by_name):
     """A hand decision that names no word has no effect, and nobody sees it. So it stops the build."""
     o, forms = dec.overrides, {name.split("(")[0] for name in by_name}
-    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "places", "rough", "also_accepted", "not_accepted") for name in o[table] if name not in by_name]
+    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "places", "spellings", "rough", "also_accepted", "not_accepted") for name in o[table] if name not in by_name]
     wrong += [f"keep_counts: {name}" for name in o["keep_counts"] if name not in forms]
     wrong += [f"remove: {name}" for name in o["remove"] if not items.index.by_key(*split_name(name))]
     wrong += [f"entries: {slug}" for slug in o["entries"] if not items.today(slug)]
@@ -312,9 +313,22 @@ def _accepted(card, seq, index):
     return [g for g in glosses if g not in card.split("; ") and len(g) <= MAX_ACCEPTED_LEN and "(" not in g][:MAX_ACCEPTED]
 
 
-def _answers(card):
+def _parts(card) -> list:
     """The answers that the app reads from a card, in a form to compare: "to wake (someone) up / well, ..." -> to wake up, well."""
-    return {re.sub(r"\s+", " ", re.sub(r"\.{3}|…", " ", part)).strip(" ,") for part in re.split("[/;]", re.sub(r"\s*\([^)]*\)", " ", card))} - {""}
+    parts = (re.sub(r"\s+", " ", re.sub(r"\.{3}|…", " ", part)).strip(" ,") for part in re.split("[/;]", re.sub(r"\s*\([^)]*\)", " ", card)))
+    return [p for p in dict.fromkeys(parts) if p]
+
+
+def _answers(card) -> set:
+    return set(_parts(card))
+
+
+def _single(card, accepted) -> list:
+    """The app compares an answer with each stored text as a whole. So each text holds one answer, with no brackets, and a verb
+    has its "to": the card "to see / watch" also takes "to watch"."""
+    texts = [card, *accepted]
+    verbs = [f"to {p}" for t in texts if t.startswith("to ") for p in _parts(t) if not p.startswith("to ")]
+    return [a for a in dict.fromkeys([*(p for t in accepted for p in _parts(t)), *verbs]) if a not in _answers(card)]
 
 
 def assemble(src, dec, known_slugs=None) -> WordList:
@@ -338,7 +352,12 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     index, found = src.index, src.found
     jlpt_words, kanji_set = found.words, _kanji_set(src, dec.exceptions["words"])
     in_kana = [s for s in jlpt_words if dec.exceptions["words"].get(f"{index.entry(s)['form']}({index.entry(s)['reading']})", {}).get("decision") == "kana"]
-    items = Items(src.words, src.matches, index, kanji_set, in_kana)
+    spellings = dec.overrides["spellings"]  # 落とし物, where the dictionary shows 落し物 first
+    if wrong := [n for n, s in spellings.items() if s not in {e["seq"] for e in index.by_key(*split_name(n))}]:
+        raise BuildError(f"spellings: the entry does not have this spelling and reading: {' '.join(wrong)}")
+    if wrong := [n for n in spellings if set(kanji_of(split_name(n)[0])) - kanji_set]:
+        raise BuildError(f"spellings: the course does not teach a kanji of {' '.join(wrong)}")
+    items = Items(src.words, src.matches, index, kanji_set, in_kana, {s: split_name(n) for n, s in spellings.items()})
     rules = _Rules(src, dec, items)
     _check_decisions(src, dec, items)
 
@@ -389,6 +408,8 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
         place[k] = book.pins[first].level if first in book.pins else place.get(first, LAST_LEVEL)
 
     groups = spelling_groups(order, items, jlpt_words, dec.spelling)
+    if idle := set(dec.spelling) - {g.spelling for g in groups}:
+        raise BuildError(f"same_spelling.json: the list has fewer than two words with this spelling: {' '.join(sorted(idle))}")
     conflicts = pull_pins(groups, book)
     if conflicts:
         raise BuildError("; ".join(conflicts))
@@ -416,26 +437,28 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     cards = {k: card(k) for k in order}
     merged = {w.slug: items.key(src.matches[w.slug]) for w in src.words
               if w.slug in src.matches and w.slug not in cards and items.key(src.matches[w.slug]) in cards}
-    others = defaultdict(list)  # a kept word also takes the answers of the words that merge into it
+    others, read_before = defaultdict(list), defaultdict(list)  # a kept word also takes the answers of the words that merge into it
     for slug, k in merged.items():
         others[k] += [items.today(slug).meaning, *items.today(slug).accepted]
+        if items.today(slug).reading.translate(KATA2HIRA) != items.reading(k).translate(KATA2HIRA):
+            read_before[k].append(items.today(slug).reading)  # 旅行 is 旅行する now: りょこう stays right (spec §5.6)
 
     def accepted(key):
-        word = items.today(key)
+        word, texts = items.today(key), lambda answers: [p for a in answers if "(alt)" not in a for p in _parts(a)]
         own = word.accepted if word and word.meaning == cards[key] else _accepted(cards[key], items.seq(key), index)
-        found = [a for a in dict.fromkeys([*own, *others[key]]) if a != cards[key] and "(alt)" not in a]
+        found = texts([*own, *others[key]])
         right, wrong = also_accepted.get(key, []), not_accepted.get(key, [])
         if key in hand_cards:  # no answer comes or goes without a person: each earlier answer is on the card, right or wrong
             before = card(key, by_hand=False)
-            earlier = [*re.split(" / |; ", before), *(word.accepted if word else _accepted(before, items.seq(key), index)), *found]
-            if open_ := [a for a in dict.fromkeys(earlier) if "(alt)" not in a and not _answers(a) <= _answers(cards[key]) | {x for y in (*right, *wrong) for x in _answers(y)}]:
+            found = texts([before, *(word.accepted if word else _accepted(before, items.seq(key), index)), *found])
+            decided = _answers(cards[key]) | {p for a in (*right, *wrong) for p in _parts(a)}
+            if open_ := [a for a in dict.fromkeys(found) if a not in decided]:
                 raise BuildError(f"{items.name(key)}: put these earlier answers in also_accepted or not_accepted (word_list_overrides.json): {'; '.join(open_)}")
-            found = [*earlier, *right]
-        if unknown := [a for a in wrong if a not in found]:
+        if unknown := [a for a in wrong if not _answers(a) <= {*found, *right}]:
             raise BuildError(f"not_accepted: {items.name(key)} does not accept {'; '.join(unknown)} (word_list_overrides.json)")
         if double := [a for a in right if _answers(a) <= _answers(cards[key])]:
             raise BuildError(f"also_accepted: the card of {items.name(key)} shows {'; '.join(double)} already (word_list_overrides.json)")
-        return list(right) if key in hand_cards else [a for a in dict.fromkeys([*found, *right]) if a not in wrong]
+        return right if key in hand_cards else [a for a in [*found, *right] if a not in {p for w in wrong for p in _parts(w)}]
 
     also_accepted, not_accepted = ({by_name[name]: answers for name, answers in dec.overrides[t].items()} for t in ("also_accepted", "not_accepted"))
     also_read = {(x["form"], x["readings"][0]): x["readings"][1:] for x in dec.multi_reading}
@@ -455,7 +478,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
         plain = k in items.apart  # its entry's label belongs to the first word
         rows.append({
             "slug": slugs[seq] if new else k, "seq": seq, "form": form, "reading": reading, "meaning": cards[k],
-            "accepted": accepted(k), "also_read": also_read.get((form, reading), []),
+            "accepted": _single(cards[k], accepted(k)), "also_read": list(dict.fromkeys([*also_read.get((form, reading), []), *read_before[k]])),
             "jlpt": level_of(k), "sub_rank": ranks.get(seq),
             "source": f"layer:{why[k]}" if k in why else f"apart:{items.apart[k].first.slug}" if plain else
                       "override" if k in extra else "jlpt" if seq in jlpt_words else "subtitles",

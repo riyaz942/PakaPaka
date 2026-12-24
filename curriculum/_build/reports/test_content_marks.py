@@ -86,6 +86,12 @@ class MarkTest(unittest.TestCase):
         d.old[("vocabulary", "mizu")] = {"form": "水", "meaning": "cold water", "deps": []}
         self.assertEqual(mark(d, "vocabulary:mizu"), "regenerate-meaning")
 
+    def test_a_story_that_names_a_word_of_the_new_card_stays(self):
+        for story, want in (("You go <vocabulary>to see</vocabulary> it.", "keep"), ("You go <vocabulary>to stare</vocabulary>.", "regenerate-meaning")):
+            d = words(item("miru", "見る", 5, meaning="to see / to watch", meaning_mnemonic=story), old=("miru",))
+            d.old[("vocabulary", "miru")] = {"form": "見る", "meaning": "to see", "deps": []}
+            self.assertEqual(mark(d, "vocabulary:miru"), want)
+
     def test_an_example_with_a_later_word(self):
         d = words(item("pan", "パン", 5, example_sentences=[example("牛乳とパン", "pan", "gyuunyuu")]), item("gyuunyuu", "牛乳", 12), old=("pan",))
         self.assertEqual(cm.content_marks(d)["vocabulary:pan"],
@@ -247,7 +253,7 @@ class ApprovalGateTest(unittest.TestCase):
         self.assertTrue(self.found(approvals={"content": right, "release": None}))
 
 
-@unittest.skipUnless(testing.golden(), "needs the archives and the saved state of the approved list")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class GeneratedBeginnerItemsTest(unittest.TestCase):
     """The release checks read the generated beginner items, not only the word list."""
 
@@ -291,7 +297,7 @@ class GeneratedBeginnerItemsTest(unittest.TestCase):
         self.assertTrue(any("nihongo" in x for x in self.after("nihongo", lambda w: w.update(level=9))))
 
 
-@unittest.skipUnless(testing.golden(), "needs the archives and the saved state of the approved list")
+@unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
 class ReviewTablesTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

@@ -48,7 +48,7 @@ class SkeletonFileTest(unittest.TestCase):
         slugs = {k["char"]: k["slug"] for k in self.skeleton["kanji"]}
         self.assertEqual({c for c, s in slugs.items() if c in today and today[c] != s}, set())
         self.assertFalse({s for c, s in slugs.items() if c not in today} & set(today.values()))
-        self.assertEqual((len(set(today) - self.kanji), len(self.kanji - set(today))), (54, 104))
+        self.assertEqual((len(set(today) - self.kanji), len(self.kanji - set(today))), (53, 103))
 
 
 if __name__ == "__main__":

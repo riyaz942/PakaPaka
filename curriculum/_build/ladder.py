@@ -325,7 +325,8 @@ def build_ladder(kanji, words, grammar, passages, overrides, reference, radicals
         """Level 1 starts with what its sentences need."""
         return level == 1 and slug not in first
 
-    used = {}
+    # Of the kanji with equal strokes, the ones that levels.json pins come first, then the first use in the words.
+    used = {k: i for i, k in enumerate(overrides.get("kanji", {}))}
     for w in words:
         for k in w["kanji"]:
             used.setdefault(k, len(used))
@@ -491,23 +492,12 @@ def main():
         {jlpt: reference[jlpt] for jlpt in ("N5", "N4")},
         radicals,
     )
-    with open(LADDER_PATH, "w", encoding="utf-8") as f:
-        json.dump(result, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-
     level_of = {slug: e["level"] for slug, e in result["vocabulary"].items()}
     formal, room, others = moved_past_20(words, level_of, dropped)
 
     def table(table_id, title, why, rows):
         return {"id": table_id, "title": title, "cols": ["Word", "Meaning", "Level today", "New level", "Why"],
                 "rows": [[f"{w['form']}({w['reading']})", w["meaning"], w["level_today"], level_of[w["slug"]], why] for w in rows]}
-
-    with open(TABLES_PATH, "w", encoding="utf-8") as f:
-        json.dump({"tables": [
-            table("formal-past-20", "Today's level 1-20 words that wait as formal speech", "formal speech comes from level 20", formal),
-            table("n5-room", "Today's level 1-20 words that give their kanji place to an N5 word", "not N5 or N4, and little used", room),
-        ]}, f, ensure_ascii=False, indent=1)
-        f.write("\n")
 
     late = [f"{w['form']}({w['reading']}) {level_of[w['slug']]}" for w in words
             if w["jlpt"] == 5 and not w["pin"] and level_of[w["slug"]] > n5_latest(w)]
@@ -526,8 +516,20 @@ def main():
                 + final_checks.problems(build(src), src.tagger, result, level_of_char))
     for problem in problems:
         print(f"  problem: {problem}")
+    if problems:
+        print("ladder.json is not written: correct these problems first")
+        return 1
+    with open(LADDER_PATH, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    with open(TABLES_PATH, "w", encoding="utf-8") as f:
+        json.dump({"tables": [
+            table("formal-past-20", "Today's level 1-20 words that wait as formal speech", "formal speech comes from level 20", formal),
+            table("n5-room", "Today's level 1-20 words that give their kanji place to an N5 word", "not N5 or N4, and little used", room),
+        ]}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
     print(f"Wrote {os.path.relpath(LADDER_PATH, CURRICULUM_DIR)}")
-    return 1 if problems else 0
+    return 0
 
 
 if __name__ == "__main__":

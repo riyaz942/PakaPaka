@@ -280,6 +280,31 @@ def _build_radical_items(radical_entries):
     return items
 
 
+def apply_kanji_cards(items):
+    """The meanings and on'yomi that a person corrected (kanji_cards.json). The first on'yomi is the one that the
+    reading mnemonic teaches; the app accepts each of them. A slug never changes."""
+    with open(KANJI_CARDS_PATH, encoding="utf-8") as f:
+        cards = json.load(f)
+    by_form = {i["primary_form"]: i for i in items}
+    if unknown := sorted(set(cards) - set(by_form)):
+        raise SystemExit(f"kanji_cards.json names kanji that the course does not teach: {' '.join(unknown)}")
+    for char, card in cards.items():
+        item = by_form[char]
+        if "meaning" in card:
+            item["meaning"] = card["meaning"]
+            item["accepted_answers"] = [
+                {"answer_type": "meaning", "answer_text": card["meaning"], "is_primary": True},
+                *(a for a in item["accepted_answers"] if a["answer_type"] == "reading"),
+                *({"answer_type": "meaning", "answer_text": m} for m in card["also"]),
+            ]
+        if "onyomi" in card:
+            rest = [r["reading"] for r in item["readings"] if r["reading_type"] != "onyomi"]
+            rows = [("onyomi", r) for r in card["onyomi"]] + [("kunyomi", r) for r in rest]
+            item["readings"] = [{"reading_type": t, "reading": r, "sort_order": n} for n, (t, r) in enumerate(rows)]
+            next(a for a in item["accepted_answers"] if a["answer_type"] == "reading")["answer_text"] = card["onyomi"][0]
+    return items
+
+
 def _build_kanji_items(kanji_entries):
     """Items for one source dataset. See `_build_radical_items`."""
     mnemonics = _load_sidecar(KANJI_MNEMONICS_PATH)
@@ -992,6 +1017,7 @@ def build_n4_kanji():
 # ---------------------------------------------------------------------------
 
 SKELETON_PATH = os.path.join(BUILD_DIR, "skeleton.json")
+KANJI_CARDS_PATH = os.path.join(BUILD_DIR, "kanji_cards.json")
 DECOMPOSITION_PATH = os.path.join(BUILD_DIR, "decomposition.json")
 
 
@@ -1108,7 +1134,7 @@ def generate():
     )
     used = {form for parts in load_decomposition()["decomposition"].values() for form in parts}
     radicals = [r for r in radicals if r["primary_form"] in used]
-    kanji = (
+    kanji = apply_kanji_cards(
         build_n5_kanji()
         + build_n4_kanji()
         + _build_kanji_items(load_skeleton()["kanji"])
@@ -1119,6 +1145,7 @@ def generate():
 
     inputs = _grammar_inputs()
     words, grammar = inputs["words"], inputs["grammar"]
+    check_side_files(words)
     draft = draft_ids()
     passages = [p for p in READINGS if f"passage:{p['slug']}" not in draft]
     vocab_ladder = ladder_entries(ladder, "vocabulary", words)
@@ -1154,6 +1181,16 @@ def generate():
           f"{len(grammar_items)} grammar points and {len(passage_items)} passages. "
           f"{len(draft)} sentences and passages wait in reports/reference-draft.json.")
     check_pool()
+
+
+def check_side_files(words):
+    """Each word has a word type, and each verb pair names two words of the list. The two files come from their own scripts,
+    so they can be older than the list."""
+    slugs, types, pairs = {w["slug"] for w in words}, _load_vocab_word_types(), _load_vocab_transitivity_pairs()
+    if old := sorted(slugs - set(types)):
+        raise SystemExit(f"words with no word type (run import/build_vocab_word_types.py): {' '.join(old)}")
+    if gone := sorted(s for pair in pairs.items() for s in pair if s not in slugs):
+        raise SystemExit(f"vocab_transitivity_pairs.json names words that are not in the list: {' '.join(gone)}")
 
 
 def check_pool():
