@@ -48,14 +48,6 @@ class ExceptionTest(unittest.TestCase):
             self.assertEqual(check_exceptions(self.missing, {"飴(あめ)": {"decision": decision}})[0], [f"N5 飴(あめ): the decision is {decision}, but the list does not teach it"])
 
 
-class AnswerTest(unittest.TestCase):
-    """The app compares an answer with each stored text as a whole."""
-
-    def test_each_stored_text_holds_one_answer(self):
-        self.assertEqual(build._single("to see / watch", ["to look at; to view", "to see"]), ["to look at", "to view", "to watch"])
-        self.assertEqual(build._single("still (not yet)", ["still", "yet (with a negative)"]), ["yet"])
-
-
 class CountWordTest(unittest.TestCase):
     def test_a_regular_count_leaves_and_the_others_stay(self):
         got = {w: count_word(*w, jlpt=False, keep={"何時": "a question word"}) for w in

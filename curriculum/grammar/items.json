@@ -336,7 +336,12 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "am / is / are",
+          "answer_text": "am",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "are",
           "is_primary": false
         },
         {
@@ -788,11 +793,6 @@
         {
           "answer_type": "meaning",
           "answer_text": "question",
-          "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "?",
           "is_primary": false
         }
       ],
@@ -3509,7 +3509,12 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "am not / are not",
+          "answer_text": "am not",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "are not",
           "is_primary": false
         },
         {
@@ -4486,7 +4491,12 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "do / will do",
+          "answer_text": "do",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "will do",
           "is_primary": false
         },
         {
@@ -5970,6 +5980,11 @@
         {
           "answer_type": "meaning",
           "answer_text": "-ed",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "ed",
           "is_primary": false
         }
       ],
@@ -11769,7 +11784,17 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "direction / time / target marker",
+          "answer_text": "direction marker",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "time marker",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "target marker",
           "is_primary": false
         }
       ],
@@ -33796,6 +33821,11 @@
         },
         {
           "answer_type": "meaning",
+          "answer_text": "ing",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
           "answer_text": "be doing",
           "is_primary": false
         },
@@ -43978,6 +44008,11 @@
         {
           "answer_type": "meaning",
           "answer_text": "-ed",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "ed",
           "is_primary": false
         }
       ],
@@ -68776,6 +68811,11 @@
         },
         {
           "answer_type": "meaning",
+          "answer_text": "ly",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
           "answer_text": "adverb form",
           "is_primary": false
         },
@@ -70133,6 +70173,11 @@
         {
           "answer_type": "meaning",
           "answer_text": "-ly",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "ly",
           "is_primary": false
         },
         {
@@ -114115,7 +114160,12 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "be done (to)",
+          "answer_text": "be done",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "be done to",
           "is_primary": false
         },
         {
@@ -115693,7 +115743,17 @@
         },
         {
           "answer_type": "meaning",
+          "answer_text": "make someone do",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
           "answer_text": "let (someone) do",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "let someone do",
           "is_primary": false
         },
         {
@@ -119181,8 +119241,13 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "come to (do)",
+          "answer_text": "come to",
           "is_primary": true
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "come to do",
+          "is_primary": false
         },
         {
           "answer_type": "meaning",
@@ -161126,13 +161191,8 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "easy to / hard to",
-          "is_primary": true
-        },
-        {
-          "answer_type": "meaning",
           "answer_text": "hard to",
-          "is_primary": false
+          "is_primary": true
         },
         {
           "answer_type": "meaning",
@@ -162540,6 +162600,11 @@
         {
           "answer_type": "meaning",
           "answer_text": "the more... the more",
+          "is_primary": false
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "the more the more",
           "is_primary": false
         },
         {
@@ -165613,6 +165678,11 @@
           "answer_type": "meaning",
           "answer_text": "not only... but also",
           "is_primary": true
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "not only but also",
+          "is_primary": false
         },
         {
           "answer_type": "meaning",

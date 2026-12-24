@@ -265,10 +265,10 @@ def _labels(pos_list, is_suru_compound=False):
 def sense_on_card(senses, card):
     """The dictionary sense that the card teaches: 本 "long objects (counter)" is a counter, not a noun. The first answer of the
     card that is a gloss decides. A card with no gloss gets the first sense."""
-    from wordlist.build import _parts
+    from wordlist.answers import parts
 
-    glosses = [{p for g in s["glosses"] for p in _parts(g)} for s in senses]
-    return next((s for part in _parts(card) for s, g in zip(senses, glosses) if part in g), senses[0])
+    glosses = [{p for g in s["glosses"] for p in parts(g)} for s in senses]
+    return next((s for part in parts(card) for s, g in zip(senses, glosses) if part in g), senses[0])
 
 
 def _jmdict_indexes():

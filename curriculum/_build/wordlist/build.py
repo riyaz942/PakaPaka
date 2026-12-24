@@ -8,7 +8,6 @@ Writes word_list.json (the words in teaching order, before the ladder gives leve
 reports/word-list-report.json. Exits 1 when a rule is broken, 2 when the source data is missing."""
 import argparse
 import json
-import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -17,7 +16,7 @@ from typing import NamedTuple, Optional
 BUILD = Path(__file__).resolve().parents[1]
 sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.path]
 
-from wordlist import counters, n1_review, register, report  # noqa: E402
+from wordlist import answers, counters, n1_review, register, report  # noqa: E402
 from wordlist.beginner import Layer, SentenceReader, layer_pins, load_layer, sentence_words, split_name  # noqa: E402
 from wordlist.current_words import KATA2HIRA, display_form, load_current, match_current  # noqa: E402
 from wordlist.grammar_forms import grammar_form  # noqa: E402
@@ -313,24 +312,6 @@ def _accepted(card, seq, index):
     return [g for g in glosses if g not in card.split("; ") and len(g) <= MAX_ACCEPTED_LEN and "(" not in g][:MAX_ACCEPTED]
 
 
-def _parts(card) -> list:
-    """The answers that the app reads from a card, in a form to compare: "to wake (someone) up / well, ..." -> to wake up, well."""
-    parts = (re.sub(r"\s+", " ", re.sub(r"\.{3}|…", " ", part)).strip(" ,") for part in re.split("[/;]", re.sub(r"\s*\([^)]*\)", " ", card)))
-    return [p for p in dict.fromkeys(parts) if p]
-
-
-def _answers(card) -> set:
-    return set(_parts(card))
-
-
-def _single(card, accepted) -> list:
-    """The app compares an answer with each stored text as a whole. So each text holds one answer, with no brackets, and a verb
-    has its "to": the card "to see / watch" also takes "to watch"."""
-    texts = [card, *accepted]
-    verbs = [f"to {p}" for t in texts if t.startswith("to ") for p in _parts(t) if not p.startswith("to ")]
-    return [a for a in dict.fromkeys([*(p for t in accepted for p in _parts(t)), *verbs]) if a not in _answers(card)]
-
-
 def assemble(src, dec, known_slugs=None) -> WordList:
     """known_slugs: entry -> slug of the new words in the last list."""
     share = LATE_SHARE
@@ -339,7 +320,7 @@ def assemble(src, dec, known_slugs=None) -> WordList:
         try:  # before a new selection: a larger share must not hide a decision that is missing or stale
             n1 = n1_review.recount(got.audit, dec.n1_pins, src.index.glosses)
         except ValueError as e:
-            raise BuildError(f"the reviewed N1 evidence does not fit this list. A person must read this entry again and correct jlpt_n1_pins.json: {e}") from e
+            raise BuildError(f"the reviewed N1 evidence does not fit this list. Read this entry again and correct jlpt_n1_pins.json: {e}") from e
         credited, rows, _ = got.credit[1]
         if credited >= n1_target(rows):
             return got._replace(report={"tables": [*got.report["tables"], *report.n1_tables(n1)]})
@@ -397,7 +378,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     _check_names(dec, items, book, by_name)
     unread = [items.name(k) for k in free if level_of(k) is None and k not in extra and items.name(k) not in dec.subtitles["kept"]]
     if unread:
-        raise BuildError(f"{len(unread)} words come only from the subtitles, and no person read them. Put each one in subtitle_review.json: {' '.join(unread)}")
+        raise BuildError(f"{len(unread)} words come only from the subtitles, and nobody decided about them. Put each one in subtitle_review.json: {' '.join(unread)}")
 
     # each word's place: the level that its frequency gives
     slots = [max(0, size - sum(p.level == lv for p in book.pins.values())) for lv, size in enumerate(FREQUENCY_SIZES, 1)]
@@ -444,23 +425,26 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
             read_before[k].append(items.today(slug).reading)  # 旅行 is 旅行する now: りょこう stays right (spec §5.6)
 
     def accepted(key):
-        word, texts = items.today(key), lambda answers: [p for a in answers if "(alt)" not in a for p in _parts(a)]
+        word, texts = items.today(key), lambda texts: [p for a in texts if "(alt)" not in a for p in answers.parts(a)]
         own = word.accepted if word and word.meaning == cards[key] else _accepted(cards[key], items.seq(key), index)
         found = texts([*own, *others[key]])
         right, wrong = also_accepted.get(key, []), not_accepted.get(key, [])
-        if key in hand_cards:  # no answer comes or goes without a person: each earlier answer is on the card, right or wrong
+        if key in hand_cards:  # no answer comes or goes without a decision: each earlier answer is on the card, right or wrong
             before = card(key, by_hand=False)
             found = texts([before, *(word.accepted if word else _accepted(before, items.seq(key), index)), *found])
-            decided = _answers(cards[key]) | {p for a in (*right, *wrong) for p in _parts(a)}
+            decided = {p for a in (cards[key], *right, *wrong) for p in answers.parts(a)}
             if open_ := [a for a in dict.fromkeys(found) if a not in decided]:
                 raise BuildError(f"{items.name(key)}: put these earlier answers in also_accepted or not_accepted (word_list_overrides.json): {'; '.join(open_)}")
-        if unknown := [a for a in wrong if not _answers(a) <= {*found, *right}]:
+        if shown := [a for a in wrong if answers.app_takes(a) & answers.app_takes(cards[key])]:
+            raise BuildError(f"not_accepted: the card of {items.name(key)} shows {'; '.join(shown)}, so the app takes it (word_list_overrides.json)")
+        if unknown := [a for a in wrong if not set(answers.parts(a)) <= {*found, *answers.more(cards[key], right)}]:
             raise BuildError(f"not_accepted: {items.name(key)} does not accept {'; '.join(unknown)} (word_list_overrides.json)")
-        if double := [a for a in right if _answers(a) <= _answers(cards[key])]:
+        if double := [a for a in right if set(answers.parts(a)) <= set(answers.parts(cards[key]))]:
             raise BuildError(f"also_accepted: the card of {items.name(key)} shows {'; '.join(double)} already (word_list_overrides.json)")
-        return right if key in hand_cards else [a for a in [*found, *right] if a not in {p for w in wrong for p in _parts(w)}]
+        rejected = {p for w in wrong for p in answers.parts(w)}
+        return answers.more(cards[key], right if key in hand_cards else [a for a in [*found, *right] if a not in rejected], rejected)
 
-    also_accepted, not_accepted = ({by_name[name]: answers for name, answers in dec.overrides[t].items()} for t in ("also_accepted", "not_accepted"))
+    also_accepted, not_accepted = ({by_name[name]: texts for name, texts in dec.overrides[t].items()} for t in ("also_accepted", "not_accepted"))
     also_read = {(x["form"], x["readings"][0]): x["readings"][1:] for x in dec.multi_reading}
     group_of, shared = prompt_group(groups), {k: g.shared for g in groups for k in g.words}
     starter = {items.named(w): i for i, w in enumerate(dec.layer.starter, 1)}
@@ -478,7 +462,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
         plain = k in items.apart  # its entry's label belongs to the first word
         rows.append({
             "slug": slugs[seq] if new else k, "seq": seq, "form": form, "reading": reading, "meaning": cards[k],
-            "accepted": _single(cards[k], accepted(k)), "also_read": list(dict.fromkeys([*also_read.get((form, reading), []), *read_before[k]])),
+            "accepted": accepted(k), "also_read": list(dict.fromkeys([*also_read.get((form, reading), []), *read_before[k]])),
             "jlpt": level_of(k), "sub_rank": ranks.get(seq),
             "source": f"layer:{why[k]}" if k in why else f"apart:{items.apart[k].first.slug}" if plain else
                       "override" if k in extra else "jlpt" if seq in jlpt_words else "subtitles",
@@ -510,7 +494,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
         entry_items.setdefault(r["seq"], []).append(r["slug"])
     status = entry_status(found, entry_items, lambda slug: in_list[slug]["meaning"], dec.equivalences, index.glosses)
     for name, d in dec.exceptions["words"].items():
-        if d["decision"] == "card-ok":  # a person compared this card with the JLPT row
+        if d["decision"] == "card-ok":  # the review compared this card with the JLPT row
             key = rename(by_name[name]) if name in by_name else None
             if key is None or in_list[key]["meaning"] != d["card"]:
                 raise BuildError(f"{name}: the card is not the card \"{d['card']}\" of its review in jlpt_exceptions.json")

@@ -117,7 +117,8 @@
     "accepted_meanings": [
       "is",
       "to be",
-      "am / is / are",
+      "am",
+      "are",
       "it is",
       "copula"
     ],
@@ -217,7 +218,8 @@
     "accepted_meanings": [
       "is not",
       "isn't",
-      "am not / are not",
+      "am not",
+      "are not",
       "not",
       "negative copula"
     ],
@@ -450,7 +452,8 @@
     "accepted_meanings": [
       "polite verb ending",
       "polite present",
-      "do / will do",
+      "do",
+      "will do",
       "polite non-past"
     ],
     "sentences": [
@@ -779,7 +782,8 @@
       "polite past",
       "did",
       "past tense",
-      "-ed"
+      "-ed",
+      "ed"
     ],
     "sentences": [
       {
@@ -1517,7 +1521,9 @@
       "at",
       "on",
       "in",
-      "direction / time / target marker"
+      "direction marker",
+      "time marker",
+      "target marker"
     ],
     "sentences": [
       {
@@ -4790,8 +4796,7 @@
     "accepted_meanings": [
       "question marker",
       "question particle",
-      "question",
-      "?"
+      "question"
     ],
     "sentences": [
       {
@@ -5056,6 +5061,7 @@
     "accepted_meanings": [
       "is doing",
       "-ing",
+      "ing",
       "be doing",
       "progressive",
       "ongoing state"
@@ -6119,7 +6125,8 @@
       "plain past",
       "past tense",
       "did",
-      "-ed"
+      "-ed",
+      "ed"
     ],
     "sentences": [
       {
@@ -9007,6 +9014,7 @@
     "accepted_meanings": [
       "adverb",
       "-ly",
+      "ly",
       "adverb form",
       "in a way"
     ],
@@ -9188,6 +9196,7 @@
     "accepted_meanings": [
       "adverb",
       "-ly",
+      "ly",
       "adverb form",
       "in a way"
     ],
@@ -15049,7 +15058,8 @@
   "passive": {
     "accepted_meanings": [
       "passive",
-      "be done (to)",
+      "be done",
+      "be done to",
       "get done",
       "be done by",
       "is done"
@@ -15213,7 +15223,9 @@
   "causative": {
     "accepted_meanings": [
       "make (someone) do",
+      "make someone do",
       "let (someone) do",
+      "let someone do",
       "make do",
       "let do",
       "causative"
@@ -15736,7 +15748,8 @@
   },
   "youninaru": {
     "accepted_meanings": [
-      "come to (do)",
+      "come to",
+      "come to do",
       "become able to",
       "reach the point of",
       "start to",
@@ -22678,7 +22691,6 @@
   },
   "nikui-yasui": {
     "accepted_meanings": [
-      "easy to / hard to",
       "hard to",
       "easy to",
       "difficult to",
@@ -23569,6 +23581,7 @@
     "accepted_meanings": [
       "to the extent that",
       "the more... the more",
+      "the more the more",
       "so much that",
       "as ... as",
       "not as ... as"
@@ -23941,6 +23954,7 @@
   "dake-de-naku": {
     "accepted_meanings": [
       "not only... but also",
+      "not only but also",
       "not only",
       "not just",
       "as well as"
