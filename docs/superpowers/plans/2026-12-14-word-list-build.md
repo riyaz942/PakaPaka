@@ -365,10 +365,10 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
 **Interfaces:**
 - Produces: `GET /api/curriculum/word-list` → the report tables plus `content-marks.json` counts; `PUT /api/curriculum/word-list/beginner-layer` → validates `{objectives: [{id, add: string[], remove: string[]}]}` and writes `curriculum/_build/beginner_layer.json` (the operator then reruns the build); item models gain `mark: string | null` and `source: string | null`.
 
-- [ ] **Step 1: Write the failing tests:** the loader reads a fixture report and marks file; an item gets its mark; the PUT rejects a non-string word and writes a valid change.
-- [ ] **Step 2: Run** `npm run test:studio` → FAIL. **Step 3: Implement.** The page renders each table generically (title, note, columns, rows), with the beginner layer first (the starter words in order; sentence pass/fail, the negative cases and "to check" per objective; add/remove inputs), then exceptions and unmatched rows (each with its `pending` or decided state), same-spelling words (placement, order, shared answers, card meaning, accepted answers, cue and cue check; the `open` spellings first) and missing cues, the reference draft (Task 7a), merges, retired items, coverage. Mark and source are a column and a filter on Content and Levels. Word rows show the reading and the short register label (`register_label`); the full note (`register_note`) shows on hover and in the item's details. A moved word shows "from L6" (its old level).
-- [ ] **Step 4: Run** → PASS; `npm run studio`, open http://localhost:4701 and check each table loads.
-- [ ] **Step 5: Commit** `feat(studio): word-list review page, mark and source filters`.
+- [x] **Step 1: Write the failing tests:** the loader reads a fixture report and marks file; an item gets its mark; the PUT rejects a non-string word and writes a valid change.
+- [x] **Step 2: Run** `npm run test:studio` → FAIL. **Step 3: Implement.** The page renders each table generically (title, note, columns, rows), with the beginner layer first (the starter words in order; sentence pass/fail, the negative cases and "to check" per objective; add/remove inputs), then exceptions and unmatched rows (each with its `pending` or decided state), same-spelling words (placement, order, shared answers, card meaning, accepted answers, cue and cue check; the `open` spellings first) and missing cues, the reference draft (Task 7a), merges, retired items, coverage. Mark and source are a column and a filter on Content and Levels. Word rows show the reading and the short register label (`register_label`); the full note (`register_note`) shows on hover and in the item's details. A moved word shows "from L6" (its old level).
+- [x] **Step 4: Run** → PASS; `npm run studio`, open http://localhost:4701 and check each table loads.
+- [x] **Step 5: Commit** `feat(studio): word-list review page, mark and source filters`.
 
 ### Task 13: Final preview for the operator
 

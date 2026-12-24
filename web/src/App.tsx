@@ -10,12 +10,14 @@ import ItemDetail from './pages/ItemDetail';
 import Levels from './pages/Levels';
 import Pipeline from './pages/Pipeline';
 import Slugs from './pages/Slugs';
+import WordList from './pages/WordList';
 import type { PipelineRunResult } from './types/api';
 
 const NAV_LINKS = [
   { id: 'dashboard', label: 'Dashboard', to: '/', end: true },
   { id: 'content', label: 'Content', to: '/content', end: false },
   { id: 'levels', label: 'Levels', to: '/levels', end: false },
+  { id: 'word-list', label: 'Word list', to: '/word-list', end: false },
   { id: 'slugs', label: 'Slugs', to: '/slugs', end: false },
   { id: 'generated', label: 'Generated', to: '/generated', end: false },
   { id: 'graph', label: 'Graph', to: '/graph', end: false },
@@ -103,6 +105,7 @@ export default function App() {
           <Route path="/content/:type/:slug" element={<ItemDetail />} />
           <Route path="/levels" element={<Navigate to="/levels/1" replace />} />
           <Route path="/levels/:level" element={<Levels />} />
+          <Route path="/word-list" element={<WordList />} />
           <Route path="/slugs" element={<Slugs />} />
           <Route path="/generated" element={<Generated />} />
           <Route path="/graph" element={<Graph />} />

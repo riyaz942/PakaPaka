@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { StatusBadge } from '../components/StatusBadge';
+import { MarkBadge, MovedFrom, ReviewFilters, WordNote } from '../components/WordReview';
 import { useApi } from '../hooks/useApi';
 import {
   CONTENT_TYPE_LABELS,
@@ -36,10 +37,14 @@ function LevelItemCard({
         <button type="button" className="level-item__toggle" onClick={onToggle} aria-expanded={open}>
           <span className="level-item__arrow">{open ? '▾' : '▸'}</span>
           <span className="level-item__form">{item.primaryForm}</span>
+          <WordNote item={item} />
           <span className="level-item__meaning">{item.meaning}</span>
           <span className="level-item__slug">{item.slug}</span>
         </button>
         <span className="level-item__badges">
+          <MovedFrom item={item} />
+          {item.source ? <span className="level-item__model">{item.source}</span> : null}
+          <MarkBadge item={item} />
           {item.changed ? <span className="changed-badge">changed</span> : null}
           <StatusBadge status={item.reviewStatus} />
           {item.meta?.generator_model ? (
@@ -68,6 +73,8 @@ export default function Levels() {
   const level = Number(params.level) || 1;
   const days = searchParams.get('days') ?? '3';
   const onlyChanged = searchParams.get('changed') === '1';
+  const mark = searchParams.get('mark') ?? '';
+  const source = searchParams.get('source') ?? '';
 
   const [hiddenTypes, setHiddenTypes] = useState<Set<ContentType>>(new Set());
   const [openKeys, setOpenKeys] = useState<Set<string>>(new Set());
@@ -110,7 +117,11 @@ export default function Levels() {
   const levels = data?.levels ?? [];
   const position = levels.indexOf(level);
   const visible = (data?.items ?? []).filter(
-    (item) => !hiddenTypes.has(item.type) && (!onlyChanged || item.changed),
+    (item) =>
+      !hiddenTypes.has(item.type) &&
+      (!onlyChanged || item.changed) &&
+      (!mark || (item.mark ?? 'none') === mark) &&
+      (!source || item.source?.includes(source)),
   );
   const changedCount = (data?.items ?? []).filter((item) => item.changed).length;
 
@@ -173,6 +184,7 @@ export default function Levels() {
             />
             Show furigana readings
           </label>
+          <ReviewFilters mark={mark} source={source} onChange={setParam} />
         </div>
 
         {data ? (

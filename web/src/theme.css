@@ -2400,3 +2400,92 @@ a.audit-run-button {
   font-size: 0.7rem;
   font-weight: 600;
 }
+
+/* --- word-list review ----------------------------------------------------- */
+
+.mark-badge {
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.mark-badge--new {
+  border-color: var(--accent-muted);
+  color: var(--accent);
+}
+
+.mark-badge--regenerate,
+.mark-badge--needs {
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.word-note,
+.moved-from {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-left: 0.5rem;
+  white-space: nowrap;
+}
+
+.word-note__register {
+  margin-left: 0.4rem;
+  color: var(--warning);
+}
+
+.report-table {
+  padding: 0.4rem 0;
+}
+
+.report-table summary {
+  cursor: pointer;
+}
+
+.report-table .search-input {
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.cell-todo {
+  color: var(--warning);
+}
+
+.result-pass,
+.save-notice {
+  color: var(--success);
+}
+
+.objective {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.objective__title {
+  margin: 0;
+  font-weight: 550;
+}
+
+.objective__sentences {
+  margin: 0.5rem 0;
+  padding-left: 1.1rem;
+}
+
+.objective__words,
+.starter-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.6rem;
+  margin: 0.5rem 0;
+}
+
+.objective__words {
+  gap: 0.3rem;
+}
+
+.chip--removed {
+  color: var(--danger);
+  text-decoration: line-through;
+}

@@ -221,6 +221,8 @@ class _Rules:
 
 def _check_decisions(src, dec, items):
     """An override that takes away a beginner word, or an N5-N2 word that jlpt_exceptions.json does not name, is a mistake."""
+    if unknown := [f"{o['id']}: {name}" for o in dec.layer.objectives for name in o["add"] if items.named(name) is None]:
+        raise BuildError(f"beginner_layer.json has words with no dictionary entry: {', '.join(unknown)}")
     layer = {split for o in dec.layer.objectives for split in o["add"]} | set(dec.layer.exact)
     second = {f"{x['form']}({r})" for x in dec.multi_reading for r in x["readings"][1:]}
     for name in dec.overrides["remove"]:

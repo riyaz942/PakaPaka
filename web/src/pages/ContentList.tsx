@@ -5,6 +5,7 @@ import { CompletenessPill } from '../components/CompletenessPill';
 import { EDITABLE_STATUSES } from '../components/ReviewStatusControl';
 import { SeverityBadge } from '../components/SeverityBadge';
 import { StatusBadge } from '../components/StatusBadge';
+import { MarkBadge, MovedFrom, ReviewFilters, WordNote } from '../components/WordReview';
 import { useApi } from '../hooks/useApi';
 import { guideHref, stageIdForField } from '../lib/guide';
 import { listContextSearch } from '../lib/listContext';
@@ -79,12 +80,14 @@ function SkeletonRows() {
             <th>Model</th>
             <th>Completeness</th>
             <th>Audit</th>
+            <th>Mark</th>
+            <th>Source</th>
           </tr>
         </thead>
         <tbody>
           {Array.from({ length: 8 }, (_, i) => (
             <tr key={i}>
-              <td colSpan={10}>
+              <td colSpan={12}>
                 <span className="skeleton-bar" />
               </td>
             </tr>
@@ -119,6 +122,8 @@ export default function ContentList() {
   const q = searchParams.get('q') ?? '';
   const audit = searchParams.get('audit') ?? '';
   const model = searchParams.get('model') ?? '';
+  const mark = searchParams.get('mark') ?? '';
+  const source = searchParams.get('source') ?? '';
   const sort = searchParams.get('sort') ?? 'sort_order';
 
   const [searchInput, setSearchInput] = useState(q);
@@ -178,9 +183,11 @@ export default function ContentList() {
     if (q) qs.set('q', q);
     if (audit) qs.set('audit', audit);
     if (model) qs.set('model', model);
+    if (mark) qs.set('mark', mark);
+    if (source) qs.set('source', source);
     qs.set('sort', sort);
     return qs.toString();
-  }, [type, level, status, skeleton, missing, q, audit, model, sort]);
+  }, [type, level, status, skeleton, missing, q, audit, model, mark, source, sort]);
 
   // Identifies the current result set: any change re-runs the fetch.
   const requestKey = `${filterQs}|${refreshToken}`;
@@ -425,6 +432,8 @@ export default function ContentList() {
           ))}
         </select>
 
+        <ReviewFilters mark={mark} source={source} onChange={(key, value) => updateParams({ [key]: value })} />
+
         <select
           value={sort}
           onChange={(e) => updateParams({ sort: e.target.value })}
@@ -503,6 +512,8 @@ export default function ContentList() {
                       <th>Model</th>
                       <th>Completeness</th>
                       <th>Audit</th>
+                      <th>Mark</th>
+                      <th>Source</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -531,6 +542,7 @@ export default function ContentList() {
                           >
                             {item.primaryForm}
                           </Link>
+                          <WordNote item={item} />
                         </td>
                         <td>
                           <Link
@@ -541,7 +553,10 @@ export default function ContentList() {
                           </Link>
                         </td>
                         <td>{item.meaning}</td>
-                        <td>{item.level}</td>
+                        <td>
+                          {item.level}
+                          <MovedFrom item={item} />
+                        </td>
                         <td>
                           <StatusBadge status={item.reviewStatus} />
                         </td>
@@ -574,6 +589,10 @@ export default function ContentList() {
                             <span className="panel-muted">—</span>
                           )}
                         </td>
+                        <td>
+                          <MarkBadge item={item} />
+                        </td>
+                        <td>{item.source ?? <span className="panel-muted">—</span>}</td>
                       </tr>
                       );
                     })}

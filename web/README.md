@@ -30,6 +30,13 @@ pulling changes that touch its `package.json`.
   (1–30 days, default 3), uncommitted edits included
   (`server/curriculum/changes.ts`). Grammar lesson files are not compared.
   Read-only, except the grammar mnemonic status control.
+- **Word list** — the review of the new word list: the release checks, the marks,
+  the beginner layer with its sentences, and each table that the build wrote
+  (`word-list-report.json`, `content-marks.json`, `reference-draft.json` in
+  `curriculum/_build/reports/`). You can add and remove the beginner words of an
+  objective; this writes `curriculum/_build/beginner_layer.json`, and the results
+  change after the next build. Content and Levels show the **mark** and the
+  **source** of each item, with a filter for each.
 - **Item detail** — every field rendered (readings, mnemonics, examples,
   dependencies), plus an edit form that writes straight to the source JSON —
   see the write-back rules under Safety notes.

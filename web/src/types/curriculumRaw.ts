@@ -94,6 +94,7 @@ export type KanjiRaw = {
 
 export type VocabRaw = {
   slug: string;
+  register_note?: string;
   primary_form: string;
   furigana?: string;
   meaning: string;

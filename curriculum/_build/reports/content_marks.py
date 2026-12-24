@@ -198,10 +198,20 @@ def content_gate(data, marks) -> dict:
     }
 
 
+def _was_read(cue):
+    """A person read this cue, and it did not change after that."""
+    reviewed = cue.get("reviewed", {})
+    return (reviewed.get("text"), reviewed.get("readings")) == (cue["text"], cue["readings"])
+
+
+def _without_cue(got, cues):
+    from wordlist.same_spelling import needs_cue
+    return [s for g in got.groups if needs_cue(g, got.items) for s in g.words if s not in cues]
+
+
 def decision_gate(exceptions, missing, manifest, cues) -> dict:
     """What a person must still decide."""
-    unread = [f"{c['text']} ({slug})" for slug, c in cues.items()
-              if (c.get("reviewed", {}).get("text"), c.get("reviewed", {}).get("readings")) != (c["text"], c["readings"])]
+    unread = [f"{c['text']} ({slug})" for slug, c in cues.items() if not _was_read(c)]
     return {
         "JLPT words with no exception": list(missing),
         "JLPT exceptions without a decision": [name for kind in ("words", "rows") for name, x in exceptions[kind].items() if x["decision"] == "pending"],
@@ -214,15 +224,43 @@ def list_gate(got, tagger, ladder, items, cues) -> dict:
     """The checks that need a fresh build of the word list."""
     from ladder import load_kanji
     from wordlist import final_checks
-    from wordlist.same_spelling import needs_cue
     kanji_level = {k["form"]: ladder["kanji"][k["slug"]]["level"] for k in load_kanji()[0]}
     counts = [Counter(e["level"] for e in rows) for rows in (ladder["vocabulary"].values(), items["vocabulary"], [ladder["vocabulary"][w["slug"]] for w in got.words])]
     return {
         "beginner sentences, cues and word order": final_checks.problems(got, tagger, ladder, kanji_level),
         "spellings with an open decision": [g.spelling for g in got.groups if g.placement == "open"],
-        "words that need a review cue": [f"{got.items.name(s)} ({s})" for g in got.groups if needs_cue(g, got.items) for s in g.words if s not in cues],
+        "words that need a review cue": [f"{got.items.name(s)} ({s})" for s in _without_cue(got, cues)],
         "levels with different word counts": [f"level {n}" for n in range(1, MAX_LEVEL + 1) if len({c[n] for c in counts}) > 1],
     }
+
+
+def retired_parts(data) -> dict:
+    """The words that leave are in word-list-report.json."""
+    now = {(kind, i["slug"]) for kind, items in data.items.items() for i in items}
+    return {"id": "retired-parts", "title": "Radicals and kanji that leave", "cols": ["Kind", "Form", "Meaning", "Level today"],
+            "rows": [[kind, o["form"], o["meaning"], o["level"]] for (kind, slug), o in data.old.items() if kind in ("radical", "kanji") and (kind, slug) not in now]}
+
+
+def review_tables(got, tagger, ladder, cues) -> list:
+    """The checks of the beginner layer and the cues, one row each, for the Studio page."""
+    from wordlist.beginner import NEGATIVE_CASES, SentenceReader, check_sentences, run_negative_cases
+    from wordlist.cues import check_cue
+    level, grammar = ({s: e["level"] for s, e in ladder[kind].items()} for kind in ("vocabulary", "grammar"))
+    reader = SentenceReader(got.items, tagger, got.jlpt_words, got.layer.names, level)
+    wrong = run_negative_cases(got.layer, reader, level, grammar)
+    out = [
+        ("beginner-sentences", "Beginner sentences", ["Objective", "Level", "Sentence", "Result", "Words above the level", "Grammar above the level", "To check"],
+         [[s.objective, s.level, s.ja, "FAIL" if s.words_above or s.grammar_above else "pass", s.words_above, s.grammar_above, s.to_check]
+          for s in check_sentences(got.layer, reader, level, grammar)]),
+        ("negative-cases", "Tests of the sentence check", ["Change", "Sentence", "The sentence must", "Result"],
+         [[c["case"], c["ja"], "pass" if c.get("passes") else "fail", next((w for w in wrong if w.startswith(c["case"] + ": ")), "ok")] for c in NEGATIVE_CASES]),
+        ("cues", "Review cues", ["Word", "Card", "Level", "Cue", "Check", "Read by a person"],
+         [[got.items.name(s), got.card(s), level[s], c["text"], "; ".join(check_cue(c, s, got, tagger, level, grammar)) or "ok", "yes" if _was_read(c) else "no"]
+          for s, c in cues.items()]),
+        ("cues-missing", "Words that still need a cue", ["Word", "Card", "Level", "Id"],
+         [[got.items.name(s), got.card(s), level[s], s] for s in sorted(_without_cue(got, cues), key=level.get)]),
+    ]
+    return [{"id": i, "title": t, "cols": c, "rows": r} for i, t, c, r in out]
 
 
 def finish(gate, release) -> int:
@@ -257,10 +295,12 @@ def main(argv=None):
     src = load_sources(BUILD / "data")
     got = build(src)
     read = lambda name: json.loads((BUILD / name).read_text(encoding="utf-8"))  # noqa: E731
+    ladder = load_ladder()
     gate = {**content_gate(data, marks), **decision_gate(read("jlpt_exceptions.json"), got.missing, read("beginner_manifest.json"), cues),
-            **list_gate(got, src.tagger, load_ladder(), data.items, cues)}
+            **list_gate(got, src.tagger, ladder, data.items, cues)}
     OUT.write_text(json.dumps({"_about": "Written by reports/content_marks.py. Do not edit.", "marks": marks,
-                               "gate": [{"check": name, "count": len(found), "examples": found[:20]} for name, found in gate.items()]},
+                               "gate": [{"check": name, "count": len(found), "examples": found[:20]} for name, found in gate.items()],
+                               "tables": [*review_tables(got, src.tagger, ladder, cues), retired_parts(data)]},
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for kind in (*FOLDER, "passage"):
         print(f"{kind}: " + ", ".join(f"{m} {n}" for m, n in Counter(m["mark"] for k, m in marks.items() if k.startswith(kind + ":")).most_common()))

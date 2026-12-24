@@ -164,6 +164,22 @@ class RealBuildTest(unittest.TestCase):
         with self.assertRaisesRegex(BuildError, "魚"):
             build.assemble(testing.sources(), decisions)
 
+    def test_a_beginner_word_with_no_dictionary_entry_stops_the_build(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.layer.objectives[0]["add"].append("ぬるぽん")
+        with self.assertRaisesRegex(BuildError, "hello: ぬるぽん"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_the_review_tables(self):
+        tables = {t["id"]: t for t in self.list.report["tables"]}
+        spelling = [dict(zip(tables["same-spelling"]["cols"], r)) for r in tables["same-spelling"]["rows"]]
+        is_open = [r["Placement"] == "open" for r in spelling]
+        self.assertEqual(is_open, sorted(is_open, reverse=True))
+        self.assertTrue(is_open[0])
+        self.assertIn("me", next(r for r in spelling if r["Word"] == "わたくし")["Accepted answers"])
+        exceptions = [dict(zip(tables["jlpt-exc"]["cols"], r)) for r in tables["jlpt-exc"]["rows"]]
+        self.assertEqual(next(r for r in exceptions if r["Word"] == "飴(あめ)")["Proposal"], "kana")
+
     def test_two_builds_are_equal_and_keep_the_slugs(self):
         again = build.assemble(testing.sources(), testing.decisions(), {w["seq"]: w["slug"] for w in self.list.words if not w["kept"]})
         self.assertEqual(json.dumps(again.words, ensure_ascii=False), json.dumps(self.list.words, ensure_ascii=False))

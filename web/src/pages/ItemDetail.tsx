@@ -7,6 +7,7 @@ import { EditForm } from '../components/edit/EditForm';
 import { ItemNeighborhoodGraph } from '../components/ItemNeighborhoodGraph';
 import { ReviewStatusControl } from '../components/ReviewStatusControl';
 import { StatusBadge } from '../components/StatusBadge';
+import { MarkBadge, MovedFrom, WordNote } from '../components/WordReview';
 import { useApi } from '../hooks/useApi';
 import { guideHref, stageIdForField } from '../lib/guide';
 import { LIST_FILTER_KEYS, listContextSearch, pickSearchParams } from '../lib/listContext';
@@ -224,10 +225,16 @@ function ItemDetailBody({
       <div className="panel item-header">
         <div className="item-header__top">
           <div>
-            <div className="item-header__form">{item.primaryForm}</div>
+            <div className="item-header__form">
+              {item.primaryForm}
+              <WordNote item={item} />
+            </div>
             <div className="item-header__badges">
               <span className="item-header__slug">{item.slug}</span>
               <span className="item-header__level">{item.level}</span>
+              <MovedFrom item={item} />
+              {item.source ? <span className="panel-muted">{item.source}</span> : null}
+              <MarkBadge item={item} />
               {/* A grammar row's status is lesson and mnemonic merged; its lesson
                   control must show the lesson's own, or a reviewed lesson reads draft. */}
               <StatusBadge status={item.lessonReviewStatus ?? item.reviewStatus} />
@@ -253,6 +260,13 @@ function ItemDetailBody({
             </button>
           </div>
         </div>
+        {item.markReasons.length > 0 && item.mark !== 'new' ? (
+          <ul className="panel-muted">
+            {item.markReasons.map((reason) => (
+              <li key={reason}>{reason}</li>
+            ))}
+          </ul>
+        ) : null}
         {item.completeness.missing.length > 0 ? (
           <p className="panel-muted item-header__missing">
             Missing:{' '}

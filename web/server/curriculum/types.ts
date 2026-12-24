@@ -1,3 +1,5 @@
+import type { ItemReview } from './wordListReport.js';
+
 export type ContentType =
   | 'radical'
   | 'kanji'
@@ -45,7 +47,7 @@ export type ContentItem = {
   meta?: SidecarMeta;
   completeness: Completeness;
   raw: Record<string, unknown>;
-};
+} & ItemReview;
 
 export type DependencyEdge = {
   from_slug: string;

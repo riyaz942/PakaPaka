@@ -28,6 +28,13 @@ export function VocabularyDetail({ raw, showReadings }: Props) {
         </p>
       )}
 
+      {raw.register_note ? (
+        <>
+          <h3 className="panel-title">Register</h3>
+          <p className="mnemonic-text">{raw.register_note}</p>
+        </>
+      ) : null}
+
       <h3 className="panel-title">Reading composition</h3>
       {raw.reading_composition ? (
         <p className="mnemonic-text">{raw.reading_composition}</p>

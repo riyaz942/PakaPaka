@@ -53,6 +53,59 @@ export type AuditFindingsResponse = {
   findings: (AuditFinding & { links: AuditFindingSlugLink[] })[];
 };
 
+/** What the word-list build says about an item (web/server/curriculum/wordListReport.ts). */
+export type ItemReview = {
+  mark: string | null;
+  markReasons: string[];
+  source: string | null;
+  reading: string | null;
+  registerLabel: string | null;
+  registerNote: string | null;
+  levelBefore: number | null;
+};
+
+/** The marks of reports/content_marks.py. */
+export const MARK_LABELS: Record<string, string> = {
+  keep: 'Keep',
+  new: 'New',
+  'regenerate-retired-link': 'Links a word that left',
+  'regenerate-parts': 'Other parts',
+  'regenerate-wrong-part': 'Names a wrong part',
+  'regenerate-meaning': 'Other card meaning',
+  'regenerate-starter-example': 'Starter example',
+  'needs-counting-table': 'Needs a counting table',
+  'regenerate-later-word': 'Uses a later word',
+  'regenerate-later-pointer': 'Points to a later word',
+};
+
+/** Each value is a part of `ItemReview.source`. */
+export const SOURCE_OPTIONS: { value: string; label: string }[] = [
+  ...[5, 4, 3, 2, 1].map((n) => ({ value: `JLPT N${n}`, label: `JLPT N${n}` })),
+  { value: 'subtitles', label: 'Subtitles' },
+  { value: 'beginner', label: 'Beginner layer' },
+  { value: 'soft pin', label: 'Soft pin' },
+  { value: 'override', label: 'Operator override' },
+  { value: 'apart', label: 'Second word of an entry' },
+];
+
+export type ReportTable = {
+  id: string;
+  title: string;
+  note?: string;
+  cols: string[];
+  rows: (string | number | null)[][];
+};
+
+export type BeginnerObjective = { id: string; can_do: string; by_level: number; groups: string[]; add: string[] };
+
+export type WordListResponse = {
+  tables: ReportTable[];
+  gate: { check: string; count: number; examples: string[] }[];
+  markCounts: Record<string, Record<string, number>>;
+  starter: string[];
+  objectives: BeginnerObjective[];
+};
+
 export type ContentListItem = {
   type: ContentType;
   level: Level;
@@ -65,7 +118,7 @@ export type ContentListItem = {
   completeness: Completeness;
   auditSeverity: FindingSeverity | null;
   auditFindingCount: number;
-};
+} & ItemReview;
 
 export type OverviewBucket = {
   total: number;

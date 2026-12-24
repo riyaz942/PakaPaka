@@ -6,6 +6,8 @@ export const LIST_CONTEXT_KEYS = [
   'missing',
   'q',
   'audit',
+  'mark',
+  'source',
   'sort',
 ] as const;
 
@@ -17,6 +19,8 @@ export const LIST_FILTER_KEYS = [
   'missing',
   'q',
   'audit',
+  'mark',
+  'source',
   'sort',
 ] as const;
 

@@ -41,6 +41,7 @@ import {
   updateReviewStatus,
   updateReviewStatusBulk,
 } from './writer.js';
+import { readWordListReport, updateBeginnerLayer } from './wordListReport.js';
 
 const EDITABLE_STATUSES: ReviewStatus[] = [
   'draft',
@@ -256,6 +257,8 @@ function filterItems(
   const level = parseLevel(query.level);
   const status = parseStatus(query.status);
   const model = parseModel(query.model);
+  const mark = parseModel(query.mark);
+  const source = parseModel(query.source);
   const skeletonOnly = query.skeleton === 'true' || query.skeleton === '1';
   const missing =
     typeof query.missing === 'string' && query.missing.length > 0
@@ -274,6 +277,8 @@ function filterItems(
     if (type && item.type !== type) return false;
     if (level && item.level !== level) return false;
     if (model && item.meta?.generator_model !== model) return false;
+    if (mark && (item.mark ?? 'none') !== mark) return false;
+    if (source && !item.source?.includes(source)) return false;
     if (skeletonOnly && !isSkeleton(item)) return false;
     // Optional fields are filterable too — the Guide links at them so a
     // maintainer can see which items skipped one.
@@ -732,6 +737,19 @@ export function createCurriculumRouter(
       return;
     }
     res.json(result);
+  });
+
+  router.get('/curriculum/word-list', (_req: Request, res: Response) => {
+    try {
+      res.json(readWordListReport(repoRoot));
+    } catch (err) {
+      res.status(500).json({ error: `Run the word-list build first: ${err instanceof Error ? err.message : String(err)}` });
+    }
+  });
+
+  router.put('/curriculum/word-list/beginner-layer', (req: Request, res: Response) => {
+    const result = updateBeginnerLayer(repoRoot, req.body);
+    res.status(result.ok ? 200 : 400).json(result);
   });
 
   router.get('/audit/summary', (_req: Request, res: Response) => {

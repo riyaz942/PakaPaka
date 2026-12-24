@@ -58,9 +58,9 @@ def tables(word_list, src, dec, rules, status) -> dict:
         ("jlpt-cov", "JLPT words that a card teaches", ["List", "Taught", "Words and rows", "Share", "In the list", "Card lacks the sense", "Not in the list"],
          [[f"N{lv}", c, n, percent(c, n), raw, sum(statuses[lv, st] for st in ("pending", "sense-not-on-card", "weak-match", "needs-review")), statuses[lv, "not-in-list"]]
           for lv, (c, n, raw) in word_list.credit.items()]),
-        ("jlpt-exc", "N5-N2 words and rows that no card teaches", ["Kind", "List", "Word", "Meaning", "Why", "Card now", "Same kana as another word", "Decision"],
+        ("jlpt-exc", "N5-N2 words and rows that no card teaches", ["Kind", "List", "Word", "Meaning", "Why", "Card now", "Same kana as another word", "Proposal", "Decision"],
          [[x["kind"], x["list"], x["name"], x["meaning"], x["why"], x["card"], "yes" if x["usage_cue"] else "",
-           dec.exceptions[f"{x['kind']}s"].get(x["name"], {}).get("decision", "missing")] for x in word_list.exceptions]),
+           *(dec.exceptions[f"{x['kind']}s"].get(x["name"], {}).get(field, "missing") for field in ("proposal", "decision"))] for x in word_list.exceptions]),
         ("merges", "Two of today's words that become one", ["Retiring word", "Meaning", "Kept word", "Card"],
          [[name(word_list.today[a]), word_list.today[a].meaning, name(word_list.today[b]), in_list[b]["meaning"]] for a, b in merged.items()]),
         ("retired", "Today's words that leave", ["Word", "Meaning", "Level today", "Why"],
@@ -70,8 +70,9 @@ def tables(word_list, src, dec, rules, status) -> dict:
         ("count-words", "Numbers with a counter", ["Word", "Meaning", "Reading", "Result"], count_rows),
         ("editorial", "Words that the operator removed", ["Word", "Why", "List words that show the reading"],
          [[n, why, " ".join(taught_by(n, rows)[:5])] for n, why in dec.overrides["remove"].items()]),
-        ("same-spelling", "Words with one spelling", ["Spelling", "Word", "Card", "Order", "Placement", "Shared answers"],
-         [[g.spelling, in_list[k]["reading"], in_list[k]["meaning"], i, g.placement, " ".join(g.shared)] for g in word_list.groups for i, k in enumerate(g.words, 1)]),
+        ("same-spelling", "Words with one spelling", ["Spelling", "Word", "Card", "Accepted answers", "Order", "Placement", "Shared answers"],
+         [[g.spelling, in_list[k]["reading"], in_list[k]["meaning"], "; ".join(in_list[k]["accepted"]), i, g.placement, " ".join(g.shared)]
+          for g in sorted(word_list.groups, key=lambda g: g.placement != "open") for i, k in enumerate(g.words, 1)]),
     ]
     return {"tables": [{"id": i, "title": t, "cols": c, "rows": r} for i, t, c, r in out]}
 

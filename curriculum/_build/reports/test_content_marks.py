@@ -9,6 +9,10 @@ import unittest
 sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
 
 import content_marks as cm  # noqa: E402
+from levels import load_ladder  # noqa: E402
+from wordlist import testing  # noqa: E402
+from wordlist.beginner import NEGATIVE_CASES  # noqa: E402
+from wordlist.cues import load_cues  # noqa: E402
 
 
 def item(slug, form, level, **more):
@@ -154,12 +158,51 @@ class GateTest(unittest.TestCase):
         rows = cm.decision_gate({"words": {}, "rows": {}}, missing=[], manifest={"status": "approved"}, cues={"hon": read})
         self.assertFalse(any(rows.values()))
 
+    def test_the_radicals_and_kanji_that_leave(self):
+        d = data()
+        d.old.update({("radical", "gone"): {"form": "尗", "meaning": "younger", "deps": [], "level": 9}, ("vocabulary", "word"): {"form": "犬", "meaning": "dog", "deps": [], "level": 2}})
+        self.assertEqual(cm.retired_parts(d)["rows"], [["radical", "尗", "younger", 9]])
+
     def test_only_a_release_fails(self):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
             codes = [cm.finish({"references that wait in the draft": ["passage:kagi"]}, release) for release in (True, False)] + [cm.finish({"x": []}, True)]
         self.assertEqual(codes, [1, 0, 0])
         self.assertIn("passage:kagi", out.getvalue())
+
+
+@unittest.skipUnless(testing.golden(), "needs the archives and the saved state of the approved list")
+class ReviewTablesTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.ladder, cls.cues = load_ladder(), load_cues()
+
+    def rows(self, table, late=(), cues=None):
+        ladder = {**self.ladder, "vocabulary": {**self.ladder["vocabulary"], **{s: {"level": 60, "sort_order": 1} for s in late}}}
+        found = {t["id"]: t for t in cm.review_tables(testing.word_list(), testing.tagger(), ladder, cues or self.cues)}[table]
+        return [dict(zip(found["cols"], r)) for r in found["rows"]]
+
+    def test_each_sentence_has_its_result(self):
+        rows = self.rows("beginner-sentences")
+        self.assertEqual(len(rows), sum(len(o["sentences"]) for o in testing.word_list().layer.objectives))
+        self.assertEqual({r["Result"] for r in rows}, {"pass"})
+        late = next(r for r in self.rows("beginner-sentences", late=["kau-v"]) if r["Sentence"] == "本を二冊買いました。")
+        self.assertEqual((late["Result"], late["Words above the level"]), ("FAIL", "買う·60"))
+
+    def test_each_negative_case_has_its_result(self):
+        rows = self.rows("negative-cases")
+        self.assertEqual((len(rows), {r["Result"] for r in rows}), (len(NEGATIVE_CASES), {"ok"}))
+
+    def test_each_cue_has_its_check(self):
+        rows = {r["Cue"]: r for r in self.rows("cues")}
+        self.assertEqual((rows["これは【本】です"]["Check"], rows["これは【本】です"]["Read by a person"]), ("ok", "yes"))
+        self.assertEqual(rows["ペンを二【本】"]["Read by a person"], "no")
+        self.assertIn("words above level", {r["Cue"]: r for r in self.rows("cues", late=["taberu"])}["【何】を食べますか"]["Check"])
+
+    def test_the_words_with_no_cue(self):
+        missing = {r["Id"] for r in self.rows("cues-missing")}
+        self.assertIn("v-watakushi", missing)
+        self.assertNotIn("hon-counter", missing)
 
 
 class LevelTestTest(unittest.TestCase):
