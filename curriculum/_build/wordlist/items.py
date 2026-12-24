@@ -94,6 +94,10 @@ class Items:
         seq = self.index.best(form, reading) if reading else self.index.by_form(form)
         return self.known(form, reading) or (self.key(seq) if seq else None)
 
+    def shown(self, name):
+        """The item that the list shows as 'ばつ(ばつ)', and not 罰, which only has this reading; or None."""
+        return next((k for e in self.index.by_key(*split_name(name)) if self.name(k := self.key(e["seq"])) == name), None)
+
     def find(self, form, reading, counter=False):
         """The item with this spelling and reading. With `counter`, a counter comes first: the 本 of ペンを二本 is the
         counter, not 本 "book"."""

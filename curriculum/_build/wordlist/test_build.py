@@ -96,20 +96,19 @@ class RealBuildTest(unittest.TestCase):
 
     def test_the_words_and_their_order_equal_the_approved_list(self):
         got = [self.old_key(w["slug"]) for w in self.list.words]
-        self.assertEqual(len(got), 8997)
-        self.assertEqual(set(got) ^ set(self.golden["order"]), testing.DECIDED)
-        # an added word shifts the turns of the two queues, so a word can move a few places
-        before = {k: i for i, k in enumerate(k for k in self.golden["order"] if k not in testing.DECIDED)}
-        after = [k for k in got if k not in testing.DECIDED]
-        self.assertLessEqual(max(abs(before[k] - i) for i, k in enumerate(after)), 5)
+        self.assertEqual((set(self.golden["order"]) - set(got), set(got) - set(self.golden["order"])), (testing.LEFT, testing.came()))
+        # an added word shifts the turns of the two queues, so it moves another word by one place or two
+        before = {k: i for i, k in enumerate(k for k in self.golden["order"] if k not in testing.LEFT)}
+        after = [k for k in got if k not in testing.came()]
+        self.assertLessEqual(max(abs(before[k] - i) for i, k in enumerate(after)), 2 * len(testing.came()))
 
     def test_the_pins_equal_the_approved_list(self):
-        self.assertEqual({self.old_key(s): w["pin"] for s, w in self.words.items() if w["pin"]}, self.golden["hard"])
+        self.assertEqual({self.old_key(s): w["pin"] for s, w in self.words.items() if w["pin"]}, {k: lv for k, lv in self.golden["hard"].items() if k not in testing.LEFT})
 
     def test_spelling_reading_card_and_label_equal_the_approved_list(self):
         decided = testing.decisions().overrides["cards"]  # the operator's own card texts
         for slug, w in self.words.items():
-            if self.old_key(slug) in testing.DECIDED or f"{w['form']}({w['reading']})" in decided:
+            if self.old_key(slug) in testing.came() or f"{w['form']}({w['reading']})" in decided:
                 continue
             want = self.golden["items"][self.old_key(slug)]
             self.assertEqual((w["form"], w["reading"], w["meaning"], w["register_label"]),
@@ -117,9 +116,12 @@ class RealBuildTest(unittest.TestCase):
 
     def test_the_jlpt_numbers(self):
         self.assertEqual({lv: got[:2] for lv, got in self.list.credit.items()},
-                         {5: (704, 705), 4: (650, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
+                         {5: (704, 705), 4: (650, 651), 3: (2054, 2064), 2: (1679, 1701), 1: (2160, 2666)})
         self.assertEqual(self.list.missing, [])
-        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (139, 37))
+        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (2, 32))
+        self.assertEqual({x["name"] for x in self.list.exceptions if x["kind"] == "word"}, {"縒り(より)", "艘(そう)"})
+        decided = testing.decisions().exceptions
+        self.assertEqual([n for kind in ("words", "rows") for n, x in decided[kind].items() if x["decision"] == "pending"], [])
 
     def test_kept_merged_and_retired_words(self):
         kept = {w["kept"] for w in self.list.words if w["kept"]}
@@ -128,7 +130,9 @@ class RealBuildTest(unittest.TestCase):
         self.assertEqual([merged[s] for s in ("shi-num", "shichi-num", "ku-num")], ["yon-v", "nana-v", "kyuu-v"])
         self.assertFalse({"v-yuube", "mainen"} & set(merged))
         self.assertTrue(set(merged.values()) <= kept)
-        self.assertEqual(len(self.list.today) - len(kept), 4819)
+        left = {w for w in self.list.today if w not in kept}
+        self.assertEqual({k for k in self.golden["order"] if not k.startswith("seq:")} & left, set())  # no word of today leaves for a new one
+        self.assertEqual(len(left), 4818)
 
     def test_a_kept_word_keeps_its_right_answers(self):
         today = {w.slug: w for w in testing.sources().words}
@@ -141,7 +145,7 @@ class RealBuildTest(unittest.TestCase):
 
     def test_no_card_holds_a_label_and_no_slug_repeats(self):
         self.assertEqual([w["slug"] for w in self.list.words if "(alt)" in w["meaning"] or not w["meaning"]], [])
-        self.assertEqual(len(self.words), 8997)
+        self.assertEqual(len(self.words), len(self.list.words))
         new = {w["slug"] for w in self.list.words if not w["kept"]}
         self.assertFalse(new & {i["slug"] for i in load_baseline().items if i["kind"] == "vocabulary"})
 
@@ -227,19 +231,19 @@ class RealBuildTest(unittest.TestCase):
     def test_a_hand_decision_that_names_no_word_stops_the_build(self):
         wrong = {"cards": ("そお(そう)", "so"), "labels": ("ばか(ばが)", "rude"), "wait": ("やる(やろ)", {"level": 6, "why": "x"}), "pin": ("no-such-slug", 5),
                  "remove": ("魚(さかま)", "x"), "keep_counts": ("何秒間", "x"), "entries": ("no-such-slug", 1191740),
-                 "not_accepted": ("そお(そう)", ["so"]), "also_accepted": ("そお(そう)", ["thus"])}
+                 "not_accepted": ("そお(そう)", ["so"]), "also_accepted": ("そお(そう)", ["thus"]), "places": ("そお(そう)", {"level": 5, "why": "x"})}
+        decisions = copy.deepcopy(testing.decisions())
         for table, (name, value) in wrong.items():
-            decisions = copy.deepcopy(testing.decisions())
             decisions.overrides[table][name] = value
-            with self.subTest(table), self.assertRaisesRegex(BuildError, f"{table}: {re.escape(name)}"):
-                build.assemble(testing.sources(), decisions)
+        decisions.overrides["rough"].append("くそ(くさ)")
+        with self.assertRaises(BuildError) as stopped:  # one build names every wrong decision
+            build.assemble(testing.sources(), decisions)
+        for table, name in [*((t, n) for t, (n, _) in wrong.items()), ("rough", "くそ(くさ)")]:
+            with self.subTest(table):
+                self.assertIn(f"{table}: {name}", str(stopped.exception))
         decisions = copy.deepcopy(testing.decisions())
         decisions.overrides["not_accepted"]["そうです(そうです)"].append("it looks to you")
         with self.assertRaisesRegex(BuildError, "not_accepted: .*it looks to you"):
-            build.assemble(testing.sources(), decisions)
-        decisions = copy.deepcopy(testing.decisions())
-        decisions.overrides["rough"].append("くそ(くさ)")
-        with self.assertRaisesRegex(BuildError, r"rough: くそ\(くさ\)"):
             build.assemble(testing.sources(), decisions)
 
     def test_an_exact_level_that_does_not_happen_stops_the_build(self):
@@ -313,8 +317,25 @@ class RealBuildTest(unittest.TestCase):
             build.assemble(testing.sources(), decisions)
 
     def test_the_list_grows_and_no_word_leaves_for_the_new_ones(self):
-        self.assertEqual(len(self.list.words), 8997)
+        self.assertEqual(len(self.list.words), len(self.golden["order"]) + len(testing.came()) - len(testing.LEFT))
         self.assertTrue({"内臓(ないぞう)", "足し算(たしざん)", "あめ(あめ)", "しょうゆ(しょうゆ)", "けんか(けんか)"} <= set(self.by_name))
+
+    def test_an_added_word_gets_its_own_place_and_no_word_leaves_for_it(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["add"].append("公(こう)")
+        decisions.overrides["places"]["公(こう)"] = {"level": 14, "why": "test"}
+        words = build.assemble(testing.sources(), decisions, build.known_slugs()).words
+        self.assertEqual({w["seq"] for w in self.list.words} - {w["seq"] for w in words}, set())
+        self.assertEqual(len(words), len(self.list.words) + 1)
+        self.assertEqual(next((w["place"], w["source"]) for w in words if (w["form"], w["reading"]) == ("公", "こう")), (14, "override"))
+
+    def test_an_added_word_is_the_one_with_that_spelling(self):
+        self.assertEqual(self.list.items.shown("ばつ(ばつ)"), self.by_name["ばつ(ばつ)"]["slug"])
+        self.assertNotEqual(self.by_name["ばつ(ばつ)"]["seq"], self.by_name["罰(ばつ)"]["seq"])
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["add"].append("公(こお)")
+        with self.assertRaisesRegex(BuildError, "公"):
+            build.assemble(testing.sources(), decisions)
 
     def test_a_missing_n1_decision_stops_the_build(self):
         pins = json.loads(n1_review.PINS.read_text(encoding="utf-8"))
@@ -342,7 +363,7 @@ class RealBuildTest(unittest.TestCase):
         self.assertEqual([r["Word"] for r in spelling if r["Placement"] == "open"], [])  # the operator decided the last four on 2026-12-24
         self.assertIn("me", next(r for r in spelling if r["Word"] == "わたくし")["Accepted answers"])
         exceptions = [dict(zip(tables["jlpt-exc"]["cols"], r)) for r in tables["jlpt-exc"]["rows"]]
-        self.assertEqual(next(r for r in exceptions if r["Word"] == "贅沢(ぜいたく)")["Proposal"], "kana")
+        self.assertEqual({r["Decision"] for r in exceptions}, {"leave-out"})
 
     def test_two_builds_are_equal_and_keep_the_slugs(self):
         again = build.assemble(testing.sources(), testing.decisions(), {w["seq"]: w["slug"] for w in self.list.words if not w["kept"]})

@@ -43,8 +43,18 @@ def preview():
     return json.loads(page.read_text(encoding="utf-8").split("const D = ")[1].split(";\n")[0]) if page.exists() else None
 
 
-# The words that the operator's decisions of 2026-12-24 add to the approved list, and the second うち that leaves (spec §27, §28, §30).
-DECIDED = {"v-uchi", "seq:1191740", "seq:1153520", "seq:1595020", "seq:1257040"}
+# What the decisions after the approval change in the approved list (spec §27-§31). Any other difference is a mistake.
+LEFT = {"seq:1191740", "seq:1610400"}  # the second cards うち "one's house" and つける "to turn on": the kept card teaches both
+FILLED = {"v-uchi", "v-hashiwatashi"}  # 内 stays apart from うち; 橋渡し is the next word of the queue
+
+
+@lru_cache(maxsize=None)
+def came():
+    """The words that a person added: in kana, with `add`, or in FILLED."""
+    names = {n for n, d in decisions().exceptions["words"].items() if d["decision"] == "kana"}
+    kana = {f"seq:{s}" for s in jlpt_found().words if f"{index().entry(s)['form']}({index().entry(s)['reading']})" in names}
+    items = word_list().items
+    return FILLED | kana | {f"seq:{items.seq(items.shown(n))}" for n in decisions().overrides["add"]}
 
 
 @lru_cache(maxsize=None)

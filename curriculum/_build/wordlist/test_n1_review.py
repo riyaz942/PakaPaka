@@ -24,7 +24,7 @@ class N1ReviewTest(unittest.TestCase):
     def test_counts_of_the_approved_list(self):
         got = self.recount()
         self.assertEqual({k: got[k] for k in ("denominator", "target", "baseline", "r10", "r11")},
-                         {"denominator": 2666, "target": 2133, "baseline": 2158, "r10": 2195, "r11": 2192})
+                         {"denominator": 2666, "target": 2133, "baseline": 2160, "r10": 2197, "r11": 2194})
         self.assertEqual(Counter(r["basis"] for r in got["rows"]), {"rule": 106, "manual": 179})
         self.assertEqual(Counter(r["verdict"] for r in got["rows"]), {"C": 191, "X": 4, "P": 21, "R": 40, "E": 29})
         self.assertEqual(got["held"], [1204570, 1236080, 1636530])
@@ -40,7 +40,7 @@ class N1ReviewTest(unittest.TestCase):
         self.assertEqual(len(rows), sum(len(r["requirements"]) for r in self.recount()["rows"]))
         tahou = next(r for r in rows if r["Word"] == "他方")
         self.assertEqual((tahou["Card"], tahou["Decided by"], tahou["Decision"]), ("one (esp. of two) / the other / one way", "a person", "counts"))
-        self.assertEqual([r[1] for r in tables["n1-counts"]["rows"]], [2133, 2158, 2195, 2192])
+        self.assertEqual([r[1] for r in tables["n1-counts"]["rows"]], [2133, 2160, 2197, 2194])
 
     def test_a_changed_card_stops_the_review(self):
         audit = copy.deepcopy(self.audit)

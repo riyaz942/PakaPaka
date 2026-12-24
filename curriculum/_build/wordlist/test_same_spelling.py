@@ -6,7 +6,7 @@ import unittest
 from levels import load_ladder
 from wordlist import testing
 from wordlist.cues import check_cue, load_cues
-from wordlist.same_spelling import Group, order_ok, pull_pins
+from wordlist.same_spelling import Group, order_ok, prompt_group, pull_pins
 
 
 class Book:
@@ -37,6 +37,14 @@ class PinTest(unittest.TestCase):
         got = pull_pins(self.group, pins(tsuitachi=5, ichinichi=2))
         self.assertEqual(got, ["一日: ichinichi is pinned at 2, but tsuitachi comes first and is pinned at 5"])
 
+    def test_groups_that_share_a_word_are_one_prompt_group(self):
+        name, niece, moon = (Group(sp, "later", words, [], {}, {}) for sp, words in (("名", ["na", "mei"]), ("めい", ["mei", "niece"]), ("月", ["tsuki", "gatsu"])))
+        want = {"na": "名", "mei": "名", "niece": "名", "tsuki": "月", "gatsu": "月"}
+        self.assertEqual(prompt_group([name, moon, niece]), want)
+        self.assertEqual({k: v == "月" for k, v in prompt_group([niece, moon, name]).items()}, {k: v == "月" for k, v in want.items()})
+        with self.assertRaisesRegex(ValueError, "mei"):  # its answers are shared in one group only
+            prompt_group([name, niece._replace(shared=["meaning"])])
+
     def test_the_order(self):
         self.assertEqual([order_ok("later", 3, lv, False) for lv in (2, 3, 4)], [False, False, True])
         self.assertEqual([order_ok("together", 3, lv, False) for lv in (2, 3)], [False, True])
@@ -64,6 +72,13 @@ class RealGroupTest(unittest.TestCase):
         self.assertIn("coat", self.words[self.groups["コート"].words[0]]["meaning"])
         self.assertEqual((self.groups["所"].placement, self.groups["所"].shared), ("later", []))
 
+    def test_a_kana_word_never_delays_a_word_with_its_sound(self):
+        by_name = {f"{w['form']}({w['reading']})": w for w in self.list.words}
+        for kana, kanji in (("とじる(とじる)", "閉じる(とじる)"), ("めい(めい)", "名(めい)"), ("いや(いや)", "嫌(いや)"), ("そる(そる)", "反る(そる)"), ("かける(かける)", "掛ける(かける)")):
+            with self.subTest(kana):
+                self.assertEqual(by_name[kana]["prompt_group"], by_name[kanji]["prompt_group"])
+                self.assertNotEqual((by_name[kanji]["after"] or {}).get("slug"), by_name[kana]["slug"])
+
     def test_the_order_that_the_operator_chose(self):
         for spelling, order in {"管": ["くだ", "かん"], "位": ["くらい", "い"], "己": ["おのれ", "おら"]}.items():
             self.assertEqual((self.groups[spelling].placement, self.readings(spelling)), ("later", order))
@@ -72,7 +87,8 @@ class RealGroupTest(unittest.TestCase):
         for g in self.groups.values():
             first = g.words[0]
             for s in g.words[1:]:
-                self.assertTrue(order_ok(g.placement, self.level[first], self.level[s], bool(self.words[s]["pin"])), g.spelling)
+                if self.words[s]["form"] == g.spelling:  # 掛ける does not wait for かける
+                    self.assertTrue(order_ok(g.placement, self.level[first], self.level[s], bool(self.words[s]["pin"])), g.spelling)
 
     def check(self, slug, **change):
         cue = {**self.cues[slug], **change}

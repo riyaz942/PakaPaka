@@ -1,6 +1,7 @@
 # curriculum/_build/wordlist/test_jlpt.py
 # -*- coding: utf-8 -*-
 import unittest
+from unittest import mock
 
 from wordlist import jlpt, testing
 from wordlist.jlpt import JlptRow
@@ -153,9 +154,7 @@ class Coverage(unittest.TestCase):
 
 class Equivalences(unittest.TestCase):
     """The same spelling and reading is never enough. Only an approved equivalence counts."""
-    TODAY = {1335290: 'cousin (male)', 2261500: 'aunt', 1394280: 'good'}
-    NEW_CARDS = {1335290: 'cousin', 2261500: "aunt; ma'am (a woman of middle age)", 1394280: 'good; all right!'}
-    # JLPT entry -> a list entry with the same spelling and reading, but another word
+
     OTHER_WORDS = {1238460: 1403830,  # そば: 蕎麦 soba / 側 near
                    2843727: 1075270,  # ソース: source / sauce
                    1565940: 2857913,  # おごる: 奢る to treat / 驕る to be proud
@@ -181,9 +180,14 @@ class Equivalences(unittest.TestCase):
         self.assertEqual(self.status(2850185, 1, {}), 'not-in-list')
 
     def test_a_proposal_never_counts(self):
+        approved = jlpt.load_equivalences()
+        proposals = {s: e._replace(status='proposal') for s, e in approved.items()}
         for seq, target in ((1335310, 1335290), (2261510, 2261500), (2607690, 1394280)):
-            self.assertEqual(self.status(seq, target, self.TODAY), 'pending')
-            self.assertEqual(self.status(seq, target, self.NEW_CARDS), 'pending')
+            card = approved[seq].card
+            self.assertEqual(self.status(seq, target, {target: card}), 'equivalent')
+            self.assertEqual(self.status(seq, target, {target: 'another card'}), 'not-in-list')
+            with mock.patch.object(jlpt, 'load_equivalences', lambda: proposals):
+                self.assertEqual(self.status(seq, target, {target: card}), 'pending')
 
 
 @unittest.skipUnless(testing.HAS_SOURCES, testing.NEEDS_SOURCES)
@@ -208,7 +212,11 @@ class RealRows(unittest.TestCase):
         audit = testing.PREVIEW / 'data/jlpt_audit.json'
         if not audit.exists(): self.skipTest('the local preview is not on this machine')
         want = [(a['level'], a['expression'], a['reading'], a['seq'], a['sense'], a['reason'].replace('a grammar point teaches it', 'affix')) for a in json.loads(audit.read_text(encoding='utf-8'))]
-        self.assertEqual([(u.level, u.expression, u.reading, u.seq, u.sense, u.reason) for u in self.found.units], want)
+        got = [(u.level, u.expression, u.reading, u.seq, u.sense, u.reason) for u in self.found.units]
+        self.assertEqual(len(got), len(want))
+        named = {'田ぼ', '傾らか', 'やたらに', '×', '行っていらっしゃい'}  # their words were named after the preview (spec §31)
+        self.assertEqual([g for g, w in zip(got, want) if g != w and g[1] not in named], [])
+        self.assertEqual({g[1] for g, w in zip(got, want) if g != w}, named)
 
 
 if __name__ == '__main__':

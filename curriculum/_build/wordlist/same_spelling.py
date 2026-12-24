@@ -3,7 +3,7 @@
 """Words with one spelling (上 うえ and じょう): which comes first, and which answers they share (spec §5.1, decision 16).
 
 same_spelling.json holds the reviewed spellings. A spelling that is not there gets the default: the later word comes at a
-later level, and the words share no answers."""
+later level, and the words share no answers. `sound` names the words that a prompt in kana can also mean."""
 import json
 import re
 from collections import defaultdict
@@ -41,6 +41,12 @@ def spelling_groups(keys, items, jlpt_words, decisions) -> list:
     for k in keys:  # あめ "candy" in kana and 雨 あめ "rain": the prompt あめ can mean both
         if (word := in_kana.get(hira(k))) and items.form(k) != items.form(word):
             by_spelling[items.form(word)].append(k)
+    names = {items.name(k): k for k in sorted(keys, key=lambda k: k not in items.apart)}  # 本(ほん) is the book, not the counter
+    for spelling, d in decisions.items():  # かける "to make a call": 掛ける is often in kana too
+        for name in d.get("sound", []):
+            if name not in names or spelling not in by_spelling:
+                raise ValueError(f"same_spelling.json: {spelling} has the sound of {name}, but the list does not have both")
+            by_spelling[spelling].append(names[name])
 
     def gloss(k):
         return items.today(k).meaning if k in items.apart else items.index.entry(items.seq(k))["meaning"]
@@ -58,7 +64,7 @@ def spelling_groups(keys, items, jlpt_words, decisions) -> list:
         d = decisions.get(spelling, DEFAULT)
         order = [r.translate(KATA2HIRA) for r in d["order"]]
         named = {k: next((r for r in order if r == hira(k) or re.search(rf"\b{r}\b", gloss(k).lower())), None) for k in words}
-        words = sorted(words, key=lambda k: (order.index(named[k]) if named[k] else len(order), everyday(k)))
+        words = sorted(words, key=lambda k: (order.index(named[k]) if named[k] else len(order), "sound" in d and items.form(k) != spelling, everyday(k)))
         one_reading = len({hira(k) for k in words}) < len(words)
         names = {k: named[k] or (gloss(k).split()[0].lower() if one_reading else hira(k)) for k in words}
         out.append(Group(spelling, d["placement"], words, d["shared"], names, {k: d["meanings"][n] for k, n in names.items() if n in d["meanings"]}))
@@ -91,12 +97,16 @@ def order_ok(placement, first_level, level, pinned) -> bool:
 
 
 def prompt_group(groups) -> dict:
-    """item -> its spelling, for the words that a prompt must tell apart."""
-    out = {}
+    """item -> its spelling, for the words that a prompt must tell apart. Two groups with a common word (名 な, 名 めい and
+    めい "niece" in kana) are one group."""
+    out, shared = {}, {}
     for g in groups:
         for k in g.words:
-            if out.setdefault(k, g.spelling) != g.spelling:
-                raise ValueError(f"{k} is in the prompt groups {out[k]} and {g.spelling}: join them")
+            if shared.setdefault(k, g.shared) != g.shared:
+                raise ValueError(f"{k} shares its answers in one of its groups, and not in {g.spelling}")
+        joined = {out[k]: None for k in g.words if k in out}
+        name = next(iter(joined), g.spelling)
+        out.update({k: name for k in [*(k for k, n in out.items() if n in joined), *g.words]})
     return out
 
 

@@ -233,10 +233,11 @@ class RealLadderTest(unittest.TestCase):
         now = {w["slug"] if w["kept"] else f"seq:{w['seq']}": self.level[w["slug"]] for w in self.words}
         first = lambda levels: {k: lv for k, lv in levels.items() if lv <= 3}  # noqa: E731
         self.assertEqual(first(now), first(golden["w_level"]))
-        moved = {k for k, lv in golden["w_level"].items() if k not in testing.DECIDED and now[k] != lv}
-        self.assertLessEqual(len(moved), 100)  # the review decisions move few words
+        moves = {k: now[k] - lv for k, lv in golden["w_level"].items() if k not in testing.LEFT and now[k] != lv}
+        far = {k for k, n in moves.items() if abs(n) > 1}
+        self.assertLessEqual(len(far), 30, sorted(far))  # the added words move the others by one level, and few by more
         kanji = {k["form"]: self.ladder["kanji"][k["slug"]]["level"] for k in self.kanji}
-        self.assertEqual(kanji, golden["k_level"])
+        self.assertEqual({c for c in kanji if kanji[c] != golden["k_level"][c]}, {"堕", "茎"})  # they change places, levels 54 and 55
         self.assertEqual(Counter(e["level"] for e in self.ladder["radical"].values()), Counter(golden["r_level"].values()))
 
     def test_the_sizes_and_the_basic_words(self):

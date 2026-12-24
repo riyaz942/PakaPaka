@@ -233,7 +233,7 @@ def _names(keys, items) -> dict:
 def _check_names(dec, items, book, by_name):
     """A hand decision that names no word has no effect, and nobody sees it. So it stops the build."""
     o, forms = dec.overrides, {name.split("(")[0] for name in by_name}
-    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "rough", "also_accepted", "not_accepted") for name in o[table] if name not in by_name]
+    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "places", "rough", "also_accepted", "not_accepted") for name in o[table] if name not in by_name]
     wrong += [f"keep_counts: {name}" for name in o["keep_counts"] if name not in forms]
     wrong += [f"remove: {name}" for name in o["remove"] if not items.index.by_key(*split_name(name))]
     wrong += [f"entries: {slug}" for slug in o["entries"] if not items.today(slug)]
@@ -267,6 +267,8 @@ def _check_decisions(src, dec, items):
     """An override that takes away a beginner word, or an N5-N2 word that jlpt_exceptions.json does not name, is a mistake."""
     if unknown := [f"{o['id']}: {name}" for o in dec.layer.objectives for name in o["add"] if items.named(name) is None]:
         raise BuildError(f"beginner_layer.json has words with no dictionary entry: {', '.join(unknown)}")
+    if unknown := [name for name in dec.overrides["add"] if items.shown(name) is None]:
+        raise BuildError(f"word_list_overrides.json adds words with no dictionary entry: {', '.join(unknown)}")
     layer = {split for o in dec.layer.objectives for split in o["add"]} | set(dec.layer.exact)
     if bare := [name for name in dec.overrides["remove"] if "(" not in name]:
         raise BuildError(f"word_list_overrides.json removes {', '.join(bare)}: write the reading too, 魚(さかな)")
@@ -342,17 +344,18 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
 
     jlpt_queue = sorted((s for s in jlpt_words if rules.is_word(s)), key=lambda s: (-jlpt_words[s], -src.use.get(s, 0)))
     subtitle_queue = [s for s, _ in src.use.most_common() if rules.is_word(s)]
-    # a word that the operator adds in kana gets a place of its own: the list grows, and no other word leaves for it
-    kana = {s for s in jlpt_queue if s in items.in_kana}
+    # a word that a person adds (in kana, or with `add`) gets a place of its own: the list grows, and no other word leaves for it
+    extra = [items.shown(name) for name in dec.overrides["add"]]
+    own = {s for s in jlpt_queue if s in items.in_kana} | {items.seq(k) for k in extra}
 
     def pick(leave, more=0):
         return merge_queues(*([s for s in q if s not in leave] for q in (jlpt_queue, subtitle_queue)), sizes=[*FREQUENCY_SIZES, more],
                             early_share=EARLY_SHARE, late_share=late_share, same=lambda s: (index.entry(s)["form"], index.entry(s)["reading"]))
 
-    chosen = set(pick(leave=kana)) | kana
-    picked = [s for s in pick(leave=(), more=len(kana)) if s in chosen]
+    chosen = set(pick(leave=own)) | own
+    picked = [s for s in pick(leave=(), more=len(own)) if s in chosen]
     seen = set(picked)
-    picked += [s for s in pick(leave=kana) if s not in seen]
+    picked += [s for s in [*pick(leave=own), *sorted(own)] if s not in seen]
     order = [items.key(s) for s in picked]
 
     def level_of(key):
@@ -365,12 +368,11 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     why = {k: p.why for k, p in book.pins.items()}
     in_order = set(order)
     apart = [k for k, a in items.apart.items() if k not in book.pins and (a.first.slug in in_order or a.first.slug in book.pins)]
-    extra = [k for k in map(items.named, dec.overrides["add"]) if k not in in_order and k not in book.pins]
     free = [k for k in order if k not in book.pins]
-    too_many = max(0, len(free) + len(book.pins) + len(apart) + len(extra) - len(kana) - sum(FREQUENCY_SIZES))
-    last_first = free[::-1]
+    too_many = max(0, len(free) + len(book.pins) + len(apart) - len(own) - sum(FREQUENCY_SIZES))
+    last_first = [k for k in reversed(free) if items.seq(k) not in own]
     cut = set(([k for k in last_first if level_of(k) is None] + [k for k in last_first if level_of(k) == 1])[:too_many])
-    free = [k for k in free if k not in cut] + extra
+    free = [k for k in free if k not in cut]
     order = free + list(book.pins) + apart
     by_name = _names(order, items)
     _check_names(dec, items, book, by_name)
@@ -393,6 +395,8 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     soft = {w.slug for w in src.words if w.slug in place and w.level <= SOFT_PIN_LEVEL}
     for k in soft:
         place[k] = min(place[k], SOFT_PIN_LEVEL)
+    for name, p in dec.overrides["places"].items():
+        place[by_name[name]] = min(place.get(by_name[name], LAST_LEVEL), p["level"])
     for k in free:  # 七時 しちじ comes with 時 じ, whose lesson shows the change of the reading
         c = rules.count(k)
         counter = items.find(c.counter, counters.COUNTERS[c.counter]["citation"], counter=True) if c and c.kind == "change" else None
@@ -476,7 +480,7 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     for r in rows:
         r["after"] = None  # the word with the same spelling that a learner must meet first
     for g in groups:
-        for slug in g.words[1:]:
+        for slug in (k for k in g.words[1:] if in_list[k]["form"] == g.spelling):  # 閉じる never waits for とじる "to bind"
             in_list[slug]["after"] = {"slug": g.words[0], "placement": g.placement}
     entry_items = {}
     for r in sorted(rows, key=lambda r: r["slug"] in items.apart):
