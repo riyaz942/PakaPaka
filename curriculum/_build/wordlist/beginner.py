@@ -145,7 +145,7 @@ class SentenceReader:
         self.items, self.index, self.tagger, self.jlpt_words, self.names, self.in_list = items, items.index, tagger, jlpt_words, names, in_list
         self.headwords = items.index.headwords | {items.form(k) for k in items.todays_keys()}
 
-    def _token_key(self, form, reading, lemma):
+    def token_key(self, form, reading, lemma):
         """The item of a token. A kanji spelling that a beginner word has means that word: the tokenizer reads 私 as
         わたくし, but the learner says わたし."""
         known = self.items.known(form, reading) or (self.items.known(form) if HAS_KANJI.search(form) else None)
@@ -163,7 +163,7 @@ class SentenceReader:
         head = run[:-1]
         for form, reading in (("".join(t.surface for t in head) + run[-1].base, "".join(t.reading for t in head) + run[-1].base_reading),
                               ("".join(t.surface for t in run), "".join(t.reading for t in run))):
-            if form in self.headwords and (key := self._token_key(form, reading, "")):
+            if form in self.headwords and (key := self.token_key(form, reading, "")):
                 return key
         return None
 
@@ -175,7 +175,7 @@ class SentenceReader:
             (after.pos1 == "助詞" and after.surface not in ("て", "で", "に", "たり"))
         if t.surface != t.base and ends and self.items.known(t.surface):
             return self.items.known(t.surface)
-        return self._token_key(t.base, t.base_reading, t.lemma)
+        return self.token_key(t.base, t.base_reading, t.lemma)
 
     def _number(self, tokens, i, readings, problems):
         """A number, and its counter, from token i -> (units, the last token)."""
@@ -194,7 +194,7 @@ class SentenceReader:
                 return [Unit(at, word, surface)], end
             if counter_at is not None:
                 c = tokens[counter_at]
-                parts.append(Unit(frozenset({counter_at}), self._token_key(c.base, c.base_reading, c.lemma), c.surface))
+                parts.append(Unit(frozenset({counter_at}), self.token_key(c.base, c.base_reading, c.lemma), c.surface))
                 problems.append(f"{surface}: number + counter, write its reading or teach the word")
             return parts, end
         reading = written.replace(" ", "")
