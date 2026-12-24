@@ -96,7 +96,7 @@ class RealBuildTest(unittest.TestCase):
 
     def test_the_words_and_their_order_equal_the_approved_list(self):
         got = [self.old_key(w["slug"]) for w in self.list.words]
-        self.assertEqual(len(got), 8996)
+        self.assertEqual(len(got), 8997)
         self.assertEqual(set(got) ^ set(self.golden["order"]), testing.DECIDED)
         # an added word shifts the turns of the two queues, so a word can move a few places
         before = {k: i for i, k in enumerate(k for k in self.golden["order"] if k not in testing.DECIDED)}
@@ -117,9 +117,9 @@ class RealBuildTest(unittest.TestCase):
 
     def test_the_jlpt_numbers(self):
         self.assertEqual({lv: got[:2] for lv, got in self.list.credit.items()},
-                         {5: (704, 705), 4: (628, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
+                         {5: (704, 705), 4: (650, 651), 3: (1981, 2064), 2: (1611, 1702), 1: (2158, 2666)})
         self.assertEqual(self.list.missing, [])
-        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (161, 37))
+        self.assertEqual((sum(x["kind"] == "word" for x in self.list.exceptions), sum(x["kind"] == "row" for x in self.list.exceptions)), (139, 37))
 
     def test_kept_merged_and_retired_words(self):
         kept = {w["kept"] for w in self.list.words if w["kept"]}
@@ -141,7 +141,7 @@ class RealBuildTest(unittest.TestCase):
 
     def test_no_card_holds_a_label_and_no_slug_repeats(self):
         self.assertEqual([w["slug"] for w in self.list.words if "(alt)" in w["meaning"] or not w["meaning"]], [])
-        self.assertEqual(len(self.words), 8996)
+        self.assertEqual(len(self.words), 8997)
         new = {w["slug"] for w in self.list.words if not w["kept"]}
         self.assertFalse(new & {i["slug"] for i in load_baseline().items if i["kind"] == "vocabulary"})
 
@@ -227,7 +227,7 @@ class RealBuildTest(unittest.TestCase):
     def test_a_hand_decision_that_names_no_word_stops_the_build(self):
         wrong = {"cards": ("そお(そう)", "so"), "labels": ("ばか(ばが)", "rude"), "wait": ("やる(やろ)", {"level": 6, "why": "x"}), "pin": ("no-such-slug", 5),
                  "remove": ("魚(さかま)", "x"), "keep_counts": ("何秒間", "x"), "entries": ("no-such-slug", 1191740),
-                 "not_accepted": ("そお(そう)", ["so"])}
+                 "not_accepted": ("そお(そう)", ["so"]), "also_accepted": ("そお(そう)", ["thus"])}
         for table, (name, value) in wrong.items():
             decisions = copy.deepcopy(testing.decisions())
             decisions.overrides[table][name] = value
@@ -269,6 +269,36 @@ class RealBuildTest(unittest.TestCase):
     def test_the_affirmation_card_does_not_accept_the_appearance_meaning(self):
         self.assertEqual((self.by_name["そうです(そうです)"]["meaning"], self.by_name["そうです(そうです)"]["accepted"]), ("that is so", ["that is right"]))
 
+    def test_the_n4_decisions(self):
+        want = {"月(つき)": "moon / month", "起こす(おこす)": "to wake (someone) up / to cause", "決して(けっして)": "never / by no means (with a negative)",
+                "以下(いか)": "… or less / … or fewer", "回す(まわす)": "to turn (something) / to spin (something) / to pass around", "番組(ばんぐみ)": "TV or radio program",
+                "入学する(にゅうがくする)": "to enter school", "けんか(けんか)": "quarrel / fight"}
+        self.assertEqual({n: self.by_name[n]["meaning"] for n in want}, want)
+        self.assertEqual([x["name"] for x in self.list.exceptions if x["list"] == "N4"], ["いくら～ても(いくら～ても)"])
+        decisions = testing.decisions().exceptions
+        self.assertEqual([n for kind in ("words", "rows") for n, x in decisions[kind].items() if x["list"] == "N4" and x["decision"] == "pending"], [])
+
+    def test_a_new_card_keeps_the_right_answers_of_the_old_one(self):
+        accepted = lambda name: set(self.by_name[name]["accepted"])  # noqa: E731
+        self.assertLessEqual({"reality", "actuality", "fact"}, accepted("本当(ほんとう)"))
+        self.assertLessEqual({"disagreeable", "nasty", "not wanting"}, accepted("嫌(いや)"))
+        self.assertLessEqual({"apartment block", "apartment house"}, accepted("アパート(アパート)"))
+        self.assertIn("inn", accepted("旅館(りょかん)"))
+        self.assertIn("to raise", accepted("起こす(おこす)"))
+        self.assertNotIn("the same", accepted("そう(そう)"))
+
+    def test_an_old_answer_that_nobody_decided_stops_the_build(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["also_accepted"]["本当(ほんとう)"].remove("reality")
+        with self.assertRaisesRegex(BuildError, "本当.*reality"):
+            build.assemble(testing.sources(), decisions)
+
+    def test_an_accepted_answer_that_is_on_the_card_already_stops_the_build(self):
+        decisions = copy.deepcopy(testing.decisions())
+        decisions.overrides["also_accepted"]["本当(ほんとう)"].append("truth")
+        with self.assertRaisesRegex(BuildError, "本当.*truth"):
+            build.assemble(testing.sources(), decisions)
+
     def test_a_kana_word_and_the_word_with_its_sound_are_one_prompt_group(self):
         rain, candy = self.by_name["雨(あめ)"], self.by_name["あめ(あめ)"]
         self.assertEqual((rain["prompt_group"], candy["prompt_group"]), ("あめ", "あめ"))
@@ -278,12 +308,13 @@ class RealBuildTest(unittest.TestCase):
     def test_a_reviewed_card_that_changes_stops_the_build(self):
         decisions = copy.deepcopy(testing.decisions())
         decisions.overrides["cards"]["あれ(あれ)"] = "that thing"
+        decisions.overrides["also_accepted"]["あれ(あれ)"] = ["that over there", "that"]
         with self.assertRaisesRegex(BuildError, "あれ.*review"):
             build.assemble(testing.sources(), decisions)
 
-    def test_the_list_grows_and_no_word_leaves_for_the_two_new_ones(self):
-        self.assertEqual(len(self.list.words), 8996)
-        self.assertTrue({"内臓(ないぞう)", "足し算(たしざん)", "あめ(あめ)", "しょうゆ(しょうゆ)"} <= set(self.by_name))
+    def test_the_list_grows_and_no_word_leaves_for_the_new_ones(self):
+        self.assertEqual(len(self.list.words), 8997)
+        self.assertTrue({"内臓(ないぞう)", "足し算(たしざん)", "あめ(あめ)", "しょうゆ(しょうゆ)", "けんか(けんか)"} <= set(self.by_name))
 
     def test_a_missing_n1_decision_stops_the_build(self):
         pins = json.loads(n1_review.PINS.read_text(encoding="utf-8"))
@@ -311,7 +342,7 @@ class RealBuildTest(unittest.TestCase):
         self.assertEqual([r["Word"] for r in spelling if r["Placement"] == "open"], [])  # the operator decided the last four on 2026-12-24
         self.assertIn("me", next(r for r in spelling if r["Word"] == "わたくし")["Accepted answers"])
         exceptions = [dict(zip(tables["jlpt-exc"]["cols"], r)) for r in tables["jlpt-exc"]["rows"]]
-        self.assertEqual(next(r for r in exceptions if r["Word"] == "喧嘩(けんか)")["Proposal"], "kana")
+        self.assertEqual(next(r for r in exceptions if r["Word"] == "贅沢(ぜいたく)")["Proposal"], "kana")
 
     def test_two_builds_are_equal_and_keep_the_slugs(self):
         again = build.assemble(testing.sources(), testing.decisions(), {w["seq"]: w["slug"] for w in self.list.words if not w["kept"]})

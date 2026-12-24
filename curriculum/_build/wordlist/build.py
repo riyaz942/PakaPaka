@@ -8,6 +8,7 @@ Writes word_list.json (the words in teaching order, before the ladder gives leve
 reports/word-list-report.json. Exits 1 when a rule is broken, 2 when the source data is missing."""
 import argparse
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -232,7 +233,7 @@ def _names(keys, items) -> dict:
 def _check_names(dec, items, book, by_name):
     """A hand decision that names no word has no effect, and nobody sees it. So it stops the build."""
     o, forms = dec.overrides, {name.split("(")[0] for name in by_name}
-    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "rough", "not_accepted") for name in o[table] if name not in by_name]
+    wrong = [f"{table}: {name}" for table in ("cards", "labels", "wait", "rough", "also_accepted", "not_accepted") for name in o[table] if name not in by_name]
     wrong += [f"keep_counts: {name}" for name in o["keep_counts"] if name not in forms]
     wrong += [f"remove: {name}" for name in o["remove"] if not items.index.by_key(*split_name(name))]
     wrong += [f"entries: {slug}" for slug in o["entries"] if not items.today(slug)]
@@ -307,6 +308,11 @@ def _accepted(card, seq, index):
     """More right answers of a new card: short glosses of the sense on it."""
     glosses = next((g for g in index.glosses(seq) if card.split("; ")[0] in g), [])
     return [g for g in glosses if g not in card.split("; ") and len(g) <= MAX_ACCEPTED_LEN and "(" not in g][:MAX_ACCEPTED]
+
+
+def _answers(card):
+    """The answers that the app reads from a card, in a form to compare: "to wake (someone) up / well, ..." -> to wake up, well."""
+    return {re.sub(r"\s+", " ", re.sub(r"\.{3}|…", " ", part)).strip(" ,") for part in re.split("[/;]", re.sub(r"\s*\([^)]*\)", " ", card))} - {""}
 
 
 def assemble(src, dec, known_slugs=None) -> WordList:
@@ -393,13 +399,14 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
         if counter in book.pins and items.seq(k) not in jlpt_words:
             place[k] = min(place[k], book.pins[counter].level)
 
-    fixed = {by_name[name]: card for name, card in dec.overrides["cards"].items()}
+    hand_cards = {by_name[name]: card for name, card in dec.overrides["cards"].items()}
+    fixed = dict(hand_cards)
     fixed.update({items.key(e.target): e.card for e in dec.equivalences.values() if e.card})
     spelled = {k: card for g in groups for k, card in g.cards.items()}
 
-    def card(key):
+    def card(key, by_hand=True):
         word = items.today(key)
-        return fixed.get(key) or spelled.get(key) or (word.meaning if word else _jlpt_card(items.seq(key), found, index)
+        return by_hand and fixed.get(key) or spelled.get(key) or (word.meaning if word else _jlpt_card(items.seq(key), found, index)
                                                       or index.entry(items.seq(key))["meaning"])
 
     cards = {k: card(k) for k in order}
@@ -412,12 +419,21 @@ def _assemble(src, dec, known_slugs, late_share) -> WordList:
     def accepted(key):
         word = items.today(key)
         own = word.accepted if word and word.meaning == cards[key] else _accepted(cards[key], items.seq(key), index)
-        found, wrong = [a for a in dict.fromkeys([*own, *others[key]]) if a != cards[key] and "(alt)" not in a], wrong_answers.get(key, [])
+        found = [a for a in dict.fromkeys([*own, *others[key]]) if a != cards[key] and "(alt)" not in a]
+        right, wrong = also_accepted.get(key, []), not_accepted.get(key, [])
+        if key in hand_cards:  # no answer comes or goes without a person: each earlier answer is on the card, right or wrong
+            before = card(key, by_hand=False)
+            earlier = [*re.split(" / |; ", before), *(word.accepted if word else _accepted(before, items.seq(key), index)), *found]
+            if open_ := [a for a in dict.fromkeys(earlier) if "(alt)" not in a and not _answers(a) <= _answers(cards[key]) | {x for y in (*right, *wrong) for x in _answers(y)}]:
+                raise BuildError(f"{items.name(key)}: put these earlier answers in also_accepted or not_accepted (word_list_overrides.json): {'; '.join(open_)}")
+            found = [*earlier, *right]
         if unknown := [a for a in wrong if a not in found]:
-            raise BuildError(f"not_accepted: {items.name(key)} does not accept {', '.join(unknown)} (word_list_overrides.json)")
-        return [a for a in found if a not in wrong]
+            raise BuildError(f"not_accepted: {items.name(key)} does not accept {'; '.join(unknown)} (word_list_overrides.json)")
+        if double := [a for a in right if _answers(a) <= _answers(cards[key])]:
+            raise BuildError(f"also_accepted: the card of {items.name(key)} shows {'; '.join(double)} already (word_list_overrides.json)")
+        return list(right) if key in hand_cards else [a for a in dict.fromkeys([*found, *right]) if a not in wrong]
 
-    wrong_answers = {by_name[name]: answers for name, answers in dec.overrides["not_accepted"].items()}
+    also_accepted, not_accepted = ({by_name[name]: answers for name, answers in dec.overrides[t].items()} for t in ("also_accepted", "not_accepted"))
     also_read = {(x["form"], x["readings"][0]): x["readings"][1:] for x in dec.multi_reading}
     group_of, shared = prompt_group(groups), {k: g.shared for g in groups for k in g.words}
     starter = {items.named(w): i for i, w in enumerate(dec.layer.starter, 1)}

@@ -11,8 +11,8 @@ Revision 16 (each radical has its own name): **2026-12-23**.
 Revision 17 (the operator's review of the build): **2026-12-24**.
 
 **24 December 2026 · Review of the build (§27).** Shopping B is approved for the content phase, not for a release. The four open
-spellings are decided. N5 is decided (§28, §29), and four gaps in the checks are closed (§29). **Where §27–§29 differ from an earlier
-section, §27–§29 apply.**
+spellings are decided. N5 and N4 are decided (§28–§30), and four gaps in the checks are closed (§29). **Where §27–§30 differ from an earlier
+section, §27–§30 apply.**
 
 **23 December 2026 · Radical shapes (§24).** Each part on a kanji card now looks like the shape in the
 kanji. 91 kanji get corrected parts, with 5 new radicals. The build stops on a shape that nobody has
@@ -4330,3 +4330,42 @@ card must not accept. The appearance and hearsay meanings of そうです belong
 4. **The build checks the N1 evidence.** `wordlist/build.py` makes the audit from its own list. It checks every decision in `jlpt_n1_pins.json` before it accepts the
    list or selects again with a larger N1 share. A decision that is missing, stale or not needed stops the build. Only the baseline (2,158) selects words. The two
    proposals (2,195, and 2,192 without the decisions on hold) are separate. Studio shows the counts and the evidence.
+
+## 30. The N4 JLPT exceptions, and the answers of a new card (24 December 2026)
+
+**Decision 77 (operator).** The 22 words and the one row of N4 are decided. N4 counts 650 of 651. いくら～ても is left out, because it is a grammar pattern.
+ご主人, 泊まる and 入学する keep their cards. The new cards:
+
+| Word | Card |
+|---|---|
+| 月 | moon / month |
+| 通る | to pass by / to go through |
+| 起こす | to wake (someone) up / to cause |
+| 建て | -story (building) |
+| 決して | never / by no means (with a negative) |
+| 以下 | … or less / … or fewer |
+| 以上 | … or more / that's all |
+| 旅館 | Japanese-style inn |
+| 連れる | to take (someone) along / to bring (someone) |
+| おる | to be (humble form of いる) |
+| 部長 | department manager / department head |
+| 一杯 | full / one cup (of) |
+| 周り | surroundings / around |
+| 合う | to fit / to match / to suit |
+| 汽車 | steam train |
+| 回す | to turn (something) / to spin (something) / to pass around |
+| おかげ | thanks to / owing to |
+| 番組 | TV or radio program |
+| けんか | quarrel / fight |
+
+喧嘩 is taught in kana as けんか (level 9) and gets a place of its own. The list has 8,997 words now (was 8,996), and no word leaves. 33 words move: 30 by one
+level, 家事 9 → 11, 遠足 19 → 25 and 特売 26 → 35. No kanji level moves. Levels 1–3 and their approval do not change.
+
+**The earlier answers of a card (decision 78, operator).** A new card text must not lose a right answer without a decision. Each card in `cards` needs a decision for
+every earlier answer: it is on the new card, or in `also_accepted`, or in `not_accepted`. The build stops on an answer that nobody decided. The answers that the last N5 batch lost
+are back (本当 “reality”, 嫌 “disagreeable”, アパート “apartment block”).
+
+**Content work, not started.** Write two contrasting review cues for 月: one for つき “moon / month” and one for がつ “month (of year)”. Until then the release
+check lists both words as words that need a cue.
+
+**N3 is next.** The recommendations for its 74 words and 9 rows are in four batches in `2026-12-24-jlpt-n3-review.md`. None of them is in the build yet.

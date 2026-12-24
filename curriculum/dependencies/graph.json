@@ -24725,20 +24725,6 @@
       "relationship_type": "builds_on"
     },
     {
-      "from_slug": "ride",
-      "from_type": "radical",
-      "to_slug": "surplus",
-      "to_type": "kanji",
-      "relationship_type": "builds_on"
-    },
-    {
-      "from_slug": "knife",
-      "from_type": "radical",
-      "to_slug": "surplus",
-      "to_type": "kanji",
-      "relationship_type": "builds_on"
-    },
-    {
       "from_slug": "itohen",
       "from_type": "radical",
       "to_slug": "sire",
@@ -24749,6 +24735,20 @@
       "from_slug": "have-the",
       "from_type": "radical",
       "to_slug": "sire",
+      "to_type": "kanji",
+      "relationship_type": "builds_on"
+    },
+    {
+      "from_slug": "ride",
+      "from_type": "radical",
+      "to_slug": "surplus",
+      "to_type": "kanji",
+      "relationship_type": "builds_on"
+    },
+    {
+      "from_slug": "knife",
+      "from_type": "radical",
+      "to_slug": "surplus",
       "to_type": "kanji",
       "relationship_type": "builds_on"
     },
@@ -42766,14 +42766,14 @@
     {
       "from_slug": "matter",
       "from_type": "kanji",
-      "to_slug": "v-kaji",
+      "to_slug": "v-henji",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "matter",
       "from_type": "kanji",
-      "to_slug": "v-henji",
+      "to_slug": "v-kaji",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -46406,14 +46406,14 @@
     {
       "from_slug": "house",
       "from_type": "kanji",
-      "to_slug": "v-kaji",
+      "to_slug": "v-gaka",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "house",
       "from_type": "kanji",
-      "to_slug": "v-gaka",
+      "to_slug": "v-kaji",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -51481,14 +51481,14 @@
     {
       "from_slug": "sell",
       "from_type": "kanji",
-      "to_slug": "v-baibai",
+      "to_slug": "v-baishun",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "sell",
       "from_type": "kanji",
-      "to_slug": "v-baishun",
+      "to_slug": "v-baibai",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -51523,14 +51523,14 @@
     {
       "from_slug": "sell",
       "from_type": "kanji",
-      "to_slug": "v-tokubai",
+      "to_slug": "v-shoubai",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "sell",
       "from_type": "kanji",
-      "to_slug": "v-shoubai",
+      "to_slug": "v-tokubai",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -57998,14 +57998,14 @@
     {
       "from_slug": "ground",
       "from_type": "kanji",
-      "to_slug": "v-chikasui",
+      "to_slug": "v-jigoku",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "ground",
       "from_type": "kanji",
-      "to_slug": "v-jigoku",
+      "to_slug": "v-chikasui",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -64767,14 +64767,14 @@
     {
       "from_slug": "distant",
       "from_type": "kanji",
-      "to_slug": "v-ensoku",
+      "to_slug": "v-enryo",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "distant",
       "from_type": "kanji",
-      "to_slug": "v-enryo",
+      "to_slug": "v-ensoku",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -73503,14 +73503,14 @@
     {
       "from_slug": "fit",
       "from_type": "kanji",
-      "to_slug": "v-miai",
+      "to_slug": "v-niai",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "fit",
       "from_type": "kanji",
-      "to_slug": "v-niai",
+      "to_slug": "v-miai",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -76856,14 +76856,14 @@
     {
       "from_slug": "number",
       "from_type": "kanji",
-      "to_slug": "v-seisuu",
+      "to_slug": "v-suufun",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "number",
       "from_type": "kanji",
-      "to_slug": "v-suufun",
+      "to_slug": "v-seisuu",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -78088,14 +78088,14 @@
     {
       "from_slug": "special",
       "from_type": "kanji",
-      "to_slug": "v-tokubai",
+      "to_slug": "v-dokutoku",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
       "from_slug": "special",
       "from_type": "kanji",
-      "to_slug": "v-dokutoku",
+      "to_slug": "v-tokubai",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
@@ -116509,16 +116509,16 @@
       "relationship_type": "requires"
     },
     {
-      "from_slug": "surplus",
+      "from_slug": "sire",
       "from_type": "kanji",
-      "to_slug": "v-kajou",
+      "to_slug": "v-shinshi",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },
     {
-      "from_slug": "sire",
+      "from_slug": "surplus",
       "from_type": "kanji",
-      "to_slug": "v-shinshi",
+      "to_slug": "v-kajou",
       "to_type": "vocabulary",
       "relationship_type": "requires"
     },

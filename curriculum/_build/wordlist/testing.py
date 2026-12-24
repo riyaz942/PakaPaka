@@ -43,8 +43,8 @@ def preview():
     return json.loads(page.read_text(encoding="utf-8").split("const D = ")[1].split(";\n")[0]) if page.exists() else None
 
 
-# The words that the operator's decisions of 2026-12-24 add to the approved list, and the second うち that leaves (spec §27, §28).
-DECIDED = {"v-uchi", "seq:1191740", "seq:1153520", "seq:1595020"}
+# The words that the operator's decisions of 2026-12-24 add to the approved list, and the second うち that leaves (spec §27, §28, §30).
+DECIDED = {"v-uchi", "seq:1191740", "seq:1153520", "seq:1595020", "seq:1257040"}
 
 
 @lru_cache(maxsize=None)
