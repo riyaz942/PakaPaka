@@ -8,6 +8,10 @@ Revision 11 (focused review): **2026-12-16**. Revision 12 (migration safety): **
 Revision 13 (simpler and earlier basics): **2026-12-23**. Revision 14 (radical shapes): **2026-12-23**.
 Revision 15 (basic words first inside a level): **2026-12-23**.
 Revision 16 (each radical has its own name): **2026-12-23**.
+Revision 17 (the operator's review of the build): **2026-12-24**.
+
+**24 December 2026 · Review of the build (§27).** Shopping B is approved for the content phase, not for a release. The four open
+spellings are decided. **Where §27 differs from an earlier section, §27 applies.**
 
 **23 December 2026 · Radical shapes (§24).** Each part on a kanji card now looks like the shape in the
 kanji. 91 kanji get corrected parts, with 5 new radicals. The build stops on a shape that nobody has
@@ -4248,3 +4252,27 @@ learner's progress.
 
 **Kanji cards.** 屋, 替, 矛, 雲 and 包 are also kanji. Their kanji cards keep today's meaning (雲 “cloud”), so there the
 radical and the kanji have slightly different names.
+
+## 27. Revision 17: the operator's review of the build (24 December 2026)
+
+**Shopping B** (decision 72, operator). The words of levels 1–3 and their order are approved for the content phase. All 205
+positions and the shared card fields match the selected preview. This is not the approval for a release:
+`beginner_manifest.json` keeps the status `proposal`, so the release check still stops.
+
+**The four open spellings** (decision 73, operator). No spelling is open now.
+
+| Spelling | First | Later |
+|---|---|---|
+| 管 | くだ (level 30) | かん (level 31) |
+| 位 | くらい (level 29) | い (level 30) |
+| 己 | おのれ (level 53) | おら (level 54) |
+| うち / 内 | うち “home / house (my own)” (level 4) | 内 うち “inside / within” (level 15) |
+
+**The two meanings of うち.** The level 4 card said “home / inside (group)”, but its mnemonic and its three examples are
+only about the home. The build had linked it to the dictionary entry 内 “inside”, and a second card うち “one's house”
+came at level 7. Now うち is the home (JLPT N5) and 内 is the inside (JLPT N4), as in the JLPT lists. 内 is a word of the
+released app that the list had merged into うち; it stays now, with its id and its progress. The second うち leaves (it was
+never released). The list still has 8,994 words, with 60 merges (was 61). Levels 1–3 do not change; 13 words of later levels
+move by one or two levels.
+
+**JLPT exceptions** (decision 74, operator). They are reviewed in small batches. The first batch is the 25 exceptions of N5.

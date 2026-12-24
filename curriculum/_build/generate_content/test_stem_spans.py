@@ -74,6 +74,18 @@ class StemSpanTest(unittest.TestCase):
         self.assertEqual(merged[0]["inflection"], "masu")
 
 
+class OneKanjiWordTest(unittest.TestCase):
+    """来 (らい), 高 (こう) and 着 (ちゃく) are words of the list, and also the first kanji of 来る, 高い and 着る."""
+
+    def test_a_form_of_a_longer_word_is_not_the_one_kanji_word(self):
+        words = {"来": "v-rai", "高": "v-kou-4", "着": "v-chaku", "来る": "kuru-v"}
+        for text in ("来た。", "来ない。", "高すぎる。", "着ました。"):
+            self.assertNotIn(text[0], [text[s["start"]:s["end"]] for s in spans.build_word_spans(text, words)], text)
+
+    def test_the_word_itself_still_links(self):
+        self.assertEqual([s["vocabulary_slug"] for s in spans.build_word_spans("本を読む。", {"本": "hon"})], ["hon"])
+
+
 class CopulaAruTest(unittest.TestCase):
     """The ある of ではありません / じゃありません is the copula's negative,
     not the verb "to exist", so it gets no word span."""

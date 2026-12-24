@@ -50,7 +50,7 @@ class RealGroupTest(unittest.TestCase):
         cls.list = testing.word_list()
         cls.words = {w["slug"]: w for w in cls.list.words}
         cls.groups = {g.spelling: g for g in cls.list.groups}
-        level = testing.golden()["w_level"]
+        level = testing.levels_now()
         cls.level = {s: level[s if w["kept"] else f"seq:{w['seq']}"] for s, w in cls.words.items()}
         grammar = json.loads((testing.BUILD.parent / "grammar/items.json").read_text(encoding="utf-8"))["items"]
         cls.grammar_level = {g["slug"]: g["level"] for g in grammar}
@@ -63,6 +63,10 @@ class RealGroupTest(unittest.TestCase):
         self.assertEqual([self.readings(x)[0] for x in ("上", "家", "車", "人")], ["うえ", "いえ", "くるま", "ひと"])
         self.assertIn("coat", self.words[self.groups["コート"].words[0]]["meaning"])
         self.assertEqual((self.groups["所"].placement, self.groups["所"].shared), ("later", []))
+
+    def test_the_order_that_the_operator_chose(self):
+        for spelling, order in {"管": ["くだ", "かん"], "位": ["くらい", "い"], "己": ["おのれ", "おら"]}.items():
+            self.assertEqual((self.groups[spelling].placement, self.readings(spelling)), ("later", order))
 
     def test_the_approved_levels_keep_the_order(self):
         for g in self.groups.values():

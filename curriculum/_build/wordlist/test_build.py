@@ -94,14 +94,16 @@ class RealBuildTest(unittest.TestCase):
     def test_the_words_and_their_order_equal_the_approved_list(self):
         got = [self.old_key(w["slug"]) for w in self.list.words]
         self.assertEqual(len(got), 8994)
-        self.assertEqual(sorted(got), sorted(self.golden["order"]))
-        self.assertEqual(got, self.golden["order"])
+        self.assertEqual(set(got) ^ set(self.golden["order"]), set(testing.UCHI))
+        self.assertEqual([k for k in got if k not in testing.UCHI], [k for k in self.golden["order"] if k not in testing.UCHI])
 
     def test_the_pins_equal_the_approved_list(self):
         self.assertEqual({self.old_key(s): w["pin"] for s, w in self.words.items() if w["pin"]}, self.golden["hard"])
 
     def test_spelling_reading_card_and_label_equal_the_approved_list(self):
         for slug, w in self.words.items():
+            if slug in ("uchi", "v-uchi"):
+                continue  # test_uchi_is_the_home_and_a_later_word_is_the_inside
             want = self.golden["items"][self.old_key(slug)]
             self.assertEqual((w["form"], w["reading"], w["meaning"], w["register_label"]),
                              (want["form"], want["reading"], want["card"], want["register"]), slug)
@@ -119,7 +121,7 @@ class RealBuildTest(unittest.TestCase):
         self.assertEqual([merged[s] for s in ("shi-num", "shichi-num", "ku-num")], ["yon-v", "nana-v", "kyuu-v"])
         self.assertFalse({"v-yuube", "mainen"} & set(merged))
         self.assertTrue(set(merged.values()) <= kept)
-        self.assertEqual(len(self.list.today) - len(kept), 4820)
+        self.assertEqual(len(self.list.today) - len(kept), 4819)
 
     def test_a_kept_word_keeps_its_right_answers(self):
         today = {w.slug: w for w in testing.sources().words}
@@ -208,12 +210,17 @@ class RealBuildTest(unittest.TestCase):
         with self.assertRaisesRegex(BuildError, "日本語.*reading"):
             build.assemble(testing.sources(), decisions)
 
+    def test_uchi_is_the_home_and_a_later_word_is_the_inside(self):
+        home, inside = self.words["uchi"], self.words["v-uchi"]
+        self.assertEqual((home["form"], home["jlpt"], home["meaning"], home["prompt_group"]), ("うち", 5, "home / house (my own)", None))
+        self.assertEqual((inside["form"], inside["jlpt"], inside["meaning"]), ("内", 4, "inside / within"))
+        self.assertGreater(inside["place"], home["place"])
+        self.assertEqual([a for a in home["accepted"] if "inside" in a], [])
+
     def test_the_review_tables(self):
         tables = {t["id"]: t for t in self.list.report["tables"]}
         spelling = [dict(zip(tables["same-spelling"]["cols"], r)) for r in tables["same-spelling"]["rows"]]
-        is_open = [r["Placement"] == "open" for r in spelling]
-        self.assertEqual(is_open, sorted(is_open, reverse=True))
-        self.assertTrue(is_open[0])
+        self.assertEqual([r["Word"] for r in spelling if r["Placement"] == "open"], [])  # the operator decided the last four on 2026-12-24
         self.assertIn("me", next(r for r in spelling if r["Word"] == "わたくし")["Accepted answers"])
         exceptions = [dict(zip(tables["jlpt-exc"]["cols"], r)) for r in tables["jlpt-exc"]["rows"]]
         self.assertEqual(next(r for r in exceptions if r["Word"] == "飴(あめ)")["Proposal"], "kana")

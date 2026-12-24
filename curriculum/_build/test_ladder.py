@@ -13,7 +13,7 @@ sys.path.insert(0, BUILD_DIR)
 
 import ladder  # noqa: E402
 from levels import load_ladder  # noqa: E402
-from wordlist import final_checks  # noqa: E402
+from wordlist import final_checks, testing  # noqa: E402
 
 GOLDEN = Path(BUILD_DIR).parents[1] / ".workbench/level-preview/golden/shopB.json"
 
@@ -230,7 +230,7 @@ class RealLadderTest(unittest.TestCase):
     @unittest.skipUnless(GOLDEN.exists(), "needs the saved state of the approved list")
     def test_the_levels_equal_the_approved_list(self):
         golden = json.loads(GOLDEN.read_text(encoding="utf-8"))
-        self.assertEqual({w["slug"] if w["kept"] else f"seq:{w['seq']}": self.level[w["slug"]] for w in self.words}, golden["w_level"])
+        self.assertEqual({w["slug"] if w["kept"] else f"seq:{w['seq']}": self.level[w["slug"]] for w in self.words}, testing.levels_now())
         self.assertEqual({k["form"]: self.ladder["kanji"][k["slug"]]["level"] for k in self.kanji}, golden["k_level"])
         self.assertEqual(Counter(e["level"] for e in self.ladder["radical"].values()), Counter(golden["r_level"].values()))
 

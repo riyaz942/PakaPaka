@@ -447,8 +447,9 @@ def load_sources(data) -> Sources:
 
 def sources_from(index, tagger, found, use, baseline, kanjidic, textbook) -> Sources:
     words = load_current(baseline)
+    entries = json.loads((BUILD / "word_list_overrides.json").read_text(encoding="utf-8"))["entries"]
     registry = json.loads((BUILD.parent / "id-registry.json").read_text(encoding="utf-8"))["items"]
-    return Sources(index, tagger, words, match_current(words, index, found.words, use),
+    return Sources(index, tagger, words, {**match_current(words, index, found.words, use), **entries},
                    [(i["slug"], i["form"], i["level"]) for i in baseline.items if i["kind"] == "grammar"], found, use,
                    {c for c, x in kanjidic.items() if x.get("grade") and int(x["grade"]) <= 8},
                    {i["form"] for i in baseline.items if i["kind"] == "kanji"}, textbook,

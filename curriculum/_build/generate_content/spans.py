@@ -116,7 +116,7 @@ def _span_may_start_at(tokens, i, run_length):
 
     Spans are built on *token* boundaries rather than by substring search,
     because raw string matching marks things that are not words: 「は」+「いつも」
-    contains はい, 十分 contains 分, 日曜日 contains 日. Three exclusions on top
+    contains はい, 十分 contains 分, 日曜日 contains 日. Four exclusions on top
     of that, all of them matching the convention the shipped passages follow:
 
       * a run may not begin at a suffix (接尾辞) — 二つ**目**, 一**匹**. Prefixes
@@ -124,6 +124,8 @@ def _span_may_start_at(tokens, i, run_length):
         bare prefix never matches a dictionary form anyway.
       * a bare numeral is not a tappable word (十, 百), though a multi-token
         entry that starts with one is (二つ)
+      * a one-kanji token that is a form of a longer word is not the word of
+        that kanji: 来 of 来た is 来る, not 来 (らい)
       * a counter bound to a numeral is part of the number, not a word on its
         own — the 分 of 十分, the 円 of 百円, the 時 of 十一時
     """
@@ -131,6 +133,8 @@ def _span_may_start_at(tokens, i, run_length):
     if head["pos1"] == "接尾辞":
         return False
     if run_length == 1 and head["pos2"] == "数詞":
+        return False
+    if run_length == 1 and len(head["surface"]) == 1 and head["orth_base"] not in (None, "*", head["surface"]):
         return False
     if i > 0 and tokens[i - 1]["pos2"] == "数詞":
         return False
