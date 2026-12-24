@@ -11,8 +11,8 @@ No mnemonics, no examples and no art — a mnemonic is owed when a learner
 *reaches* an item, never because it exists.
 
 **This file assigns no levels.** Under plan v1 it did: the old-JLPT tag picked
-n3/n2/n1 and the slug carried that prefix. v2 makes the level a *band* — a
-teaching budget — so `reports/kanji_bands.py` owns level assignment and every
+n3/n2/n1 and the slug carried that prefix. v2 moved the
+levels out — `ladder.py` owns level assignment and every
 kanji here is level-free, slug included: a slug that named a level would be a
 second, stale label for the one the band already carries. The old-JLPT tag
 survives as the `jlpt` field: a rank input the band sorts on, not a level it
@@ -296,7 +296,7 @@ def build_kanji_entries(corpus, authored, uses, kanjidic):
                 "kunyomi": clean_kunyomi(kd["kunyomi"][0]) if kd["kunyomi"] else "",
                 "extra_meanings": extras,
                 # Band inputs. `jlpt` is the old-JLPT level KANJIDIC2 tags
-                # (4 = easiest), which `reports/kanji_bands.py` ranks on first;
+                # (4 = easiest);
                 # `unblocks` is reuse across shipped words; `grade` and `freq`
                 # are the tie-breaks below it.
                 "unblocks": len(uses.get(char, [])),

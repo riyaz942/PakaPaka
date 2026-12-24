@@ -254,7 +254,8 @@ def load_sidecars():
                          for g in load(path("grammar", "items.json"))["items"]
                          if g.get("example_sentences")},
         "grammar_links": {g["slug"]: g["vocabulary_slugs"] for g in N5_GRAMMAR + N4_GRAMMAR},
-        "vocab_examples": load(path("vocabulary", "examples.json")),
+        "vocab_examples": {i["slug"]: {"example_sentences": i["example_sentences"]}
+                           for i in vocab_items if i.get("example_sentences")},
         "vocab_mnemonics": vocab_mnemonics,
         "kanji_mnemonics": kanji_mnemonics,
         "radical_mnemonics": radical_mnemonics,
@@ -351,8 +352,9 @@ def render(ladder, sidecars, names):
 def main():
     ladder = load_ladder()
     sidecars = load_sidecars()
+    report = render(ladder, sidecars, load_names())
     with open(os.path.join(REPORTS_DIR, "ladder-report.md"), "w", encoding="utf-8") as f:
-        f.write(render(ladder, sidecars, load_names()))
+        f.write(report)
     with open(os.path.join(REPORTS_DIR, "ladder-worklist.json"), "w", encoding="utf-8") as f:
         json.dump(worklist(ladder, sidecars), f, ensure_ascii=False, indent=2)
         f.write("\n")

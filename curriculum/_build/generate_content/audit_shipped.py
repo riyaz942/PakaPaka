@@ -90,7 +90,7 @@ DECOMPOSITION_EXCEPTIONS = {
     # it at the level of the first kanji that needs it. That emptied this group
     # of the ten entries it carried, whose reason ("斤 is an N4 radical") stopped
     # being true once 斤 banded N5 — their edges are in
-    # `generate_deps.N5_DECOMPOSITION` now. One case survives the reband, and it
+    # `decomposition.json` now. One case survives the reband, and it
     # is the only shape that still can: the radical's *first* kanji sits in an
     # earlier band than this one.
     ("furutori", "weekday"): "隹 bands N4 — 集 is the first kanji that needs it — while 曜 bands N5, so the learner meets 曜 first and the edge would be an ordering inversion.",

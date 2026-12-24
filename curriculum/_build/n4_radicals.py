@@ -7,8 +7,8 @@ Image URL follows the CDN pattern: https://assets.japanese-learning.app/radicals
 Strictly additive: a radical whose `form` is already taught at N5 must NOT be
 repeated here under a second slug. Re-teaching the same character produces two
 review cards for one shape and lets a kanji show the same chip twice (明 once
-carried both `nikuzuki` and `tsuki` for 月). Reuse the N5 slug in
-`generate_deps.N4_DECOMPOSITION` instead. Genuinely distinct *glyphs* of the
+carried both `nikuzuki` and `tsuki` for 月). The kanji uses the N5
+radical instead (decomposition.json). Genuinely distinct *glyphs* of the
 same radical family are fine (衤 here vs 衣 at N5, 心 here vs 忄 at N5) because
 the learner sees a different shape.
 """
@@ -17,7 +17,7 @@ the learner sees a different shape.
 N4_RADICALS = [
     {"slug": "kokoro", "form": "心", "meaning": "heart", "mnemonic": "A stylized heart shape with three drops of feeling below it."},
     {"slug": "bokuzukuri", "form": "攵", "meaning": "tap / action", "mnemonic": "A hand holding a small stick, tapping something into action."},
-    {"slug": "madare", "form": "广", "meaning": "cliff / shelter", "mnemonic": "A sloped roof over an open cliffside shelter."},
+    {"slug": "madare", "form": "广", "meaning": "shelter", "mnemonic": "A sloped roof over an open cliffside shelter."},
     {"slug": "yamaidare", "form": "疒", "meaning": "sickness", "mnemonic": "A sickbed leaning against the wall: illness."},
     {"slug": "hitsuji", "form": "羊", "meaning": "sheep", "mnemonic": "A woolly head with two curling horns: a sheep."},
     {"slug": "furutori", "form": "隹", "meaning": "old bird", "mnemonic": "A short-tailed bird perched and still."},
@@ -43,7 +43,7 @@ N4_RADICALS = [
     {"slug": "ya", "form": "矢", "meaning": "arrow", "mnemonic": "A shaft with a notched tail and a sharp head: an arrow."},
     {"slug": "mata", "form": "又", "meaning": "again / right hand", "mnemonic": "A right hand reaching out to do it again."},
     {"slug": "nisui", "form": "冫", "meaning": "ice", "mnemonic": "Two frozen ticks clinging to the left: ice."},
-    {"slug": "to-dipper", "form": "斗", "meaning": "dipper / measure", "mnemonic": "A ladle with two drips: the measuring dipper."},
+    {"slug": "to-dipper", "form": "斗", "meaning": "dipper", "mnemonic": "A ladle with two drips: the measuring dipper."},
     {"slug": "shikigamae", "form": "弋", "meaning": "stake / ceremony", "mnemonic": "A stake driven in to mark a formal spot."},
     {"slug": "sato", "form": "里", "meaning": "village", "mnemonic": "A rice field over the earth: the village that farms it."},
     {"slug": "hatsugashira", "form": "癶", "meaning": "outspread legs", "mnemonic": "Two feet splayed apart, about to push off."},

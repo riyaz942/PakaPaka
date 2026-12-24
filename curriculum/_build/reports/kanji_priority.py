@@ -6,7 +6,7 @@ the planner pulled parents forward across levels, so a kanji's own level said
 nothing about when it arrived, and the queue was ranked by walking every word's
 parents back to their earliest encounter.
 
-v2 deletes that question. A band *is* the teaching order — `kanji_bands.py`
+v2 deletes that question. The ladder *is* the teaching order — `ladder.py`
 assigns each kanji a level and a position inside it, and the planner offers a
 level's own items — so the queue is simply: band order, prose missing, stop at
 the end of the levels that ship content.
