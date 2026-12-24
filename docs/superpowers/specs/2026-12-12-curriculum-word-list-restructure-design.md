@@ -1749,6 +1749,32 @@ Key numbers (test numbers, not the real build):
   2,160/2,666 (target 2,132.8); merges 61, 9 stay apart; beginner sentences 82 of 82, negative cases 32 of 32;
   every level 1–3 cue passes. Every revision 8 figure is in §17.
 
+**Part A build (24 December 2026).** The numbers above are from the preview at each revision. This table is
+the real build in `curriculum/`. The word list and the levels equal the approved preview (revision 16).
+
+| Figure | Real build | Before (released app) |
+| --- | ---: | ---: |
+| Radicals | 704 (142 retire, 29 new) | 817 |
+| Kanji | 2,050 (54 retire, 104 new) | 2,000 |
+| Words | 8,994 (4,820 retire, 4,065 new) | 9,749 |
+| Grammar points | 161 (none moves) | 161 |
+| JLPT words and rows that a card teaches | N5 680/705, N4 628/651, N3 1,981/2,064, N2 1,611/1,702, N1 2,158/2,666 | not measured again |
+| 90% of a JLPT list, by level | N5 15–16, N4 25, N3 45, N2 49, N1 never | never |
+| Content-word exposure by level 10 / 20 / 60 | 63% / 76% / 93% | 48% / 61% / 81% |
+| Top 1,000 anime words by level 20 / 60 | 66.7% / 94.0% | 40.9% / 68.8% |
+| Beginner sentences that pass; negative cases as expected | 82 of 82; 32 of 32 | — |
+| Same spelling | 110 spellings, 234 words; 30 cues, 204 words still need one | — |
+| Formal words | 29, at most 5 a level, from level 20 | — |
+
+- Words per level: 45, 70, 90, 115, 125, 135, 145, then 150 in levels 8–44, 169 in level 45 and 170 in levels 46–60.
+- Today's kanji of levels 1–20: 109 stay at the same level, 268 move earlier, 172 move later but stay in levels
+  1–20, and 31 move past level 20 (7 in revision 3). The cause is the 25 dropped soft pins of §23.1 and the words that leave.
+- JLPT credit for N5–N2 is lower than in revision 8 (N5 700, N4 644, N3 2,023, N2 1,650), because a weak match now needs a
+  person (§18.2). 185 words and 37 rows of N5–N2 wait for a decision.
+- **Against §12.** The rules of revision 3 hold, with these new numbers: 82 sentences (74), 222 JLPT exceptions (29,
+  by a looser rule), 61 merges, and 110 same-spelling groups (118). No learner simulation ran on the real build. §23.4 still applies.
+- **WaniKani check (local).** 3,752 of its 6,823 words are in the list (3,639 before) and 1,975 of its 2,102 kanji (1,956 before).
+
 The **content project** starts only after the operator has reviewed this preview, and then
 approved its Studio version after the real build (Part A Task 13).
 

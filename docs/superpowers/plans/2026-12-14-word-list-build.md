@@ -372,10 +372,10 @@ historical) and the simulation engine tests `simcore.test.mjs`. Port the logic; 
 
 ### Task 13: Final preview for the operator
 
-- [ ] **Step 1:** Run the full chain of Task 9 Step 4, then `content_marks.py` and `coverage.py`. Run the local WaniKani check `.workbench/wanikani-compare/gen.py` against the new list (do not change `compare.html`; its reasons stay local).
-- [ ] **Step 2:** Update the current build figures in spec §5.12 and the comparison against §12. Preserve the frozen review counts in §20 and label any new differences.
-- [ ] **Step 3:** Commit the generated files `chore(curriculum): rebuild with the new word list`.
-- [ ] **Step 4:** Check that Studio shows the reference draft and the content marks without regenerating any content (`content_marks.py` without `--release`; no mnemonic, example or passage file changes; `git status` shows only the reports).
+- [x] **Step 1:** Run the full chain of Task 9 Step 4, then `content_marks.py` and `coverage.py`. Run the local WaniKani check `.workbench/wanikani-compare/gen.py` against the new list (do not change `compare.html`; its reasons stay local).
+- [x] **Step 2:** Update the current build figures in spec §5.12 and the comparison against §12. Preserve the frozen review counts in §20 and label any new differences.
+- [x] **Step 3:** Commit the generated files `chore(curriculum): rebuild with the new word list`.
+- [x] **Step 4:** Check that Studio shows the reference draft and the content marks without regenerating any content (`content_marks.py` without `--release`; no mnemonic, example or passage file changes; `git status` shows only the reports).
 - [ ] **Step 5.** Stop and show the Studio word-list page. Start with one learner walkthrough of the selected Shopping B list (§21). Give a recommendation and the effect on a learner for each choice that needs input now. Present the remaining work separately, with the reference draft and counts available for inspection.
   - **Beginner review.** Cover the starter cards, reading support, Level 1 order, examples, counters, register, practical milestones, the Levels 4–10 proposals, the exact beginner list and its prompts.
   - **Editorial review.** Group the four open spellings, other same-spelling proposals, card meanings, JLPT exceptions and N1 evidence into small batches. Keep individual verdicts for the 185 words and 37 additional N5–N2 rows in the preview. Report actual counts after the build.
