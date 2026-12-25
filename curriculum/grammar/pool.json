@@ -2590,16 +2590,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "飲み物とパンを買います。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "パンや飲み物などを買います。",
             "kind": "valid"
-          },
-          {
-            "japanese": "パンと飲み物などを買います。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -2621,16 +2613,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "飲み物と食べ物がありますか。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "食べ物や飲み物などがありますか。",
             "kind": "valid"
-          },
-          {
-            "japanese": "食べ物と飲み物などがありますか。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -2652,16 +2636,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "おばあさんとおじいさんが来ました。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "おじいさんやおばあさんなどが来ました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "おじいさんとおばあさんなどが来ました。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -2683,16 +2659,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "赤ちゃんと大人がいます。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "大人や赤ちゃんなどがいます。",
             "kind": "valid"
-          },
-          {
-            "japanese": "大人と赤ちゃんなどがいます。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -2714,16 +2682,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "日曜日と金曜日に来ませんか。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "金曜日や日曜日などに来ませんか。",
             "kind": "valid"
-          },
-          {
-            "japanese": "金曜日と日曜日などに来ませんか。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -2746,16 +2706,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "赤ちゃんの口と手を見ました。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "赤ちゃんの手や口などを見ました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "赤ちゃんの手と口などを見ました。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -2778,48 +2730,32 @@
             "kind": "valid"
           },
           {
-            "japanese": "日曜日と月曜日には食べ物を買いません。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "月曜日や日曜日は食べ物を買いません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "月曜日と日曜日は食べ物を買いません。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "日曜日や月曜日などは食べ物を買いません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "日曜日と月曜日などは食べ物を買いません。",
-            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "どんな食べ物や飲み物を買いましたか。",
-        "english": "What kind of food and drinks did you buy?",
+        "japanese": "ホテルやレストランで日本語を話しましたか。",
+        "english": "Did you speak Japanese at places like hotels and restaurants?",
         "vocabulary_slugs": [
-          "donna",
-          "tabemono",
-          "nomimono",
-          "kau-v"
+          "hoteru",
+          "resutoran",
+          "nihongo",
+          "hanasu-v"
         ],
         "alternates": [
           {
-            "japanese": "どんな食べ物と飲み物を買いましたか。",
+            "japanese": "ホテルとレストランで日本語を話しましたか。",
             "kind": "other_grammar"
           },
           {
-            "japanese": "どんな飲み物や食べ物を買いましたか。",
+            "japanese": "レストランやホテルで日本語を話しましたか。",
             "kind": "valid"
           },
           {
-            "japanese": "どんな飲み物と食べ物を買いましたか。",
-            "kind": "other_grammar"
+            "japanese": "ホテルやレストランなどで日本語を話しましたか。",
+            "kind": "valid"
           }
         ]
       },
@@ -2844,22 +2780,14 @@
           {
             "japanese": "毎日、赤ちゃんやおばあさんと話します。",
             "kind": "valid"
-          },
-          {
-            "japanese": "毎日、おばあさんや赤ちゃんなどと話します。",
-            "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mo-also": {
