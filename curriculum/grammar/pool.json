@@ -10028,57 +10028,57 @@
         ]
       },
       {
-        "japanese": "娘は医者になるかもしれません。",
-        "english": "My daughter might become a doctor.",
+        "japanese": "妹は医者になるかもしれません。",
+        "english": "My younger sister might become a doctor.",
         "vocabulary_slugs": [
-          "musume",
+          "imouto",
           "isha",
           "naru-become"
         ],
         "alternates": [
           {
-            "japanese": "私の娘は医者になるかもしれません。",
+            "japanese": "私の妹は医者になるかもしれません。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "週末は暇かもしれません。",
-        "english": "I might be free this weekend.",
+        "japanese": "来週は暇かもしれません。",
+        "english": "I might be free next week.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "raishuu",
           "hima"
         ],
         "alternates": [
           {
-            "japanese": "私は週末は暇かもしれません。",
+            "japanese": "来週暇かもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は来週は暇かもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は来週暇かもしれません。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "ペンを教室に落としたかもしれません。",
-        "english": "I may have dropped my pen in the classroom.",
+        "japanese": "教室で鍵を無くしたかもしれません。",
+        "english": "I may have lost my key in the classroom.",
         "vocabulary_slugs": [
-          "pen",
           "kyoushitsu",
-          "otosu"
+          "kagi",
+          "nakusu"
         ],
         "alternates": [
           {
-            "japanese": "教室にペンを落としたかもしれません。",
+            "japanese": "鍵を教室で無くしたかもしれません。",
             "kind": "valid"
           },
           {
-            "japanese": "ペンを教室で落としたかもしれません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "教室でペンを落としたかもしれません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はペンを教室に落としたかもしれません。",
+            "japanese": "私は教室で鍵を無くしたかもしれません。",
             "kind": "valid"
           }
         ]
@@ -10099,38 +10099,34 @@
         ]
       },
       {
-        "japanese": "息子は今図書館にいるかもしれません。",
-        "english": "My son might be at the library now.",
+        "japanese": "先生は今図書館にいるかもしれません。",
+        "english": "The teacher might be at the library now.",
         "vocabulary_slugs": [
-          "musuko",
+          "sensei",
           "ima",
           "toshokan",
           "iru-exist"
         ],
         "alternates": [
           {
-            "japanese": "息子は今、図書館にいるかもしれません。",
+            "japanese": "先生は今、図書館にいるかもしれません。",
             "kind": "valid"
           },
           {
-            "japanese": "今息子は図書館にいるかもしれません。",
+            "japanese": "今先生は図書館にいるかもしれません。",
             "kind": "valid"
           },
           {
-            "japanese": "私の息子は今図書館にいるかもしれません。",
+            "japanese": "先生は図書館に今いるかもしれません。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "to-iu": {
@@ -13214,36 +13210,28 @@
           {
             "japanese": "私は日本語を勉強するために、日本へ来ました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "日本語を勉強するため、日本に来ました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は日本語を勉強するために、日本に来ました。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "会議のために、書類を作りました。",
-        "english": "I made the documents for the meeting.",
+        "japanese": "会議のために、レポートを書きました。",
+        "english": "I wrote a report for the meeting.",
         "vocabulary_slugs": [
           "kaigi",
-          "shorui",
-          "tsukuru"
+          "v-repooto",
+          "kaku"
         ],
         "alternates": [
           {
-            "japanese": "会議のため、書類を作りました。",
+            "japanese": "会議のため、レポートを書きました。",
             "kind": "valid"
           },
           {
-            "japanese": "書類を会議のために作りました。",
+            "japanese": "レポートを会議のために書きました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は会議のために、書類を作りました。",
+            "japanese": "私は会議のために、レポートを書きました。",
             "kind": "valid"
           }
         ]
@@ -13262,11 +13250,11 @@
             "kind": "valid"
           },
           {
-            "japanese": "何のため、日本語を勉強しますか。",
+            "japanese": "あなたは何のために日本語を勉強しますか。",
             "kind": "valid"
           },
           {
-            "japanese": "あなたは何のために日本語を勉強しますか。",
+            "japanese": "何のために日本語を勉強していますか。",
             "kind": "valid"
           }
         ]
@@ -13387,13 +13375,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "naru-become": {
