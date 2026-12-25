@@ -11046,14 +11046,6 @@
           {
             "japanese": "まだその映画は見ていません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私はその映画をまだ見ていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はまだその映画を見ていません。",
-            "kind": "valid"
           }
         ]
       },
@@ -11115,29 +11107,26 @@
         ]
       },
       {
-        "japanese": "まだ部屋番号を聞いていませんか。",
+        "japanese": "まだ部屋の番号を聞いていませんか。",
         "english": "Haven't you asked for the room number yet?",
         "vocabulary_slugs": [
           "mada",
-          "heya-bangou",
+          "heya",
+          "bangou",
           "kiku-v"
         ],
         "alternates": [
           {
-            "japanese": "部屋番号をまだ聞いていませんか。",
+            "japanese": "部屋の番号をまだ聞いていませんか。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mou-past": {

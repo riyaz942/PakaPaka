@@ -81346,122 +81346,6 @@
                   "in_grammar": true
                 }
               ]
-            },
-            {
-              "furigana": "私[わたし]はその映[えい]画[が]をまだ見[み]ていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "word",
-                  "vocabulary_slug": "sono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "映画",
-                  "reading": "えいが",
-                  "role": "word",
-                  "vocabulary_slug": "eiga",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見て",
-                  "reading": "みて",
-                  "role": "word",
-                  "vocabulary_slug": "miru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]はまだその映[えい]画[が]を見[み]ていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "word",
-                  "vocabulary_slug": "sono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "映画",
-                  "reading": "えいが",
-                  "role": "word",
-                  "vocabulary_slug": "eiga",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見て",
-                  "reading": "みて",
-                  "role": "word",
-                  "vocabulary_slug": "miru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
@@ -81946,6 +81830,161 @@
                   "reading": "いません",
                   "role": "other",
                   "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "まだ部屋の番号を聞いていませんか。",
+          "english": "Haven't you asked for the room number yet?",
+          "sort_order": 9,
+          "vocabulary_slugs": [
+            "mada",
+            "heya",
+            "bangou",
+            "kiku-v"
+          ],
+          "furigana": "まだ部屋[へや]の番[ばん]号[ごう]を聞[き]いていませんか。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "mada",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "heya",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "bangou",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kiku-v",
+              "start": 8,
+              "end": 11,
+              "surface_form": "聞いて",
+              "inflection": "te"
+            }
+          ],
+          "grammar_span": {
+            "start": 10,
+            "end": 15
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "まだ",
+              "reading": "まだ",
+              "role": "word",
+              "vocabulary_slug": "mada",
+              "in_grammar": false
+            },
+            {
+              "surface": "部屋",
+              "reading": "へや",
+              "role": "word",
+              "vocabulary_slug": "heya",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "番号",
+              "reading": "ばんごう",
+              "role": "word",
+              "vocabulary_slug": "bangou",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "聞いて",
+              "reading": "きいて",
+              "role": "word",
+              "vocabulary_slug": "kiku-v",
+              "in_grammar": true
+            },
+            {
+              "surface": "いません",
+              "reading": "いません",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "部屋[へや]の番[ばん]号[ごう]をまだ聞[き]いていませんか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "番号",
+                  "reading": "ばんごう",
+                  "role": "word",
+                  "vocabulary_slug": "bangou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まだ",
+                  "reading": "まだ",
+                  "role": "word",
+                  "vocabulary_slug": "mada",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "聞いて",
+                  "reading": "きいて",
+                  "role": "word",
+                  "vocabulary_slug": "kiku-v",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "いません",
+                  "reading": "いません",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
                 }
               ]
             }
