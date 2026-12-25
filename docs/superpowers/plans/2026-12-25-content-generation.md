@@ -2,11 +2,11 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Status:** proposal of 25 December 2026. Nothing has started. It waits for the operator: the decisions D1–D5 below, and the cards of levels 1–3.
+**Status:** approved on 25 December 2026. Tasks 1–3 (the tools) and Task 4 Step 1 (the 16 cards) are done. No content is written yet. Next: the operator starts level 1 (Task 6A), then the **level 1 quality checkpoint**.
 
-**Goal:** Give the final skeleton (9,133 words, 2,050 kanji, 701 radicals, 161 grammar points) correct, natural and readable content: first levels 1–3 as a pilot, then 4–10, 11–20, and the rest in batches.
+**Goal:** Give the final skeleton (9,133 words, 2,050 kanji, 701 radicals, 161 grammar points) correct, natural and readable content: first level 1, then a quality checkpoint, then levels 2–3 (the pilot), then 4–10, 11–20, and the rest in batches.
 
-**Architecture:** The content lanes exist (`docs/workflows/README.md`): a new Claude session writes a small batch, a machine gate checks each item, and the session commits. Three things are missing, and Tasks 1–3 add them: the lanes do not see an item whose text exists but no longer fits, the example gate allows words of the next level, and no record tells who reviewed a text. After that, the work is lane runs, an independent review, and the operator's read.
+**Architecture:** The content lanes exist (`docs/workflows/README.md`): a new Claude session writes a small batch, a machine gate checks each item, and the session commits. Tasks 1–3 added what was missing: one work list that also sees a text that no longer fits, an example gate that obeys the level, and a record of who read which text. Now the work is lane runs, an independent review, and the operator's read.
 
 **Tech Stack:** Python 3 (`curriculum/_build/.venv`), the lanes in `curriculum/_build/generate_content/`, `scripts/run-content-lane.sh`, Curriculum Studio (`npm run studio`), jest and TypeScript for the compile and the answer test.
 
@@ -16,7 +16,8 @@
 
 - The words, levels, order, ids and slugs do not change. Ids come only from `curriculum/id-registry.json`. A slug never changes when a name changes (礻 stays `cult`).
 - Levels 1–3 are approved by exact text (`beginner_manifest.json`). An agent never writes an approval. `approvals.release` stays `null` until the operator gives it.
-- No session sets `review_status: reviewed`. Only the operator does, in Studio. AI review is never called a human review.
+- No session sets `review_status: reviewed`. Only the operator does, in Studio. AI review is never called a human review. `review_records.json` holds both, apart.
+- The operator reads every text of levels 1–10 (D2).
 - No mass regeneration. A reviewed text that still fits stays, also after a change of a prompt. Do not raise `PROMPT_VERSION` to redo old text.
 - A sentence uses only words and grammar at or below the level of its item. For grammar of levels 1–20 this is a release gate.
 - One stored answer holds one answer, with no dots at its edge, no “/” and no bracket that hides a word.
@@ -31,16 +32,16 @@
 2. The last word of a level gets an example with a word of the next level. Expected: the gate rejects it. (Task 2)
 3. A text changes after its review and still counts as reviewed. Expected: a new text has no review. (Task 3)
 4. A run stops in the middle. Expected: the next run takes only the open items and changes no finished one. (Task 1)
-5. A word story is written before the story of its kanji. Expected: the lane stops and names the kanji. (Task 6, Step 4)
+5. A word story is written before the story of its kanji. Expected: the lane stops and names the kanji. (Task 1)
 
-## Baseline (25 December 2026, metadata version 78)
+## Baseline (25 December 2026, before Tasks 1–3, metadata version 78)
 
 Reproduce it (about 3 minutes for the build, 30 seconds for the counts), from `curriculum/_build`:
 
 ```bash
 ./chain.sh                                  # the whole build and the reports
 ./tests.sh                                  # 620 Python tests, all pass
-.venv/bin/python reports/content_marks.py   # the counts below
+.venv/bin/python -m generate_content.worklist --levels 1-3 --quiet   # what is open now
 cd ../.. && npm test && npm run test:studio && npm run validate-schema && npm run check-contrast
 mkdir -p /tmp/cdb && COMPILE_OUTPUT_PATH=/tmp/cdb/curriculum.db npm run compile-curriculum   # raises the version by 1
 ```
@@ -62,7 +63,21 @@ Work that is open, by level band. “None” has no text. “Does not fit” has
 - 41 sentences or passages link a word that left (`reports/reference-draft.json`): 19 grammar, 20 word examples, 2 passages.
 - 9 places in 6 passages are above their level. 15 passages use a word that they do not declare.
 - `reports/content_marks.py --release --db /tmp/cdb/curriculum.db`: 15 of 26 checks fail. All 15 are content or approvals. (Without `--db` it is 16, because the bundled database is the old one.)
-- `generate.py` exits 1, because the sentence pools of 40 grammar points fail. So the CI job “generator reproduces committed JSON” is red until Task 7 is done.
+- The sentence pools of 40 grammar points fail. `_build/known_pool_failures.json` names each failing sentence and rule. `generate.py` accepts exactly these and exits 0; a new failure still exits 1. The list only gets shorter.
+
+**What is open after Tasks 1–3** (the live list; the command above prints it). The new grammar check of the examples and the cards of Task 4 added items:
+
+| Open items | 1 | 1–3 | 4–10 | 11–20 | 21–60 |
+|---|---:|---:|---:|---:|---:|
+| Radical stories | 1 | 3 | 7 | 16 | 290 |
+| Kanji stories | 3 | 9 | 42 | 119 | 1,411 |
+| Grammar stories | 0 | 0 | 0 | 5 | 2 |
+| Grammar sentence pools | 5 | 10 | 1 | 31 | 15 |
+| Word stories | 3 | 45 | 526 | 1,109 | 6,315 |
+| Word example sets | 45 | 199 | 891 | 1,274 | 6,336 |
+| Counting tables and reading notes (by hand) | 0 | 4 | 17 | 10 | 0 |
+| Passages to repair | 0 | 1 | 2 | 16 | — |
+| Texts that fit, and that no one read (no AI, no human) | 6 | 40 | 180 | 318 | 110 |
 
 Measured on earlier runs in `.content-runs/` (time and price of the session, for each item):
 
@@ -97,15 +112,23 @@ Rules that the operator gave before, and that the gates do not check:
 - Grammar pool: plain non-past for potential, passive and causative. No ください or いけない outside the point.
 - Passage: about 0.57 words for each Japanese character. Aim at the middle of the band. The causative must not be in the past.
 
-## Decisions for the operator
+## Decisions of the operator (25 December 2026)
 
-| # | Question | Recommendation |
+| # | Decision |
+|---|---|
+| Cards | The 16 proposed cards are approved for the content phase. Words, order, levels, slugs and ids stay. The release approval is still open. |
+| D1 | The operator starts each content run, with the commands of the tasks. The agent checks, writes the hand tables and reports. |
+| D2 | **The operator reads every text of levels 1–10** (§5.11 stays as it is). After the pilot, the operator can decide again. |
+| D3 | Keep the passages that fit, repair the ones that do not, and write the 10 that are missing. |
+| D4 | Repair the two retired passages. Their ids stay. The words were checked against the new levels, see below. |
+| D5 | A native speaker should read the pilot. Drafting can start before that. |
+
+**D4, checked with the validators:**
+
+| Passage | Change | Result |
 |---|---|---|
-| D1 | Who starts the lanes? | You start each lane with the command in the task (as before). The agent builds the tools, writes the hand tables, checks and reports. |
-| D2 | How much do you read? §5.11 says that levels 1–10 are reviewed. | Read all of levels 1–3. In levels 4–10, read each item that the AI review found wrong and corrected, and 20 other items of each level. If more than 1 of the 20 is wrong, read the whole level. This changes §5.11, so it needs your yes. |
-| D3 | Must all passages of levels 1–20 be new (decision 8)? | No. Keep the passages that fit, repair the ones that do not, and write the 10 that are missing. |
-| D4 | The two retired passages: repair, or new passages? | Repair one sentence in each. The id and the progress of the learner stay, and `replacements.json` needs no passage entry. 祖父の鍵: 庭を見回しました → 庭を探しました. 今、出るところ: すぐ会えますよ → すぐ着きますよ. |
-| D5 | A native reader? | Ask one native speaker to read the pilot (Task 6). Without this, no human has checked that the Japanese is natural. |
+| 祖父の鍵 (`sofu-no-kagi`) | 庭を見回しました → 庭を**見て回りました** (見る is level 2, 回る is level 8) | It fits level 16, not 15, because 場所 is level 16 now. 探しました would move it to level 17, so it is not used. The declared words also need a correction (何も, ない, その時, よう). |
+| 今、出るところ (`ima-deru-tokoro`) | すぐ会えますよ → すぐ**着きますよ** (着く is level 3) | It fits level 17, because of 〜と and ところ. The declared words need では and そう, and the point `potential` goes. |
 
 ## Quality rubric (every review uses it)
 
@@ -119,121 +142,51 @@ Rules that the operator gave before, and that the gates do not check:
 | L | a word or grammar point above the level that the machine did not see (kana words, names) |
 | C | it contradicts another text: another name for the same radical, a cast member with another reading |
 
-**Acceptance for a level band:** `worklist --check` shows 0 open items; the AI review has 0 open errors; the operator's sample has at most 1 error in 20.
+**Acceptance for a level band:** `worklist --levels A-B --check` exits 0 (no open item, no open error of the AI review, and a review for each text of now). For levels 1–10 also `--human` (the operator read each text). For levels 11 and up, the operator decides after the pilot how much to read.
 
 ---
 
-## Part 1: the tools
+## Part 1: the tools (done, 25 December 2026)
 
 ### Task 1: One work list that sees text that no longer fits
 
-**Files:**
-- Create: `curriculum/_build/generate_content/worklist.py`
-- Modify: `curriculum/_build/reports/content_marks.py` (`_kanji_marks`), `generate_content/lane_remaining.py`, `generate_content/generate_mnemonics.py` (`default_slugs`), `generate_content/generate_pool.py` (`cmd_select`, `--failing`)
-- Modify: Step 1 of `docs/workflows/{radical-kanji-vocab-mnemonic,example-sentences,grammar-pool}-single-session-workflow-automation-prompt.md`
-- Test: `curriculum/_build/generate_content/test_worklist.py`, `reports/test_content_marks.py`
-
-**Interfaces:**
-- Consumes: `reports.content_marks.load_data() -> Data`, `content_marks(data) -> dict` (live, not from the file)
-- Produces: `worklist.open_slugs(lane: str, levels: list[int]) -> list[str]` in ladder order, with `lane` in `radical | kanji | vocab | examples | pool`; the command `python -m generate_content.worklist --levels A-B [--lane <lane>] [--check]`, where `--check` exits 1 when an item is open
-
-An item is open in a lane when one of these is true:
-
-| Lane | Open when |
-|---|---|
-| radical, kanji, vocab | the story is missing; or `review_status` is `flagged_for_rewrite`; or it has a mark of `STORY_MARKS` |
-| examples | the word has no example; or a mark `regenerate-later-word`, `-retired-link` or `-starter-example`; or `flagged_for_rewrite` in `examples.json` |
-| pool | `check_grammar_pool` fails, or the point has a mark `regenerate-later-word` or `-retired-link` |
-
-- [ ] **Step 1: Write the failing tests**
-
-```python
-def test_a_new_story_that_names_each_part_loses_the_parts_mark(self):     # reports/test_content_marks.py
-    d = data(parts={"language": [SPEECH, FIVE, MOUTH]})
-    story = "<radical>speech</radical> <radical>five</radical> <radical>mouth</radical>"
-    kanji = item("language", "語", 3, meaning_mnemonic=story)
-    self.assertEqual(mark(d._replace(items={**d.items, "kanji": [kanji]}), "kanji:language"), "keep")
-
-def test_open_items(self):                                                # generate_content/test_worklist.py
-    self.assertIn("company", worklist.open_slugs("kanji", [4]))           # 社: flagged, its radical has a new name
-    self.assertNotIn("cult", worklist.open_slugs("radical", [1, 2, 3]))   # 礻 is in level 4
-    self.assertIn("kore", worklist.open_slugs("examples", [1]))
-    self.assertEqual(len(worklist.open_slugs("pool", range(1, 61))), 57)
-
-def test_the_lane_counts_the_same_items(self):
-    for workflow, kind, lane in (("radical-kanji-vocab-mnemonic", "kanji", "kanji"), ("example-sentences", "vocab", "examples"), ("grammar-pool", None, "pool")):
-        self.assertEqual(lane_remaining.COUNTERS[workflow](4, kind), len(worklist.open_slugs(lane, [4])))
-```
-
-  The last two tests read the real files, so their fixed numbers go out of date with the work. Replace `57` and the slugs with fixture data before the first lane run.
-
-- [ ] **Step 2: Run them.** `cd curriculum/_build && .venv/bin/python -m unittest generate_content.test_worklist reports.test_content_marks.MarkTest` → FAIL: no module `worklist`, and `regenerate-parts != keep`.
-- [ ] **Step 3: Implement.** In `_kanji_marks`, give `regenerate-parts` only when the story does not name every part of today (the same name match as `radical_tags_outside_parts`). Write `worklist.py`. The three selectors and `lane_remaining` call `open_slugs`. Each runbook's Step 1 prints `open_slugs(...)[:limit]`; remove the text “an item with a mnemonic is never selected again”.
-- [ ] **Step 4: Run `./chain.sh` and `./tests.sh`.** Expected: all pass, and `worklist --levels 1-60` shows the counts of the baseline table.
-- [ ] **Step 5: Commit** `feat(content): the lanes select text that no longer fits`.
+- [x] `generate_content/worklist.py`: `open_slugs(lane, levels)` for `radical | kanji | grammar | vocab | examples | pool | note | lesson | passage`. It reads the content files of now, not `items.json`, so a run that stopped before `generate.py` is counted correctly.
+- [x] An item is open when it has no text, when its text does not fit the card, the parts, the words or the grammar of its level, when the operator flagged it, or when the AI review found an error. It is closed as soon as the content file holds a text that fits.
+- [x] The three lanes, `lane_remaining.py` and Step 1 of each runbook use this list. A failed item is selected again; a finished item is not.
+- [x] A rewrite prompt shows the text of today and what is wrong with it. `webprompts` stops and names the parts whose story is still open.
+- [x] `content_marks.py`: a new story that names each part loses its mark. New marks: a story that uses a name that the card rejects, and an example with grammar above its level (also a release check).
 
 ### Task 2: The example gate obeys the level, and knows the starter cards
 
-**Files:**
-- Modify: `curriculum/_build/generate_content/example_context.py` (`vocab_context`), `validate_examples.py`, `prompts/vocab-examples.md`
-- Test: `curriculum/_build/generate_content/test_examples_level.py`
-
-**Interfaces:**
-- Consumes: `wordlist.beginner.starter_example_check(text, position, starter) -> str`
-- Produces: `vocab_context(slug)["later"]` holds only words of the same level; for a starter word, `ctx["starter"] = (position, [the ten words])`
-
-- [ ] **Step 1: Write the failing tests**
-
-```python
-def test_no_word_of_the_next_level(self):
-    last = max((w for w in context.load_vocab() if w["level"] == 5), key=lambda w: w["sort_order"])
-    self.assertEqual({w["level"] for w in ec.vocab_context(last["slug"])["later"]}, set())
-    first = min((w for w in context.load_vocab() if w["level"] == 5), key=lambda w: w["sort_order"])
-    self.assertEqual({w["level"] for w in ec.vocab_context(first["slug"])["later"]}, {5})
-
-def test_a_starter_card(self):
-    draft = lambda *ja: {"example_sentences": [{"japanese": j, "english": "Yes, thank you.", "vocabulary_slugs": ["hai"]} for j in ja]}
-    self.assertEqual(ve.validate_draft("vocab", "hai", draft("はい、ありがとう。")), [])            # one sentence is enough
-    self.assertTrue(ve.validate_draft("vocab", "hai", draft("はい、水が欲しいです。")))
-    self.assertTrue(ve.validate_draft("vocab", "hai", draft("はい、そうです。")))                  # そうです comes later
-```
-
-- [ ] **Step 2: Run them** → FAIL (words of level 6; “expected 2-4 example sentences”).
-- [ ] **Step 3: Implement.** Cut the look-ahead at the end of the level. For a starter word: 1–3 sentences, at least 3 characters, and each sentence must be `ok` in `starter_example_check`. The prompt gets a starter paragraph: “Use only these words: …”.
-- [ ] **Step 4: Run `./tests.sh`** → all pass.
-- [ ] **Step 5: Commit** `fix(content): examples stay in their level, starter cards use only starter words`.
+- [x] The prompt offers words and grammar of the same level or lower only. The gate rejects every other word and grammar point.
+- [x] A set that is partly good keeps its good sentences at their place. The prompt asks only for the missing ones, and shows the ones that leave with the reason.
+- [x] Starter cards: 1–3 sentences, only the starter words up to this card, 3 characters or more. All ten examples of Task 4 pass the gate, also “No.”.
 
 ### Task 3: An independent review, and a record of who read a text
 
-**Files:**
-- Create: `curriculum/_build/generate_content/content_review.py`, `prompts/content-review.md`, `docs/workflows/content-review-subagent-workflow-automation-prompt.md`
-- Modify: `web/server/curriculum/sidecar.ts` (lines 327–329 and 409–411: `reviewed` also writes `reviewed_by: "operator"`, each other status deletes it), `generate_content/worklist.py` (`--check` also counts items with no `ai_review`)
-- Test: `curriculum/_build/generate_content/test_content_review.py`, `web/server/curriculum/grammarMnemonicStatus.test.ts`
+- [x] `review_records.json` holds one record for each text, with a fingerprint of the text that was read. A record counts only while the text is the same. So a change through **any** path ends the review: a lane, Studio, an editor, a script.
+- [x] Only the review control in Studio writes a human record. Only `content_review ingest` writes an AI record. `generate.py` ships “reviewed” only with a human record of the text of now.
+- [x] The 3,436 texts that the operator reviewed before today have a record (`"on": "before 2026-12-25"`).
+- [x] `content_review.py`, `prompts/content-review.md` and the lane `content-review` (a new session for each 20 texts). An error opens the item, and the next prompt shows the quote and the correction.
+- [x] Calibration: `content_review selftest`, 20 texts with 10 planted errors. Result with Opus on high effort: 10 of 10 found, 0 false alarms, $0.24.
 
-**Interfaces:**
-- Consumes: `worklist` (Task 1), the rubric of this plan (copy it into the prompt)
-- Produces: `content_review webprompts --lane <lane> --levels A-B [--limit 20]`, `content_review ingest --file <reply>`, `content_review selftest`; the sidecar field `_meta.ai_review = "<model> <date>"`
+**Rulings that differ from the first plan:**
 
-The reviewer is a new session that did not write the text. The reply gives one row for each item: `ok`, or a code of the rubric with a quote and a correction. `ingest` writes `ai_review` for `ok`. For an error, it sets `flagged_for_rewrite` and keeps the finding for the next prompt of the lane. A lane that writes a new text writes a new `_meta`, so the old review goes away with the old text. `generate.py` does not copy `ai_review`, so the schema does not change.
-
-- [ ] **Step 1: Write the failing tests:** an `ok` row writes `ai_review`; an error row gives `flagged_for_rewrite`, and the slug is in `open_slugs`; a reply that leaves an item out is rejected; after `generate_mnemonics.write_sidecar` for the same slug, `ai_review` is gone; the Studio test expects `reviewed_by: 'operator'` after `reviewed`, and no field after `draft`.
-- [ ] **Step 2: Run them** → FAIL.
-- [ ] **Step 3: Implement**, with the same prompt and reply form as `audit_semantic.py`.
-- [ ] **Step 4: Calibrate.** `selftest` gives the reviewer 20 items: 10 correct ones, and 10 with a planted error, among them 箱が先月から待っています, 「明日も来ます」と話しました, お茶は辛いです (for a salty tea), 宿題を書きます, a false translation, a wrong counter, and a story that uses “cult” for 礻. Expected: at least 9 of 10 errors found, and at most 1 false alarm. If not, correct the prompt and run it again.
-- [ ] **Step 5: Run `./tests.sh` and `npm run test:studio`, then commit** `feat(content): independent review with a record of the reader`.
+| Ruling | Why |
+|---|---|
+| One file with fingerprints, not `_meta.ai_review` in each content file | Passages, lessons and sentence pools have no place for `_meta`, and an edit by hand would keep the old mark |
+| The review is a single-session lane, not a subagent runbook | The runner exists, and each session is new |
+| `generate.py` accepts the 40 known pool failures by sentence and rule | The lanes run `generate.py` at the end of each session; a new failure must still stop them |
+| A sentence that stays may use every word of its level; a new one only the words up to 50 places after its item | A good reviewed sentence should not leave because of its place inside the level |
 
 ---
 
-## Part 2: the pilot, levels 1–3
+## Part 2: the pilot, level 1, then the checkpoint, then levels 2–3
 
 ### Task 4: The cards and the first ten cards
 
-**Depends on:** the operator's yes to `2026-12-25-beginner-card-proposals.md` (all or a part of it).
-
-**Files:** `word_list_overrides.json`, `kanji_cards.json`, `beginner_manifest.json`, `curriculum/kanji/mnemonics.json`, `scripts/meaning-answers.test.ts`, `curriculum/vocabulary/examples.json`
-
-- [ ] **Step 1:** Do the six steps of “After the approval” in the proposal document. Expected: `./chain.sh`, `./tests.sh` and `npm test` pass, and `beginner items that differ from the reviewed words` is 0.
-- [ ] **Step 2:** Show the operator these examples for the ten starter cards. They use only the ten words, in order. They are drafts of the AI:
+- [x] **Step 1:** The 16 cards are in the build (`word_list_overrides.json`, `kanji_cards.json`), with the approval in `beginner_manifest.json`. The stories were checked against the new cards. These do not fit and are open now: the kanji 私 (only “private”), 君 (only “mister”) and 曜 (“weekday”, now a rejected answer); the words 私 and 君; the seven days of the week (they call 曜 “weekday”).
+- [ ] **Step 2:** Put these examples in with `generate_examples ingest` (they pass the gate). They are drafts of the AI, and the operator reads them at the checkpoint:
 
 | # | Card | Example | English |
 |---|---|---|---|
@@ -247,9 +200,6 @@ The reviewer is a new session that did not write the text. The reply gives one r
 | 8 | そうです | はい、そうです。 | Yes, that's right. |
 | 9 | さようなら | ありがとう。さようなら。 | Thank you. Goodbye. |
 | 10 | これ | これ、ありがとう。 | Thank you for this. |
-
-- [ ] **Step 3:** After the yes, put them in with `generate_examples ingest`, and write the missing story of そうです with the vocab lane. Expected: `starter examples with other words` is 0.
-- [ ] **Step 4: Commit** `content: cards and starter examples of levels 1-3`.
 
 ### Task 5: The review cues of levels 1–3, and the five deferred pairs
 
@@ -272,36 +222,56 @@ The five pairs. One word of each pair is in levels 1–3, so its cue must be rea
 - [ ] **Step 5:** For each yes, write `"by": "operator"` in `reviewed`. Expected: `deferred pairs with no prompt group` is 0, and `review cues that no human read` holds only words above level 3.
 - [ ] **Step 6: Commit** `content: cues of levels 1-3, read by the operator`.
 
-### Task 6: All other content of levels 1–3, and the pilot report
+### Task 6A: Level 1
 
-- [ ] **Step 1: Radicals** (3 open). `scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1-3 --prompt "type = radical, slug-count = 5" --model opus --effort high`
-- [ ] **Step 2: Kanji** (6 open, and 曜 after Task 4). The same command with `type = kanji`. Expected after both: `worklist --levels 1-3 --lane kanji --check` exits 0.
-- [ ] **Step 3: Grammar** (10 points: desu, dewa-arimasen, ka-question, no-possessive, wa-topic, mashita, mashou, masu, no-nominalizer, ya-among). First correct the word link of `ka-question` that is above its level, in `n5_grammar.py` (`grammar_links_above_level`). Then:
+Open: 1 radical, 3 kanji, 5 sentence pools, 3 word stories, 45 example sets, 1 radical picture, 5 cues to read. No passage is at level 1. Finish one step before the next one: a story continues the stories of its parts.
 
-```bash
-scripts/run-content-lane.sh --workflow grammar-pool --levels 1-3 --model opus --effort high
-scripts/run-content-lane.sh --workflow build-answers --levels 1-3 --model opus --effort high
-```
-
-  Expected: `check_grammar_pool --level 1`, `2` and `3` show 0 failing points. The grammar stories of these levels must also name only words of their level.
-- [ ] **Step 4: Words.** Stories, then examples. The kanji must be ready first; `webprompts` stops with “no `meaning_mnemonic` yet” when they are not.
+- [ ] **Step 1: Radical** ⺍. `scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1 --type radical --prompt "slug-count = 5" --model opus --effort high`
+- [ ] **Step 2: Kanji** 私 学 語. The same command with `--type kanji`.
+- [ ] **Step 3: Grammar pools** です, か, は, の, ではありません. First correct the word link of `ka-question` that is above its level, in `n5_grammar.py` (`grammar_links_above_level`). Then:
 
 ```bash
-scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1-3 --prompt "type = vocab, slug-count = 5" --model opus --effort high
-scripts/run-content-lane.sh --workflow example-sentences --levels 1-3 --prompt "slug-count = 10" --model opus --effort high
+scripts/run-content-lane.sh --workflow grammar-pool --levels 1 --model opus --effort high
+scripts/run-content-lane.sh --workflow build-answers --levels 1 --model opus --effort high
 ```
 
-- [ ] **Step 5: Three counting tables and one reading note** (the marks `needs-counting-table` and `regenerate-later-pointer`). Write each changed reading of `counters.json` in the `description` of the counter (いっぷん, さんぷん, …). The note of 出かける points to 出る (level 7): write it without that word.
-- [ ] **Step 6: Radical art.** Two radicals of levels 1–3 have no picture. Use `docs/workflows/radical-art-web-chat-workflow-automation-prompt.md`. Look at the picture of each radical with a new name (勿 ⺦ 是 复 枼 彡 㓁 戉 矛 疋, any level); 礻 is checked and stays. Mark a picture that does not fit: `python3 curriculum/_build/regenerate.py mark radicals visual_mnemonic_url <slug>`.
-- [ ] **Step 7: Independent review.** `content_review webprompts --lane <lane> --levels 1-3` for each lane, in new sessions. Repair, and review again, until no error is open.
-- [ ] **Step 8: The operator reads all of levels 1–3** in Studio (Levels page), and a native speaker reads the Japanese (D5).
+- [ ] **Step 4: Word stories** そうです, ください, 私. The command of Step 1 with `--type vocab`.
+- [ ] **Step 5: Examples.** First the ten starter examples (Task 4 Step 2), then the other 35 words:
+  `scripts/run-content-lane.sh --workflow example-sentences --levels 1 --prompt "slug-count = 9" --model opus --effort high`
+- [ ] **Step 6: The picture** of ⺍: `docs/workflows/radical-art-web-chat-workflow-automation-prompt.md`.
+- [ ] **Step 7: Independent review**, then repair with the same lanes, until nothing is open:
+  `scripts/run-content-lane.sh --workflow content-review --levels 1 --model opus --effort high`
+
+### The level 1 quality checkpoint
+
+**Stop after level 1.** Levels 2–3 start only when all of this is true:
+
+| # | Check | How |
+|---|---|---|
+| 1 | Nothing is open, and the AI review read each text | `worklist --levels 1 --check` exits 0 |
+| 2 | The operator read every text of level 1 in Studio, in the order of the lessons | `worklist --levels 1 --check --human` exits 0 |
+| 3 | The first ten cards work as a first lesson | The operator reads the ten cards and their examples in order |
+| 4 | The sentences are not all the same | Level 1 has only です, か, は, の and ではありません. Count the sentence frames. If more than one third of the 35 other words have the same frame, decide first: fewer sentences for each word, or other sentences |
+| 5 | The error rate is low | The operator found at most 5% of the new texts wrong, and no error of the same kind more than 2 times. If not: correct the prompt, write the wrong texts again, and read them again |
+| 6 | The AI review is reliable | Each error that the operator found and the AI review did not is in the report. If the same kind is missed 2 times, add it to `prompts/content-review.md` and to `review_calibration.json`, and run `selftest` again |
+| 7 | The voice is right | The stories follow the persona, the cast and the mnemonic style; no scene comes back in two items of the level |
+| 8 | The price and the time are known | Price and time for each item, from `.content-runs/`, with a forecast for levels 2–3 |
+
+The agent writes the result in `docs/superpowers/specs/2026-12-<day>-level-1-checkpoint.md`. The operator writes the yes. A native speaker can read level 1 at this point (D5); this is recommended, not required.
+
+### Task 6B: Levels 2–3, and the pilot report
+
+- [ ] **Step 1: Radicals** (2 open), then **kanji** (6 open), then **word stories** (42 open): the commands of Task 6A with `--levels 2-3`.
+- [ ] **Step 2: Grammar pools** (5 points): mashita, mashou, masu, no-nominalizer, ya-among.
+- [ ] **Step 3: Examples** (154 words), with `slug-count = 10`.
+- [ ] **Step 4: By hand:** the three counting tables (分, 時, 時間) and the reading note of 出かける, which points to 出る (level 7).
+- [ ] **Step 5: Passages.** All known defects of the 6 passages of levels 2–3 are in 食べませんか (`tabemasen-ka`, level 2): the Japanese summary and question 1 use に (`ni-direction`, level 3). Correct both in `readings.py`. Then the AI review and the operator read all 6 passages, because no one has a record for them.
+- [ ] **Step 6: Radical art.** ⺷ has no picture. Look also at the picture of each radical with a new name (勿 ⺦ 是 复 枼 彡 㓁 戉 矛 疋, any level); 礻 is checked and stays. Mark a picture that does not fit: `python3 curriculum/_build/regenerate.py mark radicals visual_mnemonic_url <slug>`.
+- [ ] **Step 7: Independent review**, repair, and review again, until nothing is open.
+- [ ] **Step 8: The operator reads all of levels 2–3** in Studio. A native speaker reads the Japanese of levels 1–3 (D5).
 - [ ] **Step 9: Pilot report** in `docs/superpowers/specs/2026-12-<day>-content-pilot-report.md`: items written, first-pass rate of each gate, errors by rubric code, errors that the operator found and the AI review did not, price and time for each item, and the forecast for levels 4–20.
 
-**Stop here.** Go on only when all of this is true, and the operator says yes:
-
-- `worklist --levels 1-3 --check` exits 0, and each text has a review.
-- The operator found at most 5% of the items wrong, and no error of the same kind more than 3 times. If not, correct the prompt first and repeat with 20 items.
-- The forecast of the price for levels 4–20 is accepted.
+**Stop here.** Go on only when `worklist --levels 1-3 --check --human` exits 0, the checks 4–8 of the checkpoint are true for levels 2–3, the forecast is accepted, and the operator says yes. At this point the operator can also decide D2 again.
 
 ---
 
@@ -309,7 +279,7 @@ scripts/run-content-lane.sh --workflow example-sentences --levels 1-3 --prompt "
 
 ### Task 7: All other grammar points (47)
 
-They come first, because `generate.py` and the CI job fail until the last of the 40 pools passes.
+They come first, because every later text can quote these points, and 37 of the 40 known pool failures are here.
 
 | Levels | Points whose pool fails | Points that pass, but use a later or a retired word |
 |---|---|---|
@@ -320,19 +290,19 @@ They come first, because `generate.py` and the CI job fail until the last of the
 With the three failing points of levels 1–3 (ka-question, wa-topic, no-nominalizer) these are the 40 failures, 14 of them above level 20, and the 57 marked points.
 
 - [ ] **Step 1:** Correct the word links of `koso` and `ni-taishite` that are above their level (`grammar_links_above_level`).
-- [ ] **Step 2:** Run `grammar-pool`, then `build-answers`, with `--levels 4-25`, as in Task 6 Step 3. (Measured: $0.43 and 3.7 minutes for each point.)
+- [ ] **Step 2:** Run `grammar-pool`, then `build-answers`, with `--levels 4-25`, as in Task 6A Step 3. (Measured: $0.43 and 3.7 minutes for each point.)
 - [ ] **Step 3:** Write the seven grammar stories whose Japanese example is above the level: nagara, passive, teiru-result, teoku, nikui-yasui, kagirazu, nikanshite (`--type grammar`).
-- [ ] **Step 4:** `./chain.sh`. Expected: `generate.py` exits 0; `grammar points whose sentences fail the pool check` 0; `grammar sentences of levels 1-20 above their level` 0; no `grammar:` row in `references that wait in the draft`.
+- [ ] **Step 4:** `./chain.sh`. Expected: `generate.py` prints no known failure; `grammar points whose sentences fail the pool check` 0; `grammar sentences of levels 1-20 above their level` 0; no `grammar:` row in `references that wait in the draft`.
 - [ ] **Step 5:** `npm test`. Expected: pass. The answer test rejects an accepted meaning with a “/”, a “?” or dots at its edge.
-- [ ] **Step 6:** In `chain.sh`, remove the lines that let a failing `generate.py` through. Independent review of all 57 points. Commit.
+- [ ] **Step 6:** `known_pool_failures.json` is empty now. Remove the file and `KNOWN_POOL_FAILURES` in `generate.py`. Independent review of all points. Commit.
 
 ### Task 8: Radicals, kanji and words of levels 4–10
 
-Open: 7 radicals, 41 kanji (with 社 and 祖), 522 words with no text, the story of ええ, 365 words whose examples do not fit, 12 counting tables, 5 reading notes.
+Open: 7 radicals, 42 kanji (with 社 and 祖), 526 word stories, 891 example sets (522 words have none), 12 counting tables, 5 reading notes. The live list is `worklist --levels 4-10`.
 
-- [ ] **Step 1:** Radicals, their art, then kanji, then word stories, then examples: the commands of Task 6 with `--levels 4-10`. Do one level at a time, and review it before the next one starts.
-- [ ] **Step 2:** The counting tables and the reading notes, by hand (Task 6 Step 5).
-- [ ] **Step 3:** Independent review, and the operator's sample (D2).
+- [ ] **Step 1:** Radicals, their art, then kanji, then word stories, then examples: the commands of Task 6A with `--levels 4-10`. Do one level at a time, and review it before the next one starts.
+- [ ] **Step 2:** The counting tables and the reading notes, by hand (Task 6B Step 4).
+- [ ] **Step 3:** Independent review, and the operator reads every text (D2).
 - [ ] **Step 4:** Consistency check: `.venv/bin/python -m generate_content.audit_shipped --levels 1-10`. Expected: no ERROR.
 
 ### Task 9: The cues of levels 4–10
@@ -346,19 +316,18 @@ Open: 7 radicals, 41 kanji (with 社 and 祖), 522 words with no text, the story
 
 - [ ] **Step 1: Level 10 has no passage.** Add three seeds for level 10 to `reading_seeds.py`. A passage gets the level of its hardest word or point, so give each seed one required point of level 10. If a finished passage still lands on another level, pin it in `levels.json` (`"passage:<slug>": 10`).
 - [ ] **Step 2:** `scripts/run-content-lane.sh --workflow reading-passages --levels 10-10 --model opus --effort high`. The lane includes the naturalness review.
-- [ ] **Step 3: Repair, by hand, in `readings.py`:** the summary and question 1 of `tabemasen-ka` (に, level 2) and question 2 of `kamera-no-mise` (に行く, level 5); the undeclared words はい in `konbini-kara-denwa` and 私 in `kamera-no-mise`.
+- [ ] **Step 3: Repair, by hand, in `readings.py`:** question 2 of `kamera-no-mise` (に行く, above level 5); the undeclared words はい in `konbini-kara-denwa` and 私 in `kamera-no-mise`. (`tabemasen-ka` is in the pilot, Task 6B.)
 - [ ] **Step 4:** `./chain.sh`, then `npm run compile-curriculum -- --update-registry` with `COMPILE_OUTPUT_PATH=/tmp/cdb/curriculum.db`. Commit the new ids. Expected: `levels with no test passage` 0; no passage problem below level 11.
 
 **Milestone: levels 1–10**
 
 | Check | Must be |
 |---|---|
-| `worklist --levels 1-10 --check` | exit 0 |
+| `worklist --levels 1-10 --check --human` (no open item, and the operator read each text) | exit 0 |
 | radicals, kanji, words, points with all their text | 239, 280, 1,175, 64 |
 | passages for each level 2–10 | 3 or more |
 | cues of levels 1–10 that the operator read | all |
 | AI review: items with a review of their text of now / open errors | 100% / 0 |
-| operator's sample | at most 1 error in 20, for each level |
 | `generate.py`, `./tests.sh`, `npm test`, `validate-schema`, temporary compile | all pass |
 
 ---
@@ -371,9 +340,9 @@ Open: 7 radicals, 41 kanji (with 社 and 祖), 522 words with no text, the story
 - [ ] **Step 2:** The stories and examples of the 1,108 words with no text. §5.11 allows a release without them (“coming soon” on the card), so they are the last step of this task, and they may continue after the release.
 - [ ] **Step 3:** The 72 cues, read by the operator. These are needed for a release, because two words with the same spelling cannot be reviewed without them.
 - [ ] **Step 4: Seven passages:** two for level 11, one each for 12, 13 and 14, two for 18 (new seeds, as in Task 10).
-- [ ] **Step 5: The two retired passages** (D4), and the repairs: `kagi-ga-kakete-aru` (うちに), `kado-no-ie-no-yuumeijin` (嬉しい), `atarashii-sensei-tte` (うわさ), `hanabi-ga-mienai` (上で), and the undeclared words of 13 passages (the list is in the release check). Expected: each passage check is 0, and no `passage:` row waits in the draft.
+- [ ] **Step 5: The two retired passages** (D4, with the checked sentences), and the repairs: `kagi-ga-kakete-aru` (うちに), `kado-no-ie-no-yuumeijin` (嬉しい), `atarashii-sensei-tte` (うわさ), `hanabi-ga-mienai` (上で), and the undeclared words of 13 passages (the list is in the release check). Expected: each passage check is 0, and no `passage:` row waits in the draft.
 - [ ] **Step 6:** The word examples that link a retired word (20). They have the mark `regenerate-retired-link`, so the example lane takes them. Expected: `references that wait in the draft` 0.
-- [ ] **Step 7:** Independent review, then the operator's sample as in D2.
+- [ ] **Step 7:** Independent review, then the operator reads what D2 says after the pilot.
 
 **Milestone: levels 11–20.** The table of levels 1–10, for 143 radicals, 300 kanji, 63 points, 3 passages for each level, and 1,500 words (or the 392 words that have text now, when Step 2 waits). `content_marks.py --release --db /tmp/cdb/curriculum.db` then shows only: the cues of levels 21–60, `beginner words that nobody approved` (the release approval), and sentences of levels 21–60.
 

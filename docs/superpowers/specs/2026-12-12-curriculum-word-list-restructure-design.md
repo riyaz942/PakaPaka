@@ -4518,6 +4518,30 @@ check counts each cue that the operator did not read (32).
 
 ### 37.4 What is next
 
-- The proposed cards of levels 1–3: [`2026-12-25-beginner-card-proposals.md`](2026-12-25-beginner-card-proposals.md). They wait for the operator.
+- The proposed cards of levels 1–3: [`2026-12-25-beginner-card-proposals.md`](2026-12-25-beginner-card-proposals.md). Approved, see §38.
 - The content: [`../plans/2026-12-25-content-generation.md`](../plans/2026-12-25-content-generation.md). It also holds the five deferred pairs. The release
   check names them until each pair has a prompt group.
+
+## 38. The content phase starts (25 December 2026)
+
+### 38.1 Decisions
+
+| # | Decision (operator) |
+|---|---|
+| 90 | The 16 proposed cards of levels 1–3 are approved for the content phase. Words, order, levels, slugs and ids do not change. The release approval stays open |
+| 91 | The operator starts each content run |
+| 92 | The operator reads every text of levels 1–10. §5.11 does not change. This can be decided again after the pilot |
+| 93 | Passages that fit stay, others are repaired, missing ones are written |
+| 94 | The two retired passages are repaired and keep their ids |
+| 95 | A native speaker should read the pilot; the drafts do not wait for this |
+
+### 38.2 The rules of the tools
+
+- **One work list** (`_build/generate_content/worklist.py`) says what is open for every kind of text, from the content files of now. The lanes select from it.
+- **A review belongs to a text, not to an item.** `_build/review_records.json` holds the fingerprint of the text that was read, for the operator and for
+  the AI review apart. A change of the text through any path ends the review. The label `review_status: reviewed` has no effect without a human record.
+- **Examples obey the level** in words and in grammar. A set that is partly good keeps its good sentences. The ten starter cards use only starter words.
+- **Known pool failures** are listed one by one in `_build/known_pool_failures.json`. The build stops for every other failure.
+- **A story must land on a word that its card shows, and must not use a name that a card rejects.** New stories are refused, and stored ones are marked.
+
+The measured state, the tasks and the level 1 checkpoint are in [`../plans/2026-12-25-content-generation.md`](../plans/2026-12-25-content-generation.md).
