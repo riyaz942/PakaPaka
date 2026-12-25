@@ -20315,24 +20315,20 @@
     ],
     "sentences": [
       {
-        "japanese": "忙しいから、行けない。",
-        "english": "Busy, so [I] can't go.",
+        "japanese": "忙しいから、行かない。",
+        "english": "I'm busy, so I'm not going.",
         "vocabulary_slugs": [
           "isogashii",
-          "ikeru"
+          "iku-v"
         ],
         "alternates": [
           {
-            "japanese": "忙しいので、行けない。",
+            "japanese": "忙しいので、行かない。",
             "kind": "other_grammar"
           },
           {
-            "japanese": "私は忙しいから、行けない。",
+            "japanese": "私は忙しいから、行かない。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は忙しいので、行けない。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -20403,18 +20399,6 @@
           {
             "japanese": "頭が痛いから、私は休みます。",
             "kind": "valid"
-          },
-          {
-            "japanese": "頭が痛いので、私は休みます。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "私は頭が痛いから、休みます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は頭が痛いので、休みます。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -20472,18 +20456,6 @@
           {
             "japanese": "この本が面白いから、また読みたいです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "この本が面白いので、また読みたいです。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "この本は面白いから、私はまた読みたいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "この本は面白いので、私はまた読みたいです。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -20508,18 +20480,6 @@
           {
             "japanese": "熱があるから、私は学校を休みます。",
             "kind": "valid"
-          },
-          {
-            "japanese": "熱があるので、私は学校を休みます。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "私は熱があるから、学校を休みます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は熱があるので、学校を休みます。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -20559,13 +20519,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "kawarini": {
@@ -21541,30 +21497,26 @@
           {
             "japanese": "この部屋が暗いため、よく見えません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "この部屋が暗いので、よく見えません。",
-            "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "今週は忙しいため、旅行に行けません。",
-        "english": "Because this week is busy, I can't go on the trip.",
+        "japanese": "仕事が忙しいため、旅行をやめました。",
+        "english": "Because work is busy, I called off the trip.",
         "vocabulary_slugs": [
-          "konshuu",
+          "shigoto",
           "isogashii",
           "ryokou-suru",
-          "ikeru"
+          "v-yameru"
         ],
         "alternates": [
           {
-            "japanese": "今週は忙しいために、旅行に行けません。",
+            "japanese": "仕事が忙しいために、旅行をやめました。",
             "kind": "valid"
           },
           {
-            "japanese": "今週は忙しいため、旅行へ行けません。",
-            "kind": "valid"
+            "japanese": "仕事が忙しいので、旅行をやめました。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -21604,34 +21556,34 @@
         ]
       },
       {
-        "japanese": "道が狭いため、バスは通りません。",
-        "english": "Because the road is narrow, buses don't go through.",
+        "japanese": "道が狭いため、バスが来ません。",
+        "english": "Because the road is narrow, buses don't come here.",
         "vocabulary_slugs": [
           "michi-v",
           "semai",
           "basu",
-          "tooru"
+          "kuru-v"
         ],
         "alternates": [
           {
-            "japanese": "道が狭いために、バスは通りません。",
+            "japanese": "道が狭いために、バスが来ません。",
             "kind": "valid"
           },
           {
-            "japanese": "道が狭いため、バスが通りません。",
+            "japanese": "道が狭いため、バスは来ません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "道が狭いので、バスが来ません。",
+            "kind": "other_grammar"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "kagiri": {
@@ -22484,7 +22436,8 @@
           "kono",
           "kutsu",
           "aruku"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "この新聞は読みにくいです。",
@@ -22493,7 +22446,8 @@
           "kono",
           "shinbun",
           "yomu"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "先生の話は分かりやすいです。",
@@ -22502,7 +22456,8 @@
           "sensei",
           "hanashi",
           "wakaru"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "このペンは書きにくいですね。",
@@ -22511,7 +22466,8 @@
           "kono",
           "pen",
           "kaku"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "冬は朝起きにくいです。",
@@ -22535,7 +22491,8 @@
           "sono",
           "hashi-chopsticks",
           "tsukau"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "昨日買ったかばんは持ちやすいです。",
@@ -22582,13 +22539,14 @@
         ]
       },
       {
-        "japanese": "この皿は壊れやすいです。",
-        "english": "This plate breaks easily.",
+        "japanese": "古い傘は壊れやすいです。",
+        "english": "Old umbrellas break easily.",
         "vocabulary_slugs": [
-          "kono",
-          "sara",
+          "furui-adj",
+          "kasa",
           "kowareru"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "日本語の歌は覚えやすいですか。",
@@ -22597,17 +22555,14 @@
           "nihongo",
           "uta",
           "oboeru"
-        ]
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tsutsu-aru": {

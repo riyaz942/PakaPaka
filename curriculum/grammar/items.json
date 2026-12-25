@@ -153237,9 +153237,104 @@
       ],
       "example_sentences": [
         {
+          "japanese": "忙しいから、行かない。",
+          "english": "I'm busy, so I'm not going.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "isogashii",
+            "iku-v"
+          ],
+          "furigana": "忙[いそが]しいから、行[い]かない。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "isogashii",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 6,
+              "end": 10,
+              "surface_form": "行かない",
+              "inflection": "nai"
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 5
+          },
+          "register": "plain",
+          "answer_units": [
+            {
+              "surface": "忙しい",
+              "reading": "いそがしい",
+              "role": "word",
+              "vocabulary_slug": "isogashii",
+              "in_grammar": false
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "role": "word",
+              "vocabulary_slug": "iku-v",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "忙[いそが]しいので、行[い]かない。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]は忙[いそが]しいから、行[い]かない。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "忙しい",
+                  "reading": "いそがしい",
+                  "role": "word",
+                  "vocabulary_slug": "isogashii",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "から",
+                  "reading": "から",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "行かない",
+                  "reading": "いかない",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "japanese": "静かだから、ここが好きです。",
           "english": "Because it's quiet, [I] like this place.",
-          "sort_order": 0,
+          "sort_order": 1,
           "vocabulary_slugs": [
             "shizuka",
             "koko",
@@ -153450,7 +153545,7 @@
         {
           "japanese": "今日は寒いから、家にいます。",
           "english": "It's cold today, so I'm staying home.",
-          "sort_order": 1,
+          "sort_order": 2,
           "vocabulary_slugs": [
             "kyou",
             "samui",
@@ -153709,7 +153804,7 @@
         {
           "japanese": "頭が痛いから、休みます。",
           "english": "My head hurts, so I'll rest.",
-          "sort_order": 2,
+          "sort_order": 3,
           "vocabulary_slugs": [
             "atama",
             "itai",
@@ -153869,72 +153964,13 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "頭[あたま]が痛[いた]いので、私[わたし]は休[やす]みます。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]は頭[あたま]が痛[いた]いから、休[やす]みます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "頭",
-                  "reading": "あたま",
-                  "role": "word",
-                  "vocabulary_slug": "atama",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "痛い",
-                  "reading": "いたい",
-                  "role": "word",
-                  "vocabulary_slug": "itai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "休みます",
-                  "reading": "やすみます",
-                  "role": "word",
-                  "vocabulary_slug": "yasumu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は頭[あたま]が痛[いた]いので、休[やす]みます。",
-              "kind": "other_grammar"
             }
           ]
         },
         {
           "japanese": "危ないから、走らないで。",
           "english": "It's dangerous, so don't run.",
-          "sort_order": 3,
+          "sort_order": 4,
           "vocabulary_slugs": [
             "abunai",
             "hashiru"
@@ -153985,7 +154021,7 @@
         {
           "japanese": "雨が降ったから、出かけなかった。",
           "english": "It rained, so I didn't go out.",
-          "sort_order": 4,
+          "sort_order": 5,
           "vocabulary_slugs": [
             "ame-v",
             "furu-rain",
@@ -154118,7 +154154,7 @@
         {
           "japanese": "この本は面白いから、また読みたいです。",
           "english": "This book is interesting, so I want to read it again.",
-          "sort_order": 5,
+          "sort_order": 6,
           "vocabulary_slugs": [
             "kono",
             "hon",
@@ -154320,86 +154356,13 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "この本[ほん]が面[おも]白[しろ]いので、また読[よ]みたいです。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "この本[ほん]は面[おも]白[しろ]いから、私[わたし]はまた読[よ]みたいです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "本",
-                  "reading": "ほん",
-                  "role": "word",
-                  "vocabulary_slug": "hon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "面白い",
-                  "reading": "おもしろい",
-                  "role": "word",
-                  "vocabulary_slug": "omoshiroi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "また",
-                  "reading": "また",
-                  "role": "word",
-                  "vocabulary_slug": "mata",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "読みたいです",
-                  "reading": "よみたいです",
-                  "role": "word",
-                  "vocabulary_slug": "yomu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "この本[ほん]は面[おも]白[しろ]いので、私[わたし]はまた読[よ]みたいです。",
-              "kind": "other_grammar"
             }
           ]
         },
         {
           "japanese": "熱があるから、学校を休みます。",
           "english": "I have a fever, so I'll stay home from school.",
-          "sort_order": 6,
+          "sort_order": 7,
           "vocabulary_slugs": [
             "netsu",
             "aru",
@@ -154604,85 +154567,13 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "熱[ねつ]があるので、私[わたし]は学[がっ]校[こう]を休[やす]みます。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]は熱[ねつ]があるから、学[がっ]校[こう]を休[やす]みます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "熱",
-                  "reading": "ねつ",
-                  "role": "word",
-                  "vocabulary_slug": "netsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ある",
-                  "reading": "ある",
-                  "role": "word",
-                  "vocabulary_slug": "aru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "学校",
-                  "reading": "がっこう",
-                  "role": "word",
-                  "vocabulary_slug": "gakkou-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "休みます",
-                  "reading": "やすみます",
-                  "role": "word",
-                  "vocabulary_slug": "yasumu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は熱[ねつ]があるので、学[がっ]校[こう]を休[やす]みます。",
-              "kind": "other_grammar"
             }
           ]
         },
         {
           "japanese": "もう遅いから、急ぎましょう。",
           "english": "It's already late, so let's hurry.",
-          "sort_order": 7,
+          "sort_order": 8,
           "vocabulary_slugs": [
             "mou",
             "osoi",
@@ -154781,7 +154672,7 @@
         {
           "japanese": "暑いから、窓を開けましょうか。",
           "english": "It's hot, so shall I open the window?",
-          "sort_order": 8,
+          "sort_order": 9,
           "vocabulary_slugs": [
             "atsui-hot",
             "mado",
@@ -159488,9 +159379,154 @@
                   "in_grammar": false
                 }
               ]
+            }
+          ]
+        },
+        {
+          "japanese": "仕事が忙しいため、旅行をやめました。",
+          "english": "Because work is busy, I called off the trip.",
+          "sort_order": 5,
+          "vocabulary_slugs": [
+            "shigoto",
+            "isogashii",
+            "ryokou-suru",
+            "v-yameru"
+          ],
+          "furigana": "仕[し]事[ごと]が忙[いそが]しいため、旅[りょ]行[こう]をやめました。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "shigoto",
+              "start": 0,
+              "end": 2
             },
             {
-              "furigana": "この部屋[へや]が暗[くら]いので、よく見[み]えません。",
+              "vocabulary_slug": "isogashii",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "ryokou-suru",
+              "start": 9,
+              "end": 11,
+              "surface_form": "旅行",
+              "inflection": "stem"
+            },
+            {
+              "vocabulary_slug": "v-yameru",
+              "start": 12,
+              "end": 17,
+              "surface_form": "やめました",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 6,
+            "end": 8
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "role": "word",
+              "vocabulary_slug": "shigoto",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "忙しい",
+              "reading": "いそがしい",
+              "role": "word",
+              "vocabulary_slug": "isogashii",
+              "in_grammar": false
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "旅行",
+              "reading": "りょこう",
+              "role": "word",
+              "vocabulary_slug": "ryokou-suru",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "やめました",
+              "reading": "やめました",
+              "role": "word",
+              "vocabulary_slug": "v-yameru",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "仕[し]事[ごと]が忙[いそが]しいために、旅[りょ]行[こう]をやめました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "仕事",
+                  "reading": "しごと",
+                  "role": "word",
+                  "vocabulary_slug": "shigoto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "忙しい",
+                  "reading": "いそがしい",
+                  "role": "word",
+                  "vocabulary_slug": "isogashii",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ために",
+                  "reading": "ために",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "旅行",
+                  "reading": "りょこう",
+                  "role": "word",
+                  "vocabulary_slug": "ryokou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "やめました",
+                  "reading": "やめました",
+                  "role": "word",
+                  "vocabulary_slug": "v-yameru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "仕[し]事[ごと]が忙[いそが]しいので、旅[りょ]行[こう]をやめました。",
               "kind": "other_grammar"
             }
           ]
@@ -159498,7 +159534,7 @@
         {
           "japanese": "天気が悪いために、服が乾きません。",
           "english": "Because the weather is bad, the clothes won't dry.",
-          "sort_order": 5,
+          "sort_order": 6,
           "vocabulary_slugs": [
             "tenki",
             "warui",
@@ -159641,7 +159677,7 @@
         {
           "japanese": "電車が遅れたため、会議に遅れました。",
           "english": "Because the train was late, I was late for the meeting.",
-          "sort_order": 6,
+          "sort_order": 7,
           "vocabulary_slugs": [
             "densha",
             "okureru",
@@ -159847,16 +159883,16 @@
           ]
         },
         {
-          "japanese": "道が狭いため、バスは通りません。",
-          "english": "Because the road is narrow, buses don't go through.",
-          "sort_order": 7,
+          "japanese": "道が狭いため、バスが来ません。",
+          "english": "Because the road is narrow, buses don't come here.",
+          "sort_order": 8,
           "vocabulary_slugs": [
             "michi-v",
             "semai",
             "basu",
-            "tooru"
+            "kuru-v"
           ],
-          "furigana": "道[みち]が狭[せま]いため、バスは通[とお]りません。",
+          "furigana": "道[みち]が狭[せま]いため、バスが来[き]ません。",
           "word_spans": [
             {
               "vocabulary_slug": "michi-v",
@@ -159874,10 +159910,10 @@
               "end": 9
             },
             {
-              "vocabulary_slug": "tooru",
+              "vocabulary_slug": "kuru-v",
               "start": 10,
-              "end": 15,
-              "surface_form": "通りません",
+              "end": 14,
+              "surface_form": "来ません",
               "inflection": "masu"
             }
           ],
@@ -159921,22 +159957,22 @@
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
+              "surface": "が",
+              "reading": "が",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "通りません",
-              "reading": "とおりません",
+              "surface": "来ません",
+              "reading": "きません",
               "role": "word",
-              "vocabulary_slug": "tooru",
+              "vocabulary_slug": "kuru-v",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "道[みち]が狭[せま]いために、バスは通[とお]りません。",
+              "furigana": "道[みち]が狭[せま]いために、バスが来[き]ません。",
               "kind": "valid",
               "units": [
                 {
@@ -159973,22 +160009,22 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "は",
-                  "reading": "は",
+                  "surface": "が",
+                  "reading": "が",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "通りません",
-                  "reading": "とおりません",
+                  "surface": "来ません",
+                  "reading": "きません",
                   "role": "word",
-                  "vocabulary_slug": "tooru",
+                  "vocabulary_slug": "kuru-v",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "道[みち]が狭[せま]いため、バスが通[とお]りません。",
+              "furigana": "道[みち]が狭[せま]いため、バスは来[き]ません。",
               "kind": "valid",
               "units": [
                 {
@@ -160025,19 +160061,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "が",
-                  "reading": "が",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "通りません",
-                  "reading": "とおりません",
+                  "surface": "来ません",
+                  "reading": "きません",
                   "role": "word",
-                  "vocabulary_slug": "tooru",
+                  "vocabulary_slug": "kuru-v",
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "道[みち]が狭[せま]いので、バスが来[き]ません。",
+              "kind": "other_grammar"
             }
           ]
         }
@@ -162397,23 +162437,23 @@
           ]
         },
         {
-          "japanese": "この皿は壊れやすいです。",
-          "english": "This plate breaks easily.",
+          "japanese": "古い傘は壊れやすいです。",
+          "english": "Old umbrellas break easily.",
           "sort_order": 8,
           "vocabulary_slugs": [
-            "kono",
-            "sara",
+            "furui-adj",
+            "kasa",
             "kowareru"
           ],
-          "furigana": "この皿[さら]は壊[こわ]れやすいです。",
+          "furigana": "古[ふる]い傘[かさ]は壊[こわ]れやすいです。",
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "furui-adj",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "sara",
+              "vocabulary_slug": "kasa",
               "start": 2,
               "end": 3
             },
@@ -162432,17 +162472,17 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "この",
-              "reading": "この",
+              "surface": "古い",
+              "reading": "ふるい",
               "role": "word",
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "furui-adj",
               "in_grammar": false
             },
             {
-              "surface": "皿",
-              "reading": "さら",
+              "surface": "傘",
+              "reading": "かさ",
               "role": "word",
-              "vocabulary_slug": "sara",
+              "vocabulary_slug": "kasa",
               "in_grammar": false
             },
             {
