@@ -1350,12 +1350,12 @@
     }
   },
   "fur": {
-    "meaning_mnemonic": "A dog sheds a single strand of <radical>fur</radical> onto the porch. Wind lifts it and twists it into a tight curl. That stray curling strand is one piece of <kanji>fur</kanji>.",
-    "reading_mnemonic": "Back at the vending machine, a hiker named <reading>Moe</reading> picks the stray wisp off his sweaty arm for the third time this climb. He groans <reading>もう</reading>, long and tired, dragging the sound out like his own name stretched thin. Loose fur keeps finding him no matter how high he climbs.",
+    "meaning_mnemonic": "The <radical form=\"毛\">fur</radical> radical and the <kanji form=\"毛\">fur</kanji> kanji are the same, and this one word also covers your hair and a bird's feathers, since all of them grow out of skin.",
+    "reading_mnemonic": "<reading>Moe</reading> the cat counts her <kanji form=\"毛\">fur</kanji> every night, and when one curly hair is missing, she stands on your face and cries 「<reading>もう</reading>」 until you give it back.",
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "4",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "gate": {
@@ -1480,12 +1480,12 @@
     }
   },
   "grass": {
-    "meaning_mnemonic": "The <radical>sun</radical> beats down on a cracked garden box all day. Even so, <radical>ten</radical> thin blades of <radical>grass</radical> push through the dirt. The gardener gives up and lets the whole box run wild with <kanji>grass</kanji>.",
-    "reading_mnemonic": "The gardener kneels by the windowbox and mutters <reading>そう</reading> under his breath with every seed he plants, like he's saying <reading>sow</reading> to himself out of habit. By the tenth blade, the word is stitched into the dirt.",
+    "meaning_mnemonic": "The <radical form=\"艹\">grass</radical> gets up so <radical form=\"早\">early</radical> to grow that by the time you open the curtains, all you can see is <kanji form=\"草\">grass</kanji>.",
+    "reading_mnemonic": "Your garden <reading>sofa</reading> is still somewhere in the <kanji form=\"草\">grass</kanji>, and so is your uncle, who was asleep on it and now and then calls 「<reading>そう</reading>」.",
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "4",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "ground": {
@@ -3799,12 +3799,12 @@
     }
   },
   "thread": {
-    "meaning_mnemonic": "A kitten bats a ball of <radical>thread</radical> off the shelf. It bounces down every stair, unwinding as it falls. It lands in a knotted heap of <kanji>thread</kanji>.",
-    "reading_mnemonic": "A seamstress named <reading>Shea</reading> catches the falling spool just before it hits the floor and hisses <reading>し</reading>, a long <reading>shh</reading>, so she doesn't wake the shop cat curled up in the thread bin.",
+    "meaning_mnemonic": "There is nothing new to untangle here, since the <radical form=\"糸\">thread</radical> radical and the <kanji form=\"糸\">thread</kanji> kanji are the same.",
+    "reading_mnemonic": "A cold <reading>sheep</reading> grabs the loose end hanging from the spool and pulls, crying 「<reading>し</reading>」, because that <kanji form=\"糸\">thread</kanji> was her coat until Tuesday.",
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "4",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "three": {
@@ -4039,10 +4039,11 @@
     }
   },
   "vapor": {
-    "meaning_mnemonic": "Hot <radical>water</radical> bubbles under a crooked <radical>chevron</radical> roof. The heat turns it into swirling <radical>steam</radical>. It drifts into the cold air as <kanji>vapor</kanji>.",
-    "reading_mnemonic": "Kiki the tree spirit hides by the steaming pool and giggles at every gust. Cold spray hits her and she yelps <reading>き</reading>, sharp as a <reading>key</reading> turning in a lock, while the vapor drifts past her branch.",
+    "meaning_mnemonic": "Forget the <radical form=\"氵\">water</radical> for your tea and it leaves the pot as <radical form=\"气\">steam</radical>, so an hour later you have a kitchen full of <kanji form=\"汽\">vapor</kanji> and nothing to drink.",
+    "reading_mnemonic": "<reading>Kiki</reading> the tree spirit giggles 「<reading>き</reading>」 as the <kanji form=\"汽\">vapor</kanji> blows out of your kitchen window and past her tree, and then she politely holds out a cup.",
+    "description": "This kanji is mostly used for steam that drives a machine, in words such as steam train and steamship.",
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "4",
       "review_status": "draft"
     }
@@ -7306,6 +7307,70 @@
   "flip": {
     "meaning_mnemonic": "Everyone gets one <radical form=\"番\">turn</radical> to <kanji form=\"翻\">flip</kanji> a pancake, but yours is as light as a <radical form=\"羽\">feather</radical>, so it goes up and does not come down.",
     "reading_mnemonic": "A goose flies past with your pancake on its face, so its <reading>honk</reading> comes out as 「<reading>ほん</reading>」, and it has to <kanji form=\"翻\">flip</kanji> over in the air to shake the thing off.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "4",
+      "review_status": "draft"
+    }
+  },
+  "branch": {
+    "meaning_mnemonic": "If you forget that you own a cookie shop and open it <radical form=\"又\">again</radical> <radical form=\"十\">ten</radical> times, every new one is a <kanji form=\"支\">branch</kanji>.",
+    "reading_mnemonic": "You walk into the newest <kanji form=\"支\">branch</kanji> and ask to meet the owner, so <reading>Sheila</reading> at the till sighs 「<reading>し</reading>」 and hands you a mirror.",
+    "description": "This is the branch of a company or a bank, not the branch of a tree. It also means to support something, by holding it up or by paying for it.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "4",
+      "review_status": "draft"
+    }
+  },
+  "wrap": {
+    "meaning_mnemonic": "When the birthday present is <radical form=\"己\">oneself</radical>, the paper <radical form=\"勹\">wrap</radical> is easy to buy but very hard to <kanji form=\"包\">wrap</kanji> from the inside.",
+    "reading_mnemonic": "You forget to leave a <reading>hole</reading> for air when you <kanji form=\"包\">wrap</kanji> the last corner, so your mother hears a weak 「<reading>ほう</reading>」 and thinks somebody has given her an owl.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "4",
+      "review_status": "draft"
+    }
+  },
+  "lamp": {
+    "meaning_mnemonic": "A big <radical form=\"火\">fire</radical> in your <radical form=\"丁\">street</radical> is a disaster, but put a very small one on top of a pole and everybody thanks you for the <kanji form=\"灯\">lamp</kanji>.",
+    "reading_mnemonic": "You climb the pole with a slice of bread, because a <kanji form=\"灯\">lamp</kanji> makes free <reading>toast</reading>, and you wave down at the police officer with a happy 「<reading>とう</reading>」.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "4",
+      "review_status": "draft"
+    }
+  },
+  "group": {
+    "meaning_mnemonic": "Put thirty strangers in an <radical form=\"囗\">enclosure</radical> that gives each of them one <radical form=\"寸\">inch</radical> of space, and you have a very close <kanji form=\"団\">group</kanji>.",
+    "reading_mnemonic": "When <reading>Dan</reading> in the middle wants to scratch his nose, he calls 「<reading>だん</reading>」 and the whole <kanji form=\"団\">group</kanji> has to breathe in.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "4",
+      "review_status": "draft"
+    }
+  },
+  "slope": {
+    "meaning_mnemonic": "A <kanji form=\"坂\">slope</kanji> is a piece of <radical form=\"土\">earth</radical> that always wants the <radical form=\"反\">opposite</radical> of what you want, so it goes up when you are tired and down when you are carrying eggs.",
+    "reading_mnemonic": "Those eggs were for <reading>Han</reading> the half-and-half chef, who watches them roll down the <kanji form=\"坂\">slope</kanji>, shouts 「<reading>はん</reading>」, and says he only needed half of them anyway.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "4",
+      "review_status": "draft"
+    }
+  },
+  "bough": {
+    "meaning_mnemonic": "The part of a <radical form=\"木\">tree</radical> that gives you <radical form=\"支\">support</radical> while you saw it off is the <kanji form=\"枝\">branch</kanji> you are sitting on.",
+    "reading_mnemonic": "Your sister holds out a clean <reading>sheet</reading> under the <kanji form=\"枝\">branch</kanji> to catch you, then looks at your muddy boots, hisses 「<reading>し</reading>」, and steps back.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "4",
+      "review_status": "draft"
+    }
+  },
+  "outskirts": {
+    "meaning_mnemonic": "People who do not want to <radical form=\"交\">mingle</radical> with the rest of the <radical form=\"阝\">village</radical> build their houses on the <kanji form=\"郊\">outskirts</kanji>, and then they have to hide from each other.",
+    "reading_mnemonic": "<reading>Koichi</reading> the konbini king opens a shop on the <kanji form=\"郊\">outskirts</kanji> and shouts 「<reading>こう</reading>」 through every letterbox, because people who are hiding still need lunch.",
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "4",
