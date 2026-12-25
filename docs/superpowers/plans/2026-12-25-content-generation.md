@@ -237,7 +237,7 @@ Open: 1 radical, 3 kanji, 5 sentence pools, 3 word stories, 45 example sets, 1 r
 
 - [ ] **Step 1: Radical** ⺍. `scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1 --type radical --prompt "slug-count = 5" --model opus --effort high`
 - [ ] **Step 2: Kanji** 私 学 語. The same command with `--type kanji`.
-- [ ] **Step 3: Grammar pools** です, か, は, の, ではありません. First correct the word link of `ka-question` that is above its level, in `n5_grammar.py` (`grammar_links_above_level`). Then:
+- [ ] **Step 3: Grammar pools** です, か, は, の, ではありません. The word links of `ka-question` are corrected (`nan`, `kore`; 25 December 2026). Run:
 
 ```bash
 scripts/run-content-lane.sh --workflow grammar-pool --levels 1 --model opus --effort high
@@ -298,7 +298,7 @@ They come first, because every later text can quote these points, and 37 of the 
 
 With the three failing points of levels 1–3 (ka-question, wa-topic, no-nominalizer) these are the 40 failures, 14 of them above level 20, and the 57 marked points.
 
-- [ ] **Step 1:** Correct the word links of `koso` and `ni-taishite` that are above their level (`grammar_links_above_level`).
+- [x] **Step 1:** Correct the word links of `koso` and `ni-taishite` that are above their level (`grammar_links_above_level`).
 - [ ] **Step 2:** Run `grammar-pool`, then `build-answers`, with `--levels 4-25`, as in Task 6A Step 3. (Measured: $0.43 and 3.7 minutes for each point.)
 - [ ] **Step 3:** Write the seven grammar stories whose Japanese example is above the level: nagara, passive, teiru-result, teoku, nikui-yasui, kagirazu, nikanshite (`--type grammar`).
 - [ ] **Step 4:** `./chain.sh`. Expected: `generate.py` prints no known failure; `grammar points whose sentences fail the pool check` 0; `grammar sentences of levels 1-20 above their level` 0; no `grammar:` row in `references that wait in the draft`.

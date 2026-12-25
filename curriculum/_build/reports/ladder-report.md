@@ -58,33 +58,33 @@ Kanji (18):
 
 | Level | Radicals | Kanji | Words | Grammar | Passages | No mnemonic |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 26 | 18 | 45 | 5 | 0 | 3 |
+| 1 | 26 | 18 | 45 | 5 | 0 | 2 |
 | 2 | 26 | 24 | 70 | 9 | 3 | 11 |
-| 3 | 31 | 28 | 90 | 6 | 3 | 29 |
-| 4 | 31 | 30 | 115 | 6 | 3 | 58 |
+| 3 | 31 | 28 | 90 | 6 | 3 | 28 |
+| 4 | 31 | 30 | 115 | 6 | 3 | 57 |
 | 5 | 30 | 30 | 125 | 6 | 3 | 65 |
-| 6 | 29 | 30 | 135 | 6 | 3 | 63 |
+| 6 | 29 | 30 | 135 | 6 | 3 | 61 |
 | 7 | 15 | 30 | 145 | 8 | 3 | 85 |
 | 8 | 17 | 30 | 150 | 6 | 4 | 86 |
-| 9 | 14 | 30 | 150 | 6 | 3 | 103 |
+| 9 | 14 | 30 | 150 | 6 | 3 | 101 |
 | 10 | 20 | 30 | 150 | 6 | 0 | 67 |
-| 11 | 19 | 30 | 150 | 7 | 1 | 112 |
-| 12 | 17 | 30 | 150 | 6 | 2 | 111 |
-| 13 | 14 | 30 | 150 | 6 | 2 | 132 |
-| 14 | 21 | 30 | 150 | 7 | 2 | 141 |
-| 15 | 15 | 30 | 150 | 6 | 3 | 127 |
+| 11 | 19 | 30 | 150 | 7 | 1 | 111 |
+| 12 | 17 | 30 | 150 | 6 | 2 | 109 |
+| 13 | 14 | 30 | 150 | 6 | 2 | 123 |
+| 14 | 21 | 30 | 150 | 7 | 2 | 127 |
+| 15 | 15 | 30 | 150 | 6 | 3 | 120 |
 | 16 | 12 | 30 | 150 | 6 | 4 | 111 |
 | 17 | 11 | 30 | 150 | 7 | 5 | 112 |
 | 18 | 11 | 30 | 150 | 6 | 1 | 107 |
 | 19 | 11 | 30 | 150 | 6 | 3 | 113 |
 | 20 | 12 | 30 | 150 | 6 | 10 | 75 |
-| 21 | 10 | 37 | 150 | 7 | 0 | 163 |
-| 22 | 17 | 37 | 150 | 7 | 0 | 186 |
-| 23 | 16 | 37 | 150 | 7 | 0 | 182 |
-| 24 | 16 | 37 | 150 | 7 | 0 | 186 |
-| 25 | 8 | 37 | 150 | 6 | 0 | 177 |
-| 26 | 6 | 37 | 150 | 0 | 0 | 175 |
-| 27 | 8 | 37 | 156 | 0 | 0 | 179 |
+| 21 | 10 | 37 | 150 | 7 | 0 | 138 |
+| 22 | 17 | 37 | 150 | 7 | 0 | 142 |
+| 23 | 16 | 37 | 150 | 7 | 0 | 135 |
+| 24 | 16 | 37 | 150 | 7 | 0 | 139 |
+| 25 | 8 | 37 | 150 | 6 | 0 | 142 |
+| 26 | 6 | 37 | 150 | 0 | 0 | 139 |
+| 27 | 8 | 37 | 156 | 0 | 0 | 143 |
 | 28 | 7 | 37 | 150 | 0 | 0 | 181 |
 | 29 | 10 | 37 | 150 | 0 | 0 | 193 |
 | 30 | 12 | 37 | 150 | 0 | 0 | 189 |
@@ -137,14 +137,14 @@ None.
 | Grammar | Example sentences that use a word above the point's level (`grammar/pool.json`) (`grammar_sentences_above_level`) | 115 | Before release |
 | Grammar | Points with fewer than 2 example sentences that use only words at or below the point's level (`grammar_points_under_2_readable`) | 0 | Before release |
 | Grammar | Points that fail the sentence pool gate (`check_grammar_pool`) (`grammar_points_failing_pool`) | 40 | Before release |
-| Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 3 | Before release |
+| Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 0 | Before release |
 | Grammar | Mnemonics whose Japanese example uses a word above the point's level (`grammar/mnemonics.json`) (`grammar_mnemonics_above_level`) | 7 | Before release |
 | Vocabulary | Example sentences that use a word above the word's level (`vocabulary/examples.json`) (`vocab_sentences_above_level`) | 1272 | Later phase |
 | Vocabulary | Mnemonics that do not name every kanji of the word (`vocab_mnemonics_without_kanji`) | 364 | Later phase |
-| Kanji | Mnemonics that name a radical no radical is called, or one taught at a later level than the kanji (`kanji_mnemonics_radical_mismatch`) | 45 | Before release |
+| Kanji | Mnemonics that name a radical no radical is called, or one taught at a later level than the kanji (`kanji_mnemonics_radical_mismatch`) | 5 | Before release |
 | Radicals | Mnemonics built from a part radical taught at a later level (`radical_mnemonics_part_later`) | 12 | Before release |
-| Kanji | Kanji in levels 1-20 with no mnemonic (`kanji_1_20_without_mnemonic`) | 23 | Before release |
-| Radicals | Radicals in levels 1-20 with no mnemonic (`radicals_1_20_without_mnemonic`) | 17 | Before release |
+| Kanji | Kanji in levels 1-20 with no mnemonic (`kanji_1_20_without_mnemonic`) | 0 | Before release |
+| Radicals | Radicals in levels 1-20 with no mnemonic (`radicals_1_20_without_mnemonic`) | 0 | Before release |
 | Passages | Levels 2-20 with fewer than 3 passages (`reading_levels_short`) | 6 | Before release |
 | Passages | Passages above level 20 (`passages_above_target`) | 0 | Before release |
 
@@ -154,12 +154,12 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 
 | Area | Count |
 | --- | ---: |
-| `radical_mnemonics` | 17 |
-| `kanji_mnemonics` | 23 |
+| `radical_mnemonics` | 0 |
+| `kanji_mnemonics` | 0 |
 | `radical_mnemonics_part_later` | 12 |
-| `kanji_mnemonics_radical_mismatch` | 45 |
+| `kanji_mnemonics_radical_mismatch` | 5 |
 | `grammar_pool_points` | 40 |
-| `grammar_links_above_level` | 3 |
+| `grammar_links_above_level` | 0 |
 | `grammar_mnemonics_above_level` | 7 |
 | `reading_passages` | 6 |
 | `vocab_examples_above_level` | 678 |
@@ -197,11 +197,9 @@ None.
 - level 14: causative-passive
 - … and 30 more
 
-### `grammar_points_linked_above_level` (3)
+### `grammar_points_linked_above_level` (0)
 
-- level 1: ka-question: nani (2), doko (2), dore (2)
-- level 24: koso: ganbaru (26)
-- level 25: ni-taishite: taido (29)
+None.
 
 ### `grammar_mnemonics_above_level` (7)
 
@@ -241,19 +239,13 @@ None.
 - level 3: kawaru
 - … and 354 more
 
-### `kanji_mnemonics_radical_mismatch` (45)
+### `kanji_mnemonics_radical_mismatch` (5)
 
-- level 1: study
-- level 3: thing
-- level 4: company
-- level 4: zero
-- level 5: music
 - level 5: someone
-- level 6: ill
-- level 6: sit
-- level 6: use
 - level 7: consider
-- … and 35 more
+- level 13: build
+- level 34: smoke
+- level 35: sink
 
 ### `radical_mnemonics_part_later` (12)
 
@@ -269,33 +261,13 @@ None.
 - level 9: music
 - … and 2 more
 
-### `kanji_1_20_without_mnemonic` (23)
+### `kanji_1_20_without_mnemonic` (0)
 
-- level 9: inn
-- level 13: both
-- level 13: bureaucrat
-- level 13: forces
-- level 13: linen
-- level 13: side
-- level 13: suck
-- level 13: yonder
-- level 14: all
-- level 14: bathe
-- … and 13 more
+None.
 
-### `radicals_1_20_without_mnemonic` (17)
+### `radicals_1_20_without_mnemonic` (0)
 
-- level 1: sparks
-- level 3: sheep-top
-- level 4: above
-- level 6: inside
-- level 6: length
-- level 9: hundred-2
-- level 11: claw-top
-- level 12: square-jewel
-- level 12: water
-- level 13: reach-out
-- … and 7 more
+None.
 
 ### `reading_levels_short` (6)
 

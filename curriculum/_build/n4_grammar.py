@@ -1830,7 +1830,7 @@ N4_GRAMMAR = [
         "examples": [
             ex("今年こそ、日本語を頑張ります。", "This year for sure, I'll work hard at Japanese.", ["kotoshi", "nihongo", "ganbaru"]),
         ],
-        "vocabulary_slugs": ["kotoshi", "nihongo", "ganbaru"],
+        "vocabulary_slugs": ["kotoshi", "nihongo"],
         "cloze_variants": [
             {"jp_cloze": "あなた＿＿＿頑張りました。", "english": "You're the one who really worked hard.", "answer": "こそ", "nudge": "The speaker is correcting who deserves credit here — what comes right after あなた to make that correction?"},
             {"jp_cloze": "彼＿＿＿本当の友達です。", "english": "He is a true friend, if anyone is.", "answer": "こそ", "nudge": "彼 already names who the sentence is about — what word right after him rules out any other candidate?"},
@@ -2060,7 +2060,7 @@ N4_GRAMMAR = [
         "examples": [
             ex("先生に対して失礼な態度を取りました。", "He took a rude attitude towards the teacher.", ["sensei", "taido"]),
         ],
-        "vocabulary_slugs": ["sensei", "taido"],
+        "vocabulary_slugs": ["sensei", "iken"],
         "cloze_variants": [
             {"jp_cloze": "先生は生徒の質問＿＿＿丁寧に答えます。", "english": "The teacher answers students' questions politely.", "answer": "に対して", "nudge": "The teacher's care is aimed at what the students raised; the blank marks that as the target, not the subject."},
             {"jp_cloze": "彼は動物＿＿＿とても優しいです。", "english": "He is very gentle toward animals.", "answer": "に対して", "nudge": "動物 here is not where he is; it is who receives his gentleness, and the blank has to signal that."},
