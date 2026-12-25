@@ -19566,10 +19566,6 @@
           {
             "japanese": "お茶が熱いうちに飲んだ方がいいです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "お茶は熱いうちに飲んだ方がいいです。",
-            "kind": "valid"
           }
         ]
       },
@@ -19659,14 +19655,6 @@
           {
             "japanese": "子供の寝ている間に、ご飯を食べた。",
             "kind": "other_grammar"
-          },
-          {
-            "japanese": "子供が寝ているうちに、私はご飯を食べた。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供が寝ている間に、私はご飯を食べた。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -19696,34 +19684,26 @@
         ]
       },
       {
-        "japanese": "日が沈まないうちに、山を降りた。",
-        "english": "We came down the mountain before the sun set.",
+        "japanese": "店が閉まらないうちに、パンを買った。",
+        "english": "I bought bread before the shop closed.",
         "vocabulary_slugs": [
-          "hi-sun-v",
-          "shizumu",
-          "yama-v",
-          "oriru"
+          "mise",
+          "v-shimaru",
+          "pan",
+          "kau-v"
         ],
         "alternates": [
           {
-            "japanese": "日の沈まないうちに、山を降りた。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "日が沈まないうちに、山から降りた。",
+            "japanese": "店の閉まらないうちに、パンを買った。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tabi-ni": {
@@ -20722,13 +20702,13 @@
     ],
     "sentences": [
       {
-        "japanese": "この仕事は難しいというより面倒くさい。",
-        "english": "This job isn't so much difficult as it is a hassle.",
+        "japanese": "この仕事は難しいというより危ない。",
+        "english": "This job isn't so much difficult as it is dangerous.",
         "vocabulary_slugs": [
           "kono",
           "shigoto",
           "muzukashii",
-          "mendokusai"
+          "abunai"
         ],
         "alternates": []
       },
@@ -20832,13 +20812,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "toshite": {

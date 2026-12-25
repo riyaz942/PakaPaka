@@ -188057,65 +188057,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "お茶[ちゃ]は熱[あつ]いうちに飲[の]んだ方[ほう]がいいです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "お茶",
-                  "reading": "おちゃ",
-                  "role": "word",
-                  "vocabulary_slug": "ocha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "熱い",
-                  "reading": "あつい",
-                  "role": "word",
-                  "vocabulary_slug": "atsui-obj",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "うちに",
-                  "reading": "うちに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "飲んだ",
-                  "reading": "のんだ",
-                  "role": "word",
-                  "vocabulary_slug": "nomu-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "方",
-                  "reading": "ほう",
-                  "role": "word",
-                  "vocabulary_slug": "hou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いいです",
-                  "reading": "いいです",
-                  "role": "word",
-                  "vocabulary_slug": "ii",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
@@ -188759,81 +188700,6 @@
             {
               "furigana": "子[こ]供[ども]の寝[ね]ている間[あいだ]に、ご飯[はん]を食[た]べた。",
               "kind": "other_grammar"
-            },
-            {
-              "furigana": "子[こ]供[ども]が寝[ね]ているうちに、私[わたし]はご飯[はん]を食[た]べた。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "子供",
-                  "reading": "こども",
-                  "role": "word",
-                  "vocabulary_slug": "kodomo-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "寝て",
-                  "reading": "ねて",
-                  "role": "word",
-                  "vocabulary_slug": "neru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "うちに",
-                  "reading": "うちに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ご飯",
-                  "reading": "ごはん",
-                  "role": "word",
-                  "vocabulary_slug": "gohan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べた",
-                  "reading": "たべた",
-                  "role": "word",
-                  "vocabulary_slug": "taberu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "子[こ]供[ども]が寝[ね]ている間[あいだ]に、私[わたし]はご飯[はん]を食[た]べた。",
-              "kind": "other_grammar"
             }
           ]
         },
@@ -189040,53 +188906,53 @@
           ]
         },
         {
-          "japanese": "日が沈まないうちに、山を降りた。",
-          "english": "We came down the mountain before the sun set.",
+          "japanese": "店が閉まらないうちに、パンを買った。",
+          "english": "I bought bread before the shop closed.",
           "sort_order": 9,
           "vocabulary_slugs": [
-            "hi-sun-v",
-            "shizumu",
-            "yama-v",
-            "oriru"
+            "mise",
+            "v-shimaru",
+            "pan",
+            "kau-v"
           ],
-          "furigana": "日[ひ]が沈[しず]まないうちに、山[やま]を降[お]りた。",
+          "furigana": "店[みせ]が閉[し]まらないうちに、パンを買[か]った。",
           "word_spans": [
             {
-              "vocabulary_slug": "hi-sun-v",
+              "vocabulary_slug": "mise",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "shizumu",
+              "vocabulary_slug": "v-shimaru",
               "start": 2,
-              "end": 6,
-              "surface_form": "沈まない",
+              "end": 7,
+              "surface_form": "閉まらない",
               "inflection": "nai"
             },
             {
-              "vocabulary_slug": "yama-v",
-              "start": 10,
-              "end": 11
+              "vocabulary_slug": "pan",
+              "start": 11,
+              "end": 13
             },
             {
-              "vocabulary_slug": "oriru",
-              "start": 12,
-              "end": 15,
-              "surface_form": "降りた",
+              "vocabulary_slug": "kau-v",
+              "start": 14,
+              "end": 17,
+              "surface_form": "買った",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 9
+            "start": 7,
+            "end": 10
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "日",
-              "reading": "ひ",
+              "surface": "店",
+              "reading": "みせ",
               "role": "word",
-              "vocabulary_slug": "hi-sun-v",
+              "vocabulary_slug": "mise",
               "in_grammar": false
             },
             {
@@ -189096,10 +188962,10 @@
               "in_grammar": false
             },
             {
-              "surface": "沈まない",
-              "reading": "しずまない",
+              "surface": "閉まらない",
+              "reading": "しまらない",
               "role": "word",
-              "vocabulary_slug": "shizumu",
+              "vocabulary_slug": "v-shimaru",
               "in_grammar": false
             },
             {
@@ -189109,10 +188975,10 @@
               "in_grammar": true
             },
             {
-              "surface": "山",
-              "reading": "やま",
+              "surface": "パン",
+              "reading": "パン",
               "role": "word",
-              "vocabulary_slug": "yama-v",
+              "vocabulary_slug": "pan",
               "in_grammar": false
             },
             {
@@ -189122,23 +188988,23 @@
               "in_grammar": false
             },
             {
-              "surface": "降りた",
-              "reading": "おりた",
+              "surface": "買った",
+              "reading": "かった",
               "role": "word",
-              "vocabulary_slug": "oriru",
+              "vocabulary_slug": "kau-v",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "日[ひ]の沈[しず]まないうちに、山[やま]を降[お]りた。",
+              "furigana": "店[みせ]の閉[し]まらないうちに、パンを買[か]った。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "日",
-                  "reading": "ひ",
+                  "surface": "店",
+                  "reading": "みせ",
                   "role": "word",
-                  "vocabulary_slug": "hi-sun-v",
+                  "vocabulary_slug": "mise",
                   "in_grammar": false
                 },
                 {
@@ -189148,10 +189014,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "沈まない",
-                  "reading": "しずまない",
+                  "surface": "閉まらない",
+                  "reading": "しまらない",
                   "role": "word",
-                  "vocabulary_slug": "shizumu",
+                  "vocabulary_slug": "v-shimaru",
                   "in_grammar": false
                 },
                 {
@@ -189161,10 +189027,10 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "山",
-                  "reading": "やま",
+                  "surface": "パン",
+                  "reading": "パン",
                   "role": "word",
-                  "vocabulary_slug": "yama-v",
+                  "vocabulary_slug": "pan",
                   "in_grammar": false
                 },
                 {
@@ -189174,62 +189040,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "降りた",
-                  "reading": "おりた",
+                  "surface": "買った",
+                  "reading": "かった",
                   "role": "word",
-                  "vocabulary_slug": "oriru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "日[ひ]が沈[しず]まないうちに、山[やま]から降[お]りた。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "日",
-                  "reading": "ひ",
-                  "role": "word",
-                  "vocabulary_slug": "hi-sun-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "沈まない",
-                  "reading": "しずまない",
-                  "role": "word",
-                  "vocabulary_slug": "shizumu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "うちに",
-                  "reading": "うちに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "山",
-                  "reading": "やま",
-                  "role": "word",
-                  "vocabulary_slug": "yama-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "降りた",
-                  "reading": "おりた",
-                  "role": "word",
-                  "vocabulary_slug": "oriru",
+                  "vocabulary_slug": "kau-v",
                   "in_grammar": false
                 }
               ]
@@ -192961,16 +192775,16 @@
       ],
       "example_sentences": [
         {
-          "japanese": "この仕事は難しいというより面倒くさい。",
-          "english": "This job isn't so much difficult as it is a hassle.",
+          "japanese": "この仕事は難しいというより危ない。",
+          "english": "This job isn't so much difficult as it is dangerous.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "kono",
             "shigoto",
             "muzukashii",
-            "mendokusai"
+            "abunai"
           ],
-          "furigana": "この仕[し]事[ごと]は難[むずか]しいというより面[めん]倒[どう]くさい。",
+          "furigana": "この仕[し]事[ごと]は難[むずか]しいというより危[あぶ]ない。",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -192988,9 +192802,9 @@
               "end": 8
             },
             {
-              "vocabulary_slug": "mendokusai",
+              "vocabulary_slug": "abunai",
               "start": 13,
-              "end": 18
+              "end": 16
             }
           ],
           "grammar_span": {
@@ -193033,10 +192847,10 @@
               "in_grammar": true
             },
             {
-              "surface": "面倒くさい",
-              "reading": "めんどうくさい",
+              "surface": "危ない",
+              "reading": "あぶない",
               "role": "word",
-              "vocabulary_slug": "mendokusai",
+              "vocabulary_slug": "abunai",
               "in_grammar": false
             }
           ]
