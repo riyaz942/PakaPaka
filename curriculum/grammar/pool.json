@@ -17,33 +17,6 @@
         "alternates": []
       },
       {
-        "japanese": "ここはどこですか。",
-        "english": "Where am I?",
-        "vocabulary_slugs": [
-          "koko",
-          "doko"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "それはいくらですか。",
-        "english": "How much is that?",
-        "vocabulary_slugs": [
-          "sore",
-          "ikura"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "こちらはどなたですか。",
-        "english": "Who is this person?",
-        "vocabulary_slugs": [
-          "kochira",
-          "donata"
-        ],
-        "alternates": []
-      },
-      {
         "japanese": "あれは何でしたか。",
         "english": "What was that over there?",
         "vocabulary_slugs": [
@@ -53,64 +26,91 @@
         "alternates": []
       },
       {
-        "japanese": "あなたはいくつですか。",
-        "english": "How old are you?",
+        "japanese": "私は学生です。",
+        "english": "I'm a student.",
+        "vocabulary_slugs": [
+          "watashi",
+          "gakusei"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "それはお茶ですか。",
+        "english": "Is that tea?",
+        "vocabulary_slugs": [
+          "sore",
+          "ocha"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "あなたは先生ですか。",
+        "english": "Are you a teacher?",
         "vocabulary_slugs": [
           "anata",
-          "ikutsu"
+          "sensei"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "名前は何ですか。",
+        "english": "What's your name?",
+        "vocabulary_slugs": [
+          "namae",
+          "nan"
         ],
         "alternates": [
           {
-            "japanese": "あなたはおいくつですか。",
+            "japanese": "お名前は何ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたの名前は何ですか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "あそこはどこですか。",
-        "english": "What is that place over there?",
-        "vocabulary_slugs": [
-          "asoko",
-          "doko"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "それはなぜですか。",
-        "english": "Why is that?",
+        "japanese": "それは水でした。",
+        "english": "That was water.",
         "vocabulary_slugs": [
           "sore",
-          "naze"
+          "mizu"
         ],
         "alternates": []
       },
       {
-        "japanese": "あれはいつでしたか。",
-        "english": "When was that?",
+        "japanese": "これは日本語です。",
+        "english": "This is Japanese.",
+        "vocabulary_slugs": [
+          "kore",
+          "nihongo"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "あれはレストランですか。",
+        "english": "Is that a restaurant over there?",
         "vocabulary_slugs": [
           "are",
-          "itsu"
+          "resutoran"
         ],
         "alternates": []
       },
       {
-        "japanese": "それはいつですか。",
-        "english": "When is that?",
+        "japanese": "かばんはこれですか。",
+        "english": "Is your bag this one?",
         "vocabulary_slugs": [
-          "sore",
-          "itsu"
+          "kaban",
+          "kore"
         ],
         "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "desu": {
@@ -140,58 +140,10 @@
         "alternates": []
       },
       {
-        "japanese": "ここです。",
-        "english": "It's here.",
-        "vocabulary_slugs": [
-          "koko"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "あそこでした。",
-        "english": "It was over there.",
-        "vocabulary_slugs": [
-          "asoko"
-        ],
-        "alternates": []
-      },
-      {
         "japanese": "それです。",
         "english": "That's the one.",
         "vocabulary_slugs": [
           "sore"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "そこです。",
-        "english": "It's there.",
-        "vocabulary_slugs": [
-          "soko"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "そちらでした。",
-        "english": "It was that way.",
-        "vocabulary_slugs": [
-          "sochira"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "あちらです。",
-        "english": "It's that way over there.",
-        "vocabulary_slugs": [
-          "achira"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "こちらです。",
-        "english": "It's this way.",
-        "vocabulary_slugs": [
-          "kochira"
         ],
         "alternates": []
       },
@@ -202,16 +154,68 @@
           "anata"
         ],
         "alternates": []
+      },
+      {
+        "japanese": "私です。",
+        "english": "It's me.",
+        "vocabulary_slugs": [
+          "watashi"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "はい、学生です。",
+        "english": "Yes, I'm a student.",
+        "vocabulary_slugs": [
+          "hai",
+          "gakusei"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "どうぞ、お茶です。",
+        "english": "Here you go, it's tea.",
+        "vocabulary_slugs": [
+          "douzo",
+          "ocha"
+        ],
+        "alternates": [
+          {
+            "japanese": "お茶です。どうぞ。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "いいえ、水です。",
+        "english": "No, it's water.",
+        "vocabulary_slugs": [
+          "iie",
+          "mizu"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "先生でした。",
+        "english": "It was the teacher.",
+        "vocabulary_slugs": [
+          "sensei"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "レストランでした。",
+        "english": "It was a restaurant.",
+        "vocabulary_slugs": [
+          "resutoran"
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "dewa-arimasen": {
@@ -267,134 +271,6 @@
         ]
       },
       {
-        "japanese": "ここではありません。",
-        "english": "It's not here.",
-        "vocabulary_slugs": [
-          "koko"
-        ],
-        "alternates": [
-          {
-            "japanese": "ここじゃありません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここじゃないです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここではないです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "あそこじゃありません。",
-        "english": "It's not over there.",
-        "vocabulary_slugs": [
-          "asoko"
-        ],
-        "alternates": [
-          {
-            "japanese": "あそこではありません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこじゃないです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あそこではないです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "そちらではありません。",
-        "english": "It's not that way.",
-        "vocabulary_slugs": [
-          "sochira"
-        ],
-        "alternates": [
-          {
-            "japanese": "そちらじゃありません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "そちらじゃないです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "そちらではないです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "あちらじゃないです。",
-        "english": "It's not that way over there.",
-        "vocabulary_slugs": [
-          "achira"
-        ],
-        "alternates": [
-          {
-            "japanese": "あちらではありません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あちらじゃありません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あちらではないです。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "ここではありません。どこですか。",
-        "english": "It's not here. Where is it?",
-        "vocabulary_slugs": [
-          "koko",
-          "doko"
-        ],
-        "alternates": [
-          {
-            "japanese": "ここじゃありません。どこですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここじゃないです。どこですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここではないです。どこですか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "あれではありません。どれですか。",
-        "english": "It's not that one over there. Which one is it?",
-        "vocabulary_slugs": [
-          "are",
-          "dore"
-        ],
-        "alternates": [
-          {
-            "japanese": "あれじゃありません。どれですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あれじゃないです。どれですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あれではないです。どれですか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "あなたではありません。",
         "english": "It's not you.",
         "vocabulary_slugs": [
@@ -416,36 +292,166 @@
         ]
       },
       {
-        "japanese": "こちらではありません。どちらですか。",
-        "english": "It's not this way. Which way is it?",
+        "japanese": "私は学生ではありません。",
+        "english": "I'm not a student.",
         "vocabulary_slugs": [
-          "kochira",
-          "dochira"
+          "watashi",
+          "gakusei"
         ],
         "alternates": [
           {
-            "japanese": "こちらじゃありません。どちらですか。",
+            "japanese": "学生ではありません。",
             "kind": "valid"
           },
           {
-            "japanese": "こちらじゃないです。どちらですか。",
+            "japanese": "私は学生じゃありません。",
             "kind": "valid"
           },
           {
-            "japanese": "こちらではないです。どちらですか。",
+            "japanese": "私は学生じゃないです。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "これは水じゃないです。",
+        "english": "This isn't water.",
+        "vocabulary_slugs": [
+          "kore",
+          "mizu"
+        ],
+        "alternates": [
+          {
+            "japanese": "これは水ではありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これは水じゃありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これは水ではないです。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "いいえ、先生じゃありません。",
+        "english": "No, I'm not a teacher.",
+        "vocabulary_slugs": [
+          "iie",
+          "sensei"
+        ],
+        "alternates": [
+          {
+            "japanese": "いいえ、先生ではありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いいえ、先生じゃないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いいえ、先生ではないです。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "あれはトイレではありません。",
+        "english": "That over there isn't a toilet.",
+        "vocabulary_slugs": [
+          "are",
+          "toire"
+        ],
+        "alternates": [
+          {
+            "japanese": "あれはトイレじゃありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれはトイレじゃないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれはトイレではないです。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "それは私のかばんではありません。",
+        "english": "That isn't my bag.",
+        "vocabulary_slugs": [
+          "sore",
+          "watashi",
+          "kaban"
+        ],
+        "alternates": [
+          {
+            "japanese": "それは私のかばんじゃありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それは私のかばんじゃないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それは私のかばんではないです。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "コーヒーではありません。お茶です。",
+        "english": "It's not coffee. It's tea.",
+        "vocabulary_slugs": [
+          "koohii",
+          "ocha"
+        ],
+        "alternates": [
+          {
+            "japanese": "コーヒーじゃありません。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "コーヒーじゃないです。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "コーヒーではないです。お茶です。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "あれは人ではありません。何ですか。",
+        "english": "That's not a person over there. What is it?",
+        "vocabulary_slugs": [
+          "are",
+          "hito",
+          "nan"
+        ],
+        "alternates": [
+          {
+            "japanese": "あれは人じゃありません。何ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれは人じゃないです。何ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれは人ではないです。何ですか。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "masu": {
@@ -2055,120 +2061,107 @@
         ]
       },
       {
-        "japanese": "あなたのはそれですか。",
-        "english": "Is yours that one?",
+        "japanese": "それは私の本です。",
+        "english": "That's my book.",
+        "vocabulary_slugs": [
+          "sore",
+          "watashi",
+          "hon"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "これは日本のお茶です。",
+        "english": "This is tea from Japan.",
+        "vocabulary_slugs": [
+          "kore",
+          "nihon",
+          "ocha"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "あなたの名前は何ですか。",
+        "english": "What is your name?",
         "vocabulary_slugs": [
           "anata",
-          "sore"
+          "namae",
+          "nan"
         ],
         "alternates": [
           {
-            "japanese": "それはあなたのですか。",
+            "japanese": "あなたのお名前は何ですか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "あなたのはどれですか。",
-        "english": "Which one is yours?",
+        "japanese": "あれは先生のかばんですか。",
+        "english": "Is that the teacher's bag over there?",
         "vocabulary_slugs": [
-          "anata",
-          "dore"
-        ],
-        "alternates": [
-          {
-            "japanese": "どれがあなたのですか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "あなたのはどこですか。",
-        "english": "Where is yours?",
-        "vocabulary_slugs": [
-          "anata",
-          "doko"
+          "are",
+          "sensei",
+          "kaban"
         ],
         "alternates": []
       },
       {
-        "japanese": "あなたのはあれですか。",
-        "english": "Is yours the one over there?",
+        "japanese": "日本語の先生でした。",
+        "english": "It was the Japanese language teacher.",
         "vocabulary_slugs": [
-          "anata",
-          "are"
-        ],
-        "alternates": [
-          {
-            "japanese": "あれはあなたのですか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "あなたのはここです。",
-        "english": "Yours is here.",
-        "vocabulary_slugs": [
-          "anata",
-          "koko"
+          "nihongo",
+          "sensei"
         ],
         "alternates": []
       },
       {
-        "japanese": "あなたのはそこです。",
-        "english": "Yours is right there.",
+        "japanese": "それは何の本ですか。",
+        "english": "What is that book about?",
         "vocabulary_slugs": [
-          "anata",
-          "soko"
+          "sore",
+          "nan",
+          "hon"
         ],
         "alternates": []
       },
       {
-        "japanese": "あなたのはどちらですか。",
-        "english": "Which of the two is yours?",
+        "japanese": "レストランのトイレでした。",
+        "english": "It was the restaurant's toilet.",
         "vocabulary_slugs": [
-          "anata",
-          "dochira"
-        ],
-        "alternates": [
-          {
-            "japanese": "どちらがあなたのですか。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "あなたのはあそこです。",
-        "english": "Yours is over there.",
-        "vocabulary_slugs": [
-          "anata",
-          "asoko"
+          "resutoran",
+          "toire"
         ],
         "alternates": []
       },
       {
-        "japanese": "あなたのはこちらです。",
-        "english": "Yours is this one.",
+        "japanese": "私のはボールペンです。",
+        "english": "Mine is the ballpoint pen.",
         "vocabulary_slugs": [
-          "anata",
-          "kochira"
+          "watashi",
+          "booru-pen"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "トイレのドアはこれですか。",
+        "english": "Is this the toilet door?",
+        "vocabulary_slugs": [
+          "toire",
+          "doa",
+          "kore"
         ],
         "alternates": [
           {
-            "japanese": "こちらがあなたのです。",
+            "japanese": "これはトイレのドアですか。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "no-nominalizer": {
@@ -4808,46 +4801,6 @@
         "alternates": []
       },
       {
-        "japanese": "いくらですか。",
-        "english": "How much is it?",
-        "vocabulary_slugs": [
-          "ikura"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "どこでしたか。",
-        "english": "Where was it?",
-        "vocabulary_slugs": [
-          "doko"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "どなたですか。",
-        "english": "Who is it?",
-        "vocabulary_slugs": [
-          "donata"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "いつですか。",
-        "english": "When is it?",
-        "vocabulary_slugs": [
-          "itsu"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "どれですか。",
-        "english": "Which one is it?",
-        "vocabulary_slugs": [
-          "dore"
-        ],
-        "alternates": []
-      },
-      {
         "japanese": "これですか。",
         "english": "Is it this one?",
         "vocabulary_slugs": [
@@ -4856,43 +4809,75 @@
         "alternates": []
       },
       {
-        "japanese": "どうしてですか。",
-        "english": "Why is that?",
+        "japanese": "学生ですか。",
+        "english": "Are you a student?",
         "vocabulary_slugs": [
-          "doushite"
+          "gakusei"
         ],
         "alternates": []
       },
       {
-        "japanese": "いくつですか。",
-        "english": "How old are you?",
+        "japanese": "すみません、トイレですか。",
+        "english": "Excuse me, is this the toilet?",
         "vocabulary_slugs": [
-          "ikutsu"
+          "sumimasen",
+          "toire"
         ],
-        "alternates": [
-          {
-            "japanese": "おいくつですか。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       },
       {
-        "japanese": "あそこでしたか。",
-        "english": "Was it over there?",
+        "japanese": "日本語ですか。",
+        "english": "Is it in Japanese?",
         "vocabulary_slugs": [
-          "asoko"
+          "nihongo"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "あなたでしたか。",
+        "english": "Was it you?",
+        "vocabulary_slugs": [
+          "anata"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "お茶でしたか。",
+        "english": "Was it tea?",
+        "vocabulary_slugs": [
+          "ocha"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "日本でしたか。",
+        "english": "Was it in Japan?",
+        "vocabulary_slugs": [
+          "nihon"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "私ですか。",
+        "english": "Do you mean me?",
+        "vocabulary_slugs": [
+          "watashi"
+        ],
+        "alternates": []
+      },
+      {
+        "japanese": "人ですか。",
+        "english": "Is it a person?",
+        "vocabulary_slugs": [
+          "hito"
         ],
         "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "te-kudasai": {
