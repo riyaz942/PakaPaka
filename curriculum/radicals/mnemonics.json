@@ -784,12 +784,12 @@
     }
   },
   "head": {
-    "mnemonic_text": "This radical looks like a round head wearing a flat helmet. The head has a big chin and sits alone on a line. It rolled off a shelf. It is just a <radical form=\"疋\">head</radical>.",
-    "image_prompt": "A round, bald head with a jutting chin sits alone on a flat shelf line, with no body attached. A flat helmet brim lies across the top of it. The head looks surprised, as if it just rolled off the shelf and stopped there: a <radical>head</radical>.",
+    "mnemonic_text": "This radical looks like a leg and a foot. The top is a bent knee, a line goes down the leg, and the long stroke at the bottom is the sole. A crab pinches the back of the foot, right on the <radical form=\"疋\">heel</radical>.",
+    "image_prompt": "Side view of one bare leg from the knee down, standing on a beach. The knee is bent at the top, the shin goes straight down, and the long flat sole stretches out to the right along the sand. At the back of the foot, on the left, a small, serious crab pinches the <radical>heel</radical>.",
     "_meta": {
-      "generator_model": "claude-web",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "heavy": {
@@ -2931,7 +2931,15 @@
       "review_status": "reviewed"
     }
   },
-  "cupped-hands": {},
+  "cupped-hands": {
+    "mnemonic_text": "This radical looks like someone catching water. Two drops fall at the top, two flat lines are the fingers, and two arms spread out below. The tap is broken, so the only cup is a pair of <radical form=\"𠔉\">cupped hands</radical>.",
+    "image_prompt": "Front view of a pair of <radical>cupped hands</radical> under a broken, dripping tap. Exactly two water drops fall toward them, one on the left and one on the right. The fingers of the two hands lie across each other in two level rows, and the two forearms slope down and out to the lower left and lower right.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
   "put-together-2": {
     "mnemonic_text": "This radical looks like a tall frame at a building site. The upright lines are metal poles, and the lines across are boards for the workers. It is a <radical form=\"冓\">scaffold</radical>.",
     "image_prompt": "A tall, narrow frame of upright metal poles crossed by several flat wooden boards, seen straight from the front, with two open legs at the bottom. On the top board one worker calmly eats a very long noodle that hangs down to the ground. It is a <radical>scaffold</radical>.",
@@ -3239,7 +3247,15 @@
   "wide": {},
   "cliff": {},
   "descendants": {},
-  "next": {},
+  "next": {
+    "mnemonic_text": "This radical combines <part form=\"冫\">ice</part> and a <part form=\"欠\">yawn</part>. You wait in a long line to buy <part form=\"冫\">ice</part>. At the counter you give such a long <part form=\"欠\">yawn</part> that the seller calls, \"<radical form=\"次\">Next</radical>!\"",
+    "image_prompt": "A summer market stall. On the left, two blocks of ice sit one above the other on the counter. On the right, the customer at the front of a long line leans back with a huge open-mouthed yawn, eyes shut. The bored seller looks past them and waves to the person behind: <radical>next</radical>!",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
   "negative": {
     "mnemonic_text": "This radical combines <part form=\"一\">ground</part>, a <part form=\"丿\">slash</part>, a <part form=\"丨\">stick</part> and a <part form=\"丶\">drop</part>. A <part form=\"丨\">stick</part> pokes up from below but hits hard <part form=\"一\">ground</part>. Only a <part form=\"丿\">slash</part> of dirt and a <part form=\"丶\">drop</part> of mud fall off. The answer is <radical form=\"不\">negative</radical>.",
     "image_prompt": "A cross-section of earth: a flat, hard layer of ground runs across the top. From below, a wooden stick pushes up into it and stops, bending. A slash of dirt flies off to the left and a single drop of mud to the right. The ground's answer is <radical>negative</radical>.",
@@ -3673,7 +3689,15 @@
   },
   "crane-bird": {},
   "time": {},
-  "branch": {},
+  "branch": {
+    "mnemonic_text": "This radical puts <part form=\"十\">ten</part> on top of a <part form=\"又\">right hand</part>. A waiter carries <part form=\"十\">ten</part> plates on one shaking <part form=\"又\">right hand</part>. That hand is their only <radical form=\"支\">support</radical>.",
+    "image_prompt": "A tall, wobbling stack of exactly ten white plates fills the upper half of the picture. Directly under it, a waiter's open right hand holds up the whole stack, fingers spread and shaking. The waiter keeps a calm, polite face while sweat runs down. The hand is the only <radical>support</radical>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
   "daring": {
     "mnemonic_text": "This radical looks like a tall ladder on the left with a cap on top. On the right, someone leaps off it in mid-air, arms and legs flung out, with no net below. That jump is <radical form=\"敢\">daring</radical>.",
     "image_prompt": "On the left, a very tall, narrow ladder with many rungs and a flat cap on top. On the right, a stunt person has just jumped from the top, arms and legs flung wide in mid-air, with only hard ground far below and no net. The leap is <radical>daring</radical>.",
@@ -3867,7 +3891,15 @@
     }
   },
   "wall": {},
-  "have-the": {},
+  "have-the": {
+    "mnemonic_text": "This radical is a <part form=\"日\">sun</part> with a <part form=\"丨\">stick</part> right through it. You lift a long <part form=\"丨\">stick</part> and poke the <part form=\"日\">sun</part> by accident. It stares at you. \"Sorry, sir,\" you <radical form=\"申\">say humbly</radical>.",
+    "image_prompt": "A big, round sun with an annoyed face hangs low in the sky. One long straight wooden stick goes through its middle from bottom to top, with both ends sticking out. On the ground below, a small person bows very low with their hat in their hands, to <radical>say humbly</radical> that it was an accident.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
   "resist": {},
   "system": {},
   "hundred-2": {
