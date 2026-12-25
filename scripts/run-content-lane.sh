@@ -29,7 +29,7 @@ the batch size) goes into the other sessions, not into a session of its own.
 With point-count = 6: 7 or 9 items left -> 1 session; 10 -> 5 + 5; 13 -> 7 + 6.
 Each session commits its own work and ends with "LEVEL_STATUS: done" or
 "LEVEL_STATUS: more". The script stops when a session fails, leaves
-uncommitted changes, gives no status line, or says "more" with no new commit.
+uncommitted changes, gives no status line, or says "more" with no new commit or with no item closed.
 EOF
 }
 
