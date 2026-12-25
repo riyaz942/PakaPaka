@@ -14,6 +14,7 @@ import {
   type SidecarMeta,
   type TargetsFile,
 } from './types.js';
+import { openReviews } from './reviewRecords.js';
 import { loadItemReviews, type ItemReview } from './wordListReport.js';
 
 const TYPE_BY_DIR: Record<string, { type: ContentType; arrayKey: 'items' | 'passages' }> = {
@@ -103,6 +104,7 @@ function normalizeItem(
   raw: Record<string, unknown>,
   assetsDir: string,
   reviewOf: (type: ContentType, slug: string, level: number) => ItemReview,
+  passageStatus: (slug: string) => ReviewStatus,
 ): ContentItem {
   const slug =
     type === 'reading' ? passageSlug(raw, level) : String(raw.slug ?? '');
@@ -127,7 +129,7 @@ function normalizeItem(
     primaryForm,
     meaning,
     sortOrder,
-    reviewStatus: reviewStatusFromMeta(raw._meta),
+    reviewStatus: type === 'reading' ? passageStatus(slug) : reviewStatusFromMeta(raw._meta),
     meta,
     completeness: computeCompleteness(type, raw, assetsDir),
     raw,
@@ -140,6 +142,8 @@ export function loadCurriculum(root: string): CurriculumIndex {
   const assetsDir = path.join(root, 'mobile', 'assets');
   const files = discoverShippedFiles(curriculumDir);
   const reviewOf = loadItemReviews(root);
+  const reviews = openReviews(root);
+  const passageStatus = (slug: string) => reviews.status('reading', slug);
 
   const items: ContentItem[] = [];
   let edges: DependencyEdge[] = [];
@@ -170,7 +174,7 @@ export function loadCurriculum(root: string): CurriculumIndex {
     const rows =
       (mapping.arrayKey === 'items' ? file.items : file.passages) ?? [];
     for (const row of rows) {
-      items.push(normalizeItem(mapping.type, parseLevel(row.level, row.slug), row, assetsDir, reviewOf));
+      items.push(normalizeItem(mapping.type, parseLevel(row.level, row.slug), row, assetsDir, reviewOf, passageStatus));
     }
   }
 

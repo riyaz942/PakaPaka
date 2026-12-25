@@ -86,6 +86,9 @@ test('lesson status flip keeps the row at the mnemonic\'s draft', () => {
 test('mnemonic review lifts the row once the lesson is reviewed too', () => {
   const root = scratchRepo();
   assert.deepEqual(updateGrammarMnemonicReviewStatus(root, 'wa-topic', 'reviewed'), { ok: true });
+  // The lesson file says "reviewed", but this repo has no record that a human read it.
+  assert.equal(rowStatus(root, 'wa-topic'), 'draft');
+  assert.deepEqual(updateReviewStatus(root, 'grammar', 'wa-topic', 'reviewed'), { ok: true });
   assert.equal(rowStatus(root, 'wa-topic'), 'reviewed');
   assert.equal(readGrammarLessonStatus(root, 'wa-topic'), 'reviewed');
 });

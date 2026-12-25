@@ -74,6 +74,25 @@ class SpanTest(unittest.TestCase):
         self.assertIsNone(refs.span_for(word["megane-kanji"], old("メガネ"), "メガネ"))
 
 
+class DraftOfTodayTest(unittest.TestCase):
+    """The draft file is older than a lane run. A sentence waits only while it still links the word that left."""
+    ROWS = [{"where": "vocabulary", "id": "vocabulary:x#1", "old_slug": "gone", "text": "", "reason": ""}, {"where": "passage", "id": "passage:p", "old_slug": "gone", "text": "", "reason": ""}]
+
+    def rows(self, *linked, passage=("gone",)):
+        sources = refs.Sources({}, {"x": {"example_sentences": [{"japanese": "あ", "english": "a", "vocabulary_slugs": s} for s in linked]}},
+                               [{"slug": "p", "body": "", "vocabulary_slugs": list(passage), "word_spans": []}])
+        return [d["id"] for d in refs.still_waiting(self.ROWS, sources)]
+
+    def test_a_sentence_that_still_links_the_word_waits(self):
+        self.assertEqual(self.rows(["a"], ["gone"]), ["vocabulary:x#1", "passage:p"])
+
+    def test_a_new_sentence_at_the_same_place_does_not_wait(self):
+        self.assertEqual(self.rows(["a"], ["b"], passage=()), [])
+
+    def test_the_place_follows_the_sentence(self):
+        self.assertEqual(self.rows(["gone"], ["a"], passage=()), ["vocabulary:x#0"])
+
+
 class SourceFilesTest(unittest.TestCase):
     """The files after `python -m wordlist.references`."""
     @classmethod

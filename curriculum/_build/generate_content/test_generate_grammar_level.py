@@ -182,12 +182,42 @@ class GrammarLevelTest(unittest.TestCase):
 
     FAILING = {"kara-because": ["rule 4: 2 passing sentences, need 8"]}
 
-    def test_generate_refuses_a_failing_pool(self):
+    def check_pool(self, failing, known):
+        """(what stops the build, the known failures after it)"""
+        import contextlib
+        import io
+        import json
+        import tempfile
         from unittest import mock
-        with mock.patch.object(generate.pool_check, "check_level", return_value=self.FAILING):
-            with self.assertRaises(SystemExit) as raised:
-                generate.check_pool()
-        self.assertIn("kara-because", str(raised.exception))
+        with tempfile.NamedTemporaryFile("w+", suffix=".json") as f:
+            json.dump({"_about": "", "points": known}, f)
+            f.flush()
+            with (mock.patch.object(generate.pool_check, "check_level", return_value=failing), mock.patch.object(generate, "KNOWN_POOL_FAILURES", f.name),
+                  contextlib.redirect_stdout(io.StringIO())):
+                try:
+                    generate.check_pool()
+                    stopped = ""
+                except SystemExit as error:
+                    stopped = str(error)
+            f.seek(0)
+            with open(f.name, encoding="utf-8") as after:
+                return stopped, json.load(after)["points"]
+
+    def test_generate_refuses_a_failing_pool(self):
+        self.assertIn("kara-because", self.check_pool(self.FAILING, {})[0])
+
+    def test_a_known_failure_does_not_stop_the_build(self):
+        known = {"kara-because": ["rule 4"]}
+        self.assertEqual(self.check_pool(self.FAILING, known), ("", known))
+        self.assertEqual(self.check_pool({"kara-because": ["rule 4: 5 passing sentences, need 8"]}, known), ("", known))
+
+    def test_a_new_failure_of_a_known_point_stops_the_build(self):
+        failing = {"kara-because": [*self.FAILING["kara-because"], "寒い。 — rule 1: no grammar span"]}
+        self.assertIn("寒い。 — rule 1", self.check_pool(failing, {"kara-because": ["rule 4"]})[0])
+
+    def test_the_list_only_gets_shorter(self):
+        self.assertEqual(self.check_pool({"kara-because": []}, {"kara-because": ["rule 4"]}), ("", {}))
+        self.assertEqual(self.check_pool(self.FAILING, {})[1], {})
 
 
 from unittest import mock  # noqa: E402

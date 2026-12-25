@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { leastReviewed } from './reviewRecords.js';
 import type { ContentType, ReviewStatus } from './types.js';
 
 /**
@@ -58,7 +59,7 @@ const AUTHORED_IN: Record<ContentType, string> = {
   kanji: 'curriculum/_build/{n5,n4}_kanji.py (or skeleton.json for KANJIDIC2-derived kanji)',
   vocabulary: 'curriculum/_build/word_list.json (rebuilt by wordlist/build.py)',
   grammar: 'curriculum/_build/{n5,n4}_grammar.py and curriculum/grammar/lessons/',
-  reading: 'curriculum/_build/{n5,n4}_readings.py',
+  reading: 'curriculum/_build/readings.py',
 };
 
 const WORD_MARKER_RE = /\{\{[^|{}]+\|[^|{}]*\|([^{}]+)\}\}/g;
@@ -120,6 +121,11 @@ function changedKeys(
 
 function isEmptyValue(value: unknown): boolean {
   return value === undefined || value === null || value === '';
+}
+
+/** A changed text is a draft again: the review was of the old text. */
+function asDraft(entry: Record<string, unknown>): Record<string, unknown> {
+  return { ...entry, _meta: { ...((entry._meta as Record<string, unknown>) ?? {}), review_status: 'draft' } };
 }
 
 /**
@@ -194,7 +200,7 @@ export function persistItemEdit(
         entry[key] = value;
       }
     }
-    file[slug] = entry;
+    file[slug] = asDraft(entry);
     writeJsonFile(filePath, file);
   }
 
@@ -207,7 +213,7 @@ export function persistItemEdit(
     } else {
       entry.example_sentences = nextExamples;
     }
-    file[slug] = entry;
+    file[slug] = asDraft(entry);
     writeJsonFile(filePath, file);
   }
 
@@ -257,13 +263,6 @@ function persistGrammarReviewStatus(
   return { ok: true };
 }
 
-/** generate.py's `_merge_sidecar_meta` order: the least reviewed status wins. */
-const STATUS_RANK: Record<Exclude<ReviewStatus, 'none'>, number> = {
-  flagged_for_rewrite: 0,
-  draft: 1,
-  reviewed: 2,
-};
-
 /**
  * The status generate.py writes on a grammar row: the least reviewed of the
  * lesson's and the mnemonic's. 'none' (and a point with no mnemonic) counts as
@@ -273,11 +272,7 @@ export function mergeGrammarReviewStatus(
   lesson: ReviewStatus,
   mnemonic: ReviewStatus | null,
 ): ReviewStatus {
-  const present = [lesson, mnemonic].filter(
-    (s): s is Exclude<ReviewStatus, 'none'> => s !== null && s !== 'none',
-  );
-  if (present.length === 0) return 'none';
-  return present.reduce((a, b) => (STATUS_RANK[b] < STATUS_RANK[a] ? b : a));
+  return leastReviewed([lesson, mnemonic ?? 'none']);
 }
 
 /** The grammar mnemonic sidecar entry's own status; null when the point has no entry. */
@@ -347,12 +342,15 @@ export function checkReviewStatusTarget(
   repoRoot: string,
   type: ContentType,
   slug: string,
+  reviewStatus: ReviewStatus,
 ): string[] {
   if (type === 'reading') {
-    return [
-      `${slug}: reading passages carry no sidecar — a review status set here would ` +
-        `be lost on the next generate.py run. Edit ${AUTHORED_IN.reading} instead.`,
-    ];
+    return reviewStatus === 'flagged_for_rewrite'
+      ? [
+          `${slug}: a passage has no place for this flag. ` +
+            `Correct the text in ${AUTHORED_IN.reading}; the change ends its review.`,
+        ]
+      : [];
   }
   if (type === 'grammar') {
     return fs.existsSync(lessonPath(repoRoot, slug))
@@ -377,9 +375,12 @@ export function persistReviewStatus(
   slug: string,
   reviewStatus: ReviewStatus,
 ): PersistResult {
-  const blocked = checkReviewStatusTarget(repoRoot, type, slug);
+  const blocked = checkReviewStatusTarget(repoRoot, type, slug, reviewStatus);
   if (blocked.length > 0) {
     return { ok: false, errors: blocked };
+  }
+  if (type === 'reading') {
+    return { ok: true }; // its review is only a record (reviewRecords.ts)
   }
   if (type === 'grammar') {
     return persistGrammarReviewStatus(repoRoot, slug, reviewStatus);

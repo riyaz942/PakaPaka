@@ -40,6 +40,7 @@ from generate_content import check_grammar_pool as pool_check  # noqa: E402
 from generate_content.answer_units import answer_units  # noqa: E402
 from generate_content import frontmatter as frontmatter_lib  # noqa: E402
 from generate_content import grammar_sentences as grammar_sentences_lib  # noqa: E402
+from generate_content import reviews  # noqa: E402
 from generate_content import spans as spans_lib  # noqa: E402
 from generate_content.mnemonic_context import reading_composition  # noqa: E402
 from levels import MAX_LEVEL, load_ladder, slugs_at_or_below  # noqa: E402
@@ -58,6 +59,9 @@ LESSONS_DIR = os.path.join(CURRICULUM_DIR, "grammar", "lessons")
 #: Grammar sentence pool sidecar (docs/superpowers/plans/2026-10-14-grammar-pool-content.md):
 #: a point with an entry takes all its pool sentences and meanings from here.
 POOL_SIDECAR = os.path.join(CURRICULUM_DIR, "grammar", "pool.json")
+
+#: The pool failures of 25 December 2026 that wait for new sentences: {slug: ["<sentence> — rule N"]}. See check_pool.
+KNOWN_POOL_FAILURES = os.path.join(BUILD_DIR, "known_pool_failures.json")
 
 
 def load_pool_sidecar():
@@ -132,17 +136,17 @@ def _load_sidecar(path):
     generator hasn't run.
 
     Each entry carries the generated mnemonic field(s) plus a `_meta` block
-    (generator_model, prompt_version, review_status). Reviewer-authored entries
-    may add `reviewed_by` / flip `review_status`."""
+    (generator_model, prompt_version, review_status)."""
     if not os.path.exists(path):
         return {}
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
 
-def _sidecar_meta(entry):
-    """The `_meta` dict to attach to a shipped item, filtered to known keys."""
-    meta = entry.get("_meta", {})
+def _sidecar_meta(entry, lane, slug):
+    """The `_meta` dict to attach to a shipped item, filtered to known keys. The status is the one that counts for the
+    text of now: "reviewed" needs the record of a human for exactly this text (generate_content/reviews.py)."""
+    meta = {**entry.get("_meta", {}), "review_status": reviews.status(lane, slug, entry)}
     return {k: meta[k] for k in _SIDECAR_META_KEYS if meta.get(k) not in (None, "")}
 
 
@@ -208,7 +212,7 @@ def _inline_examples(item, entry, known_readings, vocab_forms, label, errors, dr
         sentences.append(sentence)
     if sentences:
         item["example_sentences"] = sentences
-        _merge_sidecar_meta(item, _sidecar_meta(entry))
+        _merge_sidecar_meta(item, _sidecar_meta(entry, "examples", item["slug"]))
 
 
 def _first_words_first(words):
@@ -260,7 +264,7 @@ def _build_radical_items(radical_entries):
                 item["mnemonic_text"] = mnemonic["mnemonic_text"]
             if mnemonic.get("image_prompt"):
                 item["image_prompt"] = mnemonic["image_prompt"]
-            meta = _sidecar_meta(mnemonic)
+            meta = _sidecar_meta(mnemonic, "radical", r["slug"])
             if meta:
                 item["_meta"] = meta
         if item.get("mnemonic_text"):
@@ -349,7 +353,7 @@ def _build_kanji_items(kanji_entries):
             for field in ("meaning_mnemonic", "reading_mnemonic", "description"):
                 if mnemonic.get(field):
                     item[field] = mnemonic[field]
-            meta = _sidecar_meta(mnemonic)
+            meta = _sidecar_meta(mnemonic, "kanji", slug)
             if meta:
                 item["_meta"] = meta
         items.append(item)
@@ -458,7 +462,7 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
             for field in ("meaning_mnemonic", "reading_mnemonic", "description"):
                 if mnemonic.get(field):
                     item[field] = mnemonic[field]
-            _merge_sidecar_meta(item, _sidecar_meta(mnemonic))
+            _merge_sidecar_meta(item, _sidecar_meta(mnemonic, "vocab", item["slug"]))
         example_entry = examples.get(v["slug"])
         if example_entry:
             # Not for one kanji: 人 (にん) counts people in 人が五人いる, and the first 人 is ひと.
@@ -689,6 +693,7 @@ def _load_lesson(slug, known_readings, forms_by_slug, accepted_forms=()):
         return None
     with open(path, encoding="utf-8") as f:
         meta, body = frontmatter_lib.parse(f.read())
+    meta["review_status"] = reviews.status("lesson", slug, reviews.lesson_entry(meta, body))
     label = f"grammar lesson {slug}"
     return meta, _annotate_lesson_markdown(body, known_readings, label, forms_by_slug,
                                            accepted_forms)
@@ -888,7 +893,7 @@ def _build_grammar_level(label, grammar_entries, vocab_forms, known_readings=Non
                 continue
             # The least reviewed of lesson and mnemonic wins, so a draft
             # mnemonic keeps a reviewed lesson behind compile's draft gate.
-            _merge_sidecar_meta(item, _sidecar_meta(mnemonic))
+            _merge_sidecar_meta(item, _sidecar_meta(mnemonic, "grammar", g["slug"]))
         items.append(item)
     if errors:
         raise ValueError(f"{label} grammar reference errors:\n" + "\n".join(errors))
@@ -1193,16 +1198,29 @@ def check_side_files(words):
         raise SystemExit(f"vocab_transitivity_pairs.json names words that are not in the list: {' '.join(gone)}")
 
 
+def _failure_key(error):
+    """The sentence and the rule of a pool error, without its details: "寒い。 — rule 3"."""
+    return re.match(r".*?rule \d+", error).group(0)
+
+
 def check_pool():
-    """Grammar Read + Build cards need every point's pool to pass (spec §4.4).
-    A failure exits 1."""
+    """Grammar Read + Build cards need every point's pool to pass (spec §4.4). A failure exits 1, except one that
+    known_pool_failures.json holds: those wait for new sentences (content plan, Tasks 6 and 7). A repaired failure leaves
+    that file here, and nothing adds one, so an old failure that comes back stops the build again. The release check
+    (reports/content_marks.py --release) counts every failing point, known or not."""
     failing = {slug: errs for slug, errs in pool_check.check_level().items() if errs}
-    if not failing:
-        return
-    lines = [f"{slug}: {errs[0]}" for slug, errs in failing.items()]
-    message = (f"grammar pool fails for {len(failing)} point(s) — run "
-               "generate_content.check_grammar_pool for the full report:\n" + "\n".join(lines))
-    raise SystemExit(message)
+    with open(KNOWN_POOL_FAILURES, encoding="utf-8") as f:
+        file = json.load(f)
+    known = file["points"]
+    new = {slug: errs for slug, all_errs in failing.items() if (errs := [e for e in all_errs if _failure_key(e) not in known.get(slug, [])])}
+    left = {slug: keys for slug, was in known.items() if (keys := [k for k in was if k in {_failure_key(e) for e in failing.get(slug, [])}])}
+    if left != known:
+        write_json(KNOWN_POOL_FAILURES, {**file, "points": left})
+    if new:
+        raise SystemExit(f"grammar pool fails for {len(new)} point(s) that known_pool_failures.json does not hold — run "
+                         "generate_content.check_grammar_pool for the full report:\n" + "\n".join(f"{slug}: {errs[0]}" for slug, errs in new.items()))
+    if left:
+        print(f"{len(left)} grammar points still have the pool failures of known_pool_failures.json. They wait for new sentences; nothing new fails.")
 
 
 def main():

@@ -527,7 +527,7 @@ export const GUIDE_STAGES: GuideStage[] = [
           {
             title: 'Flip the status',
             detail:
-              'Item detail → review status control, or set `_meta.review_status` in the sidecar. Use `flagged_for_rewrite` for anything you want regenerated rather than silently leaving it draft.',
+              'Item detail → review status control. Do not set `_meta.review_status` by hand: only this control records that you read this text (`curriculum/_build/review_records.json`), and a later change of the text ends that record. Use `flagged_for_rewrite` for a text that must be written again: the lanes select it.',
           },
           {
             title: 'Re-validate',

@@ -2,7 +2,7 @@
 # Builds the whole curriculum from the word list to the reports. Every step must pass.
 #   ./chain.sh          about 3 minutes, the reports included
 #   ./chain.sh quick    without the reports, about 1 minute
-# generate.py exits 1 while the grammar pool waits for new sentences (content work, not a wrong list): only that is let through.
+# generate.py passes while only the pool failures of known_pool_failures.json are left (content work, not a wrong list).
 cd "$(dirname "$0")" || exit 1
 PY=.venv/bin/python
 step() { local t=$SECONDS; echo "== $*"; "$@"; local r=$?; echo "-- exit $r, $((SECONDS-t)) s"; return $r; }
@@ -15,10 +15,7 @@ step $PY import/build_skeleton.py || exit 1
 step $PY import/build_decomposition.py || exit 1
 step $PY wordlist/references.py || exit 1
 step $PY ladder.py || exit 1
-LOG=$(mktemp)
-step $PY generate.py 2>&1 | tee "$LOG"
-grep -q "^-- exit 0" "$LOG" || grep -q "grammar pool fails for" "$LOG" || { echo "generate.py failed"; rm -f "$LOG"; exit 1; }
-rm -f "$LOG"
+step $PY generate.py || exit 1
 step $PY generate_deps.py || exit 1
 [ "$1" = quick ] && exit 0
 step $PY reports/coverage.py || exit 1

@@ -9,13 +9,11 @@ import {
 import { reload } from './loader.js';
 import {
   checkReviewStatusTarget,
-  mergeGrammarReviewStatus,
   persistGrammarMnemonicReviewStatus,
   persistItemEdit,
   persistReviewStatus,
-  readGrammarLessonStatus,
-  readGrammarMnemonicStatus,
 } from './sidecar.js';
+import { openReviews } from './reviewRecords.js';
 import type { ContentType, ReviewStatus } from './types.js';
 
 const DIR_BY_TYPE: Record<ContentType, { dir: string; arrayKey: 'items' | 'passages' }> = {
@@ -147,18 +145,20 @@ export function saveItem(
     return persisted;
   }
 
+  applyReviewStatus(type, updatedRaw, openReviews(repoRoot).status(type, slug));
   writeLevelFile(filePath, file);
   reload(repoRoot);
   return { ok: true };
 }
 
-/** Sets `_meta.review_status` on a row; 'none' removes it (and `_meta` if that leaves it empty). */
+/** Sets `_meta.review_status` on a row; 'none' removes it (and `_meta` if that leaves it empty). A passage has no `_meta`. */
 function applyReviewStatus(
+  type: ContentType,
   row: Record<string, unknown>,
-  meta: Record<string, unknown>,
   reviewStatus: ReviewStatus,
 ): void {
-  const { review_status: _dropped, ...rest } = meta;
+  if (type === 'reading') return;
+  const { review_status: _dropped, ...rest } = (row._meta ?? {}) as Record<string, unknown>;
   const next = reviewStatus === 'none' ? rest : { ...rest, review_status: reviewStatus };
   if (Object.keys(next).length > 0) {
     row._meta = next;
@@ -190,16 +190,6 @@ export function updateReviewStatus(
     return { ok: false, errors: [`${relative}: no item with slug "${slug}"`] };
   }
 
-  const row = rows[index];
-  const meta = (row._meta && typeof row._meta === 'object' ? row._meta : {}) as Record<string, unknown>;
-  // A grammar row carries the least reviewed of lesson and mnemonic, which is
-  // what generate.py writes; anything else fails CI's regeneration check.
-  const rowStatus =
-    type === 'grammar'
-      ? mergeGrammarReviewStatus(reviewStatus, readGrammarMnemonicStatus(repoRoot, slug))
-      : reviewStatus;
-  applyReviewStatus(row, meta, rowStatus);
-
   const { errors } = validateFile(curriculumDir, relative, file);
   if (errors.length > 0) {
     return { ok: false, errors };
@@ -210,6 +200,11 @@ export function updateReviewStatus(
     return persisted;
   }
 
+  // The row carries what generate.py writes: the least reviewed of its texts, and
+  // "reviewed" only with a record. Anything else fails CI's regeneration check.
+  const reviews = openReviews(repoRoot);
+  reviews.setHuman([{ type, slug }], reviewStatus === 'reviewed');
+  applyReviewStatus(type, rows[index], reviews.status(type, slug));
   writeLevelFile(filePath, file);
   reload(repoRoot);
   return { ok: true };
@@ -224,7 +219,7 @@ export function updateGrammarMnemonicReviewStatus(
   slug: string,
   reviewStatus: ReviewStatus,
 ): SaveResult {
-  const blocked = checkReviewStatusTarget(repoRoot, 'grammar', slug);
+  const blocked = checkReviewStatusTarget(repoRoot, 'grammar', slug, reviewStatus);
   if (blocked.length > 0) {
     return { ok: false, errors: blocked };
   }
@@ -239,10 +234,6 @@ export function updateGrammarMnemonicReviewStatus(
     return { ok: false, errors: [`${relative}: no item with slug "${slug}"`] };
   }
 
-  const row = rows[index];
-  const meta = (row._meta && typeof row._meta === 'object' ? row._meta : {}) as Record<string, unknown>;
-  applyReviewStatus(row, meta, mergeGrammarReviewStatus(readGrammarLessonStatus(repoRoot, slug), reviewStatus));
-
   const { errors } = validateFile(curriculumDir, relative, file);
   if (errors.length > 0) {
     return { ok: false, errors };
@@ -251,6 +242,9 @@ export function updateGrammarMnemonicReviewStatus(
   if (!persisted.ok) {
     return persisted;
   }
+  const reviews = openReviews(repoRoot);
+  reviews.setHuman([{ type: 'grammar', slug }], reviewStatus === 'reviewed', true);
+  applyReviewStatus('grammar', rows[index], reviews.status('grammar', slug));
   writeLevelFile(filePath, file);
   reload(repoRoot);
   return { ok: true };
@@ -277,7 +271,7 @@ export function updateReviewStatusBulk(
   const errors: string[] = [];
 
   for (const item of items) {
-    errors.push(...checkReviewStatusTarget(repoRoot, item.type, item.slug));
+    errors.push(...checkReviewStatusTarget(repoRoot, item.type, item.slug, reviewStatus));
   }
   if (errors.length > 0) {
     return { ok: false, errors };
@@ -293,8 +287,8 @@ export function updateReviewStatusBulk(
     }
   }
 
-  const pending: Array<{ filePath: string; relative: string; file: Record<string, unknown> }> = [];
-  let updated = 0;
+  const pending: Array<{ filePath: string; file: Record<string, unknown> }> = [];
+  const selected: Array<BulkUpdateItem & { row: Record<string, unknown> }> = [];
 
   for (const [type, slugs] of groups) {
     const filePath = filePathFor(curriculumDir, type);
@@ -313,14 +307,7 @@ export function updateReviewStatusBulk(
         errors.push(`${relative}: no item with slug "${slug}"`);
         continue;
       }
-      const row = rows[index];
-      const meta = (row._meta && typeof row._meta === 'object' ? row._meta : {}) as Record<string, unknown>;
-      const rowStatus =
-        type === 'grammar'
-          ? mergeGrammarReviewStatus(reviewStatus, readGrammarMnemonicStatus(repoRoot, slug))
-          : reviewStatus;
-      applyReviewStatus(row, meta, rowStatus);
-      updated += 1;
+      selected.push({ type, slug, row: rows[index] });
     }
 
     const { errors: fileErrors } = validateFile(curriculumDir, relative, file);
@@ -328,7 +315,7 @@ export function updateReviewStatusBulk(
       errors.push(...fileErrors);
       continue;
     }
-    pending.push({ filePath, relative, file });
+    pending.push({ filePath, file });
   }
 
   if (errors.length > 0) {
@@ -343,11 +330,16 @@ export function updateReviewStatusBulk(
       return { ok: false, errors: persisted.errors };
     }
   }
+  const reviews = openReviews(repoRoot);
+  reviews.setHuman(items, reviewStatus === 'reviewed');
+  for (const { type, slug, row } of selected) {
+    applyReviewStatus(type, row, reviews.status(type, slug));
+  }
 
   for (const { filePath, file } of pending) {
     writeLevelFile(filePath, file);
   }
 
   reload(repoRoot);
-  return { ok: true, updated };
+  return { ok: true, updated: selected.length };
 }

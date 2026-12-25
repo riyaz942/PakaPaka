@@ -8,6 +8,7 @@ rewrites it. The text never changes here. Run it after wordlist/build.py and bef
 
     .venv/bin/python -m wordlist.references
 """
+import functools
 import json
 import sys
 from collections import defaultdict
@@ -157,9 +158,36 @@ def resolve_files(sources) -> Resolution:
     return got
 
 
+def still_waiting(rows, sources) -> list:
+    """The draft rows whose sentence or passage still links the word that left, each with its place of today. A rewritten
+    sentence has other links, so the build must not leave it out because an old one stood at its place."""
+    where, passages = defaultdict(set), {f"passage:{p['slug']}": {*p["vocabulary_slugs"], *(s["vocabulary_slug"] for s in p["word_spans"])} for p in sources.passages}
+    for at, s in _sentences(sources, sources.examples):
+        for slug in s.get("vocabulary_slugs", []):
+            where[at.split("#")[0], slug].add(at)
+    out = []
+    for d in rows:
+        if d["where"] == "passage":
+            places = [d["id"]] * (d["old_slug"] in passages.get(d["id"], ()))
+        else:
+            places = sorted(where[d["id"].split("#")[0], d["old_slug"]])
+        out += [{**d, "id": at} for at in places if {**d, "id": at} not in out]
+    return out
+
+
+@functools.lru_cache(maxsize=1)
+def _draft_rows(_versions):
+    return still_waiting(json.loads(DRAFT.read_text(encoding="utf-8"))["references"], load_sources())
+
+
+def draft_rows() -> list:
+    """The rows of the draft file that are still true."""
+    return _draft_rows(tuple(p.stat().st_mtime_ns for p in (DRAFT, POOL, EXAMPLES, READINGS)))
+
+
 def draft_ids() -> set:
     """The sentences and passages that wait for the content project."""
-    return {d["id"] for d in json.loads(DRAFT.read_text(encoding="utf-8"))["references"]}
+    return {d["id"] for d in draft_rows()}
 
 
 def main():

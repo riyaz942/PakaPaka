@@ -84,12 +84,17 @@ curriculum/_build/.venv/bin/python curriculum/_build/generate.py
 curriculum/_build/.venv/bin/python curriculum/_build/generate_deps.py
 ```
 
-`generate.py` exits 1 when `ladder.json` and the datasets do not name the same items, or when a grammar point's sentence pool
-fails the pool check. CI runs these two commands and fails when they change a committed file.
+`generate.py` exits 1 when `ladder.json` and the datasets do not name the same items, or when a grammar sentence fails the pool
+check and is not in `_build/known_pool_failures.json`. That file names the failures that wait for the content work; it only gets
+shorter. CI runs these two commands and fails when they change a committed file.
+
+A shipped `review_status` is “reviewed” only when `_build/review_records.json` has a human record of exactly this text. Studio
+writes the record. A later change of the text ends it.
 
 ### Authoring queue
 
-A mnemonic or an example is owed when a learner *reaches* an item. Two reports count what is left, and `chain.sh` writes both:
+A mnemonic or an example is owed when a learner *reaches* an item. The live list for the authors is
+`python -m generate_content.worklist --levels 1-3` (from `_build/`). Two reports count what is left, and `chain.sh` writes both:
 
 - [`_build/reports/content-marks.json`](_build/reports/content-marks.json): one mark for each item whose text is missing or no
   longer fits the list, and what must be ready before a release (`reports/content_marks.py --release --db <compiled db>`).
