@@ -125698,17 +125698,15 @@
           ]
         },
         {
-          "japanese": "彼女はもう新しい家に引っ越したらしいです。",
-          "english": "Apparently she has already moved to a new house.",
+          "japanese": "彼女は来月結婚するらしいです。",
+          "english": "Apparently she's getting married next month.",
           "sort_order": 8,
           "vocabulary_slugs": [
             "kanojo",
-            "mou",
-            "atarashii-adj",
-            "ie",
-            "hikkosu"
+            "raigetsu",
+            "kekkon-suru"
           ],
-          "furigana": "彼[かの]女[じょ]はもう新[あたら]しい家[いえ]に引[ひ]っ越[こ]したらしいです。",
+          "furigana": "彼[かの]女[じょ]は来[らい]月[げつ]結[けっ]婚[こん]するらしいです。",
           "word_spans": [
             {
               "vocabulary_slug": "kanojo",
@@ -125716,31 +125714,19 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "mou",
+              "vocabulary_slug": "raigetsu",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "atarashii-adj",
+              "vocabulary_slug": "kekkon-suru",
               "start": 5,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "ie",
-              "start": 8,
               "end": 9
-            },
-            {
-              "vocabulary_slug": "hikkosu",
-              "start": 10,
-              "end": 15,
-              "surface_form": "引っ越した",
-              "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 15,
-            "end": 18
+            "start": 9,
+            "end": 12
           },
           "register": "polite",
           "answer_units": [
@@ -125758,45 +125744,32 @@
               "in_grammar": false
             },
             {
-              "surface": "もう",
-              "reading": "もう",
+              "surface": "来月",
+              "reading": "らいげつ",
               "role": "word",
-              "vocabulary_slug": "mou",
+              "vocabulary_slug": "raigetsu",
               "in_grammar": false
             },
             {
-              "surface": "新しい",
-              "reading": "あたらしい",
+              "surface": "結婚するらしいです",
+              "reading": "けっこんするらしいです",
               "role": "word",
-              "vocabulary_slug": "atarashii-adj",
-              "in_grammar": false
-            },
-            {
-              "surface": "家",
-              "reading": "いえ",
-              "role": "word",
-              "vocabulary_slug": "ie",
-              "in_grammar": false
-            },
-            {
-              "surface": "に",
-              "reading": "に",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "引っ越したらしいです",
-              "reading": "ひっこしたらしいです",
-              "role": "word",
-              "vocabulary_slug": "hikkosu",
+              "vocabulary_slug": "kekkon-suru",
               "in_grammar": true
             }
           ],
           "build_alternates": [
             {
-              "furigana": "彼[かの]女[じょ]はもう新[あたら]しい家[いえ]へ引[ひ]っ越[こ]したらしいです。",
+              "furigana": "来[らい]月[げつ]彼[かの]女[じょ]は結[けっ]婚[こん]するらしいです。",
               "kind": "valid",
               "units": [
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
                 {
                   "surface": "彼女",
                   "reading": "かのじょ",
@@ -125811,90 +125784,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "もう",
-                  "reading": "もう",
+                  "surface": "結婚するらしいです",
+                  "reading": "けっこんするらしいです",
                   "role": "word",
-                  "vocabulary_slug": "mou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "新しい",
-                  "reading": "あたらしい",
-                  "role": "word",
-                  "vocabulary_slug": "atarashii-adj",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "家",
-                  "reading": "いえ",
-                  "role": "word",
-                  "vocabulary_slug": "ie",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "へ",
-                  "reading": "へ",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "引っ越したらしいです",
-                  "reading": "ひっこしたらしいです",
-                  "role": "word",
-                  "vocabulary_slug": "hikkosu",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "彼[かの]女[じょ]は新[あたら]しい家[いえ]にもう引[ひ]っ越[こ]したらしいです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "彼女",
-                  "reading": "かのじょ",
-                  "role": "word",
-                  "vocabulary_slug": "kanojo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "新しい",
-                  "reading": "あたらしい",
-                  "role": "word",
-                  "vocabulary_slug": "atarashii-adj",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "家",
-                  "reading": "いえ",
-                  "role": "word",
-                  "vocabulary_slug": "ie",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "もう",
-                  "reading": "もう",
-                  "role": "word",
-                  "vocabulary_slug": "mou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "引っ越したらしいです",
-                  "reading": "ひっこしたらしいです",
-                  "role": "word",
-                  "vocabulary_slug": "hikkosu",
+                  "vocabulary_slug": "kekkon-suru",
                   "in_grammar": true
                 }
               ]
@@ -126065,58 +125958,6 @@
                   "reading": "なつ",
                   "role": "word",
                   "vocabulary_slug": "natsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "帰らないらしい",
-                  "reading": "かえらないらしい",
-                  "role": "word",
-                  "vocabulary_slug": "kaeru-v",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "今年[ことし]の夏[なつ]は兄[あに]は帰[かえ]らないらしい。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "今年",
-                  "reading": "ことし",
-                  "role": "word",
-                  "vocabulary_slug": "kotoshi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "夏",
-                  "reading": "なつ",
-                  "role": "word",
-                  "vocabulary_slug": "natsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
                   "in_grammar": false
                 },
                 {
@@ -126751,16 +126592,17 @@
           ]
         },
         {
-          "japanese": "この時計は壊れているようです。",
-          "english": "This watch seems to be broken.",
+          "japanese": "この時計は少し遅れているようです。",
+          "english": "This clock seems to be running a little slow.",
           "sort_order": 7,
           "vocabulary_slugs": [
             "kono",
             "tokei",
-            "kowareru",
+            "sukoshi",
+            "okureru",
             "iru-exist"
           ],
-          "furigana": "この時計[とけい]は壊[こわ]れているようです。",
+          "furigana": "この時計[とけい]は少[すこ]し遅[おく]れているようです。",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -126773,21 +126615,26 @@
               "end": 4
             },
             {
-              "vocabulary_slug": "kowareru",
+              "vocabulary_slug": "sukoshi",
               "start": 5,
-              "end": 8,
-              "surface_form": "壊れて",
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "okureru",
+              "start": 7,
+              "end": 10,
+              "surface_form": "遅れて",
               "inflection": "te"
             },
             {
               "vocabulary_slug": "iru-exist",
-              "start": 8,
-              "end": 10
+              "start": 10,
+              "end": 12
             }
           ],
           "grammar_span": {
-            "start": 10,
-            "end": 14
+            "start": 12,
+            "end": 16
           },
           "register": "polite",
           "answer_units": [
@@ -126812,10 +126659,17 @@
               "in_grammar": false
             },
             {
-              "surface": "壊れて",
-              "reading": "こわれて",
+              "surface": "少し",
+              "reading": "すこし",
               "role": "word",
-              "vocabulary_slug": "kowareru",
+              "vocabulary_slug": "sukoshi",
+              "in_grammar": false
+            },
+            {
+              "surface": "遅れて",
+              "reading": "おくれて",
+              "role": "word",
+              "vocabulary_slug": "okureru",
               "in_grammar": false
             },
             {
@@ -128032,34 +127886,53 @@
       ],
       "example_sentences": [
         {
-          "japanese": "窓が壊れている。",
-          "english": "The window is broken.",
+          "japanese": "台所の窓が開いている。",
+          "english": "The kitchen window is open.",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "daidokoro",
             "mado",
-            "kowareru"
+            "v-aku-2"
           ],
-          "furigana": "窓[まど]が壊[こわ]れている。",
+          "furigana": "台[だい]所[どころ]の窓[まど]が開[ひら]いている。",
           "word_spans": [
             {
-              "vocabulary_slug": "mado",
+              "vocabulary_slug": "daidokoro",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "kowareru",
-              "start": 2,
-              "end": 5,
-              "surface_form": "壊れて",
+              "vocabulary_slug": "mado",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-aku-2",
+              "start": 5,
+              "end": 8,
+              "surface_form": "開いて",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 7
+            "start": 7,
+            "end": 10
           },
           "register": "plain",
           "answer_units": [
+            {
+              "surface": "台所",
+              "reading": "だいどころ",
+              "role": "word",
+              "vocabulary_slug": "daidokoro",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
             {
               "surface": "窓",
               "reading": "まど",
@@ -128074,10 +127947,10 @@
               "in_grammar": false
             },
             {
-              "surface": "壊れて",
-              "reading": "こわれて",
+              "surface": "開いて",
+              "reading": "ひらいて",
               "role": "word",
-              "vocabulary_slug": "kowareru",
+              "vocabulary_slug": "v-aku-2",
               "in_grammar": true
             },
             {
@@ -128089,9 +127962,22 @@
           ],
           "build_alternates": [
             {
-              "furigana": "窓[まど]は壊[こわ]れている。",
+              "furigana": "台[だい]所[どころ]の窓[まど]は開[ひら]いている。",
               "kind": "valid",
               "units": [
+                {
+                  "surface": "台所",
+                  "reading": "だいどころ",
+                  "role": "word",
+                  "vocabulary_slug": "daidokoro",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
                 {
                   "surface": "窓",
                   "reading": "まど",
@@ -128106,10 +127992,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "壊れて",
-                  "reading": "こわれて",
+                  "surface": "開いて",
+                  "reading": "ひらいて",
                   "role": "word",
-                  "vocabulary_slug": "kowareru",
+                  "vocabulary_slug": "v-aku-2",
                   "in_grammar": true
                 },
                 {
@@ -128123,64 +128009,51 @@
           ]
         },
         {
-          "japanese": "本が机の下に落ちている。",
-          "english": "The book has fallen and is under the desk.",
+          "japanese": "父の靴はとても汚れている。",
+          "english": "My father's shoes are very dirty.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "hon",
-            "tsukue",
-            "shita-v",
-            "ochiru"
+            "chichi",
+            "kutsu",
+            "totemo",
+            "v-yogoreru"
           ],
-          "furigana": "本[ほん]が机[つくえ]の下[した]に落[お]ちている。",
+          "furigana": "父[ちち]の靴[くつ]はとても汚[よご]れている。",
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "chichi",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "tsukue",
+              "vocabulary_slug": "kutsu",
               "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "shita-v",
+              "vocabulary_slug": "totemo",
               "start": 4,
-              "end": 5
+              "end": 7
             },
             {
-              "vocabulary_slug": "ochiru",
-              "start": 6,
-              "end": 9,
-              "surface_form": "落ちて",
+              "vocabulary_slug": "v-yogoreru",
+              "start": 7,
+              "end": 10,
+              "surface_form": "汚れて",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 8,
-            "end": 11
+            "start": 9,
+            "end": 12
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "本",
-              "reading": "ほん",
+              "surface": "父",
+              "reading": "ちち",
               "role": "word",
-              "vocabulary_slug": "hon",
-              "in_grammar": false
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "机",
-              "reading": "つくえ",
-              "role": "word",
-              "vocabulary_slug": "tsukue",
+              "vocabulary_slug": "chichi",
               "in_grammar": false
             },
             {
@@ -128190,23 +128063,30 @@
               "in_grammar": false
             },
             {
-              "surface": "下",
-              "reading": "した",
+              "surface": "靴",
+              "reading": "くつ",
               "role": "word",
-              "vocabulary_slug": "shita-v",
+              "vocabulary_slug": "kutsu",
               "in_grammar": false
             },
             {
-              "surface": "に",
-              "reading": "に",
+              "surface": "は",
+              "reading": "は",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "落ちて",
-              "reading": "おちて",
+              "surface": "とても",
+              "reading": "とても",
               "role": "word",
-              "vocabulary_slug": "ochiru",
+              "vocabulary_slug": "totemo",
+              "in_grammar": false
+            },
+            {
+              "surface": "汚れて",
+              "reading": "よごれて",
+              "role": "word",
+              "vocabulary_slug": "v-yogoreru",
               "in_grammar": true
             },
             {
@@ -128218,14 +128098,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "机[つくえ]の下[した]に本[ほん]が落[お]ちている。",
+              "furigana": "父[ちち]の靴[くつ]がとても汚[よご]れている。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "机",
-                  "reading": "つくえ",
+                  "surface": "父",
+                  "reading": "ちち",
                   "role": "word",
-                  "vocabulary_slug": "tsukue",
+                  "vocabulary_slug": "chichi",
                   "in_grammar": false
                 },
                 {
@@ -128235,23 +128115,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "下",
-                  "reading": "した",
+                  "surface": "靴",
+                  "reading": "くつ",
                   "role": "word",
-                  "vocabulary_slug": "shita-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "本",
-                  "reading": "ほん",
-                  "role": "word",
-                  "vocabulary_slug": "hon",
+                  "vocabulary_slug": "kutsu",
                   "in_grammar": false
                 },
                 {
@@ -128261,10 +128128,17 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "落ちて",
-                  "reading": "おちて",
+                  "surface": "とても",
+                  "reading": "とても",
                   "role": "word",
-                  "vocabulary_slug": "ochiru",
+                  "vocabulary_slug": "totemo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "汚れて",
+                  "reading": "よごれて",
+                  "role": "word",
+                  "vocabulary_slug": "v-yogoreru",
                   "in_grammar": true
                 },
                 {
@@ -128388,64 +128262,45 @@
           ]
         },
         {
-          "japanese": "会議の時間はもう決まっている。",
-          "english": "The meeting time has already been decided.",
+          "japanese": "姉は医者と結婚している。",
+          "english": "My older sister is married to a doctor.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "kaigi",
-            "jikan",
-            "mou",
-            "kimaru"
+            "ane",
+            "isha",
+            "kekkon-suru"
           ],
-          "furigana": "会[かい]議[ぎ]の時[じ]間[かん]はもう決[き]まっている。",
+          "furigana": "姉[あね]は医[い]者[しゃ]と結[けっ]婚[こん]している。",
           "word_spans": [
             {
-              "vocabulary_slug": "kaigi",
+              "vocabulary_slug": "ane",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "jikan",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "isha",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "mou",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "kimaru",
-              "start": 8,
-              "end": 12,
-              "surface_form": "決まって",
+              "vocabulary_slug": "kekkon-suru",
+              "start": 5,
+              "end": 9,
+              "surface_form": "結婚して",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 11,
-            "end": 14
+            "start": 8,
+            "end": 11
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "会議",
-              "reading": "かいぎ",
+              "surface": "姉",
+              "reading": "あね",
               "role": "word",
-              "vocabulary_slug": "kaigi",
-              "in_grammar": false
-            },
-            {
-              "surface": "の",
-              "reading": "の",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "時間",
-              "reading": "じかん",
-              "role": "word",
-              "vocabulary_slug": "jikan",
+              "vocabulary_slug": "ane",
               "in_grammar": false
             },
             {
@@ -128455,17 +128310,23 @@
               "in_grammar": false
             },
             {
-              "surface": "もう",
-              "reading": "もう",
+              "surface": "医者",
+              "reading": "いしゃ",
               "role": "word",
-              "vocabulary_slug": "mou",
+              "vocabulary_slug": "isha",
               "in_grammar": false
             },
             {
-              "surface": "決まって",
-              "reading": "きまって",
+              "surface": "と",
+              "reading": "と",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "結婚して",
+              "reading": "けっこんして",
               "role": "word",
-              "vocabulary_slug": "kimaru",
+              "vocabulary_slug": "kekkon-suru",
               "in_grammar": true
             },
             {
@@ -128473,112 +128334,6 @@
               "reading": "いる",
               "role": "other",
               "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "会[かい]議[ぎ]の時[じ]間[かん]がもう決[き]まっている。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "もう",
-                  "reading": "もう",
-                  "role": "word",
-                  "vocabulary_slug": "mou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "決まって",
-                  "reading": "きまって",
-                  "role": "word",
-                  "vocabulary_slug": "kimaru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "もう会[かい]議[ぎ]の時[じ]間[かん]は決[き]まっている。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "もう",
-                  "reading": "もう",
-                  "role": "word",
-                  "vocabulary_slug": "mou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "決まって",
-                  "reading": "きまって",
-                  "role": "word",
-                  "vocabulary_slug": "kimaru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
@@ -128772,58 +128527,59 @@
           ]
         },
         {
-          "japanese": "雨で服が濡れている。",
-          "english": "My clothes are wet from the rain.",
+          "japanese": "郵便局が閉まっているから、明日また来ます。",
+          "english": "The post office is closed, so I'll come again tomorrow.",
           "sort_order": 5,
           "vocabulary_slugs": [
-            "ame-v",
-            "fuku",
-            "nureru"
+            "yuubinkyoku",
+            "v-shimaru",
+            "ashita",
+            "mata",
+            "kuru-v"
           ],
-          "furigana": "雨[あめ]で服[ふく]が濡[ぬ]れている。",
+          "furigana": "郵[ゆう]便[びん]局[きょく]が閉[し]まっているから、明日[あした]また来[き]ます。",
           "word_spans": [
             {
-              "vocabulary_slug": "ame-v",
+              "vocabulary_slug": "yuubinkyoku",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "fuku",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "nureru",
+              "vocabulary_slug": "v-shimaru",
               "start": 4,
-              "end": 7,
-              "surface_form": "濡れて",
+              "end": 8,
+              "surface_form": "閉まって",
               "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "ashita",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "mata",
+              "start": 15,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 17,
+              "end": 20,
+              "surface_form": "来ます",
+              "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 9
+            "start": 7,
+            "end": 10
           },
-          "register": "plain",
+          "register": "polite",
           "answer_units": [
             {
-              "surface": "雨",
-              "reading": "あめ",
+              "surface": "郵便局",
+              "reading": "ゆうびんきょく",
               "role": "word",
-              "vocabulary_slug": "ame-v",
-              "in_grammar": false
-            },
-            {
-              "surface": "で",
-              "reading": "で",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "服",
-              "reading": "ふく",
-              "role": "word",
-              "vocabulary_slug": "fuku",
+              "vocabulary_slug": "yuubinkyoku",
               "in_grammar": false
             },
             {
@@ -128833,10 +128589,10 @@
               "in_grammar": false
             },
             {
-              "surface": "濡れて",
-              "reading": "ぬれて",
+              "surface": "閉まって",
+              "reading": "しまって",
               "role": "word",
-              "vocabulary_slug": "nureru",
+              "vocabulary_slug": "v-shimaru",
               "in_grammar": true
             },
             {
@@ -128844,18 +128600,45 @@
               "reading": "いる",
               "role": "other",
               "in_grammar": true
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "明日",
+              "reading": "あした",
+              "role": "word",
+              "vocabulary_slug": "ashita",
+              "in_grammar": false
+            },
+            {
+              "surface": "また",
+              "reading": "また",
+              "role": "word",
+              "vocabulary_slug": "mata",
+              "in_grammar": false
+            },
+            {
+              "surface": "来ます",
+              "reading": "きます",
+              "role": "word",
+              "vocabulary_slug": "kuru-v",
+              "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "服[ふく]が雨[あめ]で濡[ぬ]れている。",
+              "furigana": "郵[ゆう]便[びん]局[きょく]が閉[し]まっているので、明日[あした]また来[き]ます。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "服",
-                  "reading": "ふく",
+                  "surface": "郵便局",
+                  "reading": "ゆうびんきょく",
                   "role": "word",
-                  "vocabulary_slug": "fuku",
+                  "vocabulary_slug": "yuubinkyoku",
                   "in_grammar": false
                 },
                 {
@@ -128865,23 +128648,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "雨",
-                  "reading": "あめ",
+                  "surface": "閉まって",
+                  "reading": "しまって",
                   "role": "word",
-                  "vocabulary_slug": "ame-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "濡れて",
-                  "reading": "ぬれて",
-                  "role": "word",
-                  "vocabulary_slug": "nureru",
+                  "vocabulary_slug": "v-shimaru",
                   "in_grammar": true
                 },
                 {
@@ -128889,21 +128659,108 @@
                   "reading": "いる",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "ので",
+                  "reading": "ので",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "また",
+                  "reading": "また",
+                  "role": "word",
+                  "vocabulary_slug": "mata",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来ます",
+                  "reading": "きます",
+                  "role": "word",
+                  "vocabulary_slug": "kuru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "郵[ゆう]便[びん]局[きょく]は閉[し]まっているから、明日[あした]また来[き]ます。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "郵便局",
+                  "reading": "ゆうびんきょく",
+                  "role": "word",
+                  "vocabulary_slug": "yuubinkyoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "閉まって",
+                  "reading": "しまって",
+                  "role": "word",
+                  "vocabulary_slug": "v-shimaru",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "いる",
+                  "reading": "いる",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "から",
+                  "reading": "から",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "また",
+                  "reading": "また",
+                  "role": "word",
+                  "vocabulary_slug": "mata",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来ます",
+                  "reading": "きます",
+                  "role": "word",
+                  "vocabulary_slug": "kuru-v",
+                  "in_grammar": false
                 }
               ]
             }
           ]
         },
         {
-          "japanese": "乾いているタオルを使いました。",
-          "english": "I used the dry towel.",
+          "japanese": "乾いている服を箱に入れました。",
+          "english": "I put the dry clothes in the box.",
           "sort_order": 6,
           "vocabulary_slugs": [
             "kawaku",
-            "taoru",
-            "tsukau"
+            "fuku",
+            "hako",
+            "ireru-v"
           ],
-          "furigana": "乾[かわ]いているタオルを使[つか]いました。",
+          "furigana": "乾[かわ]いている服[ふく]を箱[はこ]に入[い]れました。",
           "word_spans": [
             {
               "vocabulary_slug": "kawaku",
@@ -128913,15 +128770,20 @@
               "inflection": "te"
             },
             {
-              "vocabulary_slug": "taoru",
+              "vocabulary_slug": "fuku",
               "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "hako",
+              "start": 7,
               "end": 8
             },
             {
-              "vocabulary_slug": "tsukau",
+              "vocabulary_slug": "ireru-v",
               "start": 9,
               "end": 14,
-              "surface_form": "使いました",
+              "surface_form": "入れました",
               "inflection": "masu"
             }
           ],
@@ -128945,10 +128807,10 @@
               "in_grammar": true
             },
             {
-              "surface": "タオル",
-              "reading": "タオル",
+              "surface": "服",
+              "reading": "ふく",
               "role": "word",
-              "vocabulary_slug": "taoru",
+              "vocabulary_slug": "fuku",
               "in_grammar": false
             },
             {
@@ -128958,54 +128820,159 @@
               "in_grammar": false
             },
             {
-              "surface": "使いました",
-              "reading": "つかいました",
+              "surface": "箱",
+              "reading": "はこ",
               "role": "word",
-              "vocabulary_slug": "tsukau",
+              "vocabulary_slug": "hako",
               "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "入れました",
+              "reading": "いれました",
+              "role": "word",
+              "vocabulary_slug": "ireru-v",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "箱[はこ]に乾[かわ]いている服[ふく]を入[い]れました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "箱",
+                  "reading": "はこ",
+                  "role": "word",
+                  "vocabulary_slug": "hako",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "乾いて",
+                  "reading": "かわいて",
+                  "role": "word",
+                  "vocabulary_slug": "kawaku",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "いる",
+                  "reading": "いる",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "服",
+                  "reading": "ふく",
+                  "role": "word",
+                  "vocabulary_slug": "fuku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "入れました",
+                  "reading": "いれました",
+                  "role": "word",
+                  "vocabulary_slug": "ireru-v",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
         {
-          "japanese": "手紙はもう届いている？",
-          "english": "Has the letter arrived already?",
+          "japanese": "弟の部屋の電気はもう消えている？",
+          "english": "Is the light in my younger brother's room off already?",
           "sort_order": 7,
           "vocabulary_slugs": [
-            "tegami",
+            "otouto",
+            "heya",
+            "denki",
             "mou",
-            "todoku-v"
+            "v-kieru"
           ],
-          "furigana": "手[て]紙[がみ]はもう届[とど]いている？",
+          "furigana": "弟[おとうと]の部屋[へや]の電[でん]気[き]はもう消[き]えている？",
           "word_spans": [
             {
-              "vocabulary_slug": "tegami",
+              "vocabulary_slug": "otouto",
               "start": 0,
-              "end": 2
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "heya",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "denki",
+              "start": 5,
+              "end": 7
             },
             {
               "vocabulary_slug": "mou",
-              "start": 3,
-              "end": 5
+              "start": 8,
+              "end": 10
             },
             {
-              "vocabulary_slug": "todoku-v",
-              "start": 5,
-              "end": 8,
-              "surface_form": "届いて",
+              "vocabulary_slug": "v-kieru",
+              "start": 10,
+              "end": 13,
+              "surface_form": "消えて",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 7,
-            "end": 10
+            "start": 12,
+            "end": 15
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "手紙",
-              "reading": "てがみ",
+              "surface": "弟",
+              "reading": "おとうと",
               "role": "word",
-              "vocabulary_slug": "tegami",
+              "vocabulary_slug": "otouto",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "部屋",
+              "reading": "へや",
+              "role": "word",
+              "vocabulary_slug": "heya",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "role": "word",
+              "vocabulary_slug": "denki",
               "in_grammar": false
             },
             {
@@ -129022,10 +128989,10 @@
               "in_grammar": false
             },
             {
-              "surface": "届いて",
-              "reading": "とどいて",
+              "surface": "消えて",
+              "reading": "きえて",
               "role": "word",
-              "vocabulary_slug": "todoku-v",
+              "vocabulary_slug": "v-kieru",
               "in_grammar": true
             },
             {
@@ -129037,7 +129004,72 @@
           ],
           "build_alternates": [
             {
-              "furigana": "もう手[て]紙[がみ]は届[とど]いている？",
+              "furigana": "弟[おとうと]の部屋[へや]の電[でん]気[き]がもう消[き]えている？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "電気",
+                  "reading": "でんき",
+                  "role": "word",
+                  "vocabulary_slug": "denki",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "もう",
+                  "reading": "もう",
+                  "role": "word",
+                  "vocabulary_slug": "mou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "消えて",
+                  "reading": "きえて",
+                  "role": "word",
+                  "vocabulary_slug": "v-kieru",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "いる",
+                  "reading": "いる",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "もう弟[おとうと]の部屋[へや]の電[でん]気[き]は消[き]えている？",
               "kind": "valid",
               "units": [
                 {
@@ -129048,10 +129080,36 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "手紙",
-                  "reading": "てがみ",
+                  "surface": "弟",
+                  "reading": "おとうと",
                   "role": "word",
-                  "vocabulary_slug": "tegami",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "電気",
+                  "reading": "でんき",
+                  "role": "word",
+                  "vocabulary_slug": "denki",
                   "in_grammar": false
                 },
                 {
@@ -129061,88 +129119,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "届いて",
-                  "reading": "とどいて",
+                  "surface": "消えて",
+                  "reading": "きえて",
                   "role": "word",
-                  "vocabulary_slug": "todoku-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "手[て]紙[がみ]がもう届[とど]いている？",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "手紙",
-                  "reading": "てがみ",
-                  "role": "word",
-                  "vocabulary_slug": "tegami",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "もう",
-                  "reading": "もう",
-                  "role": "word",
-                  "vocabulary_slug": "mou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "届いて",
-                  "reading": "とどいて",
-                  "role": "word",
-                  "vocabulary_slug": "todoku-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "もう手[て]紙[がみ]が届[とど]いている？",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "もう",
-                  "reading": "もう",
-                  "role": "word",
-                  "vocabulary_slug": "mou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "手紙",
-                  "reading": "てがみ",
-                  "role": "word",
-                  "vocabulary_slug": "tegami",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "届いて",
-                  "reading": "とどいて",
-                  "role": "word",
-                  "vocabulary_slug": "todoku-v",
+                  "vocabulary_slug": "v-kieru",
                   "in_grammar": true
                 },
                 {
@@ -129481,70 +129461,64 @@
           ]
         },
         {
-          "japanese": "山の上にはまだ雪が残っている。",
-          "english": "There is still snow left on top of the mountain.",
+          "japanese": "あの椅子に座っている人は誰ですか。",
+          "english": "Who is the person sitting in that chair?",
           "sort_order": 9,
           "vocabulary_slugs": [
-            "yama-v",
-            "ue",
-            "mada",
-            "yuki",
-            "nokoru"
+            "ano",
+            "isu",
+            "suwaru",
+            "hito",
+            "dare"
           ],
-          "furigana": "山[やま]の上[うえ]にはまだ雪[ゆき]が残[のこ]っている。",
+          "furigana": "あの椅[い]子[す]に座[すわ]っている人[ひと]は誰[だれ]ですか。",
           "word_spans": [
             {
-              "vocabulary_slug": "yama-v",
+              "vocabulary_slug": "ano",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "ue",
+              "vocabulary_slug": "isu",
               "start": 2,
-              "end": 3
+              "end": 4
             },
             {
-              "vocabulary_slug": "mada",
+              "vocabulary_slug": "suwaru",
               "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "yuki",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "nokoru",
-              "start": 9,
-              "end": 12,
-              "surface_form": "残って",
+              "end": 8,
+              "surface_form": "座って",
               "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "dare",
+              "start": 12,
+              "end": 13
             }
           ],
           "grammar_span": {
-            "start": 11,
-            "end": 14
+            "start": 7,
+            "end": 10
           },
-          "register": "plain",
+          "register": "polite",
           "answer_units": [
             {
-              "surface": "山",
-              "reading": "やま",
+              "surface": "あの",
+              "reading": "あの",
               "role": "word",
-              "vocabulary_slug": "yama-v",
+              "vocabulary_slug": "ano",
               "in_grammar": false
             },
             {
-              "surface": "の",
-              "reading": "の",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "上",
-              "reading": "うえ",
+              "surface": "椅子",
+              "reading": "いす",
               "role": "word",
-              "vocabulary_slug": "ue",
+              "vocabulary_slug": "isu",
               "in_grammar": false
             },
             {
@@ -129554,36 +129528,10 @@
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "まだ",
-              "reading": "まだ",
+              "surface": "座って",
+              "reading": "すわって",
               "role": "word",
-              "vocabulary_slug": "mada",
-              "in_grammar": false
-            },
-            {
-              "surface": "雪",
-              "reading": "ゆき",
-              "role": "word",
-              "vocabulary_slug": "yuki",
-              "in_grammar": false
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "残って",
-              "reading": "のこって",
-              "role": "word",
-              "vocabulary_slug": "nokoru",
+              "vocabulary_slug": "suwaru",
               "in_grammar": true
             },
             {
@@ -129591,144 +129539,32 @@
               "reading": "いる",
               "role": "other",
               "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "山[やま]の上[うえ]にまだ雪[ゆき]が残[のこ]っている。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "山",
-                  "reading": "やま",
-                  "role": "word",
-                  "vocabulary_slug": "yama-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "上",
-                  "reading": "うえ",
-                  "role": "word",
-                  "vocabulary_slug": "ue",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "雪",
-                  "reading": "ゆき",
-                  "role": "word",
-                  "vocabulary_slug": "yuki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "残って",
-                  "reading": "のこって",
-                  "role": "word",
-                  "vocabulary_slug": "nokoru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             },
             {
-              "furigana": "山[やま]の上[うえ]には雪[ゆき]がまだ残[のこ]っている。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "山",
-                  "reading": "やま",
-                  "role": "word",
-                  "vocabulary_slug": "yama-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "上",
-                  "reading": "うえ",
-                  "role": "word",
-                  "vocabulary_slug": "ue",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "雪",
-                  "reading": "ゆき",
-                  "role": "word",
-                  "vocabulary_slug": "yuki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "残って",
-                  "reading": "のこって",
-                  "role": "word",
-                  "vocabulary_slug": "nokoru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
+              "surface": "人",
+              "reading": "ひと",
+              "role": "word",
+              "vocabulary_slug": "hito",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "誰です",
+              "reading": "だれです",
+              "role": "word",
+              "vocabulary_slug": "dare",
+              "in_grammar": false
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
             }
           ]
         }
@@ -130289,84 +130125,71 @@
           ]
         },
         {
-          "japanese": "会議の時間はもう決めてある。",
-          "english": "The meeting time has already been set.",
+          "japanese": "会議室に椅子が並べてある。",
+          "english": "Chairs have been lined up in the meeting room.",
           "sort_order": 5,
           "vocabulary_slugs": [
-            "kaigi",
-            "jikan",
-            "mou",
-            "kimeru-v"
+            "kaigi-shitsu",
+            "isu",
+            "naraberu"
           ],
-          "furigana": "会[かい]議[ぎ]の時[じ]間[かん]はもう決[き]めてある。",
+          "furigana": "会[かい]議[ぎ]室[しつ]に椅[い]子[す]が並[なら]べてある。",
           "word_spans": [
             {
-              "vocabulary_slug": "kaigi",
+              "vocabulary_slug": "kaigi-shitsu",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "jikan",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "isu",
+              "start": 4,
+              "end": 6
             },
             {
-              "vocabulary_slug": "mou",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "kimeru-v",
-              "start": 8,
-              "end": 11,
-              "surface_form": "決めて",
+              "vocabulary_slug": "naraberu",
+              "start": 7,
+              "end": 10,
+              "surface_form": "並べて",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 10,
-            "end": 13
+            "start": 9,
+            "end": 12
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "会議",
-              "reading": "かいぎ",
+              "surface": "会議室",
+              "reading": "かいぎしつ",
               "role": "word",
-              "vocabulary_slug": "kaigi",
+              "vocabulary_slug": "kaigi-shitsu",
               "in_grammar": false
             },
             {
-              "surface": "の",
-              "reading": "の",
+              "surface": "に",
+              "reading": "に",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "時間",
-              "reading": "じかん",
+              "surface": "椅子",
+              "reading": "いす",
               "role": "word",
-              "vocabulary_slug": "jikan",
+              "vocabulary_slug": "isu",
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
+              "surface": "が",
+              "reading": "が",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "もう",
-              "reading": "もう",
+              "surface": "並べて",
+              "reading": "ならべて",
               "role": "word",
-              "vocabulary_slug": "mou",
-              "in_grammar": false
-            },
-            {
-              "surface": "決めて",
-              "reading": "きめて",
-              "role": "word",
-              "vocabulary_slug": "kimeru-v",
+              "vocabulary_slug": "naraberu",
               "in_grammar": true
             },
             {
@@ -130378,27 +130201,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "会[かい]議[ぎ]の時[じ]間[かん]がもう決[き]めてある。",
+              "furigana": "椅[い]子[す]が会[かい]議[ぎ]室[しつ]に並[なら]べてある。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "会議",
-                  "reading": "かいぎ",
+                  "surface": "椅子",
+                  "reading": "いす",
                   "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
+                  "vocabulary_slug": "isu",
                   "in_grammar": false
                 },
                 {
@@ -130408,17 +130218,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "もう",
-                  "reading": "もう",
+                  "surface": "会議室",
+                  "reading": "かいぎしつ",
                   "role": "word",
-                  "vocabulary_slug": "mou",
+                  "vocabulary_slug": "kaigi-shitsu",
                   "in_grammar": false
                 },
                 {
-                  "surface": "決めて",
-                  "reading": "きめて",
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "並べて",
+                  "reading": "ならべて",
                   "role": "word",
-                  "vocabulary_slug": "kimeru-v",
+                  "vocabulary_slug": "naraberu",
                   "in_grammar": true
                 },
                 {
@@ -130430,34 +130246,20 @@
               ]
             },
             {
-              "furigana": "もう会[かい]議[ぎ]の時[じ]間[かん]は決[き]めてある。",
+              "furigana": "会[かい]議[ぎ]室[しつ]には椅[い]子[す]が並[なら]べてある。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "もう",
-                  "reading": "もう",
+                  "surface": "会議室",
+                  "reading": "かいぎしつ",
                   "role": "word",
-                  "vocabulary_slug": "mou",
+                  "vocabulary_slug": "kaigi-shitsu",
                   "in_grammar": false
                 },
                 {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
+                  "surface": "に",
+                  "reading": "に",
                   "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
                   "in_grammar": false
                 },
                 {
@@ -130467,10 +130269,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "決めて",
-                  "reading": "きめて",
+                  "surface": "椅子",
+                  "reading": "いす",
                   "role": "word",
-                  "vocabulary_slug": "kimeru-v",
+                  "vocabulary_slug": "isu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "並べて",
+                  "reading": "ならべて",
+                  "role": "word",
+                  "vocabulary_slug": "naraberu",
                   "in_grammar": true
                 },
                 {
@@ -130556,45 +130371,45 @@
           ]
         },
         {
-          "japanese": "弁当はもう買ってある？",
-          "english": "Has the boxed lunch been bought already?",
+          "japanese": "飲み物はもう買ってある？",
+          "english": "Have the drinks been bought already?",
           "sort_order": 7,
           "vocabulary_slugs": [
-            "bentou",
+            "nomimono",
             "mou",
             "kau-v"
           ],
-          "furigana": "弁[べん]当[とう]はもう買[か]ってある？",
+          "furigana": "飲[の]み物[もの]はもう買[か]ってある？",
           "word_spans": [
             {
-              "vocabulary_slug": "bentou",
+              "vocabulary_slug": "nomimono",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "mou",
-              "start": 3,
-              "end": 5
+              "start": 4,
+              "end": 6
             },
             {
               "vocabulary_slug": "kau-v",
-              "start": 5,
-              "end": 8,
+              "start": 6,
+              "end": 9,
               "surface_form": "買って",
               "inflection": "te"
             }
           ],
           "grammar_span": {
-            "start": 7,
-            "end": 10
+            "start": 8,
+            "end": 11
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "弁当",
-              "reading": "べんとう",
+              "surface": "飲み物",
+              "reading": "のみもの",
               "role": "word",
-              "vocabulary_slug": "bentou",
+              "vocabulary_slug": "nomimono",
               "in_grammar": false
             },
             {
@@ -130626,7 +130441,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "もう弁[べん]当[とう]は買[か]ってある？",
+              "furigana": "もう飲[の]み物[もの]は買[か]ってある？",
               "kind": "valid",
               "units": [
                 {
@@ -130637,10 +130452,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "弁当",
-                  "reading": "べんとう",
+                  "surface": "飲み物",
+                  "reading": "のみもの",
                   "role": "word",
-                  "vocabulary_slug": "bentou",
+                  "vocabulary_slug": "nomimono",
                   "in_grammar": false
                 },
                 {
@@ -130665,14 +130480,14 @@
               ]
             },
             {
-              "furigana": "弁[べん]当[とう]がもう買[か]ってある？",
+              "furigana": "飲[の]み物[もの]がもう買[か]ってある？",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "弁当",
-                  "reading": "べんとう",
+                  "surface": "飲み物",
+                  "reading": "のみもの",
                   "role": "word",
-                  "vocabulary_slug": "bentou",
+                  "vocabulary_slug": "nomimono",
                   "in_grammar": false
                 },
                 {

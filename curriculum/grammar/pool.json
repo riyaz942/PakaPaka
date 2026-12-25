@@ -16277,7 +16277,8 @@
           "tsugi",
           "tesuto",
           "yasashii"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "彼は今日休むらしい。",
@@ -16326,7 +16327,8 @@
           "mise",
           "ryouri",
           "oishii"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "新しいレストランは有名らしい。",
@@ -16335,7 +16337,8 @@
           "atarashii-adj",
           "resutoran",
           "yuumei"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "友達が言ったから、今日の午後は雨が降るらしい。",
@@ -16378,25 +16381,20 @@
           "isha",
           "totemo",
           "shinsetsu"
-        ]
+        ],
+        "alternates": []
       },
       {
-        "japanese": "彼女はもう新しい家に引っ越したらしいです。",
-        "english": "Apparently she has already moved to a new house.",
+        "japanese": "彼女は来月結婚するらしいです。",
+        "english": "Apparently she's getting married next month.",
         "vocabulary_slugs": [
           "kanojo",
-          "mou",
-          "atarashii-adj",
-          "ie",
-          "hikkosu"
+          "raigetsu",
+          "kekkon-suru"
         ],
         "alternates": [
           {
-            "japanese": "彼女はもう新しい家へ引っ越したらしいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女は新しい家にもう引っ越したらしいです。",
+            "japanese": "来月彼女は結婚するらしいです。",
             "kind": "valid"
           }
         ]
@@ -16418,22 +16416,14 @@
           {
             "japanese": "兄は今年の夏は帰らないらしい。",
             "kind": "valid"
-          },
-          {
-            "japanese": "今年の夏は兄は帰らないらしい。",
-            "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youda": {
@@ -16451,7 +16441,8 @@
         "vocabulary_slugs": [
           "soto",
           "samui"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "母は家にいないようだ。",
@@ -16474,7 +16465,8 @@
         "vocabulary_slugs": [
           "ame-v",
           "furu-rain"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "今日は寒いようだ。",
@@ -16482,7 +16474,8 @@
         "vocabulary_slugs": [
           "kyou",
           "samui"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "先生は暇なようだ。",
@@ -16490,7 +16483,8 @@
         "vocabulary_slugs": [
           "sensei",
           "hima"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "友達は病気のようだ。",
@@ -16498,7 +16492,8 @@
         "vocabulary_slugs": [
           "tomodachi",
           "byouki"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "弟は部屋で寝ているようです。",
@@ -16517,14 +16512,16 @@
         ]
       },
       {
-        "japanese": "この時計は壊れているようです。",
-        "english": "This watch seems to be broken.",
+        "japanese": "この時計は少し遅れているようです。",
+        "english": "This clock seems to be running a little slow.",
         "vocabulary_slugs": [
           "kono",
           "tokei",
-          "kowareru",
+          "sukoshi",
+          "okureru",
           "iru-exist"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "猫が魚を全部食べたようです。",
@@ -16553,17 +16550,14 @@
           "ano",
           "hito",
           "gaikokujin"
-        ]
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mitai": {
@@ -16697,31 +16691,32 @@
     ],
     "sentences": [
       {
-        "japanese": "窓が壊れている。",
-        "english": "The window is broken.",
+        "japanese": "台所の窓が開いている。",
+        "english": "The kitchen window is open.",
         "vocabulary_slugs": [
+          "daidokoro",
           "mado",
-          "kowareru"
+          "v-aku-2"
         ],
         "alternates": [
           {
-            "japanese": "窓は壊れている。",
+            "japanese": "台所の窓は開いている。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "本が机の下に落ちている。",
-        "english": "The book has fallen and is under the desk.",
+        "japanese": "父の靴はとても汚れている。",
+        "english": "My father's shoes are very dirty.",
         "vocabulary_slugs": [
-          "hon",
-          "tsukue",
-          "shita-v",
-          "ochiru"
+          "chichi",
+          "kutsu",
+          "totemo",
+          "v-yogoreru"
         ],
         "alternates": [
           {
-            "japanese": "机の下に本が落ちている。",
+            "japanese": "父の靴がとても汚れている。",
             "kind": "valid"
           }
         ]
@@ -16742,24 +16737,14 @@
         ]
       },
       {
-        "japanese": "会議の時間はもう決まっている。",
-        "english": "The meeting time has already been decided.",
+        "japanese": "姉は医者と結婚している。",
+        "english": "My older sister is married to a doctor.",
         "vocabulary_slugs": [
-          "kaigi",
-          "jikan",
-          "mou",
-          "kimaru"
+          "ane",
+          "isha",
+          "kekkon-suru"
         ],
-        "alternates": [
-          {
-            "japanese": "会議の時間がもう決まっている。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "もう会議の時間は決まっている。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       },
       {
         "japanese": "映画はもう始まっている。",
@@ -16785,49 +16770,59 @@
         ]
       },
       {
-        "japanese": "雨で服が濡れている。",
-        "english": "My clothes are wet from the rain.",
+        "japanese": "郵便局が閉まっているから、明日また来ます。",
+        "english": "The post office is closed, so I'll come again tomorrow.",
         "vocabulary_slugs": [
-          "ame-v",
-          "fuku",
-          "nureru"
+          "yuubinkyoku",
+          "v-shimaru",
+          "ashita",
+          "mata",
+          "kuru-v"
         ],
         "alternates": [
           {
-            "japanese": "服が雨で濡れている。",
+            "japanese": "郵便局が閉まっているので、明日また来ます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "郵便局は閉まっているから、明日また来ます。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "乾いているタオルを使いました。",
-        "english": "I used the dry towel.",
+        "japanese": "乾いている服を箱に入れました。",
+        "english": "I put the dry clothes in the box.",
         "vocabulary_slugs": [
           "kawaku",
-          "taoru",
-          "tsukau"
-        ],
-        "alternates": []
-      },
-      {
-        "japanese": "手紙はもう届いている？",
-        "english": "Has the letter arrived already?",
-        "vocabulary_slugs": [
-          "tegami",
-          "mou",
-          "todoku-v"
+          "fuku",
+          "hako",
+          "ireru-v"
         ],
         "alternates": [
           {
-            "japanese": "もう手紙は届いている？",
+            "japanese": "箱に乾いている服を入れました。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "弟の部屋の電気はもう消えている？",
+        "english": "Is the light in my younger brother's room off already?",
+        "vocabulary_slugs": [
+          "otouto",
+          "heya",
+          "denki",
+          "mou",
+          "v-kieru"
+        ],
+        "alternates": [
+          {
+            "japanese": "弟の部屋の電気がもう消えている？",
             "kind": "valid"
           },
           {
-            "japanese": "手紙がもう届いている？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "もう手紙が届いている？",
+            "japanese": "もう弟の部屋の電気は消えている？",
             "kind": "valid"
           }
         ]
@@ -16858,35 +16853,22 @@
         ]
       },
       {
-        "japanese": "山の上にはまだ雪が残っている。",
-        "english": "There is still snow left on top of the mountain.",
+        "japanese": "あの椅子に座っている人は誰ですか。",
+        "english": "Who is the person sitting in that chair?",
         "vocabulary_slugs": [
-          "yama-v",
-          "ue",
-          "mada",
-          "yuki",
-          "nokoru"
+          "ano",
+          "isu",
+          "suwaru",
+          "hito",
+          "dare"
         ],
-        "alternates": [
-          {
-            "japanese": "山の上にまだ雪が残っている。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "山の上には雪がまだ残っている。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tearu": {
@@ -16966,21 +16948,20 @@
         ]
       },
       {
-        "japanese": "会議の時間はもう決めてある。",
-        "english": "The meeting time has already been set.",
+        "japanese": "会議室に椅子が並べてある。",
+        "english": "Chairs have been lined up in the meeting room.",
         "vocabulary_slugs": [
-          "kaigi",
-          "jikan",
-          "mou",
-          "kimeru-v"
+          "kaigi-shitsu",
+          "isu",
+          "naraberu"
         ],
         "alternates": [
           {
-            "japanese": "会議の時間がもう決めてある。",
+            "japanese": "椅子が会議室に並べてある。",
             "kind": "valid"
           },
           {
-            "japanese": "もう会議の時間は決めてある。",
+            "japanese": "会議室には椅子が並べてある。",
             "kind": "valid"
           }
         ]
@@ -16996,20 +16977,20 @@
         "alternates": []
       },
       {
-        "japanese": "弁当はもう買ってある？",
-        "english": "Has the boxed lunch been bought already?",
+        "japanese": "飲み物はもう買ってある？",
+        "english": "Have the drinks been bought already?",
         "vocabulary_slugs": [
-          "bentou",
+          "nomimono",
           "mou",
           "kau-v"
         ],
         "alternates": [
           {
-            "japanese": "もう弁当は買ってある？",
+            "japanese": "もう飲み物は買ってある？",
             "kind": "valid"
           },
           {
-            "japanese": "弁当がもう買ってある？",
+            "japanese": "飲み物がもう買ってある？",
             "kind": "valid"
           }
         ]
@@ -17051,13 +17032,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "teoku": {
