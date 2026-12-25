@@ -14247,33 +14247,6 @@
         ]
       },
       {
-        "japanese": "机の上の本が落ちそうです。",
-        "english": "The book on the desk looks like it is about to fall.",
-        "vocabulary_slugs": [
-          "tsukue",
-          "ue",
-          "hon",
-          "ochiru"
-        ]
-      },
-      {
-        "japanese": "弟は楽しそうな顔で弁当を食べました。",
-        "english": "My younger brother ate his boxed lunch with a happy-looking face.",
-        "vocabulary_slugs": [
-          "otouto",
-          "tanoshii",
-          "kao",
-          "bentou",
-          "taberu"
-        ],
-        "alternates": [
-          {
-            "japanese": "弟は弁当を楽しそうな顔で食べました。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
         "japanese": "このコーヒーは熱そうなので、まだ飲みません。",
         "english": "This coffee looks hot, so I will not drink it yet.",
         "vocabulary_slugs": [
@@ -14292,16 +14265,55 @@
           "eiga",
           "omoshiroi"
         ]
+      },
+      {
+        "japanese": "今にも雨が降りそうです。",
+        "english": "It looks like it is going to rain any moment.",
+        "vocabulary_slugs": [
+          "v-imanimo",
+          "ame-v",
+          "furu-rain"
+        ],
+        "alternates": [
+          {
+            "japanese": "雨が今にも降りそうです。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "あの子は泣きそうな顔をしています。",
+        "english": "That child has a face that looks about to cry.",
+        "vocabulary_slugs": [
+          "v-anoko",
+          "naku",
+          "kao",
+          "suru",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "先生が忙しそうだったので、明日聞きます。",
+        "english": "The teacher looked busy, so I will ask tomorrow.",
+        "vocabulary_slugs": [
+          "sensei",
+          "isogashii",
+          "ashita",
+          "kiku-v"
+        ],
+        "form": "そうだった",
+        "alternates": [
+          {
+            "japanese": "先生は忙しそうだったので、明日聞きます。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tara": {
@@ -14433,24 +14445,26 @@
         ]
       },
       {
-        "japanese": "薬を飲んだら、すぐ治りました。",
-        "english": "When I took the medicine, I got better right away.",
+        "japanese": "薬を飲んだら、元気になりました。",
+        "english": "After I took the medicine, I got well.",
         "vocabulary_slugs": [
           "kusuri",
           "nomu-v",
-          "sugu",
-          "naoru"
+          "genki",
+          "naru-become"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は薬を飲んだら、元気になりました。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ba": {
@@ -14540,17 +14554,6 @@
         ]
       },
       {
-        "japanese": "この薬を飲めば、すぐ治りますよ。",
-        "english": "If you take this medicine, you will get better soon.",
-        "vocabulary_slugs": [
-          "kono",
-          "kusuri",
-          "nomu-v",
-          "sugu",
-          "naoru"
-        ]
-      },
-      {
         "japanese": "そのかばんが重ければ、私が持ちます。",
         "english": "If that bag is heavy, I will carry it.",
         "vocabulary_slugs": [
@@ -14576,16 +14579,30 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "この道をまっすぐ行けば、駅がありますよ。",
+        "english": "If you go straight down this road, there is a station.",
+        "vocabulary_slugs": [
+          "kono",
+          "michi-v",
+          "v-massugu",
+          "iku-v",
+          "eki",
+          "aru"
+        ],
+        "alternates": [
+          {
+            "japanese": "この道をまっすぐ行けば、駅があります。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nara": {
@@ -14746,30 +14763,26 @@
         ]
       },
       {
-        "japanese": "魚が苦手なら、肉はどうですか。",
+        "japanese": "魚が嫌いなら、肉はどうですか。",
         "english": "If you do not like fish, how about meat?",
         "vocabulary_slugs": [
           "sakana",
-          "nigate",
+          "kirai",
           "niku",
           "dou"
         ],
         "alternates": [
           {
-            "japanese": "魚が苦手なら、肉はどうでしょうか。",
+            "japanese": "魚が嫌いなら、肉はどうでしょうか。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "potential": {
@@ -14780,60 +14793,6 @@
       "able to"
     ],
     "sentences": [
-      {
-        "japanese": "傘が買える。",
-        "english": "I can buy an umbrella.",
-        "vocabulary_slugs": [
-          "kasa",
-          "kaeru-potential"
-        ],
-        "alternates": [
-          {
-            "japanese": "私は傘が買える。",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "週末、来られる？",
-        "english": "Can you come this weekend?",
-        "vocabulary_slugs": [
-          "shuumatsu",
-          "koreru"
-        ],
-        "alternates": [
-          {
-            "japanese": "週末に来られる？",
-            "kind": "valid"
-          }
-        ]
-      },
-      {
-        "japanese": "自転車に乗れる？",
-        "english": "Can you ride a bicycle?",
-        "vocabulary_slugs": [
-          "jitensha",
-          "noreru"
-        ]
-      },
-      {
-        "japanese": "友達に会える。",
-        "english": "I can meet my friend.",
-        "vocabulary_slugs": [
-          "tomodachi",
-          "aeru-potential"
-        ],
-        "alternates": [
-          {
-            "japanese": "友達と会える。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は友達に会える。",
-            "kind": "valid"
-          }
-        ]
-      },
       {
         "japanese": "この本は図書館で借りられる？",
         "english": "Can you borrow this book at the library?",
@@ -14922,16 +14881,83 @@
             "kind": "valid"
           }
         ]
+      },
+      {
+        "japanese": "明日の朝、早く起きられる？",
+        "english": "Can you get up early tomorrow morning?",
+        "vocabulary_slugs": [
+          "ashita",
+          "asa",
+          "hayai-early",
+          "okiru"
+        ],
+        "alternates": [
+          {
+            "japanese": "明日の朝は早く起きられる？",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "この部屋は静かなので、よく寝られる。",
+        "english": "This room is quiet, so I can sleep well.",
+        "vocabulary_slugs": [
+          "kono",
+          "heya",
+          "shizuka",
+          "yoku",
+          "neru"
+        ],
+        "alternates": [
+          {
+            "japanese": "この部屋は静かだから、よく寝られる。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "先生は学生の名前を全部覚えられる。",
+        "english": "The teacher can remember all the students' names.",
+        "vocabulary_slugs": [
+          "sensei",
+          "gakusei",
+          "namae",
+          "zenbu",
+          "oboeru"
+        ],
+        "alternates": [
+          {
+            "japanese": "先生は学生の名前が全部覚えられる。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "この鍵で部屋のドアを開けられる。",
+        "english": "You can open the door of the room with this key.",
+        "vocabulary_slugs": [
+          "kono",
+          "kagi",
+          "heya",
+          "doa",
+          "akeru"
+        ],
+        "alternates": [
+          {
+            "japanese": "この鍵で部屋のドアが開けられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部屋のドアをこの鍵で開けられる。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "passive": {
