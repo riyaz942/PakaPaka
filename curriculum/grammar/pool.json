@@ -17083,10 +17083,6 @@
           {
             "japanese": "私は窓を開けておく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は窓を開けてある。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -17154,21 +17150,25 @@
         ]
       },
       {
-        "japanese": "会議の前に、書類を並べておく。",
-        "english": "I'll lay out the documents before the meeting.",
+        "japanese": "会議の前に、椅子を並べておく。",
+        "english": "I'll set out the chairs before the meeting.",
         "vocabulary_slugs": [
           "kaigi",
           "mae",
-          "shorui",
+          "isu",
           "naraberu"
         ],
         "alternates": [
           {
-            "japanese": "書類を会議の前に並べておく。",
+            "japanese": "会議の前に、椅子を並べとく。",
             "kind": "valid"
           },
           {
-            "japanese": "私は会議の前に、書類を並べておく。",
+            "japanese": "椅子を会議の前に並べておく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は会議の前に、椅子を並べておく。",
             "kind": "valid"
           }
         ]
@@ -17250,13 +17250,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "teshimau": {
@@ -17311,10 +17307,6 @@
           },
           {
             "japanese": "あの話は彼女に言ってしまう？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女にあの話を言ってしまう？",
             "kind": "valid"
           }
         ]
@@ -17424,24 +17416,24 @@
         ]
       },
       {
-        "japanese": "雨で服が濡れてしまう。",
-        "english": "My clothes are going to get soaked in the rain.",
+        "japanese": "雨で服が汚れてしまう。",
+        "english": "My clothes end up getting dirty in the rain.",
         "vocabulary_slugs": [
           "ame-v",
           "fuku",
-          "nureru"
+          "v-yogoreru"
         ],
         "alternates": [
           {
-            "japanese": "雨で服が濡れちゃう。",
+            "japanese": "雨で服が汚れちゃう。",
             "kind": "valid"
           },
           {
-            "japanese": "服が雨で濡れてしまう。",
+            "japanese": "服が雨で汚れてしまう。",
             "kind": "valid"
           },
           {
-            "japanese": "雨で私の服が濡れてしまう。",
+            "japanese": "雨で私の服が汚れてしまう。",
             "kind": "valid"
           }
         ]
@@ -17489,13 +17481,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "teiku-tekuru": {
@@ -17626,21 +17614,21 @@
         ]
       },
       {
-        "japanese": "母が作った弁当を持っていく。",
-        "english": "I'll take along the lunch my mother made.",
+        "japanese": "母が作ったおにぎりを持っていく。",
+        "english": "I'll take along the rice balls my mother made.",
         "vocabulary_slugs": [
           "haha",
           "tsukuru",
-          "bentou",
+          "v-onigiri",
           "motsu"
         ],
         "alternates": [
           {
-            "japanese": "私は母が作った弁当を持っていく。",
+            "japanese": "私は母が作ったおにぎりを持っていく。",
             "kind": "valid"
           },
           {
-            "japanese": "母の作った弁当を持っていく。",
+            "japanese": "母の作ったおにぎりを持っていく。",
             "kind": "valid"
           }
         ]
@@ -17710,13 +17698,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "temo": {
@@ -17806,16 +17790,17 @@
         ]
       },
       {
-        "japanese": "薬を飲んでも、治らなかった。",
-        "english": "Even though I took medicine, I didn't get better.",
+        "japanese": "薬を飲んでも、熱が下がらなかった。",
+        "english": "Even though I took medicine, my fever didn't go down.",
         "vocabulary_slugs": [
           "kusuri",
           "nomu-v",
-          "naoru"
+          "netsu",
+          "sagaru"
         ],
         "alternates": [
           {
-            "japanese": "薬を飲んでも、私は治らなかった。",
+            "japanese": "薬を飲んでも、熱は下がらなかった。",
             "kind": "valid"
           }
         ]
@@ -17855,18 +17840,17 @@
         ]
       },
       {
-        "japanese": "先生に叱られても、彼は笑っている。",
-        "english": "Even when the teacher scolds him, he keeps smiling.",
+        "japanese": "先生に叱られても、彼は泣かない。",
+        "english": "Even when the teacher scolds him, he doesn't cry.",
         "vocabulary_slugs": [
           "sensei",
           "shikaru",
           "kare",
-          "warau",
-          "iru-exist"
+          "naku"
         ],
         "alternates": [
           {
-            "japanese": "彼は先生に叱られても、笑っている。",
+            "japanese": "彼は先生に叱られても、泣かない。",
             "kind": "valid"
           }
         ]
@@ -17916,13 +17900,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "souni-naru": {
@@ -18112,10 +18092,6 @@
           {
             "japanese": "私は来年、日本に行くつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "日本へ来年行くつもりです。",
-            "kind": "valid"
           }
         ]
       },
@@ -18137,10 +18113,6 @@
           },
           {
             "japanese": "今日勉強をするつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は今日は勉強するつもりです。",
             "kind": "valid"
           }
         ]
@@ -18165,36 +18137,28 @@
           {
             "japanese": "夏、海で泳ぐつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は夏は海で泳ぐつもりです。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "週末、映画を見るつもりです。",
-        "english": "This weekend, I'm planning to watch a movie.",
+        "japanese": "土曜日、映画を見るつもりです。",
+        "english": "On Saturday, I'm planning to watch a movie.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "doyoubi",
           "eiga",
           "miru-v"
         ],
         "alternates": [
           {
-            "japanese": "週末は映画を見るつもりです。",
+            "japanese": "土曜日は映画を見るつもりです。",
             "kind": "valid"
           },
           {
-            "japanese": "週末に映画を見るつもりです。",
+            "japanese": "土曜日に映画を見るつもりです。",
             "kind": "valid"
           },
           {
-            "japanese": "映画を週末見るつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は週末、映画を見るつもりです。",
+            "japanese": "私は土曜日、映画を見るつもりです。",
             "kind": "valid"
           }
         ]
@@ -18218,10 +18182,6 @@
           },
           {
             "japanese": "図書館で明日勉強するつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は明日、図書館で勉強するつもりだ。",
             "kind": "valid"
           }
         ]
@@ -18247,10 +18207,6 @@
           {
             "japanese": "私はもう甘い物は食べないつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "甘い物をもう食べないつもりです。",
-            "kind": "valid"
           }
         ]
       },
@@ -18274,16 +18230,21 @@
         ]
       },
       {
-        "japanese": "私は来月引っ越すつもりです。",
-        "english": "I'm planning to move next month.",
+        "japanese": "私は来月、仕事を辞めるつもりです。",
+        "english": "I'm planning to quit my job next month.",
         "vocabulary_slugs": [
           "watashi",
           "raigetsu",
-          "hikkosu"
+          "shigoto",
+          "v-yameru-2"
         ],
         "alternates": [
           {
-            "japanese": "来月引っ越すつもりです。",
+            "japanese": "来月、仕事を辞めるつもりです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来月仕事を辞めるつもりです。",
             "kind": "valid"
           }
         ]
@@ -18312,37 +18273,33 @@
         ]
       },
       {
-        "japanese": "週末は何をするつもりですか。",
-        "english": "What are you planning to do this weekend?",
+        "japanese": "夏休みは何をするつもりですか。",
+        "english": "What are you planning to do over the summer break?",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "v-natsuyasumi",
           "nani",
           "suru"
         ],
         "alternates": [
           {
-            "japanese": "週末、何をするつもりですか。",
+            "japanese": "夏休み、何をするつもりですか。",
             "kind": "valid"
           },
           {
-            "japanese": "週末に何をするつもりですか。",
+            "japanese": "夏休みに何をするつもりですか。",
             "kind": "valid"
           },
           {
-            "japanese": "あなたは週末は何をするつもりですか。",
+            "japanese": "あなたは夏休みは何をするつもりですか。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youni-suru": {
