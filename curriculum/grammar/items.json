@@ -177341,9 +177341,192 @@
           ]
         },
         {
+          "japanese": "このかばんは古い。それでも毎日使っている。",
+          "english": "This bag is old. Even so, I use it every day.",
+          "sort_order": 7,
+          "vocabulary_slugs": [
+            "kono",
+            "kaban",
+            "furui-adj",
+            "mainichi",
+            "tsukau",
+            "iru-exist"
+          ],
+          "furigana": "このかばんは古[ふる]い。それでも毎[まい]日[にち]使[つか]っている。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "furui-adj",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "mainichi",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "tsukau",
+              "start": 15,
+              "end": 18,
+              "surface_form": "使って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 18,
+              "end": 20
+            }
+          ],
+          "grammar_span": {
+            "start": 9,
+            "end": 13
+          },
+          "register": "plain",
+          "answer_units": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "role": "word",
+              "vocabulary_slug": "kono",
+              "in_grammar": false
+            },
+            {
+              "surface": "かばん",
+              "reading": "かばん",
+              "role": "word",
+              "vocabulary_slug": "kaban",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "古い",
+              "reading": "ふるい",
+              "role": "word",
+              "vocabulary_slug": "furui-adj",
+              "in_grammar": false
+            },
+            {
+              "surface": "それでも",
+              "reading": "それでも",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "毎日",
+              "reading": "まいにち",
+              "role": "word",
+              "vocabulary_slug": "mainichi",
+              "in_grammar": false
+            },
+            {
+              "surface": "使って",
+              "reading": "つかって",
+              "role": "word",
+              "vocabulary_slug": "tsukau",
+              "in_grammar": false
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "role": "word",
+              "vocabulary_slug": "iru-exist",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "このかばんは古[ふる]い。それでも私[わたし]は毎[まい]日[にち]使[つか]っている。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "かばん",
+                  "reading": "かばん",
+                  "role": "word",
+                  "vocabulary_slug": "kaban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "古い",
+                  "reading": "ふるい",
+                  "role": "word",
+                  "vocabulary_slug": "furui-adj",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "それでも",
+                  "reading": "それでも",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "毎日",
+                  "reading": "まいにち",
+                  "role": "word",
+                  "vocabulary_slug": "mainichi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "使って",
+                  "reading": "つかって",
+                  "role": "word",
+                  "vocabulary_slug": "tsukau",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いる",
+                  "reading": "いる",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "japanese": "彼女は忙しい。それでも毎晩電話をくれる。",
           "english": "She's busy. Even so, she calls me every night.",
-          "sort_order": 7,
+          "sort_order": 8,
           "vocabulary_slugs": [
             "kanojo",
             "isogashii",
@@ -177575,7 +177758,7 @@
         {
           "japanese": "テストは難しくなかった。それでも合格しなかった。",
           "english": "The test wasn't hard. Even so, I didn't pass.",
-          "sort_order": 8,
+          "sort_order": 9,
           "vocabulary_slugs": [
             "tesuto",
             "muzukashii",
@@ -184172,9 +184355,154 @@
           ]
         },
         {
+          "japanese": "日本語以外に英語も勉強しています。",
+          "english": "Besides Japanese, I'm also studying English.",
+          "sort_order": 4,
+          "vocabulary_slugs": [
+            "nihongo",
+            "eigo",
+            "benkyou-suru",
+            "iru-exist"
+          ],
+          "furigana": "日本[にほん]語[ご]以[い]外[がい]に英[えい]語[ご]も勉[べん]強[きょう]しています。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "eigo",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "benkyou-suru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "勉強して",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 13,
+              "end": 16,
+              "surface_form": "います",
+              "inflection": "masu"
+            }
+          ],
+          "grammar_span": {
+            "start": 3,
+            "end": 6
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "日本語",
+              "reading": "にほんご",
+              "role": "word",
+              "vocabulary_slug": "nihongo",
+              "in_grammar": false
+            },
+            {
+              "surface": "以外に",
+              "reading": "いがいに",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "英語",
+              "reading": "えいご",
+              "role": "word",
+              "vocabulary_slug": "eigo",
+              "in_grammar": false
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "勉強して",
+              "reading": "べんきょうして",
+              "role": "word",
+              "vocabulary_slug": "benkyou-suru",
+              "in_grammar": false
+            },
+            {
+              "surface": "います",
+              "reading": "います",
+              "role": "word",
+              "vocabulary_slug": "iru-exist",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "私[わたし]は日本[にほん]語[ご]以[い]外[がい]に英[えい]語[ご]も勉[べん]強[きょう]しています。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "日本語",
+                  "reading": "にほんご",
+                  "role": "word",
+                  "vocabulary_slug": "nihongo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "以外に",
+                  "reading": "いがいに",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "英語",
+                  "reading": "えいご",
+                  "role": "word",
+                  "vocabulary_slug": "eigo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "も",
+                  "reading": "も",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "勉強して",
+                  "reading": "べんきょうして",
+                  "role": "word",
+                  "vocabulary_slug": "benkyou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "japanese": "肉以外は何でも食べます。",
           "english": "I eat anything except meat.",
-          "sort_order": 4,
+          "sort_order": 5,
           "vocabulary_slugs": [
             "niku",
             "nani-demo",
@@ -184318,7 +184646,7 @@
         {
           "japanese": "彼以外は誰も知りません。",
           "english": "No one knows except him.",
-          "sort_order": 5,
+          "sort_order": 6,
           "vocabulary_slugs": [
             "kare",
             "dare-mo",
@@ -184417,7 +184745,7 @@
         {
           "japanese": "水以外に何か飲みましたか。",
           "english": "Did you drink anything other than water?",
-          "sort_order": 6,
+          "sort_order": 7,
           "vocabulary_slugs": [
             "mizu",
             "nani",
@@ -184546,7 +184874,7 @@
         {
           "japanese": "兄以外の家族はみんな犬が好きだ。",
           "english": "Everyone in my family except my older brother likes dogs.",
-          "sort_order": 7,
+          "sort_order": 8,
           "vocabulary_slugs": [
             "ani",
             "kazoku",
@@ -184713,7 +185041,7 @@
         {
           "japanese": "昨日は傘以外、何も買わなかった。",
           "english": "Yesterday I didn't buy anything except an umbrella.",
-          "sort_order": 8,
+          "sort_order": 9,
           "vocabulary_slugs": [
             "kinou",
             "kasa",

@@ -26144,14 +26144,21 @@
         ]
       },
       {
-        "japanese": "このかばんは古い。それでもまだ使える。",
-        "english": "This bag is old. Even so, it can still be used.",
+        "japanese": "このかばんは古い。それでも毎日使っている。",
+        "english": "This bag is old. Even so, I use it every day.",
         "vocabulary_slugs": [
           "kono",
           "kaban",
           "furui-adj",
-          "mada",
-          "tsukaeru"
+          "mainichi",
+          "tsukau",
+          "iru-exist"
+        ],
+        "alternates": [
+          {
+            "japanese": "このかばんは古い。それでも私は毎日使っている。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -26192,13 +26199,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "sokode": {
@@ -26856,16 +26859,17 @@
         ]
       },
       {
-        "japanese": "日本語以外に英語も話せます。",
-        "english": "Besides Japanese, I can also speak English.",
+        "japanese": "日本語以外に英語も勉強しています。",
+        "english": "Besides Japanese, I'm also studying English.",
         "vocabulary_slugs": [
           "nihongo",
           "eigo",
-          "hanaseru"
+          "benkyou-suru",
+          "iru-exist"
         ],
         "alternates": [
           {
-            "japanese": "私は日本語以外に英語も話せます。",
+            "japanese": "私は日本語以外に英語も勉強しています。",
             "kind": "valid"
           }
         ]
@@ -26958,13 +26962,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "igo-formal": {
