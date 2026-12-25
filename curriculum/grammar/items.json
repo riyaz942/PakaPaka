@@ -4368,25 +4368,25 @@
           ]
         },
         {
-          "japanese": "いつ見ますか。",
-          "english": "When will you watch it?",
+          "japanese": "誰か来ますか。",
+          "english": "Is someone coming?",
           "sort_order": 5,
           "vocabulary_slugs": [
-            "itsu",
-            "miru-v"
+            "v-dareka",
+            "kuru-v"
           ],
-          "furigana": "いつ見[み]ますか。",
+          "furigana": "誰[だれ]か来[き]ますか。",
           "word_spans": [
             {
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "v-dareka",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "kuru-v",
               "start": 2,
               "end": 5,
-              "surface_form": "見ます",
+              "surface_form": "来ます",
               "inflection": "masu"
             }
           ],
@@ -4397,17 +4397,17 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "いつ",
-              "reading": "いつ",
+              "surface": "誰か",
+              "reading": "だれか",
               "role": "word",
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "v-dareka",
               "in_grammar": false
             },
             {
-              "surface": "見ます",
-              "reading": "みます",
+              "surface": "来ます",
+              "reading": "きます",
               "role": "word",
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "kuru-v",
               "in_grammar": true
             },
             {
@@ -4419,42 +4419,8 @@
           ],
           "build_alternates": [
             {
-              "furigana": "あなたはいつ見[み]ますか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いつ",
-                  "reading": "いつ",
-                  "role": "word",
-                  "vocabulary_slug": "itsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見ます",
-                  "reading": "みます",
-                  "role": "word",
-                  "vocabulary_slug": "miru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
+              "furigana": "誰[だれ]か来[き]ましたか。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -4633,45 +4599,39 @@
           ]
         },
         {
-          "japanese": "あなたはいつ来ますか。",
-          "english": "When are you coming?",
+          "japanese": "お茶はありますか。",
+          "english": "Do you have tea?",
           "sort_order": 8,
           "vocabulary_slugs": [
-            "anata",
-            "itsu",
-            "kuru-v"
+            "ocha",
+            "aru"
           ],
-          "furigana": "あなたはいつ来[き]ますか。",
+          "furigana": "お茶[ちゃ]はありますか。",
           "word_spans": [
             {
-              "vocabulary_slug": "anata",
+              "vocabulary_slug": "ocha",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "itsu",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "kuru-v",
-              "start": 6,
-              "end": 9,
-              "surface_form": "来ます",
+              "vocabulary_slug": "aru",
+              "start": 3,
+              "end": 7,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 7,
-            "end": 9
+            "start": 5,
+            "end": 7
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "あなた",
-              "reading": "あなた",
+              "surface": "お茶",
+              "reading": "おちゃ",
               "role": "word",
-              "vocabulary_slug": "anata",
+              "vocabulary_slug": "ocha",
               "in_grammar": false
             },
             {
@@ -4681,17 +4641,10 @@
               "in_grammar": false
             },
             {
-              "surface": "いつ",
-              "reading": "いつ",
+              "surface": "あります",
+              "reading": "あります",
               "role": "word",
-              "vocabulary_slug": "itsu",
-              "in_grammar": false
-            },
-            {
-              "surface": "来ます",
-              "reading": "きます",
-              "role": "word",
-              "vocabulary_slug": "kuru-v",
+              "vocabulary_slug": "aru",
               "in_grammar": true
             },
             {
@@ -4703,30 +4656,8 @@
           ],
           "build_alternates": [
             {
-              "furigana": "いつ来[き]ますか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "いつ",
-                  "reading": "いつ",
-                  "role": "word",
-                  "vocabulary_slug": "itsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "来ます",
-                  "reading": "きます",
-                  "role": "word",
-                  "vocabulary_slug": "kuru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
+              "furigana": "お茶[ちゃ]はありましたか。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -5960,39 +5891,45 @@
           ]
         },
         {
-          "japanese": "いつ来ましたか。",
-          "english": "When did you come?",
+          "japanese": "先生は来ましたか。",
+          "english": "Did the teacher come?",
           "sort_order": 6,
           "vocabulary_slugs": [
-            "itsu",
+            "sensei",
             "kuru-v"
           ],
-          "furigana": "いつ来[き]ましたか。",
+          "furigana": "先[せん]生[せい]は来[き]ましたか。",
           "word_spans": [
             {
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "sensei",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "kuru-v",
-              "start": 2,
-              "end": 6,
+              "start": 3,
+              "end": 7,
               "surface_form": "来ました",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 3,
-            "end": 6
+            "start": 4,
+            "end": 7
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "いつ",
-              "reading": "いつ",
+              "surface": "先生",
+              "reading": "せんせい",
               "role": "word",
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "sensei",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
               "in_grammar": false
             },
             {
@@ -6011,42 +5948,8 @@
           ],
           "build_alternates": [
             {
-              "furigana": "あなたはいつ来[き]ましたか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いつ",
-                  "reading": "いつ",
-                  "role": "word",
-                  "vocabulary_slug": "itsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "来ました",
-                  "reading": "きました",
-                  "role": "word",
-                  "vocabulary_slug": "kuru-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
+              "furigana": "先[せん]生[せい]は来[き]ますか。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -6426,39 +6329,39 @@
           ]
         },
         {
-          "japanese": "いつ行きましょうか。",
-          "english": "When shall we go?",
+          "japanese": "じゃあ、行きましょう。",
+          "english": "Well then, let's go.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "itsu",
+            "v-jaa",
             "iku-v"
           ],
-          "furigana": "いつ行[い]きましょうか。",
+          "furigana": "じゃあ、行[い]きましょう。",
           "word_spans": [
             {
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "v-jaa",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "iku-v",
-              "start": 2,
-              "end": 4,
+              "start": 4,
+              "end": 6,
               "surface_form": "行き",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 9
+            "start": 6,
+            "end": 10
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "いつ",
-              "reading": "いつ",
+              "surface": "じゃあ",
+              "reading": "じゃあ",
               "role": "word",
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "v-jaa",
               "in_grammar": false
             },
             {
@@ -6467,12 +6370,32 @@
               "role": "word",
               "vocabulary_slug": "iku-v",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "じゃあ行[い]きましょう。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "じゃあ",
+                  "reading": "じゃあ",
+                  "role": "word",
+                  "vocabulary_slug": "v-jaa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行きましょう",
+                  "reading": "いきましょう",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": true
+                }
+              ]
             },
             {
-              "surface": "か",
-              "reading": "か",
-              "role": "other",
-              "in_grammar": true
+              "furigana": "じゃあ、行[い]きませんか。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -6824,46 +6747,46 @@
           ]
         },
         {
-          "japanese": "いつ食べましょうか。",
-          "english": "When shall we eat?",
+          "japanese": "ちょっと見ましょうか。",
+          "english": "Shall we take a little look?",
           "sort_order": 7,
           "vocabulary_slugs": [
-            "itsu",
-            "taberu"
+            "chotto",
+            "miru-v"
           ],
-          "furigana": "いつ食[た]べましょうか。",
+          "furigana": "ちょっと見[み]ましょうか。",
           "word_spans": [
             {
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "chotto",
               "start": 0,
-              "end": 2
+              "end": 4
             },
             {
-              "vocabulary_slug": "taberu",
-              "start": 2,
-              "end": 4,
-              "surface_form": "食べ",
+              "vocabulary_slug": "miru-v",
+              "start": 4,
+              "end": 5,
+              "surface_form": "見",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 9
+            "start": 5,
+            "end": 10
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "いつ",
-              "reading": "いつ",
+              "surface": "ちょっと",
+              "reading": "ちょっと",
               "role": "word",
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "chotto",
               "in_grammar": false
             },
             {
-              "surface": "食べましょう",
-              "reading": "たべましょう",
+              "surface": "見ましょう",
+              "reading": "みましょう",
               "role": "word",
-              "vocabulary_slug": "taberu",
+              "vocabulary_slug": "miru-v",
               "in_grammar": true
             },
             {
@@ -6871,6 +6794,12 @@
               "reading": "か",
               "role": "other",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "ちょっと見[み]ませんか。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -9979,44 +9908,50 @@
           ]
         },
         {
-          "japanese": "いつ来るんですか。",
-          "english": "So when are you coming?",
+          "japanese": "どれを見るんですか。",
+          "english": "So which one are you going to watch?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "itsu",
-            "kuru-v"
+            "dore",
+            "miru-v"
           ],
-          "furigana": "いつ来[く]るんですか。",
+          "furigana": "どれを見[み]るんですか。",
           "word_spans": [
             {
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "dore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "kuru-v",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "miru-v",
+              "start": 3,
+              "end": 5
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 7
+            "start": 5,
+            "end": 8
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "いつ",
-              "reading": "いつ",
+              "surface": "どれ",
+              "reading": "どれ",
               "role": "word",
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "dore",
               "in_grammar": false
             },
             {
-              "surface": "来る",
-              "reading": "くる",
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
               "role": "word",
-              "vocabulary_slug": "kuru-v",
+              "vocabulary_slug": "miru-v",
               "in_grammar": false
             },
             {
@@ -10034,21 +9969,27 @@
           ],
           "build_alternates": [
             {
-              "furigana": "いつ来[く]るのですか。",
+              "furigana": "どれを見[み]るのですか。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "いつ",
-                  "reading": "いつ",
+                  "surface": "どれ",
+                  "reading": "どれ",
                   "role": "word",
-                  "vocabulary_slug": "itsu",
+                  "vocabulary_slug": "dore",
                   "in_grammar": false
                 },
                 {
-                  "surface": "来る",
-                  "reading": "くる",
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "見る",
+                  "reading": "みる",
                   "role": "word",
-                  "vocabulary_slug": "kuru-v",
+                  "vocabulary_slug": "miru-v",
                   "in_grammar": false
                 },
                 {
@@ -10066,7 +10007,7 @@
               ]
             },
             {
-              "furigana": "あなたはいつ来[く]るんですか。",
+              "furigana": "あなたはどれを見[み]るんですか。",
               "kind": "valid",
               "units": [
                 {
@@ -10082,17 +10023,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "いつ",
-                  "reading": "いつ",
+                  "surface": "どれ",
+                  "reading": "どれ",
                   "role": "word",
-                  "vocabulary_slug": "itsu",
+                  "vocabulary_slug": "dore",
                   "in_grammar": false
                 },
                 {
-                  "surface": "来る",
-                  "reading": "くる",
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "見る",
+                  "reading": "みる",
                   "role": "word",
-                  "vocabulary_slug": "kuru-v",
+                  "vocabulary_slug": "miru-v",
                   "in_grammar": false
                 },
                 {
@@ -10233,63 +10180,69 @@
           ]
         },
         {
-          "japanese": "なぜそれを書くんですか。",
-          "english": "Why is it that you're writing that?",
+          "japanese": "今日は時間がないんです。",
+          "english": "The thing is, I don't have time today.",
           "sort_order": 4,
           "vocabulary_slugs": [
-            "naze",
-            "sore",
-            "kaku"
+            "kyou",
+            "jikan",
+            "v-nai-2"
           ],
-          "furigana": "なぜそれを書[か]くんですか。",
+          "furigana": "今日[きょう]は時[じ]間[かん]がないんです。",
           "word_spans": [
             {
-              "vocabulary_slug": "naze",
+              "vocabulary_slug": "kyou",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "sore",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "jikan",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "kaku",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "v-nai-2",
+              "start": 6,
+              "end": 8
             }
           ],
           "grammar_span": {
-            "start": 7,
-            "end": 10
+            "start": 8,
+            "end": 11
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "なぜ",
-              "reading": "なぜ",
+              "surface": "今日",
+              "reading": "きょう",
               "role": "word",
-              "vocabulary_slug": "naze",
+              "vocabulary_slug": "kyou",
               "in_grammar": false
             },
             {
-              "surface": "それ",
-              "reading": "それ",
-              "role": "word",
-              "vocabulary_slug": "sore",
-              "in_grammar": false
-            },
-            {
-              "surface": "を",
-              "reading": "を",
+              "surface": "は",
+              "reading": "は",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "書く",
-              "reading": "かく",
+              "surface": "時間",
+              "reading": "じかん",
               "role": "word",
-              "vocabulary_slug": "kaku",
+              "vocabulary_slug": "jikan",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "ない",
+              "reading": "ない",
+              "role": "word",
+              "vocabulary_slug": "v-nai-2",
               "in_grammar": false
             },
             {
@@ -10297,44 +10250,44 @@
               "reading": "んです",
               "role": "other",
               "in_grammar": true
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
-              "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "なぜそれを書[か]くのですか。",
+              "furigana": "今日[きょう]は時[じ]間[かん]がないのです。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "なぜ",
-                  "reading": "なぜ",
+                  "surface": "今日",
+                  "reading": "きょう",
                   "role": "word",
-                  "vocabulary_slug": "naze",
+                  "vocabulary_slug": "kyou",
                   "in_grammar": false
                 },
                 {
-                  "surface": "それ",
-                  "reading": "それ",
-                  "role": "word",
-                  "vocabulary_slug": "sore",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "書く",
-                  "reading": "かく",
+                  "surface": "時間",
+                  "reading": "じかん",
                   "role": "word",
-                  "vocabulary_slug": "kaku",
+                  "vocabulary_slug": "jikan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ない",
+                  "reading": "ない",
+                  "role": "word",
+                  "vocabulary_slug": "v-nai-2",
                   "in_grammar": false
                 },
                 {
@@ -10342,44 +10295,38 @@
                   "reading": "のです",
                   "role": "other",
                   "in_grammar": true
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "それをなぜ書[か]くんですか。",
+              "furigana": "今日[きょう]、時[じ]間[かん]がないんです。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "それ",
-                  "reading": "それ",
+                  "surface": "今日",
+                  "reading": "きょう",
                   "role": "word",
-                  "vocabulary_slug": "sore",
+                  "vocabulary_slug": "kyou",
                   "in_grammar": false
                 },
                 {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "時間",
+                  "reading": "じかん",
+                  "role": "word",
+                  "vocabulary_slug": "jikan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "なぜ",
-                  "reading": "なぜ",
+                  "surface": "ない",
+                  "reading": "ない",
                   "role": "word",
-                  "vocabulary_slug": "naze",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "書く",
-                  "reading": "かく",
-                  "role": "word",
-                  "vocabulary_slug": "kaku",
+                  "vocabulary_slug": "v-nai-2",
                   "in_grammar": false
                 },
                 {
@@ -10387,57 +10334,6 @@
                   "reading": "んです",
                   "role": "other",
                   "in_grammar": true
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "それをなぜ書[か]くのですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "それ",
-                  "reading": "それ",
-                  "role": "word",
-                  "vocabulary_slug": "sore",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "なぜ",
-                  "reading": "なぜ",
-                  "role": "word",
-                  "vocabulary_slug": "naze",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "書く",
-                  "reading": "かく",
-                  "role": "word",
-                  "vocabulary_slug": "kaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "のです",
-                  "reading": "のです",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
                 }
               ]
             }

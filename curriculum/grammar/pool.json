@@ -549,16 +549,16 @@
         ]
       },
       {
-        "japanese": "いつ見ますか。",
-        "english": "When will you watch it?",
+        "japanese": "誰か来ますか。",
+        "english": "Is someone coming?",
         "vocabulary_slugs": [
-          "itsu",
-          "miru-v"
+          "v-dareka",
+          "kuru-v"
         ],
         "alternates": [
           {
-            "japanese": "あなたはいつ見ますか。",
-            "kind": "valid"
+            "japanese": "誰か来ましたか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -590,17 +590,16 @@
         ]
       },
       {
-        "japanese": "あなたはいつ来ますか。",
-        "english": "When are you coming?",
+        "japanese": "お茶はありますか。",
+        "english": "Do you have tea?",
         "vocabulary_slugs": [
-          "anata",
-          "itsu",
-          "kuru-v"
+          "ocha",
+          "aru"
         ],
         "alternates": [
           {
-            "japanese": "いつ来ますか。",
-            "kind": "valid"
+            "japanese": "お茶はありましたか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -620,13 +619,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "masen": {
@@ -866,16 +861,16 @@
         "alternates": []
       },
       {
-        "japanese": "いつ来ましたか。",
-        "english": "When did you come?",
+        "japanese": "先生は来ましたか。",
+        "english": "Did the teacher come?",
         "vocabulary_slugs": [
-          "itsu",
+          "sensei",
           "kuru-v"
         ],
         "alternates": [
           {
-            "japanese": "あなたはいつ来ましたか。",
-            "kind": "valid"
+            "japanese": "先生は来ますか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -917,13 +912,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wo": {
@@ -1099,13 +1090,22 @@
         ]
       },
       {
-        "japanese": "いつ行きましょうか。",
-        "english": "When shall we go?",
+        "japanese": "じゃあ、行きましょう。",
+        "english": "Well then, let's go.",
         "vocabulary_slugs": [
-          "itsu",
+          "v-jaa",
           "iku-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "じゃあ行きましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "じゃあ、行きませんか。",
+            "kind": "other_grammar"
+          }
+        ]
       },
       {
         "japanese": "今、食べましょう。",
@@ -1178,13 +1178,18 @@
         ]
       },
       {
-        "japanese": "いつ食べましょうか。",
-        "english": "When shall we eat?",
+        "japanese": "ちょっと見ましょうか。",
+        "english": "Shall we take a little look?",
         "vocabulary_slugs": [
-          "itsu",
-          "taberu"
+          "chotto",
+          "miru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "ちょっと見ませんか。",
+            "kind": "other_grammar"
+          }
+        ]
       },
       {
         "japanese": "今週、話しましょう。",
@@ -1216,13 +1221,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "masen-ka": {
@@ -2201,19 +2202,19 @@
         ]
       },
       {
-        "japanese": "いつ来るんですか。",
-        "english": "So when are you coming?",
+        "japanese": "どれを見るんですか。",
+        "english": "So which one are you going to watch?",
         "vocabulary_slugs": [
-          "itsu",
-          "kuru-v"
+          "dore",
+          "miru-v"
         ],
         "alternates": [
           {
-            "japanese": "いつ来るのですか。",
+            "japanese": "どれを見るのですか。",
             "kind": "valid"
           },
           {
-            "japanese": "あなたはいつ来るんですか。",
+            "japanese": "あなたはどれを見るんですか。",
             "kind": "valid"
           }
         ]
@@ -2234,24 +2235,20 @@
         ]
       },
       {
-        "japanese": "なぜそれを書くんですか。",
-        "english": "Why is it that you're writing that?",
+        "japanese": "今日は時間がないんです。",
+        "english": "The thing is, I don't have time today.",
         "vocabulary_slugs": [
-          "naze",
-          "sore",
-          "kaku"
+          "kyou",
+          "jikan",
+          "v-nai-2"
         ],
         "alternates": [
           {
-            "japanese": "なぜそれを書くのですか。",
+            "japanese": "今日は時間がないのです。",
             "kind": "valid"
           },
           {
-            "japanese": "それをなぜ書くんですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "それをなぜ書くのですか。",
+            "japanese": "今日、時間がないんです。",
             "kind": "valid"
           }
         ]
@@ -2333,13 +2330,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "to-and": {
