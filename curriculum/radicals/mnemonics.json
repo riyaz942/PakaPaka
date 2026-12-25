@@ -2852,12 +2852,12 @@
     }
   },
   "return": {
-    "mnemonic_text": "This radical looks like a traveller with a small hat, a big square backpack and two walking legs at the bottom. He walks back down the same road he left by, to <radical form=\"复\">return</radical> home.",
-    "image_prompt": "A small traveller seen from the side: a short slanted hat at the top, a tall square backpack with one line across its middle, and two thin legs striding below. He walks back down the same path toward the house he left this morning, about to <radical>return</radical>.",
+    "mnemonic_text": "This radical looks like a traveller with a small hat, a square backpack and two walking legs. He walks to the shop, finds it closed, and walks home again. That is a <radical form=\"复\">round trip</radical>.",
+    "image_prompt": "A small traveller seen from the side: a short slanted hat at the top, a tall square backpack with one line across its middle, and two thin legs striding below. One looping path joins his house on the left to a closed shop on the right. He is on the way back to the house with nothing in his hands, near the end of his <radical>round trip</radical>.",
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "sovereign": {},
@@ -4320,6 +4320,15 @@
   "length": {
     "mnemonic_text": "This radical is made of <part form=\"一\">ground</part> and <part form=\"乂\">mow</part>. You <part form=\"乂\">mow</part> tall grass down to the <part form=\"一\">ground</part>, then hold a ruler to one cut blade to check its <radical form=\"丈\">length</radical>.",
     "image_prompt": "A flat, level strip of bare ground runs straight across the upper part of the picture, its tall grass just cut away. Below it lie giant garden shears with two long crossed blades. Beside them a very serious gardener kneels and holds a wooden ruler against one single cut blade of grass, reading its <radical>length</radical>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "claw-top": {
+    "mnemonic_text": "This radical looks like an owl's foot: one slanted line with three sharp nails under it. The owl has landed on top of your head. All you can see is the <radical form=\"⺤\">claw (top)</radical>.",
+    "image_prompt": "A close side view of one owl foot, coming down from the top of the picture. The foot is one short slanted bar, and three short sharp nails point down from it, side by side. The nails rest on the hair of a calm person whose eyes look straight up at the <radical>claw (top)</radical>.",
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
