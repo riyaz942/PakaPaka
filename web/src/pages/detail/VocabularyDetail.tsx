@@ -1,14 +1,19 @@
 import { ExampleSentences } from '../../components/ExampleSentences';
+import { TextStatus } from '../../components/ReviewStatusControl';
 import { FuriganaText } from '../../lib/furigana';
 import { MnemonicText } from '../../lib/mnemonicTags';
+import type { TextStatuses } from '../../types/api';
 import type { VocabRaw } from '../../types/curriculumRaw';
 
 type Props = {
   raw: VocabRaw;
   showReadings: boolean;
+  slug: string;
+  textStatuses: TextStatuses;
+  onChanged: () => void;
 };
 
-export function VocabularyDetail({ raw, showReadings }: Props) {
+export function VocabularyDetail({ raw, showReadings, slug, textStatuses, onChanged }: Props) {
   const answers = raw.accepted_answers ?? [];
 
   return (
@@ -62,6 +67,7 @@ export function VocabularyDetail({ raw, showReadings }: Props) {
           <p className="mnemonic-text">
             <MnemonicText text={raw.meaning_mnemonic} />
           </p>
+          <TextStatus type="vocabulary" slug={slug} text="vocab" status={textStatuses.vocab} onChanged={onChanged} />
         </>
       ) : null}
 
@@ -90,6 +96,9 @@ export function VocabularyDetail({ raw, showReadings }: Props) {
       ) : null}
 
       <h3 className="panel-title">Example sentences</h3>
+      {raw.example_sentences?.length ? (
+        <TextStatus type="vocabulary" slug={slug} text="examples" status={textStatuses.examples} onChanged={onChanged} />
+      ) : null}
       <ExampleSentences
         sentences={raw.example_sentences}
         showReadings={showReadings}

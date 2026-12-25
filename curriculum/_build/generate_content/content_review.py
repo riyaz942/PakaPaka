@@ -82,14 +82,6 @@ def _texts_path(path):
     return path.with_name(re.sub(r"\.(prompt|reply)\.md$", ".texts.json", path.name))
 
 
-def _strings(x):
-    if isinstance(x, str):
-        yield x
-    elif isinstance(x, (dict, list)):
-        for v in x.values() if isinstance(x, dict) else x:
-            yield from _strings(v)
-
-
 def read_reply(text, items) -> dict:
     """id -> errors. A reply with one defect is refused as a whole: a text that the reviewer left out has no review."""
     rows = extract_json_block(text)
@@ -100,14 +92,13 @@ def read_reply(text, items) -> dict:
     if sorted(map(str, ids)) != sorted(wanted):
         raise ReplyError(f"one row for each text: missing {sorted(set(wanted) - set(ids))}, not in the prompt {sorted(map(str, set(ids) - set(wanted)))}, "
                          f"twice {sorted({str(i) for i in ids if ids.count(i) > 1})}")
-    plain = lambda s: re.sub(r"<[^>]+>|\s", "", s)  # noqa: E731  (a reviewer quotes without the tags)
     problems = []
     for row in rows:
-        said = [plain(s) for s in _strings(wanted[row["id"]]["text"])]
+        said = [reviews.plain(s) for s in reviews.strings(wanted[row["id"]]["text"])]
         for e in row["errors"]:
             if not isinstance(e, dict) or e.get("code") not in CODES or not all(isinstance(e.get(k), str) and e[k].strip() for k in ("quote", "fix")):
                 problems.append(f"{row['id']}: an error needs a code of {''.join(sorted(CODES))}, a quote and a fix: {e}")
-            elif not any(plain(e["quote"]) in s for s in said):
+            elif not any(reviews.plain(e["quote"]) in s for s in said):
                 problems.append(f"{row['id']}: the quote is not in the text: {e['quote']}")
     if problems:
         raise ReplyError("\n".join(problems))

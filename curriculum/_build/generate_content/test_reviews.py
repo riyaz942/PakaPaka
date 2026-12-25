@@ -11,6 +11,8 @@ from generate_content import reviews
 STORY = {"meaning_mnemonic": "A <kanji>tree</kanji>.", "reading_mnemonic": "「き」 \"key\"\n", "_meta": {"review_status": "reviewed"}}
 #: web/server/curriculum/reviewRecords.test.ts has the same story and the same number.
 STORY_FINGERPRINT = "0810f2c4637f9378"
+#: The same there, for {"body": "The body.", "caution_notes": ["Say wa, not ha."]}.
+LESSON_FINGERPRINT = "c9cec3ca5b261bdd"
 
 
 class ReviewsTest(unittest.TestCase):
@@ -59,6 +61,24 @@ class ReviewsTest(unittest.TestCase):
         reviews.record_ai([("kanji", "ki", STORY, [{"code": "M", "quote": "A", "fix": "B"}])], "claude")
         self.assertEqual(reviews.status("kanji", "ki", STORY), "reviewed")
         self.assertTrue(reviews.human_read("kanji", "ki", STORY))
+
+    def test_the_notes_of_a_lesson_are_a_part_of_its_text(self):
+        lesson = reviews.lesson_entry({"review_status": "reviewed", "caution_notes": ["Say wa, not ha."]}, "\nThe body.\n")
+        self.assertEqual(reviews.fingerprint(reviews.content("lesson", lesson)), LESSON_FINGERPRINT)
+        self.human("lesson:wa", "lesson", lesson)
+        self.assertEqual(reviews.status("lesson", "wa", lesson), "reviewed")
+        self.assertEqual(reviews.status("lesson", "wa", {**lesson, "caution_notes": ["Say ha, not wa."]}), "draft")
+
+    def test_the_same_text_is_no_repair_of_a_flag_or_of_an_error(self):
+        flagged, new = {**STORY, "_meta": {"review_status": "flagged_for_rewrite"}}, {**STORY, "meaning_mnemonic": "New."}
+        same = {k: v for k, v in STORY.items() if k != "_meta"}
+        self.assertEqual(len(reviews.unrepaired("kanji", "ki", flagged, same)), 1)
+        self.assertEqual(reviews.unrepaired("kanji", "ki", flagged, new), [])
+        draft = {**STORY, "_meta": {"review_status": "draft"}}
+        reviews.record_ai([("kanji", "ki", draft, [{"code": "M", "quote": "A tree", "fix": "B"}])], "claude")
+        self.assertEqual(len(reviews.unrepaired("kanji", "ki", draft, {**same, "reading_mnemonic": "New."})), 1)
+        self.assertEqual(reviews.unrepaired("kanji", "ki", draft, new), [])
+        self.assertEqual(reviews.unrepaired("kanji", "ki", {**draft, "meaning_mnemonic": "Old."}, same), [])  # no flag and no error
 
     def test_the_build_writes_the_status_that_counts(self):
         self.assertEqual(generate._sidecar_meta(STORY, "kanji", "ki"), {"review_status": "draft"})

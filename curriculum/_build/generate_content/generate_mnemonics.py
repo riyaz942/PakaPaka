@@ -868,6 +868,12 @@ def cmd_webprompts(args):
         print(f"wrote {path}")
 
 
+def entry_errors(kind, slug, entry, ctx=None):
+    """Everything that ingest asks of a story."""
+    from generate_content import reviews
+    return validate_draft(kind, slug, entry, ctx, enforce_readability=True) + reviews.unrepaired(kind, slug, reviews.entries(kind).get(slug), entry)
+
+
 def cmd_ingest(args):
     if not args.slug:
         raise SystemExit("ingest requires --slug")
@@ -880,7 +886,7 @@ def cmd_ingest(args):
         tool_input = _first_json_object(f.read())
 
     # The web lane generates new content, so the Rev 4 readability gate applies.
-    errors = validate_draft(args.kind, args.slug, tool_input, ctx, enforce_readability=True)
+    errors = entry_errors(args.kind, args.slug, tool_input, ctx)
     record = _load_draft(level, args.kind, args.slug)
     record["tool_input"] = tool_input
     record["generator_model"] = args.model

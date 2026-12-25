@@ -64,6 +64,9 @@ containing exactly one fenced ```json block and nothing else:
   "vocabulary_slugs": ["…"], "form": "…(optional)",
   "alternates": [{"japanese": "…", "kind": "valid"}]}]}
 
+- A sentence marked FAIL cannot stay as it is: it breaks a rule, uses a word
+  above the level or a word that left the list, or has an error of the review.
+  Ingest refuses it.
 - Keep sentences the prompt marks PASS unless variety forces a change. Ingest
   replaces the point's whole pool entry with your reply, so copy every
   sentence you keep into the reply. The old alternates and the answers-check

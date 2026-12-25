@@ -7710,7 +7710,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 花 (level 9)",
-    "regenerate-later-word: example 3 uses 帽子 (level 12)"
+    "regenerate-later-word: example 3 uses 帽子 (level 12)",
+    "regenerate-later-word: example 2 uses 赤い (level 6)"
    ]
   },
   "vocabulary:doubutsu": {
@@ -7802,7 +7803,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 紙 (level 6)",
-    "regenerate-later-word: example 2 uses 花 (level 9)"
+    "regenerate-later-word: example 2 uses 花 (level 9)",
+    "regenerate-later-word: example 3 uses 白い (level 6)"
    ]
   },
   "vocabulary:denki": {
@@ -7886,7 +7888,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 空 (level 9)",
-    "regenerate-later-word: example 2 uses 帽子 (level 12)"
+    "regenerate-later-word: example 2 uses 帽子 (level 12)",
+    "regenerate-later-word: example 3 uses 青い (level 6)"
    ]
   },
   "vocabulary:otearai": {
@@ -8589,6 +8592,7 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 3 uses 早い (level 9)",
+    "regenerate-later-word: example 2 uses まだ (level 10)",
     "regenerate-later-grammar: example 3 uses 早く (adj-i-adverb)"
    ]
   },
@@ -9719,7 +9723,8 @@
    "reasons": [
     "needs-counting-table: the lesson does not show いっぴき さんびき ろっぴき はっぴき じゅっぴき なんびき",
     "regenerate-later-word: example 2 uses 猫 (level 12)",
-    "regenerate-later-word: example 3 uses 猫 (level 12)"
+    "regenerate-later-word: example 3 uses 猫 (level 12)",
+    "regenerate-later-word: example 1 uses 飼う (level 41)"
    ]
   },
   "vocabulary:utau": {
@@ -9825,6 +9830,7 @@
    "reasons": [
     "needs-counting-table: the lesson does not show いっしゅうかん はっしゅうかん じゅっしゅうかん",
     "regenerate-later-word: example 1 uses 休む (level 10)",
+    "regenerate-later-word: example 3 uses よう (level 14)",
     "regenerate-later-grammar: example 3 uses ようになりました (youninaru)"
    ]
   },
@@ -10301,8 +10307,10 @@
    ]
   },
   "vocabulary:kata-person": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-word",
+   "reasons": [
+    "regenerate-later-word: example 3 uses とても (level 10)"
+   ]
   },
   "vocabulary:v-juu-3": {
    "mark": "new",
@@ -10392,8 +10400,10 @@
    ]
   },
   "vocabulary:hanashi": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-word",
+   "reasons": [
+    "regenerate-later-word: example 1 uses よく (level 10)"
+   ]
   },
   "vocabulary:tenki": {
    "mark": "regenerate-later-word",
@@ -11198,6 +11208,7 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 冷蔵庫 (level 22)",
+    "regenerate-later-word: example 2 uses すぎ (すぎる)",
     "regenerate-later-grammar: example 1 uses てしまう (teshimau)",
     "regenerate-later-grammar: example 2 uses すぎる (sugiru)"
    ]
@@ -11445,6 +11456,7 @@
     "regenerate-retired-link: 星空 (hoshizora) left the list",
     "regenerate-later-word: example 1 uses 娘 (level 16), 夢 (level 16)",
     "regenerate-later-word: example 3 uses 有名 (level 12), 失敗する (level 23)",
+    "regenerate-later-word: example 2 uses 星空 (星空)",
     "regenerate-later-grammar: example 1 uses になる (naru-become)",
     "regenerate-later-grammar: example 2 uses ながら (nagara)"
    ]
@@ -19995,7 +20007,8 @@
   "vocabulary:washoku": {
    "mark": "regenerate-retired-link",
    "reasons": [
-    "regenerate-retired-link: 洋食 (youshoku) left the list"
+    "regenerate-retired-link: 洋食 (youshoku) left the list",
+    "regenerate-later-word: example 2 uses 洋食 (洋食)"
    ]
   },
   "vocabulary:inaka": {
@@ -38390,7 +38403,7 @@
  "gate": [
   {
    "check": "content that uses a later word",
-   "count": 1391,
+   "count": 1402,
    "examples": [
     "vocabulary:konnichiwa: example 1 uses 言う (level 7)",
     "vocabulary:konnichiwa: example 2 uses 言う (level 7)",

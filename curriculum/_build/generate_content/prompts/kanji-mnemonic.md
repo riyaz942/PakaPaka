@@ -195,7 +195,7 @@ meaning mnemonic. The reading reuses the *scene*, not the component list.
 ## The kanji
 
 - Character: **{{CHAR}}**
-- Meaning we teach: **{{MEANING}}** (accepted answers: {{MEANING_SYNONYMS}})
+- Meaning we teach: **{{MEANING}}** (accepted answers: {{MEANING_SYNONYMS}}). When the card shows more than one meaning, the story lands on the **first** one
 - On'yomi: {{ONYOMI}}
 - Kun'yomi: {{KUNYOMI}}
 - **Reading the reading-mnemonic must contain: 「{{PRIMARY_READING}}」**

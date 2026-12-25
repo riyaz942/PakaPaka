@@ -15,6 +15,7 @@ import datetime
 import functools
 import hashlib
 import json
+import re
 from pathlib import Path
 
 BUILD = Path(__file__).resolve().parents[1]
@@ -46,7 +47,7 @@ def content(lane, entry):
     if lane == "pool":
         return {k: entry.get(k, []) for k in ("accepted_meanings", "sentences")} if entry.get("sentences") else None
     if lane == "lesson":
-        return entry["body"]
+        return {k: entry[k] for k in ("body", "caution_notes")}
     if lane == "passage":
         return {**{k: entry.get(k, "") for k in PASSAGE_FIELDS}, "questions": [{k: q[k] for k in ("prompt", "accepted_answers")} for q in entry["questions"]]}
     return _text_only(entry) if entry.get(STORY_FIELD[lane]) else None
@@ -58,7 +59,7 @@ def fingerprint(text) -> str:
 
 
 def lesson_entry(meta, body) -> dict:
-    return {"body": body.strip(), "_meta": {"review_status": meta.get("review_status")}}
+    return {"body": body.strip(), "caution_notes": meta.get("caution_notes", []), "_meta": {"review_status": meta.get("review_status")}}
 
 
 def entries(lane) -> dict:
@@ -108,6 +109,35 @@ def errors(lane, slug, entry) -> list:
 def stated(lane, entry):
     """The label in the content file."""
     return (entry.get("_meta") or {}).get("review_status")
+
+
+def strings(x):
+    """Every string of a text."""
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, (dict, list)):
+        for v in x.values() if isinstance(x, dict) else x:
+            yield from strings(v)
+
+
+def plain(text) -> str:
+    """A reviewer quotes without the tags, and not always with the same spaces."""
+    return re.sub(r"<[^>]+>|\s", "", text)
+
+
+def unrepaired(lane, slug, stored, draft) -> list:
+    """Why `draft` is no repair of the stored text that the operator flagged or that has an error of the review. Each lane
+    refuses such a draft: a new entry has a new label, so the flag and the error would go while the text stays."""
+    now, new = content(lane, stored), content(lane, draft)
+    if now is None or new is None:
+        return []
+    out = ["the operator flagged this text, and the reply is the same text"] * (stated(lane, stored) == "flagged_for_rewrite" and fingerprint(now) == fingerprint(new))
+    kept = set(strings(_text_only(new)))
+    for f in errors(lane, slug, stored):
+        said = {s for s in strings(_text_only(now)) if plain(f["quote"]) in plain(s)}
+        if said and said <= kept:
+            out.append(f"the review found this error, and the reply still has it: {f['code']}: {f['quote']} -> {f['fix']}")
+    return out
 
 
 def status(lane, slug, entry):

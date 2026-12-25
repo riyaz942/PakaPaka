@@ -110,8 +110,10 @@ def _word_marks(item, data, words, first, starters, spellings):
             yield "regenerate-starter-example", "; ".join(f"{ja} ({why})" for ja, why in bad.items())
     else:
         for i, e in enumerate(examples, 1):
-            for why in [w for kind, w in stored_problems(e, item) if kind == "grammar"]:
-                yield "regenerate-later-grammar", f"example {i} {why}"
+            linked = any(words[s]["level"] > item["level"] for s in e.get("vocabulary_slugs", []) if s in words)  # _example_marks says it
+            for kind, why in stored_problems(e, item):
+                if kind == "grammar" or (kind == "word" and not linked):
+                    yield f"regenerate-later-{kind}", f"example {i} {why}"
     if bad := rejected_tags(_stories(item), item["primary_form"], data.rejected):
         yield "regenerate-wrong-part", f"the card of the kanji rejects {', '.join(bad)}"
     for t in sorted(_pointers(item, spellings)):
@@ -371,7 +373,7 @@ def load_data() -> Data:
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--release", action="store_true", help="exit 1 when one check is not zero")
-    ap.add_argument("--db", type=Path, default=SEED, help="the compiled curriculum to compare; default: the file that a release publishes")
+    ap.add_argument("--db", type=Path, default=SEED, help="the compiled curriculum to compare; default: the file that a release publishes. With another file, content-marks.json stays as it is")
     args = ap.parse_args(argv)
     from wordlist.build import build, load_sources
     from wordlist.cues import load_cues
@@ -384,10 +386,11 @@ def main(argv=None):
     gate = {**content_gate(data, marks), **decision_gate(read("jlpt_exceptions.json"), got.missing, data.manifest, cues),
             **list_gate(got, src.tagger, ladder, data.items, cues), "levels with other counts in the compiled curriculum": database_problems(data.items, args.db),
             "grammar points whose sentences fail the pool check": [f"{slug}: {errors[0]}" for slug, errors in check_grammar_pool.check_level().items() if errors]}
-    OUT.write_text(json.dumps({"_about": "Written by reports/content_marks.py. Do not edit.", "marks": marks,
-                               "gate": [{"check": name, "count": len(found), "examples": found[:20]} for name, found in gate.items()],
-                               "tables": [*review_tables(got, src.tagger, ladder, cues), retired_parts(data)]},
-                              ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if args.db == SEED:  # the report in git is about the file that a release publishes
+        OUT.write_text(json.dumps({"_about": "Written by reports/content_marks.py. Do not edit.", "marks": marks,
+                                   "gate": [{"check": name, "count": len(found), "examples": found[:20]} for name, found in gate.items()],
+                                   "tables": [*review_tables(got, src.tagger, ladder, cues), retired_parts(data)]},
+                                  ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for kind in (*FOLDER, "passage"):
         print(f"{kind}: " + ", ".join(f"{m} {n}" for m, n in Counter(m["mark"] for k, m in marks.items() if k.startswith(kind + ":")).most_common()))
     return finish(gate, args.release)

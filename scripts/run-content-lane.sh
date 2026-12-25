@@ -168,7 +168,10 @@ for ((level = first; level <= last; level++)); do
       done) echo "   level $level is done"; break ;;
       more) [ "$head_before" != "$(git rev-parse HEAD)" ] \
               || stop "level $level session $session said more but made no commit. Read $log"
+            before="$left"
             left="$(remaining "$level")" || stop "could not count the items left at level $level (see the error above)"
+            [ "$left" -lt "$before" ] \
+              || stop "level $level session $session made a commit, but $left item(s) are left and $before were left before it. The next session would do the same work again. Read $log"
             [ "$left" != 0 ] \
               || stop "level $level session $session said more, but lane_remaining.py counts 0 items left. They must use the same selection" ;;
       *)    stop "level $level session $session gave no LEVEL_STATUS line. Read $log" ;;

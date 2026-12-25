@@ -40,7 +40,7 @@ BUILD_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BUILD_DIR)
 
 import furigana as furigana_lib  # noqa: E402
-from generate_content import check_grammar_pool, context, example_context, grammar_detect, level_check  # noqa: E402
+from generate_content import check_grammar_pool, context, example_context, grammar_detect, level_check, reviews  # noqa: E402
 from generate_content import spans as spans_lib  # noqa: E402
 from generate_content.validate_drafts import _known_readings  # noqa: E402
 from levels import MAX_LEVEL  # noqa: E402
@@ -162,6 +162,30 @@ def _potential_forms(text, words):
                 yield verb
 
 
+#: Parts of speech that can be a word of the list. A particle, an ending, a prefix or a suffix is grammar.
+WORD_POS = level_check.CONTENT_POS | {"代名詞", "連体詞", "接続詞", "感動詞"}
+
+
+@functools.lru_cache(maxsize=None)
+def _first_level(version):
+    out = {}
+    for v in _all_words(version).values():
+        out[v["primary_form"]] = min(v["level"], out.get(v["primary_form"], v["level"]))
+    return out
+
+
+def words_above(text, form, level):
+    """The words of the list in `text` that the learner meets after `level`, as "form (level N)", linked or not. level_check
+    lets a pronoun and its allowlist (もう, よく) through at every level, because a passage needs them for its grammar."""
+    _, index, patterns, _ = _at_level(level)
+    first, out = _first_level(context.version("vocabulary")), {}
+    for t in spans_lib.tokens_with_offsets(text):
+        base = t["orth_base"] or t["surface"]
+        if t["pos1"] in WORD_POS and t["pos2"] != "固有名詞" and first.get(base, 0) > level and base != form and base not in index and base not in patterns:
+            out[f"{base} (level {first[base]})"] = True
+    return list(out)
+
+
 def grammar_above(sentence, level):
     """The grammar points of a sentence that the learner meets after `level`, as "form (slug)". A verb such as 変える looks
     like a potential form to the detector; a point that the dictionary form of the word shows too is the word itself."""
@@ -190,7 +214,8 @@ def stored_problems(sentence, item, starters=()):
     forms, index, patterns, _ = _at_level(level)
     everything = _all_words(context.version("vocabulary"))
     slugs = sentence.get("vocabulary_slugs", [])
-    late = [f"{everything[s]['primary_form']} (level {everything[s]['level']})" for s in slugs if s in everything and s not in forms]
+    late = list(dict.fromkeys([*(f"{everything[s]['primary_form']} (level {everything[s]['level']})" for s in slugs if s in everything and s not in forms),
+                               *words_above(jp, item["primary_form"], level)]))
     unlinked = [] if late else level_check.find_violations(jp, index, {item["primary_form"]} | patterns)
     return ([("link", f"links {s}, which left the list") for s in slugs if s not in everything]
             + [("word", f"uses {', '.join(late or unlinked)}")] * bool(late or unlinked)
@@ -199,12 +224,14 @@ def stored_problems(sentence, item, starters=()):
 
 def split_set(item, entry, findings=(), starters=()):
     """(slots, replace) of the stored set: `slots` has None where a new sentence must come, `replace` is [(sentence, why)].
-    The operator flags a whole set; a reviewer quotes one sentence."""
-    flagged = (entry or {}).get("_meta", {}).get("review_status") == "flagged_for_rewrite" and not findings
+    The operator flags a whole set; a reviewer quotes one sentence. A quote that is in no sentence is about the whole set."""
+    flagged = (entry or {}).get("_meta", {}).get("review_status") == "flagged_for_rewrite"
+    sentences = (entry or {}).get("example_sentences") or []
+    quoted = lambda f, s: any(reviews.plain(f["quote"]) in reviews.plain(s[k]) for k in ("japanese", "english"))  # noqa: E731
     slots, replace = [], []
-    for s in (entry or {}).get("example_sentences") or []:
+    for s in sentences:
         why = [w for _, w in stored_problems(s, item, starters)]
-        why += [f"{f['code']}: {f['quote']} -> {f['fix']}" for f in findings if f["quote"] in s["japanese"] or f["quote"] in s["english"]]
+        why += [f"{f['code']}: {f['quote']} -> {f['fix']}" for f in findings if quoted(f, s) or not any(quoted(f, x) for x in sentences)]
         why += ["the operator flagged this set"] * flagged
         slots.append(None if why else s)
         if why:
@@ -283,6 +310,9 @@ def validate_draft(kind, slug, draft, ctx=None):
         above = grammar_above(sentence, ctx["level"])
         if above:
             errors.append(f"example_sentences[{i}] ({jp}): grammar above level {ctx['level']}: {', '.join(above)}")
+        late = words_above(jp, ctx["form"], ctx["level"])
+        if late:
+            errors.append(f"example_sentences[{i}] ({jp}): words above level {ctx['level']}: {', '.join(late)}")
         violations = level_check.find_violations(jp, ctx["allowed_index"], ctx["extra_allowed"])
         if violations:
             errors.append(

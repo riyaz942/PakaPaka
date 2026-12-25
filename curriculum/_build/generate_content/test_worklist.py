@@ -3,7 +3,7 @@ import copy
 import unittest
 from unittest import mock
 
-from generate_content import lane_remaining, reviews, worklist
+from generate_content import generate_examples, generate_mnemonics, generate_pool, lane_remaining, reviews, tatoeba, worklist
 
 REAL = {lane: reviews.entries(lane) for lane in reviews.LANES}
 GOOD = {"japanese": "これは本です。", "english": "This is a book.", "vocabulary_slugs": ["kore", "hon"]}
@@ -18,7 +18,8 @@ class WorklistTest(unittest.TestCase):
     def setUp(self):
         self.now = copy.deepcopy(REAL)
         self.records = {}
-        for patch in (mock.patch.object(reviews, "entries", side_effect=lambda lane: self.now[lane]), mock.patch.object(reviews, "load", side_effect=lambda: self.records)):
+        for patch in (mock.patch.object(reviews, "entries", side_effect=lambda lane: self.now[lane]), mock.patch.object(reviews, "load", side_effect=lambda: self.records),
+                      mock.patch.object(tatoeba, "style_anchors", return_value=[])):  # only prompts need them, and the file is large
             patch.start()
             self.addCleanup(patch.stop)
 
@@ -52,12 +53,46 @@ class WorklistTest(unittest.TestCase):
         """The lanes write the content files; items.json still has the old text. The list reads the content files."""
         self.now["examples"]["hon"] = {"example_sentences": [GOOD, {**GOOD, "japanese": "本ですか。"}], "_meta": {"review_status": "draft"}}
         self.assertNotIn("hon", worklist.open_slugs("examples", [1]))
-        kanji = next(s for s in worklist.open_slugs("kanji", range(1, 11)) if self.now["kanji"][s].get("meaning_mnemonic"))
-        level = worklist.level_of("kanji", kanji)
+        kanji, level = "meet", worklist.level_of("kanji", "meet")
+        self.now["kanji"][kanji] = {"meaning_mnemonic": "An old <radical>story</radical>.", "_meta": {"review_status": "flagged_for_rewrite"}}
+        self.assertIn(kanji, worklist.open_slugs("kanji", [level]))
         parts = worklist.marks_data().parts[kanji]
         self.now["kanji"][kanji] = {"meaning_mnemonic": " ".join(f"<radical>{p['meaning']}</radical>" for p in parts) + f" <kanji>{worklist.item('kanji', kanji)['meaning']}</kanji>",
                                     "_meta": {"review_status": "draft"}}
         self.assertNotIn(kanji, worklist.open_slugs("kanji", [level]))
+
+    def test_the_gate_of_each_lane_refuses_the_text_of_an_open_item(self):
+        """Else the lane writes the text, the item stays open, and the runner pays for the same item again and again."""
+        gates = {"pool": generate_pool.entry_errors, "examples": lambda slug, e: generate_examples.entry_errors("vocab", slug, e)}
+        for lane in ("radical", "kanji", "vocab", "grammar", "examples", "pool"):
+            gate = gates.get(lane) or (lambda slug, e, lane=lane: generate_mnemonics.entry_errors(lane, slug, e))
+            for slug in worklist.open_slugs(lane, [1, 2]):
+                entry = self.now[lane].get(slug)
+                if reviews.content(lane, entry):
+                    with self.subTest(lane=lane, slug=slug):
+                        self.assertTrue(gate(slug, entry))
+
+    def test_a_flagged_text_does_not_pass_the_gate_again(self):
+        for lane, slug, gate in (("pool", "wa-topic", generate_pool.entry_errors), ("vocab", "hon", lambda s, e: generate_mnemonics.entry_errors("vocab", s, e)),
+                                 ("examples", "sensei", lambda s, e: generate_examples.entry_errors("vocab", s, e))):
+            self.now[lane][slug]["_meta"] = {"review_status": "flagged_for_rewrite"}
+            with self.subTest(lane=lane):
+                self.assertTrue(any("flagged" in e for e in gate(slug, self.now[lane][slug])))
+
+    def test_an_error_and_a_flag_of_a_whole_set_open_every_sentence(self):
+        two = {**GOOD, "japanese": "本ですか。", "english": "Is it a book?"}
+        self.now["examples"]["hon"] = {"example_sentences": [GOOD, two], "_meta": {"review_status": "flagged_for_rewrite"}}
+        self.reads("ai", "examples", "hon", errors=[{"code": "N", "quote": "a book?", "fix": "x"}])
+        self.assertEqual(len(self.why("examples", "hon", 1)), 2)
+        self.now["examples"]["hon"]["_meta"] = {"review_status": "draft"}
+        self.assertEqual(len(self.why("examples", "hon", 1)), 1)
+
+    def test_a_quote_with_other_spaces_still_opens_the_set(self):
+        self.now["examples"]["hon"] = {"example_sentences": [GOOD], "_meta": {"review_status": "draft"}}
+        for quote in ("This  is a book.", "これは 本です。", "not in the set"):
+            self.reads("ai", "examples", "hon", errors=[{"code": "N", "quote": quote, "fix": "x"}])
+            with self.subTest(quote=quote):
+                self.assertEqual(len(self.why("examples", "hon", 1)), 1)
 
     def test_the_slugs_come_in_ladder_order(self):
         slugs = worklist.open_slugs("examples", [2, 1])

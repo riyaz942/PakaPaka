@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { leastReviewed } from './reviewRecords.js';
+import { FILES, type Lane, leastReviewed, TEXTS } from './reviewRecords.js';
 import type { ContentType, ReviewStatus } from './types.js';
 
 /**
@@ -316,20 +316,7 @@ export function persistGrammarMnemonicReviewStatus(
       errors: [`${slug} has no entry in curriculum/grammar/mnemonics.json — generate its mnemonic first.`],
     };
   }
-  const entry = { ...file[slug] };
-  const meta = { ...((entry._meta as Record<string, unknown>) ?? {}) };
-  if (reviewStatus === 'none') {
-    delete meta.review_status;
-  } else {
-    meta.review_status = reviewStatus;
-  }
-  if (Object.keys(meta).length > 0) {
-    entry._meta = meta;
-  } else {
-    delete entry._meta;
-  }
-  file[slug] = entry;
-  writeJsonFile(filePath, file);
+  writeStatus(filePath, slug, reviewStatus);
   return { ok: true };
 }
 
@@ -363,62 +350,79 @@ export function checkReviewStatusTarget(
   return [];
 }
 
+/** Sets `_meta.review_status` of one entry; 'none' clears it. */
+function writeStatus(filePath: string, slug: string, reviewStatus: ReviewStatus): void {
+  const file = readJsonFile<SidecarFile>(filePath, {});
+  const entry = { ...(file[slug] ?? {}) };
+  const meta = { ...((entry._meta as Record<string, unknown>) ?? {}) };
+  if (reviewStatus === 'none') {
+    delete meta.review_status;
+  } else {
+    meta.review_status = reviewStatus;
+  }
+  if (Object.keys(meta).length > 0) {
+    entry._meta = meta;
+  } else {
+    delete entry._meta;
+  }
+  file[slug] = entry;
+  writeJsonFile(filePath, file);
+}
+
 /**
- * Writes a review-status flip to the sidecar(s) generate.py reads it back from.
- * A vocabulary item can carry both a mnemonic and an examples sidecar,
- * and generate.py keeps the least-reviewed of the two, so a flip has to reach
- * every sidecar that holds the item. 'none' clears the status instead.
+ * Writes a review-status flip to the content file(s) that the lanes and generate.py
+ * read it back from. With `text` it is the status of that one text: a flag of the
+ * example sentences must not cost the story. Without it, it reaches every text that
+ * the item has (a word: story and examples; a grammar point: lesson and sentences;
+ * a grammar story has its own function above). 'none' clears the status instead.
  */
 export function persistReviewStatus(
   repoRoot: string,
   type: ContentType,
   slug: string,
   reviewStatus: ReviewStatus,
+  text?: Lane,
 ): PersistResult {
   const blocked = checkReviewStatusTarget(repoRoot, type, slug, reviewStatus);
   if (blocked.length > 0) {
     return { ok: false, errors: blocked };
   }
+  if (text && !TEXTS[type]?.includes(text)) {
+    return { ok: false, errors: [`${slug}: a ${type} item has no text "${text}"`] };
+  }
   if (type === 'reading') {
     return { ok: true }; // its review is only a record (reviewRecords.ts)
   }
+
+  const has = (filePath: string) => readJsonFile<SidecarFile>(filePath, {})[slug] !== undefined;
+  const fileOf = (lane: Lane) => path.join(repoRoot, 'curriculum', FILES[lane]!);
+  if (text && text !== 'lesson') {
+    if (!has(fileOf(text))) {
+      return { ok: false, errors: [`${slug} has no entry in curriculum/${FILES[text]}: there is no text to review.`] };
+    }
+    writeStatus(fileOf(text), slug, reviewStatus);
+    return { ok: true };
+  }
   if (type === 'grammar') {
-    return persistGrammarReviewStatus(repoRoot, slug, reviewStatus);
+    const lesson = persistGrammarReviewStatus(repoRoot, slug, reviewStatus);
+    if (lesson.ok && !text && has(fileOf('pool'))) {
+      writeStatus(fileOf('pool'), slug, reviewStatus);
+    }
+    return lesson;
   }
 
-  const kinds: SidecarKind[] = HAS_EXAMPLES_SIDECAR[type]
-    ? ['mnemonics', 'examples']
-    : ['mnemonics'];
-
-  const files = kinds.map((kind) => {
-    const filePath = sidecarPath(repoRoot, type, kind);
-    return { filePath, file: readJsonFile<SidecarFile>(filePath, {}) };
-  });
+  const files = [sidecarPath(repoRoot, type, 'mnemonics')];
+  if (HAS_EXAMPLES_SIDECAR[type]) files.push(sidecarPath(repoRoot, type, 'examples'));
 
   // An item with no sidecar entry at all (its prose comes from the dataset, or
   // it is a skeleton) still gets one: an entry carrying only `_meta` is how
   // generate.py records a review with nothing generated to attach it to.
-  const targets = files.filter(({ file }) => file[slug] !== undefined);
+  const targets = files.filter(has);
   if (targets.length === 0 && reviewStatus !== 'none') {
     targets.push(files[0]);
   }
-
-  for (const { filePath, file } of targets) {
-    const entry = { ...(file[slug] ?? {}) };
-    const meta = { ...((entry._meta as Record<string, unknown>) ?? {}) };
-    if (reviewStatus === 'none') {
-      delete meta.review_status;
-    } else {
-      meta.review_status = reviewStatus;
-    }
-    if (Object.keys(meta).length > 0) {
-      entry._meta = meta;
-    } else {
-      delete entry._meta;
-    }
-    file[slug] = entry;
-    writeJsonFile(filePath, file);
+  for (const filePath of targets) {
+    writeStatus(filePath, slug, reviewStatus);
   }
-
   return { ok: true };
 }

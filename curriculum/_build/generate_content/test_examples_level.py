@@ -27,6 +27,10 @@ def words(level):
     return sorted((w for w in context.load_vocab() if w["level"] == level), key=lambda w: w["sort_order"])
 
 
+def word(slug):
+    return next(w for w in context.load_vocab() if w["slug"] == slug)
+
+
 class LookAheadTest(unittest.TestCase):
     def test_no_word_of_the_next_level(self):
         self.assertEqual(ec.vocab_context(words(5)[-1]["slug"])["later"], [])
@@ -41,6 +45,18 @@ class GrammarTest(unittest.TestCase):
         # 本 is a word of level 1; 〜ます comes in level 2 and を too
         self.assertTrue(any("grammar above level 1" in e for e in self.errors("hon", sentence("これは本です。", "kore", "hon"), sentence("本を買いますか。", "hon"))))
         self.assertEqual(self.errors("hon", sentence("これは本です。", "kore", "hon"), sentence("本ですか。", "hon")), [])
+
+    def test_a_word_above_the_level_is_rejected_also_without_its_link(self):
+        """The reply that leaves out the slug of 彼女 is no repair."""
+        for text, late in (("彼女のお茶ですか。", "彼女 (level 5)"), ("ここのお茶です。", "ここ (level 2)"), ("どこのお茶ですか。", "どこ (level 2)")):
+            with self.subTest(text=text):
+                self.assertIn(late, " ".join(self.errors("ocha", sentence(text, "ocha"), sentence("お茶です。", "ocha"))))
+        stored = ve.stored_problems(sentence("よくお茶ですか。", "ocha"), word("ocha"))
+        self.assertIn("よく (level 10)", " ".join(why for _, why in stored))
+
+    def test_a_noun_that_is_the_stem_of_a_later_word_is_not_the_verb(self):
+        """読み is a level 9 word; 読みます is a form of 読む, level 4."""
+        self.assertNotIn("読み", " ".join(why for _, why in ve.stored_problems(sentence("私は本を読みます。", "watashi", "hon", "yomu"), word("yomu"))))
 
     def test_a_verb_that_only_looks_like_a_potential_form_passes(self):
         later = ve.grammar_above(sentence("仕事を変えます。", "shigoto", "kaeru-change"), 3)

@@ -34,7 +34,7 @@ export function TypeSection({
   showReadings,
   onChanged,
 }: {
-  item: Pick<ItemDetailResponse, 'type' | 'raw' | 'slug' | 'mnemonicReviewStatus'>;
+  item: Pick<ItemDetailResponse, 'type' | 'raw' | 'slug' | 'mnemonicReviewStatus' | 'textStatuses'>;
   showReadings: boolean;
   onChanged: () => void;
 }) {
@@ -44,7 +44,15 @@ export function TypeSection({
     case 'kanji':
       return <KanjiDetail raw={item.raw as unknown as KanjiRaw} showReadings={showReadings} />;
     case 'vocabulary':
-      return <VocabularyDetail raw={item.raw as unknown as VocabRaw} showReadings={showReadings} />;
+      return (
+        <VocabularyDetail
+          raw={item.raw as unknown as VocabRaw}
+          showReadings={showReadings}
+          slug={item.slug}
+          textStatuses={item.textStatuses}
+          onChanged={onChanged}
+        />
+      );
     case 'grammar':
       return (
         <GrammarDetail
@@ -52,6 +60,7 @@ export function TypeSection({
           showReadings={showReadings}
           slug={item.slug}
           mnemonicReviewStatus={item.mnemonicReviewStatus}
+          textStatuses={item.textStatuses}
           onChanged={onChanged}
         />
       );

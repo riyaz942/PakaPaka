@@ -25,7 +25,7 @@ sys.path.insert(0, BUILD_DIR)
 
 import generate  # noqa: E402
 from generate_content import check_grammar_pool as pool_check  # noqa: E402
-from generate_content import context  # noqa: E402
+from generate_content import context, reviews  # noqa: E402
 from generate_content.generate_examples import _first_json_object  # noqa: E402
 from levels import MAX_LEVEL  # noqa: E402
 
@@ -100,10 +100,45 @@ def _read(name):
         return f.read()
 
 
-def _current_sentences(item):
-    errors = pool_check.check_point(item)
+def link_errors(slug, sentences):
+    """The marks regenerate-later-word and regenerate-retired-link of reports/content_marks.py open a point, so ingest refuses them."""
+    words, level = {v["slug"]: v for v in context.load_vocab()}, context.grammar_item(slug)["level"]
+    out = []
+    for s in sentences:
+        gone = [v for v in s["vocabulary_slugs"] if v not in words]
+        late = [f"{words[v]['primary_form']} (level {words[v]['level']})" for v in s["vocabulary_slugs"] if v in words and words[v]["level"] > level]
+        out += [f"{s['japanese']} — links {v}, which is not in the list" for v in gone]
+        out += [f"{s['japanese']} — uses {', '.join(late)}, and the point is level {level}"] * bool(late)
+    return out
+
+
+def entry_errors(slug, entry):
+    """Everything that ingest asks of the sentences and meanings of a point."""
+    if errors := reply_errors(entry):
+        return errors
+    pool_entry = {k: entry[k] for k in ("accepted_meanings", "sentences")}
+    errors = link_errors(slug, entry["sentences"])
+    try:
+        errors += pool_check.check_point(generate.build_grammar_point(slug, pool_entry, waiting=()))
+    except (ValueError, KeyError) as error:
+        errors.append(str(error))
+    return errors + reviews.unrepaired("pool", slug, reviews.entries("pool").get(slug), pool_entry)
+
+
+def _current_sentences(slug):
+    """Each sentence of now with PASS or what is wrong, from the pool file, or from the item for a point with no entry."""
+    entry = reviews.entries("pool").get(slug)
+    sentences = entry["sentences"] if entry else context.grammar_item(slug).get("example_sentences", [])
+    errors = link_errors(slug, sentences)
+    errors += pool_check.check_point(generate.build_grammar_point(slug, entry) if entry else context.grammar_item(slug))
+    found = reviews.errors("pool", slug, entry) if entry else []
+    quoted = lambda f, s: any(reviews.plain(f["quote"]) in reviews.plain(s[k]) for k in ("japanese", "english"))  # noqa: E731
+    errors += [f"{s['japanese']} — review {f['code']}: {f['quote']} -> {f['fix']}" for f in found for s in sentences if quoted(f, s)]
+    errors += [f"review {f['code']}: {f['quote']} -> {f['fix']}" for f in found if not any(quoted(f, s) for s in sentences)]
+    if entry and reviews.stated("pool", entry) == "flagged_for_rewrite":
+        errors.append("the operator flagged these sentences: a PASS is not enough, write the weak ones again")
     lines = []
-    for s in item.get("example_sentences", []):
+    for s in sentences:
         own = [e for e in errors if e.startswith(s["japanese"] + " — ")]
         status = "FAIL: " + "; ".join(e.split(" — ", 1)[1] for e in own) if own else "PASS"
         lines.append(f"- {s['japanese']} — {s['english']} [{status}]")
@@ -131,7 +166,7 @@ def prompt_text(slug, validator_errors=None):
             .replace("{{ACCEPTED_FORMS}}", "、".join(item["accepted_forms"]))
             .replace("{{FAMILY}}", item.get("family") or "(none)")
             .replace("{{FAMILY_POINTS}}", context.format_grammar_list(family))
-            .replace("{{CURRENT_SENTENCES}}", _current_sentences(item))
+            .replace("{{CURRENT_SENTENCES}}", _current_sentences(slug))
             .replace("{{ALLOWED_VOCAB}}",
                      context.format_vocab_list(context.allowed_vocab_for(slug)))
             .replace("{{EARLIER_GRAMMAR}}", context.format_grammar_list(earlier))
@@ -177,15 +212,7 @@ def cmd_ingest(args):
         raise SystemExit(f"no reply at {reply_path}")
     with open(reply_path, encoding="utf-8") as f:
         reply = _first_json_object(f.read())
-    errors = reply_errors(reply)
-    if not errors:
-        pool_entry = {"accepted_meanings": reply["accepted_meanings"],
-                      "sentences": reply["sentences"]}
-        try:
-            item = generate.build_grammar_point(args.slug, pool_entry)
-            errors = pool_check.check_point(item)
-        except (ValueError, KeyError) as error:
-            errors = [str(error)]
+    errors = entry_errors(args.slug, reply)
     if errors:
         with open(prompt_path, "w", encoding="utf-8") as f:
             f.write(prompt_text(args.slug, errors))

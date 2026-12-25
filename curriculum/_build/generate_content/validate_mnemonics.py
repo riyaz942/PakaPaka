@@ -582,19 +582,20 @@ def _look_alike_errors(field, text, ctx, own_form, extra_allowed_forms=()):
 def _meaning_words(synonyms):
     """Lowercase content words drawn from a component/kanji's meaning synonyms,
     with parenthetical position qualifiers (e.g. "(left)") dropped. A component
-    counts as referenced if ANY of these words appears in the story."""
+    counts as referenced if ANY of these words appears in the story. "I" is
+    the one word of one letter that is a meaning (私, 俺)."""
     words = set()
     for syn in synonyms:
         syn = re.sub(r"\([^)]*\)", " ", syn).lower()
         for w in _WORD_SPLIT_RE.findall(syn):
-            if len(w) >= 2:
+            if len(w) >= 2 or w == "i":
                 words.add(w)
     return words
 
 
 def _references(text, words):
     lowered = text.lower()
-    return any(re.search(rf"\b{re.escape(w)}", lowered) for w in words)
+    return any(re.search(rf"\b{re.escape(w)}" + r"\b" * (len(w) == 1), lowered) for w in words)
 
 
 def radical_tags_outside_parts(mnemonic, part_meanings):
@@ -607,10 +608,25 @@ def radical_tags_outside_parts(mnemonic, part_meanings):
 SMALL_WORDS = set("to be the an of in on for or and with at by from as something someone one".split())
 
 
+def _simple(text):
+    return " ".join(re.sub(r"\([^)]*\)", " ", text).lower().split())
+
+
+def senses(meaning):
+    """The meanings of a card, without the notes in brackets: "I / me (male)" -> i, me."""
+    return [s for s in map(_simple, re.sub(r"\([^)]*\)", " ", meaning).split("/")) if s]
+
+
+def _names(tagged, meanings):
+    """Whether a tagged text names one of the meanings: a whole one ("2nd", "to be"), or a word of it that is not small."""
+    words = _meaning_words(meanings)
+    return _simple(tagged) in meanings or _references(tagged, words - SMALL_WORDS or words)
+
+
 def names_the_card(texts, meaning, tag):
     """A story for "to see" still fits the card "to see / watch": it lands on a word that the card shows."""
-    named, words = [t for text in texts for t in _tagged_spans(text or "", tag)], _meaning_words([meaning])
-    return bool(named) and all(_references(t, words - SMALL_WORDS or words) for t in named)
+    named = [t for text in texts for t in _tagged_spans(text or "", tag)]
+    return bool(named) and all(_names(t, senses(meaning)) for t in named)
 
 
 def rejected_names():
@@ -626,12 +642,14 @@ def rejected_tags(texts, chars, rejected):
 
 
 def _card_errors(kind, draft, ctx):
-    """A fresh story lands on a word of its card and calls no kanji by a rejected name. reports/content_marks.py marks a
-    stored story by the same two rules, so a story that passes here is not selected again."""
+    """A fresh story lands on the first meaning of its card and calls no kanji by a rejected name. For a stored story
+    reports/content_marks.py asks less (a word of the card), so a story that passes here is not selected again."""
     form, tag = ctx.get("char") or ctx["form"], "vocabulary" if kind == "vocab" else kind
-    errors = []
-    if not names_the_card([draft.get("mnemonic_text"), draft.get("meaning_mnemonic")], ctx["meaning"], tag):
+    errors, texts = [], [draft.get("mnemonic_text"), draft.get("meaning_mnemonic")]
+    if not names_the_card(texts, ctx["meaning"], tag):
         errors.append(f"the story must land on a word that the card shows: wrap a word of “{ctx['meaning']}” in <{tag}>...</{tag}>, and nothing else")
+    elif not any(_names(t, senses(ctx["meaning"])[:1]) for text in texts for t in _tagged_spans(text or "", tag)):
+        errors.append(f"the story must land on the first meaning of the card, “{senses(ctx['meaning'])[0]}”: wrap it in <{tag}>...</{tag}>")
     if bad := rejected_tags([draft.get("meaning_mnemonic"), draft.get("reading_mnemonic")], form, rejected_names()):
         errors.append(f"the card of the kanji rejects the name {', '.join(bad)}; use a meaning that the card shows")
     return errors

@@ -791,12 +791,12 @@ def _cloze_derived_examples(g, known_vocab_forms):
 
 def _build_grammar_level(label, grammar_entries, vocab_forms, known_readings=None,
                          all_grammar_slugs=(), known_vocab_forms=None, pool_entries=None,
-                         mnemonic_entries=None):
+                         mnemonic_entries=None, waiting=None):
     errors = []
     items = []
     forms = known_vocab_forms or {}
     known_slugs = {g["slug"] for g in grammar_entries} | set(all_grammar_slugs)
-    draft = draft_ids()
+    draft = draft_ids() if waiting is None else waiting
     for slug in mnemonic_entries or {}:
         if slug not in known_slugs:
             errors.append(f"grammar mnemonic sidecar has an entry for unknown slug '{slug}'")
@@ -1108,9 +1108,11 @@ def _known(words, level):
     return _first_words_first(v for v in words if v["slug"] in at_or_below)
 
 
-def build_grammar_point(slug, pool_entry):
+def build_grammar_point(slug, pool_entry, waiting=None):
     """One grammar item as generate would write it with `pool_entry` in the
-    sidecar. The content lane validates this before writing anything."""
+    sidecar. The content lane validates this before writing anything. The
+    draft ids (`waiting`) are places in the stored entry; for a new entry
+    pass (), or a new sentence at the place of an old one is left out."""
     inputs = _grammar_inputs()
     entries = [g for g in inputs["grammar"] if g["slug"] == slug]
     if not entries:
@@ -1123,6 +1125,7 @@ def build_grammar_point(slug, pool_entry):
         known_vocab_forms={v["slug"]: v["form"] for v in known},
         pool_entries={slug: pool_entry},
         mnemonic_entries=_load_sidecar(GRAMMAR_MNEMONICS_PATH),
+        waiting=waiting,
     )["items"][0]
     return _with_level(item, ladder, _global_order(ladder))
 

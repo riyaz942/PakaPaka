@@ -13,7 +13,7 @@ import {
   persistItemEdit,
   persistReviewStatus,
 } from './sidecar.js';
-import { openReviews } from './reviewRecords.js';
+import { type Lane, openReviews } from './reviewRecords.js';
 import type { ContentType, ReviewStatus } from './types.js';
 
 const DIR_BY_TYPE: Record<ContentType, { dir: string; arrayKey: 'items' | 'passages' }> = {
@@ -177,6 +177,7 @@ export function updateReviewStatus(
   type: ContentType,
   slug: string,
   reviewStatus: ReviewStatus,
+  text?: Lane,
 ): SaveResult {
   const curriculumDir = path.join(repoRoot, 'curriculum');
   const opened = openLevelFile(curriculumDir, type);
@@ -195,7 +196,7 @@ export function updateReviewStatus(
     return { ok: false, errors };
   }
 
-  const persisted = persistReviewStatus(repoRoot, type, slug, reviewStatus);
+  const persisted = persistReviewStatus(repoRoot, type, slug, reviewStatus, text);
   if (!persisted.ok) {
     return persisted;
   }
@@ -203,7 +204,7 @@ export function updateReviewStatus(
   // The row carries what generate.py writes: the least reviewed of its texts, and
   // "reviewed" only with a record. Anything else fails CI's regeneration check.
   const reviews = openReviews(repoRoot);
-  reviews.setHuman([{ type, slug }], reviewStatus === 'reviewed');
+  reviews.setHuman([{ type, slug }], reviewStatus === 'reviewed', text);
   applyReviewStatus(type, rows[index], reviews.status(type, slug));
   writeLevelFile(filePath, file);
   reload(repoRoot);
@@ -243,7 +244,7 @@ export function updateGrammarMnemonicReviewStatus(
     return persisted;
   }
   const reviews = openReviews(repoRoot);
-  reviews.setHuman([{ type: 'grammar', slug }], reviewStatus === 'reviewed', true);
+  reviews.setHuman([{ type: 'grammar', slug }], reviewStatus === 'reviewed', 'grammar');
   applyReviewStatus('grammar', rows[index], reviews.status('grammar', slug));
   writeLevelFile(filePath, file);
   reload(repoRoot);

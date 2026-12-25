@@ -24,6 +24,7 @@ from generate_content import context  # noqa: E402
 from generate_content import generate_mnemonics as gm  # noqa: E402
 from generate_content import mnemonic_context as mc  # noqa: E402
 from generate_content import reviews, worklist  # noqa: E402
+from generate_content import validate_mnemonics as vm  # noqa: E402
 from generate_content.validate_mnemonics import validate_draft  # noqa: E402
 
 PAIN_DRAFT = {
@@ -151,9 +152,39 @@ class LaneTest(unittest.TestCase):
         with mock.patch.object(worklist, "open_slugs", return_value=[]):
             gm.require_ready_parts("kanji", ["company"])
 
+    def test_a_part_brings_its_story_of_now(self):
+        """A run can stop after the kanji and before generate.py; the word must not continue the old story."""
+        real = reviews.entries
+        for lane, slug, context_of, item, field in (("radical", "kuchi", mc.kanji_context, "language", "image"), ("kanji", "weekday", mc.vocab_context, "getsuyoubi", "meaning_mnemonic")):
+            new = {**real(lane), slug: {reviews.STORY_FIELD[lane]: "The story of now."}}
+            with self.subTest(lane=lane), mock.patch.object(reviews, "entries", side_effect=lambda name, lane=lane, new=new: new if name == lane else real(name)):
+                self.assertEqual([c[field] for c in context_of(item)["components"] if c["slug"] == slug], ["The story of now."])
+
+    def test_a_story_may_land_on_every_first_meaning(self):
+        """"I" has one letter, "2nd" a number, "a.m." only short parts. No card may have a meaning that the gate refuses."""
+        for kind, folder in (("radical", "radicals"), ("kanji", "kanji"), ("vocab", "vocabulary")):
+            tag = "vocabulary" if kind == "vocab" else kind
+            for i in mc.load_items(folder):
+                first = vm.senses(i["meaning"])[0]
+                story = {"mnemonic_text" if kind == "radical" else "meaning_mnemonic": f"It is <{tag}>{first}</{tag}>."}
+                errors = vm._card_errors(kind, story, {"form": i["primary_form"], "char": i["primary_form"], "meaning": i["meaning"]})
+                self.assertEqual(errors, [], (kind, i["slug"]))
+
+    def test_a_story_that_lands_only_on_a_second_meaning_is_refused(self):
+        ctx = {"char": "私", "form": "私", "meaning": "I / private"}
+        self.assertTrue(vm._card_errors("kanji", {"meaning_mnemonic": "It is <kanji>private</kanji>."}, ctx))
+        self.assertEqual(vm._card_errors("kanji", {"meaning_mnemonic": "<kanji>I</kanji> am <kanji>private</kanji>."}, ctx), [])
+        self.assertTrue(vm._card_errors("kanji", {"meaning_mnemonic": "It is <kanji>important</kanji>."}, ctx))  # no "I" at the start of a word
+
+    def test_the_own_meaning_can_be_one_letter(self):
+        ctx = {"meaning": "I", "meaning_synonyms": ["I"]}
+        self.assertEqual(vm._own_meaning_tag_errors("meaning_mnemonic", "It is <vocabulary>I</vocabulary>.", ctx, required=True, tag="vocabulary"), [])
+        self.assertTrue(vm._own_meaning_tag_errors("meaning_mnemonic", "It is <vocabulary>important</vocabulary>.", ctx, required=True, tag="vocabulary"))
+
     def test_the_prompt_of_a_rewrite_shows_the_text_of_today_and_what_is_wrong(self):
         entry = {"meaning_mnemonic": "An old story.", "reading_mnemonic": "A good hook.", "_meta": {}}
-        with mock.patch.object(reviews, "entries", return_value={"company": entry}), mock.patch.object(worklist, "open_items", return_value={"company": ["flagged: x"]}):
+        real = reviews.entries
+        with mock.patch.object(reviews, "entries", side_effect=lambda lane: {"company": entry} if lane == "kanji" else real(lane)), mock.patch.object(worklist, "open_items", return_value={"company": ["flagged: x"]}):
             prompt = gm._web_prompt_text("kanji", gm._context_for("kanji", "company"))
         for text in ("An old story.", "A good hook.", "flagged: x"):
             self.assertIn(text, prompt)

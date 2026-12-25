@@ -60,7 +60,7 @@ Never force a pun, and never add a second sentence just to hold a joke.
 ## The radical
 
 - Form: **{{FORM}}**
-- Meaning we teach: **{{MEANING}}** (accepted answers: {{MEANING_SYNONYMS}})
+- Meaning we teach: **{{MEANING}}** (accepted answers: {{MEANING_SYNONYMS}}). When the card shows more than one meaning, the story lands on the **first** one
 
 ## Taught radicals this radical is built from
 
@@ -161,7 +161,7 @@ The app colours the words the learner is meant to connect, so you mark them
 inline. Two tags, and nothing else:
 
 - `<radical>` wraps the word the picture resolves to — the meaning
-  “{{MEANING}}”, or whichever accepted answer you actually used. Exactly one
+  “{{MEANING}}” (the first one, when it shows more than one). Exactly one
   per field, around the meaning word itself and nothing else.
 - `<part>` wraps each part's meaning word in `mnemonic_text`, every time the
   text uses it, when this radical is a combination. The app renders parts in a
@@ -196,7 +196,7 @@ Tags and their characters do not count toward the length, and the
   exceptions.
 - A combination names **every** part listed above, each in a `<part>` tag,
   and no other radical. A single shape names no other radical.
-- The meaning “{{MEANING}}” (or one of its accepted answers) must be
+- The meaning “{{MEANING}}” (the first one, when it shows more than one) must be
   recognisable in `mnemonic_text`, inside the `<radical>` tag. That tag carries
   `form="{{FORM}}"`; the one in `image_prompt` carries no `form`. Never type the
   character into the prose itself.

@@ -1,11 +1,11 @@
 import { ExampleSentences } from '../../components/ExampleSentences';
 import { Markdown } from '../../components/Markdown';
 import { RelatedChips } from '../../components/RelatedChips';
-import { ReviewStatusControl } from '../../components/ReviewStatusControl';
+import { ReviewStatusControl, TextStatus } from '../../components/ReviewStatusControl';
 import { StatusBadge } from '../../components/StatusBadge';
 import { AnnotatedSentence, stripWordMarkers } from '../../lib/furigana';
 import { MnemonicText } from '../../lib/mnemonicTags';
-import type { ReviewStatus } from '../../types/api';
+import type { ReviewStatus, TextStatuses } from '../../types/api';
 import type { GrammarRaw } from '../../types/curriculumRaw';
 
 type Props = {
@@ -13,10 +13,11 @@ type Props = {
   showReadings: boolean;
   slug: string;
   mnemonicReviewStatus: ReviewStatus | null;
+  textStatuses: TextStatuses;
   onChanged: () => void;
 };
 
-export function GrammarDetail({ raw, showReadings, slug, mnemonicReviewStatus, onChanged }: Props) {
+export function GrammarDetail({ raw, showReadings, slug, mnemonicReviewStatus, textStatuses, onChanged }: Props) {
   const clozeVariants = [...(raw.cloze_variants ?? [])].sort(
     (a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0),
   );
@@ -79,6 +80,7 @@ export function GrammarDetail({ raw, showReadings, slug, mnemonicReviewStatus, o
       {raw.explanation_markdown ? (
         <>
           <h3 className="panel-title">Explanation</h3>
+          <TextStatus type="grammar" slug={slug} text="lesson" status={textStatuses.lesson} onChanged={onChanged} />
           <Markdown text={stripWordMarkers(raw.explanation_markdown)} />
         </>
       ) : null}
@@ -158,6 +160,7 @@ export function GrammarDetail({ raw, showReadings, slug, mnemonicReviewStatus, o
       ) : null}
 
       <h3 className="panel-title">Example sentences</h3>
+      <TextStatus type="grammar" slug={slug} text="pool" status={textStatuses.pool} onChanged={onChanged} />
       <ExampleSentences
         sentences={raw.example_sentences}
         showReadings={showReadings}

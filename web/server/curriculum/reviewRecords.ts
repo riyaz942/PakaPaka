@@ -12,7 +12,8 @@ import type { ContentType, ReviewStatus } from './types.js';
  * Studio is the only writer of a "human" record; an "ai" record stays as it is.
  */
 
-type Lane = 'radical' | 'kanji' | 'vocab' | 'examples' | 'grammar' | 'lesson' | 'pool' | 'passage';
+/** One text of an item: the lanes of reviews.py. */
+export type Lane = 'radical' | 'kanji' | 'vocab' | 'examples' | 'grammar' | 'lesson' | 'pool' | 'passage';
 type Entry = Record<string, unknown>;
 type Reading = { by: string; on: string; text: string; errors?: unknown[] };
 type Records = Record<string, { ai?: Reading; human?: Reading }>;
@@ -25,7 +26,12 @@ const LANES: Record<ContentType, readonly Lane[]> = {
   grammar: ['lesson', 'pool'],
   reading: ['passage'],
 };
-const FILES: Partial<Record<Lane, string>> = {
+/** The items with more than one text; each text has its own status and its own control. */
+export const TEXTS: Partial<Record<ContentType, readonly Lane[]>> = {
+  vocabulary: ['vocab', 'examples'],
+  grammar: ['lesson', 'grammar', 'pool'],
+};
+export const FILES: Partial<Record<Lane, string>> = {
   radical: 'radicals/mnemonics.json',
   kanji: 'kanji/mnemonics.json',
   vocab: 'vocabulary/mnemonics.json',
@@ -60,7 +66,7 @@ export function fingerprint(text: unknown): string {
 /** What a learner reads of an entry, or null when it has no text. */
 function content(lane: Lane, entry: Entry | undefined): unknown {
   if (!entry) return null;
-  if (lane === 'lesson') return entry.body;
+  if (lane === 'lesson') return { body: entry.body, caution_notes: entry.caution_notes };
   if (lane === 'examples') {
     const rows = entry.example_sentences as unknown[] | undefined;
     return rows?.length ? rows : null;
@@ -114,7 +120,13 @@ export function openReviews(repoRoot: string) {
       const match = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(fs.readFileSync(filePath, 'utf8'));
       if (!match) return undefined;
       const label = /^review_status:\s*(\S+)\s*$/m.exec(match[1])?.[1];
-      return { body: match[2].trim(), _meta: { review_status: label } };
+      const notes = /^caution_notes:\n((?:[ \t]*- .*(?:\n|$))*)/m.exec(match[1])?.[1] ?? '';
+      const caution_notes = notes
+        .split('\n')
+        .filter((line) => line.trim())
+        .map((line) => line.trim().slice(2).trim())
+        .map((note) => (note.startsWith('"') ? (JSON.parse(note) as string) : note));
+      return { body: match[2].trim(), caution_notes, _meta: { review_status: label } };
     }
     return readFile(FILES[lane]!)[slug];
   }
@@ -141,11 +153,16 @@ export function openReviews(repoRoot: string) {
       return leastReviewed(lanes.map((lane) => laneStatus(lane, slug)));
     },
 
-    /** The operator's own yes to the texts of now, or its end. Call it after the content files are written. */
-    setHuman(targets: { type: ContentType; slug: string }[], reviewed: boolean, story = false): void {
+    /** The status of each text of an item that has more than one. */
+    textStatuses(type: ContentType, slug: string): Partial<Record<Lane, ReviewStatus>> {
+      return Object.fromEntries((TEXTS[type] ?? []).map((lane) => [lane, laneStatus(lane, slug)]));
+    },
+
+    /** The operator's own yes to the texts of now, or its end: one text, or each text of the item. Call it after the content files are written. */
+    setHuman(targets: { type: ContentType; slug: string }[], reviewed: boolean, text?: Lane): void {
       const on = new Date().toLocaleDateString('sv'); // the local date as YYYY-MM-DD
       for (const { type, slug } of targets) {
-        for (const lane of story ? (['grammar'] as const) : LANES[type]) {
+        for (const lane of text ? [text] : LANES[type]) {
           const key = `${lane}:${slug}`;
           const text = content(lane, entryOf(lane, slug));
           const { human: _old, ...rest } = records[key] ?? {};

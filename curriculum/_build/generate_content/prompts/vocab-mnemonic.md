@@ -134,7 +134,7 @@ dictionary entry, replace it with the plain words underneath it.
 
 - Written form: **{{FORM}}**
 - Reading: **{{READING}}**
-- Meaning we teach: **{{MEANING}}** (accepted answers: {{MEANING_SYNONYMS}})
+- Meaning we teach: **{{MEANING}}** (accepted answers: {{MEANING_SYNONYMS}}). When the card shows more than one meaning, the story lands on the **first** one
 
 ## Word type
 

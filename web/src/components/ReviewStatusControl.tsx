@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import type { ContentType, ReviewStatus } from '../types/api';
+import type { ContentType, ReviewStatus, TextKind } from '../types/api';
+import { StatusBadge } from './StatusBadge';
 
 export const EDITABLE_STATUSES: ReviewStatus[] = ['draft', 'reviewed', 'flagged_for_rewrite', 'none'];
 
@@ -8,10 +9,12 @@ type Props = {
   slug: string;
   status: ReviewStatus;
   endpoint?: 'meta' | 'mnemonic-meta';
+  /** One text of the item. Without it the status is for all its texts. */
+  text?: TextKind;
   onChanged: () => void;
 };
 
-export function ReviewStatusControl({ type, slug, status, endpoint = 'meta', onChanged }: Props) {
+export function ReviewStatusControl({ type, slug, status, endpoint = 'meta', text, onChanged }: Props) {
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -23,7 +26,7 @@ export function ReviewStatusControl({ type, slug, status, endpoint = 'meta', onC
       const res = await fetch(`/api/item/${type}/${slug}/${endpoint}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ review_status: next }),
+        body: JSON.stringify({ review_status: next, text }),
       });
       const body = await res.json();
       if (!res.ok || body.ok === false) {
@@ -41,6 +44,8 @@ export function ReviewStatusControl({ type, slug, status, endpoint = 'meta', onC
   // Reading passages have no sidecar, so a status set here would be dropped by
   // the next generate.py run (server/curriculum/sidecar.ts refuses it too).
   const unsupported = type === 'reading';
+  // A flag makes a lane write the text again, so it is for one text, not for a word with its story and sentences.
+  const wholeItem = !text && endpoint === 'meta' && (type === 'vocabulary' || type === 'grammar');
 
   return (
     <span className="review-status-control">
@@ -54,12 +59,29 @@ export function ReviewStatusControl({ type, slug, status, endpoint = 'meta', onC
           set status…
         </option>
         {EDITABLE_STATUSES.map((s) => (
-          <option key={s} value={s}>
+          <option key={s} value={s} disabled={wholeItem && s === 'flagged_for_rewrite'}>
             {s}
           </option>
         ))}
       </select>
       {error ? <span className="panel-error edit-inline-error">{error}</span> : null}
     </span>
+  );
+}
+
+/** The status of one text, with its control, below the heading of that text. */
+export function TextStatus({
+  type,
+  slug,
+  text,
+  status,
+  onChanged,
+}: Required<Pick<Props, 'type' | 'slug' | 'text' | 'onChanged'>> & { status: ReviewStatus | undefined }) {
+  if (!status) return null;
+  return (
+    <div className="item-header__badges">
+      <StatusBadge status={status} />
+      <ReviewStatusControl type={type} slug={slug} text={text} status={status} onChanged={onChanged} />
+    </div>
   );
 }

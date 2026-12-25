@@ -5,7 +5,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 
 import { loadCurriculum } from './loader.js';
-import { fingerprint } from './reviewRecords.js';
+import { fingerprint, openReviews } from './reviewRecords.js';
 import type { ContentType, ReviewStatus } from './types.js';
 import { saveItem, updateGrammarMnemonicReviewStatus, updateReviewStatus, updateReviewStatusBulk } from './writer.js';
 
@@ -39,6 +39,15 @@ test('the fingerprint is the one of generate_content/reviews.py', () => {
     _meta: { review_status: 'draft' },
   };
   assert.equal(fingerprint(story), '0810f2c4637f9378');
+  assert.equal(fingerprint({ body: 'The body.', caution_notes: ['Say wa, not ha.'] }), 'c9cec3ca5b261bdd');
+});
+
+test('Studio reads each lesson as reviews.py does: the records of the operator count here too', () => {
+  const real: Record<string, { human?: { text: string } }> = read(REPO, '_build/review_records.json');
+  const read_ = Object.keys(real).filter((key) => key.startsWith('lesson:') && real[key].human);
+  const reviews = openReviews(REPO);
+  const lost = read_.filter((key) => reviews.textStatuses('grammar', key.slice('lesson:'.length)).lesson !== 'reviewed');
+  assert.deepEqual(lost, []);
 });
 
 test('"reviewed" records the operator for each text of a word, and "draft" takes it back', () => {
@@ -79,6 +88,45 @@ test('the lesson control reads the lesson and its sentences, the story control r
   assert.deepEqual(Object.keys(records(root)).sort(), ['lesson:wa-topic', 'pool:wa-topic']);
   assert.deepEqual(updateGrammarMnemonicReviewStatus(root, 'wa-topic', 'reviewed'), { ok: true });
   assert.ok(records(root)['grammar:wa-topic'].human);
+});
+
+test('a change of a caution note ends the review of the lesson', () => {
+  const root = scratchRepo();
+  const lesson = () => openReviews(root).textStatuses('grammar', 'wa-topic').lesson;
+  assert.deepEqual(updateReviewStatus(root, 'grammar', 'wa-topic', 'reviewed', 'lesson'), { ok: true });
+  assert.equal(lesson(), 'reviewed');
+  const file = path.join(root, 'curriculum/grammar/lessons/wa-topic.md');
+  fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('is pronounced wa, not ha', 'is pronounced ha, not wa'));
+  assert.equal(lesson(), 'draft');
+});
+
+test('each text of a word and of a grammar point has its own status', () => {
+  const root = scratchRepo();
+  const story = read(root, 'vocabulary/mnemonics.json').hon;
+  assert.deepEqual(updateReviewStatus(root, 'vocabulary', 'hon', 'flagged_for_rewrite', 'examples'), { ok: true });
+  assert.equal(read(root, 'vocabulary/examples.json').hon._meta.review_status, 'flagged_for_rewrite');
+  assert.deepEqual(read(root, 'vocabulary/mnemonics.json').hon, story); // the lanes keep the story
+  assert.equal(shown(root, 'vocabulary', 'hon').reviewStatus, 'flagged_for_rewrite');
+  assert.equal(openReviews(root).textStatuses('vocabulary', 'hon').examples, 'flagged_for_rewrite');
+
+  const lesson = fs.readFileSync(path.join(root, 'curriculum/grammar/lessons/wa-topic.md'), 'utf8');
+  assert.deepEqual(updateReviewStatus(root, 'grammar', 'wa-topic', 'flagged_for_rewrite', 'pool'), { ok: true });
+  assert.equal(read(root, 'grammar/pool.json')['wa-topic']._meta.review_status, 'flagged_for_rewrite');
+  assert.equal(fs.readFileSync(path.join(root, 'curriculum/grammar/lessons/wa-topic.md'), 'utf8'), lesson);
+  assert.deepEqual(records(root), {});
+
+  assert.deepEqual(updateReviewStatus(root, 'grammar', 'wa-topic', 'reviewed', 'pool'), { ok: true });
+  assert.deepEqual(Object.keys(records(root)), ['pool:wa-topic']);
+  assert.equal(openReviews(root).textStatuses('grammar', 'wa-topic').pool, 'reviewed');
+});
+
+test('a text that the item does not have is refused', () => {
+  const root = scratchRepo();
+  assert.equal(updateReviewStatus(root, 'kanji', 'tree', 'flagged_for_rewrite', 'pool').ok, false);
+  const file = path.join(root, 'curriculum/grammar/mnemonics.json');
+  fs.writeFileSync(file, '{}');
+  assert.equal(updateReviewStatus(root, 'grammar', 'wa-topic', 'flagged_for_rewrite', 'grammar').ok, false); // no story yet
+  assert.equal(fs.readFileSync(file, 'utf8'), '{}');
 });
 
 test('a passage has a review through its record only', () => {

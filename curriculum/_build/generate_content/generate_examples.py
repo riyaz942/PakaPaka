@@ -556,6 +556,11 @@ def cmd_webprompts(args):
         print(f"wrote {path}")
 
 
+def entry_errors(kind, slug, entry, ctx=None):
+    """Everything that ingest asks of a whole set."""
+    return validate_draft(kind, slug, entry, ctx) + reviews.unrepaired("examples", slug, reviews.entries("examples").get(slug), entry)
+
+
 def cmd_ingest(args):
     if not args.slug:
         raise SystemExit("ingest requires --slug")
@@ -567,7 +572,7 @@ def cmd_ingest(args):
     with open(reply_path, encoding="utf-8") as f:
         tool_input = merge_kept(ctx, _first_json_object(f.read()))
 
-    errors = validate_draft(args.kind, args.slug, tool_input, ctx)
+    errors = entry_errors(args.kind, args.slug, tool_input, ctx)
     record = _load_draft(ctx["level"], args.kind, args.slug)
     record["tool_input"] = tool_input
     record["generator_model"] = args.model

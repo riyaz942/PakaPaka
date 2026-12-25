@@ -109,8 +109,14 @@ class MarkTest(unittest.TestCase):
         self.assertEqual(cm.content_marks(d)["vocabulary:pan"],
                          {"mark": "regenerate-later-word", "reasons": ["regenerate-later-word: example 1 uses 牛乳 (level 12)"]})
 
+    def test_an_example_with_a_later_word_and_no_link_to_it(self):
+        """The release check must see what the work list sees."""
+        d = words(item("ocha", "お茶", 1, example_sentences=[example("彼女のお茶です。", "ocha")]), old=("ocha",))
+        self.assertEqual(cm.content_marks(d)["vocabulary:ocha"],
+                         {"mark": "regenerate-later-word", "reasons": ["regenerate-later-word: example 1 uses 彼女 (level 5)"]})
+
     def test_an_example_with_grammar_above_its_level(self):
-        d = words(item("mizu", "水", 1, example_sentences=[example("水です。", "mizu"), example("水を飲みますか。", "mizu")]), old=("mizu",))
+        d = words(item("mizu", "水", 1, example_sentences=[example("水です。", "mizu"), example("水をどうぞ。", "mizu")]), old=("mizu",))
         got = cm.content_marks(d)["vocabulary:mizu"]
         self.assertEqual(got["mark"], "regenerate-later-grammar")
         self.assertIn("example 2 uses", got["reasons"][0])

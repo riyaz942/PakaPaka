@@ -51,6 +51,7 @@ from generate_content import cast as cast_lib  # noqa: E402
 from generate_content import context as grammar_pool_context  # noqa: E402
 from generate_content import frontmatter as frontmatter_lib  # noqa: E402
 from generate_content import level_check  # noqa: E402
+from generate_content import reviews  # noqa: E402
 
 GRAPH_PATH = os.path.join(CURRICULUM_DIR, "dependencies", "graph.json")
 
@@ -90,6 +91,11 @@ def load_items(kind):
     """Every item of one kind (`curriculum/<kind>/items.json`), in teaching
     order: by ladder level, then sort_order."""
     return _load_json(os.path.join(CURRICULUM_DIR, kind, "items.json"))["items"]
+
+
+def _stories_now(lane):
+    """slug -> story, from the content file: items.json has the old story after a run that stopped before generate.py."""
+    return {slug: entry.get(reviews.STORY_FIELD[lane], "") for slug, entry in reviews.entries(lane).items()}
 
 
 def _by_slug(items):
@@ -277,6 +283,7 @@ def kanji_context(slug, cast=None):
     onyomi, kunyomi = _kanji_readings(item)
     primary = _primary_reading(item)
     comp_slugs = decomposition_edges().get(slug, [])
+    stories = _stories_now("radical")
     components = []
     for rslug in comp_slugs:
         r = radicals.get(rslug)
@@ -291,7 +298,7 @@ def kanji_context(slug, cast=None):
             # `mnemonic_text` (Rev 3). Empty until the radical layer has been
             # generated — format_components refuses to build a prompt in that
             # state (the gate does not need it).
-            "image": r.get("mnemonic_text", ""),
+            "image": stories.get(rslug, ""),
         })
 
     cast = cast or cast_lib.load_cast()
@@ -738,6 +745,7 @@ def vocab_context(slug, cast=None):
 
     edges = vocab_component_edges().get(slug, [])
     components = []
+    stories = _stories_now("kanji")
     seen_chars = set()
     for kslug in edges:
         k = kanji.get(kslug)
@@ -757,7 +765,7 @@ def vocab_context(slug, cast=None):
             # Rev 1: chain from the kanji's established story, not just its
             # name. Empty until the kanji layer has run (see
             # format_vocab_components).
-            "meaning_mnemonic": k.get("meaning_mnemonic", ""),
+            "meaning_mnemonic": stories.get(kslug, ""),
         })
     # The other half of the word: kanji it is written with but that sit above
     # its level. The learner has met neither the character nor its story, so

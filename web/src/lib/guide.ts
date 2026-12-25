@@ -527,7 +527,7 @@ export const GUIDE_STAGES: GuideStage[] = [
           {
             title: 'Flip the status',
             detail:
-              'Item detail → review status control. Do not set `_meta.review_status` by hand: only this control records that you read this text (`curriculum/_build/review_records.json`), and a later change of the text ends that record. Use `flagged_for_rewrite` for a text that must be written again: the lanes select it.',
+              'Item detail → review status control. Do not set `_meta.review_status` by hand: only this control records that you read this text (`curriculum/_build/review_records.json`), and a later change of the text ends that record. Each text has its own control: the story and the example sentences of a word; the lesson, the mnemonic and the sentences of a grammar point. Use `flagged_for_rewrite` at the one text that must be written again. The lanes select a flagged story, example set or sentence pool. No lane selects a flagged lesson: write it again with the grammar workflow.',
           },
           {
             title: 'Re-validate',

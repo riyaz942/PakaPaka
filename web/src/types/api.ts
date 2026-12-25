@@ -217,6 +217,10 @@ export type DependencySummary = {
   outgoing: DependencyRef[];
 };
 
+/** One text of an item that has more than one: a word (vocab, examples) or a grammar point (lesson, grammar, pool). */
+export type TextKind = 'vocab' | 'examples' | 'lesson' | 'grammar' | 'pool';
+export type TextStatuses = Partial<Record<TextKind, ReviewStatus>>;
+
 export type ItemDetailResponse = ContentListItem & {
   raw: Record<string, unknown>;
   isSkeleton: boolean;
@@ -224,6 +228,7 @@ export type ItemDetailResponse = ContentListItem & {
   auditFindings: AuditFinding[];
   lessonReviewStatus: ReviewStatus | null;
   mnemonicReviewStatus: ReviewStatus | null;
+  textStatuses: TextStatuses;
 };
 
 export const CONTENT_TYPES: ContentType[] = [
@@ -408,6 +413,7 @@ export type LevelItem = Omit<ContentListItem, 'auditSeverity' | 'auditFindingCou
   raw: Record<string, unknown>;
   changed: boolean;
   mnemonicReviewStatus: ReviewStatus | null;
+  textStatuses: TextStatuses;
 };
 
 export type LevelResponse = {

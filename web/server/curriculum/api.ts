@@ -22,6 +22,7 @@ import {
 } from './graph.js';
 import { getCurriculum, loadTargets, reload } from './loader.js';
 import { runCompile, runValidate } from './pipeline.js';
+import { openReviews } from './reviewRecords.js';
 import { readGrammarLessonStatus, readGrammarMnemonicStatus } from './sidecar.js';
 import {
   isSkeleton,
@@ -584,6 +585,7 @@ export function createCurriculumRouter(
       // A grammar row's own status is the merge of these two; each has its own control.
       lessonReviewStatus: type === 'grammar' ? readGrammarLessonStatus(repoRoot, item.slug) : null,
       mnemonicReviewStatus: type === 'grammar' ? readGrammarMnemonicStatus(repoRoot, item.slug) : null,
+      textStatuses: openReviews(repoRoot).textStatuses(type, item.slug),
     });
   });
 
@@ -639,7 +641,8 @@ export function createCurriculumRouter(
       return;
     }
 
-    const result = updateReviewStatus(repoRoot, type, req.params.slug, reviewStatus);
+    // `text` names one text of the item (its story, its example sentences ...); without it, all of them.
+    const result = updateReviewStatus(repoRoot, type, req.params.slug, reviewStatus, req.body?.text);
     if (!result.ok) {
       res.status(400).json(result);
       return;
@@ -828,6 +831,7 @@ export function createCurriculumRouter(
           a.slug.localeCompare(b.slug),
       );
 
+    const reviews = openReviews(repoRoot);
     res.json({
       level,
       levels: levelsOf(index),
@@ -837,6 +841,7 @@ export function createCurriculumRouter(
         changed: changed.has(itemKey(item.type, item.slug)),
         mnemonicReviewStatus:
           item.type === 'grammar' ? readGrammarMnemonicStatus(repoRoot, item.slug) : null,
+        textStatuses: reviews.textStatuses(item.type, item.slug),
       })),
     });
   });

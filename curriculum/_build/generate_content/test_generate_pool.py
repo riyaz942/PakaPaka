@@ -124,6 +124,34 @@ class SelectFailingTest(unittest.TestCase):
         self.assertEqual(out.getvalue().splitlines()[1], "z")
 
 
+class LinkedWordsTest(unittest.TestCase):
+    """The work list opens a point for these words, so ingest must refuse them: else the lane writes the point for ever."""
+
+    def reply(self, *slugs):
+        return {"accepted_meanings": ["is", "am", "are"], "sentences": [{"japanese": "ここです。", "english": "It is here.", "vocabulary_slugs": list(slugs)}]}
+
+    def test_a_word_above_the_level_is_refused(self):
+        self.assertIn("ここです。 — uses ここ (level 2), and the point is level 1", gp.entry_errors("desu", self.reply("koko")))
+
+    def test_a_word_that_left_the_list_is_refused(self):
+        self.assertIn("ここです。 — links no-such-word, which is not in the list", gp.entry_errors("desu", self.reply("no-such-word")))
+
+    def test_the_prompt_says_fail_for_a_later_word_and_for_an_error_of_the_review(self):
+        entry = {**self.reply("koko"), "_meta": {"review_status": "draft"}}
+        entry["sentences"].append({"japanese": "本です。", "english": "It is a book.", "vocabulary_slugs": ["hon"]})
+        error = {"code": "N", "quote": "It is a book.", "fix": "It's a book."}
+        with mock.patch.object(gp.reviews, "entries", return_value={"desu": entry}), mock.patch.object(gp.reviews, "errors", return_value=[error]):
+            koko, hon = [line for line in gp._current_sentences("desu").splitlines() if line.startswith("- ") and "です。 — " in line][:2]
+        self.assertIn("FAIL: ", koko)
+        self.assertIn("ここ (level 2)", koko)
+        self.assertIn("FAIL: ", hon)
+        self.assertIn("It's a book.", hon)
+
+    def test_a_new_sentence_is_checked_at_the_place_of_one_that_waits(self):
+        with mock.patch.object(gp.generate, "draft_ids", return_value={"grammar:desu#0"}):
+            self.assertTrue(any(e.startswith("ここです。") and "rule" in e for e in gp.entry_errors("desu", self.reply())))
+
+
 class SidecarTest(unittest.TestCase):
     def test_merge_keeps_other_entries(self):
         with tempfile.TemporaryDirectory() as tmp:
