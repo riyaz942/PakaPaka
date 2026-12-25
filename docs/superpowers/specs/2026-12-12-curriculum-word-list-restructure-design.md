@@ -4543,5 +4543,8 @@ check counts each cue that the operator did not read (32).
 - **Examples obey the level** in words and in grammar. A set that is partly good keeps its good sentences. The ten starter cards use only starter words.
 - **Known pool failures** are listed one by one in `_build/known_pool_failures.json`. The build stops for every other failure.
 - **A story must land on a word that its card shows, and must not use a name that a card rejects.** New stories are refused, and stored ones are marked.
+  A new story must land on the first meaning of the card.
+- **No lane accepts the present text of an open item.** So an item that was written is closed, or it is refused before anything is saved.
+- **Each text has its own status in Studio:** story and example sentences of a word; lesson, mnemonic and sentences of a grammar point.
 
 The measured state, the tasks and the level 1 checkpoint are in [`../plans/2026-12-25-content-generation.md`](../plans/2026-12-25-content-generation.md).

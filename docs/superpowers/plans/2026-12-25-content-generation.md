@@ -40,7 +40,7 @@ Reproduce it (about 3 minutes for the build, 30 seconds for the counts), from `c
 
 ```bash
 ./chain.sh                                  # the whole build and the reports
-./tests.sh                                  # 620 Python tests, all pass
+./tests.sh                                  # 685 Python tests, all pass
 .venv/bin/python -m generate_content.worklist --levels 1-3 --quiet   # what is open now
 cd ../.. && npm test && npm run test:studio && npm run validate-schema && npm run check-contrast
 mkdir -p /tmp/cdb && COMPILE_OUTPUT_PATH=/tmp/cdb/curriculum.db npm run compile-curriculum   # raises the version by 1
@@ -62,7 +62,7 @@ Work that is open, by level band. “None” has no text. “Does not fit” has
 - One word story does not fit: ええ (level 4–10).
 - 41 sentences or passages link a word that left (`reports/reference-draft.json`): 19 grammar, 20 word examples, 2 passages.
 - 9 places in 6 passages are above their level. 15 passages use a word that they do not declare.
-- `reports/content_marks.py --release --db /tmp/cdb/curriculum.db`: 15 of 26 checks fail. All 15 are content or approvals. (Without `--db` it is 16, because the bundled database is the old one.)
+- `reports/content_marks.py --release --db /tmp/cdb/curriculum.db`: 16 of 27 checks fail. All 16 are content or approvals. (Without `--db` it is 17, because the bundled database is the old one.)
 - The sentence pools of 40 grammar points fail. `_build/known_pool_failures.json` names each failing sentence and rule. `generate.py` accepts exactly these and exits 0; a new failure still exits 1. The list only gets shorter.
 
 **What is open after Tasks 1–3** (the live list; the command above prints it). The new grammar check of the examples and the cards of Task 4 added items:
@@ -74,7 +74,7 @@ Work that is open, by level band. “None” has no text. “Does not fit” has
 | Grammar stories | 0 | 0 | 0 | 5 | 2 |
 | Grammar sentence pools | 5 | 10 | 1 | 31 | 15 |
 | Word stories | 3 | 45 | 526 | 1,109 | 6,315 |
-| Word example sets | 45 | 199 | 891 | 1,274 | 6,336 |
+| Word example sets | 45 | 199 | 893 | 1,274 | 6,336 |
 | Counting tables and reading notes (by hand) | 0 | 4 | 17 | 10 | 0 |
 | Passages to repair | 0 | 1 | 2 | 16 | — |
 | Texts that fit, and that no one read (no AI, no human) | 6 | 40 | 180 | 318 | 110 |
@@ -168,7 +168,15 @@ Rules that the operator gave before, and that the gates do not check:
 - [x] Only the review control in Studio writes a human record. Only `content_review ingest` writes an AI record. `generate.py` ships “reviewed” only with a human record of the text of now.
 - [x] The 3,436 texts that the operator reviewed before today have a record (`"on": "before 2026-12-25"`).
 - [x] `content_review.py`, `prompts/content-review.md` and the lane `content-review` (a new session for each 20 texts). An error opens the item, and the next prompt shows the quote and the correction.
+- [x] Each text has its own control in Studio: a flag of the example sentences does not touch the story, and a sentence pool can be flagged. The fingerprint of a lesson includes its caution notes.
 - [x] Calibration: `content_review selftest`, 20 texts with 10 planted errors. Result with Opus on high effort: 10 of 10 found, 0 false alarms, $0.24.
+
+**After the independent code review of 25 December** (1 critical and 7 important findings, all corrected, each with a test):
+
+- The gate of every lane refuses the present text of an open item. Before, the pool lane took 17 of its 57 open points unchanged, and the runner could pay for them without end. The runner also stops when a session does not make the number of open items smaller.
+- The example gate refuses a word above the level also when the reply leaves out its slug.
+- A flagged text, or a text with an error of the review, cannot come back unchanged.
+- A story continues the story of its part from the content file of now, not from `items.json`.
 
 **Rulings that differ from the first plan:**
 
@@ -177,6 +185,7 @@ Rules that the operator gave before, and that the gates do not check:
 | One file with fingerprints, not `_meta.ai_review` in each content file | Passages, lessons and sentence pools have no place for `_meta`, and an edit by hand would keep the old mark |
 | The review is a single-session lane, not a subagent runbook | The runner exists, and each session is new |
 | `generate.py` accepts the 40 known pool failures by sentence and rule | The lanes run `generate.py` at the end of each session; a new failure must still stop them |
+| A new story lands on the **first** meaning of its card; a stored one on any word of the card | 私 is “I / private”, and its old story leads only to “private”. The rule for stored stories would mark many good ones |
 | A sentence that stays may use every word of its level; a new one only the words up to 50 places after its item | A good reviewed sentence should not leave because of its place inside the level |
 
 ---
@@ -298,7 +307,7 @@ With the three failing points of levels 1–3 (ka-question, wa-topic, no-nominal
 
 ### Task 8: Radicals, kanji and words of levels 4–10
 
-Open: 7 radicals, 42 kanji (with 社 and 祖), 526 word stories, 891 example sets (522 words have none), 12 counting tables, 5 reading notes. The live list is `worklist --levels 4-10`.
+Open: 7 radicals, 42 kanji (with 社 and 祖), 526 word stories, 893 example sets (522 words have none), 12 counting tables, 5 reading notes. The live list is `worklist --levels 4-10`.
 
 - [ ] **Step 1:** Radicals, their art, then kanji, then word stories, then examples: the commands of Task 6A with `--levels 4-10`. Do one level at a time, and review it before the next one starts.
 - [ ] **Step 2:** The counting tables and the reading notes, by hand (Task 6B Step 4).
