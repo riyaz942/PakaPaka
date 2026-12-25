@@ -1,6 +1,16 @@
-# Cards of levels 1–3: proposed changes
+# Cards of levels 1–3: the 16 changes
 
-Status: **proposal, waits for the operator** (25 December 2026). Nothing in this file is in the build.
+Status: **approved by the operator for the content phase, and in the build** (25 December 2026). The release approval is still open.
+The six steps under “After the approval” are done.
+
+**Correction after the approval.** The proposal said that only the story of 曜 needs a new text. A check of each story against the new first
+meaning found more. These are `flagged_for_rewrite` now:
+
+- the kanji 私 (the story leads only to “private”), 君 (only to “mister”) and 曜 (“weekday”);
+- the words 私 (it says that the “private” kanji and “I / me” are the same) and 君 (it names the kanji “mister”);
+- the seven days of the week, 月曜日 to 日曜日: each story calls 曜 “weekday”, which is a rejected answer now.
+
+The stories of 違, 会, 彼, 変, 帰, 僕 and ズボン lead to the first meaning of the new card, so they stay.
 
 Seven words and nine kanji. The 205 words, their levels, order, ids, spellings and senses do not change. AI review (Claude) wrote the proposals;
 no native speaker has read them. The app takes each part of a card between “/” as an answer, so the last column lists only the *other* right answers.
@@ -14,15 +24,15 @@ no native speaker has read them. The app takes each part of a card between “/�
 | 3 | タバコ, word | tobacco | cigarette; cigar; cigarettes | **cigarette / tobacco** | cigarettes; cigar | — | A learner meets the word as “cigarette” (タバコを吸う). “Tobacco” stays on the card. | no story yet |
 | 3 | ズボン, word | trousers | pants | **trousers / pants** | — | — | “Pants” is the American word and is right now, but the card does not show it. | the reviewed story lands on “trousers”: it stays |
 | 3 | 着物 (きもの), word | kimono / Japanese traditional clothing (esp. full-length) | traditional Japanese clothing; Japanese clothes | **kimono** | traditional Japanese clothing; Japanese traditional clothing; Japanese clothes | — | The card is long and has a dictionary note. “Kimono” is the English word. | no story yet |
-| 1 | 私, kanji | private | I; me | **I / private** | me | — | The first word with this kanji is 私 “I / me” (level 1). “Private” comes with words of later levels (私立). | the reviewed story lands on “private”: it stays |
+| 1 | 私, kanji | private | I; me | **I / private** | me | — | The first word with this kanji is 私 “I / me” (level 1). “Private” comes with words of later levels (私立). | the story lands on “private”: it needs a new one (see the correction above) |
 | 2 | 違, kanji | differ | different; wrong; mistaken | **differ / wrong** | different; mistaken | — | 違う and 間違える are “differ” and “wrong”. The card shows only the first. | the reviewed story lands on “differ”: it stays |
 | 3 | 会, kanji | meet | meeting; association; party; gathering | **meet / meeting** | association; party; gathering | — | 会 (level 3), 会社 and 会話 use “meeting”, not “meet”. | the reviewed story lands on “meet”: it stays |
-| 3 | 君, kanji | mister | you; ruler; Mr.; lord | **you / mister** | Mr.; ruler; lord | — | The word 君 (きみ, level 3) is “you”. “Mister” is only the suffix くん. | the reviewed story lands on “mister”: it stays |
+| 3 | 君, kanji | mister | you; ruler; Mr.; lord | **you / mister** | Mr.; ruler; lord | — | The word 君 (きみ, level 3) is “you”. “Mister” is only the suffix くん. | the story lands on “mister”: it needs a new one (see the correction above) |
 | 3 | 彼, kanji | he | that; boyfriend; him | **he / boyfriend** | him; that | the | The word 彼 is “he” and also “boyfriend”; its word card shows both. | the reviewed story lands on “he”: it stays |
 | 3 | 変, kanji | change | strange; odd; unusual | **change / strange** | odd; unusual | — | 変 (level 3) and 変な are “strange”. The kanji card shows only “change”. | the reviewed story lands on “change”: it stays |
 | 3 | 帰, kanji | return | return home; go home; go back | **return / go home** | return home; go back | — | 帰る is “go home”. “Return” alone is also 返 and 戻. | the reviewed story lands on “return”: it stays |
 | 3 | 僕, kanji | me | servant; manservant; I | **I / me (male)** | servant; manservant | — | 僕 is the “I” of a male speaker. “Me” alone does not show the difference from 私. | the reviewed story lands on “me”: it stays |
-| 3 | 曜, kanji | weekday | day of the week | **day of the week** | — | weekday | In English a weekday is Monday to Friday, but 日曜日 and 土曜日 also have this kanji. So “weekday” is wrong, and it becomes a rejected answer. | **the story says “weekday”: it needs a new one** (content plan, task 7) |
+| 3 | 曜, kanji | weekday | day of the week | **day of the week** | — | weekday | In English a weekday is Monday to Friday, but 日曜日 and 土曜日 also have this kanji. So “weekday” is wrong, and it becomes a rejected answer. | **the story says “weekday”: it needs a new one**, and also the seven words with 曜日 |
 
 ## What was tested
 
@@ -33,9 +43,9 @@ All 16 changes were built in a throw-away copy of the curriculum (a test approva
 - The app's own evaluator (`scripts/meaning-answers.test.ts`) takes each answer in the table and does not take “weekday”, “come” or “time”.
 - **The build stops without your approval.** `ladder.py` names each changed word card, because the content approval covers the exact card texts.
 
-## After the approval
+## After the approval (done)
 
-The approval can be for all 16 changes or for some of them. Kanji cards are not in the approval hash; word cards are.
+The approval was for all 16 changes. Kanji cards are not in the approval hash; word cards are.
 
 1. In `curriculum/_build/word_list_overrides.json`, set these entries. Remove an entry of the same word that is there now.
 

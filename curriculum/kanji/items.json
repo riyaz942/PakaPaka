@@ -176,7 +176,7 @@
     {
       "slug": "private",
       "primary_form": "私",
-      "meaning": "private",
+      "meaning": "I / private",
       "readings": [
         {
           "reading_type": "onyomi",
@@ -192,16 +192,12 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "private",
+          "answer_text": "I / private",
           "is_primary": true
         },
         {
           "answer_type": "reading",
           "answer_text": "し"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "I"
         },
         {
           "answer_type": "meaning",
@@ -213,7 +209,7 @@
       "_meta": {
         "generator_model": "claude-opus-5",
         "prompt_version": "4",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "level": 1,
       "sort_order": 5
@@ -1671,7 +1667,7 @@
     {
       "slug": "differ",
       "primary_form": "違",
-      "meaning": "differ",
+      "meaning": "differ / wrong",
       "mnemonic_text": "A road (辶) that splits away (韋): to differ.",
       "readings": [
         {
@@ -1688,7 +1684,7 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "differ",
+          "answer_text": "differ / wrong",
           "is_primary": true
         },
         {
@@ -1698,10 +1694,6 @@
         {
           "answer_type": "meaning",
           "answer_text": "different"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "wrong"
         },
         {
           "answer_type": "meaning",
@@ -2290,7 +2282,7 @@
     {
       "slug": "meet",
       "primary_form": "会",
-      "meaning": "meet",
+      "meaning": "meet / meeting",
       "mnemonic_text": "A roof gathering people below it: a meeting, to meet.",
       "readings": [
         {
@@ -2307,16 +2299,12 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "meet",
+          "answer_text": "meet / meeting",
           "is_primary": true
         },
         {
           "answer_type": "reading",
           "answer_text": "かい"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "meeting"
         },
         {
           "answer_type": "meaning",
@@ -2348,7 +2336,7 @@
     {
       "slug": "mister",
       "primary_form": "君",
-      "meaning": "mister",
+      "meaning": "you / mister",
       "readings": [
         {
           "reading_type": "onyomi",
@@ -2364,7 +2352,7 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "mister",
+          "answer_text": "you / mister",
           "is_primary": true
         },
         {
@@ -2373,15 +2361,11 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "you"
+          "answer_text": "Mr."
         },
         {
           "answer_type": "meaning",
           "answer_text": "ruler"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "Mr."
         },
         {
           "answer_type": "meaning",
@@ -2394,7 +2378,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "4",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "level": 3,
       "sort_order": 54
@@ -2569,7 +2553,7 @@
     {
       "slug": "he",
       "primary_form": "彼",
-      "meaning": "he",
+      "meaning": "he / boyfriend",
       "readings": [
         {
           "reading_type": "onyomi",
@@ -2585,7 +2569,7 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "he",
+          "answer_text": "he / boyfriend",
           "is_primary": true
         },
         {
@@ -2594,15 +2578,11 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "that"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "boyfriend"
-        },
-        {
-          "answer_type": "meaning",
           "answer_text": "him"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "that"
         }
       ],
       "meaning_mnemonic": "A single <radical>step</radical> at the left edge, beside a hide hauled off in one sheet — all <radical>skin</radical>, no animal left. Someone walked past carrying it and is already down the road. That man you point at and cannot name: <kanji>he</kanji>.",
@@ -2757,7 +2737,7 @@
     {
       "slug": "change",
       "primary_form": "変",
-      "meaning": "change",
+      "meaning": "change / strange",
       "mnemonic_text": "Threads (糸-like) twisted into something strange: to change.",
       "readings": [
         {
@@ -2774,16 +2754,12 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "change",
+          "answer_text": "change / strange",
           "is_primary": true
         },
         {
           "answer_type": "reading",
           "answer_text": "へん"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "strange"
         },
         {
           "answer_type": "meaning",
@@ -2808,7 +2784,7 @@
     {
       "slug": "return",
       "primary_form": "帰",
-      "meaning": "return",
+      "meaning": "return / go home",
       "mnemonic_text": "A broom and a stop: sweeping up and returning home.",
       "readings": [
         {
@@ -2825,7 +2801,7 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "return",
+          "answer_text": "return / go home",
           "is_primary": true
         },
         {
@@ -2835,10 +2811,6 @@
         {
           "answer_type": "meaning",
           "answer_text": "return home"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "go home"
         },
         {
           "answer_type": "meaning",
@@ -2974,7 +2946,7 @@
     {
       "slug": "me",
       "primary_form": "僕",
-      "meaning": "me",
+      "meaning": "I / me (male)",
       "readings": [
         {
           "reading_type": "onyomi",
@@ -2990,7 +2962,7 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "me",
+          "answer_text": "I / me (male)",
           "is_primary": true
         },
         {
@@ -3004,10 +2976,6 @@
         {
           "answer_type": "meaning",
           "answer_text": "manservant"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "I"
         }
       ],
       "meaning_mnemonic": "Deep in a <radical>thicket</radical> where every other <radical>person</radical> is hidden, the only one I can still point to is <kanji>me</kanji>.",
@@ -3062,7 +3030,7 @@
     {
       "slug": "weekday",
       "primary_form": "曜",
-      "meaning": "weekday",
+      "meaning": "day of the week",
       "mnemonic_text": "The sun (日) with wings and birds: naming each day of the week.",
       "readings": [
         {
@@ -3074,16 +3042,12 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "weekday",
+          "answer_text": "day of the week",
           "is_primary": true
         },
         {
           "answer_type": "reading",
           "answer_text": "よう"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "day of the week"
         }
       ],
       "meaning_mnemonic": "A <kanji>weekday</kanji> is any <radical>day</radical> that begins when a startled <radical>pheasant</radical> shoots straight up, lands right back down, and screeches until you leave for work.",
@@ -3092,7 +3056,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "4",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "level": 3,
       "sort_order": 70

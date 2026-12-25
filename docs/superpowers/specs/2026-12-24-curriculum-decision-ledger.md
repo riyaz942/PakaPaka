@@ -3,7 +3,7 @@
 Every decision that was made without the operator, after the N4 review, with its reason. **AI review (Claude) made all of them. No human read the rows, and no native speaker.** The operator approved this way of work: routine dictionary and
 wording decisions are made with judgment, and only a doubtful decision with an effect on the learner goes to the operator.
 
-**The rows are in [`2026-12-24-curriculum-decision-ledger.tsv`](2026-12-24-curriculum-decision-ledger.tsv)** (4,467 rows: batch, item, level, card before, card now,
+**The rows are in [`2026-12-24-curriculum-decision-ledger.tsv`](2026-12-24-curriculum-decision-ledger.tsv)** (4,483 rows: batch, item, level, card before, card now,
 answers that are also right, answers that are wrong, reason). This file holds the rules and the decisions about the design. The design is in
 `2026-12-12-curriculum-word-list-restructure-design.md`, §31–§37.
 
@@ -21,6 +21,7 @@ answers that are also right, answers that are wrong, reason). This file holds th
 | Answers against the app, 25 December (words) | 12 |
 | Answers against the app, 25 December (grammar points) | 16 |
 | Radical name 礻, by the operator | 1 |
+| Cards of levels 1–3, by the operator | 16 |
 
 ## The rules
 
@@ -93,6 +94,6 @@ answers that are also right, answers that are wrong, reason). This file holds th
 
 ## Proposals for the operator
 
-- **Cards in levels 1–3.** Seven words and nine kanji could have better cards. The full table is in
-  [`2026-12-25-beginner-card-proposals.md`](2026-12-25-beginner-card-proposals.md). Nothing of it is in the build.
+- **Cards in levels 1–3.** Decided by the operator on 25 December 2026 (decision 90): the seven word cards and the nine kanji cards of
+  [`2026-12-25-beginner-card-proposals.md`](2026-12-25-beginner-card-proposals.md) are in the build.
 - **礻 “cult”.** Decided by the operator on 25 December 2026: the name is now “offering table” (design §37.2).

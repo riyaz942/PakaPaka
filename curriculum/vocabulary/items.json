@@ -1806,7 +1806,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -4996,7 +4996,7 @@
           "vocabulary_slugs": [
             "anata",
             "namae",
-            "nani"
+            "nan"
           ],
           "word_spans": [
             {
@@ -5010,7 +5010,7 @@
               "end": 6
             },
             {
-              "vocabulary_slug": "nani",
+              "vocabulary_slug": "nan",
               "start": 7,
               "end": 8
             }
@@ -12097,7 +12097,7 @@
     {
       "slug": "v-chigau",
       "primary_form": "違う",
-      "meaning": "to differ (from)",
+      "meaning": "to be different / to be wrong",
       "word_type": "godan verb, intransitive verb",
       "conjugation_class": "godan",
       "reading_composition": "Kun'yomi — 違（ちが）＋う.",
@@ -12105,7 +12105,7 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "to differ (from)",
+          "answer_text": "to be different / to be wrong",
           "is_primary": true
         },
         {
@@ -12114,15 +12114,15 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "to be different"
+          "answer_text": "to differ"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "to differ from"
         },
         {
           "answer_type": "meaning",
           "answer_text": "to be distinct"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "to be wrong"
         },
         {
           "answer_type": "meaning",
@@ -12554,14 +12554,14 @@
     {
       "slug": "v-saa",
       "primary_form": "さあ",
-      "meaning": "come (on)",
+      "meaning": "come on / well now",
       "word_type": "interjection",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "sort_order": 117,
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "come (on)",
+          "answer_text": "come on / well now",
           "is_primary": true
         },
         {
@@ -12575,14 +12575,6 @@
         {
           "answer_type": "meaning",
           "answer_text": "come along"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "come on"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "well now"
         },
         {
           "answer_type": "meaning",
@@ -12645,27 +12637,19 @@
     {
       "slug": "v-koro",
       "primary_form": "ころ",
-      "meaning": "(approximate) time",
+      "meaning": "around (a time) / about",
       "word_type": "adverb, noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "sort_order": 119,
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "(approximate) time",
+          "answer_text": "around (a time) / about",
           "is_primary": true
         },
         {
           "answer_type": "reading",
           "answer_text": "ころ"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "around"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "about"
         },
         {
           "answer_type": "meaning",
@@ -13194,7 +13178,7 @@
     {
       "slug": "v-soba",
       "primary_form": "そば",
-      "meaning": "(place) near by",
+      "meaning": "near / beside",
       "review_cue": "ドアの【そば】",
       "prompt_group": "そば",
       "word_type": "noun",
@@ -13203,7 +13187,7 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "(place) near by",
+          "answer_text": "near / beside",
           "is_primary": true
         },
         {
@@ -13212,15 +13196,27 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "beside"
+          "answer_text": "nearby"
         },
         {
           "answer_type": "meaning",
-          "answer_text": "vicinity"
+          "answer_text": "near by"
         },
         {
           "answer_type": "meaning",
           "answer_text": "place near by"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "next to"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "close to"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "vicinity"
         }
       ],
       "furigana": "そば",
@@ -13229,14 +13225,14 @@
     {
       "slug": "v-tabako",
       "primary_form": "タバコ",
-      "meaning": "tobacco",
+      "meaning": "cigarette / tobacco",
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "sort_order": 127,
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "tobacco",
+          "answer_text": "cigarette / tobacco",
           "is_primary": true
         },
         {
@@ -13245,15 +13241,11 @@
         },
         {
           "answer_type": "meaning",
-          "answer_text": "cigarette"
+          "answer_text": "cigarettes"
         },
         {
           "answer_type": "meaning",
           "answer_text": "cigar"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "cigarettes"
         }
       ],
       "furigana": "タバコ",
@@ -13262,7 +13254,7 @@
     {
       "slug": "zubon",
       "primary_form": "ズボン",
-      "meaning": "trousers",
+      "meaning": "trousers / pants",
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word (from French): zubon.",
@@ -13270,16 +13262,12 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "trousers",
+          "answer_text": "trousers / pants",
           "is_primary": true
         },
         {
           "answer_type": "reading",
           "answer_text": "ズボン"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "pants"
         }
       ],
       "furigana": "ズボン",
@@ -18277,7 +18265,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -20075,14 +20063,14 @@
     {
       "slug": "v-kimono",
       "primary_form": "着物",
-      "meaning": "kimono / Japanese traditional clothing (esp. full-length)",
+      "meaning": "kimono",
       "word_type": "noun",
       "reading_composition": "Kun'yomi — 着（き）＋物（もの）.",
       "sort_order": 197,
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "kimono / Japanese traditional clothing (esp. full-length)",
+          "answer_text": "kimono",
           "is_primary": true
         },
         {
@@ -20092,6 +20080,10 @@
         {
           "answer_type": "meaning",
           "answer_text": "traditional Japanese clothing"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "Japanese traditional clothing"
         },
         {
           "answer_type": "meaning",
@@ -20756,7 +20748,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -20880,7 +20872,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -21006,7 +20998,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -22737,7 +22729,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -32528,7 +32520,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -32646,7 +32638,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {
@@ -94290,7 +94282,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "flagged_for_rewrite"
       },
       "example_sentences": [
         {

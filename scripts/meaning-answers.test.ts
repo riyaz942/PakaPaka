@@ -46,9 +46,8 @@ const NOT_ALONE: Record<string, string> = {
   ageku: 'finally',
 };
 
-/** The review rejected this answer, but the card still shows it: the operator has not approved the new card yet
- *  (docs/superpowers/specs/2026-12-25-beginner-card-proposals.md). Empty this list when the cards change. */
-const WAITS_FOR_APPROVAL = ['曜: weekday'];
+/** Answers that the review rejected and the card still shows, while a new card waits for the operator. None now. */
+const WAITS_FOR_APPROVAL: string[] = [];
 
 describe('the answers of each card in the app', () => {
   it.each([

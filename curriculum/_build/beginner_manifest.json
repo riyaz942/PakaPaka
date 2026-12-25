@@ -1,30 +1,88 @@
 {
  "_about": "The words of levels 1-3 in teaching order. Written by wordlist/final_checks.py --propose; a person records the approvals.",
  "list": "rampB_shopB",
- "items_sha256": "5c20f616b415ef371effa8cfb6c8ff7cbb77dfeb7bd06084bca69c2594452516",
+ "items_sha256": "0d1dad513ba64fb15415a0b6bc4df48339b6110941e3888019e64572b3602d64",
  "approvals": {
   "content": {
    "list": "rampB_shopB",
-   "items_sha256": "5c20f616b415ef371effa8cfb6c8ff7cbb77dfeb7bd06084bca69c2594452516",
-   "date": "2026-12-24",
-   "replaces": "b2bd1d42b1e724dd0f042b70310a1b6fe51f63d9aa3c19ba02c8c70fd3b6b63c",
-   "note": "The operator approved the word selection and the order for the content phase, and then gave these new card texts. This is not a release approval.",
+   "items_sha256": "0d1dad513ba64fb15415a0b6bc4df48339b6110941e3888019e64572b3602d64",
+   "date": "2026-12-25",
+   "replaces": "5c20f616b415ef371effa8cfb6c8ff7cbb77dfeb7bd06084bca69c2594452516",
+   "note": "The operator wrote: \"I approve the 16 proposed beginner card changes for the content phase. Preserve the existing word order, levels, slugs and IDs. Release approval remains pending.\" Seven of the 16 are words; the nine kanji cards are in kanji_cards.json. This is not a release approval.",
    "changes": [
     {
-     "slug": "v-nai-2",
-     "form": "ない",
+     "slug": "v-chigau",
+     "form": "違う",
      "field": "card",
-     "from": "there is no; not",
-     "to": "there is no / don't have / not"
+     "from": "to differ (from)",
+     "to": "to be different / to be wrong"
     },
     {
-     "slug": "v-apaato",
-     "form": "アパート",
+     "slug": "v-saa",
+     "form": "さあ",
      "field": "card",
-     "from": "apartment building",
-     "to": "apartment / apartment building"
+     "from": "come (on)",
+     "to": "come on / well now"
+    },
+    {
+     "slug": "v-koro",
+     "form": "ころ",
+     "field": "card",
+     "from": "(approximate) time",
+     "to": "around (a time) / about"
+    },
+    {
+     "slug": "v-soba",
+     "form": "そば",
+     "field": "card",
+     "from": "(place) near by",
+     "to": "near / beside"
+    },
+    {
+     "slug": "v-tabako",
+     "form": "タバコ",
+     "field": "card",
+     "from": "tobacco",
+     "to": "cigarette / tobacco"
+    },
+    {
+     "slug": "zubon",
+     "form": "ズボン",
+     "field": "card",
+     "from": "trousers",
+     "to": "trousers / pants"
+    },
+    {
+     "slug": "v-kimono",
+     "form": "着物",
+     "field": "card",
+     "from": "kimono / Japanese traditional clothing (esp. full-length)",
+     "to": "kimono"
     }
-   ]
+   ],
+   "earlier": {
+    "list": "rampB_shopB",
+    "items_sha256": "5c20f616b415ef371effa8cfb6c8ff7cbb77dfeb7bd06084bca69c2594452516",
+    "date": "2026-12-24",
+    "replaces": "b2bd1d42b1e724dd0f042b70310a1b6fe51f63d9aa3c19ba02c8c70fd3b6b63c",
+    "note": "The operator approved the word selection and the order for the content phase, and then gave these new card texts. This is not a release approval.",
+    "changes": [
+     {
+      "slug": "v-nai-2",
+      "form": "ない",
+      "field": "card",
+      "from": "there is no; not",
+      "to": "there is no / don't have / not"
+     },
+     {
+      "slug": "v-apaato",
+      "form": "アパート",
+      "field": "card",
+      "from": "apartment building",
+      "to": "apartment / apartment building"
+     }
+    ]
+   }
   },
   "release": null
  },
@@ -1605,7 +1663,7 @@
    "slug": "v-chigau",
    "form": "違う",
    "reading": "ちがう",
-   "card": "to differ (from)",
+   "card": "to be different / to be wrong",
    "register": "",
    "level": 2,
    "order": 66,
@@ -1696,7 +1754,7 @@
    "slug": "v-saa",
    "form": "さあ",
    "reading": "さあ",
-   "card": "come (on)",
+   "card": "come on / well now",
    "register": "",
    "level": 3,
    "order": 2,
@@ -1718,7 +1776,7 @@
    "slug": "v-koro",
    "form": "ころ",
    "reading": "ころ",
-   "card": "(approximate) time",
+   "card": "around (a time) / about",
    "register": "",
    "level": 3,
    "order": 4,
@@ -1795,7 +1853,7 @@
    "slug": "v-soba",
    "form": "そば",
    "reading": "そば",
-   "card": "(place) near by",
+   "card": "near / beside",
    "register": "",
    "level": 3,
    "order": 11,
@@ -1806,7 +1864,7 @@
    "slug": "v-tabako",
    "form": "タバコ",
    "reading": "タバコ",
-   "card": "tobacco",
+   "card": "cigarette / tobacco",
    "register": "",
    "level": 3,
    "order": 12,
@@ -1817,7 +1875,7 @@
    "slug": "zubon",
    "form": "ズボン",
    "reading": "ズボン",
-   "card": "trousers",
+   "card": "trousers / pants",
    "register": "",
    "level": 3,
    "order": 13,
@@ -2955,7 +3013,7 @@
    "slug": "v-kimono",
    "form": "着物",
    "reading": "きもの",
-   "card": "kimono / Japanese traditional clothing (esp. full-length)",
+   "card": "kimono",
    "register": "",
    "level": 3,
    "order": 82,
