@@ -13,6 +13,7 @@ from unittest import mock
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from generate_content import generate_pool as gp  # noqa: E402
+from generate_content import worklist  # noqa: E402
 
 REPLY = {
     "accepted_meanings": ["because", "since", "so"],
@@ -83,27 +84,28 @@ class SelectTest(unittest.TestCase):
 
 
 class SelectFailingTest(unittest.TestCase):
-    RESULTS = {1: {"a": [], "b": ["rule 4: 3 passing sentences, need 8"]},
-               2: {"c": ["rule 3: out of range ['x']"], "d": ["rule 4: 0 passing sentences"]},
-               21: {"e": ["rule 4: 0 passing sentences"]}}
+    OPEN = {1: {"b": ["rule 4: 3 passing sentences, need 8"]},
+            2: {"c": ["rule 3: out of range ['x']"], "d": ["rule 4: 0 passing sentences"]},
+            21: {"e": ["rule 4: 0 passing sentences"]}}
+
+    def open_items(self, lane, levels):
+        self.assertEqual(lane, "pool")
+        return {slug: why for level in levels for slug, why in self.OPEN.get(level, {}).items()}
 
     def select(self, levels=None):
         args = argparse.Namespace(failing=True, levels=levels, limit=4)
         out = io.StringIO()
-        with mock.patch.object(gp.pool_check, "check_level", lambda level: self.RESULTS[level]), \
-                mock.patch.object(gp.context, "load_grammar",
-                                  lambda: [{"level": n} for n in self.RESULTS]), \
-                contextlib.redirect_stdout(out):
+        with mock.patch.object(worklist, "open_items", self.open_items), contextlib.redirect_stdout(out):
             gp.cmd_select(args)
         return out.getvalue().splitlines()[1]
 
-    def test_lists_the_points_check_grammar_pool_fails(self):
+    def test_lists_the_open_points_of_every_level(self):
         self.assertEqual(self.select(), "b,c,d,e")
 
     def test_levels_and_limit_narrow_the_list(self):
         self.assertEqual(self.select(levels=[1, 2]), "b,c,d")
         args = argparse.Namespace(failing=True, levels=[1, 2], limit=2)
-        with mock.patch.object(gp.pool_check, "check_level", lambda level: self.RESULTS[level]), \
+        with mock.patch.object(worklist, "open_items", self.open_items), \
                 contextlib.redirect_stdout(io.StringIO()) as out:
             gp.cmd_select(args)
         self.assertEqual(out.getvalue().splitlines()[1], "b,c")
@@ -112,12 +114,13 @@ class SelectFailingTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             gp.cmd_select(argparse.Namespace(failing=False, levels=None, limit=4))
 
-    def test_failing_list_is_the_gate_function_not_a_copy(self):
-        with mock.patch.object(gp.pool_check, "failing_slugs", return_value=["z"]) as failing:
+    def test_failing_list_is_the_work_list_not_a_copy(self):
+        """It also holds a point that passes the check but uses a later or a retired word."""
+        with mock.patch.object(worklist, "open_slugs", return_value=["z"]) as failing:
             args = argparse.Namespace(failing=True, levels=[3], limit=4)
             with contextlib.redirect_stdout(io.StringIO()) as out:
                 gp.cmd_select(args)
-        failing.assert_called_once_with([3])
+        failing.assert_called_once_with("pool", [3])
         self.assertEqual(out.getvalue().splitlines()[1], "z")
 
 

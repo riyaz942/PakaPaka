@@ -27,6 +27,7 @@ import generate  # noqa: E402
 from generate_content import check_grammar_pool as pool_check  # noqa: E402
 from generate_content import context  # noqa: E402
 from generate_content.generate_examples import _first_json_object  # noqa: E402
+from levels import MAX_LEVEL  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEB_DIR = os.path.join(HERE, "web", "pool")
@@ -151,7 +152,8 @@ def _paths(slug):
 
 def cmd_select(args):
     if args.failing:
-        slugs = pool_check.failing_slugs(args.levels)[:args.limit]
+        from generate_content import worklist
+        slugs = worklist.open_slugs("pool", args.levels or range(1, MAX_LEVEL + 1))[:args.limit]
     elif args.levels:
         slugs = select_slugs(args.levels, args.limit, generate.load_pool_sidecar())
     else:
@@ -205,7 +207,7 @@ def main():
     pick.add_argument("--level", dest="levels", type=context.parse_level)
     pick.add_argument("--levels", dest="levels", type=context.parse_levels)
     p.add_argument("--failing", action="store_true",
-                   help="the points that fail check_grammar_pool (default: every level)")
+                   help="the points that fail check_grammar_pool, use a later or a retired word, or have an open review error (default: every level)")
     p.add_argument("--limit", type=int, default=4)
     p.set_defaults(func=cmd_select)
     p = sub.add_parser("webprompts")

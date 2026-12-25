@@ -25,13 +25,13 @@ def _draft_names(path):
 
 
 def mnemonics(level, kind):
-    from generate_content.generate_mnemonics import default_slugs
-    return len(default_slugs(kind, [level]))
+    from generate_content import worklist
+    return len(worklist.open_slugs(kind, [level]))
 
 
 def grammar_pool(level, _kind):
-    from generate_content import check_grammar_pool as pool_check
-    return len(pool_check.failing_slugs([level]))
+    from generate_content import worklist
+    return len(worklist.open_slugs("pool", [level]))
 
 
 def build_answers(level, _kind):
@@ -55,14 +55,14 @@ def reading_passages(level, _kind):
     return len([s for s in slugs if s not in done])
 
 
-def example_sentences(level, kind):
-    from generate_content import example_context as ec
-    path = os.path.join(BUILD_DIR, "../vocabulary/examples.json")
-    entries = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
-    generated = {s for s, e in entries.items() if e.get("example_sentences")}
-    drafted = _draft_names(os.path.join(BUILD_DIR, "generate_content/drafts/examples",
-                                        level_dir(level), kind))
-    return len([s for s in ec.all_slugs(level, kind) if s not in generated | drafted])
+def example_sentences(level, _kind):
+    from generate_content import worklist
+    return len(worklist.open_slugs("examples", [level]))
+
+
+def content_review(level, lane):
+    from generate_content import content_review as cr
+    return len(cr.waiting([level], lane))
 
 
 COUNTERS = {
@@ -71,6 +71,7 @@ COUNTERS = {
     "build-answers": build_answers,
     "reading-passages": reading_passages,
     "example-sentences": example_sentences,
+    "content-review": content_review,
 }
 
 
@@ -78,11 +79,11 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--workflow", required=True, choices=sorted(COUNTERS))
     parser.add_argument("--level", required=True, type=int)
-    parser.add_argument("--type", help="radical | kanji | vocab | grammar (mnemonic and example lanes)")
+    parser.add_argument("--type", help="radical | kanji | vocab | grammar (mnemonic lane); one lane of reviews.LANES (content-review, default all)")
     args = parser.parse_args()
     if args.workflow == "radical-kanji-vocab-mnemonic" and not args.type:
         raise SystemExit("--type is required for radical-kanji-vocab-mnemonic")
-    print(COUNTERS[args.workflow](args.level, args.type or "vocab"))
+    print(COUNTERS[args.workflow](args.level, args.type))
 
 
 if __name__ == "__main__":

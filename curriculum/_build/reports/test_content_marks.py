@@ -49,7 +49,7 @@ def data(**change):
            ("radical", "speech"): {"form": "言", "meaning": "speech", "deps": []}, ("radical", "oneself"): {"form": "吾", "meaning": "oneself", "deps": []},
            ("vocabulary", "mizu"): {"form": "水", "meaning": "mizu", "deps": []}, ("grammar", "desu"): {"form": "です", "meaning": "desu", "deps": []}}
     base = {"items": items, "passages": [], "old": old, "parts": {"language": [SPEECH, SELF]}, "draft": [], "counters": {},
-            "needs": {}, "manifest": {"items": [], "items_sha256": final_checks.items_hash([])}}
+            "needs": {}, "rejected": {}, "manifest": {"items": [], "items_sha256": final_checks.items_hash([])}}
     return cm.Data(**{**base, **change})
 
 
@@ -76,6 +76,18 @@ class MarkTest(unittest.TestCase):
         self.assertEqual(mark(d, "kanji:language"), "regenerate-parts")
         self.assertIn("言 吾 -> 言 五 口", cm.content_marks(d)["kanji:language"]["reasons"][0])
 
+    def test_a_new_story_that_names_each_part_loses_the_parts_mark(self):
+        kanji = item("language", "語", 3, meaning_mnemonic="<radical>speech</radical> <radical>five</radical> <radical>mouth</radical>")
+        self.assertEqual(mark(data(parts={"language": [SPEECH, FIVE, MOUTH]}, items={**data().items, "kanji": [kanji]}), "kanji:language"), "keep")
+
+    def test_a_story_that_uses_a_rejected_name(self):
+        weekday = item("weekday", "曜", 3, meaning="day of the week", meaning_mnemonic="A <kanji>weekday</kanji>.")
+        monday = item("getsuyoubi", "月曜日", 3, meaning_mnemonic='The <kanji form="曜">weekday</kanji> of the <kanji form="月">moon</kanji>.')
+        d = words(monday, old=("getsuyoubi",))
+        d = d._replace(items={**d.items, "kanji": [weekday]}, rejected={"曜": {"weekday"}},
+                       old={**d.old, ("kanji", "weekday"): {"form": "曜", "meaning": "day of the week", "deps": []}})
+        self.assertEqual((mark(d, "kanji:weekday"), mark(d, "vocabulary:getsuyoubi")), ("regenerate-meaning", "regenerate-wrong-part"))
+
     def test_a_tag_that_names_no_part(self):
         kanji = item("language", "語", 3, meaning_mnemonic="<radical>speech</radical> of <radical>five</radical>")
         d = data()
@@ -96,6 +108,12 @@ class MarkTest(unittest.TestCase):
         d = words(item("pan", "パン", 5, example_sentences=[example("牛乳とパン", "pan", "gyuunyuu")]), item("gyuunyuu", "牛乳", 12), old=("pan",))
         self.assertEqual(cm.content_marks(d)["vocabulary:pan"],
                          {"mark": "regenerate-later-word", "reasons": ["regenerate-later-word: example 1 uses 牛乳 (level 12)"]})
+
+    def test_an_example_with_grammar_above_its_level(self):
+        d = words(item("mizu", "水", 1, example_sentences=[example("水です。", "mizu"), example("水を飲みますか。", "mizu")]), old=("mizu",))
+        got = cm.content_marks(d)["vocabulary:mizu"]
+        self.assertEqual(got["mark"], "regenerate-later-grammar")
+        self.assertIn("example 2 uses", got["reasons"][0])
 
     def test_a_pointer_to_a_later_word_and_to_a_word_that_left(self):
         note = "You already know this reading of 渡 from 渡る, so it is <reading>わたす</reading>."

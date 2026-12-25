@@ -24,15 +24,18 @@ BUILD = Path(__file__).resolve().parents[1]
 CURRICULUM = BUILD.parent
 sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.path]
 
-from generate_content import check_grammar_pool, grammar_detect, level_check  # noqa: E402
+from generate_content import check_grammar_pool, grammar_detect, level_check, reviews  # noqa: E402
 from generate_content.reading_seeds import SEEDS  # noqa: E402
 from generate_content.spans import tokens_with_offsets  # noqa: E402
-from generate_content.validate_mnemonics import _meaning_words, _references, _tagged_spans, radical_tags_outside_parts  # noqa: E402
+from generate_content.validate_mnemonics import (  # noqa: E402
+    _meaning_words, _references, _tagged_spans, names_the_card, radical_tags_outside_parts, rejected_names, rejected_tags)
+from generate_content.validate_examples import stored_problems  # noqa: E402
 from generate_content.validate_readings import build_passage_spans  # noqa: E402
 from levels import MAX_LEVEL, load_ladder  # noqa: E402
 from wordlist import final_checks  # noqa: E402
 from wordlist.beginner import starter_example_check  # noqa: E402
 from wordlist.index import HAS_KANJI, kanji_of  # noqa: E402
+from wordlist.references import draft_rows  # noqa: E402
 
 OUT = BUILD / "reports/content-marks.json"
 SEED = CURRICULUM.parent / "mobile/assets/curriculum-seed/curriculum.db"  # a release publishes this file
@@ -40,14 +43,13 @@ FOLDER = {"radical": "radicals", "kanji": "kanji", "vocabulary": "vocabulary", "
 CONTENT = ("mnemonic_text", "meaning_mnemonic", "reading_mnemonic", "example_sentences")
 #: In the order of importance.
 MARKS = ("new", "regenerate-retired-link", "regenerate-parts", "regenerate-wrong-part", "regenerate-meaning", "regenerate-starter-example",
-         "needs-counting-table", "regenerate-later-word", "regenerate-later-pointer")
+         "needs-counting-table", "regenerate-later-word", "regenerate-later-grammar", "regenerate-later-pointer")
 STORY_MARKS = ("regenerate-parts", "regenerate-wrong-part", "regenerate-meaning")  # the story itself is wrong, not only an example
 TEST_LEVELS = range(2, 21)  # each of these levels has test passages
 ABOVE, UNDECLARED, UNUSED = "above level", "uses but does not declare", "declares but does not use"  # the problems of a passage
 #: The same sound, and one word is in kana only. A pair needs a prompt group, and then a cue that the operator read (levels 1-3 have one of each).
 DEFERRED_PAIRS = {"やめる / 辞める": ("v-yameru", "v-yameru-2"), "かく / 書く": ("v-kaku-3", "kaku"), "いる / 要る": ("iru-exist", "iru-need"),
                   "かえる / 帰る": ("v-kaeru-3", "kaeru-v"), "つく / 着く": ("v-tsuku-4", "v-tsuku-2")}
-SMALL_WORDS = set("to be the an of in on for or and with at by from as something someone one".split())
 JAPANESE = re.compile(r"[぀-ヿ㐀-䶿一-鿿々ー]+")
 
 
@@ -60,6 +62,7 @@ class Data(NamedTuple):
     counters: dict
     needs: dict     # word slug -> the kanji slugs that it requires
     manifest: dict  # beginner_manifest.json
+    rejected: dict  # kanji -> the names that its card rejects
 
 
 def _readings(item):
@@ -74,19 +77,21 @@ def _place(item):
     return item["level"], item["sort_order"]
 
 
-def _story_names_the_card(item, kind):
-    """A story for "to see" still fits the card "to see / watch": it lands on a word that the card shows."""
-    named = [t for f in ("mnemonic_text", "meaning_mnemonic") for t in _tagged_spans(item.get(f) or "", kind)]
-    return bool(named) and all(_references(t, _meaning_words([item["meaning"]]) - SMALL_WORDS) for t in named)
+def _stories(item):
+    return [item.get(f) for f in ("mnemonic_text", "meaning_mnemonic", "reading_mnemonic")]
 
 
 def _kanji_marks(item, old, data):
     parts, text = data.parts.get(item["slug"], []), item.get("meaning_mnemonic", "")
     before = [data.old["radical", d.split(":", 1)[1]] for d in old["deps"] if d.startswith("radical:")] if old else []
-    if old and {p["primary_form"] for p in parts} != {p["form"] for p in before}:
+    named = _tagged_spans(text, "radical")
+    if old and {p["primary_form"] for p in parts} != {p["form"] for p in before} and not all(
+            any(_references(t, _meaning_words(_meanings(p))) for t in named) for p in parts):  # a new story names each part of today
         yield "regenerate-parts", f"{' '.join(p['form'] for p in before)} -> {' '.join(p['primary_form'] for p in parts)}"
     if wrong := radical_tags_outside_parts(text, {m for p in parts for m in _meanings(p)}):
         yield "regenerate-wrong-part", f"no part is called {', '.join(wrong)}"
+    if bad := rejected_tags(_stories(item), item["primary_form"], data.rejected):
+        yield "regenerate-meaning", f"the card rejects {', '.join(bad)}"
 
 
 def _pointers(item, spellings):
@@ -97,13 +102,18 @@ def _pointers(item, spellings):
     return {t for t in found if len(t) > 1} or found
 
 
-def _word_marks(item, data, words, first, starters):
-    spellings = {*first, *(o["form"] for (kind, _), o in data.old.items() if kind == "vocabulary")}
+def _word_marks(item, data, words, first, starters, spellings):
     examples = item.get("example_sentences", [])
     if item.get("starter_order"):
         bad = {e["japanese"]: r for e in examples if (r := starter_example_check(e["japanese"], item["starter_order"], starters)) != "ok"}
         if bad:
             yield "regenerate-starter-example", "; ".join(f"{ja} ({why})" for ja, why in bad.items())
+    else:
+        for i, e in enumerate(examples, 1):
+            for why in [w for kind, w in stored_problems(e, item) if kind == "grammar"]:
+                yield "regenerate-later-grammar", f"example {i} {why}"
+    if bad := rejected_tags(_stories(item), item["primary_form"], data.rejected):
+        yield "regenerate-wrong-part", f"the card of the kanji rejects {', '.join(bad)}"
     for t in sorted(_pointers(item, spellings)):
         if t not in first:
             yield "regenerate-later-pointer", f"the reading note points to {t}, which left the list"
@@ -135,12 +145,13 @@ def _passage_marks(p, words, points):
         yield "regenerate-later-word", f"uses {', '.join(late)}"
 
 
-def content_marks(data) -> dict:
-    """{"<kind>:<slug>": {"mark", "reasons"}}; each reason starts with its mark."""
+def content_marks(data, wanted=lambda kind, item: True) -> dict:
+    """{"<kind>:<slug>": {"mark", "reasons"}} of the wanted items; each reason starts with its mark."""
     words, points = ({i["slug"]: i for i in data.items[k]} for k in ("vocabulary", "grammar"))
     first = {}  # spelling -> its earliest word
     for w in sorted(words.values(), key=_place):
         first.setdefault(w["primary_form"], w)
+    spellings = {*first, *(o["form"] for (kind, _), o in data.old.items() if kind == "vocabulary")}
     starters = [w["primary_form"] for w in sorted((w for w in words.values() if w.get("starter_order")), key=lambda w: w["starter_order"])]
     waiting = defaultdict(dict)
     for d in data.draft:
@@ -153,16 +164,16 @@ def content_marks(data) -> dict:
         out[key] = {"mark": found[0][0] if found else "keep", "reasons": [f"{m}: {why}" if why else m for m, why in found]}
 
     for kind, items in data.items.items():
-        for i in items:
+        for i in filter(lambda i: wanted(kind, i), items):  # noqa: B023
             key, old = f"{kind}:{i['slug']}", data.old.get((kind, i["slug"]))
             if not old or kind == "grammar" or any(i.get(f) for f in CONTENT) or key in waiting:
                 found = [*([] if old else [("new", "")]), *_example_marks(i, words)]
-                if old and old["meaning"] != i["meaning"] and not _story_names_the_card(i, kind):
+                if old and old["meaning"] != i["meaning"] and not names_the_card(_stories(i)[:2], i["meaning"], kind):
                     found.append(("regenerate-meaning", f"the card was \"{old['meaning']}\" and is now \"{i['meaning']}\""))
                 if kind == "kanji":
                     found += _kanji_marks(i, old, data)
                 elif kind == "vocabulary":
-                    found += _word_marks(i, data, words, first, starters)
+                    found += _word_marks(i, data, words, first, starters, spellings)
                 put(key, found)
     for p in data.passages:
         put(f"passage:{p['slug']}", _passage_marks(p, words, points))
@@ -233,6 +244,7 @@ def content_gate(data, marks) -> dict:
     beginner = final_checks.generated_items(data.items["vocabulary"], data.items["kanji"], data.needs)
     return {
         "content that uses a later word": marked("regenerate-later-word"),
+        "word examples with grammar above their level": marked("regenerate-later-grammar"),
         "content that links a word that left": marked("regenerate-retired-link"),
         "reading notes that point to a later word": marked("regenerate-later-pointer"),
         "starter examples with other words": marked("regenerate-starter-example"),
@@ -328,6 +340,20 @@ def finish(gate, release) -> int:
     return int(release and bool(failed))
 
 
+def _live(items):
+    """The items with the text of the content files. items.json is older while a lane has not run generate.py yet."""
+    stories, examples, pool = {k: reviews.entries(lane) for k, lane in (("radical", "radical"), ("kanji", "kanji"), ("vocabulary", "vocab"))}, reviews.entries("examples"), reviews.entries("pool")
+    fields = ("mnemonic_text", "meaning_mnemonic", "reading_mnemonic", "description")
+    out = {kind: [{**{k: v for k, v in i.items() if k not in fields or not entry}, **{k: entry[k] for k in fields if entry.get(k)}}
+                  for i in items[kind] for entry in [by_slug.get(i["slug"], {})]] for kind, by_slug in stories.items()}
+    for i in out["vocabulary"]:
+        i.pop("example_sentences", None)
+        if sentences := examples.get(i["slug"], {}).get("example_sentences"):
+            i["example_sentences"] = sentences
+    out["grammar"] = [{**i, "example_sentences": pool[i["slug"]]["sentences"]} if i["slug"] in pool else i for i in items["grammar"]]
+    return out
+
+
 def load_data() -> Data:
     read = lambda path: json.loads(path.read_text(encoding="utf-8"))  # noqa: E731
     from wordlist.baseline import load_baseline
@@ -338,8 +364,8 @@ def load_data() -> Data:
             parts[e["to_slug"]].append(radicals[e["from_slug"]])
         elif (e["from_type"], e["to_type"], e["relationship_type"]) == ("kanji", "vocabulary", "requires"):
             needs[e["to_slug"]].append(e["from_slug"])
-    return Data(items, read(CURRICULUM / "readings/items.json")["passages"], {(i["kind"], i["slug"]): i for i in load_baseline().items}, parts,
-                read(BUILD / "reports/reference-draft.json")["references"], read(BUILD / "counters.json"), needs, final_checks.load_manifest())
+    return Data(_live(items), read(CURRICULUM / "readings/items.json")["passages"], {(i["kind"], i["slug"]): i for i in load_baseline().items}, parts,
+                draft_rows(), read(BUILD / "counters.json"), needs, final_checks.load_manifest(), rejected_names())
 
 
 def main(argv=None):

@@ -28,10 +28,10 @@ or unnatural without it, and use at most one such word in the whole set.
 
 ## Grammar you may use
 
-Build your sentences from the patterns below plus basic particles, the
-copula, and plain/polite verb and adjective endings. Do not use a pattern that
-is on none of these lists — a higher-level pattern is as unreadable to this
-learner as a higher-level word.
+Build your sentences only from the patterns below. A particle or an ending is a
+pattern too: use を, に, で, ます or ました only when one of these lists has it. A
+higher-level pattern is as unreadable to this learner as a higher-level word, and
+the check rejects it.
 
 **Just taught** — when a sentence needs more than a plain statement, reach for
 one of these first; they are what the learner is still consolidating. Do not
@@ -58,7 +58,7 @@ everyday), not like textbook filler:
 
 ## What to write
 
-Call the `submit_example_sentences` tool exactly once with 3 example
+Call the `submit_example_sentences` tool exactly once with {{COUNT}} example
 sentences. For each: `japanese`, `english`, and `vocabulary_slugs` (the slugs
 in [brackets] above for every vocabulary word the sentence uses, including
 this word's own slug).
@@ -73,4 +73,4 @@ this word's own slug).
 - Plain Japanese text only — no furigana, no romaji, no markdown. The build
   pipeline adds furigana with a tokenizer.
 - English translations: natural English, not word-by-word glosses.
-{{VALIDATOR_FEEDBACK}}
+{{SET_NOTES}}{{VALIDATOR_FEEDBACK}}

@@ -10,10 +10,11 @@ Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
          [--type <type>] [--prompt "<values>"] [--model <model>] [--effort <level>]
 
   --workflow  radical-kanji-vocab-mnemonic | grammar-pool | build-answers |
-              reading-passages | example-sentences
+              reading-passages | example-sentences | content-review
               (docs/workflows/<name>-single-session-workflow-automation-prompt.md)
   --levels    one level (6) or a range (1-20)
-  --type      radical | kanji | vocab | grammar (required for the mnemonic lane)
+  --type      radical | kanji | vocab | grammar (required for the mnemonic lane);
+              content-review: one kind of text (default: all)
   --prompt    other values for the workflow, comma-separated,
               e.g. "slug-count = 5" or "type = radical, slug-count = 5"
   --model     claude --model (default: the CLI default)

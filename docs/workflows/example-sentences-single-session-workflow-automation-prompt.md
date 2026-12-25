@@ -52,39 +52,19 @@ curriculum/_build
 
 Step 1: Select This Session's Slugs
 
-Select automatically — do NOT hand-pick or paste a slug list. Pick the next
-<slug-count> slugs (in ladder order) that are neither generated
-(no example sentences in the committed sidecar) nor drafted (no record under
-`drafts/examples`). A level run picks only words with no sentences, so reviewed
-sentences are never regenerated here; to regenerate a reviewed word, name it
-with `--slugs` by hand (outside this auto-select). Substitute this run's <level> for LEVEL and <slug-count>
-for BATCH_LIMIT, then run:
+Select automatically — do NOT hand-pick or paste a slug list:
 
-.venv/bin/python - <<'PY'
-import json, os, sys; sys.path.insert(0, '.')
-from generate_content import example_context as ec
-from generate_content.context import level_dir
-LEVEL, KIND, BATCH_LIMIT = <level>, 'vocab', <slug-count>
-path = '../vocabulary/examples.json'
-entries = json.load(open(path)) if os.path.exists(path) else {}
-generated = {s for s, e in entries.items() if e.get('example_sentences')}
-drafts_dir = f'generate_content/drafts/examples/{level_dir(LEVEL)}/{KIND}'
-drafted = {n[:-5] for n in os.listdir(drafts_dir) if n.endswith('.json')} if os.path.isdir(drafts_dir) else set()
-drafted.discard('requests-preview')
-done = generated | drafted
-slugs = ec.all_slugs(LEVEL, KIND)
-todo = [s for s in slugs if s not in done][:BATCH_LIMIT]
-print(f'{len(todo)} slug(s) selected (target={BATCH_LIMIT}, done={len(done)}/{len(slugs)}):')
-print(','.join(todo))
-PY
+.venv/bin/python -m generate_content.worklist --levels <level> --lane examples --select <slug-count>
 
-"Done" is read from the sidecar and the draft records, not from which
-session wrote them, so a previous session's slugs are excluded
-automatically — this is what makes running this prompt repeatedly in fresh
-sessions seamless. A slug skipped by an earlier session has a draft record
-too, so it is not selected again; it is listed in that session's report for
-manual follow-up. If Step 1 prints 0 slugs, the level is fully generated or
-drafted — stop and report that.
+A word is open when it has no sentences, or when a sentence of its set must go:
+it uses a word or a grammar point above the level, a word that left the list, or
+(for the first ten cards of level 1) a word that is not a starter word; or the
+operator flagged the set, or the independent review quoted the sentence. The list
+comes from the content file of now, so it is safe to run this prompt again after a
+run that stopped: a finished word is not selected again, and a failed one is.
+A set in which every sentence fits is never selected.
+
+If Step 1 prints 0 slugs, the level is done — stop and report that.
 
 Step 2: Generate the Prompt Files
 
@@ -126,12 +106,15 @@ Do not write a combined file. Requirements:
 - Use the exact output contract from the prompt: one top-level
   `example_sentences` array whose elements each have exactly `japanese`,
   `english`, and `vocabulary_slugs`.
-- Include 2–4 sentences (the prompt asks for 3; stay in that range).
+- Write as many sentences as the prompt asks for ("exactly once with N example
+  sentences"). A set that is partly good shows its good sentences under
+  "The set of today": do not repeat them in the reply. Ingest puts them back
+  at their place. For a starter card, use only the words of its list.
 - Every sentence must actually use the target: the word's dictionary form (a
   natural conjugation counts — 食べました exemplifies 食べる).
 - **Treat each item's vocabulary lists as its own.** Each prompt splits the
   vocabulary into "Already known" (words before this item) and "Coming up
-  next" (the next 50 words in ladder order). Both lists move through the ladder,
+  next" (the next words of the same level). Both lists move through the ladder,
   so a word allowed for a later item in this run may be out of range for an
   earlier one. Build most sentences from the "Already known" list in THAT
   item's prompt only; use a "coming up next" word (or pattern) only when a
@@ -186,7 +169,7 @@ subagent workflow's "7+ errors → subagent" rule:
   - Keep every Japanese sentence fully annotatable by the tokenizer (avoid
     constructions that fail the furigana round-trip).
   - Keep the reply format (a single fenced ```json block), the output
-    contract, 2–4 sentences, plain prose, valid JSON, no commentary, no
+    contract, the number of sentences, plain prose, valid JSON, no commentary, no
     `review_status`.
 
 Then run ingestion again. Retry budget, per slug: attempt 1 (Step 3's draft),

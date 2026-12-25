@@ -22,6 +22,7 @@ Three lanes, and most content types have more than one:
 | Reading passage naturalness review | — | [automation](./reading-passage-naturalness-subagent-workflow-automation-prompt.md) | — |
 | Grammar sentence pool | — | — | [automation](./grammar-pool-single-session-workflow-automation-prompt.md) |
 | Grammar Build accepted answers (sentence check + alternates) | — | — | [automation](./build-answers-single-session-workflow-automation-prompt.md) |
+| Independent review of every text (rubric) | — | — | [automation](./content-review-single-session-workflow-automation-prompt.md) |
 
 The naturalness review is built into **both** reading-passage generation lanes —
 Step 4 of the subagent lane, Step 5 of the single-session lane — so a passage
@@ -53,8 +54,8 @@ scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1-2
   `LEVEL_STATUS: done` or `LEVEL_STATUS: more` (the last step of each prompt).
 - The script stops when a session leaves uncommitted changes, fails, gives no
   status line, or says `more` with no new commit. Fix the cause, commit, then run
-  the script again. A level run picks only items with no content, so it continues
-  from where it stopped.
+  the script again. A level run picks only the open items (below), so it continues
+  from where it stopped and does not touch a finished item.
 - The working tree must be clean before the start (`.DS_Store` does not count).
 - Logs and the cost of each session go to `.content-runs/` (git ignores it).
 
@@ -62,19 +63,39 @@ scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1-2
 
 The unit of work is a **ladder level**: a number from 1 to 60. Content before release is
 levels 1–20. Folders are `level-NN/` (level 6 is `level-06`). The tools take `--level N`,
-`--levels 1-20` or `--slugs a,b`. A level run picks only items that have no content yet;
-`--slugs` names reviewed items to regenerate.
+`--levels 1-20` or `--slugs a,b`.
 
-Each area below has one list or selector that feeds its command. The lists are in
+**One command says what is open, for every lane.** The lanes and the runner select from it:
+
+```bash
+cd curriculum/_build
+.venv/bin/python -m generate_content.worklist --levels 1-3              # each open item with its reason
+.venv/bin/python -m generate_content.worklist --levels 1-3 --quiet      # only the counts
+.venv/bin/python -m generate_content.worklist --levels 1-3 --check      # exits 1 while an item is open or has no review
+.venv/bin/python -m generate_content.worklist --levels 1-3 --check --human   # also until the operator read each text
+```
+
+An item is open when it has no text; when its text does not fit the card, the parts, the words
+or the grammar of its level; when the operator flagged it (`flagged_for_rewrite`); or when the
+independent review found an error in it. The command reads the content files of now, so a run
+that stopped is counted correctly. Two lanes keep their own selection: `build-answers`, and
+`reading-passages` (it writes new seeds; the lane `passage` of the list shows the passages to repair by hand).
+
+**Who read which text** is in `curriculum/_build/review_records.json`, with a fingerprint of the
+text. A record counts only while the text is the same, so a change through any path (a lane,
+Studio, an editor) ends the review. Only the review control in Studio records the operator. Only
+`content_review ingest` records an AI review. Do not set `review_status: reviewed` by hand: it
+has no effect without the record.
+
+The lists below are a report of the ladder. They are in
 `curriculum/_build/reports/ladder-worklist.json`. The report script computes them from the
 ladder and the content, so they hold no marks. Refresh the file before you read it.
 
 Before release (levels 1–20):
 
-- Radical mnemonics (`radical_mnemonics`): the mnemonic runbooks (`--type radical`), first. A
-  level run (`--level N`) picks the same items.
+- Radical mnemonics (`radical_mnemonics`): the mnemonic runbooks (`--type radical`), first.
 - Kanji mnemonics (`kanji_mnemonics`): the mnemonic runbooks (`--type kanji`), after the
-  radicals. A level run picks the same items.
+  radicals.
 - Radical mnemonics built from a later part (`radical_mnemonics_part_later`): the mnemonic
   runbooks (`--type radical --slugs <list>`). The list holds the radicals whose mnemonic names a
   part radical taught at a later level. Some can also be in `radical_mnemonics`. A person reads
@@ -83,13 +104,12 @@ Before release (levels 1–20):
   runbooks (`--type kanji --slugs <list>`). The list holds the kanji whose mnemonic names a
   radical that no radical is called, or that is taught later than the kanji.
 - Grammar sentences (`grammar_pool_points`): the grammar sentence pool runbook, then the
-  accepted answers runbook. `generate_pool select --failing [--levels 1-20]` prints the same
-  points, from the same pool check.
+  accepted answers runbook. `generate_pool select --failing [--levels 1-20]` prints these points
+  and the points that use a later or a retired word.
 - Grammar links (`grammar_links_above_level`): no runbook. The links are edited in the grammar
   source data.
 - Grammar mnemonics (`grammar_mnemonics_above_level`): the mnemonic runbooks (`--type grammar`).
-  The list holds the points whose Japanese example uses a word above the point's level. A level
-  run (`--level N`) picks these points and the points with no mnemonic, from the same check.
+  The list holds the points whose Japanese example uses a word above the point's level.
 - Reading passages (`reading_passages`): the passage runbooks. Each entry is a level from 2 to
   20 with fewer than 3 passages, and how many are missing.
 

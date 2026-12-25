@@ -69,31 +69,17 @@ Work from:
 curriculum/_build
 
 1a. Select this run's slugs automatically. Do NOT hand-pick or paste a slug list.
-Pick the next <batch-size> slugs of <type> (in ladder order) that are
-neither generated (no example sentences in the committed sidecar) nor drafted (no record under
-`drafts/examples`). A level run picks only words with no sentences, so reviewed sentences are
-never regenerated here; to regenerate a reviewed word, name it with `--slugs` by hand (outside
-this auto-select). Substitute this run's <type> for KIND and <batch-size> for
-BATCH_LIMIT, then run:
+.venv/bin/python -m generate_content.worklist --levels <level> --lane examples --select <batch-size>
 
-.venv/bin/python - <<'PY'
-import json, os, sys; sys.path.insert(0, '.')
-from generate_content import example_context as ec
-from generate_content.context import level_dir
-LEVEL, KIND, BATCH_LIMIT = <level>, 'vocab', <batch-size>
-path = '../vocabulary/examples.json'
-entries = json.load(open(path)) if os.path.exists(path) else {}
-generated = {s for s, e in entries.items() if e.get('example_sentences')}
-drafts_dir = f'generate_content/drafts/examples/{level_dir(LEVEL)}/{KIND}'
-drafted = {n[:-5] for n in os.listdir(drafts_dir) if n.endswith('.json')} if os.path.isdir(drafts_dir) else set()
-drafted.discard('requests-preview')
-done = generated | drafted
-todo = [s for s in ec.all_slugs(LEVEL, KIND) if s not in done][:BATCH_LIMIT]
-print(f'{len(todo)} slug(s) selected (BATCH_LIMIT={BATCH_LIMIT}):')
-print(','.join(todo))
-PY
+A word is open when it has no sentences, or when a sentence of its set must go:
+it uses a word or a grammar point above the level, a word that left the list, or
+(for the first ten cards of level 1) a word that is not a starter word; or the
+operator flagged the set, or the independent review quoted the sentence. The list
+comes from the content file of now, so it is safe to run this prompt again after a
+run that stopped: a finished word is not selected again, and a failed one is.
+A set in which every sentence fits is never selected.
 
-If it prints 0 slugs, this level+type is already fully generated/drafted — stop and
+If it prints 0 slugs, the level is done — stop and
 report that. Otherwise treat the printed comma list as this run's slug set: every
 later step iterates over exactly these slugs, and no slug outside this list is
 touched.
@@ -142,7 +128,10 @@ Give the subagent these instructions:
   - Use the exact output contract from the prompt: one top-level `example_sentences`
     array whose elements each have exactly `japanese`, `english`, and
     `vocabulary_slugs`.
-  - Include 2–4 sentences (the prompt asks for 3; stay in that range).
+  - Write as many sentences as the prompt asks for ("exactly once with N example
+    sentences"). A set that is partly good shows its good sentences under
+    "The set of today": do not repeat them in the reply. Ingest puts them back
+    at their place. For a starter card, use only the words of its list.
   - Every sentence must actually use the target: the word's dictionary form (a
     natural conjugation counts — 食べました exemplifies 食べる).
   - Every slug you put in a sentence's `vocabulary_slugs` must come from the
@@ -216,7 +205,7 @@ them exactly as a repair subagent would):
     allowed-vocab derivation, or the assembled sidecar.
   - Preserve the reply-file format (a single fenced ```json block) and the exact
     output contract (one `example_sentences` array of `japanese` / `english` /
-    `vocabulary_slugs` objects, 2–4 sentences).
+    `vocabulary_slugs` objects, as many as the prompt asks for).
   - Every sentence must use the target (the word's dictionary form incl. natural
     conjugations).
   - Every `vocabulary_slugs` entry must be in the prompt's allowed list; every

@@ -139,8 +139,8 @@ None.
 | Grammar | Points that fail the sentence pool gate (`check_grammar_pool`) (`grammar_points_failing_pool`) | 40 | Before release |
 | Grammar | Points whose linked words (`vocabulary_slugs`) include a word above the point's level (`grammar_points_linked_above_level`) | 3 | Before release |
 | Grammar | Mnemonics whose Japanese example uses a word above the point's level (`grammar/mnemonics.json`) (`grammar_mnemonics_above_level`) | 7 | Before release |
-| Vocabulary | Example sentences that use a word above the word's level (`vocabulary/examples.json`) (`vocab_sentences_above_level`) | 1273 | Later phase |
-| Vocabulary | Mnemonics that do not name every kanji of the word (`vocab_mnemonics_without_kanji`) | 357 | Later phase |
+| Vocabulary | Example sentences that use a word above the word's level (`vocabulary/examples.json`) (`vocab_sentences_above_level`) | 1272 | Later phase |
+| Vocabulary | Mnemonics that do not name every kanji of the word (`vocab_mnemonics_without_kanji`) | 364 | Later phase |
 | Kanji | Mnemonics that name a radical no radical is called, or one taught at a later level than the kanji (`kanji_mnemonics_radical_mismatch`) | 45 | Before release |
 | Radicals | Mnemonics built from a part radical taught at a later level (`radical_mnemonics_part_later`) | 12 | Before release |
 | Kanji | Kanji in levels 1-20 with no mnemonic (`kanji_1_20_without_mnemonic`) | 23 | Before release |
@@ -163,7 +163,7 @@ The full lists are in `ladder-worklist.json`. `vocab_examples_above_level` count
 | `grammar_mnemonics_above_level` | 7 |
 | `reading_passages` | 6 |
 | `vocab_examples_above_level` | 678 |
-| `vocab_mnemonics_pending` | 357 |
+| `vocab_mnemonics_pending` | 364 |
 
 ### `grammar_sentences_above_level` (115)
 
@@ -213,7 +213,7 @@ None.
 - level 23: kagirazu: 漫画 (漫画)
 - level 23: nikanshite: 税金 (税金)
 
-### `vocab_sentences_above_level` (1273)
+### `vocab_sentences_above_level` (1272)
 
 - level 1: anata: あなたと一緒に映画を見ます。 — v-issho (14), eiga (9), miru-v (2)
 - level 1: anata: あなたは今日忙しいですか。 — kyou (2), isogashii (12)
@@ -225,9 +225,9 @@ None.
 - level 1: arigatou: 本当にありがとう。 — hontou-ni (10)
 - level 1: booru-pen: そのボールペンは安いです。 — sono (2), yasui-adj (8)
 - level 1: booru-pen: コンビニでボールペンを買います。 — konbini (4), kau-v (3)
-- … and 1263 more
+- … and 1262 more
 
-### `vocab_mnemonics_without_kanji` (357)
+### `vocab_mnemonics_without_kanji` (364)
 
 - level 2: iku-v
 - level 2: ittekimasu
@@ -235,11 +235,11 @@ None.
 - level 3: asatte
 - level 3: ashita
 - level 3: boku
+- level 3: getsuyoubi
 - level 3: kaeru-change
 - level 3: kare
 - level 3: kawaru
-- level 3: kiru-wear
-- … and 347 more
+- … and 354 more
 
 ### `kanji_mnemonics_radical_mismatch` (45)
 

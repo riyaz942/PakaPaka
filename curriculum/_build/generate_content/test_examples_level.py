@@ -1,0 +1,114 @@
+"""The example gate: words and grammar at or below the level of the word, the starter cards, and the sentences that stay."""
+import unittest
+
+from generate_content import context
+from generate_content import example_context as ec
+from generate_content import generate_examples as ge
+from generate_content import validate_examples as ve
+
+#: The ten sentences of the content plan (Task 4), in card order. The slugs come from the starter order.
+STARTER_EXAMPLES = [
+    ("こんにちは。", "Hello."), ("こんにちは。はじめまして。", "Hello. Nice to meet you."),
+    ("はじめまして。よろしく。", "Nice to meet you. I look forward to getting along."), ("ありがとう。", "Thank you."),
+    ("すみません。", "Excuse me."), ("はい、ありがとう。", "Yes, thank you."), ("いいえ。", "No."), ("はい、そうです。", "Yes, that's right."),
+    ("ありがとう。さようなら。", "Thank you. Goodbye."), ("これ、ありがとう。", "Thank you for this."),
+]
+
+
+def sentence(japanese, *slugs, english="An English sentence."):
+    return {"japanese": japanese, "english": english, "vocabulary_slugs": list(slugs)}
+
+
+def draft(*sentences):
+    return {"example_sentences": list(sentences)}
+
+
+def words(level):
+    return sorted((w for w in context.load_vocab() if w["level"] == level), key=lambda w: w["sort_order"])
+
+
+class LookAheadTest(unittest.TestCase):
+    def test_no_word_of_the_next_level(self):
+        self.assertEqual(ec.vocab_context(words(5)[-1]["slug"])["later"], [])
+        self.assertEqual({w["level"] for w in ec.vocab_context(words(5)[0]["slug"])["later"]}, {5})
+
+
+class GrammarTest(unittest.TestCase):
+    def errors(self, slug, *sentences):
+        return ve.validate_draft("vocab", slug, draft(*sentences))
+
+    def test_grammar_above_the_level_is_rejected(self):
+        # 本 is a word of level 1; 〜ます comes in level 2 and を too
+        self.assertTrue(any("grammar above level 1" in e for e in self.errors("hon", sentence("これは本です。", "kore", "hon"), sentence("本を買いますか。", "hon"))))
+        self.assertEqual(self.errors("hon", sentence("これは本です。", "kore", "hon"), sentence("本ですか。", "hon")), [])
+
+    def test_a_verb_that_only_looks_like_a_potential_form_passes(self):
+        later = ve.grammar_above(sentence("仕事を変えます。", "shigoto", "kaeru-change"), 3)
+        self.assertEqual([x for x in later if "potential" in x], [])
+        self.assertEqual(ve.grammar_above(sentence("天気がいいです。欲しいです。", "tenki"), 3), [])  # adjectives that are not linked
+        self.assertTrue(any("potential" in x for x in ve.grammar_above(sentence("本が読めます。", "hon", "yomu"), 3)))
+
+
+class StarterTest(unittest.TestCase):
+    def test_the_ten_planned_examples_pass(self):
+        starters = sorted((w for w in context.load_vocab() if w.get("starter_order")), key=lambda w: w["starter_order"])
+        by_form = {w["primary_form"]: w["slug"] for w in starters}
+        self.assertEqual(len(starters), len(STARTER_EXAMPLES))
+        for word, (japanese, english) in zip(starters, STARTER_EXAMPLES):
+            linked = [slug for form, slug in by_form.items() if form in japanese]
+            with self.subTest(japanese):
+                self.assertEqual(ve.validate_draft("vocab", word["slug"], draft(sentence(japanese, *linked, english=english))), [])
+
+    def test_a_starter_card_uses_only_the_starter_words_up_to_itself(self):
+        self.assertTrue(ve.validate_draft("vocab", "hai", draft(sentence("はい、水です。", "hai"))))
+        self.assertTrue(ve.validate_draft("vocab", "hai", draft(sentence("はい、そうです。", "hai"))))  # そうです comes later
+
+    def test_a_short_translation_is_only_for_a_starter_card(self):
+        self.assertTrue(any("too short" in e for e in ve.validate_draft("vocab", "hon", draft(sentence("本です。", "hon", english="No."), sentence("本ですか。", "hon")))))
+
+    def test_the_prompt_names_the_starter_words(self):
+        prompt = ge.build_user_prompt("vocab", ec.vocab_context("hai"))
+        self.assertIn("こんにちは", prompt.split("## What to write")[1])
+        self.assertNotIn("{{", prompt)
+
+
+class KeptSentencesTest(unittest.TestCase):
+    """One bad sentence of a set does not cost the good ones."""
+    GOOD, ALSO_GOOD, BAD = (sentence("これは本です。", "kore", "hon", english="This is a book."), sentence("本ですか。", "hon", english="Is it a book?"),
+                            sentence("毎日本を読みます。", "hon", english="I read a book every day."))
+
+    def ctx(self, *stored, meta=None, findings=()):
+        return ve.with_stored(ec.vocab_context("hon"), {"example_sentences": list(stored), "_meta": meta or {"review_status": "reviewed"}}, findings)
+
+    def test_the_good_sentences_stay_at_their_place(self):
+        ctx = self.ctx(self.GOOD, self.BAD, self.ALSO_GOOD)
+        new = sentence("本ではありません。", "hon", english="It is not a book.")
+        self.assertEqual(ctx["kept"], [self.GOOD, self.ALSO_GOOD])
+        self.assertEqual(ve.merge_kept(ctx, draft(new)), draft(self.GOOD, new, self.ALSO_GOOD))
+
+    def test_a_reply_that_repeats_a_kept_sentence_does_not_double_it(self):
+        ctx = self.ctx(self.GOOD, self.BAD)
+        new = sentence("本ではありません。", "hon", english="It is not a book.")
+        self.assertEqual(ve.merge_kept(ctx, draft(self.GOOD, new)), draft(self.GOOD, new))
+
+    def test_a_kept_sentence_may_use_a_later_word_of_its_own_level(self):
+        last = words(1)[-1]
+        kept = sentence(f"これは本です。{last['primary_form']}です。", "kore", "hon", last["slug"])
+        self.assertEqual(self.ctx(kept, self.BAD)["kept"], [kept])
+
+    def test_a_set_that_the_operator_flagged_is_written_again(self):
+        self.assertEqual(self.ctx(self.GOOD, self.ALSO_GOOD, meta={"review_status": "flagged_for_rewrite"})["kept"], [])
+
+    def test_only_the_sentence_that_the_reviewer_quotes_goes(self):
+        ctx = self.ctx(self.GOOD, self.ALSO_GOOD, meta={"review_status": "draft"}, findings=[{"code": "E", "quote": "Is it a book?", "fix": "…"}])
+        self.assertEqual(ctx["kept"], [self.GOOD])
+
+    def test_the_prompt_shows_what_stays_and_asks_only_for_the_rest(self):
+        prompt = ge.build_user_prompt("vocab", self.ctx(self.GOOD, self.BAD, self.ALSO_GOOD))
+        self.assertIn("これは本です。", prompt.split("## What to write")[1])
+        self.assertIn("毎日本を読みます。", prompt.split("## What to write")[1])
+        self.assertIn("with 1 example", prompt)
+
+
+if __name__ == "__main__":
+    unittest.main()

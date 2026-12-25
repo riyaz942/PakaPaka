@@ -604,6 +604,39 @@ def radical_tags_outside_parts(mnemonic, part_meanings):
     return [text for text in _tagged_spans(mnemonic, "radical") if not _references(text, words)]
 
 
+SMALL_WORDS = set("to be the an of in on for or and with at by from as something someone one".split())
+
+
+def names_the_card(texts, meaning, tag):
+    """A story for "to see" still fits the card "to see / watch": it lands on a word that the card shows."""
+    named, words = [t for text in texts for t in _tagged_spans(text or "", tag)], _meaning_words([meaning])
+    return bool(named) and all(_references(t, words - SMALL_WORDS or words) for t in named)
+
+
+def rejected_names():
+    """kanji -> the answers that its card rejects as misleading: 曜 is not "weekday"."""
+    with open(os.path.join(BUILD_DIR, "kanji_cards.json"), encoding="utf-8") as f:
+        return {char: {n.lower() for n in card["not"]} for char, card in json.load(f).items() if card.get("not")}
+
+
+def rejected_tags(texts, chars, rejected):
+    """The <kanji> names of a story that the card of their kanji rejects. An old tag has no `form`: it can be any of `chars`."""
+    return [name for text in texts for form, name in _tag_occurrences(text or "", "kanji")
+            if any(name.strip().lower() in rejected.get(c, ()) for c in (form or chars))]
+
+
+def _card_errors(kind, draft, ctx):
+    """A fresh story lands on a word of its card and calls no kanji by a rejected name. reports/content_marks.py marks a
+    stored story by the same two rules, so a story that passes here is not selected again."""
+    form, tag = ctx.get("char") or ctx["form"], "vocabulary" if kind == "vocab" else kind
+    errors = []
+    if not names_the_card([draft.get("mnemonic_text"), draft.get("meaning_mnemonic")], ctx["meaning"], tag):
+        errors.append(f"the story must land on a word that the card shows: wrap a word of “{ctx['meaning']}” in <{tag}>...</{tag}>, and nothing else")
+    if bad := rejected_tags([draft.get("meaning_mnemonic"), draft.get("reading_mnemonic")], form, rejected_names()):
+        errors.append(f"the card of the kanji rejects the name {', '.join(bad)}; use a meaning that the card shows")
+    return errors
+
+
 def _component_errors(field, text, tag, components, noun, why):
     """Rev 2: a taught component must be *highlighted* where the story uses it,
     not merely mentioned somewhere in the paragraph. The tag is what lets the
@@ -1278,15 +1311,15 @@ def validate_draft(kind, slug, draft, ctx=None, enforce_readability=False):
     """`enforce_readability` turns on the Rev 4 sentence-shape gate. Pass it
     only for freshly generated drafts; stored drafts are re-validated without
     it so kept content is never requeued for a readability rewrite."""
-    if kind == "kanji":
-        return validate_kanji(slug, draft, ctx, enforce_readability)
-    if kind == "radical":
-        return validate_radical(slug, draft, ctx, enforce_readability)
-    if kind == "vocab":
-        return validate_vocab(slug, draft, ctx, enforce_readability)
     if kind == "grammar":
         return validate_grammar(slug, draft, ctx, enforce_readability)
-    raise ValueError(f"unknown mnemonic type {kind!r}")
+    kinds = {"kanji": (validate_kanji, mnemonic_context.kanji_context), "radical": (validate_radical, mnemonic_context.radical_context),
+             "vocab": (validate_vocab, mnemonic_context.vocab_context)}
+    if kind not in kinds:
+        raise ValueError(f"unknown mnemonic type {kind!r}")
+    validate, context_for = kinds[kind]
+    ctx = ctx or context_for(slug)
+    return validate(slug, draft, ctx, enforce_readability) + (_card_errors(kind, draft, ctx) if enforce_readability else [])
 
 
 def main():

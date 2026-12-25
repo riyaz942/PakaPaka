@@ -69,8 +69,8 @@ The expensive, error-prone parts are automated; only copy/paste is manual.
   computed from the curriculum and baked into each prompt — you never pick these
   yourself. A **vocab** prompt lists the allowed vocab in two parts: "Already
   known" (every word up to the item in ladder order: all lower levels plus its own level
-  up to itself), preferred, and "Coming up next" (the next 50 words in ladder
-  order), allowed when a sentence needs it. Grammar is split the same way. The
+  up to itself), preferred, and "Coming up next" (the next words of the same
+  level), allowed when a sentence needs it. Grammar is split the same way. The
   gate accepts both parts and rejects every other word, including words further
   ahead. The prompt requires every
   sentence to use the word (natural conjugations count: 食べました exemplifies
@@ -78,7 +78,8 @@ The expensive, error-prone parts are automated; only copy/paste is manual.
 - **The mechanical gate** (`validate_examples.py`) runs on ingest exactly as it
   does in the API path. It rejects a set that: doesn't actually use the target;
   references a `vocabulary_slugs` outside the allowed set; contains a
-  content word above the allowed window (tokenizer level-check); has 2–4 sentences violated;
+  content word above the allowed window (tokenizer level-check) or a grammar point above the
+  level; is not 2–4 sentences (a starter card: 1–3, with only starter words);
   breaks the length/plain-prose bounds; or — critically — **fails the furigana
   round-trip**, meaning a sentence the shipping tokenizer can't fully annotate is
   a *rejection*, not silent no-furigana. A reply that passes the gate is as

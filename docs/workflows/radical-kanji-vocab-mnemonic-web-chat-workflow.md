@@ -103,31 +103,18 @@ to `reviewed`.
 Slugs already exist as curriculum ids (`east` is one kanji; they live in
 `curriculum/{radicals|kanji|vocabulary}/items.json`). `webprompts` writes a
 prompt *for* a slug; it does not invent the slug. From `curriculum/_build`, list
-the items of this type that have **no** sidecar entry yet:
+the open items of this type — no text yet, or a text that no longer fits:
 
 ```bash
-# list the remaining (not-yet-generated) level 6 kanji slugs
-.venv/bin/python - <<'PY'
-import json, os, sys; sys.path.insert(0, '.')
-from generate_content import mnemonic_context as mc
-from generate_content.generate_mnemonics import default_slugs
-level, kind = 6, 'kanji'               # kind: 'radical', 'kanji', 'vocab' or 'grammar'
-todo = default_slugs(kind, [level])
-print(f'{len(todo)} level {level} {kind} items left:')
-print(','.join(todo))
-PY
+# the open level 6 kanji, each with its reason (lane: radical, kanji, vocab or grammar)
+.venv/bin/python -m generate_content.worklist --levels 6 --lane kanji
+# the next 5 as a --slugs value
+.venv/bin/python -m generate_content.worklist --levels 6 --lane kanji --select 5
 ```
 
 Take one slug from that list for the one-item loop below, or keep the whole comma
 list for a batch. `--level 6` instead of `--slugs` writes a prompt for **every**
-item of that level with no sidecar entry yet — the same list.
-
-For grammar, the snippet also lists a mnemonic whose Japanese example uses a
-word above the point's level (`grammar_mnemonics_above_level` in the ladder work
-list, from the same check). To fix existing vocabulary mnemonics, take the slugs
-from the work list instead: `vocab_mnemonics_pending` (`--type vocab`) in
-`curriculum/_build/reports/ladder-worklist.json`. See "Ladder work list" in
-`docs/workflows/README.md`.
+open item of that level — the same list.
 
 > The snippet lists items that have **no** sidecar entry yet. After a
 > `PROMPT_VERSION` bump the existing entries are stale, not done: name them with

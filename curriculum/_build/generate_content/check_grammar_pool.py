@@ -107,8 +107,8 @@ def allowed_grammar_for(item):
     )
 
 
-def _later_grammar(sentence, allowed_grammar):
-    """Detected grammar the learner has not met: the detector looks for every
+def later_hits(sentence, allowed_grammar):
+    """[(start, form, slugs)] of the detected grammar the learner has not met: the detector looks for every
     grammar point, of any level. A hit inside this point's own
     span, or inside a word shown in dictionary form (暑い, 一緒に, もう), is not
     later grammar; a conjugated word (寒かった) is. Same-span matches are one
@@ -123,8 +123,11 @@ def _later_grammar(sentence, allowed_grammar):
         if any(start <= m["start"] and m["end"] <= end for start, end in covered):
             continue
         hits.setdefault((m["start"], m["form"]), set()).add(m["slug"])
-    return sorted(f"{form} ({'/'.join(sorted(slugs))})"
-                  for (_, form), slugs in hits.items() if not slugs & allowed_grammar)
+    return [(start, form, slugs) for (start, form), slugs in hits.items() if not slugs & allowed_grammar]
+
+
+def _later_grammar(sentence, allowed_grammar):
+    return sorted(f"{form} ({'/'.join(sorted(slugs))})" for _, form, slugs in later_hits(sentence, allowed_grammar))
 
 
 def sentence_errors(sentence, item, allowed_index, other_family_forms, vocab_forms,

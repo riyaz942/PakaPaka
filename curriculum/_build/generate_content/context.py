@@ -76,6 +76,11 @@ def _parse(path, _mtime_ns, _size):
         return json.load(f)
 
 
+def version(*kinds):
+    """Changes when one of these item files changes; a key for a cache over them."""
+    return tuple(os.stat(os.path.join(CURRICULUM_DIR, kind, "items.json")).st_mtime_ns for kind in kinds)
+
+
 def load_items(kind):
     """Every item of `curriculum/<kind>/items.json` (for `readings`, the
     passages), in teaching order: by level, then sort_order. The items are

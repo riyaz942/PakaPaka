@@ -22,11 +22,13 @@ Step 1: Select
 
 .venv/bin/python -m generate_content.generate_pool select --failing --levels <levels> --limit <point-count>
 
-`select --failing` lists the points that fail the pool gate, in ladder order.
-This includes a point with no pool entry yet. It runs the same check as
-`check_grammar_pool`, so it takes a few minutes for a wide range. Use exactly
-the printed slugs. If it prints 0, no point in <levels> fails — the work is
-done: stop and report.
+`select --failing` lists the open points, in ladder order: a point that fails the
+pool gate (also a point with no pool entry yet), a point that passes but uses a
+word above its level or a word that left the list, and a point in which the
+independent review found an error. Use exactly the printed slugs. If it prints 0,
+the work is done: stop and report. The reason for each point:
+
+.venv/bin/python -m generate_content.worklist --levels <levels> --lane pool
 
 To see why a point fails, run the checker for its level (`--level N`, an
 integer). It prints one `### <slug>` heading per failing point, with the rules

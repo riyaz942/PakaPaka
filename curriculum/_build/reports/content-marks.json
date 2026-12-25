@@ -2049,10 +2049,8 @@
    "reasons": []
   },
   "kanji:wear": {
-   "mark": "regenerate-parts",
-   "reasons": [
-    "regenerate-parts: 羊 目 丿 -> ⺷ 丿 目"
-   ]
+   "mark": "keep",
+   "reasons": []
   },
   "kanji:buy": {
    "mark": "keep",
@@ -2071,8 +2069,10 @@
    "reasons": []
   },
   "kanji:weekday": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-meaning",
+   "reasons": [
+    "regenerate-meaning: the card rejects weekday, weekday"
+   ]
   },
   "kanji:woman": {
    "mark": "keep",
@@ -2427,7 +2427,8 @@
   "kanji:inst": {
    "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-meaning: the card was \"Inst.\" and is now \"institution\""
+    "regenerate-meaning: the card was \"Inst.\" and is now \"institution\"",
+    "regenerate-meaning: the card rejects Inst., Inst."
    ]
   },
   "kanji:borrow": {
@@ -2582,7 +2583,8 @@
   "kanji:transit": {
    "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-meaning: the card was \"transit\" and is now \"cross over / hand over\""
+    "regenerate-meaning: the card was \"transit\" and is now \"cross over / hand over\"",
+    "regenerate-meaning: the card rejects transit"
    ]
   },
   "kanji:nothingness": {
@@ -2851,9 +2853,8 @@
    "reasons": []
   },
   "kanji:umbrella": {
-   "mark": "regenerate-parts",
+   "mark": "regenerate-wrong-part",
    "reasons": [
-    "regenerate-parts: 人 十 从 -> 人 十",
     "regenerate-wrong-part: no part is called two people, two people"
    ]
   },
@@ -3106,7 +3107,8 @@
   "kanji:interior": {
    "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-meaning: the card was \"heart\" and is now \"interior / inner part\""
+    "regenerate-meaning: the card was \"heart\" and is now \"interior / inner part\"",
+    "regenerate-meaning: the card rejects heart"
    ]
   },
   "kanji:storey": {
@@ -3626,7 +3628,8 @@
   "kanji:seduce": {
    "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-meaning: the card was \"seduce\" and is now \"summon / call\""
+    "regenerate-meaning: the card was \"seduce\" and is now \"summon / call\"",
+    "regenerate-meaning: the card rejects seduce"
    ]
   },
   "kanji:add": {
@@ -3657,7 +3660,8 @@
    "mark": "regenerate-wrong-part",
    "reasons": [
     "regenerate-wrong-part: no part is called three",
-    "regenerate-meaning: the card was \"nonplussed\" and is now \"participate / go (humble)\""
+    "regenerate-meaning: the card was \"nonplussed\" and is now \"participate / go (humble)\"",
+    "regenerate-meaning: the card rejects nonplussed"
    ]
   },
   "kanji:reach": {
@@ -3673,9 +3677,8 @@
    "reasons": []
   },
   "kanji:distinction": {
-   "mark": "regenerate-parts",
+   "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-parts: 羊 工 丿 -> ⺷ 丿 工",
     "regenerate-meaning: the card was \"distinction\" and is now \"difference / gap\""
    ]
   },
@@ -3796,7 +3799,8 @@
   "kanji:borough": {
    "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-meaning: the card was \"borough\" and is now \"government office / prefecture\""
+    "regenerate-meaning: the card was \"borough\" and is now \"government office / prefecture\"",
+    "regenerate-meaning: the card rejects borough, borough"
    ]
   },
   "kanji:worship": {
@@ -3907,7 +3911,8 @@
   "kanji:icicle": {
    "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-meaning: the card was \"icicle\" and is now \"ice\""
+    "regenerate-meaning: the card was \"icicle\" and is now \"ice\"",
+    "regenerate-meaning: the card rejects icicle, icicle"
    ]
   },
   "kanji:tip": {
@@ -4090,10 +4095,8 @@
    ]
   },
   "kanji:beauty": {
-   "mark": "regenerate-parts",
-   "reasons": [
-    "regenerate-parts: 大 羊 -> ⺷ 大"
-   ]
+   "mark": "keep",
+   "reasons": []
   },
   "kanji:celebrate": {
    "mark": "regenerate-wrong-part",
@@ -4112,8 +4115,10 @@
    "reasons": []
   },
   "kanji:doth": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-meaning",
+   "reasons": [
+    "regenerate-meaning: the card rejects doth, doth"
+   ]
   },
   "kanji:scribe": {
    "mark": "keep",
@@ -4368,10 +4373,8 @@
    ]
   },
   "kanji:accept": {
-   "mark": "regenerate-parts",
-   "reasons": [
-    "regenerate-parts: 又 爪 冖 -> ⺤ 冖 又"
-   ]
+   "mark": "keep",
+   "reasons": []
   },
   "kanji:promise": {
    "mark": "keep",
@@ -4771,10 +4774,8 @@
    ]
   },
   "kanji:envious": {
-   "mark": "regenerate-parts",
-   "reasons": [
-    "regenerate-parts: 羊 欠 氵 -> ⺷ 氵 欠"
-   ]
+   "mark": "keep",
+   "reasons": []
   },
   "kanji:crush-2": {
    "mark": "new",
@@ -4801,7 +4802,8 @@
   "kanji:broil": {
    "mark": "regenerate-meaning",
    "reasons": [
-    "regenerate-meaning: the card was \"broil\" and is now \"stir-fry / roast\""
+    "regenerate-meaning: the card was \"broil\" and is now \"stir-fry / roast\"",
+    "regenerate-meaning: the card rejects broil, broil"
    ]
   },
   "kanji:prefecture": {
@@ -5498,14 +5500,16 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 一緒 (level 14), 映画 (level 9), 見る (level 2)",
-    "regenerate-later-word: example 3 uses 今日 (level 2), 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 今日 (level 2), 忙しい (level 12)",
+    "regenerate-later-grammar: example 2 uses と (to-and), に (ni-direction), ます (masu), を (wo)"
    ]
   },
   "vocabulary:sore": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses おいしい (level 6)",
-    "regenerate-later-word: example 2 uses 買う (level 3)"
+    "regenerate-later-word: example 2 uses 買う (level 3)",
+    "regenerate-later-grammar: example 2 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:koohii": {
@@ -5513,7 +5517,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎朝 (level 4), 飲む (level 3)",
     "regenerate-later-word: example 2 uses この (level 2), おいしい (level 6)",
-    "regenerate-later-word: example 3 uses いくら (level 2)"
+    "regenerate-later-word: example 3 uses いくら (level 2)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:mizu": {
@@ -5521,7 +5526,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎日 (level 3), 飲む (level 3)",
     "regenerate-later-word: example 2 uses この (level 2), おいしい (level 6)",
-    "regenerate-later-word: example 3 uses 彼女 (level 5), 買う (level 3)"
+    "regenerate-later-word: example 3 uses 彼女 (level 5), 買う (level 3)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses ました (mashita/masu), を (wo)"
    ]
   },
   "vocabulary:hon": {
@@ -5529,7 +5536,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎日 (level 3), 読む (level 3)",
     "regenerate-later-word: example 2 uses 店 (level 5), 買う (level 3)",
-    "regenerate-later-word: example 3 uses この (level 2), 難しい (level 8)"
+    "regenerate-later-word: example 3 uses この (level 2), 難しい (level 8)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 2 uses で (de-location), ました (mashita/masu), を (wo)"
    ]
   },
   "vocabulary:watashi": {
@@ -5537,7 +5546,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 明日 (level 3), 友達 (level 6), 映画 (level 9), 見る (level 2)",
     "regenerate-later-word: example 2 uses 部屋 (level 8), 寒い (level 9)",
-    "regenerate-later-word: example 3 uses 飲む (level 3)"
+    "regenerate-later-word: example 3 uses 飲む (level 3)",
+    "regenerate-later-grammar: example 1 uses と (to-and), ます (masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses ません (masen/masu), を (wo)"
    ]
   },
   "vocabulary:nan": {
@@ -5545,14 +5556,18 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 明日 (level 3), 行く (level 2)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 来る (level 2)",
-    "regenerate-later-word: example 3 uses 買う (level 3)"
+    "regenerate-later-word: example 3 uses 買う (level 3)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction), ます (masu)",
+    "regenerate-later-grammar: example 2 uses ます (masu)",
+    "regenerate-later-grammar: example 3 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:gakusei": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 彼 (level 3)",
-    "regenerate-later-word: example 3 uses 読む (level 3)"
+    "regenerate-later-word: example 3 uses 読む (level 3)",
+    "regenerate-later-grammar: example 3 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:nihongo": {
@@ -5560,7 +5575,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎日 (level 3), 勉強する (level 9)",
     "regenerate-later-word: example 2 uses 話す (level 2)",
-    "regenerate-later-word: example 3 uses 彼女 (level 5), 上手 (level 6)"
+    "regenerate-later-word: example 3 uses 彼女 (level 5), 上手 (level 6)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 2 uses で (de-location), ました (mashita/masu)",
+    "regenerate-later-grammar: example 3 uses が (ga), 上手 (adj-na-conjugation)"
    ]
   },
   "vocabulary:are": {
@@ -5568,7 +5586,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 猫 (level 12)",
     "regenerate-later-word: example 2 uses 買う (level 3)",
-    "regenerate-later-word: example 3 uses おいしい (level 6)"
+    "regenerate-later-word: example 3 uses おいしい (level 6)",
+    "regenerate-later-grammar: example 2 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:pan": {
@@ -5576,14 +5595,17 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎朝 (level 4), 食べる (level 2)",
     "regenerate-later-word: example 2 uses この (level 2), おいしい (level 6)",
-    "regenerate-later-word: example 3 uses いくら (level 2)"
+    "regenerate-later-word: example 3 uses いくら (level 2)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:pen": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 紙 (level 6), 書く (level 2)",
-    "regenerate-later-word: example 3 uses コンビニ (level 4), 買う (level 3)"
+    "regenerate-later-word: example 3 uses コンビニ (level 4), 買う (level 3)",
+    "regenerate-later-grammar: example 2 uses で (de-location), に (ni-indirect), ます (masu)",
+    "regenerate-later-grammar: example 3 uses た (ta-form), で (de-location), を (wo)"
    ]
   },
   "vocabulary:kaban": {
@@ -5591,7 +5613,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses どこ (level 2)",
     "regenerate-later-word: example 2 uses 彼女 (level 5), 見る (level 2)",
-    "regenerate-later-word: example 3 uses スーパー (level 4), 買う (level 3)"
+    "regenerate-later-word: example 3 uses スーパー (level 4), 買う (level 3)",
+    "regenerate-later-grammar: example 2 uses ました (mashita/masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses で (de-location), ます (masu), を (wo)"
    ]
   },
   "vocabulary:terebi": {
@@ -5599,7 +5623,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 今 (level 2), 見る (level 2)",
     "regenerate-later-word: example 2 uses この (level 2), 安い (level 8)",
-    "regenerate-later-word: example 3 uses 妹 (level 11), 買う (level 3)"
+    "regenerate-later-word: example 3 uses 妹 (level 11), 買う (level 3)",
+    "regenerate-later-grammar: example 1 uses ています (te-iru), を (wo)",
+    "regenerate-later-grammar: example 3 uses ました (mashita/masu), を (wo)"
    ]
   },
   "vocabulary:toire": {
@@ -5607,7 +5633,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 行く (level 2)",
     "regenerate-later-word: example 2 uses この (level 2), 使う (level 7)",
-    "regenerate-later-word: example 3 uses 駅 (level 6), あそこ (level 2)"
+    "regenerate-later-word: example 3 uses 駅 (level 6), あそこ (level 2)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction), ます (masu)",
+    "regenerate-later-grammar: example 2 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:rajio": {
@@ -5615,7 +5643,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎朝 (level 4), 聞く (level 6)",
     "regenerate-later-word: example 2 uses この (level 2), 安い (level 8)",
-    "regenerate-later-word: example 3 uses 店 (level 5), 買う (level 3)"
+    "regenerate-later-word: example 3 uses 店 (level 5), 買う (level 3)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses で (de-location), ました (mashita/masu), を (wo)"
    ]
   },
   "vocabulary:booru-pen": {
@@ -5623,7 +5653,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses コンビニ (level 4), 買う (level 3)",
     "regenerate-later-word: example 2 uses 書く (level 2)",
-    "regenerate-later-word: example 3 uses その (level 2), 安い (level 8)"
+    "regenerate-later-word: example 3 uses その (level 2), 安い (level 8)",
+    "regenerate-later-grammar: example 1 uses で (de-location), ます (masu), を (wo)",
+    "regenerate-later-grammar: example 2 uses で (de-location), ます (masu)"
    ]
   },
   "vocabulary:resutoran": {
@@ -5631,7 +5663,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 明日 (level 3), 行く (level 2)",
     "regenerate-later-word: example 2 uses この (level 2), おいしい (level 6)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 食べる (level 2)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 食べる (level 2)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction), ます (masu)",
+    "regenerate-later-grammar: example 3 uses で (de-location), と (to-and), ます (masu)"
    ]
   },
   "vocabulary:nooto": {
@@ -5639,14 +5673,18 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 買う (level 3)",
     "regenerate-later-word: example 2 uses 彼女 (level 5), 書く (level 2)",
-    "regenerate-later-word: example 3 uses この (level 2), 安い (level 8)"
+    "regenerate-later-word: example 3 uses この (level 2), 安い (level 8)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 2 uses に (ni-indirect), ます (masu)"
    ]
   },
   "vocabulary:kamera": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses デパート (level 4), 買う (level 3)",
-    "regenerate-later-word: example 3 uses 今日 (level 2), 使う (level 7)"
+    "regenerate-later-word: example 3 uses 今日 (level 2), 使う (level 7)",
+    "regenerate-later-grammar: example 2 uses で (de-location), ました (mashita/masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:teeburu": {
@@ -5654,7 +5692,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses この (level 2), 高い (level 8)",
     "regenerate-later-word: example 2 uses 朝ご飯 (level 4), 食べる (level 2)",
-    "regenerate-later-word: example 3 uses 部屋 (level 8)"
+    "regenerate-later-word: example 3 uses 部屋 (level 8)",
+    "regenerate-later-grammar: example 2 uses で (de-location), ます (masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses が (ga), に (ni-direction), ます (masu)"
    ]
   },
   "vocabulary:doa": {
@@ -5662,7 +5702,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 開ける (level 13)",
     "regenerate-later-word: example 2 uses その (level 2), 閉める (level 13)",
-    "regenerate-later-word: example 3 uses 部屋 (level 8), 入る (level 7)"
+    "regenerate-later-word: example 3 uses 部屋 (level 8), 入る (level 7)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 2 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses から (kara-from), ます (masu)"
    ]
   },
   "vocabulary:ohayou": {
@@ -5670,21 +5713,26 @@
    "reasons": [
     "regenerate-later-word: example 1 uses お父さん (level 4)",
     "regenerate-later-word: example 2 uses 毎朝 (level 4), 母 (level 4), 言う (level 7)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 言う (level 7)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 言う (level 7)",
+    "regenerate-later-grammar: example 2 uses と (to-quotation), に (ni-indirect), ます (masu)",
+    "regenerate-later-grammar: example 3 uses と (to-quotation), ませんでした (masen/mashita/masu)"
    ]
   },
   "vocabulary:konbanwa": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 今日 (level 2), 忙しい (level 12)",
-    "regenerate-later-word: example 3 uses 彼女 (level 5), 言う (level 7)"
+    "regenerate-later-word: example 3 uses 彼女 (level 5), 言う (level 7)",
+    "regenerate-later-grammar: example 1 uses た (ta-form)",
+    "regenerate-later-grammar: example 3 uses と (to-quotation), ました (mashita/masu)"
    ]
   },
   "vocabulary:doumo": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 彼 (level 3), 忙しい (level 12)",
-    "regenerate-later-word: example 3 uses 手紙 (level 6)"
+    "regenerate-later-word: example 3 uses 手紙 (level 6)",
+    "regenerate-later-grammar: example 2 uses らしい (rashii)"
    ]
   },
   "vocabulary:douzo": {
@@ -5692,7 +5740,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses この (level 2), 借りる (level 7)",
     "regenerate-later-word: example 2 uses エレベーター (level 6), 前 (level 7), おばあさん (level 3), 言う (level 7)",
-    "regenerate-later-word: example 3 uses ゆっくり (level 10), 召し上がる (level 21)"
+    "regenerate-later-word: example 3 uses ゆっくり (level 10), 召し上がる (level 21)",
+    "regenerate-later-grammar: example 1 uses てもいいです (te-mo-ii)",
+    "regenerate-later-grammar: example 2 uses で (de-location), と (to-quotation), に (ni-indirect), ました (mashita/masu)",
+    "regenerate-later-grammar: example 3 uses てください (te-kudasai)"
    ]
   },
   "vocabulary:ichi-v": {
@@ -5700,7 +5751,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 買う (level 3)",
     "regenerate-later-word: example 2 uses 飲む (level 3)",
-    "regenerate-later-word: example 3 uses 映画 (level 9), 見る (level 2)"
+    "regenerate-later-word: example 3 uses 映画 (level 9), 見る (level 2)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 2 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:hito": {
@@ -5708,7 +5762,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses あの (level 2)",
     "regenerate-later-word: example 2 uses 毎日 (level 3), あの (level 2), 話す (level 2)",
-    "regenerate-later-word: example 3 uses 公園 (level 13), いい (level 2), 会う (level 6)"
+    "regenerate-later-word: example 3 uses 公園 (level 13), いい (level 2), 会う (level 6)",
+    "regenerate-later-grammar: example 2 uses と (to-and), ます (masu)",
+    "regenerate-later-grammar: example 3 uses で (de-location), に (ni-direction), ます (masu)"
    ]
   },
   "vocabulary:ni-v": {
@@ -5716,7 +5772,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 起きる (level 6)",
     "regenerate-later-word: example 2 uses 買う (level 3)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 2 uses を (wo)",
+    "regenerate-later-grammar: example 3 uses と (to-and), に (ni-direction)"
    ]
   },
   "vocabulary:san-v": {
@@ -5724,7 +5783,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 起きる (level 6)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 来る (level 2)",
-    "regenerate-later-word: example 3 uses 今日 (level 2), 映画 (level 9), 見る (level 2)"
+    "regenerate-later-word: example 3 uses 今日 (level 2), 映画 (level 9), 見る (level 2)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction), ます (masu)",
+    "regenerate-later-grammar: example 2 uses が (ga), ます (masu)",
+    "regenerate-later-grammar: example 3 uses ます (masu), を (wo)"
    ]
   },
   "vocabulary:nihon": {
@@ -5732,7 +5794,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 好き (level 8)",
     "regenerate-later-word: example 2 uses 兄 (level 4), 住む (level 8)",
-    "regenerate-later-word: example 3 uses 食べ物 (level 3), おいしい (level 6)"
+    "regenerate-later-word: example 3 uses 食べ物 (level 3), おいしい (level 6)",
+    "regenerate-later-grammar: example 1 uses が (ga), 好き (adj-na-conjugation)",
+    "regenerate-later-grammar: example 2 uses ています (te-iru), に (ni-direction)"
    ]
   },
   "vocabulary:sensei": {
@@ -5740,14 +5804,16 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 学校 (level 10), 行く (level 2)",
     "regenerate-later-word: example 2 uses 聞く (level 6)",
-    "regenerate-later-word: example 3 uses あの (level 2), いい (level 2)"
+    "regenerate-later-word: example 3 uses あの (level 2), いい (level 2)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction), ます (masu)",
+    "regenerate-later-grammar: example 2 uses に (ni-indirect), ました (mashita/masu)"
    ]
   },
   "vocabulary:namae": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 何 (level 2)",
-    "regenerate-later-word: example 3 uses 彼 (level 3), 忘れる (level 12)"
+    "regenerate-later-word: example 3 uses 彼 (level 3), 忘れる (level 12)",
+    "regenerate-later-grammar: example 3 uses ました (mashita/masu), を (wo)"
    ]
   },
   "vocabulary:ocha": {
@@ -5755,7 +5821,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎朝 (level 4), 飲む (level 3)",
     "regenerate-later-word: example 2 uses この (level 2), おいしい (level 6)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 買う (level 3)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 買う (level 3)",
+    "regenerate-later-grammar: example 1 uses ます (masu), を (wo)",
+    "regenerate-later-grammar: example 3 uses と (to-and), ました (mashita/masu), を (wo)"
    ]
   },
   "vocabulary:chotto": {
@@ -5763,7 +5831,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 待つ (level 7)",
     "regenerate-later-word: example 2 uses 熱い (level 6)",
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 1 uses て (te-form)"
    ]
   },
   "vocabulary:v-jaa": {
@@ -5791,19 +5860,29 @@
    ]
   },
   "vocabulary:aru": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
+   ]
   },
   "vocabulary:iru-exist": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
+   ]
   },
   "vocabulary:doko": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 公園 (level 13)",
     "regenerate-later-word: example 2 uses ご飯 (level 4)",
-    "regenerate-later-word: example 3 uses 明日 (level 3), 会う (level 6)"
+    "regenerate-later-word: example 3 uses 明日 (level 3), 会う (level 6)",
+    "regenerate-later-grammar: example 2 uses で (de-location)",
+    "regenerate-later-grammar: example 3 uses で (de-location)"
    ]
   },
   "vocabulary:nani": {
@@ -5837,7 +5916,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 映画 (level 9)",
     "regenerate-later-word: example 2 uses 高い (level 8)",
-    "regenerate-later-word: example 3 uses 公園 (level 13), 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses 公園 (level 13), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 3 uses で (de-location)"
    ]
   },
   "vocabulary:dono": {
@@ -5853,7 +5933,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 公園 (level 13)",
     "regenerate-later-word: example 2 uses 朝ご飯 (level 4)",
-    "regenerate-later-word: example 3 uses 明日 (level 3)"
+    "regenerate-later-word: example 3 uses 明日 (level 3)",
+    "regenerate-later-grammar: example 2 uses で (de-location)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:soko": {
@@ -5861,7 +5943,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 飲む (level 3)",
     "regenerate-later-word: example 2 uses 明日 (level 3), 友達 (level 6)",
-    "regenerate-later-word: example 3 uses 私たち (level 3), 会う (level 6)"
+    "regenerate-later-word: example 3 uses 私たち (level 3), 会う (level 6)",
+    "regenerate-later-grammar: example 1 uses そこで (sokode)",
+    "regenerate-later-grammar: example 2 uses と (to-and), へ (he-direction)",
+    "regenerate-later-grammar: example 3 uses そこで (sokode)"
    ]
   },
   "vocabulary:asoko": {
@@ -5869,7 +5954,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 猫 (level 12)",
     "regenerate-later-word: example 2 uses 彼 (level 3), 待つ (level 7)",
-    "regenerate-later-word: example 3 uses 映画 (level 9)"
+    "regenerate-later-word: example 3 uses 映画 (level 9)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 2 uses ています (te-iru), で (de-location)",
+    "regenerate-later-grammar: example 3 uses で (de-location)"
    ]
   },
   "vocabulary:ikura": {
@@ -5887,7 +5975,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 買う (level 3)",
     "regenerate-later-word: example 2 uses 部屋 (level 8), 窓 (level 6)",
-    "regenerate-later-word: example 3 uses 映画 (level 9)"
+    "regenerate-later-word: example 3 uses 映画 (level 9)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)"
    ]
   },
   "vocabulary:ii": {
@@ -5895,7 +5984,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 料理 (level 5)",
     "regenerate-later-word: example 2 uses 明日 (level 3)",
-    "regenerate-later-word: example 3 uses 天気 (level 9)"
+    "regenerate-later-word: example 3 uses 天気 (level 9)",
+    "regenerate-later-grammar: example 2 uses て (te-form), なく (nai-form), よ (yo-emphasis)"
    ]
   },
   "vocabulary:v-nai-2": {
@@ -5921,7 +6011,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 明日 (level 3)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 会う (level 6)",
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 2 uses と (to-and), に (ni-direction)"
    ]
   },
   "vocabulary:futsuka": {
@@ -5929,7 +6020,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 学校 (level 10)",
     "regenerate-later-word: example 2 uses 友達 (level 6)",
-    "regenerate-later-word: example 3 uses 明日 (level 3)"
+    "regenerate-later-word: example 3 uses 明日 (level 3)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)"
    ]
   },
   "vocabulary:gomennasai": {
@@ -5937,7 +6029,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 遅れる (level 6)",
     "regenerate-later-word: example 2 uses 忘れる (level 12)",
-    "regenerate-later-word: example 3 uses 本当に (level 10)"
+    "regenerate-later-word: example 3 uses 本当に (level 10)",
+    "regenerate-later-grammar: example 1 uses て (te-form)",
+    "regenerate-later-grammar: example 2 uses て (te-form)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:oyasuminasai": {
@@ -5945,7 +6040,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 母 (level 4), 言う (level 7)",
     "regenerate-later-word: example 2 uses もう (level 10), 遅い (level 6)",
-    "regenerate-later-word: example 3 uses 子供 (level 5), 言う (level 7), 寝る (level 10)"
+    "regenerate-later-word: example 3 uses 子供 (level 5), 言う (level 7), 寝る (level 10)",
+    "regenerate-later-grammar: example 1 uses と (to-quotation), に (ni-indirect)",
+    "regenerate-later-grammar: example 2 uses もう (mou-past)",
+    "regenerate-later-grammar: example 3 uses て (te-form), と (to-quotation)"
    ]
   },
   "vocabulary:itadakimasu": {
@@ -5953,14 +6051,18 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 晩ご飯 (level 4)",
     "regenerate-later-word: example 2 uses みんな (level 3)",
-    "regenerate-later-word: example 3 uses お母さん (level 4), 作る (level 7), 料理 (level 5)"
+    "regenerate-later-word: example 3 uses お母さん (level 4), 作る (level 7), 料理 (level 5)",
+    "regenerate-later-grammar: example 2 uses で (de-location)",
+    "regenerate-later-grammar: example 3 uses た (ta-form)"
    ]
   },
   "vocabulary:gochisousama": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses お母さん (level 4)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 家 (level 7), ご飯 (level 4), 言う (level 7)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 家 (level 7), ご飯 (level 4), 言う (level 7)",
+    "regenerate-later-grammar: example 2 uses で (de-location)",
+    "regenerate-later-grammar: example 3 uses て (te-form), で (de-location), と (to-quotation)"
    ]
   },
   "vocabulary:tadaima": {
@@ -5968,7 +6070,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 忙しい (level 12)",
     "regenerate-later-word: example 2 uses お父さん (level 4)",
-    "regenerate-later-word: example 3 uses 家族 (level 5), まだ (level 10), 晩ご飯 (level 4)"
+    "regenerate-later-word: example 3 uses 家族 (level 5), まだ (level 10), 晩ご飯 (level 4)",
+    "regenerate-later-grammar: example 1 uses た (ta-form)",
+    "regenerate-later-grammar: example 3 uses ていません (mada-teinai), まだ〜ていません (mada-teinai)"
    ]
   },
   "vocabulary:hachi-v": {
@@ -5976,14 +6080,16 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 起きる (level 6)",
     "regenerate-later-word: example 2 uses 買う (level 3)",
-    "regenerate-later-word: example 3 uses 友達 (level 6)"
+    "regenerate-later-word: example 3 uses 友達 (level 6)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)"
    ]
   },
   "vocabulary:juu-v": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 明日 (level 3), 会う (level 6)",
-    "regenerate-later-word: example 3 uses 犬 (level 8)"
+    "regenerate-later-word: example 3 uses 犬 (level 8)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)"
    ]
   },
   "vocabulary:tooka": {
@@ -5991,7 +6097,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 友達 (level 6), 会う (level 6)",
     "regenerate-later-word: example 2 uses 待つ (level 7)",
-    "regenerate-later-word: example 3 uses 帰る (level 3)"
+    "regenerate-later-word: example 3 uses 帰る (level 3)",
+    "regenerate-later-grammar: example 1 uses と (to-and), に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:nana-v": {
@@ -5999,14 +6107,17 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 朝ご飯 (level 4)",
     "regenerate-later-word: example 2 uses 読む (level 3)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 会う (level 6)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 会う (level 6)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses と (to-and), に (ni-direction)"
    ]
   },
   "vocabulary:kyuu-v": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 起きる (level 6)",
-    "regenerate-later-word: example 3 uses 彼 (level 3)"
+    "regenerate-later-word: example 3 uses 彼 (level 3)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)"
    ]
   },
   "vocabulary:sagaru": {
@@ -6014,7 +6125,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 飛行機 (level 10)",
     "regenerate-later-word: example 2 uses 声 (level 11), 少し (level 8)",
-    "regenerate-later-word: example 3 uses 百 (level 4), 円 (level 4)"
+    "regenerate-later-word: example 3 uses 百 (level 4), 円 (level 4)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:kongetsu": {
@@ -6022,7 +6134,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 忙しい (level 12)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 会う (level 6)",
-    "regenerate-later-word: example 3 uses 海 (level 10)"
+    "regenerate-later-word: example 3 uses 海 (level 10)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:ima": {
@@ -6030,14 +6144,17 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 昼ご飯 (level 6)",
     "regenerate-later-word: example 2 uses 暑い (level 9)",
-    "regenerate-later-word: example 3 uses 公園 (level 13)"
+    "regenerate-later-word: example 3 uses 公園 (level 13)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:kyou": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 学校 (level 10)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 会う (level 6)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 会う (level 6)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:juubun": {
@@ -6045,7 +6162,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 弁当 (level 17), 大きい (level 5)",
     "regenerate-later-word: example 2 uses 冬 (level 12), 山 (level 10), コート (level 5)",
-    "regenerate-later-word: example 3 uses 弟 (level 5), 練習する (level 14), 試験 (level 22), 大丈夫 (level 8)"
+    "regenerate-later-word: example 3 uses 弟 (level 5), 練習する (level 14), 試験 (level 22), 大丈夫 (level 8)",
+    "regenerate-later-grammar: example 1 uses で (de-location), ので (node-because)",
+    "regenerate-later-grammar: example 2 uses で (de-location), なら (nara), に (ni-direction), よ (yo-emphasis)",
+    "regenerate-later-grammar: example 3 uses た (ta-form), でしょう (darou/deshou), ので (node-because), 大丈夫 (adj-na-conjugation)"
    ]
   },
   "vocabulary:wakaru": {
@@ -6058,7 +6178,9 @@
     "needs-counting-table: the lesson does not show いっぷん さんぷん よんぷん ろっぷん はっぷん じゅっぷん なんぷん",
     "regenerate-later-word: example 1 uses 待つ (level 7)",
     "regenerate-later-word: example 2 uses 帰る (level 3)",
-    "regenerate-later-word: example 3 uses 読む (level 3)"
+    "regenerate-later-word: example 3 uses 読む (level 3)",
+    "regenerate-later-grammar: example 2 uses で (de-location)",
+    "regenerate-later-grammar: example 3 uses だけ (dake)"
    ]
   },
   "vocabulary:go-v": {
@@ -6066,7 +6188,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 起きる (level 6)",
     "regenerate-later-word: example 2 uses 買う (level 3)",
-    "regenerate-later-word: example 3 uses 学校 (level 10)"
+    "regenerate-later-word: example 3 uses 学校 (level 10)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction), に (ni-direction)"
    ]
   },
   "vocabulary:roku-v": {
@@ -6074,7 +6198,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 公園 (level 13)",
     "regenerate-later-word: example 2 uses 彼女 (level 5), 帰る (level 3)",
-    "regenerate-later-word: example 3 uses 映画 (level 9)"
+    "regenerate-later-word: example 3 uses 映画 (level 9)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction), へ (he-direction)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:yon-v": {
@@ -6082,20 +6209,25 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 読む (level 3)",
     "regenerate-later-word: example 2 uses 彼 (level 3), 帰る (level 3)",
-    "regenerate-later-word: example 3 uses 明日 (level 3), 友達 (level 6)"
+    "regenerate-later-word: example 3 uses 明日 (level 3), 友達 (level 6)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)"
    ]
   },
   "vocabulary:yokka": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 友達 (level 6), 会う (level 6)",
-    "regenerate-later-word: example 3 uses 海 (level 10), 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses 海 (level 10), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction), に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses で (de-location)"
    ]
   },
   "vocabulary:iku-v": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses いつ (level 3)"
+    "regenerate-later-word: example 2 uses いつ (level 3)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction), も (mo-also)"
    ]
   },
   "vocabulary:ittekimasu": {
@@ -6103,7 +6235,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 学校 (level 10)",
     "regenerate-later-word: example 2 uses コンビニ (level 4)",
-    "regenerate-later-word: example 3 uses 銀行 (level 7)"
+    "regenerate-later-word: example 3 uses 銀行 (level 7)",
+    "regenerate-later-grammar: example 1 uses から (kara-from), に (ni-direction)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:kotoshi": {
@@ -6111,7 +6246,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 忙しい (level 12)",
     "regenerate-later-word: example 2 uses 彼女 (level 5), 会う (level 6)",
-    "regenerate-later-word: example 3 uses 海 (level 10)"
+    "regenerate-later-word: example 3 uses 海 (level 10)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:rainen": {
@@ -6119,7 +6256,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 海 (level 10)",
     "regenerate-later-word: example 2 uses 忙しい (level 12)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 映画 (level 9)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 映画 (level 9)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses と (to-and)"
    ]
   },
   "vocabulary:raigetsu": {
@@ -6127,16 +6266,24 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 友達 (level 6), 会う (level 6)",
     "regenerate-later-word: example 2 uses 忙しい (level 12)",
-    "regenerate-later-word: example 3 uses 彼 (level 3), 学校 (level 10)"
+    "regenerate-later-word: example 3 uses 彼 (level 3), 学校 (level 10)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:kuru-v": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses に (ni-direction)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
+   ]
   },
   "vocabulary:miru-v": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses で (de-location)"
+   ]
   },
   "vocabulary:taberu": {
    "mark": "regenerate-later-word",
@@ -6155,25 +6302,31 @@
    "reasons": [
     "needs-counting-table: the lesson does not show よじ しちじ くじ",
     "regenerate-later-word: example 2 uses 授業 (level 14), 始まる (level 6)",
-    "regenerate-later-word: example 3 uses 起きる (level 6)"
+    "regenerate-later-word: example 3 uses 起きる (level 6)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses に (ni-direction)"
    ]
   },
   "vocabulary:nannji": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 起きる (level 6)",
-    "regenerate-later-word: example 3 uses 映画 (level 9)"
+    "regenerate-later-word: example 3 uses 映画 (level 9)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)"
    ]
   },
   "vocabulary:kaku": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses に (ni-indirect)"
+   ]
   },
   "vocabulary:konshuu": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 忙しい (level 12)",
-    "regenerate-later-word: example 2 uses 友達 (level 6), 遊ぶ (level 13)"
+    "regenerate-later-word: example 2 uses 友達 (level 6), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 2 uses と (to-and)"
    ]
   },
   "vocabulary:raishuu": {
@@ -6181,7 +6334,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 友達 (level 6), 会う (level 6)",
     "regenerate-later-word: example 2 uses 映画 (level 9)",
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 1 uses に (ni-direction)"
    ]
   },
   "vocabulary:aida": {
@@ -6189,7 +6343,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 授業 (level 14), 静か (level 8), 座る (level 7)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 待つ (level 7), 飲む (level 3)",
-    "regenerate-later-word: example 3 uses 朝 (level 4), 晩 (level 4), 宿題 (level 10)"
+    "regenerate-later-word: example 3 uses 朝 (level 4), 晩 (level 4), 宿題 (level 10)",
+    "regenerate-later-grammar: example 1 uses て (te-form), ている (te-iru/teiru-result), 静か (adj-na-adverb/adj-na-conjugation)",
+    "regenerate-later-grammar: example 2 uses ている (te-iru/teiru-result), に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses と (to-and), に (ni-direction)"
    ]
   },
   "vocabulary:jikan": {
@@ -6197,7 +6354,8 @@
    "reasons": [
     "needs-counting-table: the lesson does not show よじかん しちじかん くじかん",
     "regenerate-later-word: example 2 uses 待つ (level 7)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 3 uses と (to-and)"
    ]
   },
   "vocabulary:machigaeru": {
@@ -6205,7 +6363,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 電車 (level 6), 知る (level 7), 町 (level 8)",
     "regenerate-later-word: example 2 uses 喫茶店 (level 11), 店員 (level 5), いつも (level 10)",
-    "regenerate-later-word: example 3 uses 塩 (level 11), 砂糖 (level 11)"
+    "regenerate-later-word: example 3 uses 塩 (level 11), 砂糖 (level 11)",
+    "regenerate-later-grammar: example 1 uses て (te-form), て (te-form), てしまう (teshimau), ない (nai-form), に (ni-direction)",
+    "regenerate-later-grammar: example 2 uses も (mo-also)",
+    "regenerate-later-grammar: example 3 uses と (to-and), ないでください (naide-kudasai)"
    ]
   },
   "vocabulary:v-chigau": {
@@ -6215,8 +6376,10 @@
    ]
   },
   "vocabulary:hanasu-v": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses で (de-location)"
+   ]
   },
   "vocabulary:v-dareka": {
    "mark": "new",
@@ -6228,7 +6391,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 学校 (level 10)",
-    "regenerate-later-word: example 3 uses 明日 (level 3), 会う (level 6)"
+    "regenerate-later-word: example 3 uses 明日 (level 3), 会う (level 6)",
+    "regenerate-later-grammar: example 2 uses に (ni-direction)",
+    "regenerate-later-grammar: example 3 uses と (to-and)"
    ]
   },
   "vocabulary:onegaishimasu": {
@@ -6279,7 +6444,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 泊まる (level 18)",
     "regenerate-later-word: example 2 uses きれい (level 6)",
-    "regenerate-later-word: example 3 uses 部屋 (level 8), 広い (level 12)"
+    "regenerate-later-word: example 3 uses 部屋 (level 8), 広い (level 12)",
+    "regenerate-later-grammar: example 2 uses きれい (adj-na-conjugation)"
    ]
   },
   "vocabulary:nyuusu": {
@@ -6287,7 +6453,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 朝 (level 4), 午後 (level 5), 雪 (level 12), 降る (level 9)",
     "regenerate-later-word: example 2 uses 地震 (level 20), 友人 (level 20), 電話 (level 4)",
-    "regenerate-later-word: example 3 uses 悪い (level 8), 聞く (level 6)"
+    "regenerate-later-word: example 3 uses 悪い (level 8), 聞く (level 6)",
+    "regenerate-later-grammar: example 1 uses から (kara-from), そうです (souda-hearsay/souda-looks), によると (niyoruto)",
+    "regenerate-later-grammar: example 2 uses て (te-form), に (ni-indirect), に (ni-indirect)",
+    "regenerate-later-grammar: example 3 uses から (kara-from), たい (tai)"
    ]
   },
   "vocabulary:v-urusai": {
@@ -6321,7 +6490,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 犬 (level 8), 遊ぶ (level 13), 泥 (level 27), 汚い (level 13), なる (level 6)",
     "regenerate-later-word: example 2 uses 長い (level 6), 短い (level 13)",
-    "regenerate-later-word: example 3 uses 自転車 (level 9), 乗る (level 7), 方 (level 8), 便利 (level 10)"
+    "regenerate-later-word: example 3 uses 自転車 (level 9), 乗る (level 7), 方 (level 8), 便利 (level 10)",
+    "regenerate-later-grammar: example 1 uses くなる (naru-become), た (ta-form), たら (tara), 汚く (adj-i-adverb)",
+    "regenerate-later-grammar: example 2 uses すぎる (sugiru), た (ta-form), て (te-form), ので (node-because), もらう (moraru-ageru-kureru), 短く (adj-i-adverb)",
+    "regenerate-later-grammar: example 3 uses とき (toki)"
    ]
   },
   "vocabulary:v-apaato": {
@@ -6426,7 +6598,8 @@
   "vocabulary:sochira": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 寒い (level 9)"
+    "regenerate-later-word: example 3 uses 寒い (level 9)",
+    "regenerate-later-grammar: example 2 uses てください (te-kudasai)"
    ]
   },
   "vocabulary:achira": {
@@ -6439,7 +6612,8 @@
   "vocabulary:dochira": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 公園 (level 13)"
+    "regenerate-later-word: example 2 uses 公園 (level 13)",
+    "regenerate-later-grammar: example 3 uses から (kara-from)"
    ]
   },
   "vocabulary:itsu": {
@@ -6550,7 +6724,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 公園 (level 13), 遊ぶ (level 13)",
     "regenerate-later-word: example 2 uses 友達 (level 6)",
-    "regenerate-later-word: example 3 uses 海 (level 10)"
+    "regenerate-later-word: example 3 uses 海 (level 10)",
+    "regenerate-later-grammar: example 2 uses に (ni-indirect)"
    ]
   },
   "vocabulary:watashitachi": {
@@ -6566,7 +6741,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 妹 (level 11), 春 (level 12), 学校 (level 10)",
     "regenerate-later-word: example 2 uses まだ (level 10), 教室 (level 10), 場所 (level 16)",
-    "regenerate-later-word: example 3 uses 大学 (level 4), 週末 (level 18), 図書館 (level 9), 勉強する (level 9)"
+    "regenerate-later-word: example 3 uses 大学 (level 4), 週末 (level 18), 図書館 (level 9), 勉強する (level 9)",
+    "regenerate-later-grammar: example 2 uses たばかり (bakari), ない (nai-form)",
+    "regenerate-later-grammar: example 3 uses た (ta-form), ために (tame/tame-ni)"
    ]
   },
   "vocabulary:agaru": {
@@ -6574,7 +6751,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 毎朝 (level 4), 階 (level 11), 窓 (level 6), 開ける (level 13)",
     "regenerate-later-word: example 2 uses 雨 (level 9), 公園 (level 13), 歩く (level 10)",
-    "regenerate-later-word: example 3 uses 家 (level 7), 前 (level 7), 靴 (level 6), 脱ぐ (level 13)"
+    "regenerate-later-word: example 3 uses 家 (level 7), 前 (level 7), 靴 (level 6), 脱ぐ (level 13)",
+    "regenerate-later-grammar: example 1 uses て (te-form)",
+    "regenerate-later-grammar: example 2 uses たら (tara)",
+    "regenerate-later-grammar: example 3 uses 前 (mae-ni)"
    ]
   },
   "vocabulary:iriguchi": {
@@ -6605,6 +6785,8 @@
     "regenerate-later-word: example 1 uses 雨 (level 9)",
     "regenerate-later-word: example 2 uses 祖母 (level 5), 毎朝 (level 4), 近く (level 6), 公園 (level 13)",
     "regenerate-later-word: example 3 uses 前 (level 7), 窓 (level 6), 閉める (level 13)",
+    "regenerate-later-grammar: example 1 uses た (ta-form), ので (node-because)",
+    "regenerate-later-grammar: example 3 uses てください (te-kudasai), 前 (mae-ni)",
     "regenerate-later-pointer: the reading note points to 出る (level 7)"
    ]
   },
@@ -6612,7 +6794,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 左 (level 7)",
-    "regenerate-later-word: example 3 uses 探す (level 17)"
+    "regenerate-later-word: example 3 uses 探す (level 17)",
+    "regenerate-later-grammar: example 3 uses ています (te-iru)"
    ]
   },
   "vocabulary:v-kai-4": {
@@ -6640,14 +6823,18 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 言う (level 7), 聞く (level 6)",
     "regenerate-later-word: example 2 uses 面白い (level 8)",
-    "regenerate-later-word: example 3 uses 好き (level 8)"
+    "regenerate-later-word: example 3 uses 好き (level 8)",
+    "regenerate-later-grammar: example 1 uses てください (te-kudasai)",
+    "regenerate-later-grammar: example 2 uses ね (ne-tag)",
+    "regenerate-later-grammar: example 3 uses 好き (adj-na-conjugation)"
    ]
   },
   "vocabulary:mono": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 箱 (level 6)",
-    "regenerate-later-word: example 3 uses 取る (level 7)"
+    "regenerate-later-word: example 3 uses 取る (level 7)",
+    "regenerate-later-grammar: example 3 uses てください (te-kudasai)"
    ]
   },
   "vocabulary:tabemono": {
@@ -6693,14 +6880,16 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 天気 (level 9)",
-    "regenerate-later-word: example 3 uses 町 (level 8)"
+    "regenerate-later-word: example 3 uses 町 (level 8)",
+    "regenerate-later-grammar: example 3 uses ね (ne-tag)"
    ]
   },
   "vocabulary:kaeru-change": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 仕事 (level 8)",
-    "regenerate-later-word: example 2 uses 部屋 (level 8), 色 (level 5)"
+    "regenerate-later-word: example 2 uses 部屋 (level 8), 色 (level 5)",
+    "regenerate-later-grammar: example 3 uses てもいいです (te-mo-ii)"
    ]
   },
   "vocabulary:kaeru-v": {
@@ -6714,7 +6903,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses シャツ (level 5)",
     "regenerate-later-word: example 2 uses 彼女 (level 5), 新しい (level 5), 服 (level 9)",
-    "regenerate-later-word: example 3 uses 冬 (level 12), コート (level 5)"
+    "regenerate-later-word: example 3 uses 冬 (level 12), コート (level 5)",
+    "regenerate-later-grammar: example 2 uses た (ta-form)"
    ]
   },
   "vocabulary:v-tsuku-2": {
@@ -6750,24 +6940,27 @@
    "reasons": []
   },
   "vocabulary:getsuyoubi": {
-   "mark": "regenerate-later-word",
+   "mark": "regenerate-wrong-part",
    "reasons": [
+    "regenerate-wrong-part: the card of the kanji rejects weekday",
     "regenerate-later-word: example 1 uses 学校 (level 10)",
     "regenerate-later-word: example 2 uses 忙しい (level 12)",
     "regenerate-later-word: example 3 uses 朝 (level 4)"
    ]
   },
   "vocabulary:nichiyoubi": {
-   "mark": "regenerate-later-word",
+   "mark": "regenerate-wrong-part",
    "reasons": [
+    "regenerate-wrong-part: the card of the kanji rejects weekday",
     "regenerate-later-word: example 1 uses 公園 (level 13), 遊ぶ (level 13)",
     "regenerate-later-word: example 2 uses 夜 (level 6), 映画 (level 9)",
     "regenerate-later-word: example 3 uses 友達 (level 6), 会う (level 6)"
    ]
   },
   "vocabulary:kinyoubi": {
-   "mark": "regenerate-later-word",
+   "mark": "regenerate-wrong-part",
    "reasons": [
+    "regenerate-wrong-part: the card of the kanji rejects weekday",
     "regenerate-later-word: example 2 uses 友達 (level 6), 会う (level 6)",
     "regenerate-later-word: example 3 uses 映画 (level 9)"
    ]
@@ -6806,7 +6999,8 @@
   "vocabulary:donata": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 一緒 (level 14)"
+    "regenerate-later-word: example 3 uses 一緒 (level 14)",
+    "regenerate-later-grammar: example 3 uses に (ni-iku)"
    ]
   },
   "vocabulary:doushite": {
@@ -6814,19 +7008,26 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 学校 (level 10)",
     "regenerate-later-word: example 2 uses 映画 (level 9)",
-    "regenerate-later-word: example 3 uses 昨日 (level 5)"
+    "regenerate-later-word: example 3 uses 昨日 (level 5)",
+    "regenerate-later-grammar: example 1 uses ない (nai-form)",
+    "regenerate-later-grammar: example 3 uses た (ta-form)"
    ]
   },
   "vocabulary:dou": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 映画 (level 9)"
+    "regenerate-later-word: example 3 uses 映画 (level 9)",
+    "regenerate-later-grammar: example 1 uses どうですか (dou-desu-ka)",
+    "regenerate-later-grammar: example 3 uses どうですか (dou-desu-ka)"
    ]
   },
   "vocabulary:ikaga": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 映画 (level 9)"
+    "regenerate-later-word: example 2 uses 映画 (level 9)",
+    "regenerate-later-grammar: example 1 uses いかがですか (dou-desu-ka)",
+    "regenerate-later-grammar: example 2 uses いかがでしたか (dou-desu-ka)",
+    "regenerate-later-grammar: example 3 uses いかがですか (dou-desu-ka)"
    ]
   },
   "vocabulary:zero": {
@@ -6854,7 +7055,9 @@
    "reasons": [
     "needs-counting-table: the lesson does not show よえん",
     "regenerate-later-word: example 2 uses くれる (level 6)",
-    "regenerate-later-word: example 3 uses 財布 (level 15)"
+    "regenerate-later-word: example 3 uses 財布 (level 15)",
+    "regenerate-later-grammar: example 2 uses くれました (moraru-ageru-kureru)",
+    "regenerate-later-grammar: example 3 uses しか (shika-nai)"
    ]
   },
   "vocabulary:senshuu": {
@@ -6870,12 +7073,14 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 映画 (level 9)",
     "regenerate-later-word: example 2 uses 忙しい (level 12)",
-    "regenerate-later-word: example 3 uses 友達 (level 6), 公園 (level 13)"
+    "regenerate-later-word: example 3 uses 友達 (level 6), 公園 (level 13)",
+    "regenerate-later-grammar: example 2 uses た (ta-form)"
    ]
   },
   "vocabulary:suiyoubi": {
-   "mark": "regenerate-later-word",
+   "mark": "regenerate-wrong-part",
    "reasons": [
+    "regenerate-wrong-part: the card of the kanji rejects weekday",
     "regenerate-later-word: example 1 uses 忙しい (level 12)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 遊ぶ (level 13)",
     "regenerate-later-word: example 3 uses 午後 (level 5), 家 (level 7)"
@@ -6897,7 +7102,9 @@
   "vocabulary:uchi": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 友達 (level 6)"
+    "regenerate-later-word: example 2 uses 友達 (level 6)",
+    "regenerate-later-grammar: example 1 uses うちに (uchi-ni)",
+    "regenerate-later-grammar: example 2 uses うちに (uchi-ni)"
    ]
   },
   "vocabulary:daigaku": {
@@ -6939,7 +7146,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 叔母 (level 5), もらう (level 6), 指輪 (level 24)",
     "regenerate-later-word: example 2 uses 図書館 (level 9), 使う (level 7)",
-    "regenerate-later-word: example 3 uses 健康 (level 46), お金 (level 8), 思う (level 7)"
+    "regenerate-later-word: example 3 uses 健康 (level 46), お金 (level 8), 思う (level 7)",
+    "regenerate-later-grammar: example 1 uses た (ta-form), もらう (moraru-ageru-kureru)",
+    "regenerate-later-grammar: example 2 uses てください (te-kudasai)",
+    "regenerate-later-grammar: example 3 uses と思います (to-omou), より (comparative-yori)"
    ]
   },
   "vocabulary:chichi": {
@@ -6966,7 +7176,8 @@
   "vocabulary:hanbun": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses お金 (level 8), 弟 (level 5), あげる (level 6)"
+    "regenerate-later-word: example 3 uses お金 (level 8), 弟 (level 5), あげる (level 6)",
+    "regenerate-later-grammar: example 3 uses あげました (moraru-ageru-kureru)"
    ]
   },
   "vocabulary:haha": {
@@ -7001,7 +7212,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses お金 (level 8), 使う (level 7)",
-    "regenerate-later-word: example 3 uses おいしい (level 6)"
+    "regenerate-later-word: example 3 uses おいしい (level 6)",
+    "regenerate-later-grammar: example 3 uses た (ta-form)"
    ]
   },
   "vocabulary:maiasa": {
@@ -7069,14 +7281,16 @@
    "reasons": [
     "needs-counting-table: the lesson does not show いっさい はっさい じゅっさい",
     "regenerate-later-word: example 2 uses 彼女 (level 5), なる (level 6)",
-    "regenerate-later-word: example 3 uses 祖母 (level 5), 元気 (level 12)"
+    "regenerate-later-word: example 3 uses 祖母 (level 5), 元気 (level 12)",
+    "regenerate-later-grammar: example 2 uses になる (naru-become)"
    ]
   },
   "vocabulary:denwa": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 待つ (level 7)",
-    "regenerate-later-word: example 3 uses 安い (level 8)"
+    "regenerate-later-word: example 3 uses 安い (level 8)",
+    "regenerate-later-grammar: example 2 uses ています (te-iru)"
    ]
   },
   "vocabulary:rei": {
@@ -7108,14 +7322,20 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 引き出し (level 8), 開ける (level 13), 入る (level 7)",
-    "regenerate-later-word: example 3 uses 驚く (level 20), 言う (level 7)"
+    "regenerate-later-word: example 3 uses 驚く (level 20), 言う (level 7)",
+    "regenerate-later-grammar: example 1 uses ていません (mada-teinai)",
+    "regenerate-later-grammar: example 2 uses たら (tara), て (te-form), ている (te-iru/teiru-result), なかった (nai-form)",
+    "regenerate-later-grammar: example 3 uses える (potential), て (te-form), なかった (nai-form), 言える (potential)"
    ]
   },
   "vocabulary:moshi": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 雨 (level 9), 家 (level 7), 映画 (level 9)",
-    "regenerate-later-word: example 3 uses 気分 (level 5), 悪い (level 8), なる (level 6), すぐ (level 10), 言う (level 7)"
+    "regenerate-later-word: example 3 uses 気分 (level 5), 悪い (level 8), なる (level 6), すぐ (level 10), 言う (level 7)",
+    "regenerate-later-grammar: example 1 uses なら (nara)",
+    "regenerate-later-grammar: example 2 uses たら (tara)",
+    "regenerate-later-grammar: example 3 uses くなる (naru-become), たら (tara), てください (te-kudasai), 悪く (adj-i-adverb)"
    ]
   },
   "vocabulary:v-maa": {
@@ -7147,7 +7367,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 雪 (level 12)",
     "regenerate-later-word: example 2 uses 娘 (level 16), カタカナ (level 8), 思う (level 7)",
-    "regenerate-later-word: example 3 uses 駅 (level 6), 前 (level 7)"
+    "regenerate-later-word: example 3 uses 駅 (level 6), 前 (level 7)",
+    "regenerate-later-grammar: example 1 uses て (te-form), よ (yo-emphasis)",
+    "regenerate-later-grammar: example 2 uses て (te-form), と (to-quotation), と思う (to-omou), 書ける (potential)"
    ]
   },
   "vocabulary:v-papa": {
@@ -7185,7 +7407,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 好き (level 8), 注文する (level 18)",
     "regenerate-later-word: example 2 uses 叔父 (level 5), 直す (level 8)",
-    "regenerate-later-word: example 3 uses 豚 (level 20)"
+    "regenerate-later-word: example 3 uses 豚 (level 20)",
+    "regenerate-later-grammar: example 1 uses てください (te-kudasai), 好き (adj-na-conjugation)",
+    "regenerate-later-grammar: example 2 uses 直せる (potential)"
    ]
   },
   "vocabulary:v-kimitachi": {
@@ -7241,7 +7465,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 机 (level 10), 上 (level 7)",
     "regenerate-later-word: example 2 uses 椅子 (level 11)",
-    "regenerate-later-word: example 3 uses 荷物 (level 14), 車 (level 8)"
+    "regenerate-later-word: example 3 uses 荷物 (level 14), 車 (level 8)",
+    "regenerate-later-grammar: example 2 uses てください (te-kudasai)"
    ]
   },
   "vocabulary:v-sonotoki": {
@@ -7261,7 +7486,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 高い (level 8)",
     "regenerate-later-word: example 2 uses 映画 (level 9)",
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 3 uses 忙しく (adj-i-adverb)"
    ]
   },
   "vocabulary:anna": {
@@ -7269,7 +7495,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 映画 (level 9), 楽しい (level 6)",
     "regenerate-later-word: example 2 uses 昨日 (level 5)",
-    "regenerate-later-word: example 3 uses 高い (level 8)"
+    "regenerate-later-word: example 3 uses 高い (level 8)",
+    "regenerate-later-grammar: example 3 uses ない (nai-form)"
    ]
   },
   "vocabulary:v-ringo": {
@@ -7289,7 +7516,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 友達 (level 6), 一緒 (level 14)",
-    "regenerate-later-word: example 2 uses おいしい (level 6)"
+    "regenerate-later-word: example 2 uses おいしい (level 6)",
+    "regenerate-later-grammar: example 3 uses に (ni-iku)"
    ]
   },
   "vocabulary:suupaa": {
@@ -7341,7 +7569,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 息子 (level 17), 春 (level 12), 出る (level 7)",
     "regenerate-later-word: example 2 uses だんだん (level 10), 便利 (level 10), なる (level 6)",
-    "regenerate-later-word: example 3 uses 働く (level 5), なる (level 6)"
+    "regenerate-later-word: example 3 uses 働く (level 5), なる (level 6)",
+    "regenerate-later-grammar: example 2 uses になりました (naru-become)",
+    "regenerate-later-grammar: example 3 uses たい (tai), ために (tame/tame-ni), になる (naru-become)"
    ]
   },
   "vocabulary:v-kodomotachi": {
@@ -7368,7 +7598,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 時計 (level 9)",
     "regenerate-later-word: example 2 uses 電車 (level 6)",
-    "regenerate-later-word: example 3 uses 猫 (level 12), ベッド (level 5), 上 (level 7)"
+    "regenerate-later-word: example 3 uses 猫 (level 12), ベッド (level 5), 上 (level 7)",
+    "regenerate-later-grammar: example 3 uses ています (te-iru), 上で (ue-de)"
    ]
   },
   "vocabulary:v-bu": {
@@ -7388,7 +7619,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 働く (level 5)",
     "regenerate-later-word: example 2 uses 姉 (level 5), 働く (level 5)",
-    "regenerate-later-word: example 3 uses 学校 (level 10)"
+    "regenerate-later-word: example 3 uses 学校 (level 10)",
+    "regenerate-later-grammar: example 1 uses ています (te-iru)",
+    "regenerate-later-grammar: example 2 uses たい (tai)"
    ]
   },
   "vocabulary:v-saki-2": {
@@ -7408,7 +7641,8 @@
   "vocabulary:kitte": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 1 uses 郵便局 (level 11)"
+    "regenerate-later-word: example 1 uses 郵便局 (level 11)",
+    "regenerate-later-grammar: example 3 uses に (ni-iku)"
    ]
   },
   "vocabulary:han-time": {
@@ -7548,15 +7782,17 @@
    ]
   },
   "vocabulary:kayoubi": {
-   "mark": "regenerate-later-word",
+   "mark": "regenerate-wrong-part",
    "reasons": [
+    "regenerate-wrong-part: the card of the kanji rejects weekday",
     "regenerate-later-word: example 1 uses 映画 (level 9)",
     "regenerate-later-word: example 3 uses 友達 (level 6), 会う (level 6)"
    ]
   },
   "vocabulary:mokuyoubi": {
-   "mark": "regenerate-later-word",
+   "mark": "regenerate-wrong-part",
    "reasons": [
+    "regenerate-wrong-part: the card of the kanji rejects weekday",
     "regenerate-later-word: example 1 uses 学校 (level 10)",
     "regenerate-later-word: example 2 uses 忙しい (level 12)",
     "regenerate-later-word: example 3 uses 会う (level 6)"
@@ -7626,7 +7862,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 静か (level 8)",
     "regenerate-later-word: example 2 uses 静か (level 8), 好き (level 8)",
-    "regenerate-later-word: example 3 uses 有名 (level 12)"
+    "regenerate-later-word: example 3 uses 有名 (level 12)",
+    "regenerate-later-grammar: example 1 uses 静か (adj-na-conjugation)",
+    "regenerate-later-grammar: example 2 uses 好き (adj-na-conjugation), 静か (adj-na-conjugation)",
+    "regenerate-later-grammar: example 3 uses 有名 (adj-na-conjugation)"
    ]
   },
   "vocabulary:daidokoro": {
@@ -7669,7 +7908,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 映画 (level 9)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 遊ぶ (level 13)",
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 3 uses た (ta-form)"
    ]
   },
   "vocabulary:ototoi": {
@@ -7677,7 +7917,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 映画 (level 9)",
     "regenerate-later-word: example 2 uses 友達 (level 6), 遊ぶ (level 13)",
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 3 uses た (ta-form)"
    ]
   },
   "vocabulary:hiru": {
@@ -7776,7 +8017,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 予算 (level 28), 決まる (level 18)",
     "regenerate-later-word: example 2 uses 公務員 (level 21)",
-    "regenerate-later-word: example 3 uses 小さい (level 6), 文化 (level 16), 伝統 (level 28)"
+    "regenerate-later-word: example 3 uses 小さい (level 6), 文化 (level 16), 伝統 (level 28)",
+    "regenerate-later-grammar: example 2 uses ために (tame/tame-ni)"
    ]
   },
   "vocabulary:v-umu-2": {
@@ -7853,7 +8095,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 公園 (level 13), 遊ぶ (level 13)",
-    "regenerate-later-word: example 2 uses 週末 (level 18), 家 (level 7)"
+    "regenerate-later-word: example 2 uses 週末 (level 18), 家 (level 7)",
+    "regenerate-later-grammar: example 1 uses だ (ta-form)"
    ]
   },
   "vocabulary:oba": {
@@ -7906,7 +8149,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 悪い (level 8), 言う (level 7)",
-    "regenerate-later-word: example 3 uses 散歩する (level 14)"
+    "regenerate-later-word: example 3 uses 散歩する (level 14)",
+    "regenerate-later-grammar: example 2 uses と (to-quotation)",
+    "regenerate-later-grammar: example 3 uses くなりました (naru-become), たら (tara), よく (adj-i-adverb)"
    ]
   },
   "vocabulary:v-kiniiru": {
@@ -7945,7 +8190,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 出る (level 7)",
     "regenerate-later-word: example 2 uses 傘 (level 10), 壊れる (level 16)",
-    "regenerate-later-word: example 3 uses 飛行機 (level 10), 遅れる (level 6)"
+    "regenerate-later-word: example 3 uses 飛行機 (level 10), 遅れる (level 6)",
+    "regenerate-later-grammar: example 1 uses ないでください (naide-kudasai)",
+    "regenerate-later-grammar: example 2 uses てしまう (teshimau)",
+    "regenerate-later-grammar: example 3 uses ことがあります (ta-koto-ga-aru), 場合は (baai)"
    ]
   },
   "vocabulary:sofu": {
@@ -8143,7 +8391,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 学校 (level 10)",
     "regenerate-later-word: example 2 uses 映画 (level 9)",
-    "regenerate-later-word: example 3 uses 週末 (level 18), 公園 (level 13), 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses 週末 (level 18), 公園 (level 13), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 3 uses と (to-conditional)"
    ]
   },
   "vocabulary:akarui": {
@@ -8227,7 +8476,10 @@
   "vocabulary:naru-become": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 猫 (level 12)"
+    "regenerate-later-word: example 2 uses 猫 (level 12)",
+    "regenerate-later-grammar: example 1 uses になる (naru-become)",
+    "regenerate-later-grammar: example 2 uses くなりました (naru-become), 大きく (adj-i-adverb)",
+    "regenerate-later-grammar: example 3 uses になる (naru-become)"
    ]
   },
   "vocabulary:kakeru-call": {
@@ -8336,7 +8588,8 @@
   "vocabulary:okiru": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 早い (level 9)"
+    "regenerate-later-word: example 3 uses 早い (level 9)",
+    "regenerate-later-grammar: example 3 uses 早く (adj-i-adverb)"
    ]
   },
   "vocabulary:kami-paper": {
@@ -8386,7 +8639,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 雨 (level 9), 濡れる (level 18)",
     "regenerate-later-word: example 2 uses 洗濯する (level 14)",
-    "regenerate-later-word: example 3 uses 一番 (level 10), 好き (level 8)"
+    "regenerate-later-word: example 3 uses 一番 (level 10), 好き (level 8)",
+    "regenerate-later-grammar: example 1 uses てしまう (teshimau)",
+    "regenerate-later-grammar: example 2 uses 後で (ato-de)",
+    "regenerate-later-grammar: example 3 uses 一番 (superlative-ichiban), 好き (adj-na-conjugation)"
    ]
   },
   "vocabulary:kutsu": {
@@ -8460,7 +8716,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 無くす (level 8), 財布 (level 15), 交番 (level 10)",
     "regenerate-later-word: example 2 uses 週末 (level 18), 泊まる (level 18), 安い (level 8), 困る (level 13)",
-    "regenerate-later-word: example 3 uses 仕事 (level 8)"
+    "regenerate-later-word: example 3 uses 仕事 (level 8)",
+    "regenerate-later-grammar: example 3 uses らしい (rashii)"
    ]
   },
   "vocabulary:v-mattaku": {
@@ -8473,7 +8730,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 地図 (level 8)",
-    "regenerate-later-word: example 2 uses 数学 (level 17), テスト (level 8), 答え (level 8)"
+    "regenerate-later-word: example 2 uses 数学 (level 17), テスト (level 8), 答え (level 8)",
+    "regenerate-later-grammar: example 2 uses だけ (dake)"
    ]
   },
   "vocabulary:v-hitotachi": {
@@ -8507,7 +8765,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 有名 (level 12)",
     "regenerate-later-word: example 2 uses 歴史 (level 26), 教える (level 7)",
-    "regenerate-later-word: example 3 uses 難しい (level 8)"
+    "regenerate-later-word: example 3 uses 難しい (level 8)",
+    "regenerate-later-grammar: example 1 uses 有名 (adj-na-conjugation)",
+    "regenerate-later-grammar: example 3 uses になる (naru-become)"
    ]
   },
   "vocabulary:v-hazureru": {
@@ -8525,7 +8785,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 山 (level 10)",
     "regenerate-later-word: example 2 uses 星 (level 9)",
-    "regenerate-later-word: example 3 uses 暗い (level 12)"
+    "regenerate-later-word: example 3 uses 暗い (level 12)",
+    "regenerate-later-grammar: example 3 uses 暗く (adj-i-adverb)"
    ]
   },
   "vocabulary:kikoeru": {
@@ -8589,7 +8850,10 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 車 (level 8), 驚く (level 20), 古い (level 12)",
-    "regenerate-later-word: example 2 uses 工場 (level 16)"
+    "regenerate-later-word: example 2 uses 工場 (level 16)",
+    "regenerate-later-grammar: example 1 uses ほど (hodo)",
+    "regenerate-later-grammar: example 2 uses そうです (souda-hearsay/souda-looks)",
+    "regenerate-later-grammar: example 3 uses になる (naru-become)"
    ]
   },
   "vocabulary:buchou": {
@@ -8597,13 +8861,15 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 厳しい (level 16), 優しい (level 15)",
     "regenerate-later-word: example 2 uses 書類 (level 20), 出す (level 7), 忘れる (level 12)",
-    "regenerate-later-word: example 3 uses 会議 (level 10), 回 (level 9)"
+    "regenerate-later-word: example 3 uses 会議 (level 10), 回 (level 9)",
+    "regenerate-later-grammar: example 1 uses ところ (tokoro)"
    ]
   },
   "vocabulary:kimochi": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 暖かい (level 12)"
+    "regenerate-later-word: example 3 uses 暖かい (level 12)",
+    "regenerate-later-grammar: example 3 uses と (to-conditional)"
    ]
   },
   "vocabulary:v-okanemochi": {
@@ -8635,7 +8901,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 自転車 (level 9), 落ちる (level 19), 週間 (level 8)",
-    "regenerate-later-word: example 3 uses 持って行く (level 17)"
+    "regenerate-later-word: example 3 uses 持って行く (level 17)",
+    "regenerate-later-grammar: example 3 uses なら (nara), ば (ba)"
    ]
   },
   "vocabulary:okureru": {
@@ -8680,7 +8947,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses あまり (level 10), 辛い (level 13)",
-    "regenerate-later-word: example 2 uses 次 (level 10), 方 (level 8)"
+    "regenerate-later-word: example 2 uses 次 (level 10), 方 (level 8)",
+    "regenerate-later-grammar: example 1 uses あまり (amari-nai), 辛く (adj-i-adverb)",
+    "regenerate-later-grammar: example 2 uses と思う (to-omou)"
    ]
   },
   "vocabulary:v-obasan": {
@@ -8706,14 +8975,17 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 公園 (level 13), 歌う (level 8), 青年 (level 8)",
     "regenerate-later-word: example 2 uses 静か (level 8)",
-    "regenerate-later-word: example 3 uses 軽い (level 13)"
+    "regenerate-later-word: example 3 uses 軽い (level 13)",
+    "regenerate-later-grammar: example 2 uses だけ (dake), 静か (adj-na-adverb/adj-na-conjugation)",
+    "regenerate-later-grammar: example 3 uses やすい (nikui-yasui)"
    ]
   },
   "vocabulary:nekutai": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 暑い (level 9)",
-    "regenerate-later-word: example 3 uses 息子 (level 17), 直す (level 8)"
+    "regenerate-later-word: example 3 uses 息子 (level 17), 直す (level 8)",
+    "regenerate-later-grammar: example 3 uses あげる (moraru-ageru-kureru)"
    ]
   },
   "vocabulary:v-macchi": {
@@ -8747,7 +9019,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 冬 (level 12), 同じ (level 12)",
     "regenerate-later-word: example 2 uses 寒い (level 9), 持って行く (level 17)",
-    "regenerate-later-word: example 3 uses 痒い (level 48)"
+    "regenerate-later-word: example 3 uses 痒い (level 48)",
+    "regenerate-later-grammar: example 1 uses と (to-conditional), になる (naru-become)",
+    "regenerate-later-grammar: example 2 uses かもしれない (kamoshirenai)",
+    "regenerate-later-grammar: example 3 uses くなる (naru-become), と (to-conditional), 痒く (adj-i-adverb)"
    ]
   },
   "vocabulary:sukaato": {
@@ -8755,7 +9030,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 強い (level 9)",
     "regenerate-later-word: example 2 uses 少し (level 8), きつい (level 17), 取り替える (level 17)",
-    "regenerate-later-word: example 3 uses 娘 (level 16), 洗濯する (level 14)"
+    "regenerate-later-word: example 3 uses 娘 (level 16), 洗濯する (level 14)",
+    "regenerate-later-grammar: example 3 uses くなる (naru-become), たら (tara), 小さく (adj-i-adverb)"
    ]
   },
   "vocabulary:v-karendaa": {
@@ -8912,13 +9188,15 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 角 (level 11)",
     "regenerate-later-word: example 2 uses 角 (level 11)",
-    "regenerate-later-word: example 3 uses 角 (level 11)"
+    "regenerate-later-word: example 3 uses 角 (level 11)",
+    "regenerate-later-grammar: example 2 uses と (to-conditional)"
    ]
   },
   "vocabulary:iu-v": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 1 uses 好き (level 8)"
+    "regenerate-later-word: example 1 uses 好き (level 8)",
+    "regenerate-later-grammar: example 1 uses 好き (adj-na-conjugation)"
    ]
   },
   "vocabulary:hashiru": {
@@ -8962,7 +9240,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 学校 (level 10)",
-    "regenerate-later-word: example 2 uses 映画 (level 9)"
+    "regenerate-later-word: example 2 uses 映画 (level 9)",
+    "regenerate-later-grammar: example 3 uses たら (tara)"
    ]
   },
   "vocabulary:oshieru": {
@@ -9010,7 +9289,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 練習する (level 14), 合格する (level 18)",
     "regenerate-later-word: example 2 uses 雲 (level 20), 雨 (level 9)",
-    "regenerate-later-word: example 3 uses お菓子 (level 11), 喜ぶ (level 16)"
+    "regenerate-later-word: example 3 uses お菓子 (level 11), 喜ぶ (level 16)",
+    "regenerate-later-grammar: example 3 uses でしょう (darou/deshou)"
    ]
   },
   "vocabulary:v-mikakeru": {
@@ -9036,7 +9316,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 部屋 (level 8), 広い (level 12)",
     "regenerate-later-word: example 2 uses 席 (level 16)",
-    "regenerate-later-word: example 3 uses 優しい (level 15), とても (level 10), 面白い (level 8)"
+    "regenerate-later-word: example 3 uses 優しい (level 15), とても (level 10), 面白い (level 8)",
+    "regenerate-later-grammar: example 1 uses 広く (adj-i-adverb)",
+    "regenerate-later-grammar: example 3 uses 優しく (adj-i-adverb)"
    ]
   },
   "vocabulary:v-kire": {
@@ -9067,7 +9349,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 服 (level 9)",
-    "regenerate-later-word: example 3 uses 返す (level 10)"
+    "regenerate-later-word: example 3 uses 返す (level 10)",
+    "regenerate-later-grammar: example 2 uses ように (youni), ようにする (youni-suru)",
+    "regenerate-later-grammar: example 3 uses ために (tame/tame-ni)"
    ]
   },
   "vocabulary:v-kon-2": {
@@ -9111,7 +9395,9 @@
    "reasons": [
     "regenerate-retired-link: 使える (tsukaeru) left the list",
     "regenerate-later-word: example 1 uses 給料 (level 28)",
-    "regenerate-later-word: example 2 uses 窓口 (level 20), 娘 (level 16)"
+    "regenerate-later-word: example 2 uses 窓口 (level 20), 娘 (level 16)",
+    "regenerate-later-word: example 3 uses 番号 (level 9), 忘れる (level 12), アプリ (level 12)",
+    "regenerate-later-grammar: example 3 uses える (potential), てしまう (teshimau), 使える (potential)"
    ]
   },
   "vocabulary:taiju": {
@@ -9119,7 +9405,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 冬 (level 12), 増える (level 16)",
     "regenerate-later-word: example 2 uses 猫 (level 12)",
-    "regenerate-later-word: example 3 uses 減る (level 18)"
+    "regenerate-later-word: example 3 uses 減る (level 18)",
+    "regenerate-later-grammar: example 1 uses てしまう (teshimau)",
+    "regenerate-later-grammar: example 2 uses すぎる (sugiru), そうです (souda-hearsay/souda-looks), によると (niyoruto)",
+    "regenerate-later-grammar: example 3 uses たら (tara), なくなる (younaru)"
    ]
   },
   "vocabulary:v-niisan": {
@@ -9153,14 +9442,19 @@
    ]
   },
   "vocabulary:omou": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses と思う (to-omou)",
+    "regenerate-later-grammar: example 2 uses と思う (to-omou)",
+    "regenerate-later-grammar: example 3 uses と思う (to-omou)"
+   ]
   },
   "vocabulary:tomeru-stop": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 車 (level 8)",
-    "regenerate-later-word: example 3 uses お酒 (level 11)"
+    "regenerate-later-word: example 3 uses お酒 (level 11)",
+    "regenerate-later-grammar: example 3 uses つもりだ (tsumori)"
    ]
   },
   "vocabulary:v-yamu": {
@@ -9190,6 +9484,8 @@
    "reasons": [
     "regenerate-later-word: example 2 uses 英語 (level 14), 意味 (level 8), 全然 (level 10)",
     "regenerate-later-word: example 3 uses 町 (level 8), 伝統 (level 28)",
+    "regenerate-later-grammar: example 1 uses と思います (to-omou)",
+    "regenerate-later-grammar: example 2 uses のに (noni), 全然 (zenzen-nai)",
     "regenerate-later-pointer: the reading note points to 伝える (level 8)"
    ]
   },
@@ -9204,7 +9500,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 少し (level 8)",
     "regenerate-later-word: example 2 uses 他 (level 13), 頼む (level 15)",
-    "regenerate-later-word: example 3 uses 奥さん (level 11), ご主人 (level 10), 伝える (level 8), 忘れる (level 12)"
+    "regenerate-later-word: example 3 uses 奥さん (level 11), ご主人 (level 10), 伝える (level 8), 忘れる (level 12)",
+    "regenerate-later-grammar: example 1 uses という (to-iu)",
+    "regenerate-later-grammar: example 3 uses てしまう (teshimau)"
    ]
   },
   "vocabulary:juusho": {
@@ -9215,7 +9513,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 会議 (level 10), 場所 (level 16), 忘れる (level 12)",
-    "regenerate-later-word: example 3 uses 授業 (level 14)"
+    "regenerate-later-word: example 3 uses 授業 (level 14)",
+    "regenerate-later-grammar: example 2 uses たら (tara)",
+    "regenerate-later-grammar: example 3 uses とき (toki), ほうがいいです (hou-ga-ii)"
    ]
   },
   "vocabulary:v-shirase": {
@@ -9235,7 +9535,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses とても (level 10)",
     "regenerate-later-word: example 2 uses 息子 (level 17), 顔 (level 11), 怖い (level 17), 授業 (level 14), 嫌い (level 12)",
-    "regenerate-later-word: example 3 uses だんだん (level 10), 強い (level 9)"
+    "regenerate-later-word: example 3 uses だんだん (level 10), 強い (level 9)",
+    "regenerate-later-grammar: example 1 uses れる (passive/potential)",
+    "regenerate-later-grammar: example 2 uses 怖く (adj-i-adverb)",
+    "regenerate-later-grammar: example 3 uses くなる (naru-become), てくる (teiku-tekuru), 強く (adj-i-adverb)"
    ]
   },
   "vocabulary:owari": {
@@ -9257,7 +9560,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 週間 (level 8), 漢字 (level 22), 覚える (level 13)",
     "regenerate-later-word: example 2 uses 風邪 (level 9)",
-    "regenerate-later-word: example 3 uses 車 (level 8), 欲しい (level 12)"
+    "regenerate-later-word: example 3 uses 車 (level 8), 欲しい (level 12)",
+    "regenerate-later-grammar: example 2 uses ほうがいい (hou-ga-ii)",
+    "regenerate-later-grammar: example 3 uses たら (tara), れる (passive/potential)"
    ]
   },
   "vocabulary:nakunaru": {
@@ -9319,7 +9624,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses もう (level 10), 度 (level 10)",
-    "regenerate-later-word: example 3 uses 牛乳 (level 11)"
+    "regenerate-later-word: example 3 uses 牛乳 (level 11)",
+    "regenerate-later-grammar: example 1 uses くなる (naru-become), もう (mou-past), もう〜ました (mou-past)"
    ]
   },
   "vocabulary:v-kiroguramu": {
@@ -9473,7 +9779,9 @@
   "vocabulary:hiragana": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 勉強する (level 9)"
+    "regenerate-later-word: example 3 uses 勉強する (level 9)",
+    "regenerate-later-grammar: example 1 uses 書ける (potential)",
+    "regenerate-later-grammar: example 2 uses 読める (potential)"
    ]
   },
   "vocabulary:katakana": {
@@ -9516,7 +9824,8 @@
    "mark": "needs-counting-table",
    "reasons": [
     "needs-counting-table: the lesson does not show いっしゅうかん はっしゅうかん じゅっしゅうかん",
-    "regenerate-later-word: example 1 uses 休む (level 10)"
+    "regenerate-later-word: example 1 uses 休む (level 10)",
+    "regenerate-later-grammar: example 3 uses ようになりました (youninaru)"
    ]
   },
   "vocabulary:naka": {
@@ -9606,7 +9915,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 早い (level 9), 治る (level 18)",
-    "regenerate-later-word: example 3 uses 天気 (level 9)"
+    "regenerate-later-word: example 3 uses 天気 (level 9)",
+    "regenerate-later-grammar: example 2 uses ように (youni)"
    ]
   },
   "vocabulary:v-ka-6": {
@@ -9675,6 +9985,7 @@
     "regenerate-later-word: example 1 uses 皿 (level 19)",
     "regenerate-later-word: example 2 uses 寒い (level 9)",
     "regenerate-later-word: example 3 uses 猫 (level 12)",
+    "regenerate-later-grammar: example 3 uses たら (tara)",
     "regenerate-later-pointer: the reading note points to 重なる (level 11)"
    ]
   },
@@ -9690,7 +10001,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 眼鏡 (level 15)",
-    "regenerate-later-word: example 3 uses 涼しい (level 12), 秋 (level 12)"
+    "regenerate-later-word: example 3 uses 涼しい (level 12), 秋 (level 12)",
+    "regenerate-later-grammar: example 2 uses ため (tame/tame-ni)"
    ]
   },
   "vocabulary:v-itameru": {
@@ -9744,8 +10056,10 @@
    ]
   },
   "vocabulary:okaerinasai": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses うちに (uchi-ni)"
+   ]
   },
   "vocabulary:v-ojiichan": {
    "mark": "new",
@@ -9780,7 +10094,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 川 (level 12), 魚 (level 11)",
     "regenerate-later-word: example 2 uses 海 (level 10), よく (level 10)",
-    "regenerate-later-word: example 3 uses 自転車 (level 9), 角 (level 11)"
+    "regenerate-later-word: example 3 uses 自転車 (level 9), 角 (level 11)",
+    "regenerate-later-grammar: example 2 uses そうです (souda-hearsay/souda-looks)"
    ]
   },
   "vocabulary:shoujo": {
@@ -9831,7 +10146,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 一人で (level 10), 外国 (level 9)",
     "regenerate-later-word: example 2 uses 道 (level 11), 暗い (level 12), 娘 (level 16), 顔 (level 11)",
-    "regenerate-later-word: example 3 uses 説明する (level 19)"
+    "regenerate-later-word: example 3 uses 説明する (level 19)",
+    "regenerate-later-grammar: example 3 uses なくなりました (younaru)"
    ]
   },
   "vocabulary:v-yukuefumei": {
@@ -9845,7 +10161,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses もう (level 10)",
     "regenerate-later-word: example 2 uses 現金 (level 18), 怖い (level 17)",
-    "regenerate-later-word: example 3 uses 外国 (level 9), 企業 (level 15), 決まる (level 18), 社員 (level 20), 喜ぶ (level 16)"
+    "regenerate-later-word: example 3 uses 外国 (level 9), 企業 (level 15), 決まる (level 18), 社員 (level 20), 喜ぶ (level 16)",
+    "regenerate-later-grammar: example 1 uses もう (mou-past)",
+    "regenerate-later-grammar: example 2 uses だけ (dake)"
    ]
   },
   "vocabulary:hikidashi": {
@@ -9867,14 +10185,18 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 冬 (level 12), 雪 (level 12), たくさん (level 9), 降る (level 9)",
     "regenerate-later-word: example 2 uses 言葉 (level 14)",
-    "regenerate-later-word: example 3 uses 卒業する (level 24)"
+    "regenerate-later-word: example 3 uses 卒業する (level 24)",
+    "regenerate-later-grammar: example 2 uses によって (yoruni)",
+    "regenerate-later-grammar: example 3 uses になりました (naru-become)"
    ]
   },
   "vocabulary:mawaru": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses お酒 (level 11)",
-    "regenerate-later-word: example 3 uses 回 (level 9), 寝る (level 10)"
+    "regenerate-later-word: example 3 uses 回 (level 9), 寝る (level 10)",
+    "regenerate-later-grammar: example 2 uses すぎる (sugiru), ようだ (youda)",
+    "regenerate-later-grammar: example 3 uses 上で (ue-de)"
    ]
   },
   "vocabulary:mawasu": {
@@ -9908,7 +10230,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 書類 (level 20), とても (level 10)",
     "regenerate-later-word: example 2 uses 会議 (level 10), いつも (level 10)",
-    "regenerate-later-word: example 3 uses 試験 (level 22), 合格する (level 18), 一番 (level 10)"
+    "regenerate-later-word: example 3 uses 試験 (level 22), 合格する (level 18), 一番 (level 10)",
+    "regenerate-later-grammar: example 3 uses ために (tame/tame-ni), 一番 (superlative-ichiban)"
    ]
   },
   "vocabulary:v-men": {
@@ -9927,7 +10250,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 電話番号 (level 14)",
-    "regenerate-later-word: example 3 uses 一番 (level 10)"
+    "regenerate-later-word: example 3 uses 一番 (level 10)",
+    "regenerate-later-grammar: example 1 uses もの (mono)",
+    "regenerate-later-grammar: example 3 uses と思います (to-omou), 一番 (superlative-ichiban)"
    ]
   },
   "vocabulary:undou-suru": {
@@ -9935,7 +10260,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 庭 (level 9)",
     "regenerate-later-word: example 2 uses 次 (level 10), 階段 (level 11)",
-    "regenerate-later-word: example 3 uses 減らす (level 18), 夕方 (level 11)"
+    "regenerate-later-word: example 3 uses 減らす (level 18), 夕方 (level 11)",
+    "regenerate-later-grammar: example 2 uses すぎる (sugiru)",
+    "regenerate-later-grammar: example 3 uses ことにしました (koto-ni-suru), ために (tame/tame-ni)"
    ]
   },
   "vocabulary:hakobu": {
@@ -10186,7 +10513,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 宿題 (level 10)",
     "regenerate-later-word: example 2 uses お酒 (level 11)",
-    "regenerate-later-word: example 3 uses 財布 (level 15), 残る (level 18)"
+    "regenerate-later-word: example 3 uses 財布 (level 15), 残る (level 18)",
+    "regenerate-later-grammar: example 3 uses ていません (mada-teinai)"
    ]
   },
   "vocabulary:v-biru": {
@@ -10286,7 +10614,8 @@
    "reasons": [
     "regenerate-retired-link: 使える (tsukaeru) left the list",
     "regenerate-later-word: example 1 uses 壊れる (level 16)",
-    "regenerate-later-word: example 2 uses 習う (level 10)"
+    "regenerate-later-word: example 3 uses 習う (level 10)",
+    "regenerate-later-grammar: example 2 uses える (potential), しか (shika-nai), 使える (potential)"
    ]
   },
   "vocabulary:v-suutsu": {
@@ -10368,8 +10697,10 @@
    ]
   },
   "vocabulary:raamen": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 2 uses ほうがいいです (hou-ga-ii)"
+   ]
   },
   "vocabulary:v-kakkoii": {
    "mark": "new",
@@ -10386,7 +10717,9 @@
   "vocabulary:netsu": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 1 uses 寝る (level 10)"
+    "regenerate-later-word: example 1 uses 寝る (level 10)",
+    "regenerate-later-grammar: example 2 uses て (temo), になる (naru-become)",
+    "regenerate-later-grammar: example 3 uses なくなる (younaru)"
    ]
   },
   "vocabulary:v-yoitenki": {
@@ -10406,7 +10739,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 歴史 (level 26), 授業 (level 14), 古い (level 12), 習う (level 10)",
     "regenerate-later-word: example 2 uses 川 (level 12), 理由 (level 19)",
-    "regenerate-later-word: example 3 uses アプリ (level 12), 注文する (level 18), 笑う (level 19)"
+    "regenerate-later-word: example 3 uses アプリ (level 12), 注文する (level 18), 笑う (level 19)",
+    "regenerate-later-grammar: example 1 uses について (nitsuite)"
    ]
   },
   "vocabulary:v-bun-2": {
@@ -10431,7 +10765,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses まだ (level 10), 携帯 (level 33), よく (level 10)",
-    "regenerate-later-word: example 3 uses 写真 (level 12), 若い (level 13)"
+    "regenerate-later-word: example 3 uses 写真 (level 12), 若い (level 13)",
+    "regenerate-later-grammar: example 1 uses として (toshite)",
+    "regenerate-later-grammar: example 3 uses と (to-conditional)"
    ]
   },
   "vocabulary:v-rikou-3": {
@@ -10444,7 +10780,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 週末 (level 18), 恋人 (level 17), 話し合う (level 16)",
-    "regenerate-later-word: example 3 uses いつも (level 10), 複雑 (level 24)"
+    "regenerate-later-word: example 3 uses いつも (level 10), 複雑 (level 24)",
+    "regenerate-later-grammar: example 2 uses なら (nara), ば (ba)",
+    "regenerate-later-grammar: example 3 uses すぎる (sugiru)"
    ]
   },
   "vocabulary:v-hakaru-2": {
@@ -10500,7 +10838,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 野菜 (level 11), 値段 (level 15)",
     "regenerate-later-word: example 2 uses 元気 (level 12)",
-    "regenerate-later-word: example 3 uses あまり (level 10), 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses あまり (level 10), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 3 uses あまり (amari-nai), らしい (rashii)"
    ]
   },
   "vocabulary:v-sai-6": {
@@ -10514,7 +10853,10 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 鳴る (level 20)",
     "regenerate-later-word: example 2 uses 試験 (level 22), お腹 (level 11)",
-    "regenerate-later-word: example 3 uses 会議 (level 10), 寝る (level 10)"
+    "regenerate-later-word: example 3 uses 会議 (level 10), 寝る (level 10)",
+    "regenerate-later-grammar: example 1 uses 最中に (saichuu-ni)",
+    "regenerate-later-grammar: example 2 uses くなりました (naru-become), 最中に (saichuu-ni)",
+    "regenerate-later-grammar: example 3 uses てしまう (teshimau), 最中に (saichuu-ni)"
    ]
   },
   "vocabulary:ryokan": {
@@ -10603,7 +10945,10 @@
   "vocabulary:dandan": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 暗い (level 12)"
+    "regenerate-later-word: example 3 uses 暗い (level 12)",
+    "regenerate-later-grammar: example 1 uses くなる (naru-become), てくる (teiku-tekuru)",
+    "regenerate-later-grammar: example 2 uses になる (naru-become)",
+    "regenerate-later-grammar: example 3 uses くなりました (naru-become)"
    ]
   },
   "vocabulary:yukkuri": {
@@ -10759,7 +11104,8 @@
   "vocabulary:hima": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 一緒 (level 14), 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses 一緒 (level 14), 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 3 uses なら (nara)"
    ]
   },
   "vocabulary:tooi": {
@@ -10805,7 +11151,9 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 息子 (level 17)",
     "regenerate-later-word: example 2 uses 過ごす (level 15)",
-    "regenerate-later-word: example 3 uses 説明する (level 19)"
+    "regenerate-later-word: example 3 uses 説明する (level 19)",
+    "regenerate-later-grammar: example 1 uses くなる (naru-become), すぎる (sugiru), てしまう (teshimau)",
+    "regenerate-later-grammar: example 3 uses ようです (youda)"
    ]
   },
   "vocabulary:naruhodo": {
@@ -10849,13 +11197,18 @@
   "vocabulary:keeki": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 1 uses 冷蔵庫 (level 22)"
+    "regenerate-later-word: example 1 uses 冷蔵庫 (level 22)",
+    "regenerate-later-grammar: example 1 uses てしまう (teshimau)",
+    "regenerate-later-grammar: example 2 uses すぎる (sugiru)"
    ]
   },
   "vocabulary:kanari": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 辛い (level 13), 牛乳 (level 11)"
+    "regenerate-later-word: example 3 uses 辛い (level 13), 牛乳 (level 11)",
+    "regenerate-later-grammar: example 1 uses と (to-conditional)",
+    "regenerate-later-grammar: example 2 uses になりました (naru-become)",
+    "regenerate-later-grammar: example 3 uses ながら (nagara)"
    ]
   },
   "vocabulary:v-purezento": {
@@ -10910,7 +11263,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 予約する (level 21)",
-    "regenerate-later-word: example 3 uses 箸 (level 15)"
+    "regenerate-later-word: example 3 uses 箸 (level 15)",
+    "regenerate-later-grammar: example 3 uses て (temo)"
    ]
   },
   "vocabulary:go-shujin": {
@@ -10945,8 +11299,10 @@
    ]
   },
   "vocabulary:sugu": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses たら (tara)"
+   ]
   },
   "vocabulary:hontou-ni": {
    "mark": "regenerate-later-word",
@@ -11088,7 +11444,9 @@
    "reasons": [
     "regenerate-retired-link: 星空 (hoshizora) left the list",
     "regenerate-later-word: example 1 uses 娘 (level 16), 夢 (level 16)",
-    "regenerate-later-word: example 2 uses 有名 (level 12), 失敗する (level 23)"
+    "regenerate-later-word: example 3 uses 有名 (level 12), 失敗する (level 23)",
+    "regenerate-later-grammar: example 1 uses になる (naru-become)",
+    "regenerate-later-grammar: example 2 uses ながら (nagara)"
    ]
   },
   "vocabulary:kagaku": {
@@ -11112,14 +11470,19 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 練習する (level 14)",
     "regenerate-later-word: example 2 uses 約束 (level 23), 忘れる (level 12), 怒る (level 17)",
-    "regenerate-later-word: example 3 uses 雪 (level 12)"
+    "regenerate-later-word: example 3 uses 雪 (level 12)",
+    "regenerate-later-grammar: example 1 uses になる (naru-become)",
+    "regenerate-later-grammar: example 2 uses たら (tara)"
    ]
   },
   "vocabulary:shizen": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 週末 (level 18), 川 (level 12)",
-    "regenerate-later-word: example 3 uses 遊ぶ (level 13)"
+    "regenerate-later-word: example 3 uses 遊ぶ (level 13)",
+    "regenerate-later-grammar: example 1 uses そうです (souda-hearsay/souda-looks)",
+    "regenerate-later-grammar: example 2 uses ことにしました (koto-ni-suru)",
+    "regenerate-later-grammar: example 3 uses うちに (uchi-ni)"
    ]
   },
   "vocabulary:zenzen": {
@@ -11155,7 +11518,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 英語 (level 14)",
-    "regenerate-later-word: example 2 uses 説明する (level 19)"
+    "regenerate-later-word: example 2 uses 説明する (level 19)",
+    "regenerate-later-grammar: example 3 uses かもしれない (kamoshirenai)"
    ]
   },
   "vocabulary:kaigi-shitsu": {
@@ -11163,7 +11527,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 階 (level 11), 隣 (level 15)",
     "regenerate-later-word: example 2 uses 予約する (level 21)",
-    "regenerate-later-word: example 3 uses 声 (level 11)"
+    "regenerate-later-word: example 3 uses 声 (level 11)",
+    "regenerate-later-grammar: example 2 uses ておく (teoku)"
    ]
   },
   "vocabulary:kaigi": {
@@ -11171,8 +11536,9 @@
    "reasons": []
   },
   "vocabulary:doyoubi": {
-   "mark": "regenerate-later-word",
+   "mark": "regenerate-wrong-part",
    "reasons": [
+    "regenerate-wrong-part: the card of the kanji rejects weekday",
     "regenerate-later-word: example 1 uses 公園 (level 13), 遊ぶ (level 13)"
    ]
   },
@@ -11330,14 +11696,19 @@
    ]
   },
   "vocabulary:bikkuri-suru": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses と (to-conditional)",
+    "regenerate-later-grammar: example 2 uses すると (suruto), たら (tara), てくる (teiku-tekuru)"
+   ]
   },
   "vocabulary:zehi": {
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 泊まる (level 18)",
-    "regenerate-later-word: example 2 uses 登る (level 14)"
+    "regenerate-later-word: example 2 uses 登る (level 14)",
+    "regenerate-later-grammar: example 1 uses うちに (uchi-ni), たら (tara)",
+    "regenerate-later-grammar: example 3 uses たら (tara)"
    ]
   },
   "vocabulary:v-nakanaka": {
@@ -11379,7 +11750,8 @@
   "vocabulary:yahari": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 壊れる (level 16)"
+    "regenerate-later-word: example 2 uses 壊れる (level 16)",
+    "regenerate-later-grammar: example 1 uses ことにしました (koto-ni-suru)"
    ]
   },
   "vocabulary:v-dondon": {
@@ -11417,13 +11789,16 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 娘 (level 16)",
     "regenerate-later-word: example 2 uses 掛かる (level 12)",
-    "regenerate-later-word: example 3 uses 隣 (level 15)"
+    "regenerate-later-word: example 3 uses 隣 (level 15)",
+    "regenerate-later-grammar: example 2 uses のに (noni)",
+    "regenerate-later-grammar: example 3 uses てくる (teiku-tekuru)"
    ]
   },
   "vocabulary:sandoicchi": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 3 uses ながら (nagara)"
    ]
   },
   "vocabulary:v-ijimeru": {
@@ -11466,7 +11841,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 約束 (level 23)",
-    "regenerate-later-word: example 3 uses 忙しい (level 12)"
+    "regenerate-later-word: example 3 uses 忙しい (level 12)",
+    "regenerate-later-grammar: example 1 uses てしまう (teshimau)"
    ]
   },
   "vocabulary:v-kaeru-2": {
@@ -11647,7 +12023,10 @@
    "mark": "regenerate-retired-link",
    "reasons": [
     "regenerate-retired-link: 行ける (ikeru) left the list",
-    "regenerate-later-word: example 1 uses 農家 (level 28), 真ん中 (level 12)"
+    "regenerate-later-word: example 1 uses 農家 (level 28), 真ん中 (level 12)",
+    "regenerate-later-word: example 3 uses 怖い (level 17)",
+    "regenerate-later-grammar: example 2 uses そうです (souda-hearsay/souda-looks)",
+    "regenerate-later-grammar: example 3 uses 行ける (potential)"
    ]
   },
   "vocabulary:v-futoru": {
@@ -11729,8 +12108,10 @@
    "reasons": []
   },
   "vocabulary:yoi": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses で (temo)"
+   ]
   },
   "vocabulary:wasureru": {
    "mark": "regenerate-later-word",
@@ -11837,7 +12218,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 実験 (level 27)",
     "regenerate-later-word: example 2 uses 市役所 (level 23), 授業 (level 14)",
-    "regenerate-later-word: example 3 uses 工場 (level 16), 調査 (level 35)"
+    "regenerate-later-word: example 3 uses 工場 (level 16), 調査 (level 35)",
+    "regenerate-later-grammar: example 1 uses 上で (ue-de)"
    ]
   },
   "vocabulary:masaka": {
@@ -11850,7 +12232,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 簡単 (level 26)",
-    "regenerate-later-word: example 3 uses 複雑 (level 24), 質問する (level 15)"
+    "regenerate-later-word: example 3 uses 複雑 (level 24), 質問する (level 15)",
+    "regenerate-later-grammar: example 1 uses ば (ba), られる (passive/potential)"
    ]
   },
   "vocabulary:v-marude": {
@@ -11886,7 +12269,8 @@
   "vocabulary:sarada": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 注文する (level 18)"
+    "regenerate-later-word: example 2 uses 注文する (level 18)",
+    "regenerate-later-grammar: example 1 uses ように (youni), ようにする (youni-suru)"
    ]
   },
   "vocabulary:v-reji": {
@@ -11996,8 +12380,10 @@
    ]
   },
   "vocabulary:tenisu": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses って (tte)"
+   ]
   },
   "vocabulary:v-sorehodo": {
    "mark": "new",
@@ -12081,7 +12467,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 怪我 (level 26)",
-    "regenerate-later-word: example 3 uses ジュース (level 20)"
+    "regenerate-later-word: example 3 uses ジュース (level 20)",
+    "regenerate-later-grammar: example 2 uses そうです (souda-hearsay/souda-looks), と (to-conditional)"
    ]
   },
   "vocabulary:v-toridasu": {
@@ -12184,7 +12571,9 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 携帯 (level 33)",
-    "regenerate-later-word: example 3 uses 漢字 (level 22), 練習する (level 14)"
+    "regenerate-later-word: example 3 uses 漢字 (level 22), 練習する (level 14)",
+    "regenerate-later-grammar: example 1 uses ば (ba)",
+    "regenerate-later-grammar: example 2 uses たら (tara)"
    ]
   },
   "vocabulary:v-eakon": {
@@ -12255,7 +12644,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 息子 (level 17)",
-    "regenerate-later-word: example 3 uses 練習する (level 14)"
+    "regenerate-later-word: example 3 uses 練習する (level 14)",
+    "regenerate-later-grammar: example 3 uses ば (ba)"
    ]
   },
   "vocabulary:mannaka": {
@@ -12302,8 +12692,11 @@
    ]
   },
   "vocabulary:kakeru-hang": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses たら (tara)",
+    "regenerate-later-grammar: example 2 uses ておく (teoku)"
+   ]
   },
   "vocabulary:hoka": {
    "mark": "keep",
@@ -12572,8 +12965,10 @@
    ]
   },
   "vocabulary:meeru": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses てしまう (teshimau)"
+   ]
   },
   "vocabulary:v-uun": {
    "mark": "new",
@@ -12610,7 +13005,8 @@
    "reasons": [
     "regenerate-later-word: example 1 uses 咳 (level 48)",
     "regenerate-later-word: example 2 uses 掃除する (level 15), 得意 (level 17)",
-    "regenerate-later-word: example 3 uses 値段 (level 15)"
+    "regenerate-later-word: example 3 uses 値段 (level 15)",
+    "regenerate-later-grammar: example 1 uses てくる (teiku-tekuru)"
    ]
   },
   "vocabulary:v-iyagaru": {
@@ -12755,7 +13151,8 @@
    "mark": "regenerate-retired-link",
    "reasons": [
     "regenerate-retired-link: 使える (tsukaeru) left the list",
-    "regenerate-later-word: example 1 uses 失敗する (level 23)"
+    "regenerate-later-word: example 1 uses 簡単 (level 26)",
+    "regenerate-later-word: example 2 uses 失敗する (level 23)"
    ]
   },
   "vocabulary:v-denshirenji": {
@@ -13265,7 +13662,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 娘 (level 16)",
-    "regenerate-later-word: example 2 uses お客さん (level 20)"
+    "regenerate-later-word: example 2 uses お客さん (level 20)",
+    "regenerate-later-grammar: example 1 uses てしまう (teshimau)"
    ]
   },
   "vocabulary:v-okaeri": {
@@ -13811,8 +14209,10 @@
    ]
   },
   "vocabulary:hikaru": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses 上で (ue-de)"
+   ]
   },
   "vocabulary:kigyou": {
    "mark": "keep",
@@ -13894,8 +14294,10 @@
    "reasons": []
   },
   "vocabulary:sugiru": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 1 uses てしまう (teshimau)"
+   ]
   },
   "vocabulary:sugosu": {
    "mark": "regenerate-later-word",
@@ -14227,7 +14629,8 @@
   "vocabulary:kaigou": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 2 uses 急ぐ (level 17)"
+    "regenerate-later-word: example 2 uses 急ぐ (level 17)",
+    "regenerate-later-grammar: example 1 uses について (nitsuite)"
    ]
   },
   "vocabulary:gozonji": {
@@ -14337,8 +14740,10 @@
    ]
   },
   "vocabulary:shourai": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 2 uses と (to-conditional)"
+   ]
   },
   "vocabulary:sabishii": {
    "mark": "keep",
@@ -14371,8 +14776,10 @@
    "reasons": []
   },
   "vocabulary:uriba": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses と (to-conditional)"
+   ]
   },
   "vocabulary:v-ba": {
    "mark": "new",
@@ -14419,7 +14826,8 @@
   "vocabulary:fueru-v": {
    "mark": "regenerate-later-word",
    "reasons": [
-    "regenerate-later-word: example 3 uses 漢字 (level 22)"
+    "regenerate-later-word: example 3 uses 漢字 (level 22)",
+    "regenerate-later-grammar: example 1 uses と (to-conditional)"
    ]
   },
   "vocabulary:fuyasu": {
@@ -14951,7 +15359,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 1 uses 試験 (level 22)",
-    "regenerate-later-word: example 3 uses 残念 (level 18)"
+    "regenerate-later-word: example 3 uses 残念 (level 18)",
+    "regenerate-later-grammar: example 3 uses すると (suruto)"
    ]
   },
   "vocabulary:v-ki-4": {
@@ -15031,8 +15440,10 @@
    "reasons": []
   },
   "vocabulary:shuukan-custom": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 2 uses によって (yoruni)"
+   ]
   },
   "vocabulary:v-narasu-2": {
    "mark": "new",
@@ -15306,8 +15717,10 @@
    ]
   },
   "vocabulary:chuumon-suru": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 2 uses もの (mono)"
+   ]
   },
   "vocabulary:seiji": {
    "mark": "keep",
@@ -15350,8 +15763,10 @@
    "reasons": []
   },
   "vocabulary:wakasu": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 2 uses 上で (ue-de)"
+   ]
   },
   "vocabulary:hayashi": {
    "mark": "regenerate-later-word",
@@ -15436,7 +15851,8 @@
    "mark": "regenerate-later-word",
    "reasons": [
     "regenerate-later-word: example 2 uses 頑張る (level 26)",
-    "regenerate-later-word: example 3 uses 簡単 (level 26)"
+    "regenerate-later-word: example 3 uses 簡単 (level 26)",
+    "regenerate-later-grammar: example 3 uses もの (mono)"
    ]
   },
   "vocabulary:goukaku-suru": {
@@ -16041,8 +16457,10 @@
    "reasons": []
   },
   "vocabulary:hebi": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses たびに (tabi-ni)"
+   ]
   },
   "vocabulary:v-ochitsuku": {
    "mark": "new",
@@ -16693,8 +17111,10 @@
    "reasons": []
   },
   "vocabulary:jishin": {
-   "mark": "keep",
-   "reasons": []
+   "mark": "regenerate-later-grammar",
+   "reasons": [
+    "regenerate-later-grammar: example 3 uses たびに (tabi-ni)"
+   ]
   },
   "vocabulary:v-furueru": {
    "mark": "new",
@@ -17060,7 +17480,8 @@
   "vocabulary:uketsuke": {
    "mark": "regenerate-retired-link",
    "reasons": [
-    "regenerate-retired-link: 部屋番号 (heya-bangou) left the list"
+    "regenerate-retired-link: 部屋番号 (heya-bangou) left the list",
+    "regenerate-later-grammar: example 3 uses 上で (ue-de)"
    ]
   },
   "vocabulary:yoyaku-suru": {
@@ -37291,15 +37712,16 @@
     "regenerate-retired-link: 買える (kaeru-potential) left the list",
     "regenerate-retired-link: 来られる (koreru) left the list",
     "regenerate-retired-link: 乗れる (noreru) left the list",
-    "regenerate-retired-link: 会える (aeru-potential) left the list"
+    "regenerate-retired-link: 会える (aeru-potential) left the list",
+    "regenerate-later-word: example 2 uses 週末 (level 18)"
    ]
   },
   "grammar:passive": {
    "mark": "regenerate-retired-link",
    "reasons": [
     "regenerate-retired-link: 褒められる (homerareru) left the list",
-    "regenerate-later-word: example 6 uses 叱る (level 16)",
-    "regenerate-later-word: example 8 uses 壊す (level 16)"
+    "regenerate-later-word: example 7 uses 叱る (level 16)",
+    "regenerate-later-word: example 9 uses 壊す (level 16)"
    ]
   },
   "grammar:causative": {
@@ -37315,8 +37737,8 @@
    "reasons": [
     "regenerate-retired-link: 待たされる (matasareru) left the list",
     "regenerate-later-word: example 4 uses 苦手 (level 19)",
-    "regenerate-later-word: example 8 uses 週末 (level 18)",
-    "regenerate-later-word: example 9 uses 謝る (level 20)"
+    "regenerate-later-word: example 9 uses 週末 (level 18)",
+    "regenerate-later-word: example 10 uses 謝る (level 20)"
    ]
   },
   "grammar:youni": {
@@ -37333,7 +37755,7 @@
     "regenerate-retired-link: 行ける (ikeru) left the list",
     "regenerate-retired-link: 泳げる (oyogeru) left the list",
     "regenerate-retired-link: 乗れる (noreru) left the list",
-    "regenerate-later-word: example 5 uses 決める (level 18)"
+    "regenerate-later-word: example 9 uses 決める (level 18)"
    ]
   },
   "grammar:younaru": {
@@ -37478,7 +37900,7 @@
    "mark": "regenerate-retired-link",
    "reasons": [
     "regenerate-retired-link: 行ける (ikeru) left the list",
-    "regenerate-later-word: example 8 uses 通る (level 20)"
+    "regenerate-later-word: example 9 uses 通る (level 20)"
    ]
   },
   "grammar:noda": {
@@ -37968,7 +38390,7 @@
  "gate": [
   {
    "check": "content that uses a later word",
-   "count": 1388,
+   "count": 1391,
    "examples": [
     "vocabulary:konnichiwa: example 1 uses 言う (level 7)",
     "vocabulary:konnichiwa: example 2 uses 言う (level 7)",
@@ -37990,6 +38412,32 @@
     "vocabulary:iie: example 1 uses 肉 (level 11), 食べる (level 2)",
     "vocabulary:iie: example 2 uses 傘 (level 10)",
     "vocabulary:iie: example 3 uses 忙しい (level 12), 時間 (level 2), ある (level 2)"
+   ]
+  },
+  {
+   "check": "word examples with grammar above their level",
+   "count": 386,
+   "examples": [
+    "vocabulary:anata: example 2 uses と (to-and), に (ni-direction), ます (masu), を (wo)",
+    "vocabulary:sore: example 2 uses ます (masu), を (wo)",
+    "vocabulary:koohii: example 1 uses ます (masu), を (wo)",
+    "vocabulary:mizu: example 1 uses ます (masu), を (wo)",
+    "vocabulary:mizu: example 3 uses ました (mashita/masu), を (wo)",
+    "vocabulary:hon: example 1 uses ます (masu), を (wo)",
+    "vocabulary:hon: example 2 uses で (de-location), ました (mashita/masu), を (wo)",
+    "vocabulary:watashi: example 1 uses と (to-and), ます (masu), を (wo)",
+    "vocabulary:watashi: example 3 uses ません (masen/masu), を (wo)",
+    "vocabulary:nan: example 1 uses に (ni-direction), ます (masu)",
+    "vocabulary:nan: example 2 uses ます (masu)",
+    "vocabulary:nan: example 3 uses ます (masu), を (wo)",
+    "vocabulary:gakusei: example 3 uses ます (masu), を (wo)",
+    "vocabulary:nihongo: example 1 uses ます (masu), を (wo)",
+    "vocabulary:nihongo: example 2 uses で (de-location), ました (mashita/masu)",
+    "vocabulary:nihongo: example 3 uses が (ga), 上手 (adj-na-conjugation)",
+    "vocabulary:are: example 2 uses ます (masu), を (wo)",
+    "vocabulary:pan: example 1 uses ます (masu), を (wo)",
+    "vocabulary:pen: example 2 uses で (de-location), に (ni-indirect), ます (masu)",
+    "vocabulary:pen: example 3 uses た (ta-form), で (de-location), を (wo)"
    ]
   },
   {
@@ -38078,7 +38526,7 @@
   },
   {
    "check": "grammar sentences of levels 1-20 above their level",
-   "count": 92,
+   "count": 93,
    "examples": [
     "grammar:desu: example 3 uses ここ (level 2)",
     "grammar:desu: example 4 uses あそこ (level 2)",
@@ -39516,7 +39964,7 @@
     ],
     [
      "そば(そば)",
-     "(place) near by",
+     "near / beside",
      3,
      "ドアの【そば】",
      "ok",

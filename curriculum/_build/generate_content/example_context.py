@@ -18,10 +18,10 @@ sort_order):
   * the word at ladder position i: every word up to and including it (all
     lower levels, and its own level up to itself — "what the learner has seen
     by the time this word is taught").
-  * the next LOOKAHEAD_VOCAB words are offered as a second, "coming up next"
-    list. Familiarity is a preference, not a rule: the prompt asks for known
-    words first, and the gate accepts both lists. Words further ahead are
-    rejected.
+  * the next LOOKAHEAD_VOCAB words of the same level are offered as a second,
+    "coming up next" list. Familiarity is a preference, not a rule: the prompt
+    asks for known words first, and the gate accepts both lists. Words further
+    ahead, and every word of the next level, are rejected.
 
 ## Allowed-grammar derivation
 
@@ -29,12 +29,15 @@ A proportional cutoff inside the word's level: the word at position i of the
 level's N words gets **all lower-level grammar** + the level's first
 ceil(i/N * G) points; the points up to ceil((i + LOOKAHEAD_VOCAB)/N * G) are
 offered as "coming up next", so grammar moves with the same window as the
-vocabulary. The prompt carries these lists; the mechanical gate does not check
-them (level_check works token by token on content words, so most grammar
-patterns pass through it as particles and auxiliaries either way). Patterns
-whose machinery tags as a content word (すぎる) are accepted via
-`level_check.pattern_words` of the listed grammar, as reading_context does for
-passages.
+vocabulary. The prompt carries these lists. The gate rejects a point above the
+word's level (`validate_examples.grammar_above`). Patterns whose machinery tags
+as a content word (すぎる) are accepted via `level_check.pattern_words` of the
+listed grammar, as reading_context does for passages.
+
+## Starter cards
+
+The first ten cards have no grammar yet, so their sentences use only the
+starter words up to the card itself (`wordlist.beginner.starter_example_check`).
 
 The list is split for the prompt: the last RECENT_GRAMMAR_COUNT points are the
 ones taught just before this item, so the prompt offers them first (a sentence
@@ -94,7 +97,7 @@ def vocab_context(slug):
     level = item["level"]
 
     allowed = vocab[: positions[slug]]
-    later = vocab[positions[slug]: positions[slug] + LOOKAHEAD_VOCAB]
+    later = [v for v in vocab[positions[slug]: positions[slug] + LOOKAHEAD_VOCAB] if v["level"] == level]
     seen = {v["slug"] for v in allowed + later}
     same_level = [v["slug"] for v in vocab if v["level"] == level]
 
@@ -123,7 +126,16 @@ def vocab_context(slug):
             earlier_grammar + recent_grammar + later_grammar),
         "target_forms": [form] + ([reading] if reading and reading != form else []),
         "anchors": anchors,
+        "starter": starter_words(vocab, item),
     }
+
+
+def starter_words(vocab, item):
+    """(place of this card, the ten starter words in order), or None for every other word."""
+    if not item.get("starter_order"):
+        return None
+    starters = sorted((v for v in vocab if v.get("starter_order")), key=lambda v: v["starter_order"])
+    return item["starter_order"], [v["primary_form"] for v in starters]
 
 
 def item_context(kind, slug):

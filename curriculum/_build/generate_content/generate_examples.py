@@ -55,8 +55,8 @@ sys.path.insert(0, BUILD_DIR)
 from generate_content import context as grammar_context  # noqa: E402
 from generate_content.context import level_dir  # noqa: E402
 from generate_content import example_context as ec  # noqa: E402
-from generate_content import tatoeba  # noqa: E402
-from generate_content.validate_examples import validate_draft  # noqa: E402
+from generate_content import reviews, tatoeba  # noqa: E402
+from generate_content.validate_examples import FULL_SET, merge_kept, validate_draft, with_stored  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROMPTS_DIR = os.path.join(HERE, "prompts")
@@ -125,6 +125,45 @@ def _feedback_block(validator_errors):
     )
 
 
+def load_sidecar(kind):
+    path = sidecar_path(kind)
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _context_for(kind, slug):
+    """The word, and which sentences of its set of today stay."""
+    entry = load_sidecar(kind).get(slug, {})
+    return with_stored(ec.item_context(kind, slug), entry, reviews.errors("examples", slug, entry))
+
+
+def _set_notes(ctx):
+    """The two special cases of a prompt: a starter card, and a set where only some sentences are bad."""
+    out = ""
+    if ctx.get("starter"):
+        place, starters = ctx["starter"]
+        out += ("\n## This is a starter card\n\nThe learner knows no grammar yet. These rules replace the lists and the lengths above: "
+                f"use only these words, with 。 or 、 between them: {'、'.join(starters[:place])}. One short sentence is enough, "
+                "and a translation can be one word (\"No.\").\n")
+    line = lambda s: f"- {s['japanese']} — {s['english']}"  # noqa: E731
+    if ctx.get("kept"):
+        out += ("\n## The set of today\n\nThese sentences are good and stay in the set. Do not repeat or change them:\n\n"
+                + "\n".join(map(line, ctx["kept"])) + "\n\nWrite only the new ones, with other situations than the sentences that stay.\n")
+    if ctx.get("replace"):
+        out += ("\nThese sentences leave the set (the reason is in brackets):\n\n"
+                + "\n".join(f"{line(s)} [{why}]" for s, why in ctx["replace"]) + "\n")
+    return out
+
+
+def _new_count(ctx):
+    kept = len(ctx.get("kept", []))
+    if ctx.get("starter"):
+        return "1" if kept else "1 to 3"
+    return str(max(FULL_SET - kept, 1) if kept else FULL_SET)
+
+
 def build_user_prompt(kind, ctx, validator_errors=None):
     template = _read_prompt(PROMPT_FILES[kind])
     subs = {
@@ -135,6 +174,8 @@ def build_user_prompt(kind, ctx, validator_errors=None):
         "{{EARLIER_GRAMMAR}}": ec.format_grammar_list(ctx["earlier_grammar"]),
         "{{LATER_GRAMMAR}}": ec.format_grammar_list(ctx["later_grammar"]) if ctx["later_grammar"] else "(none)",
         "{{STYLE_ANCHORS}}": tatoeba.format_anchors(ctx["anchors"]),
+        "{{COUNT}}": _new_count(ctx),
+        "{{SET_NOTES}}": _set_notes(ctx),
         "{{VALIDATOR_FEEDBACK}}": _feedback_block(validator_errors),
     }
     kana_line = (
@@ -251,7 +292,7 @@ def _process_outcomes(kind, contexts, records, outcomes):
     next_pending = {}
     for custom_id, outcome in outcomes.items():
         _, _, slug, attempt = _split_custom_id(custom_id)
-        ctx = contexts.setdefault(slug, ec.item_context(kind, slug))
+        ctx = contexts.setdefault(slug, _context_for(kind, slug))
         record = records.setdefault(slug, _load_draft(ctx["level"], kind, slug))
         if "error" in outcome:
             record["attempts"].append({"attempt": attempt, "errors": [outcome["error"]]})
@@ -259,7 +300,7 @@ def _process_outcomes(kind, contexts, records, outcomes):
             print(f"[attempt {attempt}] {slug}: API-level failure: {outcome['error']}")
             _save_draft(record)
             continue
-        tool_input = outcome["tool_input"]
+        tool_input = merge_kept(ctx, outcome["tool_input"])
         errors = validate_draft(kind, slug, tool_input, ctx)
         record["attempts"].append({"attempt": attempt, "errors": errors})
         record["tool_input"] = tool_input
@@ -281,7 +322,7 @@ def _process_outcomes(kind, contexts, records, outcomes):
 # --- commands --------------------------------------------------------------
 
 def cmd_requests(args):
-    contexts = {slug: ec.item_context(args.kind, slug) for slug in args.slugs}
+    contexts = {slug: _context_for(args.kind, slug) for slug in args.slugs}
     requests = [build_request(args.kind, slug, 1, contexts[slug]) for slug in args.slugs]
     out = os.path.join(DRAFTS_DIR, f"{args.kind}-requests-preview.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -295,11 +336,13 @@ def cmd_run(args):
     import anthropic
 
     client = anthropic.Anthropic()
-    contexts = {slug: ec.item_context(args.kind, slug) for slug in args.slugs}
+    contexts = {slug: _context_for(args.kind, slug) for slug in args.slugs}
     records = {slug: _load_draft(contexts[slug]["level"], args.kind, slug) for slug in args.slugs}
 
     # Resumable: re-validate stored output against the *current* gate first.
-    pending = {}
+    # Only what this run handled goes into the sidecar, so a stale draft file never overwrites a set reviewed since.
+    sidecar = load_sidecar(args.kind)
+    merge, pending = set(), {}
     for slug in args.slugs:
         record = records[slug]
         if record["tool_input"] is not None:
@@ -309,11 +352,14 @@ def cmd_run(args):
                     record["status"] = "draft"
                     _save_draft(record)
                 print(f"{slug}: stored draft passes the current gate — skipping generation")
+                if not sidecar.get(slug, {}).get("example_sentences"):
+                    merge.add(slug)
                 continue
             pending[slug] = errors
         else:
             pending[slug] = None
 
+    merge |= set(pending)
     for attempt in range(1, MAX_ATTEMPTS + 1):
         if not pending:
             break
@@ -329,7 +375,7 @@ def cmd_run(args):
         _save_draft(records[slug])
         print(f"{slug}: still failing after {MAX_ATTEMPTS} attempts — flagged_for_rewrite")
 
-    write_sidecar(args.kind, sorted({ctx["level"] for ctx in contexts.values()}))
+    write_sidecar(args.kind, sorted({ctx["level"] for ctx in contexts.values()}), only_slugs=merge)
 
 
 def cmd_collect(args):
@@ -349,7 +395,7 @@ def cmd_collect(args):
     pending = _process_outcomes(
         args.kind, contexts, {}, _batch_outcomes(client, args.batch_id)
     )
-    write_sidecar(args.kind, sorted({ctx["level"] for ctx in contexts.values()}))
+    write_sidecar(args.kind, sorted({ctx["level"] for ctx in contexts.values()}), only_slugs=set(contexts))
     if pending:
         print("still failing the gate — rerun `run` to requeue with feedback: "
               + ", ".join(sorted(pending)))
@@ -378,10 +424,10 @@ def write_sidecar(kind, levels, only_slugs=None):
     The sidecar is keyed by slug; generate.py inlines it into the vocab JSON
     (adding tokenizer furigana).
 
-    With `only_slugs=None` (the batch/API lane's usage — cmd_run, cmd_collect,
-    cmd_assemble), every draft of these levels+kind is (re)written. With
-    `only_slugs` given (the ingest lane's usage — cmd_ingest), only those slugs'
-    entries are. Either way every other entry in the on-disk sidecar is carried
+    With `only_slugs=None` (cmd_assemble, the explicit "rebuild from the
+    drafts" command), every draft of these levels+kind is (re)written. With
+    `only_slugs` given (cmd_run, cmd_collect, cmd_ingest: the slugs they
+    handled), only those slugs' entries are. Either way every other entry in the on-disk sidecar is carried
     through untouched: the file is shared by every level, and a human reviewer
     may promote an entry's `review_status` to `reviewed` without that change
     ever being written back to the (gitignored) per-slug draft file."""
@@ -502,7 +548,7 @@ def _remove_staging_files(*paths):
 
 def cmd_webprompts(args):
     for slug in args.slugs:
-        ctx = ec.item_context(args.kind, slug)
+        ctx = _context_for(args.kind, slug)
         path = os.path.join(WEB_DIR, level_dir(ctx["level"]), args.kind, f"{slug}.prompt.md")
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
@@ -513,13 +559,13 @@ def cmd_webprompts(args):
 def cmd_ingest(args):
     if not args.slug:
         raise SystemExit("ingest requires --slug")
-    ctx = ec.item_context(args.kind, args.slug)
+    ctx = _context_for(args.kind, args.slug)
     folder = os.path.join(WEB_DIR, level_dir(ctx["level"]), args.kind)
     reply_path = args.from_path or os.path.join(folder, f"{args.slug}.reply.md")
     if not os.path.exists(reply_path):
         raise SystemExit(f"no reply at {reply_path} — paste the model's answer there first")
     with open(reply_path, encoding="utf-8") as f:
-        tool_input = _first_json_object(f.read())
+        tool_input = merge_kept(ctx, _first_json_object(f.read()))
 
     errors = validate_draft(args.kind, args.slug, tool_input, ctx)
     record = _load_draft(ctx["level"], args.kind, args.slug)

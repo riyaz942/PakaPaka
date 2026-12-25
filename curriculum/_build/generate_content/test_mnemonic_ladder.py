@@ -23,6 +23,7 @@ sys.path.insert(0, BUILD_DIR)
 from generate_content import context  # noqa: E402
 from generate_content import generate_mnemonics as gm  # noqa: E402
 from generate_content import mnemonic_context as mc  # noqa: E402
+from generate_content import reviews, worklist  # noqa: E402
 from generate_content.validate_mnemonics import validate_draft  # noqa: E402
 
 PAIN_DRAFT = {
@@ -105,8 +106,9 @@ class ContextTest(unittest.TestCase):
 class LaneTest(unittest.TestCase):
     @staticmethod
     def selection(kind, sidecar, by_level):
-        with mock.patch.object(gm, "load_sidecar", return_value=sidecar), \
-                mock.patch.object(mc, "all_slugs", side_effect=lambda _d, lvl: by_level[lvl]):
+        items = {slug: {"slug": slug, "level": level, "sort_order": n} for level in sorted(by_level) for n, slug in enumerate(by_level[level])}
+        with mock.patch.object(reviews, "entries", return_value=sidecar), mock.patch.object(worklist, "_items", return_value=items), \
+                mock.patch.object(worklist.cm, "content_marks", return_value={}):
             return gm.default_slugs(kind, sorted(by_level))
 
     def test_default_slugs_are_the_level_items_with_no_mnemonic(self):
@@ -123,22 +125,39 @@ class LaneTest(unittest.TestCase):
     def test_a_grammar_mnemonic_whose_example_uses_a_later_word_is_selected(self):
         sidecar = {"later": {"mnemonic_text": "x"}, "ok": {"mnemonic_text": "y"}}
         later = {"later": ["病院"]}
-        with mock.patch.object(gm, "grammar_example_violations",
+        with mock.patch.object(worklist, "grammar_example_violations",
                                side_effect=lambda slug, _text: later.get(slug, [])):
             self.assertEqual(self.selection("grammar", sidecar, {6: ["later", "ok", "new"]}),
                              ["later", "new"])
 
     def test_grammar_selection_leaves_out_the_read_once_primer(self):
-        with mock.patch.object(gm, "load_sidecar", return_value={}):
+        with mock.patch.object(reviews, "entries", return_value={}):
             slugs = gm.default_slugs("grammar", [2])
         self.assertTrue(slugs)
         self.assertNotIn("conjugation-primer", slugs)
 
     def test_other_kinds_do_not_run_the_grammar_example_check(self):
         sidecar = {"done": {"meaning_mnemonic": "x"}}
-        with mock.patch.object(gm, "grammar_example_violations") as check:
+        with mock.patch.object(worklist, "grammar_example_violations") as check:
             self.assertEqual(self.selection("kanji", sidecar, {6: ["done"]}), [])
         check.assert_not_called()
+
+    def test_a_story_waits_for_the_stories_of_its_parts(self):
+        """The prompt continues the story of each part, so a part that is still to rewrite comes first."""
+        self.assertIn(("kanji", "company"), {(k, s) for k in ("kanji",) for s in mc.all_slugs("kanji", 4)})
+        with mock.patch.object(worklist, "open_slugs", side_effect=lambda lane, _levels: ["cult"] if lane == "radical" else []):
+            with self.assertRaisesRegex(SystemExit, "社.*礻"):
+                gm.require_ready_parts("kanji", ["company"])
+        with mock.patch.object(worklist, "open_slugs", return_value=[]):
+            gm.require_ready_parts("kanji", ["company"])
+
+    def test_the_prompt_of_a_rewrite_shows_the_text_of_today_and_what_is_wrong(self):
+        entry = {"meaning_mnemonic": "An old story.", "reading_mnemonic": "A good hook.", "_meta": {}}
+        with mock.patch.object(reviews, "entries", return_value={"company": entry}), mock.patch.object(worklist, "open_items", return_value={"company": ["flagged: x"]}):
+            prompt = gm._web_prompt_text("kanji", gm._context_for("kanji", "company"))
+        for text in ("An old story.", "A good hook.", "flagged: x"):
+            self.assertIn(text, prompt)
+        self.assertNotIn("An old story.", gm._web_prompt_text("kanji", mc.kanji_context("company")))
 
     def test_draft_and_staging_paths_use_the_level_folder(self):
         self.assertEqual(

@@ -70,8 +70,7 @@ from generate_content import cast as cast_lib  # noqa: E402
 from generate_content import context as grammar_pool_context  # noqa: E402
 from generate_content.context import level_dir, parse_level, parse_levels  # noqa: E402
 from generate_content import mnemonic_context as mc  # noqa: E402
-from generate_content.validate_mnemonics import (  # noqa: E402
-    grammar_example_violations, validate_draft)
+from generate_content.validate_mnemonics import validate_draft  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROMPTS_DIR = os.path.join(HERE, "prompts")
@@ -343,7 +342,7 @@ def build_user_prompt(kind, ctx, validator_errors=None):
             "{{IDENTITY_NOTE}}": mc.format_identity(ctx),
             "{{LOOK_ALIKES}}": mc.format_look_alikes(ctx["look_alikes"]),
             "{{CAST_BLOCK}}": cast_lib.format_cast_block(ctx["reading_lore"], ctx["cast"]),
-            "{{VALIDATOR_FEEDBACK}}": _feedback_block(validator_errors),
+            "{{VALIDATOR_FEEDBACK}}": ctx.get("today", "") + _feedback_block(validator_errors),
         }
     elif kind == "vocab":
         subs = {
@@ -360,7 +359,7 @@ def build_user_prompt(kind, ctx, validator_errors=None):
             "{{READING_COMPOSITION}}": ctx["reading_composition"],
             "{{CAST_BLOCK}}": cast_lib.format_cast_block(
                 ctx["reading_lore"], ctx["cast"], subject="this word"),
-            "{{VALIDATOR_FEEDBACK}}": _feedback_block(validator_errors),
+            "{{VALIDATOR_FEEDBACK}}": ctx.get("today", "") + _feedback_block(validator_errors),
         }
     elif kind == "grammar":
         subs = {
@@ -374,7 +373,7 @@ def build_user_prompt(kind, ctx, validator_errors=None):
             "{{ORIGIN}}": mc.format_grammar_origin(ctx["origin"]),
             "{{CAST_BLOCK}}": mc.format_grammar_cast(),
             "{{ALLOWED_VOCAB}}": grammar_pool_context.format_vocab_list(ctx["allowed_vocab"]),
-            "{{VALIDATOR_FEEDBACK}}": _feedback_block(validator_errors),
+            "{{VALIDATOR_FEEDBACK}}": ctx.get("today", "") + _feedback_block(validator_errors),
         }
     else:
         subs = {
@@ -384,7 +383,7 @@ def build_user_prompt(kind, ctx, validator_errors=None):
             "{{MEANING_SYNONYMS}}": ", ".join(dict.fromkeys(ctx["meaning_synonyms"])),
             "{{COMPONENTS}}": mc.format_radical_parts(ctx["components"]),
             "{{LOOK_ALIKES}}": mc.format_look_alikes(ctx["look_alikes"]),
-            "{{VALIDATOR_FEEDBACK}}": _feedback_block(validator_errors),
+            "{{VALIDATOR_FEEDBACK}}": ctx.get("today", "") + _feedback_block(validator_errors),
         }
     for token, value in subs.items():
         template = template.replace(token, value)
@@ -394,7 +393,20 @@ def build_user_prompt(kind, ctx, validator_errors=None):
 def _context_for(kind, slug):
     builder = {"kanji": mc.kanji_context, "radical": mc.radical_context,
                "vocab": mc.vocab_context, "grammar": mc.grammar_context}[kind]
-    return builder(slug)
+    return {**builder(slug), "today": _text_of_today(kind, slug)}
+
+
+def _text_of_today(kind, slug):
+    """For a rewrite: the present text and what is wrong with it, so that the parts that are right can stay."""
+    from generate_content import reviews, worklist
+    entry = reviews.entries(kind).get(slug) or {}
+    fields = [f"- `{k}`: {v}" for k, v in entry.items() if k != "_meta"]
+    why = worklist.open_items(kind, [worklist.level_of(kind, slug)]).get(slug, []) if fields else []
+    if not why:
+        return ""
+    return ("\n## The text of today, and what is wrong with it\n\nThis item has a text that must change. Repair what is wrong. "
+            "A part that is right and passes the rules above can stay as it is.\n\n" + "\n".join(fields)
+            + "\n\nWhat is wrong:\n\n" + "\n".join(f"- {w}" for w in why) + "\n")
 
 
 def build_request(kind, slug, attempt, ctx, validator_errors=None):
@@ -550,23 +562,24 @@ MNEMONIC_FIELD = {"radical": "mnemonic_text", "kanji": "meaning_mnemonic",
 
 
 def default_slugs(kind, levels):
-    """The items of these levels that have no mnemonic in the sidecar yet. For
-    grammar, also the items whose Japanese example uses a word above the point's
-    level (`grammar_mnemonics_above_level` in the ladder work list). The gate
-    rejects such an example in a new mnemonic, so a fixed item is not picked again.
-    A read-once grammar card has no mnemonic, so it is never picked."""
-    sidecar = load_sidecar(kind)
-    read_once = ({it["slug"] for it in mc.load_items("grammar") if it.get("read_once")}
-                 if kind == "grammar" else set())
+    """The items of these levels that need a story: none yet, or one that no longer fits (worklist.open_items)."""
+    from generate_content import worklist
+    return worklist.open_slugs(kind, levels)
 
-    def todo(slug):
-        if slug in read_once:
-            return False
-        text = sidecar.get(slug, {}).get(MNEMONIC_FIELD[kind])
-        return not text or (kind == "grammar" and bool(grammar_example_violations(slug, text)))
 
-    return [slug for level in levels for slug in mc.all_slugs(KIND_DIR[kind], level)
-            if todo(slug)]
+def require_ready_parts(kind, slugs):
+    """A story continues the stories of its parts, so an open part comes first: radicals, then kanji, then words."""
+    from generate_content import worklist
+    lower = {"kanji": "radical", "vocab": "kanji"}.get(kind)
+    if not lower:
+        return
+    data = worklist.marks_data()
+    parts = {s: [p["slug"] for p in data.parts.get(s, [])] if kind == "kanji" else data.needs.get(s, []) for s in slugs}
+    still_open = set(worklist.open_slugs(lower, {worklist.level_of(lower, p) for ps in parts.values() for p in ps}))
+    form = lambda lane, s: f"{worklist.item(lane, s)['primary_form']} ({s})"  # noqa: E731
+    waits = [f"- {form(kind, s)} needs {', '.join(form(lower, p) for p in ps if p in still_open)}" for s, ps in parts.items() if still_open & set(ps)]
+    if waits:
+        raise SystemExit(f"write the {lower} stories first (run the lane with type = {lower}, then generate.py):\n" + "\n".join(waits))
 
 
 def require_reviewed_origins(table=None):
@@ -845,6 +858,7 @@ def _remove_staging_files(*paths):
 
 
 def cmd_webprompts(args):
+    require_ready_parts(args.kind, args.slugs)
     for slug in args.slugs:
         ctx = _context_for(args.kind, slug)
         path = staging_path(ctx["level"], args.kind, slug, "prompt")
