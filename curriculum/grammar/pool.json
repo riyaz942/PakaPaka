@@ -14971,19 +14971,18 @@
     ],
     "sentences": [
       {
-        "japanese": "先生に褒められる。",
-        "english": "I get praised by my teacher.",
+        "japanese": "この歌は今もよく歌われる？",
+        "english": "Is this song still sung often?",
         "vocabulary_slugs": [
-          "sensei",
-          "homerareru"
+          "kono",
+          "uta",
+          "ima",
+          "yoku",
+          "utau"
         ],
         "alternates": [
           {
-            "japanese": "私は先生に褒められる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先生から褒められる。",
+            "japanese": "今もこの歌はよく歌われる？",
             "kind": "valid"
           }
         ]
@@ -15071,16 +15070,17 @@
         ]
       },
       {
-        "japanese": "また母に叱られる？",
-        "english": "Are you going to get scolded by Mom again?",
+        "japanese": "名前を呼ばれるまで、外で待ちました。",
+        "english": "I waited outside until my name was called.",
         "vocabulary_slugs": [
-          "mata",
-          "haha",
-          "shikaru"
+          "namae",
+          "yobu",
+          "soto",
+          "matsu"
         ],
         "alternates": [
           {
-            "japanese": "母にまた叱られる？",
+            "japanese": "外で名前を呼ばれるまで待ちました。",
             "kind": "valid"
           }
         ]
@@ -15096,12 +15096,20 @@
         ]
       },
       {
-        "japanese": "子供に壊されるから、見せません。",
-        "english": "The kids will break it, so I won't show it to them.",
+        "japanese": "母に色々言われるから、テストを見せません。",
+        "english": "Mom will have a lot to say about it, so I won't show her the test.",
         "vocabulary_slugs": [
-          "kodomo-v",
-          "kowasu",
+          "haha",
+          "iroiro",
+          "iu-v",
+          "tesuto",
           "miseru"
+        ],
+        "alternates": [
+          {
+            "japanese": "母に色々言われるので、テストを見せません。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15116,18 +15124,13 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "causative": {
     "accepted_meanings": [
-      "make (someone) do",
       "make someone do",
       "let (someone) do",
       "let someone do",
@@ -15189,15 +15192,18 @@
         ]
       },
       {
-        "japanese": "私に払わせるの？",
-        "english": "You're making me pay?",
+        "japanese": "母を休ませるために、料理を手伝いました。",
+        "english": "I helped with the cooking to let my mother rest.",
         "vocabulary_slugs": [
-          "watashi",
-          "harau"
+          "haha",
+          "yasumu",
+          "v-tame",
+          "ryouri",
+          "tetsudau"
         ],
         "alternates": [
           {
-            "japanese": "私に払わせる？",
+            "japanese": "私は母を休ませるために、料理を手伝いました。",
             "kind": "valid"
           }
         ]
@@ -15220,21 +15226,18 @@
         ]
       },
       {
-        "japanese": "娘を一人で電車に乗らせる？",
-        "english": "Will you let your daughter ride the train alone?",
+        "japanese": "子供に一人で橋を渡らせるのは危ない。",
+        "english": "It's dangerous to let a child cross the bridge alone.",
         "vocabulary_slugs": [
-          "musume",
+          "kodomo-v",
           "hitori-de",
-          "densha",
-          "noru"
+          "hashi-bridge",
+          "watar",
+          "abunai"
         ],
         "alternates": [
           {
-            "japanese": "娘を電車に一人で乗らせる？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "一人で娘を電車に乗らせる？",
+            "japanese": "子供に橋を一人で渡らせるのは危ない。",
             "kind": "valid"
           }
         ]
@@ -15294,29 +15297,30 @@
         ]
       },
       {
-        "japanese": "子供に自分で決めさせる。",
-        "english": "I let the child decide on their own.",
+        "japanese": "妹に好きな歌を歌わせる。",
+        "english": "I let my little sister sing a song she likes.",
         "vocabulary_slugs": [
-          "kodomo-v",
-          "jibun",
-          "kimeru-v"
+          "imouto",
+          "suki",
+          "uta",
+          "utau"
         ],
         "alternates": [
           {
-            "japanese": "私は子供に自分で決めさせる。",
+            "japanese": "私は妹に好きな歌を歌わせる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "好きな歌を妹に歌わせる。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "causative-passive": {
@@ -15388,19 +15392,13 @@
         ]
       },
       {
-        "japanese": "みんなの前で歌わせられるのは苦手です。",
-        "english": "I'm no good at being made to sing in front of everyone.",
+        "japanese": "手伝わせられる前に、家を出ました。",
+        "english": "I left the house before I could be made to help.",
         "vocabulary_slugs": [
-          "minna",
+          "tetsudau",
           "mae",
-          "utau",
-          "nigate"
-        ],
-        "alternates": [
-          {
-            "japanese": "みんなの前で歌わせられるのが苦手です。",
-            "kind": "valid"
-          }
+          "ie",
+          "deru-v"
         ]
       },
       {
@@ -15443,19 +15441,13 @@
         ]
       },
       {
-        "japanese": "病院で長い時間待たされる？",
+        "japanese": "病院で長い時間待たせられる？",
         "english": "Do they keep you waiting a long time at the hospital?",
         "vocabulary_slugs": [
           "byouin",
           "nagai-adj",
           "jikan",
-          "matasareru"
-        ],
-        "alternates": [
-          {
-            "japanese": "病院で長い時間待たせられる？",
-            "kind": "valid"
-          }
+          "matsu"
         ]
       },
       {
@@ -15475,50 +15467,43 @@
         ]
       },
       {
-        "japanese": "週末は父に車を洗わせられる。",
-        "english": "On weekends my father makes me wash the car.",
+        "japanese": "日曜日は父に車を洗わせられる。",
+        "english": "On Sundays my father makes me wash the car.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "nichiyoubi",
           "chichi",
           "kuruma",
           "arau"
         ],
         "alternates": [
           {
-            "japanese": "週末、父に車を洗わせられる。",
+            "japanese": "日曜日、父に車を洗わせられる。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "どうしていつも私が謝らせられるのですか。",
-        "english": "Why am I always the one who is made to apologize?",
+        "japanese": "どうしていつも私がごみを出させられるの？",
+        "english": "Why am I always the one who is made to take out the trash?",
         "vocabulary_slugs": [
           "doushite",
           "itsumo",
           "watashi",
-          "ayamaru"
+          "gomi",
+          "dasu"
         ],
         "alternates": [
           {
-            "japanese": "どうして私がいつも謝らせられるのですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "どうしていつも私が謝らせられるんですか。",
+            "japanese": "どうして私がいつもごみを出させられるの？",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youni": {
@@ -15530,12 +15515,18 @@
     ],
     "sentences": [
       {
-        "japanese": "濡れないように、傘を買いました。",
-        "english": "I bought an umbrella so that I wouldn't get wet.",
+        "japanese": "忘れないように、ノートに書きました。",
+        "english": "I wrote it in my notebook so that I wouldn't forget.",
         "vocabulary_slugs": [
-          "nureru",
-          "kasa",
-          "kau-v"
+          "wasureru",
+          "nooto",
+          "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は忘れないように、ノートに書きました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15614,13 +15605,13 @@
         ]
       },
       {
-        "japanese": "箱が落ちないように、手で持ちました。",
-        "english": "I held the box with my hand so it wouldn't fall.",
+        "japanese": "猫が入らないように、窓を閉めました。",
+        "english": "I closed the window so that the cat wouldn't come in.",
         "vocabulary_slugs": [
-          "hako",
-          "ochiru",
-          "te-v",
-          "motsu"
+          "neko",
+          "hairu-v",
+          "mado",
+          "shimeru"
         ]
       },
       {
@@ -15642,13 +15633,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youninaru": {
@@ -15662,19 +15649,20 @@
     ],
     "sentences": [
       {
-        "japanese": "日本語が話せるようになりました。",
-        "english": "I've become able to speak Japanese.",
+        "japanese": "人の名前が覚えられるようになりました。",
+        "english": "I've become able to remember people's names.",
         "vocabulary_slugs": [
-          "nihongo",
-          "hanaseru"
+          "hito",
+          "namae",
+          "oboeru"
         ],
         "alternates": [
           {
-            "japanese": "日本語を話せるようになりました。",
+            "japanese": "人の名前を覚えられるようになりました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は日本語が話せるようになりました。",
+            "japanese": "私は人の名前が覚えられるようになりました。",
             "kind": "valid"
           }
         ]
@@ -15709,23 +15697,37 @@
         ]
       },
       {
-        "japanese": "一人で行けるようになりました。",
-        "english": "I've become able to go alone.",
+        "japanese": "弟は自分で服を着られるようになりました。",
+        "english": "My little brother has become able to put on his clothes by himself.",
         "vocabulary_slugs": [
-          "hitori-de",
-          "ikeru"
-        ]
-      },
-      {
-        "japanese": "私は泳げるようになりました。",
-        "english": "I've become able to swim.",
-        "vocabulary_slugs": [
-          "watashi",
-          "oyogeru"
+          "otouto",
+          "jibun",
+          "fuku",
+          "kiru-wear"
         ],
         "alternates": [
           {
-            "japanese": "泳げるようになりました。",
+            "japanese": "弟は服を自分で着られるようになりました。",
+            "kind": "valid"
+          }
+        ]
+      },
+      {
+        "japanese": "最近、夫が料理をするようになりました。",
+        "english": "Recently my husband has started cooking.",
+        "vocabulary_slugs": [
+          "saikin",
+          "otto",
+          "ryouri",
+          "suru"
+        ],
+        "alternates": [
+          {
+            "japanese": "最近、夫は料理をするようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夫が最近、料理をするようになりました。",
             "kind": "valid"
           }
         ]
@@ -15763,31 +15765,32 @@
         ]
       },
       {
-        "japanese": "一人で電車に乗れるようになりましたか。",
-        "english": "Have you become able to ride the train by yourself?",
+        "japanese": "朝、早く起きられるようになりましたか。",
+        "english": "Have you become able to get up early in the morning?",
         "vocabulary_slugs": [
-          "hitori-de",
-          "densha",
-          "noreru"
+          "asa",
+          "hayai-early",
+          "okiru"
         ],
         "alternates": [
           {
-            "japanese": "電車に一人で乗れるようになりましたか。",
+            "japanese": "朝早く起きられるようになりましたか。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "だんだん自分で決められるようになる。",
-        "english": "Little by little, you'll be able to decide for yourself.",
+        "japanese": "子供はだんだん一人で寝られるようになる。",
+        "english": "Little by little, a child becomes able to sleep alone.",
         "vocabulary_slugs": [
+          "kodomo-v",
           "dandan",
-          "jibun",
-          "kimeru-v"
+          "hitori-de",
+          "neru"
         ],
         "alternates": [
           {
-            "japanese": "自分でだんだん決められるようになる。",
+            "japanese": "だんだん子供は一人で寝られるようになる。",
             "kind": "valid"
           }
         ]
@@ -15815,13 +15818,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "younaru": {
@@ -15904,17 +15903,17 @@
         ]
       },
       {
-        "japanese": "引っ越してから、姉は手紙を書かなくなりました。",
-        "english": "Since she moved, my older sister has stopped writing letters.",
+        "japanese": "結婚してから、姉は手紙を書かなくなりました。",
+        "english": "Since she got married, my older sister has stopped writing letters.",
         "vocabulary_slugs": [
-          "hikkosu",
+          "kekkon-suru",
           "ane",
           "tegami",
           "kaku"
         ],
         "alternates": [
           {
-            "japanese": "姉は引っ越してから、手紙を書かなくなりました。",
+            "japanese": "姉は結婚してから、手紙を書かなくなりました。",
             "kind": "valid"
           }
         ]
@@ -15973,13 +15972,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hazu": {

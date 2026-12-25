@@ -114013,9 +114013,160 @@
       ],
       "example_sentences": [
         {
+          "japanese": "この歌は今もよく歌われる？",
+          "english": "Is this song still sung often?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "uta",
+            "ima",
+            "yoku",
+            "utau"
+          ],
+          "furigana": "この歌[うた]は今[いま]もよく歌[うた]われる？",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "uta",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "ima",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "yoku",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "utau",
+              "start": 8,
+              "end": 10,
+              "surface_form": "歌わ",
+              "inflection": "stem"
+            }
+          ],
+          "grammar_span": {
+            "start": 10,
+            "end": 12
+          },
+          "register": "plain",
+          "answer_units": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "role": "word",
+              "vocabulary_slug": "kono",
+              "in_grammar": false
+            },
+            {
+              "surface": "歌",
+              "reading": "うた",
+              "role": "word",
+              "vocabulary_slug": "uta",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "今",
+              "reading": "いま",
+              "role": "word",
+              "vocabulary_slug": "ima",
+              "in_grammar": false
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "よく",
+              "reading": "よく",
+              "role": "word",
+              "vocabulary_slug": "yoku",
+              "in_grammar": false
+            },
+            {
+              "surface": "歌われる",
+              "reading": "うたわれる",
+              "role": "word",
+              "vocabulary_slug": "utau",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "今[いま]もこの歌[うた]はよく歌[うた]われる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "今",
+                  "reading": "いま",
+                  "role": "word",
+                  "vocabulary_slug": "ima",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "も",
+                  "reading": "も",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "歌",
+                  "reading": "うた",
+                  "role": "word",
+                  "vocabulary_slug": "uta",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "よく",
+                  "reading": "よく",
+                  "role": "word",
+                  "vocabulary_slug": "yoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "歌われる",
+                  "reading": "うたわれる",
+                  "role": "word",
+                  "vocabulary_slug": "utau",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
           "japanese": "弟にパンを食べられる。",
           "english": "My bread gets eaten by my little brother.",
-          "sort_order": 0,
+          "sort_order": 1,
           "vocabulary_slugs": [
             "otouto",
             "pan",
@@ -114177,7 +114328,7 @@
         {
           "japanese": "友達に来られる。",
           "english": "A friend comes over on me, and it's a nuisance.",
-          "sort_order": 1,
+          "sort_order": 2,
           "vocabulary_slugs": [
             "tomodachi",
             "kuru-v"
@@ -114268,7 +114419,7 @@
         {
           "japanese": "猫に魚を取られる。",
           "english": "My fish gets taken by the cat.",
-          "sort_order": 2,
+          "sort_order": 3,
           "vocabulary_slugs": [
             "neko",
             "sakana",
@@ -114430,7 +114581,7 @@
         {
           "japanese": "妹に使われるので、名前を書きます。",
           "english": "My little sister keeps using it, so I write my name on it.",
-          "sort_order": 3,
+          "sort_order": 4,
           "vocabulary_slugs": [
             "imouto",
             "tsukau",
@@ -114521,7 +114672,7 @@
         {
           "japanese": "みんなに読まれる本を書きたい。",
           "english": "I want to write a book that everyone reads.",
-          "sort_order": 4,
+          "sort_order": 5,
           "vocabulary_slugs": [
             "minna",
             "yomu",
@@ -114710,99 +114861,145 @@
           ]
         },
         {
-          "japanese": "また母に叱られる？",
-          "english": "Are you going to get scolded by Mom again?",
-          "sort_order": 5,
+          "japanese": "名前を呼ばれるまで、外で待ちました。",
+          "english": "I waited outside until my name was called.",
+          "sort_order": 6,
           "vocabulary_slugs": [
-            "mata",
-            "haha",
-            "shikaru"
+            "namae",
+            "yobu",
+            "soto",
+            "matsu"
           ],
-          "furigana": "また母[はは]に叱[しか]られる？",
+          "furigana": "名[な]前[まえ]を呼[よ]ばれるまで、外[そと]で待[ま]ちました。",
           "word_spans": [
             {
-              "vocabulary_slug": "mata",
+              "vocabulary_slug": "namae",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "haha",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "yobu",
+              "start": 3,
+              "end": 5,
+              "surface_form": "呼ば",
+              "inflection": "stem"
             },
             {
-              "vocabulary_slug": "shikaru",
-              "start": 4,
-              "end": 6,
-              "surface_form": "叱ら",
-              "inflection": "stem"
+              "vocabulary_slug": "soto",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "matsu",
+              "start": 12,
+              "end": 17,
+              "surface_form": "待ちました",
+              "inflection": "masu"
             }
           ],
           "grammar_span": {
             "start": 5,
-            "end": 8
+            "end": 7
           },
-          "register": "plain",
+          "register": "polite",
           "answer_units": [
             {
-              "surface": "また",
-              "reading": "また",
+              "surface": "名前",
+              "reading": "なまえ",
               "role": "word",
-              "vocabulary_slug": "mata",
+              "vocabulary_slug": "namae",
               "in_grammar": false
             },
             {
-              "surface": "母",
-              "reading": "はは",
-              "role": "word",
-              "vocabulary_slug": "haha",
-              "in_grammar": false
-            },
-            {
-              "surface": "に",
-              "reading": "に",
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "叱られる",
-              "reading": "しかられる",
+              "surface": "呼ばれる",
+              "reading": "よばれる",
               "role": "word",
-              "vocabulary_slug": "shikaru",
+              "vocabulary_slug": "yobu",
               "in_grammar": true
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "外",
+              "reading": "そと",
+              "role": "word",
+              "vocabulary_slug": "soto",
+              "in_grammar": false
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "待ちました",
+              "reading": "まちました",
+              "role": "word",
+              "vocabulary_slug": "matsu",
+              "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "母[はは]にまた叱[しか]られる？",
+              "furigana": "外[そと]で名[な]前[まえ]を呼[よ]ばれるまで待[ま]ちました。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "母",
-                  "reading": "はは",
+                  "surface": "外",
+                  "reading": "そと",
                   "role": "word",
-                  "vocabulary_slug": "haha",
+                  "vocabulary_slug": "soto",
                   "in_grammar": false
                 },
                 {
-                  "surface": "に",
-                  "reading": "に",
+                  "surface": "で",
+                  "reading": "で",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "また",
-                  "reading": "また",
+                  "surface": "名前",
+                  "reading": "なまえ",
                   "role": "word",
-                  "vocabulary_slug": "mata",
+                  "vocabulary_slug": "namae",
                   "in_grammar": false
                 },
                 {
-                  "surface": "叱られる",
-                  "reading": "しかられる",
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "呼ばれる",
+                  "reading": "よばれる",
                   "role": "word",
-                  "vocabulary_slug": "shikaru",
+                  "vocabulary_slug": "yobu",
                   "in_grammar": true
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "待ちました",
+                  "reading": "まちました",
+                  "role": "word",
+                  "vocabulary_slug": "matsu",
+                  "in_grammar": false
                 }
               ]
             }
@@ -114811,7 +115008,7 @@
         {
           "japanese": "雨に降られるので、傘を持ちます。",
           "english": "I get caught in the rain, so I carry an umbrella.",
-          "sort_order": 6,
+          "sort_order": 7,
           "vocabulary_slugs": [
             "ame-v",
             "furu-rain",
@@ -114900,47 +115097,59 @@
           ]
         },
         {
-          "japanese": "子供に壊されるから、見せません。",
-          "english": "The kids will break it, so I won't show it to them.",
-          "sort_order": 7,
+          "japanese": "母に色々言われるから、テストを見せません。",
+          "english": "Mom will have a lot to say about it, so I won't show her the test.",
+          "sort_order": 8,
           "vocabulary_slugs": [
-            "kodomo-v",
-            "kowasu",
+            "haha",
+            "iroiro",
+            "iu-v",
+            "tesuto",
             "miseru"
           ],
-          "furigana": "子[こ]供[ども]に壊[こわ]されるから、見[み]せません。",
+          "furigana": "母[はは]に色[いろ]々[いろ]言[い]われるから、テストを見[み]せません。",
           "word_spans": [
             {
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "haha",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "kowasu",
-              "start": 3,
-              "end": 5,
-              "surface_form": "壊さ",
+              "vocabulary_slug": "iroiro",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "iu-v",
+              "start": 4,
+              "end": 6,
+              "surface_form": "言わ",
               "inflection": "stem"
             },
             {
+              "vocabulary_slug": "tesuto",
+              "start": 11,
+              "end": 14
+            },
+            {
               "vocabulary_slug": "miseru",
-              "start": 10,
-              "end": 15,
+              "start": 15,
+              "end": 20,
               "surface_form": "見せません",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 5,
-            "end": 7
+            "start": 6,
+            "end": 8
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "子供",
-              "reading": "こども",
+              "surface": "母",
+              "reading": "はは",
               "role": "word",
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "haha",
               "in_grammar": false
             },
             {
@@ -114950,15 +115159,35 @@
               "in_grammar": false
             },
             {
-              "surface": "壊される",
-              "reading": "こわされる",
+              "surface": "色々",
+              "reading": "いろいろ",
               "role": "word",
-              "vocabulary_slug": "kowasu",
+              "vocabulary_slug": "iroiro",
+              "in_grammar": false
+            },
+            {
+              "surface": "言われる",
+              "reading": "いわれる",
+              "role": "word",
+              "vocabulary_slug": "iu-v",
               "in_grammar": true
             },
             {
               "surface": "から",
               "reading": "から",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "テスト",
+              "reading": "テスト",
+              "role": "word",
+              "vocabulary_slug": "tesuto",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
               "in_grammar": false
             },
@@ -114969,12 +115198,73 @@
               "vocabulary_slug": "miseru",
               "in_grammar": false
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "母[はは]に色[いろ]々[いろ]言[い]われるので、テストを見[み]せません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "母",
+                  "reading": "はは",
+                  "role": "word",
+                  "vocabulary_slug": "haha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "色々",
+                  "reading": "いろいろ",
+                  "role": "word",
+                  "vocabulary_slug": "iroiro",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "言われる",
+                  "reading": "いわれる",
+                  "role": "word",
+                  "vocabulary_slug": "iu-v",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ので",
+                  "reading": "ので",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "テスト",
+                  "reading": "テスト",
+                  "role": "word",
+                  "vocabulary_slug": "tesuto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "見せません",
+                  "reading": "みせません",
+                  "role": "word",
+                  "vocabulary_slug": "miseru",
+                  "in_grammar": false
+                }
+              ]
+            }
           ]
         },
         {
           "japanese": "夜、赤ちゃんに泣かれるので、大変です。",
           "english": "The baby cries at night, so it is hard on me.",
-          "sort_order": 8,
+          "sort_order": 9,
           "vocabulary_slugs": [
             "yoru",
             "akachan",
@@ -115589,39 +115879,79 @@
           ]
         },
         {
-          "japanese": "私に払わせるの？",
-          "english": "You're making me pay?",
+          "japanese": "母を休ませるために、料理を手伝いました。",
+          "english": "I helped with the cooking to let my mother rest.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "watashi",
-            "harau"
+            "haha",
+            "yasumu",
+            "v-tame",
+            "ryouri",
+            "tetsudau"
           ],
-          "furigana": "私[わたし]に払[はら]わせるの？",
+          "furigana": "母[はは]を休[やす]ませるために、料[りょう]理[り]を手伝[てつだ]いました。",
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "haha",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "harau",
+              "vocabulary_slug": "yasumu",
               "start": 2,
               "end": 4,
-              "surface_form": "払わ",
+              "surface_form": "休ま",
               "inflection": "stem"
+            },
+            {
+              "vocabulary_slug": "v-tame",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "ryouri",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "tetsudau",
+              "start": 13,
+              "end": 19,
+              "surface_form": "手伝いました",
+              "inflection": "masu"
             }
           ],
           "grammar_span": {
             "start": 4,
             "end": 6
           },
-          "register": "plain",
+          "register": "polite",
           "answer_units": [
             {
-              "surface": "私",
-              "reading": "わたし",
+              "surface": "母",
+              "reading": "はは",
               "role": "word",
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "haha",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "休ませる",
+              "reading": "やすませる",
+              "role": "word",
+              "vocabulary_slug": "yasumu",
+              "in_grammar": true
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "role": "word",
+              "vocabulary_slug": "v-tame",
               "in_grammar": false
             },
             {
@@ -115631,29 +115961,68 @@
               "in_grammar": false
             },
             {
-              "surface": "払わせる",
-              "reading": "はらわせる",
+              "surface": "料理",
+              "reading": "りょうり",
               "role": "word",
-              "vocabulary_slug": "harau",
-              "in_grammar": true
+              "vocabulary_slug": "ryouri",
+              "in_grammar": false
             },
             {
-              "surface": "の",
-              "reading": "の",
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "手伝いました",
+              "reading": "てつだいました",
+              "role": "word",
+              "vocabulary_slug": "tetsudau",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]に払[はら]わせる？",
+              "furigana": "私[わたし]は母[はは]を休[やす]ませるために、料[りょう]理[り]を手伝[てつだ]いました。",
               "kind": "valid",
               "units": [
                 {
                   "surface": "私",
                   "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "母",
+                  "reading": "はは",
                   "role": "word",
-                  "vocabulary_slug": "watashi",
+                  "vocabulary_slug": "haha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "休ませる",
+                  "reading": "やすませる",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ため",
+                  "reading": "ため",
+                  "role": "word",
+                  "vocabulary_slug": "v-tame",
                   "in_grammar": false
                 },
                 {
@@ -115663,11 +116032,24 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "払わせる",
-                  "reading": "はらわせる",
+                  "surface": "料理",
+                  "reading": "りょうり",
                   "role": "word",
-                  "vocabulary_slug": "harau",
-                  "in_grammar": true
+                  "vocabulary_slug": "ryouri",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "手伝いました",
+                  "reading": "てつだいました",
+                  "role": "word",
+                  "vocabulary_slug": "tetsudau",
+                  "in_grammar": false
                 }
               ]
             }
@@ -115851,38 +116233,44 @@
           ]
         },
         {
-          "japanese": "娘を一人で電車に乗らせる？",
-          "english": "Will you let your daughter ride the train alone?",
+          "japanese": "子供に一人で橋を渡らせるのは危ない。",
+          "english": "It's dangerous to let a child cross the bridge alone.",
           "sort_order": 5,
           "vocabulary_slugs": [
-            "musume",
+            "kodomo-v",
             "hitori-de",
-            "densha",
-            "noru"
+            "hashi-bridge",
+            "watar",
+            "abunai"
           ],
-          "furigana": "娘[むすめ]を一人[ひとり]で電[でん]車[しゃ]に乗[の]らせる？",
+          "furigana": "子[こ]供[ども]に一人[ひとり]で橋[はし]を渡[わた]らせるのは危[あぶ]ない。",
           "word_spans": [
             {
-              "vocabulary_slug": "musume",
+              "vocabulary_slug": "kodomo-v",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
               "vocabulary_slug": "hitori-de",
-              "start": 2,
-              "end": 5
+              "start": 3,
+              "end": 6
             },
             {
-              "vocabulary_slug": "densha",
-              "start": 5,
+              "vocabulary_slug": "hashi-bridge",
+              "start": 6,
               "end": 7
             },
             {
-              "vocabulary_slug": "noru",
+              "vocabulary_slug": "watar",
               "start": 8,
               "end": 10,
-              "surface_form": "乗ら",
+              "surface_form": "渡ら",
               "inflection": "stem"
+            },
+            {
+              "vocabulary_slug": "abunai",
+              "start": 14,
+              "end": 17
             }
           ],
           "grammar_span": {
@@ -115892,15 +116280,15 @@
           "register": "plain",
           "answer_units": [
             {
-              "surface": "娘",
-              "reading": "むすめ",
+              "surface": "子供",
+              "reading": "こども",
               "role": "word",
-              "vocabulary_slug": "musume",
+              "vocabulary_slug": "kodomo-v",
               "in_grammar": false
             },
             {
-              "surface": "を",
-              "reading": "を",
+              "surface": "に",
+              "reading": "に",
               "role": "particle",
               "in_grammar": false
             },
@@ -115912,54 +116300,73 @@
               "in_grammar": false
             },
             {
-              "surface": "電車",
-              "reading": "でんしゃ",
+              "surface": "橋",
+              "reading": "はし",
               "role": "word",
-              "vocabulary_slug": "densha",
+              "vocabulary_slug": "hashi-bridge",
               "in_grammar": false
             },
             {
-              "surface": "に",
-              "reading": "に",
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "乗らせる",
-              "reading": "のらせる",
+              "surface": "渡らせる",
+              "reading": "わたらせる",
               "role": "word",
-              "vocabulary_slug": "noru",
+              "vocabulary_slug": "watar",
               "in_grammar": true
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "危ない",
+              "reading": "あぶない",
+              "role": "word",
+              "vocabulary_slug": "abunai",
+              "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "娘[むすめ]を電[でん]車[しゃ]に一人[ひとり]で乗[の]らせる？",
+              "furigana": "子[こ]供[ども]に橋[はし]を一人[ひとり]で渡[わた]らせるのは危[あぶ]ない。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "娘",
-                  "reading": "むすめ",
+                  "surface": "子供",
+                  "reading": "こども",
                   "role": "word",
-                  "vocabulary_slug": "musume",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "電車",
-                  "reading": "でんしゃ",
-                  "role": "word",
-                  "vocabulary_slug": "densha",
+                  "vocabulary_slug": "kodomo-v",
                   "in_grammar": false
                 },
                 {
                   "surface": "に",
                   "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "橋",
+                  "reading": "はし",
+                  "role": "word",
+                  "vocabulary_slug": "hashi-bridge",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -115971,57 +116378,30 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "乗らせる",
-                  "reading": "のらせる",
+                  "surface": "渡らせる",
+                  "reading": "わたらせる",
                   "role": "word",
-                  "vocabulary_slug": "noru",
+                  "vocabulary_slug": "watar",
                   "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "一人[ひとり]で娘[むすめ]を電[でん]車[しゃ]に乗[の]らせる？",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "一人で",
-                  "reading": "ひとりで",
-                  "role": "word",
-                  "vocabulary_slug": "hitori-de",
-                  "in_grammar": false
                 },
                 {
-                  "surface": "娘",
-                  "reading": "むすめ",
-                  "role": "word",
-                  "vocabulary_slug": "musume",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "の",
+                  "reading": "の",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "電車",
-                  "reading": "でんしゃ",
-                  "role": "word",
-                  "vocabulary_slug": "densha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "乗らせる",
-                  "reading": "のらせる",
+                  "surface": "危ない",
+                  "reading": "あぶない",
                   "role": "word",
-                  "vocabulary_slug": "noru",
-                  "in_grammar": true
+                  "vocabulary_slug": "abunai",
+                  "in_grammar": false
                 }
               ]
             }
@@ -116514,45 +116894,51 @@
           ]
         },
         {
-          "japanese": "子供に自分で決めさせる。",
-          "english": "I let the child decide on their own.",
+          "japanese": "妹に好きな歌を歌わせる。",
+          "english": "I let my little sister sing a song she likes.",
           "sort_order": 9,
           "vocabulary_slugs": [
-            "kodomo-v",
-            "jibun",
-            "kimeru-v"
+            "imouto",
+            "suki",
+            "uta",
+            "utau"
           ],
-          "furigana": "子[こ]供[ども]に自[じ]分[ぶん]で決[き]めさせる。",
+          "furigana": "妹[いもうと]に好[す]きな歌[うた]を歌[うた]わせる。",
           "word_spans": [
             {
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "imouto",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "jibun",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "suki",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "kimeru-v",
-              "start": 6,
-              "end": 8,
-              "surface_form": "決め",
+              "vocabulary_slug": "uta",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "utau",
+              "start": 7,
+              "end": 9,
+              "surface_form": "歌わ",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 8,
+            "start": 9,
             "end": 11
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "子供",
-              "reading": "こども",
+              "surface": "妹",
+              "reading": "いもうと",
               "role": "word",
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "imouto",
               "in_grammar": false
             },
             {
@@ -116562,29 +116948,36 @@
               "in_grammar": false
             },
             {
-              "surface": "自分",
-              "reading": "じぶん",
+              "surface": "好きな",
+              "reading": "すきな",
               "role": "word",
-              "vocabulary_slug": "jibun",
+              "vocabulary_slug": "suki",
               "in_grammar": false
             },
             {
-              "surface": "で",
-              "reading": "で",
+              "surface": "歌",
+              "reading": "うた",
+              "role": "word",
+              "vocabulary_slug": "uta",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "決めさせる",
-              "reading": "きめさせる",
+              "surface": "歌わせる",
+              "reading": "うたわせる",
               "role": "word",
-              "vocabulary_slug": "kimeru-v",
+              "vocabulary_slug": "utau",
               "in_grammar": true
             }
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は子[こ]供[ども]に自[じ]分[ぶん]で決[き]めさせる。",
+              "furigana": "私[わたし]は妹[いもうと]に好[す]きな歌[うた]を歌[うた]わせる。",
               "kind": "valid",
               "units": [
                 {
@@ -116600,10 +116993,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "子供",
-                  "reading": "こども",
+                  "surface": "妹",
+                  "reading": "いもうと",
                   "role": "word",
-                  "vocabulary_slug": "kodomo-v",
+                  "vocabulary_slug": "imouto",
                   "in_grammar": false
                 },
                 {
@@ -116613,23 +117006,76 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "自分",
-                  "reading": "じぶん",
+                  "surface": "好きな",
+                  "reading": "すきな",
                   "role": "word",
-                  "vocabulary_slug": "jibun",
+                  "vocabulary_slug": "suki",
                   "in_grammar": false
                 },
                 {
-                  "surface": "で",
-                  "reading": "で",
+                  "surface": "歌",
+                  "reading": "うた",
+                  "role": "word",
+                  "vocabulary_slug": "uta",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "決めさせる",
-                  "reading": "きめさせる",
+                  "surface": "歌わせる",
+                  "reading": "うたわせる",
                   "role": "word",
-                  "vocabulary_slug": "kimeru-v",
+                  "vocabulary_slug": "utau",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "好[す]きな歌[うた]を妹[いもうと]に歌[うた]わせる。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "好きな",
+                  "reading": "すきな",
+                  "role": "word",
+                  "vocabulary_slug": "suki",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "歌",
+                  "reading": "うた",
+                  "role": "word",
+                  "vocabulary_slug": "uta",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "妹",
+                  "reading": "いもうと",
+                  "role": "word",
+                  "vocabulary_slug": "imouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "歌わせる",
+                  "reading": "うたわせる",
+                  "role": "word",
+                  "vocabulary_slug": "utau",
                   "in_grammar": true
                 }
               ]
@@ -116646,13 +117092,8 @@
       "accepted_answers": [
         {
           "answer_type": "meaning",
-          "answer_text": "make (someone) do",
-          "is_primary": true
-        },
-        {
-          "answer_type": "meaning",
           "answer_text": "make someone do",
-          "is_primary": false
+          "is_primary": true
         },
         {
           "answer_type": "meaning",
@@ -117235,58 +117676,54 @@
           ]
         },
         {
-          "japanese": "みんなの前で歌わせられるのは苦手です。",
-          "english": "I'm no good at being made to sing in front of everyone.",
+          "japanese": "手伝わせられる前に、家を出ました。",
+          "english": "I left the house before I could be made to help.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "minna",
+            "tetsudau",
             "mae",
-            "utau",
-            "nigate"
+            "ie",
+            "deru-v"
           ],
-          "furigana": "みんなの前[まえ]で歌[うた]わせられるのは苦[にが]手[て]です。",
+          "furigana": "手伝[てつだ]わせられる前[まえ]に、家[いえ]を出[で]ました。",
           "word_spans": [
             {
-              "vocabulary_slug": "minna",
+              "vocabulary_slug": "tetsudau",
               "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "mae",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "utau",
-              "start": 6,
-              "end": 8,
-              "surface_form": "歌わ",
+              "end": 3,
+              "surface_form": "手伝わ",
               "inflection": "stem"
             },
             {
-              "vocabulary_slug": "nigate",
-              "start": 14,
-              "end": 16
+              "vocabulary_slug": "mae",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "ie",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "deru-v",
+              "start": 12,
+              "end": 16,
+              "surface_form": "出ました",
+              "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 8,
-            "end": 12
+            "start": 3,
+            "end": 7
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "みんな",
-              "reading": "みんな",
+              "surface": "手伝わせられる",
+              "reading": "てつだわせられる",
               "role": "word",
-              "vocabulary_slug": "minna",
-              "in_grammar": false
-            },
-            {
-              "surface": "の",
-              "reading": "の",
-              "role": "particle",
-              "in_grammar": false
+              "vocabulary_slug": "tetsudau",
+              "in_grammar": true
             },
             {
               "surface": "前",
@@ -117296,96 +117733,30 @@
               "in_grammar": false
             },
             {
-              "surface": "で",
-              "reading": "で",
+              "surface": "に",
+              "reading": "に",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "歌わせられる",
-              "reading": "うたわせられる",
+              "surface": "家",
+              "reading": "いえ",
               "role": "word",
-              "vocabulary_slug": "utau",
-              "in_grammar": true
+              "vocabulary_slug": "ie",
+              "in_grammar": false
             },
             {
-              "surface": "の",
-              "reading": "の",
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "苦手です",
-              "reading": "にがてです",
+              "surface": "出ました",
+              "reading": "でました",
               "role": "word",
-              "vocabulary_slug": "nigate",
+              "vocabulary_slug": "deru-v",
               "in_grammar": false
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "みんなの前[まえ]で歌[うた]わせられるのが苦[にが]手[て]です。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "みんな",
-                  "reading": "みんな",
-                  "role": "word",
-                  "vocabulary_slug": "minna",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "前",
-                  "reading": "まえ",
-                  "role": "word",
-                  "vocabulary_slug": "mae",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "歌わせられる",
-                  "reading": "うたわせられる",
-                  "role": "word",
-                  "vocabulary_slug": "utau",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "苦手です",
-                  "reading": "にがてです",
-                  "role": "word",
-                  "vocabulary_slug": "nigate",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
@@ -117742,9 +118113,86 @@
           ]
         },
         {
+          "japanese": "病院で長い時間待たせられる？",
+          "english": "Do they keep you waiting a long time at the hospital?",
+          "sort_order": 6,
+          "vocabulary_slugs": [
+            "byouin",
+            "nagai-adj",
+            "jikan",
+            "matsu"
+          ],
+          "furigana": "病[びょう]院[いん]で長[なが]い時[じ]間[かん]待[ま]たせられる？",
+          "word_spans": [
+            {
+              "vocabulary_slug": "byouin",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nagai-adj",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "matsu",
+              "start": 7,
+              "end": 9,
+              "surface_form": "待た",
+              "inflection": "stem"
+            }
+          ],
+          "grammar_span": {
+            "start": 9,
+            "end": 13
+          },
+          "register": "plain",
+          "answer_units": [
+            {
+              "surface": "病院",
+              "reading": "びょういん",
+              "role": "word",
+              "vocabulary_slug": "byouin",
+              "in_grammar": false
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "長い",
+              "reading": "ながい",
+              "role": "word",
+              "vocabulary_slug": "nagai-adj",
+              "in_grammar": false
+            },
+            {
+              "surface": "時間",
+              "reading": "じかん",
+              "role": "word",
+              "vocabulary_slug": "jikan",
+              "in_grammar": false
+            },
+            {
+              "surface": "待たせられる",
+              "reading": "またせられる",
+              "role": "word",
+              "vocabulary_slug": "matsu",
+              "in_grammar": true
+            }
+          ]
+        },
+        {
           "japanese": "教室でいつも教科書を読ませられる。",
           "english": "In the classroom I'm always made to read from the textbook.",
-          "sort_order": 6,
+          "sort_order": 7,
           "vocabulary_slugs": [
             "kyoushitsu",
             "itsumo",
@@ -117873,51 +118321,51 @@
           ]
         },
         {
-          "japanese": "週末は父に車を洗わせられる。",
-          "english": "On weekends my father makes me wash the car.",
-          "sort_order": 7,
+          "japanese": "日曜日は父に車を洗わせられる。",
+          "english": "On Sundays my father makes me wash the car.",
+          "sort_order": 8,
           "vocabulary_slugs": [
-            "shuumatsu",
+            "nichiyoubi",
             "chichi",
             "kuruma",
             "arau"
           ],
-          "furigana": "週[しゅう]末[まつ]は父[ちち]に車[くるま]を洗[あら]わせられる。",
+          "furigana": "日[にち]曜[よう]日[び]は父[ちち]に車[くるま]を洗[あら]わせられる。",
           "word_spans": [
             {
-              "vocabulary_slug": "shuumatsu",
+              "vocabulary_slug": "nichiyoubi",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "chichi",
-              "start": 3,
-              "end": 4
+              "start": 4,
+              "end": 5
             },
             {
               "vocabulary_slug": "kuruma",
-              "start": 5,
-              "end": 6
+              "start": 6,
+              "end": 7
             },
             {
               "vocabulary_slug": "arau",
-              "start": 7,
-              "end": 9,
+              "start": 8,
+              "end": 10,
               "surface_form": "洗わ",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 9,
-            "end": 13
+            "start": 10,
+            "end": 14
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "週末",
-              "reading": "しゅうまつ",
+              "surface": "日曜日",
+              "reading": "にちようび",
               "role": "word",
-              "vocabulary_slug": "shuumatsu",
+              "vocabulary_slug": "nichiyoubi",
               "in_grammar": false
             },
             {
@@ -117962,14 +118410,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "週[しゅう]末[まつ]、父[ちち]に車[くるま]を洗[あら]わせられる。",
+              "furigana": "日[にち]曜[よう]日[び]、父[ちち]に車[くるま]を洗[あら]わせられる。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "週末",
-                  "reading": "しゅうまつ",
+                  "surface": "日曜日",
+                  "reading": "にちようび",
                   "role": "word",
-                  "vocabulary_slug": "shuumatsu",
+                  "vocabulary_slug": "nichiyoubi",
                   "in_grammar": false
                 },
                 {
@@ -118010,16 +118458,17 @@
           ]
         },
         {
-          "japanese": "どうしていつも私が謝らせられるのですか。",
-          "english": "Why am I always the one who is made to apologize?",
-          "sort_order": 8,
+          "japanese": "どうしていつも私がごみを出させられるの？",
+          "english": "Why am I always the one who is made to take out the trash?",
+          "sort_order": 9,
           "vocabulary_slugs": [
             "doushite",
             "itsumo",
             "watashi",
-            "ayamaru"
+            "gomi",
+            "dasu"
           ],
-          "furigana": "どうしていつも私[わたし]が謝[あやま]らせられるのですか。",
+          "furigana": "どうしていつも私[わたし]がごみを出[だ]させられるの？",
           "word_spans": [
             {
               "vocabulary_slug": "doushite",
@@ -118037,18 +118486,23 @@
               "end": 8
             },
             {
-              "vocabulary_slug": "ayamaru",
+              "vocabulary_slug": "gomi",
               "start": 9,
-              "end": 11,
-              "surface_form": "謝ら",
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "dasu",
+              "start": 12,
+              "end": 14,
+              "surface_form": "出さ",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 11,
-            "end": 15
+            "start": 13,
+            "end": 18
           },
-          "register": "polite",
+          "register": "plain",
           "answer_units": [
             {
               "surface": "どうして",
@@ -118078,28 +118532,35 @@
               "in_grammar": false
             },
             {
-              "surface": "謝らせられる",
-              "reading": "あやまらせられる",
+              "surface": "ごみ",
+              "reading": "ごみ",
               "role": "word",
-              "vocabulary_slug": "ayamaru",
-              "in_grammar": true
+              "vocabulary_slug": "gomi",
+              "in_grammar": false
             },
             {
-              "surface": "のです",
-              "reading": "のです",
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "か",
-              "reading": "か",
+              "surface": "出させられる",
+              "reading": "ださせられる",
+              "role": "word",
+              "vocabulary_slug": "dasu",
+              "in_grammar": true
+            },
+            {
+              "surface": "の",
+              "reading": "の",
               "role": "particle",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "どうして私[わたし]がいつも謝[あやま]らせられるのですか。",
+              "furigana": "どうして私[わたし]がいつもごみを出[だ]させられるの？",
               "kind": "valid",
               "units": [
                 {
@@ -118130,73 +118591,28 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "謝らせられる",
-                  "reading": "あやまらせられる",
+                  "surface": "ごみ",
+                  "reading": "ごみ",
                   "role": "word",
-                  "vocabulary_slug": "ayamaru",
+                  "vocabulary_slug": "gomi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "出させられる",
+                  "reading": "ださせられる",
+                  "role": "word",
+                  "vocabulary_slug": "dasu",
                   "in_grammar": true
                 },
                 {
-                  "surface": "のです",
-                  "reading": "のです",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "どうしていつも私[わたし]が謝[あやま]らせられるんですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "どうして",
-                  "reading": "どうして",
-                  "role": "word",
-                  "vocabulary_slug": "doushite",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いつも",
-                  "reading": "いつも",
-                  "role": "word",
-                  "vocabulary_slug": "itsumo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "word",
-                  "vocabulary_slug": "watashi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "謝らせられる",
-                  "reading": "あやまらせられる",
-                  "role": "word",
-                  "vocabulary_slug": "ayamaru",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "んです",
-                  "reading": "んです",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
+                  "surface": "の",
+                  "reading": "の",
                   "role": "particle",
                   "in_grammar": false
                 }
@@ -118271,33 +118687,33 @@
       ],
       "example_sentences": [
         {
-          "japanese": "濡れないように、傘を買いました。",
-          "english": "I bought an umbrella so that I wouldn't get wet.",
+          "japanese": "忘れないように、ノートに書きました。",
+          "english": "I wrote it in my notebook so that I wouldn't forget.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "nureru",
-            "kasa",
-            "kau-v"
+            "wasureru",
+            "nooto",
+            "kaku"
           ],
-          "furigana": "濡[ぬ]れないように、傘[かさ]を買[か]いました。",
+          "furigana": "忘[わす]れないように、ノートに書[か]きました。",
           "word_spans": [
             {
-              "vocabulary_slug": "nureru",
+              "vocabulary_slug": "wasureru",
               "start": 0,
               "end": 4,
-              "surface_form": "濡れない",
+              "surface_form": "忘れない",
               "inflection": "nai"
             },
             {
-              "vocabulary_slug": "kasa",
+              "vocabulary_slug": "nooto",
               "start": 8,
-              "end": 9
+              "end": 11
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 10,
-              "end": 15,
-              "surface_form": "買いました",
+              "vocabulary_slug": "kaku",
+              "start": 12,
+              "end": 17,
+              "surface_form": "書きました",
               "inflection": "masu"
             }
           ],
@@ -118308,10 +118724,10 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "濡れない",
-              "reading": "ぬれない",
+              "surface": "忘れない",
+              "reading": "わすれない",
               "role": "word",
-              "vocabulary_slug": "nureru",
+              "vocabulary_slug": "wasureru",
               "in_grammar": false
             },
             {
@@ -118321,24 +118737,77 @@
               "in_grammar": true
             },
             {
-              "surface": "傘",
-              "reading": "かさ",
+              "surface": "ノート",
+              "reading": "ノート",
               "role": "word",
-              "vocabulary_slug": "kasa",
+              "vocabulary_slug": "nooto",
               "in_grammar": false
             },
             {
-              "surface": "を",
-              "reading": "を",
+              "surface": "に",
+              "reading": "に",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "買いました",
-              "reading": "かいました",
+              "surface": "書きました",
+              "reading": "かきました",
               "role": "word",
-              "vocabulary_slug": "kau-v",
+              "vocabulary_slug": "kaku",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "私[わたし]は忘[わす]れないように、ノートに書[か]きました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "忘れない",
+                  "reading": "わすれない",
+                  "role": "word",
+                  "vocabulary_slug": "wasureru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ように",
+                  "reading": "ように",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ノート",
+                  "reading": "ノート",
+                  "role": "word",
+                  "vocabulary_slug": "nooto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "書きました",
+                  "reading": "かきました",
+                  "role": "word",
+                  "vocabulary_slug": "kaku",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -118997,39 +119466,39 @@
           ]
         },
         {
-          "japanese": "箱が落ちないように、手で持ちました。",
-          "english": "I held the box with my hand so it wouldn't fall.",
+          "japanese": "猫が入らないように、窓を閉めました。",
+          "english": "I closed the window so that the cat wouldn't come in.",
           "sort_order": 8,
           "vocabulary_slugs": [
-            "hako",
-            "ochiru",
-            "te-v",
-            "motsu"
+            "neko",
+            "hairu-v",
+            "mado",
+            "shimeru"
           ],
-          "furigana": "箱[はこ]が落[お]ちないように、手[て]で持[も]ちました。",
+          "furigana": "猫[ねこ]が入[はい]らないように、窓[まど]を閉[し]めました。",
           "word_spans": [
             {
-              "vocabulary_slug": "hako",
+              "vocabulary_slug": "neko",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "ochiru",
+              "vocabulary_slug": "hairu-v",
               "start": 2,
               "end": 6,
-              "surface_form": "落ちない",
+              "surface_form": "入らない",
               "inflection": "nai"
             },
             {
-              "vocabulary_slug": "te-v",
+              "vocabulary_slug": "mado",
               "start": 10,
               "end": 11
             },
             {
-              "vocabulary_slug": "motsu",
+              "vocabulary_slug": "shimeru",
               "start": 12,
               "end": 17,
-              "surface_form": "持ちました",
+              "surface_form": "閉めました",
               "inflection": "masu"
             }
           ],
@@ -119040,10 +119509,10 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "箱",
-              "reading": "はこ",
+              "surface": "猫",
+              "reading": "ねこ",
               "role": "word",
-              "vocabulary_slug": "hako",
+              "vocabulary_slug": "neko",
               "in_grammar": false
             },
             {
@@ -119053,10 +119522,10 @@
               "in_grammar": false
             },
             {
-              "surface": "落ちない",
-              "reading": "おちない",
+              "surface": "入らない",
+              "reading": "はいらない",
               "role": "word",
-              "vocabulary_slug": "ochiru",
+              "vocabulary_slug": "hairu-v",
               "in_grammar": false
             },
             {
@@ -119066,23 +119535,23 @@
               "in_grammar": true
             },
             {
-              "surface": "手",
-              "reading": "て",
+              "surface": "窓",
+              "reading": "まど",
               "role": "word",
-              "vocabulary_slug": "te-v",
+              "vocabulary_slug": "mado",
               "in_grammar": false
             },
             {
-              "surface": "で",
-              "reading": "で",
+              "surface": "を",
+              "reading": "を",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "持ちました",
-              "reading": "もちました",
+              "surface": "閉めました",
+              "reading": "しめました",
               "role": "word",
-              "vocabulary_slug": "motsu",
+              "vocabulary_slug": "shimeru",
               "in_grammar": false
             }
           ]
@@ -119314,9 +119783,189 @@
       ],
       "example_sentences": [
         {
+          "japanese": "人の名前が覚えられるようになりました。",
+          "english": "I've become able to remember people's names.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "hito",
+            "namae",
+            "oboeru"
+          ],
+          "furigana": "人[ひと]の名[な]前[まえ]が覚[おぼ]えられるようになりました。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "hito",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "namae",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "oboeru",
+              "start": 5,
+              "end": 7,
+              "surface_form": "覚え",
+              "inflection": "stem"
+            }
+          ],
+          "grammar_span": {
+            "start": 10,
+            "end": 18
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "role": "word",
+              "vocabulary_slug": "hito",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "role": "word",
+              "vocabulary_slug": "namae",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "覚えられる",
+              "reading": "おぼえられる",
+              "role": "word",
+              "vocabulary_slug": "oboeru",
+              "in_grammar": false
+            },
+            {
+              "surface": "ようになりました",
+              "reading": "ようになりました",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "人[ひと]の名[な]前[まえ]を覚[おぼ]えられるようになりました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "人",
+                  "reading": "ひと",
+                  "role": "word",
+                  "vocabulary_slug": "hito",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "名前",
+                  "reading": "なまえ",
+                  "role": "word",
+                  "vocabulary_slug": "namae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "覚えられる",
+                  "reading": "おぼえられる",
+                  "role": "word",
+                  "vocabulary_slug": "oboeru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ようになりました",
+                  "reading": "ようになりました",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は人[ひと]の名[な]前[まえ]が覚[おぼ]えられるようになりました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "人",
+                  "reading": "ひと",
+                  "role": "word",
+                  "vocabulary_slug": "hito",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "名前",
+                  "reading": "なまえ",
+                  "role": "word",
+                  "vocabulary_slug": "namae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "覚えられる",
+                  "reading": "おぼえられる",
+                  "role": "word",
+                  "vocabulary_slug": "oboeru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ようになりました",
+                  "reading": "ようになりました",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
           "japanese": "魚が食べられるようになりました。",
           "english": "I've become able to eat fish.",
-          "sort_order": 0,
+          "sort_order": 1,
           "vocabulary_slugs": [
             "sakana",
             "taberu"
@@ -119407,7 +120056,7 @@
         {
           "japanese": "毎朝牛乳を飲むようになりました。",
           "english": "I've started drinking milk every morning.",
-          "sort_order": 1,
+          "sort_order": 2,
           "vocabulary_slugs": [
             "maiasa",
             "gyuunyuu",
@@ -119514,9 +120163,357 @@
           ]
         },
         {
+          "japanese": "弟は自分で服を着られるようになりました。",
+          "english": "My little brother has become able to put on his clothes by himself.",
+          "sort_order": 3,
+          "vocabulary_slugs": [
+            "otouto",
+            "jibun",
+            "fuku",
+            "kiru-wear"
+          ],
+          "furigana": "弟[おとうと]は自[じ]分[ぶん]で服[ふく]を着[き]られるようになりました。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "jibun",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "fuku",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kiru-wear",
+              "start": 7,
+              "end": 8,
+              "surface_form": "着",
+              "inflection": "stem"
+            }
+          ],
+          "grammar_span": {
+            "start": 11,
+            "end": 19
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "弟",
+              "reading": "おとうと",
+              "role": "word",
+              "vocabulary_slug": "otouto",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "自分",
+              "reading": "じぶん",
+              "role": "word",
+              "vocabulary_slug": "jibun",
+              "in_grammar": false
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "服",
+              "reading": "ふく",
+              "role": "word",
+              "vocabulary_slug": "fuku",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "着られる",
+              "reading": "きられる",
+              "role": "word",
+              "vocabulary_slug": "kiru-wear",
+              "in_grammar": false
+            },
+            {
+              "surface": "ようになりました",
+              "reading": "ようになりました",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "弟[おとうと]は服[ふく]を自[じ]分[ぶん]で着[き]られるようになりました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "服",
+                  "reading": "ふく",
+                  "role": "word",
+                  "vocabulary_slug": "fuku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "自分",
+                  "reading": "じぶん",
+                  "role": "word",
+                  "vocabulary_slug": "jibun",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "着られる",
+                  "reading": "きられる",
+                  "role": "word",
+                  "vocabulary_slug": "kiru-wear",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ようになりました",
+                  "reading": "ようになりました",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "最近、夫が料理をするようになりました。",
+          "english": "Recently my husband has started cooking.",
+          "sort_order": 4,
+          "vocabulary_slugs": [
+            "saikin",
+            "otto",
+            "ryouri",
+            "suru"
+          ],
+          "furigana": "最[さい]近[きん]、夫[おっと]が料[りょう]理[り]をするようになりました。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "saikin",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "otto",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "ryouri",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 8,
+              "end": 10
+            }
+          ],
+          "grammar_span": {
+            "start": 10,
+            "end": 18
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "最近",
+              "reading": "さいきん",
+              "role": "word",
+              "vocabulary_slug": "saikin",
+              "in_grammar": false
+            },
+            {
+              "surface": "夫",
+              "reading": "おっと",
+              "role": "word",
+              "vocabulary_slug": "otto",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "料理",
+              "reading": "りょうり",
+              "role": "word",
+              "vocabulary_slug": "ryouri",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "する",
+              "reading": "する",
+              "role": "word",
+              "vocabulary_slug": "suru",
+              "in_grammar": false
+            },
+            {
+              "surface": "ようになりました",
+              "reading": "ようになりました",
+              "role": "other",
+              "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "最[さい]近[きん]、夫[おっと]は料[りょう]理[り]をするようになりました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "最近",
+                  "reading": "さいきん",
+                  "role": "word",
+                  "vocabulary_slug": "saikin",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "夫",
+                  "reading": "おっと",
+                  "role": "word",
+                  "vocabulary_slug": "otto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "料理",
+                  "reading": "りょうり",
+                  "role": "word",
+                  "vocabulary_slug": "ryouri",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "する",
+                  "reading": "する",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ようになりました",
+                  "reading": "ようになりました",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "夫[おっと]が最[さい]近[きん]、料[りょう]理[り]をするようになりました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "夫",
+                  "reading": "おっと",
+                  "role": "word",
+                  "vocabulary_slug": "otto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "最近",
+                  "reading": "さいきん",
+                  "role": "word",
+                  "vocabulary_slug": "saikin",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "料理",
+                  "reading": "りょうり",
+                  "role": "word",
+                  "vocabulary_slug": "ryouri",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "する",
+                  "reading": "する",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ようになりました",
+                  "reading": "ようになりました",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
+          ]
+        },
+        {
           "japanese": "日本語の歌が少し分かるようになりました。",
           "english": "I've started to understand Japanese songs a little.",
-          "sort_order": 2,
+          "sort_order": 5,
           "vocabulary_slugs": [
             "nihongo",
             "uta",
@@ -119657,7 +120654,7 @@
         {
           "japanese": "猫が私の椅子に座るようになりました。",
           "english": "The cat has taken to sitting on my chair.",
-          "sort_order": 3,
+          "sort_order": 6,
           "vocabulary_slugs": [
             "neko",
             "watashi",
@@ -119808,40 +120805,172 @@
           ]
         },
         {
-          "japanese": "だんだん自分で決められるようになる。",
-          "english": "Little by little, you'll be able to decide for yourself.",
-          "sort_order": 4,
+          "japanese": "朝、早く起きられるようになりましたか。",
+          "english": "Have you become able to get up early in the morning?",
+          "sort_order": 7,
           "vocabulary_slugs": [
-            "dandan",
-            "jibun",
-            "kimeru-v"
+            "asa",
+            "hayai-early",
+            "okiru"
           ],
-          "furigana": "だんだん自[じ]分[ぶん]で決[き]められるようになる。",
+          "furigana": "朝[あさ]、早[はや]く起[お]きられるようになりましたか。",
           "word_spans": [
             {
-              "vocabulary_slug": "dandan",
+              "vocabulary_slug": "asa",
               "start": 0,
-              "end": 4
+              "end": 1
             },
             {
-              "vocabulary_slug": "jibun",
+              "vocabulary_slug": "hayai-early",
+              "start": 2,
+              "end": 4,
+              "surface_form": "早く",
+              "inflection": "stem"
+            },
+            {
+              "vocabulary_slug": "okiru",
               "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "kimeru-v",
-              "start": 7,
-              "end": 9,
-              "surface_form": "決め",
+              "end": 6,
+              "surface_form": "起き",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 12,
+            "start": 9,
             "end": 17
+          },
+          "register": "polite",
+          "answer_units": [
+            {
+              "surface": "朝",
+              "reading": "あさ",
+              "role": "word",
+              "vocabulary_slug": "asa",
+              "in_grammar": false
+            },
+            {
+              "surface": "早く",
+              "reading": "はやく",
+              "role": "word",
+              "vocabulary_slug": "hayai-early",
+              "in_grammar": false
+            },
+            {
+              "surface": "起きられる",
+              "reading": "おきられる",
+              "role": "word",
+              "vocabulary_slug": "okiru",
+              "in_grammar": false
+            },
+            {
+              "surface": "ようになりました",
+              "reading": "ようになりました",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "role": "particle",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "朝[あさ]早[はや]く起[お]きられるようになりましたか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "早く",
+                  "reading": "はやく",
+                  "role": "word",
+                  "vocabulary_slug": "hayai-early",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きられる",
+                  "reading": "おきられる",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ようになりました",
+                  "reading": "ようになりました",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "japanese": "子供はだんだん一人で寝られるようになる。",
+          "english": "Little by little, a child becomes able to sleep alone.",
+          "sort_order": 8,
+          "vocabulary_slugs": [
+            "kodomo-v",
+            "dandan",
+            "hitori-de",
+            "neru"
+          ],
+          "furigana": "子[こ]供[ども]はだんだん一人[ひとり]で寝[ね]られるようになる。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kodomo-v",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "dandan",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "hitori-de",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "neru",
+              "start": 10,
+              "end": 11,
+              "surface_form": "寝",
+              "inflection": "stem"
+            }
+          ],
+          "grammar_span": {
+            "start": 14,
+            "end": 19
           },
           "register": "plain",
           "answer_units": [
+            {
+              "surface": "子供",
+              "reading": "こども",
+              "role": "word",
+              "vocabulary_slug": "kodomo-v",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
             {
               "surface": "だんだん",
               "reading": "だんだん",
@@ -119850,23 +120979,17 @@
               "in_grammar": false
             },
             {
-              "surface": "自分",
-              "reading": "じぶん",
+              "surface": "一人で",
+              "reading": "ひとりで",
               "role": "word",
-              "vocabulary_slug": "jibun",
+              "vocabulary_slug": "hitori-de",
               "in_grammar": false
             },
             {
-              "surface": "で",
-              "reading": "で",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "決められる",
-              "reading": "きめられる",
+              "surface": "寝られる",
+              "reading": "ねられる",
               "role": "word",
-              "vocabulary_slug": "kimeru-v",
+              "vocabulary_slug": "neru",
               "in_grammar": false
             },
             {
@@ -119878,22 +121001,9 @@
           ],
           "build_alternates": [
             {
-              "furigana": "自[じ]分[ぶん]でだんだん決[き]められるようになる。",
+              "furigana": "だんだん子[こ]供[ども]は一人[ひとり]で寝[ね]られるようになる。",
               "kind": "valid",
               "units": [
-                {
-                  "surface": "自分",
-                  "reading": "じぶん",
-                  "role": "word",
-                  "vocabulary_slug": "jibun",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
                 {
                   "surface": "だんだん",
                   "reading": "だんだん",
@@ -119902,10 +121012,30 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "決められる",
-                  "reading": "きめられる",
+                  "surface": "子供",
+                  "reading": "こども",
                   "role": "word",
-                  "vocabulary_slug": "kimeru-v",
+                  "vocabulary_slug": "kodomo-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "一人で",
+                  "reading": "ひとりで",
+                  "role": "word",
+                  "vocabulary_slug": "hitori-de",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "寝られる",
+                  "reading": "ねられる",
+                  "role": "word",
+                  "vocabulary_slug": "neru",
                   "in_grammar": false
                 },
                 {
@@ -119921,7 +121051,7 @@
         {
           "japanese": "父は毎晩早く家に帰るようになりました。",
           "english": "My father has started coming home early every night.",
-          "sort_order": 5,
+          "sort_order": 9,
           "vocabulary_slugs": [
             "chichi",
             "maiban",
@@ -120804,53 +121934,53 @@
           ]
         },
         {
-          "japanese": "引っ越してから、姉は手紙を書かなくなりました。",
-          "english": "Since she moved, my older sister has stopped writing letters.",
+          "japanese": "結婚してから、姉は手紙を書かなくなりました。",
+          "english": "Since she got married, my older sister has stopped writing letters.",
           "sort_order": 5,
           "vocabulary_slugs": [
-            "hikkosu",
+            "kekkon-suru",
             "ane",
             "tegami",
             "kaku"
           ],
-          "furigana": "引[ひ]っ越[こ]してから、姉[あね]は手[て]紙[がみ]を書[か]かなくなりました。",
+          "furigana": "結[けっ]婚[こん]してから、姉[あね]は手[て]紙[がみ]を書[か]かなくなりました。",
           "word_spans": [
             {
-              "vocabulary_slug": "hikkosu",
+              "vocabulary_slug": "kekkon-suru",
               "start": 0,
-              "end": 5,
-              "surface_form": "引っ越して",
+              "end": 4,
+              "surface_form": "結婚して",
               "inflection": "te"
             },
             {
               "vocabulary_slug": "ane",
-              "start": 8,
-              "end": 9
+              "start": 7,
+              "end": 8
             },
             {
               "vocabulary_slug": "tegami",
-              "start": 10,
-              "end": 12
+              "start": 9,
+              "end": 11
             },
             {
               "vocabulary_slug": "kaku",
-              "start": 13,
-              "end": 17,
+              "start": 12,
+              "end": 16,
               "surface_form": "書かなく",
               "inflection": "nai"
             }
           ],
           "grammar_span": {
-            "start": 15,
-            "end": 22
+            "start": 14,
+            "end": 21
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "引っ越して",
-              "reading": "ひっこして",
+              "surface": "結婚して",
+              "reading": "けっこんして",
               "role": "word",
-              "vocabulary_slug": "hikkosu",
+              "vocabulary_slug": "kekkon-suru",
               "in_grammar": false
             },
             {
@@ -120901,7 +122031,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "姉[あね]は引[ひ]っ越[こ]してから、手[て]紙[がみ]を書[か]かなくなりました。",
+              "furigana": "姉[あね]は結[けっ]婚[こん]してから、手[て]紙[がみ]を書[か]かなくなりました。",
               "kind": "valid",
               "units": [
                 {
@@ -120918,10 +122048,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "引っ越して",
-                  "reading": "ひっこして",
+                  "surface": "結婚して",
+                  "reading": "けっこんして",
                   "role": "word",
-                  "vocabulary_slug": "hikkosu",
+                  "vocabulary_slug": "kekkon-suru",
                   "in_grammar": false
                 },
                 {
