@@ -8659,24 +8659,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "家へ帰る前に、パンを買いました。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "家へ帰る時に、パンを買いました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "家に帰る時に、パンを買いました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は家へ帰る時、パンを買いました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は家へ帰る前に、パンを買いました。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -8700,14 +8684,6 @@
           },
           {
             "japanese": "家へ帰った時に、テレビを見ました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "家に帰った時に、テレビを見ました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は家へ帰った時、テレビを見ました。",
             "kind": "valid"
           }
         ]
@@ -8760,33 +8736,26 @@
         ]
       },
       {
-        "japanese": "タクシーを降りるとき、かばんを無くしました。",
-        "english": "When I got out of the taxi, I lost my bag.",
+        "japanese": "駅に着いたとき、母に電話をかけました。",
+        "english": "When I arrived at the station, I called my mother.",
         "vocabulary_slugs": [
-          "takushii",
-          "oriru",
-          "kaban",
-          "nakusu"
+          "eki",
+          "v-tsuku-2",
+          "haha",
+          "denwa",
+          "kakeru-call"
         ],
         "alternates": [
           {
-            "japanese": "タクシーを降りる時、かばんを無くしました。",
+            "japanese": "駅に着いた時、母に電話をかけました。",
             "kind": "valid"
           },
           {
-            "japanese": "タクシーから降りるとき、かばんを無くしました。",
+            "japanese": "駅に着いたときに、母に電話をかけました。",
             "kind": "valid"
           },
           {
-            "japanese": "タクシーを降りるときに、かばんを無くしました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "タクシーから降りるときに、かばんを無くしました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はタクシーを降りるとき、かばんを無くしました。",
+            "japanese": "私は駅に着いたとき、母に電話をかけました。",
             "kind": "valid"
           }
         ]
@@ -8810,10 +8779,6 @@
           },
           {
             "japanese": "仕事のときに、電話は使いません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "仕事のとき、私は電話は使いません。",
             "kind": "valid"
           }
         ]
@@ -8840,10 +8805,6 @@
           {
             "japanese": "日本にいたときに、毎日お茶を飲みました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は日本にいたとき、毎日お茶を飲みました。",
-            "kind": "valid"
           }
         ]
       },
@@ -8865,20 +8826,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "食事の前に、テレビは見ません。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "食事のときに、テレビは見ません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は食事のとき、テレビは見ません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は食事の前に、テレビは見ません。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -8901,20 +8850,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "体が痛いから、病院へ行きます。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "体が痛いときに、病院へ行きます。",
             "kind": "valid"
-          },
-          {
-            "japanese": "体が痛いとき、私は病院へ行きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "体が痛いから、私は病院へ行きます。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -8943,13 +8880,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "dictionary-koto-ga-dekiru": {
