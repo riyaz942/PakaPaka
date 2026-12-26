@@ -24897,16 +24897,25 @@
         ]
       },
       {
-        "japanese": "忙しい限り、彼は休まない。",
-        "english": "As long as he's busy, he doesn't rest.",
+        "japanese": "仕事がある限り、彼は休まない。",
+        "english": "As long as there is work, he doesn't rest.",
         "vocabulary_slugs": [
-          "isogashii",
+          "shigoto",
+          "aru",
           "kare",
           "yasumu"
         ],
         "alternates": [
           {
-            "japanese": "彼は忙しい限り、休まない。",
+            "japanese": "仕事のある限り、彼は休まない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は仕事がある限り、休まない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は仕事のある限り、休まない。",
             "kind": "valid"
           }
         ]
@@ -24996,26 +25005,14 @@
           {
             "japanese": "私が聞いた限り、試験は難しくありません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私の聞いた限り、試験は難しくありません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "聞いた限り、試験は難しくありません。",
-            "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tatoe-temo": {
@@ -25096,30 +25093,25 @@
         ]
       },
       {
-        "japanese": "たとえ試験が難しくても、私は毎日勉強します。",
-        "english": "Even if the exam is difficult, I study every day.",
+        "japanese": "たとえ眠くても、私は毎日勉強します。",
+        "english": "Even if I'm sleepy, I study every day.",
         "vocabulary_slugs": [
-          "shiken",
-          "muzukashii",
+          "v-nemui",
           "watashi",
           "mainichi",
           "benkyou-suru"
         ],
         "alternates": [
           {
-            "japanese": "たとえ試験が難しくても、毎日勉強します。",
+            "japanese": "たとえ眠くても、毎日勉強します。",
             "kind": "valid"
           },
           {
-            "japanese": "私はたとえ試験が難しくても、毎日勉強します。",
+            "japanese": "私はたとえ眠くても、毎日勉強します。",
             "kind": "valid"
           },
           {
-            "japanese": "たとえ試験が難しくても、私は毎日勉強をします。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "たとえ試験が難しくても、毎日勉強をします。",
+            "japanese": "たとえ眠くても、私は毎日勉強をします。",
             "kind": "valid"
           }
         ]
@@ -25145,10 +25137,6 @@
           {
             "japanese": "たとえ暇でも、あの店へは行かない。",
             "kind": "valid"
-          },
-          {
-            "japanese": "あの店にはたとえ暇でも行かない。",
-            "kind": "valid"
           }
         ]
       },
@@ -25172,10 +25160,6 @@
           },
           {
             "japanese": "毎朝、たとえ風が強くても散歩します。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "たとえ風が強くても、私は毎朝散歩をします。",
             "kind": "valid"
           }
         ]
@@ -25239,13 +25223,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "kke": {
@@ -26054,22 +26034,21 @@
         ]
       },
       {
-        "japanese": "傘を探したあげく、車の中から見つかりました。",
-        "english": "After all that searching for my umbrella, in the end it turned up inside the car.",
+        "japanese": "傘を探したあげく、バスに遅れました。",
+        "english": "After all that searching for my umbrella, I ended up late for the bus.",
         "vocabulary_slugs": [
           "kasa",
           "sagasu",
-          "kuruma",
-          "naka",
-          "mitsukaru"
+          "basu",
+          "okureru"
         ],
         "alternates": [
           {
-            "japanese": "傘を探したあげくに、車の中から見つかりました。",
+            "japanese": "傘を探したあげくに、バスに遅れました。",
             "kind": "valid"
           },
           {
-            "japanese": "傘を探したあげく、車の中で見つかりました。",
+            "japanese": "私は傘を探したあげく、バスに遅れました。",
             "kind": "valid"
           }
         ]
@@ -26216,13 +26195,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wake": {
@@ -26258,7 +26233,7 @@
       },
       {
         "japanese": "彼は病気なわけだ。",
-        "english": "So he's sick — that explains it.",
+        "english": "No wonder he's sick.",
         "vocabulary_slugs": [
           "kare",
           "byouki"
@@ -26367,20 +26342,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "空が暗いから、雨が降るわけだ。",
-          "new": "雨が降っているから、空が暗いわけだ。",
-          "reason": "hand fix: checker marked it unfixable"
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wakeganai": {

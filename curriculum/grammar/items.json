@@ -240068,45 +240068,64 @@
           ]
         },
         {
-          "japanese": "忙しい限り、彼は休まない。",
-          "english": "As long as he's busy, he doesn't rest.",
+          "japanese": "仕事がある限り、彼は休まない。",
+          "english": "As long as there is work, he doesn't rest.",
           "sort_order": 4,
           "vocabulary_slugs": [
-            "isogashii",
+            "shigoto",
+            "aru",
             "kare",
             "yasumu"
           ],
-          "furigana": "忙[いそが]しい限[かぎ]り、彼[かれ]は休[やす]まない。",
+          "furigana": "仕[し]事[ごと]がある限[かぎ]り、彼[かれ]は休[やす]まない。",
           "word_spans": [
             {
-              "vocabulary_slug": "isogashii",
+              "vocabulary_slug": "shigoto",
               "start": 0,
-              "end": 3
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 3,
+              "end": 5
             },
             {
               "vocabulary_slug": "kare",
-              "start": 6,
-              "end": 7
+              "start": 8,
+              "end": 9
             },
             {
               "vocabulary_slug": "yasumu",
-              "start": 8,
-              "end": 12,
+              "start": 10,
+              "end": 14,
               "surface_form": "休まない",
               "inflection": "nai"
             }
           ],
           "grammar_span": {
-            "start": 3,
-            "end": 5
+            "start": 5,
+            "end": 7
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "忙しい",
-              "reading": "いそがしい",
+              "surface": "仕事",
+              "reading": "しごと",
               "role": "word",
-              "vocabulary_slug": "isogashii",
+              "vocabulary_slug": "shigoto",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "role": "word",
+              "vocabulary_slug": "aru",
               "in_grammar": false
             },
             {
@@ -240138,7 +240157,59 @@
           ],
           "build_alternates": [
             {
-              "furigana": "彼[かれ]は忙[いそが]しい限[かぎ]り、休[やす]まない。",
+              "furigana": "仕[し]事[ごと]のある限[かぎ]り、彼[かれ]は休[やす]まない。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "仕事",
+                  "reading": "しごと",
+                  "role": "word",
+                  "vocabulary_slug": "shigoto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ある",
+                  "reading": "ある",
+                  "role": "word",
+                  "vocabulary_slug": "aru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "限り",
+                  "reading": "かぎり",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "休まない",
+                  "reading": "やすまない",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かれ]は仕[し]事[ごと]がある限[かぎ]り、休[やす]まない。",
               "kind": "valid",
               "units": [
                 {
@@ -240155,10 +240226,75 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "忙しい",
-                  "reading": "いそがしい",
+                  "surface": "仕事",
+                  "reading": "しごと",
                   "role": "word",
-                  "vocabulary_slug": "isogashii",
+                  "vocabulary_slug": "shigoto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ある",
+                  "reading": "ある",
+                  "role": "word",
+                  "vocabulary_slug": "aru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "限り",
+                  "reading": "かぎり",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "休まない",
+                  "reading": "やすまない",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かれ]は仕[し]事[ごと]のある限[かぎ]り、休[やす]まない。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "仕事",
+                  "reading": "しごと",
+                  "role": "word",
+                  "vocabulary_slug": "shigoto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ある",
+                  "reading": "ある",
+                  "role": "word",
+                  "vocabulary_slug": "aru",
                   "in_grammar": false
                 },
                 {
@@ -240990,109 +241126,6 @@
                   "role": "particle",
                   "in_grammar": false
                 },
-                {
-                  "surface": "聞いた",
-                  "reading": "きいた",
-                  "role": "word",
-                  "vocabulary_slug": "kiku-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "限り",
-                  "reading": "かぎり",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "試験",
-                  "reading": "しけん",
-                  "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "難しく",
-                  "reading": "むずかしく",
-                  "role": "word",
-                  "vocabulary_slug": "muzukashii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の聞[き]いた限[かぎ]り、試[し]験[けん]は難[むずか]しくありません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "word",
-                  "vocabulary_slug": "watashi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "聞いた",
-                  "reading": "きいた",
-                  "role": "word",
-                  "vocabulary_slug": "kiku-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "限り",
-                  "reading": "かぎり",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "試験",
-                  "reading": "しけん",
-                  "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "難しく",
-                  "reading": "むずかしく",
-                  "role": "word",
-                  "vocabulary_slug": "muzukashii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "聞[き]いた限[かぎ]り、試[し]験[けん]は難[むずか]しくありません。",
-              "kind": "valid",
-              "units": [
                 {
                   "surface": "聞いた",
                   "reading": "きいた",
@@ -242008,44 +242041,38 @@
           ]
         },
         {
-          "japanese": "たとえ試験が難しくても、私は毎日勉強します。",
-          "english": "Even if the exam is difficult, I study every day.",
+          "japanese": "たとえ眠くても、私は毎日勉強します。",
+          "english": "Even if I'm sleepy, I study every day.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "shiken",
-            "muzukashii",
+            "v-nemui",
             "watashi",
             "mainichi",
             "benkyou-suru"
           ],
-          "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、私[わたし]は毎[まい]日[にち]勉[べん]強[きょう]します。",
+          "furigana": "たとえ眠[ねむ]くても、私[わたし]は毎[まい]日[にち]勉[べん]強[きょう]します。",
           "word_spans": [
             {
-              "vocabulary_slug": "shiken",
+              "vocabulary_slug": "v-nemui",
               "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "muzukashii",
-              "start": 6,
-              "end": 10,
-              "surface_form": "難しくて",
+              "end": 6,
+              "surface_form": "眠くて",
               "inflection": "te"
             },
             {
               "vocabulary_slug": "watashi",
-              "start": 12,
-              "end": 13
+              "start": 8,
+              "end": 9
             },
             {
               "vocabulary_slug": "mainichi",
-              "start": 14,
-              "end": 16
+              "start": 10,
+              "end": 12
             },
             {
               "vocabulary_slug": "benkyou-suru",
-              "start": 16,
-              "end": 21,
+              "start": 12,
+              "end": 17,
               "surface_form": "勉強します",
               "inflection": "masu"
             }
@@ -242063,23 +242090,10 @@
               "in_grammar": true
             },
             {
-              "surface": "試験",
-              "reading": "しけん",
+              "surface": "眠くて",
+              "reading": "ねむくて",
               "role": "word",
-              "vocabulary_slug": "shiken",
-              "in_grammar": false
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "難しくて",
-              "reading": "むずかしくて",
-              "role": "word",
-              "vocabulary_slug": "muzukashii",
+              "vocabulary_slug": "v-nemui",
               "in_grammar": false
             },
             {
@@ -242118,7 +242132,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、毎[まい]日[にち]勉[べん]強[きょう]します。",
+              "furigana": "たとえ眠[ねむ]くても、毎[まい]日[にち]勉[べん]強[きょう]します。",
               "kind": "valid",
               "units": [
                 {
@@ -242128,23 +242142,10 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "試験",
-                  "reading": "しけん",
+                  "surface": "眠くて",
+                  "reading": "ねむくて",
                   "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "難しくて",
-                  "reading": "むずかしくて",
-                  "role": "word",
-                  "vocabulary_slug": "muzukashii",
+                  "vocabulary_slug": "v-nemui",
                   "in_grammar": false
                 },
                 {
@@ -242170,7 +242171,7 @@
               ]
             },
             {
-              "furigana": "私[わたし]はたとえ試[し]験[けん]が難[むずか]しくても、毎[まい]日[にち]勉[べん]強[きょう]します。",
+              "furigana": "私[わたし]はたとえ眠[ねむ]くても、毎[まい]日[にち]勉[べん]強[きょう]します。",
               "kind": "valid",
               "units": [
                 {
@@ -242193,23 +242194,10 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "試験",
-                  "reading": "しけん",
+                  "surface": "眠くて",
+                  "reading": "ねむくて",
                   "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "難しくて",
-                  "reading": "むずかしくて",
-                  "role": "word",
-                  "vocabulary_slug": "muzukashii",
+                  "vocabulary_slug": "v-nemui",
                   "in_grammar": false
                 },
                 {
@@ -242235,7 +242223,7 @@
               ]
             },
             {
-              "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、私[わたし]は毎[まい]日[にち]勉[べん]強[きょう]をします。",
+              "furigana": "たとえ眠[ねむ]くても、私[わたし]は毎[まい]日[にち]勉[べん]強[きょう]をします。",
               "kind": "valid",
               "units": [
                 {
@@ -242245,23 +242233,10 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "試験",
-                  "reading": "しけん",
+                  "surface": "眠くて",
+                  "reading": "ねむくて",
                   "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "難しくて",
-                  "reading": "むずかしくて",
-                  "role": "word",
-                  "vocabulary_slug": "muzukashii",
+                  "vocabulary_slug": "v-nemui",
                   "in_grammar": false
                 },
                 {
@@ -242280,70 +242255,6 @@
                 {
                   "surface": "は",
                   "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "毎日",
-                  "reading": "まいにち",
-                  "role": "word",
-                  "vocabulary_slug": "mainichi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "勉強",
-                  "reading": "べんきょう",
-                  "role": "word",
-                  "vocabulary_slug": "benkyou-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "します",
-                  "reading": "します",
-                  "role": "other",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "たとえ試[し]験[けん]が難[むずか]しくても、毎[まい]日[にち]勉[べん]強[きょう]をします。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "たとえ",
-                  "reading": "たとえ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "試験",
-                  "reading": "しけん",
-                  "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "難しくて",
-                  "reading": "むずかしくて",
-                  "role": "word",
-                  "vocabulary_slug": "muzukashii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "も",
-                  "reading": "も",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -242651,64 +242562,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "あの店[みせ]にはたとえ暇[ひま]でも行[い]かない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あの",
-                  "reading": "あの",
-                  "role": "word",
-                  "vocabulary_slug": "ano",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "店",
-                  "reading": "みせ",
-                  "role": "word",
-                  "vocabulary_slug": "mise",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "たとえ",
-                  "reading": "たとえ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "暇で",
-                  "reading": "ひまで",
-                  "role": "word",
-                  "vocabulary_slug": "hima",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "も",
-                  "reading": "も",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行かない",
-                  "reading": "いかない",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
@@ -242979,82 +242832,6 @@
                   "reading": "さんぽします",
                   "role": "word",
                   "vocabulary_slug": "sanpo-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "たとえ風[かぜ]が強[つよ]くても、私[わたし]は毎[まい]朝[あさ]散[さん]歩[ぽ]をします。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "たとえ",
-                  "reading": "たとえ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "風",
-                  "reading": "かぜ",
-                  "role": "word",
-                  "vocabulary_slug": "kaze-wind",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "強くて",
-                  "reading": "つよくて",
-                  "role": "word",
-                  "vocabulary_slug": "tsuyoi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "も",
-                  "reading": "も",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "毎朝",
-                  "reading": "まいあさ",
-                  "role": "word",
-                  "vocabulary_slug": "maiasa",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "散歩",
-                  "reading": "さんぽ",
-                  "role": "word",
-                  "vocabulary_slug": "sanpo-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "します",
-                  "reading": "します",
-                  "role": "other",
                   "in_grammar": false
                 }
               ]
@@ -247108,17 +246885,16 @@
           ]
         },
         {
-          "japanese": "傘を探したあげく、車の中から見つかりました。",
-          "english": "After all that searching for my umbrella, in the end it turned up inside the car.",
+          "japanese": "傘を探したあげく、バスに遅れました。",
+          "english": "After all that searching for my umbrella, I ended up late for the bus.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "kasa",
             "sagasu",
-            "kuruma",
-            "naka",
-            "mitsukaru"
+            "basu",
+            "okureru"
           ],
-          "furigana": "傘[かさ]を探[さが]したあげく、車[くるま]の中[なか]から見[み]つかりました。",
+          "furigana": "傘[かさ]を探[さが]したあげく、バスに遅[おく]れました。",
           "word_spans": [
             {
               "vocabulary_slug": "kasa",
@@ -247133,20 +246909,15 @@
               "inflection": "ta"
             },
             {
-              "vocabulary_slug": "kuruma",
+              "vocabulary_slug": "basu",
               "start": 9,
-              "end": 10
+              "end": 11
             },
             {
-              "vocabulary_slug": "naka",
-              "start": 11,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "mitsukaru",
-              "start": 14,
-              "end": 21,
-              "surface_form": "見つかりました",
+              "vocabulary_slug": "okureru",
+              "start": 12,
+              "end": 17,
+              "surface_form": "遅れました",
               "inflection": "masu"
             }
           ],
@@ -247183,42 +246954,29 @@
               "in_grammar": true
             },
             {
-              "surface": "車",
-              "reading": "くるま",
+              "surface": "バス",
+              "reading": "バス",
               "role": "word",
-              "vocabulary_slug": "kuruma",
+              "vocabulary_slug": "basu",
               "in_grammar": false
             },
             {
-              "surface": "の",
-              "reading": "の",
+              "surface": "に",
+              "reading": "に",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "中",
-              "reading": "なか",
+              "surface": "遅れました",
+              "reading": "おくれました",
               "role": "word",
-              "vocabulary_slug": "naka",
-              "in_grammar": false
-            },
-            {
-              "surface": "から",
-              "reading": "から",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "見つかりました",
-              "reading": "みつかりました",
-              "role": "word",
-              "vocabulary_slug": "mitsukaru",
+              "vocabulary_slug": "okureru",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "傘[かさ]を探[さが]したあげくに、車[くるま]の中[なか]から見[み]つかりました。",
+              "furigana": "傘[かさ]を探[さが]したあげくに、バスに遅[おく]れました。",
               "kind": "valid",
               "units": [
                 {
@@ -247248,44 +247006,43 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "車",
-                  "reading": "くるま",
+                  "surface": "バス",
+                  "reading": "バス",
                   "role": "word",
-                  "vocabulary_slug": "kuruma",
+                  "vocabulary_slug": "basu",
                   "in_grammar": false
                 },
                 {
-                  "surface": "の",
-                  "reading": "の",
+                  "surface": "に",
+                  "reading": "に",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "中",
-                  "reading": "なか",
+                  "surface": "遅れました",
+                  "reading": "おくれました",
                   "role": "word",
-                  "vocabulary_slug": "naka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見つかりました",
-                  "reading": "みつかりました",
-                  "role": "word",
-                  "vocabulary_slug": "mitsukaru",
+                  "vocabulary_slug": "okureru",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "傘[かさ]を探[さが]したあげく、車[くるま]の中[なか]で見[み]つかりました。",
+              "furigana": "私[わたし]は傘[かさ]を探[さが]したあげく、バスに遅[おく]れました。",
               "kind": "valid",
               "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
                 {
                   "surface": "傘",
                   "reading": "かさ",
@@ -247313,36 +247070,23 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "車",
-                  "reading": "くるま",
+                  "surface": "バス",
+                  "reading": "バス",
                   "role": "word",
-                  "vocabulary_slug": "kuruma",
+                  "vocabulary_slug": "basu",
                   "in_grammar": false
                 },
                 {
-                  "surface": "の",
-                  "reading": "の",
+                  "surface": "に",
+                  "reading": "に",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "中",
-                  "reading": "なか",
+                  "surface": "遅れました",
+                  "reading": "おくれました",
                   "role": "word",
-                  "vocabulary_slug": "naka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見つかりました",
-                  "reading": "みつかりました",
-                  "role": "word",
-                  "vocabulary_slug": "mitsukaru",
+                  "vocabulary_slug": "okureru",
                   "in_grammar": false
                 }
               ]
@@ -249091,7 +248835,7 @@
         },
         {
           "japanese": "彼は病気なわけだ。",
-          "english": "So he's sick — that explains it.",
+          "english": "No wonder he's sick.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "kare",
