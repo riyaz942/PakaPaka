@@ -37179,6 +37179,22 @@
           {
             "japanese": "買い物するついでに、郵便局に行きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、郵便局へ行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、郵便局に行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は買い物のついでに、郵便局へ行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は買い物のついでに、郵便局に行きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -37202,6 +37218,14 @@
           },
           {
             "japanese": "牛乳をコンビニへ行くついでに買いましょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "コンビニに行くついでに、私が牛乳を買いましょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "コンビニへ行くついでに、私が牛乳を買いましょうか。",
             "kind": "valid"
           }
         ]
@@ -37227,6 +37251,30 @@
           {
             "japanese": "買い物のついでに、本を図書館に返す。",
             "kind": "valid"
+          },
+          {
+            "japanese": "買い物するついでに、図書館で本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、図書館で本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物するついでに、図書館に本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、図書館に本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物するついでに、本を図書館に返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、本を図書館に返す。",
+            "kind": "valid"
           }
         ]
       },
@@ -37246,6 +37294,10 @@
           },
           {
             "japanese": "台所の掃除のついでに、お皿も洗う。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は台所を掃除するついでに、お皿も洗う。",
             "kind": "valid"
           }
         ]
@@ -37272,6 +37324,10 @@
           {
             "japanese": "郵便局へ行くついでに、お金を銀行で下ろす。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は郵便局に行くついでに、銀行でお金を下ろす。",
+            "kind": "valid"
           }
         ]
       },
@@ -37297,6 +37353,10 @@
           {
             "japanese": "会社から家へ帰るついでに、スーパーで野菜を買う。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は会社から帰るついでに、スーパーで野菜を買う。",
+            "kind": "valid"
           }
         ]
       },
@@ -37320,6 +37380,26 @@
           },
           {
             "japanese": "散歩するついでに、父はパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "散歩のついでに、父はパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "散歩をするついでに、父はパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父が散歩のついでに、パンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の父は散歩するついでに、パンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の父は散歩のついでに、パンを買いました。",
             "kind": "valid"
           }
         ]
@@ -37345,6 +37425,18 @@
           },
           {
             "japanese": "借りた本を友達に会うついでに返しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は友達と会うついでに、借りた本を返しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達に会うついでに、借りていた本を返しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達と会うついでに、借りていた本を返しました。",
             "kind": "valid"
           }
         ]
@@ -37373,7 +37465,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ue-de": {
