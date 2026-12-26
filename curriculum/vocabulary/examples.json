@@ -43740,47 +43740,46 @@
   "moshi": {
     "example_sentences": [
       {
-        "japanese": "もし明日雨なら、家で映画を見ます。",
-        "english": "If it rains tomorrow, I'll watch a movie at home.",
+        "japanese": "もし時間がない時は、電話をください。",
+        "english": "If you don't have time, please give me a call.",
+        "vocabulary_slugs": [
+          "moshi",
+          "jikan",
+          "v-nai-2",
+          "v-toki",
+          "denwa",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "もしご飯がない時は、パンを食べます。",
+        "english": "If there's no rice, I eat bread.",
+        "vocabulary_slugs": [
+          "moshi",
+          "gohan",
+          "v-nai-2",
+          "v-toki",
+          "pan",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "もし明日がだめな時は、明後日行きましょう。",
+        "english": "If tomorrow is no good, let's go the day after.",
         "vocabulary_slugs": [
           "moshi",
           "ashita",
-          "ame-v",
-          "ie",
-          "eiga",
-          "miru-v"
-        ]
-      },
-      {
-        "japanese": "もし百万円あったら、何を買いますか。",
-        "english": "If you had a million yen, what would you buy?",
-        "vocabulary_slugs": [
-          "moshi",
-          "hyaku-v",
-          "man-v",
-          "en-money",
-          "aru",
-          "nani",
-          "kau-v"
-        ]
-      },
-      {
-        "japanese": "もし気分が悪くなったら、すぐ言ってください。",
-        "english": "If you start to feel sick, tell me right away.",
-        "vocabulary_slugs": [
-          "moshi",
-          "kibun",
-          "warui",
-          "naru-become",
-          "sugu",
-          "iu-v"
+          "v-dame",
+          "v-toki",
+          "asatte",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tatoeba": {
@@ -44583,38 +44582,42 @@
   "nani-mo": {
     "example_sentences": [
       {
-        "japanese": "朝から何も食べていません。",
-        "english": "I haven't eaten anything since morning.",
+        "japanese": "ここには何もないから、レストランへ行きましょう。",
+        "english": "There's nothing here, so let's go to a restaurant.",
         "vocabulary_slugs": [
-          "asa",
+          "koko",
           "nani-mo",
-          "taberu"
+          "v-nai-2",
+          "resutoran",
+          "iku-v"
         ]
       },
       {
-        "japanese": "引き出しを開けたら、何も入っていなかった。",
-        "english": "I opened the drawer, and there was nothing in it.",
+        "japanese": "父は会社の事を何も話しません。",
+        "english": "My father doesn't say anything about work.",
         "vocabulary_slugs": [
-          "hikidashi",
-          "akeru",
+          "chichi",
+          "kaisha",
+          "koto",
           "nani-mo",
-          "hairu-v"
+          "hanasu-v"
         ]
       },
       {
-        "japanese": "驚いて、何も言えなかった。",
-        "english": "I was so surprised I couldn't say a thing.",
+        "japanese": "今週の日曜日は何もしません。",
+        "english": "I'm not doing anything this Sunday.",
         "vocabulary_slugs": [
-          "odoroku",
+          "konshuu",
+          "nichiyoubi",
           "nani-mo",
-          "iu-v"
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doko-mo": {
@@ -50349,6 +50352,311 @@
           "v-toki",
           "nihon",
           "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kun": {
+    "example_sentences": [
+      {
+        "japanese": "もしもし、田中くんはいますか。",
+        "english": "Hello, is Tanaka there?",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "v-kun",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "山田くんのノートはどれですか。",
+        "english": "Which notebook is Yamada's?",
+        "vocabulary_slugs": [
+          "v-kun",
+          "nooto",
+          "dore"
+        ]
+      },
+      {
+        "japanese": "鈴木くんは来年、大学に入学します。",
+        "english": "Suzuki starts university next year.",
+        "vocabulary_slugs": [
+          "v-kun",
+          "rainen",
+          "daigaku",
+          "nyuugaku-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nanika": {
+    "example_sentences": [
+      {
+        "japanese": "ドアの後ろに何かいます。",
+        "english": "There's something behind the door.",
+        "vocabulary_slugs": [
+          "doa",
+          "ushiro",
+          "v-nanika",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "今朝、何か食べましたか。",
+        "english": "Did you eat anything this morning?",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "v-nanika",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "デパートで何か買いましょう。",
+        "english": "Let's buy something at the department store.",
+        "vocabulary_slugs": [
+          "depaato",
+          "v-nanika",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-subete": {
+    "example_sentences": [
+      {
+        "japanese": "ここの本はすべて日本語です。",
+        "english": "All the books here are in Japanese.",
+        "vocabulary_slugs": [
+          "koko",
+          "hon",
+          "v-subete",
+          "nihongo"
+        ]
+      },
+      {
+        "japanese": "おじいさんがパンをすべて食べました。",
+        "english": "Grandpa ate all of the bread.",
+        "vocabulary_slugs": [
+          "ojiisan",
+          "pan",
+          "v-subete",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "すべて僕の間違いです。",
+        "english": "It's all my mistake.",
+        "vocabulary_slugs": [
+          "v-subete",
+          "boku",
+          "v-machigai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iya-2": {
+    "example_sentences": [
+      {
+        "japanese": "「これはお茶ですか。」「いや、コーヒーです。」",
+        "english": "\"Is this tea?\" \"No, it's coffee.\"",
+        "vocabulary_slugs": [
+          "kore",
+          "ocha",
+          "v-iya-2",
+          "koohii"
+        ]
+      },
+      {
+        "japanese": "いや、そのかばんは私のじゃないです。",
+        "english": "No, that bag isn't mine.",
+        "vocabulary_slugs": [
+          "v-iya-2",
+          "sono",
+          "kaban",
+          "watashi"
+        ]
+      },
+      {
+        "japanese": "いや、バスは来ません。タクシーで行きましょう。",
+        "english": "No, the bus isn't coming. Let's go by taxi.",
+        "vocabulary_slugs": [
+          "v-iya-2",
+          "basu",
+          "kuru-v",
+          "takushii",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tada": {
+    "example_sentences": [
+      {
+        "japanese": "毎週月曜日は飲み物がただです。",
+        "english": "Drinks are free every Monday.",
+        "vocabulary_slugs": [
+          "maishuu",
+          "getsuyoubi",
+          "nomimono",
+          "v-tada"
+        ]
+      },
+      {
+        "japanese": "彼は先生ではありません。ただの学生です。",
+        "english": "He isn't a teacher. He's just a student.",
+        "vocabulary_slugs": [
+          "kare",
+          "sensei",
+          "v-tada",
+          "gakusei"
+        ]
+      },
+      {
+        "japanese": "ホテルの入口はただ一つ、ここです。",
+        "english": "The hotel has only one entrance, and this is it.",
+        "vocabulary_slugs": [
+          "hoteru",
+          "iriguchi",
+          "v-tada",
+          "hitotsu",
+          "koko"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-maa": {
+    "example_sentences": [
+      {
+        "japanese": "まあ、いい着物ですね。",
+        "english": "Oh my, what a nice kimono.",
+        "vocabulary_slugs": [
+          "v-maa",
+          "ii",
+          "v-kimono"
+        ]
+      },
+      {
+        "japanese": "まあ、このアパートで十分です。",
+        "english": "Well, this apartment is good enough.",
+        "vocabulary_slugs": [
+          "v-maa",
+          "kono",
+          "v-apaato",
+          "juubun"
+        ]
+      },
+      {
+        "japanese": "まあ、ちょっとお茶を飲みましょう。",
+        "english": "Well, let's have a little tea.",
+        "vocabulary_slugs": [
+          "v-maa",
+          "chotto",
+          "ocha",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gomen": {
+    "example_sentences": [
+      {
+        "japanese": "ごめん、バスを間違えました。",
+        "english": "Sorry, I took the wrong bus.",
+        "vocabulary_slugs": [
+          "v-gomen",
+          "basu",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "ごめん、金曜日のパーティーはちょっと…。",
+        "english": "Sorry, I can't really make Friday's party...",
+        "vocabulary_slugs": [
+          "v-gomen",
+          "kinyoubi",
+          "v-paatii",
+          "chotto"
+        ]
+      },
+      {
+        "japanese": "ごめん、ラジオがうるさいですか。",
+        "english": "Sorry, is the radio too loud?",
+        "vocabulary_slugs": [
+          "v-gomen",
+          "rajio",
+          "v-urusai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsumori": {
+    "example_sentences": [
+      {
+        "japanese": "来月、タバコをやめるつもりです。",
+        "english": "I intend to quit smoking next month.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "v-tabako",
+          "v-yameru",
+          "v-tsumori"
+        ]
+      },
+      {
+        "japanese": "明日は何を着るつもりですか。",
+        "english": "What are you planning to wear tomorrow?",
+        "vocabulary_slugs": [
+          "ashita",
+          "nani",
+          "kiru-wear",
+          "v-tsumori"
+        ]
+      },
+      {
+        "japanese": "彼と話すつもりはありません。",
+        "english": "I have no intention of talking to him.",
+        "vocabulary_slugs": [
+          "kare",
+          "hanasu-v",
+          "v-tsumori"
         ]
       }
     ],
