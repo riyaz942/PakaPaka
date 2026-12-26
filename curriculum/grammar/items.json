@@ -83164,14 +83164,15 @@
           ]
         },
         {
-          "japanese": "地図を持ったほうがいいですよ。",
-          "english": "You'd better take a map.",
+          "japanese": "地図を持って行ったほうがいいですよ。",
+          "english": "You'd better take a map with you.",
           "sort_order": 6,
           "vocabulary_slugs": [
             "chizu",
-            "motsu"
+            "motsu",
+            "iku-v"
           ],
-          "furigana": "地[ち]図[ず]を持[も]ったほうがいいですよ。",
+          "furigana": "地[ち]図[ず]を持[も]って行[い]ったほうがいいですよ。",
           "word_spans": [
             {
               "vocabulary_slug": "chizu",
@@ -83182,13 +83183,20 @@
               "vocabulary_slug": "motsu",
               "start": 3,
               "end": 6,
-              "surface_form": "持った",
+              "surface_form": "持って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 6,
+              "end": 9,
+              "surface_form": "行った",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 13
+            "start": 9,
+            "end": 16
           },
           "register": "polite",
           "answer_units": [
@@ -83206,10 +83214,17 @@
               "in_grammar": false
             },
             {
-              "surface": "持った",
-              "reading": "もった",
+              "surface": "持って",
+              "reading": "もって",
               "role": "word",
               "vocabulary_slug": "motsu",
+              "in_grammar": false
+            },
+            {
+              "surface": "行った",
+              "reading": "いった",
+              "role": "word",
+              "vocabulary_slug": "iku-v",
               "in_grammar": false
             },
             {
@@ -83227,7 +83242,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "地[ち]図[ず]を持[も]ったほうがいいです。",
+              "furigana": "地[ち]図[ず]を持[も]って行[い]ったほうがいいです。",
               "kind": "valid",
               "units": [
                 {
@@ -83244,10 +83259,17 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "持った",
-                  "reading": "もった",
+                  "surface": "持って",
+                  "reading": "もって",
                   "role": "word",
                   "vocabulary_slug": "motsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行った",
+                  "reading": "いった",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
                   "in_grammar": false
                 },
                 {
@@ -84267,14 +84289,14 @@
           ]
         },
         {
-          "japanese": "彼女は先生だろう。",
+          "japanese": "彼女は先生でしょう。",
           "english": "She's probably a teacher.",
           "sort_order": 9,
           "vocabulary_slugs": [
             "kanojo",
             "sensei"
           ],
-          "furigana": "彼[かの]女[じょ]は先[せん]生[せい]だろう。",
+          "furigana": "彼[かの]女[じょ]は先[せん]生[せい]でしょう。",
           "word_spans": [
             {
               "vocabulary_slug": "kanojo",
@@ -84289,9 +84311,9 @@
           ],
           "grammar_span": {
             "start": 5,
-            "end": 8
+            "end": 9
           },
-          "register": "plain",
+          "register": "polite",
           "answer_units": [
             {
               "surface": "彼女",
@@ -84307,11 +84329,17 @@
               "in_grammar": false
             },
             {
-              "surface": "先生だろう",
-              "reading": "せんせいだろう",
+              "surface": "先生でしょう",
+              "reading": "せんせいでしょう",
               "role": "word",
               "vocabulary_slug": "sensei",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "彼[かの]女[じょ]は先[せん]生[せい]です。",
+              "kind": "other_grammar"
             }
           ]
         }
