@@ -12616,43 +12616,35 @@
             "kind": "valid"
           },
           {
-            "japanese": "昼に食べます。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "私は昼ごろ食べます。",
             "kind": "valid"
           },
           {
-            "japanese": "私は昼に食べます。",
+            "japanese": "昼に食べます。",
             "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "子供の頃、よく泳ぎました。",
-        "english": "When I was a child, I swam a lot.",
+        "japanese": "雨は夜明けごろ止みました。",
+        "english": "The rain stopped around dawn.",
         "vocabulary_slugs": [
-          "kodomo-v",
-          "yoku",
-          "oyogu"
+          "ame-v",
+          "v-yoake",
+          "v-yamu"
         ],
         "alternates": [
           {
-            "japanese": "子供の頃よく泳ぎました。",
+            "japanese": "雨は夜明けごろに止みました。",
             "kind": "valid"
           },
           {
-            "japanese": "子供の頃によく泳ぎました。",
+            "japanese": "夜明けごろ雨が止みました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は子供の頃、よく泳ぎました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供の頃、私はよく泳ぎました。",
-            "kind": "valid"
+            "japanese": "雨は夜明けに止みました。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -12699,16 +12691,20 @@
         ]
       },
       {
-        "japanese": "母は晩ごろまで帰りません。",
-        "english": "My mother won't be home until around evening.",
+        "japanese": "母は五日ごろまで帰りません。",
+        "english": "My mother won't be home until around the 5th.",
         "vocabulary_slugs": [
           "haha",
-          "ban",
+          "itsuka",
           "kaeru-v"
         ],
         "alternates": [
           {
-            "japanese": "母は晩頃まで帰りません。",
+            "japanese": "母は五日頃まで帰りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "五日ごろまで母は帰りません。",
             "kind": "valid"
           }
         ]
@@ -12732,25 +12728,26 @@
         ]
       },
       {
-        "japanese": "先月ごろ、日本に行きました。",
-        "english": "I went to Japan sometime around last month.",
+        "japanese": "先月の二十日ごろ、日本に行きました。",
+        "english": "I went to Japan around the 20th of last month.",
         "vocabulary_slugs": [
           "sengetsu",
+          "hatsuka",
           "nihon",
           "iku-v"
         ],
         "alternates": [
           {
-            "japanese": "先月ごろ日本へ行きました。",
+            "japanese": "先月の二十日ごろに日本へ行きました。",
             "kind": "valid"
           },
           {
-            "japanese": "日本に先月ごろ行きました。",
+            "japanese": "先月の二十日ごろ日本へ行きました。",
             "kind": "valid"
           },
           {
-            "japanese": "先月ごろに日本に行きました。",
-            "kind": "valid"
+            "japanese": "先月の二十日に、日本に行きました。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -12765,10 +12762,6 @@
         "alternates": [
           {
             "japanese": "手紙は明後日ごろに来ます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "手紙は明後日頃来ます。",
             "kind": "valid"
           },
           {
@@ -12791,15 +12784,7 @@
         ],
         "alternates": [
           {
-            "japanese": "来年ごろに外国へ行きます。",
-            "kind": "valid"
-          },
-          {
             "japanese": "来年ごろ外国へ行きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "外国に来年ごろ行きます。",
             "kind": "valid"
           },
           {
@@ -12829,13 +12814,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "zenzen-nai": {

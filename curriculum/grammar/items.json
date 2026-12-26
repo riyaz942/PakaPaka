@@ -93607,10 +93607,6 @@
               ]
             },
             {
-              "furigana": "昼[ひる]に食[た]べます。",
-              "kind": "other_grammar"
-            },
-            {
               "furigana": "私[わたし]は昼[ひる]ごろ食[た]べます。",
               "kind": "valid",
               "units": [
@@ -93649,140 +93645,108 @@
               ]
             },
             {
-              "furigana": "私[わたし]は昼[ひる]に食[た]べます。",
+              "furigana": "昼[ひる]に食[た]べます。",
               "kind": "other_grammar"
             }
           ]
         },
         {
-          "japanese": "子供の頃、よく泳ぎました。",
-          "english": "When I was a child, I swam a lot.",
+          "japanese": "雨は夜明けごろ止みました。",
+          "english": "The rain stopped around dawn.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kodomo-v",
-            "yoku",
-            "oyogu"
+            "ame-v",
+            "v-yoake",
+            "v-yamu"
           ],
-          "furigana": "子[こ]供[ども]の頃[ころ]、よく泳[およ]ぎました。",
+          "furigana": "雨[あめ]は夜[よ]明[あ]けごろ止[や]みました。",
           "word_spans": [
             {
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "ame-v",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "yoku",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "v-yoake",
+              "start": 2,
+              "end": 5
             },
             {
-              "vocabulary_slug": "oyogu",
+              "vocabulary_slug": "v-yamu",
               "start": 7,
               "end": 12,
-              "surface_form": "泳ぎました",
+              "surface_form": "止みました",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 3,
-            "end": 4
+            "start": 5,
+            "end": 7
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "子供",
-              "reading": "こども",
+              "surface": "雨",
+              "reading": "あめ",
               "role": "word",
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "ame-v",
               "in_grammar": false
             },
             {
-              "surface": "の",
-              "reading": "の",
+              "surface": "は",
+              "reading": "は",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "頃",
-              "reading": "ころ",
+              "surface": "夜明け",
+              "reading": "よあけ",
+              "role": "word",
+              "vocabulary_slug": "v-yoake",
+              "in_grammar": false
+            },
+            {
+              "surface": "ごろ",
+              "reading": "ごろ",
               "role": "other",
               "in_grammar": true
             },
             {
-              "surface": "よく",
-              "reading": "よく",
+              "surface": "止みました",
+              "reading": "やみました",
               "role": "word",
-              "vocabulary_slug": "yoku",
-              "in_grammar": false
-            },
-            {
-              "surface": "泳ぎました",
-              "reading": "およぎました",
-              "role": "word",
-              "vocabulary_slug": "oyogu",
+              "vocabulary_slug": "v-yamu",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "子[こ]供[ども]の頃[ころ]よく泳[およ]ぎました。",
+              "furigana": "雨[あめ]は夜[よ]明[あ]けごろに止[や]みました。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "子供",
-                  "reading": "こども",
+                  "surface": "雨",
+                  "reading": "あめ",
                   "role": "word",
-                  "vocabulary_slug": "kodomo-v",
+                  "vocabulary_slug": "ame-v",
                   "in_grammar": false
                 },
                 {
-                  "surface": "の",
-                  "reading": "の",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "頃",
-                  "reading": "ころ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "よく",
-                  "reading": "よく",
+                  "surface": "夜明け",
+                  "reading": "よあけ",
                   "role": "word",
-                  "vocabulary_slug": "yoku",
+                  "vocabulary_slug": "v-yoake",
                   "in_grammar": false
                 },
                 {
-                  "surface": "泳ぎました",
-                  "reading": "およぎました",
-                  "role": "word",
-                  "vocabulary_slug": "oyogu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "子[こ]供[ども]の頃[ころ]によく泳[およ]ぎました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "子供",
-                  "reading": "こども",
-                  "role": "word",
-                  "vocabulary_slug": "kodomo-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "頃",
-                  "reading": "ころ",
+                  "surface": "ごろ",
+                  "reading": "ごろ",
                   "role": "other",
                   "in_grammar": true
                 },
@@ -93793,122 +93757,56 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "よく",
-                  "reading": "よく",
+                  "surface": "止みました",
+                  "reading": "やみました",
                   "role": "word",
-                  "vocabulary_slug": "yoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "泳ぎました",
-                  "reading": "およぎました",
-                  "role": "word",
-                  "vocabulary_slug": "oyogu",
+                  "vocabulary_slug": "v-yamu",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "私[わたし]は子[こ]供[ども]の頃[ころ]、よく泳[およ]ぎました。",
+              "furigana": "夜[よ]明[あ]けごろ雨[あめ]が止[や]みました。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "子供",
-                  "reading": "こども",
+                  "surface": "夜明け",
+                  "reading": "よあけ",
                   "role": "word",
-                  "vocabulary_slug": "kodomo-v",
+                  "vocabulary_slug": "v-yoake",
                   "in_grammar": false
                 },
                 {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "頃",
-                  "reading": "ころ",
+                  "surface": "ごろ",
+                  "reading": "ごろ",
                   "role": "other",
                   "in_grammar": true
                 },
                 {
-                  "surface": "よく",
-                  "reading": "よく",
+                  "surface": "雨",
+                  "reading": "あめ",
                   "role": "word",
-                  "vocabulary_slug": "yoku",
+                  "vocabulary_slug": "ame-v",
                   "in_grammar": false
                 },
                 {
-                  "surface": "泳ぎました",
-                  "reading": "およぎました",
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "止みました",
+                  "reading": "やみました",
                   "role": "word",
-                  "vocabulary_slug": "oyogu",
+                  "vocabulary_slug": "v-yamu",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "子[こ]供[ども]の頃[ころ]、私[わたし]はよく泳[およ]ぎました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "子供",
-                  "reading": "こども",
-                  "role": "word",
-                  "vocabulary_slug": "kodomo-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "頃",
-                  "reading": "ころ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "よく",
-                  "reading": "よく",
-                  "role": "word",
-                  "vocabulary_slug": "yoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "泳ぎました",
-                  "reading": "およぎました",
-                  "role": "word",
-                  "vocabulary_slug": "oyogu",
-                  "in_grammar": false
-                }
-              ]
+              "furigana": "雨[あめ]は夜[よ]明[あ]けに止[や]みました。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -94211,15 +94109,15 @@
           ]
         },
         {
-          "japanese": "母は晩ごろまで帰りません。",
-          "english": "My mother won't be home until around evening.",
+          "japanese": "母は五日ごろまで帰りません。",
+          "english": "My mother won't be home until around the 5th.",
           "sort_order": 4,
           "vocabulary_slugs": [
             "haha",
-            "ban",
+            "itsuka",
             "kaeru-v"
           ],
-          "furigana": "母[はは]は晩[ばん]ごろまで帰[かえ]りません。",
+          "furigana": "母[はは]は五[いつ]日[か]ごろまで帰[かえ]りません。",
           "word_spans": [
             {
               "vocabulary_slug": "haha",
@@ -94227,21 +94125,21 @@
               "end": 1
             },
             {
-              "vocabulary_slug": "ban",
+              "vocabulary_slug": "itsuka",
               "start": 2,
-              "end": 3
+              "end": 4
             },
             {
               "vocabulary_slug": "kaeru-v",
-              "start": 7,
-              "end": 12,
+              "start": 8,
+              "end": 13,
               "surface_form": "帰りません",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 3,
-            "end": 5
+            "start": 4,
+            "end": 6
           },
           "register": "polite",
           "answer_units": [
@@ -94259,10 +94157,10 @@
               "in_grammar": false
             },
             {
-              "surface": "晩",
-              "reading": "ばん",
+              "surface": "五日",
+              "reading": "いつか",
               "role": "word",
-              "vocabulary_slug": "ban",
+              "vocabulary_slug": "itsuka",
               "in_grammar": false
             },
             {
@@ -94287,7 +94185,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "母[はは]は晩[ばん]頃[ころ]まで帰[かえ]りません。",
+              "furigana": "母[はは]は五[いつ]日[ひ]頃[ごろ]まで帰[かえ]りません。",
               "kind": "valid",
               "units": [
                 {
@@ -94304,21 +94202,66 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "晩",
-                  "reading": "ばん",
+                  "surface": "五日",
+                  "reading": "いつひ",
                   "role": "word",
-                  "vocabulary_slug": "ban",
+                  "vocabulary_slug": "itsuka",
                   "in_grammar": false
                 },
                 {
                   "surface": "頃",
-                  "reading": "ころ",
+                  "reading": "ごろ",
                   "role": "other",
                   "in_grammar": true
                 },
                 {
                   "surface": "まで",
                   "reading": "まで",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "帰りません",
+                  "reading": "かえりません",
+                  "role": "word",
+                  "vocabulary_slug": "kaeru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "五[いつ]日[か]ごろまで母[はは]は帰[かえ]りません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "五日",
+                  "reading": "いつか",
+                  "role": "word",
+                  "vocabulary_slug": "itsuka",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ごろ",
+                  "reading": "ごろ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "母",
+                  "reading": "はは",
+                  "role": "word",
+                  "vocabulary_slug": "haha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -94435,15 +94378,16 @@
           ]
         },
         {
-          "japanese": "先月ごろ、日本に行きました。",
-          "english": "I went to Japan sometime around last month.",
+          "japanese": "先月の二十日ごろ、日本に行きました。",
+          "english": "I went to Japan around the 20th of last month.",
           "sort_order": 6,
           "vocabulary_slugs": [
             "sengetsu",
+            "hatsuka",
             "nihon",
             "iku-v"
           ],
-          "furigana": "先[せん]月[げつ]ごろ、日本[にほん]に行[い]きました。",
+          "furigana": "先[せん]月[げつ]の二十[はつ]日[か]ごろ、日本[にほん]に行[い]きました。",
           "word_spans": [
             {
               "vocabulary_slug": "sengetsu",
@@ -94451,21 +94395,26 @@
               "end": 2
             },
             {
+              "vocabulary_slug": "hatsuka",
+              "start": 3,
+              "end": 6
+            },
+            {
               "vocabulary_slug": "nihon",
-              "start": 5,
-              "end": 7
+              "start": 9,
+              "end": 11
             },
             {
               "vocabulary_slug": "iku-v",
-              "start": 8,
-              "end": 13,
+              "start": 12,
+              "end": 17,
               "surface_form": "行きました",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 2,
-            "end": 4
+            "start": 6,
+            "end": 8
           },
           "register": "polite",
           "answer_units": [
@@ -94474,6 +94423,19 @@
               "reading": "せんげつ",
               "role": "word",
               "vocabulary_slug": "sengetsu",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "二十日",
+              "reading": "はつか",
+              "role": "word",
+              "vocabulary_slug": "hatsuka",
               "in_grammar": false
             },
             {
@@ -94505,7 +94467,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "先[せん]月[げつ]ごろ日本[にほん]へ行[い]きました。",
+              "furigana": "先[せん]月[げつ]の二十[はつ]日[か]ごろに日本[にほん]へ行[い]きました。",
               "kind": "valid",
               "units": [
                 {
@@ -94513,6 +94475,77 @@
                   "reading": "せんげつ",
                   "role": "word",
                   "vocabulary_slug": "sengetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "二十日",
+                  "reading": "はつか",
+                  "role": "word",
+                  "vocabulary_slug": "hatsuka",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ごろ",
+                  "reading": "ごろ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "日本",
+                  "reading": "にほん",
+                  "role": "word",
+                  "vocabulary_slug": "nihon",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "へ",
+                  "reading": "へ",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行きました",
+                  "reading": "いきました",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]月[げつ]の二十[はつ]日[か]ごろ日本[にほん]へ行[い]きました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先月",
+                  "reading": "せんげつ",
+                  "role": "word",
+                  "vocabulary_slug": "sengetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "二十日",
+                  "reading": "はつか",
+                  "role": "word",
+                  "vocabulary_slug": "hatsuka",
                   "in_grammar": false
                 },
                 {
@@ -94544,88 +94577,8 @@
               ]
             },
             {
-              "furigana": "日本[にほん]に先[せん]月[げつ]ごろ行[い]きました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "日本",
-                  "reading": "にほん",
-                  "role": "word",
-                  "vocabulary_slug": "nihon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "先月",
-                  "reading": "せんげつ",
-                  "role": "word",
-                  "vocabulary_slug": "sengetsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ごろ",
-                  "reading": "ごろ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "行きました",
-                  "reading": "いきました",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "先[せん]月[げつ]ごろに日本[にほん]に行[い]きました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "先月",
-                  "reading": "せんげつ",
-                  "role": "word",
-                  "vocabulary_slug": "sengetsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ごろ",
-                  "reading": "ごろ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "日本",
-                  "reading": "にほん",
-                  "role": "word",
-                  "vocabulary_slug": "nihon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行きました",
-                  "reading": "いきました",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                }
-              ]
+              "furigana": "先[せん]月[げつ]の二十[はつ]日[か]に、日本[にほん]に行[い]きました。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -94734,45 +94687,6 @@
                   "reading": "に",
                   "role": "particle",
                   "in_grammar": false
-                },
-                {
-                  "surface": "来ます",
-                  "reading": "きます",
-                  "role": "word",
-                  "vocabulary_slug": "kuru-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "手[て]紙[がみ]は明後日[あさって]頃[ころ]来[き]ます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "手紙",
-                  "reading": "てがみ",
-                  "role": "word",
-                  "vocabulary_slug": "tegami",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "明後日",
-                  "reading": "あさって",
-                  "role": "word",
-                  "vocabulary_slug": "asatte",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "頃",
-                  "reading": "ころ",
-                  "role": "other",
-                  "in_grammar": true
                 },
                 {
                   "surface": "来ます",
@@ -94934,51 +94848,6 @@
           ],
           "build_alternates": [
             {
-              "furigana": "来[らい]年[ねん]ごろに外[がい]国[こく]へ行[い]きます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "来年",
-                  "reading": "らいねん",
-                  "role": "word",
-                  "vocabulary_slug": "rainen",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ごろ",
-                  "reading": "ごろ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "外国",
-                  "reading": "がいこく",
-                  "role": "word",
-                  "vocabulary_slug": "gaikoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "へ",
-                  "reading": "へ",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行きます",
-                  "reading": "いきます",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
               "furigana": "来[らい]年[ねん]ごろ外[がい]国[こく]へ行[い]きます。",
               "kind": "valid",
               "units": [
@@ -95007,45 +94876,6 @@
                   "reading": "へ",
                   "role": "particle",
                   "in_grammar": false
-                },
-                {
-                  "surface": "行きます",
-                  "reading": "いきます",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "外[がい]国[こく]に来[らい]年[ねん]ごろ行[い]きます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "外国",
-                  "reading": "がいこく",
-                  "role": "word",
-                  "vocabulary_slug": "gaikoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "来年",
-                  "reading": "らいねん",
-                  "role": "word",
-                  "vocabulary_slug": "rainen",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ごろ",
-                  "reading": "ごろ",
-                  "role": "other",
-                  "in_grammar": true
                 },
                 {
                   "surface": "行きます",
