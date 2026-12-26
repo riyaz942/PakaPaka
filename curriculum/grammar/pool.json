@@ -16287,14 +16287,6 @@
           {
             "japanese": "私はパンを弟に食べられる。",
             "kind": "valid"
-          },
-          {
-            "japanese": "弟に私のパンを食べられる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私のパンを弟に食べられる。",
-            "kind": "valid"
           }
         ]
       },
@@ -16331,14 +16323,6 @@
           },
           {
             "japanese": "私は魚を猫に取られる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "猫に私の魚を取られる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の魚を猫に取られる。",
             "kind": "valid"
           }
         ]
@@ -16412,21 +16396,26 @@
         ]
       },
       {
-        "japanese": "雨に降られるので、傘を持ちます。",
-        "english": "I get caught in the rain, so I carry an umbrella.",
+        "japanese": "雨に降られる前に、家に帰りました。",
+        "english": "I went home before I got caught in the rain.",
         "vocabulary_slugs": [
           "ame-v",
           "furu-rain",
-          "kasa",
-          "motsu"
+          "mae",
+          "ie",
+          "kaeru-v"
         ],
         "alternates": [
           {
-            "japanese": "私は雨に降られるので、傘を持ちます。",
+            "japanese": "雨に降られる前に、家へ帰りました。",
             "kind": "valid"
           },
           {
-            "japanese": "雨に降られるので、私は傘を持ちます。",
+            "japanese": "私は雨に降られる前に、家に帰りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "雨に降られる前に、私は家に帰りました。",
             "kind": "valid"
           }
         ]
@@ -16447,19 +16436,11 @@
             "kind": "valid"
           },
           {
-            "japanese": "色々母に言われるから、テストを見せません。",
-            "kind": "valid"
-          },
-          {
             "japanese": "私は母に色々言われるから、テストを見せません。",
             "kind": "valid"
           },
           {
             "japanese": "母に色々と言われるから、テストを見せません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母に色々言われるから、私はテストを見せません。",
             "kind": "valid"
           }
         ]
@@ -16483,10 +16464,6 @@
             "kind": "valid"
           },
           {
-            "japanese": "赤ちゃんに夜に泣かれるので、大変です。",
-            "kind": "valid"
-          },
-          {
             "japanese": "私は夜、赤ちゃんに泣かれるので、大変です。",
             "kind": "valid"
           }
@@ -16496,11 +16473,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "causative": {
@@ -17864,7 +17837,7 @@
       },
       {
         "japanese": "母は昨日この手紙を出したはずです。",
-        "english": "My mother should have sent this letter yesterday.",
+        "english": "My mother must have sent this letter yesterday.",
         "vocabulary_slugs": [
           "haha",
           "kinou",
@@ -17992,13 +17965,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hazuganai": {

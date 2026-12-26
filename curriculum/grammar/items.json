@@ -128085,108 +128085,6 @@
                   "in_grammar": true
                 }
               ]
-            },
-            {
-              "furigana": "弟[おとうと]に私[わたし]のパンを食[た]べられる。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "弟",
-                  "reading": "おとうと",
-                  "role": "word",
-                  "vocabulary_slug": "otouto",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "パン",
-                  "reading": "パン",
-                  "role": "word",
-                  "vocabulary_slug": "pan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べられる",
-                  "reading": "たべられる",
-                  "role": "word",
-                  "vocabulary_slug": "taberu",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]のパンを弟[おとうと]に食[た]べられる。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "パン",
-                  "reading": "パン",
-                  "role": "word",
-                  "vocabulary_slug": "pan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "弟",
-                  "reading": "おとうと",
-                  "role": "word",
-                  "vocabulary_slug": "otouto",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べられる",
-                  "reading": "たべられる",
-                  "role": "word",
-                  "vocabulary_slug": "taberu",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
@@ -128454,108 +128352,6 @@
                 {
                   "surface": "は",
                   "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "魚",
-                  "reading": "さかな",
-                  "role": "word",
-                  "vocabulary_slug": "sakana",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "猫",
-                  "reading": "ねこ",
-                  "role": "word",
-                  "vocabulary_slug": "neko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "取られる",
-                  "reading": "とられる",
-                  "role": "word",
-                  "vocabulary_slug": "toru",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "猫[ねこ]に私[わたし]の魚[さかな]を取[と]られる。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "猫",
-                  "reading": "ねこ",
-                  "role": "word",
-                  "vocabulary_slug": "neko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "魚",
-                  "reading": "さかな",
-                  "role": "word",
-                  "vocabulary_slug": "sakana",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "取られる",
-                  "reading": "とられる",
-                  "role": "word",
-                  "vocabulary_slug": "toru",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の魚[さかな]を猫[ねこ]に取[と]られる。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -129340,16 +129136,17 @@
           ]
         },
         {
-          "japanese": "雨に降られるので、傘を持ちます。",
-          "english": "I get caught in the rain, so I carry an umbrella.",
+          "japanese": "雨に降られる前に、家に帰りました。",
+          "english": "I went home before I got caught in the rain.",
           "sort_order": 7,
           "vocabulary_slugs": [
             "ame-v",
             "furu-rain",
-            "kasa",
-            "motsu"
+            "mae",
+            "ie",
+            "kaeru-v"
           ],
-          "furigana": "雨[あめ]に降[ふ]られるので、傘[かさ]を持[も]ちます。",
+          "furigana": "雨[あめ]に降[ふ]られる前[まえ]に、家[いえ]に帰[かえ]りました。",
           "word_spans": [
             {
               "vocabulary_slug": "ame-v",
@@ -129364,15 +129161,20 @@
               "inflection": "stem"
             },
             {
-              "vocabulary_slug": "kasa",
+              "vocabulary_slug": "mae",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "ie",
               "start": 9,
               "end": 10
             },
             {
-              "vocabulary_slug": "motsu",
+              "vocabulary_slug": "kaeru-v",
               "start": 11,
-              "end": 15,
-              "surface_form": "持ちます",
+              "end": 16,
+              "surface_form": "帰りました",
               "inflection": "masu"
             }
           ],
@@ -129403,49 +129205,44 @@
               "in_grammar": true
             },
             {
-              "surface": "ので",
-              "reading": "ので",
+              "surface": "前",
+              "reading": "まえ",
+              "role": "word",
+              "vocabulary_slug": "mae",
+              "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "傘",
-              "reading": "かさ",
+              "surface": "家",
+              "reading": "いえ",
               "role": "word",
-              "vocabulary_slug": "kasa",
+              "vocabulary_slug": "ie",
               "in_grammar": false
             },
             {
-              "surface": "を",
-              "reading": "を",
+              "surface": "に",
+              "reading": "に",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "持ちます",
-              "reading": "もちます",
+              "surface": "帰りました",
+              "reading": "かえりました",
               "role": "word",
-              "vocabulary_slug": "motsu",
+              "vocabulary_slug": "kaeru-v",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は雨[あめ]に降[ふ]られるので、傘[かさ]を持[も]ちます。",
+              "furigana": "雨[あめ]に降[ふ]られる前[まえ]に、家[いえ]へ帰[かえ]りました。",
               "kind": "valid",
               "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
                 {
                   "surface": "雨",
                   "reading": "あめ",
@@ -129467,35 +129264,113 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "ので",
-                  "reading": "ので",
+                  "surface": "前",
+                  "reading": "まえ",
+                  "role": "word",
+                  "vocabulary_slug": "mae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "傘",
-                  "reading": "かさ",
+                  "surface": "家",
+                  "reading": "いえ",
                   "role": "word",
-                  "vocabulary_slug": "kasa",
+                  "vocabulary_slug": "ie",
                   "in_grammar": false
                 },
                 {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "へ",
+                  "reading": "へ",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "持ちます",
-                  "reading": "もちます",
+                  "surface": "帰りました",
+                  "reading": "かえりました",
                   "role": "word",
-                  "vocabulary_slug": "motsu",
+                  "vocabulary_slug": "kaeru-v",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "雨[あめ]に降[ふ]られるので、私[わたし]は傘[かさ]を持[も]ちます。",
+              "furigana": "私[わたし]は雨[あめ]に降[ふ]られる前[まえ]に、家[いえ]に帰[かえ]りました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "雨",
+                  "reading": "あめ",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "降られる",
+                  "reading": "ふられる",
+                  "role": "word",
+                  "vocabulary_slug": "furu-rain",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "前",
+                  "reading": "まえ",
+                  "role": "word",
+                  "vocabulary_slug": "mae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "家",
+                  "reading": "いえ",
+                  "role": "word",
+                  "vocabulary_slug": "ie",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "帰りました",
+                  "reading": "かえりました",
+                  "role": "word",
+                  "vocabulary_slug": "kaeru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "雨[あめ]に降[ふ]られる前[まえ]に、私[わたし]は家[いえ]に帰[かえ]りました。",
               "kind": "valid",
               "units": [
                 {
@@ -129519,8 +129394,15 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "ので",
-                  "reading": "ので",
+                  "surface": "前",
+                  "reading": "まえ",
+                  "role": "word",
+                  "vocabulary_slug": "mae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -129537,23 +129419,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "傘",
-                  "reading": "かさ",
+                  "surface": "家",
+                  "reading": "いえ",
                   "role": "word",
-                  "vocabulary_slug": "kasa",
+                  "vocabulary_slug": "ie",
                   "in_grammar": false
                 },
                 {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "に",
+                  "reading": "に",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "持ちます",
-                  "reading": "もちます",
+                  "surface": "帰りました",
+                  "reading": "かえりました",
                   "role": "word",
-                  "vocabulary_slug": "motsu",
+                  "vocabulary_slug": "kaeru-v",
                   "in_grammar": false
                 }
               ]
@@ -129724,65 +129606,6 @@
               ]
             },
             {
-              "furigana": "色[いろ]々[いろ]母[はは]に言[い]われるから、テストを見[み]せません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "色々",
-                  "reading": "いろいろ",
-                  "role": "word",
-                  "vocabulary_slug": "iroiro",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "母",
-                  "reading": "はは",
-                  "role": "word",
-                  "vocabulary_slug": "haha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "言われる",
-                  "reading": "いわれる",
-                  "role": "word",
-                  "vocabulary_slug": "iu-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "テスト",
-                  "reading": "テスト",
-                  "role": "word",
-                  "vocabulary_slug": "tesuto",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見せません",
-                  "reading": "みせません",
-                  "role": "word",
-                  "vocabulary_slug": "miseru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
               "furigana": "私[わたし]は母[はは]に色[いろ]々[いろ]言[い]われるから、テストを見[み]せません。",
               "kind": "valid",
               "units": [
@@ -129893,77 +129716,6 @@
                 {
                   "surface": "から",
                   "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "テスト",
-                  "reading": "テスト",
-                  "role": "word",
-                  "vocabulary_slug": "tesuto",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "見せません",
-                  "reading": "みせません",
-                  "role": "word",
-                  "vocabulary_slug": "miseru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "母[はは]に色[いろ]々[いろ]言[い]われるから、私[わたし]はテストを見[み]せません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "母",
-                  "reading": "はは",
-                  "role": "word",
-                  "vocabulary_slug": "haha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "色々",
-                  "reading": "いろいろ",
-                  "role": "word",
-                  "vocabulary_slug": "iroiro",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "言われる",
-                  "reading": "いわれる",
-                  "role": "word",
-                  "vocabulary_slug": "iu-v",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -130148,58 +129900,6 @@
                   "reading": "よる",
                   "role": "word",
                   "vocabulary_slug": "yoru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "泣かれる",
-                  "reading": "なかれる",
-                  "role": "word",
-                  "vocabulary_slug": "naku",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "ので",
-                  "reading": "ので",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "大変です",
-                  "reading": "たいへんです",
-                  "role": "word",
-                  "vocabulary_slug": "taihen",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "赤[あか]ちゃんに夜[よる]に泣[な]かれるので、大[たい]変[へん]です。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "赤ちゃん",
-                  "reading": "あかちゃん",
-                  "role": "word",
-                  "vocabulary_slug": "akachan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "夜",
-                  "reading": "よる",
-                  "role": "word",
-                  "vocabulary_slug": "yoru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -143869,7 +143569,7 @@
         },
         {
           "japanese": "母は昨日この手紙を出したはずです。",
-          "english": "My mother should have sent this letter yesterday.",
+          "english": "My mother must have sent this letter yesterday.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "haha",
