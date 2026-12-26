@@ -195838,128 +195838,12 @@
                   "in_grammar": true
                 }
               ]
-            },
-            {
-              "furigana": "外[がい]国[こく]の大[だい]学[がく]に姉[あね]が入[はい]ることになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "外国",
-                  "reading": "がいこく",
-                  "role": "word",
-                  "vocabulary_slug": "gaikoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "大学",
-                  "reading": "だいがく",
-                  "role": "word",
-                  "vocabulary_slug": "daigaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "姉",
-                  "reading": "あね",
-                  "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "入る",
-                  "reading": "はいる",
-                  "role": "word",
-                  "vocabulary_slug": "hairu-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "姉[あね]が外[がい]国[こく]の大[だい]学[がく]へ入[はい]ることになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "姉",
-                  "reading": "あね",
-                  "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "外国",
-                  "reading": "がいこく",
-                  "role": "word",
-                  "vocabulary_slug": "gaikoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "大学",
-                  "reading": "だいがく",
-                  "role": "word",
-                  "vocabulary_slug": "daigaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "へ",
-                  "reading": "へ",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "入る",
-                  "reading": "はいる",
-                  "role": "word",
-                  "vocabulary_slug": "hairu-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
         {
-          "japanese": "来月、新しい会社で働くことになりました。",
-          "english": "It's been decided that I'll work at a new company next month.",
+          "japanese": "来月から新しい会社で働くことになりました。",
+          "english": "It's been decided that I'll work at a new company starting next month.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "raigetsu",
@@ -195967,7 +195851,7 @@
             "kaisha",
             "hataraku"
           ],
-          "furigana": "来[らい]月[げつ]、新[あたら]しい会[かい]社[しゃ]で働[はたら]くことになりました。",
+          "furigana": "来[らい]月[げつ]から新[あたら]しい会[かい]社[しゃ]で働[はたら]くことになりました。",
           "word_spans": [
             {
               "vocabulary_slug": "raigetsu",
@@ -195976,23 +195860,23 @@
             },
             {
               "vocabulary_slug": "atarashii-adj",
-              "start": 3,
-              "end": 6
+              "start": 4,
+              "end": 7
             },
             {
               "vocabulary_slug": "kaisha",
-              "start": 6,
-              "end": 8
+              "start": 7,
+              "end": 9
             },
             {
               "vocabulary_slug": "hataraku",
-              "start": 9,
-              "end": 11
+              "start": 10,
+              "end": 12
             }
           ],
           "grammar_span": {
-            "start": 11,
-            "end": 19
+            "start": 12,
+            "end": 20
           },
           "register": "polite",
           "answer_units": [
@@ -196001,6 +195885,12 @@
               "reading": "らいげつ",
               "role": "word",
               "vocabulary_slug": "raigetsu",
+              "in_grammar": false
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "role": "particle",
               "in_grammar": false
             },
             {
@@ -196039,9 +195929,21 @@
           ],
           "build_alternates": [
             {
-              "furigana": "来[らい]月[げつ]から新[あたら]しい会[かい]社[しゃ]で働[はたら]くことになりました。",
+              "furigana": "私[わたし]は来[らい]月[げつ]から新[あたら]しい会[かい]社[しゃ]で働[はたら]くことになりました。",
               "kind": "valid",
               "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
                 {
                   "surface": "来月",
                   "reading": "らいげつ",
@@ -196091,65 +195993,7 @@
               ]
             },
             {
-              "furigana": "私[わたし]は来[らい]月[げつ]、新[あたら]しい会[かい]社[しゃ]で働[はたら]くことになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "来月",
-                  "reading": "らいげつ",
-                  "role": "word",
-                  "vocabulary_slug": "raigetsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "新しい",
-                  "reading": "あたらしい",
-                  "role": "word",
-                  "vocabulary_slug": "atarashii-adj",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会社",
-                  "reading": "かいしゃ",
-                  "role": "word",
-                  "vocabulary_slug": "kaisha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "働く",
-                  "reading": "はたらく",
-                  "role": "word",
-                  "vocabulary_slug": "hataraku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "来[らい]月[げつ]、私[わたし]は新[あたら]しい会[かい]社[しゃ]で働[はたら]くことになりました。",
+              "furigana": "来[らい]月[げつ]から私[わたし]は新[あたら]しい会[かい]社[しゃ]で働[はたら]くことになりました。",
               "kind": "valid",
               "units": [
                 {
@@ -196157,6 +196001,12 @@
                   "reading": "らいげつ",
                   "role": "word",
                   "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "から",
+                  "reading": "から",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -196207,7 +196057,7 @@
               ]
             },
             {
-              "furigana": "新[あたら]しい会[かい]社[しゃ]で来[らい]月[げつ]働[はたら]くことになりました。",
+              "furigana": "新[あたら]しい会[かい]社[しゃ]で来[らい]月[げつ]から働[はたら]くことになりました。",
               "kind": "valid",
               "units": [
                 {
@@ -196235,6 +196085,12 @@
                   "reading": "らいげつ",
                   "role": "word",
                   "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "から",
+                  "reading": "から",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -196641,159 +196497,6 @@
               "furigana": "明日[あした]、会[かい]社[しゃ]へ行[い]かないことになりました。",
               "kind": "valid",
               "units": [
-                {
-                  "surface": "明日",
-                  "reading": "あした",
-                  "role": "word",
-                  "vocabulary_slug": "ashita",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会社",
-                  "reading": "かいしゃ",
-                  "role": "word",
-                  "vocabulary_slug": "kaisha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "へ",
-                  "reading": "へ",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行かない",
-                  "reading": "いかない",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は明日[あした]、会[かい]社[しゃ]に行[い]かないことになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "明日",
-                  "reading": "あした",
-                  "role": "word",
-                  "vocabulary_slug": "ashita",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会社",
-                  "reading": "かいしゃ",
-                  "role": "word",
-                  "vocabulary_slug": "kaisha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行かない",
-                  "reading": "いかない",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "明日[あした]、私[わたし]は会[かい]社[しゃ]に行[い]かないことになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "明日",
-                  "reading": "あした",
-                  "role": "word",
-                  "vocabulary_slug": "ashita",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会社",
-                  "reading": "かいしゃ",
-                  "role": "word",
-                  "vocabulary_slug": "kaisha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "行かない",
-                  "reading": "いかない",
-                  "role": "word",
-                  "vocabulary_slug": "iku-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は明日[あした]、会[かい]社[しゃ]へ行[い]かないことになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
                 {
                   "surface": "明日",
                   "reading": "あした",
@@ -197244,25 +196947,6 @@
                   "in_grammar": true
                 }
               ]
-            },
-            {
-              "furigana": "結[けっ]婚[こん]することになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "結婚する",
-                  "reading": "けっこんする",
-                  "role": "word",
-                  "vocabulary_slug": "kekkon-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
@@ -197489,132 +197173,6 @@
                   "reading": "べんきょうする",
                   "role": "word",
                   "vocabulary_slug": "benkyou-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "大[だい]学[がく]で日本[にほん]語[ご]の勉[べん]強[きょう]をすることになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "大学",
-                  "reading": "だいがく",
-                  "role": "word",
-                  "vocabulary_slug": "daigaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "日本語",
-                  "reading": "にほんご",
-                  "role": "word",
-                  "vocabulary_slug": "nihongo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "勉強",
-                  "reading": "べんきょう",
-                  "role": "word",
-                  "vocabulary_slug": "benkyou-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "する",
-                  "reading": "する",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ことになりました",
-                  "reading": "ことになりました",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は大[だい]学[がく]で日本[にほん]語[ご]の勉[べん]強[きょう]をすることになりました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "大学",
-                  "reading": "だいがく",
-                  "role": "word",
-                  "vocabulary_slug": "daigaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "日本語",
-                  "reading": "にほんご",
-                  "role": "word",
-                  "vocabulary_slug": "nihongo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "勉強",
-                  "reading": "べんきょう",
-                  "role": "word",
-                  "vocabulary_slug": "benkyou-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "する",
-                  "reading": "する",
-                  "role": "other",
                   "in_grammar": false
                 },
                 {
