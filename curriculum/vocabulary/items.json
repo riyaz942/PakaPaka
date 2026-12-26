@@ -8693,18 +8693,17 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "「それは一ですか」「いいえ、私の七です」",
-          "english": "\"Is that a one?\" \"No, that's how I write a seven.\"",
+          "japanese": "「それは一ですか」「いいえ、七です」",
+          "english": "\"Is that a one?\" \"No, it's a seven.\"",
           "sort_order": 0,
           "vocabulary_slugs": [
             "sore",
             "ichi-v",
             "iie",
-            "watashi",
             "nana-v"
           ],
           "word_spans": [
@@ -8717,14 +8716,9 @@
               "vocabulary_slug": "iie",
               "start": 10,
               "end": 13
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 14,
-              "end": 15
             }
           ],
-          "furigana": "「それは一[いち]ですか」「いいえ、私[わたし]の七[なな]です」"
+          "furigana": "「それは一[いち]ですか」「いいえ、七[なな]です」"
         },
         {
           "japanese": "七、八、九、十！どこですか？",
