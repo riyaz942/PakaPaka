@@ -17518,14 +17518,6 @@
           {
             "japanese": "この歌、今もよく歌われる？",
             "kind": "valid"
-          },
-          {
-            "japanese": "この歌は今もよく歌われるの？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今でもこの歌はよく歌われる？",
-            "kind": "valid"
           }
         ]
       },
@@ -17549,27 +17541,30 @@
           {
             "japanese": "私はパンを弟に食べられる。",
             "kind": "valid"
-          },
-          {
-            "japanese": "弟に私のパンを食べられる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私のパンを弟に食べられる。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "友達に来られる。",
-        "english": "A friend comes over on me, and it's a nuisance.",
+        "japanese": "朝早く友達に来られるので、困ります。",
+        "english": "My friend comes over early in the morning, and it's a problem for me.",
         "vocabulary_slugs": [
+          "asa",
+          "hayai-early",
           "tomodachi",
-          "kuru-v"
+          "kuru-v",
+          "komaru"
         ],
         "alternates": [
           {
-            "japanese": "私は友達に来られる。",
+            "japanese": "友達に朝早く来られるので、困ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "朝早く友達に来られるから、困ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は朝早く友達に来られるので、困ります。",
             "kind": "valid"
           }
         ]
@@ -17593,14 +17588,6 @@
           },
           {
             "japanese": "私は魚を猫に取られる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "猫に私の魚を取られる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の魚を猫に取られる。",
             "kind": "valid"
           }
         ]
@@ -17674,10 +17661,6 @@
           {
             "japanese": "名前を呼ばれるまで、私は外で待ちました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "名前を呼ばれるまで、外で待っていました。",
-            "kind": "valid"
           }
         ]
       },
@@ -17702,10 +17685,6 @@
           },
           {
             "japanese": "雨に降られる前に、私は家に帰りました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は雨に降られる前に、家へ帰りました。",
             "kind": "valid"
           }
         ]
@@ -17732,22 +17711,6 @@
           {
             "japanese": "母に色々と言われるから、テストを見せません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "色々母に言われるから、テストを見せません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母に色々なことを言われるから、テストを見せません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母に色々言われるから、私はテストを見せません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母から色々言われるから、テストを見せません。",
-            "kind": "valid"
           }
         ]
       },
@@ -17772,10 +17735,6 @@
           {
             "japanese": "私は夜、赤ちゃんに泣かれるので、大変です。",
             "kind": "valid"
-          },
-          {
-            "japanese": "夜、赤ちゃんに泣かれるので、私は大変です。",
-            "kind": "valid"
           }
         ]
       }
@@ -17783,11 +17742,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "causative": {
@@ -19177,22 +19132,6 @@
           {
             "japanese": "この手紙は母が昨日出したはずです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "母が昨日この手紙を出したはずです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "昨日、母がこの手紙を出したはずです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "この手紙は昨日母が出したはずです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の母は昨日この手紙を出したはずです。",
-            "kind": "valid"
           }
         ]
       },
@@ -19215,14 +19154,6 @@
           },
           {
             "japanese": "先週私たちは旅行するはずでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先週私たちは旅行をするはずでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先週旅行をするはずでした。",
             "kind": "valid"
           }
         ]
@@ -19247,14 +19178,6 @@
           },
           {
             "japanese": "かばんの中に鍵があるはず。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "鍵がかばんの中にあるはずだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "かばんの中に鍵があるはずだ。",
             "kind": "valid"
           }
         ]
@@ -19300,7 +19223,7 @@
       },
       {
         "japanese": "父は今日会社に行かないはずです。",
-        "english": "My father isn't supposed to go to the office today.",
+        "english": "I don't expect my father to go to the office today.",
         "vocabulary_slugs": [
           "chichi",
           "kyou",
@@ -19314,10 +19237,6 @@
           },
           {
             "japanese": "父は今日会社へ行かないはずです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今日父は会社へ行かないはずです。",
             "kind": "valid"
           },
           {
@@ -19355,11 +19274,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hazuganai": {
