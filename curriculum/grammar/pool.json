@@ -21478,6 +21478,22 @@
           {
             "japanese": "友達はこちらに歩いてくる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "こちらへ友達が歩いてくる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "こちらに友達が歩いてくる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の友達がこちらへ歩いてくる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の友達がこちらに歩いてくる。",
+            "kind": "valid"
           }
         ]
       },
@@ -21500,6 +21516,14 @@
           },
           {
             "japanese": "私は駅に歩いていく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "駅に歩いていく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "駅へ歩いていく。",
             "kind": "valid"
           }
         ]
@@ -21539,6 +21563,14 @@
           {
             "japanese": "だんだんと暖かくなってくる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "だんだん暖かくなっていく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "だんだんと暖かくなっていく。",
+            "kind": "valid"
           }
         ]
       },
@@ -21562,6 +21594,14 @@
           },
           {
             "japanese": "これから子供が大きくなっていく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "子供はこれからも大きくなっていく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これからも子供は大きくなっていく。",
             "kind": "valid"
           }
         ]
@@ -21587,6 +21627,10 @@
           {
             "japanese": "彼は毎晩遅く家に帰ってくる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "毎晩遅く帰ってくる。",
+            "kind": "valid"
           }
         ]
       },
@@ -21610,6 +21654,10 @@
           },
           {
             "japanese": "私の母が作ったおにぎりを持っていく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は母の作ったおにぎりを持っていく。",
             "kind": "valid"
           }
         ]
@@ -21679,6 +21727,14 @@
           {
             "japanese": "鳥は山の方に帰っていく。",
             "kind": "valid"
+          },
+          {
+            "japanese": "山の方へ鳥が帰っていく。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "山の方に鳥が帰っていく。",
+            "kind": "valid"
           }
         ]
       }
@@ -21686,7 +21742,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "temo": {
