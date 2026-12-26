@@ -4544,19 +4544,20 @@
         ]
       },
       {
-        "japanese": "どなたと一緒に行きますか。",
-        "english": "Who are you going with?",
+        "japanese": "すみません、この上着はどなたのですか？",
+        "english": "Excuse me, whose jacket is this?",
         "vocabulary_slugs": [
-          "donata",
-          "v-issho",
-          "iku-v"
+          "sumimasen",
+          "kono",
+          "v-uwagi",
+          "donata"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "donna": {
@@ -4571,29 +4572,29 @@
         ]
       },
       {
-        "japanese": "友達はどんな映画を見ますか？",
-        "english": "What kind of movies does your friend watch?",
+        "japanese": "「かばんがありません。」「どんなかばんですか？」",
+        "english": "\"My bag is gone.\" \"What kind of bag is it?\"",
         "vocabulary_slugs": [
-          "tomodachi",
-          "donna",
-          "eiga",
-          "miru-v"
+          "kaban",
+          "aru",
+          "donna"
         ]
       },
       {
-        "japanese": "どんなお茶がおいしいですか？",
-        "english": "What kind of tea is delicious?",
+        "japanese": "赤ちゃんはどんな食べ物を食べますか？",
+        "english": "What kind of food does the baby eat?",
         "vocabulary_slugs": [
+          "akachan",
           "donna",
-          "ocha",
-          "oishii"
+          "tabemono",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dono": {
@@ -4718,11 +4719,13 @@
   "dou": {
     "example_sentences": [
       {
-        "japanese": "お茶はどうですか。",
-        "english": "How about some tea?",
+        "japanese": "すみません、出口へはどう行きますか？",
+        "english": "Excuse me, how do I get to the exit?",
         "vocabulary_slugs": [
-          "ocha",
-          "dou"
+          "sumimasen",
+          "deguchi",
+          "dou",
+          "iku-v"
         ]
       },
       {
@@ -4734,19 +4737,20 @@
         ]
       },
       {
-        "japanese": "この映画はどうですか。",
-        "english": "How is this movie?",
+        "japanese": "先生が来ません。どうしましょう？",
+        "english": "The teacher isn't coming. What should we do?",
         "vocabulary_slugs": [
-          "kono",
-          "eiga",
-          "dou"
+          "sensei",
+          "kuru-v",
+          "dou",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doubutsu": {
@@ -4824,39 +4828,39 @@
   "doushite": {
     "example_sentences": [
       {
-        "japanese": "どうして学校に行かないの？",
-        "english": "Why aren't you going to school?",
+        "japanese": "「パーティーには行きません。」「どうして？」",
+        "english": "\"I'm not going to the party.\" \"How come?\"",
         "vocabulary_slugs": [
-          "doushite",
-          "gakkou-v",
-          "iku-v"
+          "v-paatii",
+          "iku-v",
+          "doushite"
         ]
       },
       {
-        "japanese": "どうしてその映画を見るの？",
-        "english": "Why are you watching that movie?",
+        "japanese": "どうしてテーブルにズボンがあるの？",
+        "english": "Why are there trousers on the table?",
         "vocabulary_slugs": [
           "doushite",
-          "sono",
-          "eiga",
-          "miru-v"
+          "teeburu",
+          "zubon",
+          "aru"
         ]
       },
       {
-        "japanese": "彼はどうして昨日帰ったの？",
-        "english": "Why did he go home yesterday?",
+        "japanese": "彼はどうして名前を変えるんですか？",
+        "english": "Why is he changing his name?",
         "vocabulary_slugs": [
           "kare",
           "doushite",
-          "kinou",
-          "kaeru-v"
+          "namae",
+          "kaeru-change"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doyoubi": {
@@ -10224,35 +10228,42 @@
   "ikaga": {
     "example_sentences": [
       {
-        "japanese": "お茶はいかがですか。",
-        "english": "Would you like some tea?",
+        "japanese": "「コーヒーはいかが？」「はい、ありがとうございます。」",
+        "english": "\"Would you like some coffee?\" \"Yes, thank you.\"",
         "vocabulary_slugs": [
-          "ocha",
+          "koohii",
+          "ikaga",
+          "hai",
+          "v-arigatougozaimasu"
+        ]
+      },
+      {
+        "japanese": "パンを三つ買いました。お一ついかが？",
+        "english": "I bought three pieces of bread. Would you like one?",
+        "vocabulary_slugs": [
+          "pan",
+          "mittsu",
+          "kau-v",
+          "hitotsu",
           "ikaga"
         ]
       },
       {
-        "japanese": "映画はいかがでしたか。",
-        "english": "How was the movie?",
+        "japanese": "「会はいつがいいですか？」「金曜日はいかが？」",
+        "english": "\"When is good for the meeting?\" \"How about Friday?\"",
         "vocabulary_slugs": [
-          "eiga",
-          "ikaga"
-        ]
-      },
-      {
-        "japanese": "この本はいかがですか。",
-        "english": "How about this book?",
-        "vocabulary_slugs": [
-          "kono",
-          "hon",
+          "v-kai-4",
+          "itsu",
+          "ii",
+          "kinyoubi",
           "ikaga"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ikaseru": {
@@ -16800,12 +16811,12 @@
         ]
       },
       {
-        "japanese": "こんな映画は楽しいです。",
-        "english": "This kind of movie is fun.",
+        "japanese": "こんな時間に出かけるんですか？",
+        "english": "You're going out at this hour?",
         "vocabulary_slugs": [
           "konna",
-          "eiga",
-          "tanoshii"
+          "jikan",
+          "dekakeru"
         ]
       },
       {
@@ -16820,9 +16831,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "konnichiwa": {
@@ -23117,12 +23128,13 @@
   "naze": {
     "example_sentences": [
       {
-        "japanese": "なぜ今日忙しいですか。",
-        "english": "Why are you busy today?",
+        "japanese": "なぜドアの後ろにいるのですか？",
+        "english": "Why are you behind the door?",
         "vocabulary_slugs": [
           "naze",
-          "kyou",
-          "isogashii"
+          "doa",
+          "ushiro",
+          "iru-exist"
         ]
       },
       {
@@ -23146,9 +23158,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nedan": {
@@ -39042,10 +39054,12 @@
   "zero": {
     "example_sentences": [
       {
-        "japanese": "お金はゼロです。",
-        "english": "The money is at zero.",
+        "japanese": "三、二、一、ゼロ！",
+        "english": "Three, two, one, zero!",
         "vocabulary_slugs": [
-          "okane",
+          "san-v",
+          "ni-v",
+          "ichi-v",
           "zero"
         ]
       },
@@ -39059,19 +39073,19 @@
         ]
       },
       {
-        "japanese": "今日の友達はゼロです。",
-        "english": "I have zero friends today.",
+        "japanese": "今週、タバコはゼロです。",
+        "english": "I've had zero cigarettes this week.",
         "vocabulary_slugs": [
-          "kyou",
-          "tomodachi",
+          "konshuu",
+          "v-tabako",
           "zero"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "zou": {
@@ -50043,6 +50057,85 @@
           "v-paatii",
           "v-kimono",
           "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tachi-2": {
+    "example_sentences": [
+      {
+        "japanese": "学生たちがホテルに着きました。",
+        "english": "The students have arrived at the hotel.",
+        "vocabulary_slugs": [
+          "gakusei",
+          "v-tachi-2",
+          "hoteru",
+          "v-tsuku-2"
+        ]
+      },
+      {
+        "japanese": "君たち、ここでタバコはだめです。",
+        "english": "Hey, you guys, no smoking here.",
+        "vocabulary_slugs": [
+          "kimi",
+          "v-tachi-2",
+          "koko",
+          "v-tabako",
+          "v-dame"
+        ]
+      },
+      {
+        "japanese": "先生たちも着物を着ますか？",
+        "english": "Are the teachers wearing kimonos too?",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-tachi-2",
+          "v-kimono",
+          "kiru-wear"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aa": {
+    "example_sentences": [
+      {
+        "japanese": "ああ、間違えました。四日ではありません。八日です。",
+        "english": "Ah, I got it wrong. It's not the 4th. It's the 8th.",
+        "vocabulary_slugs": [
+          "v-aa",
+          "machigaeru",
+          "yokka",
+          "youka"
+        ]
+      },
+      {
+        "japanese": "ああ、水がない！",
+        "english": "Ah, there's no water!",
+        "vocabulary_slugs": [
+          "v-aa",
+          "mizu",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "「あの人は誰ですか？」「ああ、日本語の先生です。」",
+        "english": "\"Who's that?\" \"Ah, that's the Japanese teacher.\"",
+        "vocabulary_slugs": [
+          "v-anohito",
+          "dare",
+          "v-aa",
+          "nihongo",
+          "sensei"
         ]
       }
     ],
