@@ -344,37 +344,39 @@
   "aka-color": {
     "example_sentences": [
       {
-        "japanese": "この花は赤いです。",
-        "english": "This flower is red.",
+        "japanese": "先生は間違いを赤で書きます。",
+        "english": "The teacher marks mistakes in red.",
         "vocabulary_slugs": [
-          "kono",
-          "hana-v",
+          "sensei",
+          "v-machigai",
+          "aka-color",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "母の着物は赤です。",
+        "english": "My mother's kimono is red.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-kimono",
           "aka-color"
         ]
       },
       {
-        "japanese": "赤いシャツを買いました。",
-        "english": "I bought a red shirt.",
+        "japanese": "赤と白、どちらがいいですか。",
+        "english": "Which would you like, red or white?",
         "vocabulary_slugs": [
           "aka-color",
-          "shatsu",
-          "kau-v"
-        ]
-      },
-      {
-        "japanese": "あれは赤い帽子です。",
-        "english": "That one over there is a red hat.",
-        "vocabulary_slugs": [
-          "are",
-          "aka-color",
-          "boushi"
+          "shiro-color",
+          "dochira",
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "akachan": {
@@ -1570,28 +1572,29 @@
         ]
       },
       {
-        "japanese": "この家は新しいです。",
-        "english": "This house is new.",
+        "japanese": "そのかばん、新しいですね。",
+        "english": "That bag's new, isn't it?",
         "vocabulary_slugs": [
-          "kono",
-          "ie",
+          "sono",
+          "kaban",
           "atarashii-adj"
         ]
       },
       {
-        "japanese": "新しい映画を見ました。",
-        "english": "I watched a new movie.",
+        "japanese": "新しい先生の名前は何ですか。",
+        "english": "What's the new teacher's name?",
         "vocabulary_slugs": [
           "atarashii-adj",
-          "eiga",
-          "miru-v"
+          "sensei",
+          "namae",
+          "nan"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "atatakai": {
@@ -2037,21 +2040,22 @@
   "beddo": {
     "example_sentences": [
       {
-        "japanese": "私はベッドで寝ます。",
-        "english": "I sleep in bed.",
+        "japanese": "ホテルのベッドは大きいですね。",
+        "english": "The hotel bed is big, isn't it?",
         "vocabulary_slugs": [
-          "watashi",
+          "hoteru",
           "beddo",
-          "neru"
+          "ookii"
         ]
       },
       {
-        "japanese": "このベッドは高いです。",
-        "english": "This bed is expensive.",
+        "japanese": "ベッドのそばに水があります。",
+        "english": "There's some water next to the bed.",
         "vocabulary_slugs": [
-          "kono",
           "beddo",
-          "takai-adj"
+          "v-soba",
+          "mizu",
+          "aru"
         ]
       },
       {
@@ -2066,9 +2070,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "benkyou": {
@@ -4772,38 +4776,40 @@
   "doubutsu": {
     "example_sentences": [
       {
-        "japanese": "公園で動物を見ます。",
-        "english": "I look at the animals in the park.",
-        "vocabulary_slugs": [
-          "kouen",
-          "doubutsu",
-          "miru-v"
-        ]
-      },
-      {
-        "japanese": "この動物は猫ですか。",
-        "english": "Is this animal a cat?",
+        "japanese": "この動物は何を食べますか。",
+        "english": "What does this animal eat?",
         "vocabulary_slugs": [
           "kono",
           "doubutsu",
-          "neko"
+          "nani",
+          "taberu"
         ]
       },
       {
-        "japanese": "妹は動物の本を買います。",
-        "english": "My little sister buys a book about animals.",
+        "japanese": "外に大きい動物がいますよ！",
+        "english": "There's a big animal outside!",
         "vocabulary_slugs": [
-          "imouto",
+          "soto",
+          "ookii",
           "doubutsu",
-          "hon",
-          "kau-v"
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "このアパートは動物がだめです。",
+        "english": "Animals aren't allowed in this apartment building.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-apaato",
+          "doubutsu",
+          "v-dame"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doumo": {
@@ -6907,13 +6913,13 @@
   "gozen": {
     "example_sentences": [
       {
-        "japanese": "今日は午前十時に会います。",
-        "english": "Today we'll meet at ten a.m.",
+        "japanese": "デパートは午前十時からです。",
+        "english": "The department store opens at ten a.m.",
         "vocabulary_slugs": [
-          "kyou",
+          "depaato",
           "gozen",
           "juu-v",
-          "au"
+          "ji-oclock"
         ]
       },
       {
@@ -6927,19 +6933,20 @@
         ]
       },
       {
-        "japanese": "映画は午前九時です。",
-        "english": "The movie is at nine a.m.",
+        "japanese": "水曜日の午前に電話をください。",
+        "english": "Please give me a call on Wednesday morning.",
         "vocabulary_slugs": [
-          "eiga",
+          "suiyoubi",
           "gozen",
-          "kyuu-v"
+          "denwa",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gozonji": {
@@ -25705,30 +25712,30 @@
         ]
       },
       {
-        "japanese": "お姉さんと一緒にご飯を食べます。",
-        "english": "I eat a meal together with older sister.",
+        "japanese": "もしもし、お姉さんはいますか。",
+        "english": "Hello, is your older sister there?",
         "vocabulary_slugs": [
+          "v-moshimoshi",
           "oneesan",
-          "v-issho",
-          "gohan",
-          "taberu"
+          "iru-exist"
         ]
       },
       {
-        "japanese": "お姉さんは明日学校へ行きます。",
-        "english": "Older sister is going to school tomorrow.",
+        "japanese": "今朝、バスで君のお姉さんを見ましたよ。",
+        "english": "I saw your older sister on the bus this morning.",
         "vocabulary_slugs": [
+          "v-konchou",
+          "basu",
+          "kimi",
           "oneesan",
-          "ashita",
-          "gakkou-v",
-          "iku-v"
+          "miru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "onegaishimasu": {
@@ -29311,12 +29318,13 @@
   "shatsu": {
     "example_sentences": [
       {
-        "japanese": "このシャツは高いです。",
-        "english": "This shirt is expensive.",
+        "japanese": "パーティーにはこのシャツを着ます。",
+        "english": "I'm going to wear this shirt to the party.",
         "vocabulary_slugs": [
+          "v-paatii",
           "kono",
           "shatsu",
-          "takai-adj"
+          "kiru-wear"
         ]
       },
       {
@@ -29339,9 +29347,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shi-city": {
@@ -52506,6 +52514,125 @@
           "hito",
           "v-futari",
           "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitotsuki": {
+    "example_sentences": [
+      {
+        "japanese": "新聞は一月いくらですか。",
+        "english": "How much is the newspaper for one month?",
+        "vocabulary_slugs": [
+          "shinbun",
+          "v-hitotsuki",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "兄はこの会社で一月働きました。",
+        "english": "My older brother worked at this company for a month.",
+        "vocabulary_slugs": [
+          "ani",
+          "kono",
+          "kaisha",
+          "v-hitotsuki",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "父はビールを一月やめました。",
+        "english": "My father gave up beer for a month.",
+        "vocabulary_slugs": [
+          "chichi",
+          "biiru",
+          "v-hitotsuki",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jin-4": {
+    "example_sentences": [
+      {
+        "japanese": "日本人もこの日本語を間違えます。",
+        "english": "Even Japanese people get this bit of Japanese wrong.",
+        "vocabulary_slugs": [
+          "nihon",
+          "v-jin-4",
+          "kono",
+          "nihongo",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "すみません、あなたは日本人ですか。",
+        "english": "Excuse me, are you Japanese?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "anata",
+          "nihon",
+          "v-jin-4"
+        ]
+      },
+      {
+        "japanese": "大学にアメリカ人の先生が来ました。",
+        "english": "An American teacher came to the university.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "v-jin-4",
+          "sensei",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ichinichi": {
+    "example_sentences": [
+      {
+        "japanese": "テレビは一日一時間までです。",
+        "english": "TV is limited to one hour a day.",
+        "vocabulary_slugs": [
+          "terebi",
+          "v-ichinichi",
+          "ichi-v",
+          "jikan"
+        ]
+      },
+      {
+        "japanese": "水曜日は一日、大学にいます。",
+        "english": "On Wednesdays I'm at the university all day.",
+        "vocabulary_slugs": [
+          "suiyoubi",
+          "v-ichinichi",
+          "daigaku",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "この本を一日で全部読みましたか。",
+        "english": "Did you read this whole book in one day?",
+        "vocabulary_slugs": [
+          "kono",
+          "hon",
+          "v-ichinichi",
+          "zenbu",
+          "yomu"
         ]
       }
     ],
