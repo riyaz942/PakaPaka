@@ -344,13 +344,12 @@
   "aka-color": {
     "example_sentences": [
       {
-        "japanese": "先生は間違いを赤で書きます。",
-        "english": "The teacher marks mistakes in red.",
+        "japanese": "赤のボールペンはありますか。",
+        "english": "Do you have a red ballpoint pen?",
         "vocabulary_slugs": [
-          "sensei",
-          "v-machigai",
           "aka-color",
-          "kaku"
+          "booru-pen",
+          "aru"
         ]
       },
       {
@@ -4123,12 +4122,13 @@
         ]
       },
       {
-        "japanese": "その電気はどこですか。",
-        "english": "Where is that light?",
+        "japanese": "ここには水も電気もありません。",
+        "english": "There's no water or electricity here.",
         "vocabulary_slugs": [
-          "sono",
+          "koko",
+          "mizu",
           "denki",
-          "doko"
+          "aru"
         ]
       }
     ],
@@ -6935,13 +6935,14 @@
         ]
       },
       {
-        "japanese": "彼は午前にコーヒーを飲みます。",
-        "english": "He drinks coffee in the morning.",
+        "japanese": "明日は午前八時に出かけます。",
+        "english": "I'm heading out at eight a.m. tomorrow.",
         "vocabulary_slugs": [
-          "kare",
+          "ashita",
           "gozen",
-          "koohii",
-          "nomu-v"
+          "hachi-v",
+          "ji-oclock",
+          "dekakeru"
         ]
       },
       {
@@ -8249,11 +8250,12 @@
   "hataraku": {
     "example_sentences": [
       {
-        "japanese": "私は会社で働きます。",
-        "english": "I work at a company.",
+        "japanese": "今日は十時間働きました。",
+        "english": "I worked ten hours today.",
         "vocabulary_slugs": [
-          "watashi",
-          "kaisha",
+          "kyou",
+          "juu-v",
+          "jikan",
           "hataraku"
         ]
       },
@@ -17131,12 +17133,14 @@
         ]
       },
       {
-        "japanese": "彼女のコートを見ます。",
-        "english": "I'm looking at her coat.",
+        "japanese": "兄のコートは、僕にはちょっと大きいです。",
+        "english": "My older brother's coat is a little big on me.",
         "vocabulary_slugs": [
-          "kanojo",
+          "ani",
           "kooto",
-          "miru-v"
+          "boku",
+          "chotto",
+          "ookii"
         ]
       }
     ],
@@ -25747,12 +25751,12 @@
   "oneesan": {
     "example_sentences": [
       {
-        "japanese": "あなたのお姉さんは先生です。",
-        "english": "Your older sister is a teacher.",
+        "japanese": "お姉さんも日本語が分かりますか。",
+        "english": "Does your older sister understand Japanese too?",
         "vocabulary_slugs": [
-          "anata",
           "oneesan",
-          "sensei"
+          "nihongo",
+          "wakaru"
         ]
       },
       {
@@ -25935,12 +25939,13 @@
         ]
       },
       {
-        "japanese": "私は女の人と話します。",
-        "english": "I talk with a woman.",
+        "japanese": "今朝、女の人から電話がありましたよ。",
+        "english": "A woman called this morning.",
         "vocabulary_slugs": [
-          "watashi",
+          "v-konchou",
           "onnanohito",
-          "hanasu-v"
+          "denwa",
+          "aru"
         ]
       },
       {
@@ -29442,13 +29447,14 @@
         ]
       },
       {
-        "japanese": "先月、家族とあの市へ行きました。",
-        "english": "Last month I went to that city with my family.",
+        "japanese": "叔父は毎日、市のバスで会社へ行きます。",
+        "english": "My uncle takes the city bus to work every day.",
         "vocabulary_slugs": [
-          "sengetsu",
-          "kazoku",
-          "ano",
+          "oji",
+          "mainichi",
           "shi-city",
+          "basu",
+          "kaisha",
           "iku-v"
         ]
       }
@@ -53414,13 +53420,13 @@
         ]
       },
       {
-        "japanese": "ビールはやめて、茶を飲みましょう。",
-        "english": "Let's skip the beer and drink tea.",
+        "japanese": "先月、京都の店で茶を買いました。",
+        "english": "Last month I bought some tea at a shop in Kyoto.",
         "vocabulary_slugs": [
-          "biiru",
-          "v-yameru",
+          "sengetsu",
+          "mise",
           "v-cha",
-          "nomu-v"
+          "kau-v"
         ]
       },
       {
@@ -53506,13 +53512,14 @@
         ]
       },
       {
-        "japanese": "風がうるさいから、先に下ってください。",
-        "english": "The wind is really loud, so please head down ahead of me.",
+        "japanese": "時間がないので、タクシーで下ってください。",
+        "english": "There isn't much time, so please take a taxi down.",
         "vocabulary_slugs": [
-          "kaze-wind",
-          "v-urusai",
-          "v-sakini",
-          "v-kudaru"
+          "jikan",
+          "v-nai-2",
+          "takushii",
+          "v-kudaru",
+          "v-kudasai"
         ]
       }
     ],
@@ -54088,13 +54095,14 @@
   "v-yonin": {
     "example_sentences": [
       {
-        "japanese": "すみません、四人です。テーブルはありますか。",
-        "english": "Excuse me, there are four of us. Do you have a table?",
+        "japanese": "大人四人と子供二人でお願いします。",
+        "english": "Four adults and two children, please.",
         "vocabulary_slugs": [
-          "sumimasen",
+          "otona",
           "v-yonin",
-          "teeburu",
-          "aru"
+          "kodomo-v",
+          "v-futari",
+          "onegaishimasu"
         ]
       },
       {
@@ -54265,13 +54273,13 @@
         ]
       },
       {
-        "japanese": "この国の人口は一千万人に上ります。",
-        "english": "This country's population climbs to ten million.",
+        "japanese": "この大学の学生は二万人に上ります。",
+        "english": "This university has as many as twenty thousand students.",
         "vocabulary_slugs": [
           "kono",
-          "v-kuni",
-          "v-jinkou",
-          "sen-v",
+          "daigaku",
+          "gakusei",
+          "ni-v",
           "man-v",
           "nin-counter",
           "v-noboru"
@@ -54815,12 +54823,12 @@
         ]
       },
       {
-        "japanese": "デパートの電気は八時に自動で切れます。",
-        "english": "The lights in the department store go off automatically at eight o'clock.",
+        "japanese": "うちのテレビは十時に自動で切れます。",
+        "english": "Our TV turns off automatically at ten o'clock.",
         "vocabulary_slugs": [
-          "depaato",
-          "denki",
-          "hachi-v",
+          "uchi",
+          "terebi",
+          "juu-v",
           "ji-oclock",
           "v-jidou-2",
           "v-kireru"
