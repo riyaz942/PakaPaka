@@ -9235,40 +9235,36 @@
   "hito": {
     "example_sentences": [
       {
-        "japanese": "あの人は先生です。",
-        "english": "That person is a teacher.",
+        "japanese": "すみません、レストランの人ですか。",
+        "english": "Excuse me, do you work at the restaurant?",
         "vocabulary_slugs": [
-          "ano",
-          "hito",
-          "sensei"
+          "sumimasen",
+          "resutoran",
+          "hito"
         ]
       },
       {
-        "japanese": "私は毎日あの人と話します。",
-        "english": "I talk with that person every day.",
+        "japanese": "あれは人ですか、かばんですか。",
+        "english": "Is that a person over there, or a bag?",
         "vocabulary_slugs": [
-          "watashi",
-          "mainichi",
-          "ano",
+          "are",
           "hito",
-          "hanasu-v"
+          "kaban"
         ]
       },
       {
-        "japanese": "公園でいい人に会います。",
-        "english": "I meet a nice person at the park.",
+        "japanese": "カメラの人は山田さんです。",
+        "english": "The person with the camera is Yamada.",
         "vocabulary_slugs": [
-          "kouen",
-          "ii",
-          "hito",
-          "au"
+          "kamera",
+          "hito"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hitori-de": {
@@ -9974,37 +9970,38 @@
   "ichi-v": {
     "example_sentences": [
       {
-        "japanese": "本を一つ買います。",
-        "english": "I'll buy one book.",
+        "japanese": "「それは何ですか」「日本語の一です」",
+        "english": "\"What's that?\" \"It's 'one' in Japanese.\"",
         "vocabulary_slugs": [
-          "hon",
-          "ichi-v",
-          "kau-v"
+          "sore",
+          "nan",
+          "nihongo",
+          "ichi-v"
         ]
       },
       {
-        "japanese": "お茶を一つ飲みます。",
-        "english": "I'll drink one tea.",
+        "japanese": "テーブルは一です。どうぞ。",
+        "english": "You're at table one. Go right ahead.",
         "vocabulary_slugs": [
-          "ocha",
+          "teeburu",
           "ichi-v",
-          "nomu-v"
+          "douzo"
         ]
       },
       {
-        "japanese": "映画を一つ見ます。",
-        "english": "I'll watch one movie.",
+        "japanese": "それは一ではありません。ボールペンです。",
+        "english": "That's not a \"one\". That's a ballpoint pen.",
         "vocabulary_slugs": [
-          "eiga",
+          "sore",
           "ichi-v",
-          "miru-v"
+          "booru-pen"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ichiban": {
@@ -22342,19 +22339,19 @@
         ]
       },
       {
-        "japanese": "彼の名前を忘れました。",
-        "english": "I forgot his name.",
+        "japanese": "それは私の名前ではありません。",
+        "english": "That's not my name.",
         "vocabulary_slugs": [
-          "kare",
-          "namae",
-          "wasureru"
+          "sore",
+          "watashi",
+          "namae"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nami": {
@@ -23387,36 +23384,39 @@
   "ni-v": {
     "example_sentences": [
       {
-        "japanese": "二時に起きる。",
-        "english": "I get up at two.",
+        "japanese": "「かばんは一ですか」「いいえ、二です」",
+        "english": "\"Are the bags at number one?\" \"No, number two.\"",
         "vocabulary_slugs": [
-          "ni-v",
-          "okiru"
+          "kaban",
+          "ichi-v",
+          "iie",
+          "ni-v"
         ]
       },
       {
-        "japanese": "パンを二つ買う。",
-        "english": "I buy two loaves of bread.",
+        "japanese": "トイレのドアは二です。",
+        "english": "The restroom is door number two.",
         "vocabulary_slugs": [
-          "pan",
-          "ni-v",
-          "kau-v"
+          "toire",
+          "doa",
+          "ni-v"
         ]
       },
       {
-        "japanese": "友達と二時に遊ぶ。",
-        "english": "I hang out with a friend at two.",
+        "japanese": "これは日本語二のノートです。",
+        "english": "This is my notebook for Japanese 2.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "kore",
+          "nihongo",
           "ni-v",
-          "asobu"
+          "nooto"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nichi-day": {
@@ -23671,37 +23671,37 @@
   "nihon": {
     "example_sentences": [
       {
-        "japanese": "私は日本が好きです。",
-        "english": "I like Japan.",
+        "japanese": "「これは日本ですか」「いいえ、日本はそれです」",
+        "english": "\"Is this Japan?\" \"No, Japan is that one.\"",
         "vocabulary_slugs": [
-          "watashi",
+          "kore",
           "nihon",
-          "suki"
+          "iie",
+          "sore"
         ]
       },
       {
-        "japanese": "兄は日本に住んでいます。",
-        "english": "My older brother lives in Japan.",
+        "japanese": "はじめまして。日本の佐藤です。",
+        "english": "Nice to meet you. I'm Sato, from Japan.",
         "vocabulary_slugs": [
-          "ani",
-          "nihon",
-          "sumu"
+          "hajimemashite",
+          "nihon"
         ]
       },
       {
-        "japanese": "日本の食べ物はおいしいです。",
-        "english": "Japanese food is delicious.",
+        "japanese": "あなたのカメラは日本のカメラですか。",
+        "english": "Is your camera a Japanese one?",
         "vocabulary_slugs": [
-          "nihon",
-          "tabemono",
-          "oishii"
+          "anata",
+          "kamera",
+          "nihon"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nihongo": {
@@ -24550,37 +24550,36 @@
   "ocha": {
     "example_sentences": [
       {
-        "japanese": "毎朝お茶を飲みます。",
-        "english": "I drink tea every morning.",
+        "japanese": "「コーヒーですか、お茶ですか」「お茶、ください」",
+        "english": "\"Coffee or tea?\" \"Tea, please.\"",
         "vocabulary_slugs": [
-          "maiasa",
+          "koohii",
           "ocha",
-          "nomu-v"
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "このお茶はおいしいです。",
-        "english": "This tea is delicious.",
+        "japanese": "これは何のお茶ですか。",
+        "english": "What kind of tea is this?",
         "vocabulary_slugs": [
-          "kono",
-          "ocha",
-          "oishii"
+          "kore",
+          "nan",
+          "ocha"
         ]
       },
       {
-        "japanese": "友達とお茶を買いました。",
-        "english": "I bought tea with a friend.",
+        "japanese": "田中さん、お茶どうぞ。",
+        "english": "Tanaka, have some tea.",
         "vocabulary_slugs": [
-          "tomodachi",
           "ocha",
-          "kau-v"
+          "douzo"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ochiru": {
@@ -27929,38 +27928,37 @@
   "san-v": {
     "example_sentences": [
       {
-        "japanese": "私は三時に起きます。",
-        "english": "I wake up at three.",
+        "japanese": "三、二、一、はい！",
+        "english": "Three, two, one, now!",
         "vocabulary_slugs": [
-          "watashi",
           "san-v",
-          "okiru"
+          "ni-v",
+          "ichi-v",
+          "hai"
         ]
       },
       {
-        "japanese": "友達が三人来ます。",
-        "english": "Three friends are coming.",
+        "japanese": "レストランは三ですか。ありがとう。",
+        "english": "The restaurant is number three? Thank you.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "resutoran",
           "san-v",
-          "kuru-v"
+          "arigatou"
         ]
       },
       {
-        "japanese": "今日は映画を三つ見ます。",
-        "english": "I'm watching three movies today.",
+        "japanese": "日本語の三は「さん」です。",
+        "english": "\"Three\" in Japanese is \"san\".",
         "vocabulary_slugs": [
-          "kyou",
-          "eiga",
-          "san-v",
-          "miru-v"
+          "nihongo",
+          "san-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sandoicchi": {
@@ -28888,38 +28886,37 @@
   "sensei": {
     "example_sentences": [
       {
-        "japanese": "先生は学校に行きます。",
-        "english": "The teacher goes to school.",
+        "japanese": "先生、それは私のペンです。",
+        "english": "Teacher, that's my pen.",
         "vocabulary_slugs": [
           "sensei",
-          "gakkou-v",
-          "iku-v"
-        ]
-      },
-      {
-        "japanese": "私は先生に聞きました。",
-        "english": "I asked the teacher.",
-        "vocabulary_slugs": [
+          "sore",
           "watashi",
-          "sensei",
-          "kiku-v"
+          "pen"
         ]
       },
       {
-        "japanese": "あの先生はいい人です。",
-        "english": "That teacher is a good person.",
+        "japanese": "日本語の先生は鈴木先生です。",
+        "english": "The Japanese teacher is Suzuki.",
         "vocabulary_slugs": [
-          "ano",
-          "sensei",
-          "ii",
-          "hito"
+          "nihongo",
+          "sensei"
+        ]
+      },
+      {
+        "japanese": "すみません、私は先生ではありません。",
+        "english": "Sorry, I'm not the teacher.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "watashi",
+          "sensei"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "senshuu": {
