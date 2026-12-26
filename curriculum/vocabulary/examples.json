@@ -12967,23 +12967,23 @@
   "kaishain": {
     "example_sentences": [
       {
-        "japanese": "会社員の友達とお茶を飲みます。",
-        "english": "I drink tea with my friend who's a company employee.",
+        "japanese": "来月から、彼も会社員ですね。",
+        "english": "From next month, he'll be a company employee too, won't he?",
         "vocabulary_slugs": [
-          "kaishain",
-          "tomodachi",
-          "ocha",
-          "nomu-v"
+          "raigetsu",
+          "kare",
+          "kaishain"
         ]
       },
       {
-        "japanese": "明日、会社員の兄に会います。",
-        "english": "Tomorrow I'm meeting my older brother, who's a company employee.",
+        "japanese": "会社員も学生も、このバスで帰ります。",
+        "english": "Company employees and students alike go home on this bus.",
         "vocabulary_slugs": [
-          "ashita",
           "kaishain",
-          "ani",
-          "au"
+          "gakusei",
+          "kono",
+          "basu",
+          "kaeru-v"
         ]
       },
       {
@@ -12996,9 +12996,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaite-ageru": {
@@ -29869,39 +29869,40 @@
   "shinbun-sha": {
     "example_sentences": [
       {
-        "japanese": "兄は新聞社で働いています。",
-        "english": "My older brother works at a newspaper company.",
+        "japanese": "新聞社から母に電話がありました。",
+        "english": "My mother got a phone call from the newspaper company.",
         "vocabulary_slugs": [
-          "ani",
           "shinbun-sha",
-          "hataraku"
+          "haha",
+          "denwa",
+          "aru"
         ]
       },
       {
-        "japanese": "姉はその新聞社で働きたいです。",
-        "english": "My older sister wants to work at that newspaper company.",
-        "vocabulary_slugs": [
-          "ane",
-          "sono",
-          "shinbun-sha",
-          "hataraku"
-        ]
-      },
-      {
-        "japanese": "新聞社の人が学校に来ました。",
-        "english": "Someone from the newspaper company came to the school.",
+        "japanese": "新聞社の人には何も話しません。",
+        "english": "I won't tell the newspaper people anything.",
         "vocabulary_slugs": [
           "shinbun-sha",
           "hito",
-          "gakkou-v",
-          "kuru-v"
+          "nani-mo",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "この新聞社はコーヒーがただです。",
+        "english": "Coffee is free at this newspaper company.",
+        "vocabulary_slugs": [
+          "kono",
+          "shinbun-sha",
+          "koohii",
+          "v-tada"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shinchou": {
@@ -36056,37 +36057,38 @@
   "ugoku": {
     "example_sentences": [
       {
-        "japanese": "この時計は動きません。",
-        "english": "This clock doesn't move.",
+        "japanese": "今朝からカメラが動きません。",
+        "english": "My camera hasn't been working since this morning.",
         "vocabulary_slugs": [
-          "kono",
-          "tokei",
+          "v-konchou",
+          "kamera",
           "ugoku"
         ]
       },
       {
-        "japanese": "電車が動きました。",
-        "english": "The train started moving.",
+        "japanese": "赤ちゃんの手が動きました。",
+        "english": "The baby's hand moved.",
         "vocabulary_slugs": [
-          "densha",
+          "akachan",
+          "te-v",
           "ugoku"
         ]
       },
       {
-        "japanese": "猫がベッドの上で動いています。",
-        "english": "The cat is moving around on the bed.",
+        "japanese": "後ろのバスが先に動きました。",
+        "english": "The bus behind us moved first.",
         "vocabulary_slugs": [
-          "neko",
-          "beddo",
-          "ue",
+          "ushiro",
+          "basu",
+          "v-sakini",
           "ugoku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ukabu": {
@@ -52137,6 +52139,248 @@
           "v-kodomotachi",
           "v-paatii",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zenin": {
+    "example_sentences": [
+      {
+        "japanese": "明日の会は、全員来ますか。",
+        "english": "Is everyone coming to tomorrow's meeting?",
+        "vocabulary_slugs": [
+          "ashita",
+          "v-kai-4",
+          "v-zenin",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "学生全員の名前を書きました。",
+        "english": "I wrote down the names of all the students.",
+        "vocabulary_slugs": [
+          "gakusei",
+          "v-zenin",
+          "namae",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "子供たちは全員、バスにいます。",
+        "english": "The children are all on the bus.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "v-zenin",
+          "basu",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-in": {
+    "example_sentences": [
+      {
+        "japanese": "先生、全員ここにいます。",
+        "english": "Teacher, everyone is here.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-zenin",
+          "v-in",
+          "koko",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "会社員の父は、毎晩十時に帰ります。",
+        "english": "My father, who is a company employee, gets home at ten every night.",
+        "vocabulary_slugs": [
+          "kaishain",
+          "v-in",
+          "chichi",
+          "maiban",
+          "juu-v",
+          "ji-oclock",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "今晩の食事は、全員で三万円です。",
+        "english": "Tonight's meal is thirty thousand yen for all of us.",
+        "vocabulary_slugs": [
+          "v-konban",
+          "shokuji",
+          "v-zenin",
+          "v-in",
+          "san-v",
+          "man-v",
+          "en-money"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koudou": {
+    "example_sentences": [
+      {
+        "japanese": "あの人の行動はちょっと変です。",
+        "english": "That person's behavior is a little strange.",
+        "vocabulary_slugs": [
+          "v-anohito",
+          "v-koudou",
+          "chotto",
+          "v-hen-2"
+        ]
+      },
+      {
+        "japanese": "明日はみんなで行動しましょう。",
+        "english": "Let's all stick together tomorrow.",
+        "vocabulary_slugs": [
+          "ashita",
+          "minna",
+          "v-koudou",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "彼の行動で、会社が変わりました。",
+        "english": "His actions changed the company.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-koudou",
+          "kaisha",
+          "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bu": {
+    "example_sentences": [
+      {
+        "japanese": "この部の先生は、朝からうるさいです。",
+        "english": "The teacher in charge of this club is loud from first thing in the morning.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-bu",
+          "sensei",
+          "asa",
+          "v-urusai"
+        ]
+      },
+      {
+        "japanese": "新聞部は毎週、ニュースを書きます。",
+        "english": "The newspaper club writes up the news every week.",
+        "vocabulary_slugs": [
+          "shinbun",
+          "v-bu",
+          "maishuu",
+          "nyuusu",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "大学でどの部にいましたか。",
+        "english": "Which club were you in at university?",
+        "vocabulary_slugs": [
+          "daigaku",
+          "dono",
+          "v-bu",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gakubu": {
+    "example_sentences": [
+      {
+        "japanese": "どの学部に入学しますか。",
+        "english": "Which faculty are you going to enter?",
+        "vocabulary_slugs": [
+          "dono",
+          "v-gakubu",
+          "nyuugaku-suru"
+        ]
+      },
+      {
+        "japanese": "この大学に医学部はありません。",
+        "english": "This university doesn't have a medical school.",
+        "vocabulary_slugs": [
+          "kono",
+          "daigaku",
+          "v-igaku",
+          "v-gakubu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "兄と僕は大学も学部も違います。",
+        "english": "My older brother and I are at different universities and in different faculties.",
+        "vocabulary_slugs": [
+          "ani",
+          "boku",
+          "daigaku",
+          "v-gakubu",
+          "v-chigau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nansai": {
+    "example_sentences": [
+      {
+        "japanese": "あの着物の女の人は何歳ですか。",
+        "english": "How old is that woman in the kimono?",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kimono",
+          "v-onna",
+          "hito",
+          "v-nansai"
+        ]
+      },
+      {
+        "japanese": "ビールは何歳からですか。",
+        "english": "How old do you have to be to drink beer?",
+        "vocabulary_slugs": [
+          "biiru",
+          "v-nansai"
+        ]
+      },
+      {
+        "japanese": "お兄さんとは何歳違いますか。",
+        "english": "How many years apart are you and your older brother?",
+        "vocabulary_slugs": [
+          "oniisan",
+          "v-nansai",
+          "v-chigau"
         ]
       }
     ],
