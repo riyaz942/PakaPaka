@@ -14517,6 +14517,10 @@
           {
             "japanese": "私たちは歩きながら話します。",
             "kind": "valid"
+          },
+          {
+            "japanese": "歩きながら、私たちは話します。",
+            "kind": "valid"
           }
         ]
       },
@@ -14536,6 +14540,14 @@
           {
             "japanese": "私はテレビを見ながら食べます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "テレビを見ながら、私は食べます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "テレビを見てから、私は食べます。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -14559,6 +14571,10 @@
           {
             "japanese": "私は音楽を聞きながら勉強をします。",
             "kind": "valid"
+          },
+          {
+            "japanese": "音楽を聞きながら、私は勉強します。",
+            "kind": "valid"
           }
         ]
       },
@@ -14579,6 +14595,14 @@
           {
             "japanese": "私は病院で本を読みながら待ちました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は本を読みながら病院で待ちました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "病院で私は本を読みながら待ちました。",
+            "kind": "valid"
           }
         ]
       },
@@ -14593,6 +14617,10 @@
         "alternates": [
           {
             "japanese": "私は歌いながら服を洗いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "歌いながら、私は服を洗いました。",
             "kind": "valid"
           }
         ]
@@ -14612,6 +14640,18 @@
           },
           {
             "japanese": "運転をしながら電話はかけません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "運転しながら電話をかけません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は運転しながら電話をかけません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "運転をしながら電話をかけません。",
             "kind": "valid"
           }
         ]
@@ -14648,6 +14688,10 @@
           {
             "japanese": "私は泣きながら手紙を書きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "泣きながら、私は手紙を書きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -14669,6 +14713,18 @@
           {
             "japanese": "私の母はラジオを聞きながら料理します。",
             "kind": "valid"
+          },
+          {
+            "japanese": "ラジオを聞きながら母は料理します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ラジオを聞きながら母は料理をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の母はラジオを聞きながら料理をします。",
+            "kind": "valid"
           }
         ]
       }
@@ -14676,7 +14732,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "janai-desu-ka": {
@@ -15714,6 +15774,10 @@
           {
             "japanese": "私は昼ご飯を作ったのに、弟はもう食べていました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私が昼ご飯を作ったのに、弟はもう食べていました。",
+            "kind": "valid"
           }
         ]
       },
@@ -15735,6 +15799,18 @@
           {
             "japanese": "兄は料理が上手なのに、料理をあまり作りません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "兄は料理が上手なのに、あまり料理を作りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "料理が上手なのに、兄はあまり料理を作りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の兄は料理が上手なのに、あまり作りません。",
+            "kind": "valid"
           }
         ]
       },
@@ -15752,6 +15828,14 @@
           {
             "japanese": "今日は日曜日なのに、父は会社に行きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日は日曜日なのに、私の父は会社へ行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日は日曜日なのに、私の父は会社に行きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -15764,6 +15848,12 @@
           "yasui-adj",
           "ryouri",
           "oishii"
+        ],
+        "alternates": [
+          {
+            "japanese": "安いのに、この店は料理がおいしいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15778,6 +15868,18 @@
         "alternates": [
           {
             "japanese": "近いのに、どうしてタクシーに乗るのですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どうして近いのに、タクシーに乗るんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "近いのに、どうしてあなたはタクシーに乗るんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "近いのに、あなたはどうしてタクシーに乗るんですか。",
             "kind": "valid"
           }
         ]
@@ -15799,6 +15901,14 @@
           {
             "japanese": "私は毎日勉強したのに、全然分かりません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は毎日勉強をしたのに、全然分かりません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日勉強したのに、私は全然分かりません。",
+            "kind": "valid"
           }
         ]
       },
@@ -15816,6 +15926,14 @@
           {
             "japanese": "薬を飲んだのに、歯がまだ痛いです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は薬を飲んだのに、まだ歯が痛いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は薬を飲んだのに、歯がまだ痛いです。",
+            "kind": "valid"
           }
         ]
       },
@@ -15832,6 +15950,10 @@
           {
             "japanese": "風が強いのに、海で泳ぐのですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "風が強いのに、あなたは海で泳ぐんですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -15843,6 +15965,12 @@
           "hako",
           "chiisai",
           "omoi"
+        ],
+        "alternates": [
+          {
+            "japanese": "小さいのに、この箱は重いです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15858,6 +15986,10 @@
           {
             "japanese": "私は電車に乗ったのに、会議に遅れました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車に乗ったのに、私は会議に遅れました。",
+            "kind": "valid"
           }
         ]
       }
@@ -15865,7 +15997,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "souda-hearsay": {
