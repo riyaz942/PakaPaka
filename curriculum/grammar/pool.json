@@ -67,6 +67,10 @@
           {
             "japanese": "あなたの名前は何ですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたのお名前は何ですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -104,13 +108,22 @@
           "kaban",
           "kore"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あなたのかばんはこれですか。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "desu": {
@@ -170,7 +183,12 @@
           "hai",
           "gakusei"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "はい、私は学生です。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "どうぞ、お茶です。",
@@ -183,6 +201,10 @@
           {
             "japanese": "お茶です。どうぞ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "どうぞ、これはお茶です。",
+            "kind": "valid"
           }
         ]
       },
@@ -193,7 +215,16 @@
           "iie",
           "mizu"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "いいえ、これは水です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いいえ、それは水です。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "先生でした。",
@@ -209,13 +240,26 @@
         "vocabulary_slugs": [
           "resutoran"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それはレストランでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれはレストランでした。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "dewa-arimasen": {
@@ -310,6 +354,22 @@
           {
             "japanese": "私は学生じゃないです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は学生ではないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学生じゃありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学生じゃないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学生ではないです。",
+            "kind": "valid"
           }
         ]
       },
@@ -353,6 +413,22 @@
           },
           {
             "japanese": "いいえ、先生ではないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いいえ、私は先生ではありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いいえ、私は先生じゃありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いいえ、私は先生じゃないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いいえ、私は先生ではないです。",
             "kind": "valid"
           }
         ]
@@ -421,6 +497,38 @@
           {
             "japanese": "コーヒーではないです。お茶です。",
             "kind": "valid"
+          },
+          {
+            "japanese": "それはコーヒーではありません。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それはコーヒーじゃありません。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それはコーヒーじゃないです。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それはコーヒーではないです。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これはコーヒーではありません。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これはコーヒーじゃありません。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これはコーヒーじゃないです。お茶です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これはコーヒーではないです。お茶です。",
+            "kind": "valid"
           }
         ]
       },
@@ -444,6 +552,22 @@
           {
             "japanese": "あれは人ではないです。何ですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あれは人ではありません。あれは何ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれは人じゃありません。あれは何ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれは人じゃないです。あれは何ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれは人ではないです。あれは何ですか。",
+            "kind": "valid"
           }
         ]
       }
@@ -451,7 +575,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "masu": {
@@ -2058,6 +2186,10 @@
           {
             "japanese": "これはあなたのですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "これがあなたのですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -2113,7 +2245,12 @@
           "nihongo",
           "sensei"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それは日本語の先生でした。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "それは何の本ですか。",
@@ -2132,7 +2269,12 @@
           "resutoran",
           "toire"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それはレストランのトイレでした。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "私のはボールペンです。",
@@ -2141,7 +2283,12 @@
           "watashi",
           "booru-pen"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "ボールペンが私のです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "トイレのドアはこれですか。",
@@ -2155,6 +2302,10 @@
           {
             "japanese": "これはトイレのドアですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "これがトイレのドアですか。",
+            "kind": "valid"
           }
         ]
       }
@@ -2162,7 +2313,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "no-nominalizer": {
@@ -4719,7 +4874,16 @@
         "vocabulary_slugs": [
           "nan"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それは何ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これは何ですか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "これですか。",
@@ -4735,7 +4899,12 @@
         "vocabulary_slugs": [
           "gakusei"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あなたは学生ですか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "すみません、トイレですか。",
@@ -4744,7 +4913,16 @@
           "sumimasen",
           "toire"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "すみません、これはトイレですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "すみません、ここはトイレですか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "日本語ですか。",
@@ -4752,7 +4930,16 @@
         "vocabulary_slugs": [
           "nihongo"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それは日本語ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これは日本語ですか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "あなたでしたか。",
@@ -4768,7 +4955,16 @@
         "vocabulary_slugs": [
           "ocha"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それはお茶でしたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これはお茶でしたか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "日本でしたか。",
@@ -4792,13 +4988,30 @@
         "vocabulary_slugs": [
           "hito"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それは人ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これは人ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あれは人ですか。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "te-kudasai": {
