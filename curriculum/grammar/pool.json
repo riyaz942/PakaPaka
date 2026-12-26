@@ -23975,6 +23975,14 @@
           {
             "japanese": "私は忙しいから、行かない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "忙しいから、私は行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忙しいので、私は行かない。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -23997,6 +24005,14 @@
           },
           {
             "japanese": "静かですから、私はここが好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここは静かだから、好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここは静かですから、好きです。",
             "kind": "valid"
           }
         ]
@@ -24022,6 +24038,18 @@
           {
             "japanese": "今日は寒いから、私は家にいます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "寒いですから、今日は家にいます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日は寒いですから、私は家にいます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日寒いから、家にいます。",
+            "kind": "valid"
           }
         ]
       },
@@ -24045,6 +24073,30 @@
           {
             "japanese": "頭が痛いから、私は休みます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は頭が痛いから、休みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は頭が痛いので、休みます。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は頭が痛いですから、休みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は頭が痛いですので、休みます。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "頭が痛いですから、私は休みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "頭が痛いですので、私は休みます。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -24055,7 +24107,12 @@
           "abunai",
           "hashiru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "走らないで、危ないから。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "雨が降ったから、出かけなかった。",
@@ -24076,6 +24133,14 @@
           },
           {
             "japanese": "雨が降ったので、私は出かけなかった。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は雨が降ったから、出かけなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は雨が降ったので、出かけなかった。",
             "kind": "other_grammar"
           }
         ]
@@ -24102,6 +24167,54 @@
           {
             "japanese": "この本が面白いから、また読みたいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "面白いから、この本をまた読みたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "面白いので、この本をまた読みたいです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "面白いから、またこの本を読みたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "面白いので、またこの本を読みたいです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "この本は面白いから、私はまた読みたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この本は面白いので、私はまた読みたいです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "面白いですから、この本をまた読みたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "面白いですので、この本をまた読みたいです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "面白いですから、またこの本を読みたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "面白いですので、またこの本を読みたいです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "面白いから、この本がまた読みたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "面白いので、この本がまた読みたいです。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -24126,6 +24239,30 @@
           {
             "japanese": "熱があるから、私は学校を休みます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は熱があるから、学校を休みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は熱があるので、学校を休みます。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は熱がありますから、学校を休みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は熱がありますので、学校を休みます。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "熱がありますから、私は学校を休みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "熱がありますので、私は学校を休みます。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -24160,6 +24297,10 @@
           {
             "japanese": "暑いから、私が窓を開けましょうか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "暑いですから、私が窓を開けましょうか。",
+            "kind": "valid"
           }
         ]
       }
@@ -24167,7 +24308,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "kawarini": {
@@ -25058,6 +25203,26 @@
           {
             "japanese": "電車が雪のため止まりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車は雪のため、止まりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "雪のため、電車は止まりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車は雪のために止まりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車が雪のために止まりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "雪のために、電車は止まりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -25075,6 +25240,14 @@
           {
             "japanese": "雨が降ったために、川の水が増えました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "川の水は、雨が降ったため、増えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "川の水は、雨が降ったために増えました。",
+            "kind": "valid"
           }
         ]
       },
@@ -25090,6 +25263,30 @@
         "alternates": [
           {
             "japanese": "台風のために、電車が遅れています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "台風のため、電車は遅れています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車は台風のため、遅れています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車が台風のため、遅れています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "台風のために、電車は遅れています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車は台風のために遅れています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車が台風のために遅れています。",
             "kind": "valid"
           }
         ]
@@ -25113,6 +25310,22 @@
           },
           {
             "japanese": "私は風邪のため、学校を休みました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学校を風邪のため、休みました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は風邪のために、学校を休みました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "風邪のために、私は学校を休みました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学校を風邪のために休みました。",
             "kind": "valid"
           }
         ]
@@ -25139,6 +25352,26 @@
           {
             "japanese": "この部屋が暗いため、よく見えません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この部屋は暗いため、私はよく見えません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋は暗いので、私はよく見えません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "この部屋が暗いために、よく見えません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋が暗いため、私はよく見えません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋が暗いので、私はよく見えません。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -25159,6 +25392,30 @@
           {
             "japanese": "仕事が忙しいので、旅行をやめました。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は仕事が忙しいため、旅行をやめました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は仕事が忙しいので、旅行をやめました。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "仕事が忙しいため、私は旅行をやめました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "仕事が忙しいので、私は旅行をやめました。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は仕事が忙しいために、旅行をやめました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "仕事が忙しいために、私は旅行をやめました。",
+            "kind": "valid"
           }
         ]
       },
@@ -25174,6 +25431,14 @@
         "alternates": [
           {
             "japanese": "天気が悪いため、服が乾きません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "服は、天気が悪いため、乾きません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "服は、天気が悪いために乾きません。",
             "kind": "valid"
           }
         ]
@@ -25193,6 +25458,18 @@
           },
           {
             "japanese": "電車が遅れたため、私は会議に遅れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は電車が遅れたため、会議に遅れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は電車が遅れたために、会議に遅れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車が遅れたために、私は会議に遅れました。",
             "kind": "valid"
           }
         ]
@@ -25218,6 +25495,50 @@
           {
             "japanese": "道が狭いので、バスが来ません。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "道が狭いために、バスは来ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "道が狭いため、ここにバスは来ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "道が狭いので、ここにバスは来ません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "道が狭いため、ここにはバスが来ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "道が狭いので、ここにはバスが来ません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "道が狭いため、バスはここに来ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "道が狭いので、バスはここに来ません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "道が狭いため、バスがここに来ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "道が狭いので、バスがここに来ません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "バスは、道が狭いため、来ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "バスは、道が狭いので、来ません。",
+            "kind": "other_grammar"
           }
         ]
       }
@@ -25225,7 +25546,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "kagiri": {
@@ -26099,7 +26424,16 @@
           "hanashi",
           "wakaru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "先生のお話は分かりやすいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生は話が分かりやすいです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "このペンは書きにくいですね。",
@@ -26109,7 +26443,12 @@
           "pen",
           "kaku"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "このペンは書きにくいですよね。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "冬は朝起きにくいです。",
@@ -26123,6 +26462,10 @@
           {
             "japanese": "冬の朝は起きにくいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は冬は朝起きにくいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -26134,7 +26477,12 @@
           "hashi-chopsticks",
           "tsukau"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "そのお箸は使いやすいですか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "昨日買ったかばんは持ちやすいです。",
@@ -26177,6 +26525,14 @@
           {
             "japanese": "分かりにくいので、この地図は使いません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "分かりにくいので、この地図を使いません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "分かりにくいので、私はこの地図を使いません。",
+            "kind": "valid"
           }
         ]
       },
@@ -26204,7 +26560,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tsutsu-aru": {
