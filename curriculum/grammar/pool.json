@@ -23325,6 +23325,10 @@
           {
             "japanese": "私の姉は外国の大学に入ることになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "外国の大学に姉が入ることになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -23348,6 +23352,10 @@
           },
           {
             "japanese": "新しい会社で来月から働くことになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しい会社で来月から働くことになりました。",
             "kind": "valid"
           }
         ]
@@ -23395,6 +23403,18 @@
           {
             "japanese": "明日、会社へ行かないことになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は明日会社に行かないことになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は明日会社へ行かないことになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日私は会社に行かないことになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -23419,6 +23439,14 @@
           {
             "japanese": "会議が毎週月曜日にあることになっている。",
             "kind": "valid"
+          },
+          {
+            "japanese": "毎週の月曜日に会議があることになっている。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議は毎週月曜日にあることになっている。",
+            "kind": "valid"
           }
         ]
       },
@@ -23440,6 +23468,10 @@
           },
           {
             "japanese": "私たち、結婚をすることになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "結婚することになりました。",
             "kind": "valid"
           }
         ]
@@ -23464,6 +23496,18 @@
           {
             "japanese": "私は日本語を大学で勉強することになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "大学で日本語の勉強をすることになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は大学で日本語の勉強をすることになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "大学で私は日本語を勉強することになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -23487,6 +23531,10 @@
           {
             "japanese": "晩ご飯を作ることになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "晩ご飯は私が作ることになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -23502,6 +23550,10 @@
           {
             "japanese": "会議で誰が話すことになりましたか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "会議では誰が話すことになりましたか。",
+            "kind": "valid"
           }
         ]
       }
@@ -23509,7 +23561,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mono": {
