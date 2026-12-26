@@ -11182,5 +11182,50 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-bokutachi": {
+    "meaning_mnemonic": "In the thicket where everyone hides, the only one I can point to is <kanji form=\"僕\">me</kanji>. Then my friends step out and stand next to me, so now I point at all of us and say <vocabulary form=\"僕たち\">we</vocabulary>.",
+    "description": "Casual, and mostly said by boys and men about their own group. In a formal setting, a more neutral word for the group is safer.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-sonoato": {
+    "meaning_mnemonic": "The <kanji form=\"後\">after</kanji> kanji and the <vocabulary form=\"その後\">after that</vocabulary> word mean the same thing. The extra その is only the “that”: it points back at the event you just talked about.",
+    "reading_mnemonic": "You already know that 後 alone is あと, so put その in front of it and <vocabulary form=\"その後\">after that</vocabulary> is <reading>そのあと</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-akiraka": {
+    "meaning_mnemonic": "This word is the <kanji form=\"明\">bright</kanji> kanji used for facts, because a fact in bright light is <vocabulary form=\"明らか\">clear</vocabulary> to everyone. It is a な adjective, so put な before the noun it describes.",
+    "reading_mnemonic": "The sun and the moon are both lit, so the watchman finally sees where his lost keys hang and sighs, “<reading>A key rack, ah</reading>.” It was <vocabulary form=\"明らか\">clear</vocabulary> to everyone else all week: <reading>あきらか</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-gaku-2": {
+    "meaning_mnemonic": "The <kanji form=\"学\">learning</kanji> kanji and the <vocabulary form=\"学\">learning</vocabulary> word are exactly the same, so you already know this one.",
+    "description": "On its own, 学 is a formal word for the knowledge or education that a person has. It is not the everyday word for doing your studies.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-sonotoki": {
+    "meaning_mnemonic": "Take the <kanji form=\"時\">time</kanji> kanji, point at one moment in your story with その, and you have <vocabulary form=\"その時\">at that time</vocabulary>. The kanji still means exactly what you learned.",
+    "reading_mnemonic": "Nothing new to hear here: 時 is still とき, as when you learned it alone, and <vocabulary form=\"その時\">at that time</vocabulary> is <reading>そのとき</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
