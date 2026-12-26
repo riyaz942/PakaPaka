@@ -568,7 +568,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -594,14 +594,12 @@
           "furigana": "あなたは学[がく]生[せい]ですか。"
         },
         {
-          "japanese": "あなたと一緒に映画を見ます。",
-          "english": "I'll watch a movie with you.",
+          "japanese": "あなたですか。はじめまして。",
+          "english": "So it's you! Nice to meet you.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "anata",
-            "v-issho",
-            "eiga",
-            "miru-v"
+            "hajimemashite"
           ],
           "word_spans": [
             {
@@ -610,52 +608,34 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "v-issho",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "eiga",
+              "vocabulary_slug": "hajimemashite",
               "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 10,
-              "end": 13,
-              "surface_form": "見ます",
-              "inflection": "masu"
+              "end": 13
             }
           ],
-          "furigana": "あなたと一[いっ]緒[しょ]に映[えい]画[が]を見[み]ます。"
+          "furigana": "あなたですか。はじめまして。"
         },
         {
-          "japanese": "あなたは今日忙しいですか。",
-          "english": "Are you busy today?",
+          "japanese": "いいえ、あなたです。",
+          "english": "No, it's you.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "anata",
-            "kyou",
-            "isogashii"
+            "iie",
+            "anata"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "anata",
+              "vocabulary_slug": "iie",
               "start": 0,
               "end": 3
             },
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "anata",
               "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "isogashii",
-              "start": 6,
-              "end": 9
+              "end": 7
             }
           ],
-          "furigana": "あなたは今日[きょう]忙[いそが]しいですか。"
+          "furigana": "いいえ、あなたです。"
         }
       ],
       "level": 1
@@ -692,54 +672,58 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "それはおいしいです。",
-          "english": "That one is delicious.",
+          "japanese": "これですか、それですか。",
+          "english": "Is it this one or that one?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "sore",
-            "oishii"
+            "kore",
+            "sore"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sore",
+              "vocabulary_slug": "kore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "oishii",
-              "start": 3,
-              "end": 7
+              "vocabulary_slug": "sore",
+              "start": 6,
+              "end": 8
             }
           ],
-          "furigana": "それはおいしいです。"
+          "furigana": "これですか、それですか。"
         },
         {
-          "japanese": "それを買います。",
-          "english": "I'll buy that one.",
+          "japanese": "はい、それです。ありがとう。",
+          "english": "Yes, that's the one. Thank you.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "hai",
             "sore",
-            "kau-v"
+            "arigatou"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sore",
+              "vocabulary_slug": "hai",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "kau-v",
+              "vocabulary_slug": "sore",
               "start": 3,
-              "end": 7,
-              "surface_form": "買います",
-              "inflection": "masu"
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "arigatou",
+              "start": 8,
+              "end": 13
             }
           ],
-          "furigana": "それを買[か]います。"
+          "furigana": "はい、それです。ありがとう。"
         },
         {
           "japanese": "それは私の本です。",
@@ -796,88 +780,80 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "毎朝コーヒーを飲みます。",
-          "english": "I drink coffee every morning.",
+          "japanese": "それ、コーヒーですか。",
+          "english": "Is that coffee?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "maiasa",
-            "koohii",
-            "nomu-v"
+            "sore",
+            "koohii"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "maiasa",
+              "vocabulary_slug": "sore",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "koohii",
-              "start": 2,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "nomu-v",
-              "start": 7,
-              "end": 11,
-              "surface_form": "飲みます",
-              "inflection": "masu"
+              "start": 3,
+              "end": 7
             }
           ],
-          "furigana": "毎[まい]朝[あさ]コーヒーを飲[の]みます。"
+          "furigana": "それ、コーヒーですか。"
         },
         {
-          "japanese": "このコーヒーはおいしいです。",
-          "english": "This coffee is delicious.",
+          "japanese": "こんにちは。コーヒーください。",
+          "english": "Hello. A coffee, please.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kono",
+            "konnichiwa",
             "koohii",
-            "oishii"
+            "v-kudasai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "konnichiwa",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "koohii",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 10,
+              "end": 14
+            }
+          ],
+          "furigana": "こんにちは。コーヒーください。"
+        },
+        {
+          "japanese": "はい、コーヒーです。",
+          "english": "Here's your coffee.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "hai",
+            "koohii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hai",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "koohii",
-              "start": 2,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "oishii",
-              "start": 7,
-              "end": 11
+              "start": 3,
+              "end": 7
             }
           ],
-          "furigana": "このコーヒーはおいしいです。"
-        },
-        {
-          "japanese": "コーヒーはいくらですか。",
-          "english": "How much is the coffee?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "koohii",
-            "ikura"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "koohii",
-              "start": 0,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "ikura",
-              "start": 5,
-              "end": 8
-            }
-          ],
-          "furigana": "コーヒーはいくらですか。"
+          "furigana": "はい、コーヒーです。"
         }
       ],
       "level": 1
@@ -909,6 +885,92 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "これ、ください。",
+          "english": "I'll take this one, please.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kore",
+            "v-kudasai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 3,
+              "end": 7
+            }
+          ],
+          "furigana": "これ、ください。"
+        },
+        {
+          "japanese": "「これですか」「はい、それください」",
+          "english": "\"This one?\" \"Yes, that one, please.\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kore",
+            "hai",
+            "sore",
+            "v-kudasai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "hai",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "sore",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 13,
+              "end": 17
+            }
+          ],
+          "furigana": "「これですか」「はい、それください」"
+        },
+        {
+          "japanese": "すみません、ペンください。",
+          "english": "Excuse me, could I have a pen, please?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sumimasen",
+            "pen",
+            "v-kudasai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "pen",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 8,
+              "end": 12
+            }
+          ],
+          "furigana": "すみません、ペンください。"
+        }
+      ],
       "level": 1
     },
     {
@@ -936,85 +998,20 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "私は毎日水を飲みます。",
-          "english": "I drink water every day.",
+          "japanese": "これは水ですか。",
+          "english": "Is this water?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
-            "mainichi",
-            "mizu",
-            "nomu-v"
+            "kore",
+            "mizu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "mainichi",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "mizu",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "nomu-v",
-              "start": 6,
-              "end": 10,
-              "surface_form": "飲みます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "私[わたし]は毎[まい]日[にち]水[みず]を飲[の]みます。"
-        },
-        {
-          "japanese": "この水はおいしいです。",
-          "english": "This water tastes good.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "kono",
-            "mizu",
-            "oishii"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kono",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "mizu",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "oishii",
-              "start": 4,
-              "end": 8
-            }
-          ],
-          "furigana": "この水[みず]はおいしいです。"
-        },
-        {
-          "japanese": "彼女は水を買いました。",
-          "english": "She bought water.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "kanojo",
-            "mizu",
-            "kau-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kanojo",
+              "vocabulary_slug": "kore",
               "start": 0,
               "end": 2
             },
@@ -1022,16 +1019,59 @@
               "vocabulary_slug": "mizu",
               "start": 3,
               "end": 4
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 5,
-              "end": 10,
-              "surface_form": "買いました",
-              "inflection": "masu"
             }
           ],
-          "furigana": "彼[かの]女[じょ]は水[みず]を買[か]いました。"
+          "furigana": "これは水[みず]ですか。"
+        },
+        {
+          "japanese": "水、ください。ありがとう。",
+          "english": "Water, please. Thank you.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "mizu",
+            "v-kudasai",
+            "arigatou"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "mizu",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "arigatou",
+              "start": 7,
+              "end": 12
+            }
+          ],
+          "furigana": "水[みず]、ください。ありがとう。"
+        },
+        {
+          "japanese": "水です。どうぞ。",
+          "english": "Here's some water. Go ahead.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "mizu",
+            "douzo"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "mizu",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "douzo",
+              "start": 4,
+              "end": 7
+            }
+          ],
+          "furigana": "水[みず]です。どうぞ。"
         }
       ],
       "level": 1
@@ -1062,86 +1102,86 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "毎日本を読みます。",
-          "english": "I read books every day.",
+          "japanese": "それ、あなたの本ですか。",
+          "english": "Is that your book?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "mainichi",
-            "hon",
-            "yomu"
+            "sore",
+            "anata",
+            "hon"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "yomu",
-              "start": 4,
-              "end": 8,
-              "surface_form": "読みます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "毎[まい]日本[にほん]を読[よ]みます。"
-        },
-        {
-          "japanese": "店で本を買いました。",
-          "english": "I bought a book at the shop.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "mise",
-            "hon",
-            "kau-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "mise",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "買いました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "店[みせ]で本[ほん]を買[か]いました。"
-        },
-        {
-          "japanese": "この本は難しいです。",
-          "english": "This book is difficult.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "kono",
-            "hon",
-            "muzukashii"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "sore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "hon",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "anata",
+              "start": 3,
+              "end": 6
             },
             {
-              "vocabulary_slug": "muzukashii",
-              "start": 4,
-              "end": 7
+              "vocabulary_slug": "hon",
+              "start": 7,
+              "end": 8
             }
           ],
-          "furigana": "この本[ほん]は難[むずか]しいです。"
+          "furigana": "それ、あなたの本[ほん]ですか。"
+        },
+        {
+          "japanese": "「カメラですか」「いいえ、本です」",
+          "english": "\"Is it a camera?\" \"No, it's a book.\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kamera",
+            "iie",
+            "hon"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kamera",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 13,
+              "end": 14
+            }
+          ],
+          "furigana": "「カメラですか」「いいえ、本[ほん]です」"
+        },
+        {
+          "japanese": "本ですか。ありがとう。",
+          "english": "A book? Thank you!",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "hon",
+            "arigatou"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hon",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "arigatou",
+              "start": 5,
+              "end": 10
+            }
+          ],
+          "furigana": "本[ほん]ですか。ありがとう。"
         }
       ],
       "level": 1
@@ -1178,104 +1218,88 @@
       },
       "example_sentences": [
         {
-          "japanese": "私は明日、友達と映画を見ます。",
-          "english": "I will watch a movie with my friend tomorrow.",
+          "japanese": "はじめまして。私、田中です。",
+          "english": "Nice to meet you. I'm Tanaka.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
-            "ashita",
-            "tomodachi",
-            "eiga",
-            "miru-v"
+            "hajimemashite",
+            "watashi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "hajimemashite",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "ashita",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "tomodachi",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "eiga",
-              "start": 8,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 11,
-              "end": 14,
-              "surface_form": "見ます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "私[わたし]は明日[あした]、友[とも]達[だち]と映[えい]画[が]を見[み]ます。"
-        },
-        {
-          "japanese": "私の部屋は寒いです。",
-          "english": "My room is cold.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "watashi",
-            "heya",
-            "samui"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "watashi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "heya",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "samui",
-              "start": 5,
-              "end": 7
-            }
-          ],
-          "furigana": "私[わたし]の部屋[へや]は寒[さむ]いです。"
-        },
-        {
-          "japanese": "私はコーヒーを飲みません。",
-          "english": "I don't drink coffee.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "watashi",
-            "koohii",
-            "nomu-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "watashi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "koohii",
-              "start": 2,
               "end": 6
             },
             {
-              "vocabulary_slug": "nomu-v",
+              "vocabulary_slug": "watashi",
               "start": 7,
-              "end": 12,
-              "surface_form": "飲みません",
-              "inflection": "masu"
+              "end": 8
             }
           ],
-          "furigana": "私[わたし]はコーヒーを飲[の]みません。"
+          "furigana": "はじめまして。私[わたし]、田中[たなか]です。"
+        },
+        {
+          "japanese": "「あなたですか」「はい、私です」",
+          "english": "\"Is that you?\" \"Yes, it's me.\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "anata",
+            "hai",
+            "watashi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "anata",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hai",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "watashi",
+              "start": 12,
+              "end": 13
+            }
+          ],
+          "furigana": "「あなたですか」「はい、私[わたし]です」"
+        },
+        {
+          "japanese": "すみません、それ、私のコーヒーです。",
+          "english": "Excuse me, that's my coffee.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sumimasen",
+            "sore",
+            "watashi",
+            "koohii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "sore",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "watashi",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "koohii",
+              "start": 11,
+              "end": 15
+            }
+          ],
+          "furigana": "すみません、それ、私[わたし]のコーヒーです。"
         }
       ],
       "level": 1
@@ -1311,83 +1335,80 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "明日は何時に行きますか？",
-          "english": "What time are you going tomorrow?",
+          "japanese": "はい、何ですか。",
+          "english": "Yes, what is it?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "ashita",
-            "nan",
-            "iku-v"
+            "hai",
+            "nan"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ashita",
+              "vocabulary_slug": "hai",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "iku-v",
-              "start": 6,
-              "end": 10,
-              "surface_form": "行きます",
-              "inflection": "masu"
+              "vocabulary_slug": "nan",
+              "start": 3,
+              "end": 4
             }
           ],
-          "furigana": "明日[あした]は何[なん]時[じ]に行[い]きますか？"
+          "furigana": "はい、何[なん]ですか。"
         },
         {
-          "japanese": "友達は何人来ますか？",
-          "english": "How many friends are coming?",
+          "japanese": "それ、何ですか。水ですか。",
+          "english": "What's that? Is it water?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "tomodachi",
+            "sore",
             "nan",
-            "kuru-v"
+            "mizu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "sore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "kuru-v",
-              "start": 5,
-              "end": 8,
-              "surface_form": "来ます",
-              "inflection": "masu"
+              "vocabulary_slug": "nan",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "mizu",
+              "start": 8,
+              "end": 9
             }
           ],
-          "furigana": "友[とも]達[だち]は何[なん]人[にん]来[き]ますか？"
+          "furigana": "それ、何[なん]ですか。水[みず]ですか。"
         },
         {
-          "japanese": "本を何冊買いますか？",
-          "english": "How many books will you buy?",
+          "japanese": "何の本ですか。",
+          "english": "What kind of book is it?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "hon",
             "nan",
-            "kau-v"
+            "hon"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "nan",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 8,
-              "surface_form": "買います",
-              "inflection": "masu"
+              "vocabulary_slug": "hon",
+              "start": 2,
+              "end": 3
             }
           ],
-          "furigana": "本[ほん]を何[なん]冊[さつ]買[か]いますか？"
+          "furigana": "何[なん]の本[ほん]ですか。"
         }
       ],
       "level": 1
@@ -1416,7 +1437,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -1442,56 +1463,48 @@
           "furigana": "私[わたし]は学[がく]生[せい]です。"
         },
         {
-          "japanese": "彼は学生ですか。",
-          "english": "Is he a student?",
+          "japanese": "「先生ですか」「いいえ、学生です」",
+          "english": "\"Are you a teacher?\" \"No, I'm a student.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kare",
+            "sensei",
+            "iie",
             "gakusei"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
-              "start": 0,
-              "end": 1
+              "vocabulary_slug": "sensei",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 8,
+              "end": 11
             },
             {
               "vocabulary_slug": "gakusei",
-              "start": 2,
-              "end": 4
+              "start": 12,
+              "end": 14
             }
           ],
-          "furigana": "彼[かれ]は学[がく]生[せい]ですか。"
+          "furigana": "「先[せん]生[せい]ですか」「いいえ、学[がく]生[せい]です」"
         },
         {
-          "japanese": "学生は本を読みます。",
-          "english": "The student reads a book.",
+          "japanese": "山田さんは学生ですか。",
+          "english": "Is Yamada a student?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "gakusei",
-            "hon",
-            "yomu"
+            "gakusei"
           ],
           "word_spans": [
             {
               "vocabulary_slug": "gakusei",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "yomu",
               "start": 5,
-              "end": 9,
-              "surface_form": "読みます",
-              "inflection": "masu"
+              "end": 7
             }
           ],
-          "furigana": "学[がく]生[せい]は本[ほん]を読[よ]みます。"
+          "furigana": "山田[やまだ]さんは学[がく]生[せい]ですか。"
         }
       ],
       "level": 1

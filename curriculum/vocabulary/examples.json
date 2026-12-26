@@ -719,29 +719,26 @@
         ]
       },
       {
-        "japanese": "あなたと一緒に映画を見ます。",
-        "english": "I'll watch a movie with you.",
+        "japanese": "あなたですか。はじめまして。",
+        "english": "So it's you! Nice to meet you.",
         "vocabulary_slugs": [
           "anata",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "hajimemashite"
         ]
       },
       {
-        "japanese": "あなたは今日忙しいですか。",
-        "english": "Are you busy today?",
+        "japanese": "いいえ、あなたです。",
+        "english": "No, it's you.",
         "vocabulary_slugs": [
-          "anata",
-          "kyou",
-          "isogashii"
+          "iie",
+          "anata"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ane": {
@@ -6209,27 +6206,26 @@
         ]
       },
       {
-        "japanese": "彼は学生ですか。",
-        "english": "Is he a student?",
+        "japanese": "「先生ですか」「いいえ、学生です」",
+        "english": "\"Are you a teacher?\" \"No, I'm a student.\"",
         "vocabulary_slugs": [
-          "kare",
+          "sensei",
+          "iie",
           "gakusei"
         ]
       },
       {
-        "japanese": "学生は本を読みます。",
-        "english": "The student reads a book.",
+        "japanese": "山田さんは学生ですか。",
+        "english": "Is Yamada a student?",
         "vocabulary_slugs": [
-          "gakusei",
-          "hon",
-          "yomu"
+          "gakusei"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gakusha": {
@@ -9506,37 +9502,36 @@
   "hon": {
     "example_sentences": [
       {
-        "japanese": "毎日本を読みます。",
-        "english": "I read books every day.",
+        "japanese": "それ、あなたの本ですか。",
+        "english": "Is that your book?",
         "vocabulary_slugs": [
-          "mainichi",
-          "hon",
-          "yomu"
+          "sore",
+          "anata",
+          "hon"
         ]
       },
       {
-        "japanese": "店で本を買いました。",
-        "english": "I bought a book at the shop.",
+        "japanese": "「カメラですか」「いいえ、本です」",
+        "english": "\"Is it a camera?\" \"No, it's a book.\"",
         "vocabulary_slugs": [
-          "mise",
-          "hon",
-          "kau-v"
+          "kamera",
+          "iie",
+          "hon"
         ]
       },
       {
-        "japanese": "この本は難しいです。",
-        "english": "This book is difficult.",
+        "japanese": "本ですか。ありがとう。",
+        "english": "A book? Thank you!",
         "vocabulary_slugs": [
-          "kono",
           "hon",
-          "muzukashii"
+          "arigatou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hon-counter": {
@@ -16818,36 +16813,35 @@
   "koohii": {
     "example_sentences": [
       {
-        "japanese": "毎朝コーヒーを飲みます。",
-        "english": "I drink coffee every morning.",
+        "japanese": "それ、コーヒーですか。",
+        "english": "Is that coffee?",
         "vocabulary_slugs": [
-          "maiasa",
-          "koohii",
-          "nomu-v"
+          "sore",
+          "koohii"
         ]
       },
       {
-        "japanese": "このコーヒーはおいしいです。",
-        "english": "This coffee is delicious.",
+        "japanese": "こんにちは。コーヒーください。",
+        "english": "Hello. A coffee, please.",
         "vocabulary_slugs": [
-          "kono",
+          "konnichiwa",
           "koohii",
-          "oishii"
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "コーヒーはいくらですか。",
-        "english": "How much is the coffee?",
+        "japanese": "はい、コーヒーです。",
+        "english": "Here's your coffee.",
         "vocabulary_slugs": [
-          "koohii",
-          "ikura"
+          "hai",
+          "koohii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koori": {
@@ -20783,38 +20777,35 @@
   "mizu": {
     "example_sentences": [
       {
-        "japanese": "私は毎日水を飲みます。",
-        "english": "I drink water every day.",
+        "japanese": "これは水ですか。",
+        "english": "Is this water?",
         "vocabulary_slugs": [
-          "watashi",
-          "mainichi",
-          "mizu",
-          "nomu-v"
+          "kore",
+          "mizu"
         ]
       },
       {
-        "japanese": "この水はおいしいです。",
-        "english": "This water tastes good.",
+        "japanese": "水、ください。ありがとう。",
+        "english": "Water, please. Thank you.",
         "vocabulary_slugs": [
-          "kono",
           "mizu",
-          "oishii"
+          "v-kudasai",
+          "arigatou"
         ]
       },
       {
-        "japanese": "彼女は水を買いました。",
-        "english": "She bought water.",
+        "japanese": "水です。どうぞ。",
+        "english": "Here's some water. Go ahead.",
         "vocabulary_slugs": [
-          "kanojo",
           "mizu",
-          "kau-v"
+          "douzo"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mizuumi": {
@@ -22405,37 +22396,35 @@
   "nan": {
     "example_sentences": [
       {
-        "japanese": "明日は何時に行きますか？",
-        "english": "What time are you going tomorrow?",
+        "japanese": "はい、何ですか。",
+        "english": "Yes, what is it?",
         "vocabulary_slugs": [
-          "ashita",
-          "nan",
-          "iku-v"
+          "hai",
+          "nan"
         ]
       },
       {
-        "japanese": "友達は何人来ますか？",
-        "english": "How many friends are coming?",
+        "japanese": "それ、何ですか。水ですか。",
+        "english": "What's that? Is it water?",
         "vocabulary_slugs": [
-          "tomodachi",
+          "sore",
           "nan",
-          "kuru-v"
+          "mizu"
         ]
       },
       {
-        "japanese": "本を何冊買いますか？",
-        "english": "How many books will you buy?",
+        "japanese": "何の本ですか。",
+        "english": "What kind of book is it?",
         "vocabulary_slugs": [
-          "hon",
           "nan",
-          "kau-v"
+          "hon"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nana-v": {
@@ -31425,19 +31414,20 @@
   "sore": {
     "example_sentences": [
       {
-        "japanese": "それはおいしいです。",
-        "english": "That one is delicious.",
+        "japanese": "これですか、それですか。",
+        "english": "Is it this one or that one?",
         "vocabulary_slugs": [
-          "sore",
-          "oishii"
+          "kore",
+          "sore"
         ]
       },
       {
-        "japanese": "それを買います。",
-        "english": "I'll buy that one.",
+        "japanese": "はい、それです。ありがとう。",
+        "english": "Yes, that's the one. Thank you.",
         "vocabulary_slugs": [
+          "hai",
           "sore",
-          "kau-v"
+          "arigatou"
         ]
       },
       {
@@ -31451,9 +31441,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sorede": {
@@ -36957,39 +36947,37 @@
   "watashi": {
     "example_sentences": [
       {
-        "japanese": "私は明日、友達と映画を見ます。",
-        "english": "I will watch a movie with my friend tomorrow.",
+        "japanese": "はじめまして。私、田中です。",
+        "english": "Nice to meet you. I'm Tanaka.",
         "vocabulary_slugs": [
-          "watashi",
-          "ashita",
-          "tomodachi",
-          "eiga",
-          "miru-v"
+          "hajimemashite",
+          "watashi"
         ]
       },
       {
-        "japanese": "私の部屋は寒いです。",
-        "english": "My room is cold.",
+        "japanese": "「あなたですか」「はい、私です」",
+        "english": "\"Is that you?\" \"Yes, it's me.\"",
         "vocabulary_slugs": [
-          "watashi",
-          "heya",
-          "samui"
+          "anata",
+          "hai",
+          "watashi"
         ]
       },
       {
-        "japanese": "私はコーヒーを飲みません。",
-        "english": "I don't drink coffee.",
+        "japanese": "すみません、それ、私のコーヒーです。",
+        "english": "Excuse me, that's my coffee.",
         "vocabulary_slugs": [
+          "sumimasen",
+          "sore",
           "watashi",
-          "koohii",
-          "nomu-v"
+          "koohii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "gemini-web",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "watashitachi": {
@@ -48406,6 +48394,42 @@
     ],
     "_meta": {
       "generator_model": "codex (content plan, Task 4)",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kudasai": {
+    "example_sentences": [
+      {
+        "japanese": "これ、ください。",
+        "english": "I'll take this one, please.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "「これですか」「はい、それください」",
+        "english": "\"This one?\" \"Yes, that one, please.\"",
+        "vocabulary_slugs": [
+          "kore",
+          "hai",
+          "sore",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "すみません、ペンください。",
+        "english": "Excuse me, could I have a pen, please?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "pen",
+          "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
