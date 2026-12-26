@@ -30633,6 +30633,10 @@
           {
             "japanese": "動物は女の子に限らず、男の子も好きです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "動物が好きなのは女の子に限らず、男の子もです。",
+            "kind": "valid"
           }
         ]
       },
@@ -30644,7 +30648,16 @@
           "kaishain",
           "gakusei"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "忙しいのは会社員に限らず、学生もです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会社員に限らず、学生たちも忙しいです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "大人に限らず、子供も病気になります。",
@@ -30655,7 +30668,16 @@
           "otona",
           "kodomo-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "大人に限らず、子供でも病気になります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "病気になるのは大人に限らず、子供もです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "この問題は日本に限らず、世界の問題です。",
@@ -30666,7 +30688,12 @@
           "nihon",
           "sekai"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "日本に限らず、この問題は世界の問題です。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "夏に限らず、冬もこの海に来る人が多い。",
@@ -30692,6 +30719,34 @@
           {
             "japanese": "夏に限らず、冬もこの海へ来る人が多い。",
             "kind": "valid"
+          },
+          {
+            "japanese": "夏に限らず、冬もこの海へ来る人は多い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夏に限らず、冬でもこの海に来る人が多い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夏に限らず、冬でもこの海に来る人は多い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夏に限らず、冬にもこの海に来る人が多い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夏に限らず、この海は冬も来る人が多い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この海は夏に限らず、冬も来る人が多い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この海には夏に限らず、冬も人が多く来る。",
+            "kind": "valid"
           }
         ]
       },
@@ -30708,6 +30763,18 @@
         "alternates": [
           {
             "japanese": "週末に限らず、先週は毎日雨が降った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先週、週末に限らず、毎日雨が降った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先週は週末に限らず、雨が毎日降った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "週末に限らず、先週は雨が毎日降った。",
             "kind": "valid"
           }
         ]
@@ -30732,6 +30799,22 @@
           {
             "japanese": "若い人に限らず、みんながその歌を知っていますか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "若い人に限らず、みんなその歌を知っていますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その歌を若い人に限らず、みんなが知っていますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "若い人に限らず、その歌はみんなが知っていますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "若い人に限らず、その歌をみんなが知っていますか。",
+            "kind": "valid"
           }
         ]
       },
@@ -30749,6 +30832,10 @@
           {
             "japanese": "彼女はお酒に限らず、甘い飲み物も飲まない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "お酒に限らず、甘い飲み物も彼女は飲まない。",
+            "kind": "valid"
           }
         ]
       }
@@ -30756,7 +30843,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ippou-de": {
@@ -30784,6 +30875,14 @@
           {
             "japanese": "便利である一方で、値段が高いです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "便利である一方で、値段は高いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それは便利な一方で、値段が高いです。",
+            "kind": "valid"
           }
         ]
       },
@@ -30801,6 +30900,10 @@
           {
             "japanese": "兄がよく働く一方で、弟はあまり働かない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の兄はよく働く一方で、弟はあまり働かない。",
+            "kind": "valid"
           }
         ]
       },
@@ -30816,6 +30919,22 @@
         "alternates": [
           {
             "japanese": "部屋は広いのに、駅から遠いです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "その部屋は広い一方で、駅から遠いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その部屋は広いのに、駅から遠いです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "部屋は広い一方で、駅が遠いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部屋は広いのに、駅が遠いです。",
             "kind": "other_grammar"
           }
         ]
@@ -30842,6 +30961,10 @@
           {
             "japanese": "兄は料理が上手である一方で、妹は料理が下手です。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の兄は料理が上手な一方で、妹は下手です。",
+            "kind": "valid"
           }
         ]
       },
@@ -30857,6 +30980,10 @@
         "alternates": [
           {
             "japanese": "安い一方で、その店は汚いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その店は、安い一方で汚くもあります。",
             "kind": "valid"
           }
         ]
@@ -30876,6 +31003,10 @@
           },
           {
             "japanese": "優しい一方で、姉は厳しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "姉は優しい一方で、厳しくもあります。",
             "kind": "valid"
           }
         ]
@@ -30901,6 +31032,14 @@
           {
             "japanese": "先週が忙しかったのに、今週は暇です。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "先週忙しかった一方で、今週は暇です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先週忙しかったのに、今週は暇です。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -30924,6 +31063,18 @@
           },
           {
             "japanese": "この町は静かである一方で、不便なんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この町は静かである一方で、不便ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "静かな一方で、この町は不便なんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "静かな一方で、この町は不便ですか。",
             "kind": "valid"
           }
         ]
@@ -30949,7 +31100,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nitotte": {
@@ -30990,6 +31145,10 @@
           {
             "japanese": "私にとって、この映画は面白い。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この映画は僕にとって面白い。",
+            "kind": "valid"
           }
         ]
       },
@@ -31005,6 +31164,22 @@
         "alternates": [
           {
             "japanese": "日本語の勉強は私にとって大変だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私にとって、日本語を勉強するのは大変だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語を勉強するのは私にとって大変だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私にとって、日本語を勉強することは大変だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語を勉強することは私にとって大変だ。",
             "kind": "valid"
           }
         ]
@@ -31038,6 +31213,10 @@
           {
             "japanese": "先生にとっても、この問題は難しかった。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この問題は、先生にとってさえ難しかった。",
+            "kind": "valid"
           }
         ]
       },
@@ -31059,6 +31238,22 @@
           {
             "japanese": "いい先生はあなたにとってどんな人ですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "いい先生とは、あなたにとってどんな人ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたにとって、いい先生というのはどんな人ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたにとって、どんな人がいい先生ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どんな人があなたにとっていい先生ですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -31074,6 +31269,14 @@
         "alternates": [
           {
             "japanese": "父にとって、この荷物は重くない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この荷物は私の父にとって重くない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の父にとって、この荷物は重くない。",
             "kind": "valid"
           }
         ]
@@ -31110,6 +31313,14 @@
           {
             "japanese": "外国人にとっては、日本語の名前は覚えにくい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "外国人にとって、日本語の名前を覚えるのは難しい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "外国人にとって、日本語の名前は覚えるのが難しい。",
+            "kind": "valid"
           }
         ]
       }
@@ -31117,7 +31328,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nikanshite": {
@@ -33131,7 +33346,36 @@
           "totemo",
           "muzukashii"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "試験が易しいと思った。ところが、とても難しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "試験は易しいと思っていた。ところが、とても難しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "試験は易しいだろうと思った。ところが、とても難しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "試験は易しいと思った。ところが、試験はとても難しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は試験は易しいと思った。ところが、とても難しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は試験が易しいと思った。ところが、とても難しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "試験が易しいと思っていた。ところが、とても難しかった。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "新しい靴を買った。とても安かった。ところが、すぐに壊れた。",
@@ -33149,6 +33393,30 @@
           {
             "japanese": "新しい靴を買った。とても安かった。ところが、すぐ壊れた。",
             "kind": "valid"
+          },
+          {
+            "japanese": "新しい靴を買った。靴はとても安かった。ところが、すぐに壊れた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しい靴を買った。とても安かった。ところが、すぐに壊れた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しい靴を買った。とても安かった。ところが、すぐに壊れてしまった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しい靴を買った。とても安かった。ところが、すぐ壊れてしまった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しい靴を買った。とても安かった。ところが、靴はすぐに壊れた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しい靴を買った。とても安かった。ところが、すぐ壊れた。",
+            "kind": "valid"
           }
         ]
       },
@@ -33165,6 +33433,26 @@
         "alternates": [
           {
             "japanese": "新しいレストランに行った。ところが、料理がおいしくなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しいレストランへ行った。ところが、料理はおいしくなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しいレストランへ行った。ところが、料理がおいしくなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しいレストランに行った。ところが、料理はおいしくなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しいレストランへ行った。ところが、料理はおいしくなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しいレストランに行った。ところが、料理がおいしくなかった。",
             "kind": "valid"
           }
         ]
@@ -33190,6 +33478,30 @@
           {
             "japanese": "駅で友達を待った。ところが、友達が来なかった。",
             "kind": "valid"
+          },
+          {
+            "japanese": "駅で友達を待っていた。ところが、友達は来なかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達を駅で待っていた。ところが、友達は来なかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は駅で友達を待った。ところが、友達は来なかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は友達を駅で待った。ところが、友達は来なかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達を駅で待った。ところが、来なかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "駅で友達を待った。ところが、来なかった。",
+            "kind": "valid"
           }
         ]
       },
@@ -33203,7 +33515,20 @@
           "kyou",
           "yasashii-n4"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私の兄はいつも厳しい。ところが、今日は優しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "いつも兄は厳しい。ところが、今日は優しかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄はいつも厳しい。ところが、今日の兄は優しかった。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "手紙を送った。ところが、届かなかった。",
@@ -33213,7 +33538,20 @@
           "okuru",
           "todoku-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "手紙を送った。ところが、手紙は届かなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は手紙を送った。ところが、届かなかった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は手紙を送った。ところが、手紙は届かなかった。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "店に行った。ところが、財布を忘れていた。",
@@ -33228,6 +33566,26 @@
         "alternates": [
           {
             "japanese": "店へ行った。ところが、財布を忘れていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お店に行った。ところが、財布を忘れていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お店へ行った。ところが、財布を忘れていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は店に行った。ところが、財布を忘れていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は店へ行った。ところが、財布を忘れていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店に行った。ところが、私は財布を忘れていた。",
             "kind": "valid"
           }
         ]
@@ -33248,6 +33606,22 @@
           {
             "japanese": "弟は野菜が嫌いだ。ところが、このサラダを全部食べた。",
             "kind": "valid"
+          },
+          {
+            "japanese": "弟は野菜が嫌いだ。ところが、弟はこのサラダを全部食べた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の弟は野菜が嫌いだ。ところが、このサラダは全部食べた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の弟は野菜が嫌いだ。ところが、このサラダを全部食べた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟は野菜が嫌いだ。ところが、弟はこのサラダは全部食べた。",
+            "kind": "valid"
           }
         ]
       },
@@ -33265,6 +33639,22 @@
           {
             "japanese": "家を早く出た。ところが、電車が遅れた。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は早く家を出た。ところが、電車が遅れた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は家を早く出た。ところが、電車が遅れた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "早く家を出た。ところが、電車が遅れていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "早く家を出た。ところが、電車が遅れてしまった。",
+            "kind": "valid"
           }
         ]
       }
@@ -33272,7 +33662,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "soredemo": {
