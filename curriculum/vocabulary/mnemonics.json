@@ -11570,5 +11570,48 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-zentai": {
+    "meaning_mnemonic": "Look at a <kanji form=\"全\">whole</kanji> <kanji form=\"体\">body</kanji> and nothing is left out, from the hair down to the toes. Japanese uses that same picture for the <vocabulary form=\"全体\">whole</vocabulary> of anything, even a town or a plan.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-ichibu": {
+    "meaning_mnemonic": "A village has many sections, and you have walked through only <kanji form=\"一\">one</kanji> <kanji form=\"部\">section</kanji>. You have seen <vocabulary form=\"一部\">a part</vocabulary> of the village, not all of it.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-fujin": {
+    "meaning_mnemonic": "A man with a ring becomes a <kanji form=\"夫\">husband</kanji> only when another <kanji form=\"人\">person</kanji> says yes. The one who said yes is his <vocabulary form=\"夫人\">wife</vocabulary>.",
+    "description": "A respectful word for another person's wife. After a surname it works like Mrs. Do not use it for your own wife, because it would sound as if you were honoring your own family.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-isshou": {
+    "meaning_mnemonic": "You get exactly <kanji form=\"一\">one</kanji> <kanji form=\"生\">life</kanji>, with no spare in the cupboard. All the time from your first cry to your last breath is <vocabulary form=\"一生\">a lifetime</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-chigainai": {
+    "meaning_mnemonic": "If your guess does not <kanji form=\"違\">differ</kanji> from the truth, there is <vocabulary form=\"違いない\">no doubt</vocabulary> about it. The ない part says \"not\", and its い ending is what makes the word an adjective.",
+    "reading_mnemonic": "You already read 違 as ちが in 違う, so keep that sound, add いない, and <vocabulary form=\"違いない\">no doubt</vocabulary> is <reading>ちがいない</reading>.",
+    "description": "This almost always comes at the end of a sentence, right after a guess. It shows that the speaker feels sure because of what they have seen or heard, not that the fact is proven.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
