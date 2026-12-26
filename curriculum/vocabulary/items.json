@@ -568,7 +568,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -594,26 +594,38 @@
           "furigana": "あなたは学[がく]生[せい]ですか。"
         },
         {
-          "japanese": "あなたですか。はじめまして。",
-          "english": "So it's you! Nice to meet you.",
+          "japanese": "「これ、あなたですか」「はい、そうです」",
+          "english": "\"Is this you?\" \"Yes, that's me.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "kore",
             "anata",
-            "hajimemashite"
+            "hai",
+            "v-soudesu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "anata",
-              "start": 0,
+              "vocabulary_slug": "kore",
+              "start": 1,
               "end": 3
             },
             {
-              "vocabulary_slug": "hajimemashite",
-              "start": 7,
-              "end": 13
+              "vocabulary_slug": "anata",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "hai",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "v-soudesu",
+              "start": 15,
+              "end": 19
             }
           ],
-          "furigana": "あなたですか。はじめまして。"
+          "furigana": "「これ、あなたですか」「はい、そうです」"
         },
         {
           "japanese": "いいえ、あなたです。",
@@ -1877,7 +1889,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -1943,8 +1955,8 @@
           "furigana": "「はい、何[なん]ですか」「ペン、ください」"
         },
         {
-          "japanese": "ペンです。ありがとう。",
-          "english": "Here's your pen. Thank you.",
+          "japanese": "ペン、ありがとう。",
+          "english": "Thanks for the pen.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "pen",
@@ -1958,11 +1970,11 @@
             },
             {
               "vocabulary_slug": "arigatou",
-              "start": 5,
-              "end": 10
+              "start": 3,
+              "end": 8
             }
           ],
-          "furigana": "ペンです。ありがとう。"
+          "furigana": "ペン、ありがとう。"
         }
       ],
       "level": 1
@@ -3598,7 +3610,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -3631,27 +3643,14 @@
           "furigana": "「それは何[なん]ですか」「日本[にほん]語[ご]の一[いち]です」"
         },
         {
-          "japanese": "テーブルは一です。どうぞ。",
-          "english": "You're at table one. Go right ahead.",
+          "japanese": "一、二！一、二！",
+          "english": "One, two! One, two!",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "teeburu",
             "ichi-v",
-            "douzo"
+            "ni-v"
           ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "teeburu",
-              "start": 0,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "douzo",
-              "start": 9,
-              "end": 12
-            }
-          ],
-          "furigana": "テーブルは一[いち]です。どうぞ。"
+          "furigana": "一[いち]、二[に]！一[いち]、二[に]！"
         },
         {
           "japanese": "それは一ではありません。ボールペンです。",
@@ -3817,55 +3816,49 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "「かばんは一ですか」「いいえ、二です」",
-          "english": "\"Are the bags at number one?\" \"No, number two.\"",
+          "japanese": "「これは一ですか」「いいえ、二です」",
+          "english": "\"Is this a one?\" \"No, it's a two.\"",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kaban",
+            "kore",
             "ichi-v",
             "iie",
             "ni-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kaban",
+              "vocabulary_slug": "kore",
               "start": 1,
-              "end": 4
+              "end": 3
             },
             {
               "vocabulary_slug": "iie",
-              "start": 11,
-              "end": 14
+              "start": 10,
+              "end": 13
             }
           ],
-          "furigana": "「かばんは一[いち]ですか」「いいえ、二[に]です」"
+          "furigana": "「これは一[いち]ですか」「いいえ、二[に]です」"
         },
         {
-          "japanese": "トイレのドアは二です。",
-          "english": "The restroom is door number two.",
+          "japanese": "「に」は日本語の二です。",
+          "english": "\"Ni\" is \"two\" in Japanese.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "toire",
-            "doa",
+            "nihongo",
             "ni-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "toire",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "doa",
+              "vocabulary_slug": "nihongo",
               "start": 4,
-              "end": 6
+              "end": 7
             }
           ],
-          "furigana": "トイレのドアは二[に]です。"
+          "furigana": "「に」は日本[にほん]語[ご]の二[に]です。"
         },
         {
           "japanese": "これは日本語二のノートです。",
@@ -3923,7 +3916,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -3946,27 +3939,28 @@
           "furigana": "三[さん]、二[に]、一[いち]、はい！"
         },
         {
-          "japanese": "レストランは三ですか。ありがとう。",
-          "english": "The restaurant is number three? Thank you.",
+          "japanese": "すみません、あれは二ですか、三ですか。",
+          "english": "Excuse me, is that a two or a three over there?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "resutoran",
-            "san-v",
-            "arigatou"
+            "sumimasen",
+            "are",
+            "ni-v",
+            "san-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "resutoran",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
               "end": 5
             },
             {
-              "vocabulary_slug": "arigatou",
-              "start": 11,
-              "end": 16
+              "vocabulary_slug": "are",
+              "start": 6,
+              "end": 8
             }
           ],
-          "furigana": "レストランは三[さん]ですか。ありがとう。"
+          "furigana": "すみません、あれは二[に]ですか、三[さん]ですか。"
         },
         {
           "japanese": "日本語の三は「さん」です。",
