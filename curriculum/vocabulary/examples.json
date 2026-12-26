@@ -18326,27 +18326,31 @@
         ]
       },
       {
-        "japanese": "黒い犬がいます。",
-        "english": "There's a black dog.",
+        "japanese": "黒のボールペンで名前を書いてください。",
+        "english": "Please write your name with a black ballpoint pen.",
         "vocabulary_slugs": [
           "kuro-color",
-          "inu"
+          "booru-pen",
+          "namae",
+          "kaku"
         ]
       },
       {
-        "japanese": "黒い靴を買いました。",
-        "english": "I bought black shoes.",
+        "japanese": "上着は赤と黒、どちらがいいですか。",
+        "english": "For the jacket, which is better, red or black?",
         "vocabulary_slugs": [
+          "v-uwagi",
+          "aka-color",
           "kuro-color",
-          "kutsu",
-          "kau-v"
+          "dochira",
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kuroi": {
@@ -52839,6 +52843,368 @@
           "v-ko",
           "v-yuube",
           "nani-mo",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-umai": {
+    "example_sentences": [
+      {
+        "japanese": "うまい！このパン、どこで買いましたか。",
+        "english": "Delicious! Where did you buy this bread?",
+        "vocabulary_slugs": [
+          "v-umai",
+          "kono",
+          "pan",
+          "doko",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "弟は子供と話すのがうまいです。",
+        "english": "My younger brother is good at talking with children.",
+        "vocabulary_slugs": [
+          "otouto",
+          "kodomo-v",
+          "hanasu-v",
+          "v-umai"
+        ]
+      },
+      {
+        "japanese": "今晩はうまいビールを飲みましょう。",
+        "english": "Let's drink some good beer tonight.",
+        "vocabulary_slugs": [
+          "v-konban",
+          "v-umai",
+          "biiru",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zutto": {
+    "example_sentences": [
+      {
+        "japanese": "昨日は朝から晩までずっと働きました。",
+        "english": "Yesterday I worked straight through from morning to night.",
+        "vocabulary_slugs": [
+          "kinou",
+          "asa",
+          "ban",
+          "v-zutto",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "男の子はバスでずっと外を見ていました。",
+        "english": "The boy was looking outside the whole time on the bus.",
+        "vocabulary_slugs": [
+          "otokonoko",
+          "basu",
+          "v-zutto",
+          "soto",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "出口はここではありません。ずっと先ですよ。",
+        "english": "The exit isn't here. It's much farther ahead.",
+        "vocabulary_slugs": [
+          "deguchi",
+          "koko",
+          "v-zutto",
+          "v-saki-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nashi-2": {
+    "example_sentences": [
+      {
+        "japanese": "朝ご飯なしで会社に行きました。",
+        "english": "I went to work without breakfast.",
+        "vocabulary_slugs": [
+          "asagohan",
+          "v-nashi-2",
+          "kaisha",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "今週はビールもタバコもなしです。",
+        "english": "No beer and no cigarettes this week.",
+        "vocabulary_slugs": [
+          "konshuu",
+          "biiru",
+          "v-tabako",
+          "v-nashi-2"
+        ]
+      },
+      {
+        "japanese": "今日は先生なしで話しましょう。",
+        "english": "Let's talk without the teacher today.",
+        "vocabulary_slugs": [
+          "kyou",
+          "sensei",
+          "v-nashi-2",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kou-3": {
+    "example_sentences": [
+      {
+        "japanese": "私の名前はこう書きます。",
+        "english": "This is how you write my name.",
+        "vocabulary_slugs": [
+          "watashi",
+          "namae",
+          "v-kou-3",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "着物はこう着てください。",
+        "english": "Please put the kimono on like this.",
+        "vocabulary_slugs": [
+          "v-kimono",
+          "v-kou-3",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "医者はこう話しました。「タバコをやめてください。」",
+        "english": "The doctor put it this way: \"Please stop smoking.\"",
+        "vocabulary_slugs": [
+          "isha",
+          "v-kou-3",
+          "hanasu-v",
+          "v-tabako",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ma-2": {
+    "example_sentences": [
+      {
+        "japanese": "いつの間に帰りましたか。",
+        "english": "When did you get home? I didn't even notice.",
+        "vocabulary_slugs": [
+          "itsu",
+          "v-ma-2",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "二人の会話に、ちょっと間がありました。",
+        "english": "There was a little pause in the two people's conversation.",
+        "vocabulary_slugs": [
+          "v-futari",
+          "v-kaiwa",
+          "chotto",
+          "v-ma-2",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "彼は間がいいですね。ちょうど食事の時間です。",
+        "english": "He has good timing. It's exactly time to eat.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-ma-2",
+          "ii",
+          "v-choudo",
+          "shokuji",
+          "jikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-buka": {
+    "example_sentences": [
+      {
+        "japanese": "兄には部下が十人います。",
+        "english": "My older brother has ten people working under him.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-buka",
+          "juu-v",
+          "nin-counter",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "これは部下の間違いではありません。私のです。",
+        "english": "This isn't my subordinate's mistake. It's mine.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-buka",
+          "v-machigai",
+          "watashi"
+        ]
+      },
+      {
+        "japanese": "日曜日の朝、部下から電話がありました。",
+        "english": "On Sunday morning, I got a call from one of my staff.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "asa",
+          "v-buka",
+          "denwa",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-machigainai": {
+    "example_sentences": [
+      {
+        "japanese": "間違いない、これは母の料理です。",
+        "english": "No doubt about it, this is my mother's cooking.",
+        "vocabulary_slugs": [
+          "v-machigainai",
+          "kore",
+          "haha",
+          "ryouri"
+        ]
+      },
+      {
+        "japanese": "この切手は本物で間違いないですか。",
+        "english": "Are you sure this stamp is genuine?",
+        "vocabulary_slugs": [
+          "kono",
+          "kitte",
+          "v-honmono",
+          "v-machigainai"
+        ]
+      },
+      {
+        "japanese": "彼が明日帰るのは間違いないです。",
+        "english": "It's certain that he's going home tomorrow.",
+        "vocabulary_slugs": [
+          "kare",
+          "ashita",
+          "kaeru-v",
+          "v-machigainai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-deau": {
+    "example_sentences": [
+      {
+        "japanese": "父と母は二十歳の時に出会いました。",
+        "english": "My father and mother met when they were twenty.",
+        "vocabulary_slugs": [
+          "chichi",
+          "haha",
+          "v-hatachi",
+          "v-toki",
+          "v-deau"
+        ]
+      },
+      {
+        "japanese": "大学でどんな人たちに出会いましたか。",
+        "english": "What kind of people did you meet at university?",
+        "vocabulary_slugs": [
+          "daigaku",
+          "donna",
+          "hito",
+          "v-tachi-2",
+          "v-deau"
+        ]
+      },
+      {
+        "japanese": "先週、この店ですごいパンに出会いました。",
+        "english": "Last week I came across an amazing bread at this shop.",
+        "vocabulary_slugs": [
+          "senshuu",
+          "kono",
+          "mise",
+          "sugoi",
+          "pan",
+          "v-deau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taishita": {
+    "example_sentences": [
+      {
+        "japanese": "一人で全部書きましたか。大した人ですね。",
+        "english": "You wrote all of it by yourself? You're really something.",
+        "vocabulary_slugs": [
+          "v-hitori",
+          "zenbu",
+          "kaku",
+          "v-taishita",
+          "hito"
+        ]
+      },
+      {
+        "japanese": "大した間違いではありませんよ。",
+        "english": "It's not much of a mistake.",
+        "vocabulary_slugs": [
+          "v-taishita",
+          "v-machigai"
+        ]
+      },
+      {
+        "japanese": "大した食べ物がないので、外で食べましょう。",
+        "english": "There's not much to eat here, so let's eat out.",
+        "vocabulary_slugs": [
+          "v-taishita",
+          "tabemono",
+          "v-nai-2",
+          "soto",
           "taberu"
         ]
       }
