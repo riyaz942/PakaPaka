@@ -11093,5 +11093,50 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-hitobito": {
+    "meaning_mnemonic": "Write one <kanji form=\"人\">person</kanji>, then add the mark that means “the same again”. Now nobody is alone, and you have <vocabulary form=\"人々\">people</vocabulary>.",
+    "reading_mnemonic": "The first one sneaks past on tiptoe, and the “same again” one behind has a bee on one foot: <reading>he toes, bee toes</reading>. Two in a row make <reading>ひとびと</reading>, and that is already <vocabulary form=\"人々\">people</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-sakini": {
+    "meaning_mnemonic": "The <kanji form=\"先\">first</kanji> kanji and the <vocabulary form=\"先に\">first</vocabulary> word share one meaning. The に on the end makes it describe an action, so you can go, eat or leave before the others do.",
+    "reading_mnemonic": "The walker who wore that path into the earth has one long sock pulled up to the knee. All you ever see from behind is that <reading>sock, he, knee</reading>, because <reading>さきに</reading> means the sock gets there <vocabulary form=\"先に\">first</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-imasugu": {
+    "meaning_mnemonic": "The <kanji form=\"今\">now</kanji> kanji and the <vocabulary form=\"今すぐ\">at once</vocabulary> word point at the same moment. The すぐ on the end adds “right away”, so not even one more minute is allowed.",
+    "reading_mnemonic": "You already know 今 is いま, so keep that sound, put すぐ after it, and <reading>いますぐ</reading> is <vocabulary form=\"今すぐ\">at once</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-onegai": {
+    "meaning_mnemonic": "The <kanji form=\"願\">petition</kanji> kanji and the <vocabulary form=\"お願い\">request</vocabulary> word mean the same thing. The お at the front makes it polite, because you are asking somebody for help.",
+    "reading_mnemonic": "You already say this inside お願いします, so take します off the end and the <reading>おねがい</reading> that is left is your <vocabulary form=\"お願い\">request</vocabulary>.",
+    "description": "Said on its own, お願い is a casual “please” for friends and family. With a boss, a teacher or a stranger, use the longer polite form instead.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-honmono": {
+    "meaning_mnemonic": "Follow a line of fakes back to its <kanji form=\"本\">origin</kanji>, and you find the one <kanji form=\"物\">thing</kanji> that was not copied from anything. That is <vocabulary form=\"本物\">the real thing</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
