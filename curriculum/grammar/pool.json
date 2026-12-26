@@ -7431,6 +7431,10 @@
           {
             "japanese": "明日来なくてもいいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは明日来なくてもいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -7450,6 +7454,14 @@
           {
             "japanese": "今日は会社へ行かなくてもかまわない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日会社に行かなくてもいい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日会社へ行かなくてもいい。",
+            "kind": "valid"
           }
         ]
       },
@@ -7464,6 +7476,14 @@
           {
             "japanese": "電話をしなくてもいいですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電話しなくてもいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電話をしなくてもいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -7473,6 +7493,12 @@
         "vocabulary_slugs": [
           "pan",
           "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "私はパンを食べなくてもいいですか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -7482,6 +7508,12 @@
           "atarashii-adj",
           "hon",
           "kau-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたは新しい本を買わなくてもいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -7491,6 +7523,12 @@
           "sono",
           "mizu",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたはその水を飲まなくてもいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -7500,6 +7538,12 @@
           "kono",
           "shinbun",
           "yomu"
+        ],
+        "alternates": [
+          {
+            "japanese": "私はこの新聞を読まなくてもいいですか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -7514,6 +7558,14 @@
           {
             "japanese": "近いから、バスで行かなくてもいいですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "近いですから、バスで行かなくてもいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "近いから、バスで行かなくてもいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -7524,6 +7576,12 @@
           "kono",
           "kami-paper",
           "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたはこの紙に書かなくてもいいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -7532,13 +7590,23 @@
         "vocabulary_slugs": [
           "sensei",
           "hanasu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は先生に話さなくてもいいですか。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tari-tari": {
