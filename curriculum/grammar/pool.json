@@ -30944,6 +30944,30 @@
           {
             "japanese": "お兄さんは、優しいですね。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "お兄さんって、優しいですよね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お兄さんは、優しいですよね。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "あなたのお兄さんって、優しいですね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたのお兄さんは、優しいですね。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "あなたのお兄さんって、優しいですよね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたのお兄さんは、優しいですよね。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -30968,6 +30992,22 @@
           {
             "japanese": "明日は雨が降ると聞きました。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は明日雨が降るって聞きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は明日雨が降ると聞きました。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "明日雨が降るって聞きましたよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日雨が降ると聞きましたよ。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -30982,6 +31022,34 @@
         "alternates": [
           {
             "japanese": "兄は忙しいって言ってた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄が忙しいって言っていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は忙しいって言っていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄が忙しいって言った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は忙しいって言った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忙しいって兄が言ってた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忙しいって兄が言っていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忙しいって兄が言った。",
             "kind": "valid"
           }
         ]
@@ -31010,6 +31078,14 @@
         "alternates": [
           {
             "japanese": "これは面白いよね。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "これって面白いね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これは面白いね。",
             "kind": "other_grammar"
           }
         ]
@@ -31047,6 +31123,46 @@
           },
           {
             "japanese": "彼は学校を休むと言った。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "彼が学校を休むって言った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼が学校を休むと言った。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "学校を休むって言ってた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学校を休むって言っていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は学校を休むって言ってた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は学校を休むって言っていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼が学校を休むって言ってた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼が学校を休むって言っていた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学校を休むって彼が言った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学校を休むと彼が言った。",
             "kind": "other_grammar"
           }
         ]
@@ -31094,6 +31210,46 @@
           {
             "japanese": "猫は、本当に魚が好きだね。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "猫って、魚が本当に好きだね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫は、魚が本当に好きだね。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "猫って、本当に魚が好きだよね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫は、本当に魚が好きだよね。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "猫って、魚が本当に好きだよね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫は、魚が本当に好きだよね。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "本当に猫って魚が好きだね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "本当に猫は魚が好きだね。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "猫って、本当に魚が好きね。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫は、本当に魚が好きね。",
+            "kind": "other_grammar"
           }
         ]
       }
@@ -31101,7 +31257,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tteba": {
