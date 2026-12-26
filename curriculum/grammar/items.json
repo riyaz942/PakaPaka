@@ -104968,7 +104968,7 @@
           ]
         },
         {
-          "japanese": "運転しながら電話をかけません。",
+          "japanese": "運転しながら電話はかけません。",
           "english": "I don't make phone calls while driving.",
           "sort_order": 5,
           "vocabulary_slugs": [
@@ -104976,7 +104976,7 @@
             "denwa",
             "kakeru-call"
           ],
-          "furigana": "運[うん]転[てん]しながら電[でん]話[わ]をかけません。",
+          "furigana": "運[うん]転[てん]しながら電[でん]話[わ]はかけません。",
           "word_spans": [
             {
               "vocabulary_slug": "unten-suru",
@@ -105025,8 +105025,8 @@
               "in_grammar": false
             },
             {
-              "surface": "を",
-              "reading": "を",
+              "surface": "は",
+              "reading": "は",
               "role": "particle",
               "in_grammar": false
             },
@@ -105040,7 +105040,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は運[うん]転[てん]しながら電[でん]話[わ]をかけません。",
+              "furigana": "私[わたし]は運[うん]転[てん]しながら電[でん]話[わ]はかけません。",
               "kind": "valid",
               "units": [
                 {
@@ -105076,8 +105076,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -105091,7 +105091,7 @@
               ]
             },
             {
-              "furigana": "運[うん]転[てん]をしながら電[でん]話[わ]をかけません。",
+              "furigana": "運[うん]転[てん]をしながら電[でん]話[わ]はかけません。",
               "kind": "valid",
               "units": [
                 {
@@ -105127,8 +105127,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -113192,7 +113192,7 @@
       ],
       "example_sentences": [
         {
-          "japanese": "昼ご飯を作ったのに、弟はもう食べました。",
+          "japanese": "昼ご飯を作ったのに、弟はもう食べていました。",
           "english": "Even though I made lunch, my younger brother had already eaten.",
           "sort_order": 0,
           "vocabulary_slugs": [
@@ -113200,9 +113200,10 @@
             "tsukuru",
             "otouto",
             "mou",
-            "taberu"
+            "taberu",
+            "iru-exist"
           ],
-          "furigana": "昼[ひる]ご飯[はん]を作[つく]ったのに、弟[おとうと]はもう食[た]べました。",
+          "furigana": "昼[ひる]ご飯[はん]を作[つく]ったのに、弟[おとうと]はもう食[た]べていました。",
           "word_spans": [
             {
               "vocabulary_slug": "hirugohan",
@@ -113229,8 +113230,15 @@
             {
               "vocabulary_slug": "taberu",
               "start": 14,
-              "end": 19,
-              "surface_form": "食べました",
+              "end": 17,
+              "surface_form": "食べて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 17,
+              "end": 21,
+              "surface_form": "いました",
               "inflection": "masu"
             }
           ],
@@ -113287,16 +113295,23 @@
               "in_grammar": false
             },
             {
-              "surface": "食べました",
-              "reading": "たべました",
+              "surface": "食べて",
+              "reading": "たべて",
               "role": "word",
               "vocabulary_slug": "taberu",
+              "in_grammar": false
+            },
+            {
+              "surface": "いました",
+              "reading": "いました",
+              "role": "word",
+              "vocabulary_slug": "iru-exist",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "昼[ひる]ご飯[はん]を作[つく]ったのに、もう弟[おとうと]は食[た]べました。",
+              "furigana": "昼[ひる]ご飯[はん]を作[つく]ったのに、もう弟[おとうと]は食[た]べていました。",
               "kind": "valid",
               "units": [
                 {
@@ -113346,16 +113361,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "食べました",
-                  "reading": "たべました",
+                  "surface": "食べて",
+                  "reading": "たべて",
                   "role": "word",
                   "vocabulary_slug": "taberu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いました",
+                  "reading": "いました",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "私[わたし]は昼[ひる]ご飯[はん]を作[つく]ったのに、弟[おとうと]はもう食[た]べました。",
+              "furigana": "私[わたし]は昼[ひる]ご飯[はん]を作[つく]ったのに、弟[おとうと]はもう食[た]べていました。",
               "kind": "valid",
               "units": [
                 {
@@ -113417,10 +113439,17 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "食べました",
-                  "reading": "たべました",
+                  "surface": "食べて",
+                  "reading": "たべて",
                   "role": "word",
                   "vocabulary_slug": "taberu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いました",
+                  "reading": "いました",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
                   "in_grammar": false
                 }
               ]
@@ -113938,7 +113967,7 @@
           ]
         },
         {
-          "japanese": "近いのに、どうしてタクシーに乗りますか。",
+          "japanese": "近いのに、どうしてタクシーに乗るんですか。",
           "english": "Why are you taking a taxi even though it's close?",
           "sort_order": 4,
           "vocabulary_slugs": [
@@ -113947,7 +113976,7 @@
             "takushii",
             "noru"
           ],
-          "furigana": "近[ちか]いのに、どうしてタクシーに乗[の]りますか。",
+          "furigana": "近[ちか]いのに、どうしてタクシーに乗[の]るんですか。",
           "word_spans": [
             {
               "vocabulary_slug": "chikai",
@@ -113967,9 +113996,7 @@
             {
               "vocabulary_slug": "noru",
               "start": 14,
-              "end": 18,
-              "surface_form": "乗ります",
-              "inflection": "masu"
+              "end": 16
             }
           ],
           "grammar_span": {
@@ -114012,10 +114039,16 @@
               "in_grammar": false
             },
             {
-              "surface": "乗ります",
-              "reading": "のります",
+              "surface": "乗る",
+              "reading": "のる",
               "role": "word",
               "vocabulary_slug": "noru",
+              "in_grammar": false
+            },
+            {
+              "surface": "んです",
+              "reading": "んです",
+              "role": "particle",
               "in_grammar": false
             },
             {
@@ -114027,7 +114060,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "近[ちか]いのに、どうしてタクシーに乗[の]るんですか。",
+              "furigana": "近[ちか]いのに、どうしてタクシーに乗[の]るのですか。",
               "kind": "valid",
               "units": [
                 {
@@ -114071,8 +114104,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "んです",
-                  "reading": "んです",
+                  "surface": "のです",
+                  "reading": "のです",
                   "role": "particle",
                   "in_grammar": false
                 },

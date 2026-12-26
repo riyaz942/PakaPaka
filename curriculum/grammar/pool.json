@@ -13560,7 +13560,7 @@
         ]
       },
       {
-        "japanese": "運転しながら電話をかけません。",
+        "japanese": "運転しながら電話はかけません。",
         "english": "I don't make phone calls while driving.",
         "vocabulary_slugs": [
           "unten-suru",
@@ -13569,11 +13569,11 @@
         ],
         "alternates": [
           {
-            "japanese": "私は運転しながら電話をかけません。",
+            "japanese": "私は運転しながら電話はかけません。",
             "kind": "valid"
           },
           {
-            "japanese": "運転をしながら電話をかけません。",
+            "japanese": "運転をしながら電話はかけません。",
             "kind": "valid"
           }
         ]
@@ -13636,13 +13636,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "janai-desu-ka": {
@@ -14662,22 +14658,23 @@
     ],
     "sentences": [
       {
-        "japanese": "昼ご飯を作ったのに、弟はもう食べました。",
+        "japanese": "昼ご飯を作ったのに、弟はもう食べていました。",
         "english": "Even though I made lunch, my younger brother had already eaten.",
         "vocabulary_slugs": [
           "hirugohan",
           "tsukuru",
           "otouto",
           "mou",
-          "taberu"
+          "taberu",
+          "iru-exist"
         ],
         "alternates": [
           {
-            "japanese": "昼ご飯を作ったのに、もう弟は食べました。",
+            "japanese": "昼ご飯を作ったのに、もう弟は食べていました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は昼ご飯を作ったのに、弟はもう食べました。",
+            "japanese": "私は昼ご飯を作ったのに、弟はもう食べていました。",
             "kind": "valid"
           }
         ]
@@ -14732,7 +14729,7 @@
         ]
       },
       {
-        "japanese": "近いのに、どうしてタクシーに乗りますか。",
+        "japanese": "近いのに、どうしてタクシーに乗るんですか。",
         "english": "Why are you taking a taxi even though it's close?",
         "vocabulary_slugs": [
           "chikai",
@@ -14742,7 +14739,7 @@
         ],
         "alternates": [
           {
-            "japanese": "近いのに、どうしてタクシーに乗るんですか。",
+            "japanese": "近いのに、どうしてタクシーに乗るのですか。",
             "kind": "valid"
           }
         ]
@@ -14828,13 +14825,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "souda-hearsay": {
