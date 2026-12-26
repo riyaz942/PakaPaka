@@ -1331,36 +1331,41 @@
   "asatte": {
     "example_sentences": [
       {
-        "japanese": "明後日学校に行きます。",
-        "english": "I'm going to school the day after tomorrow.",
+        "japanese": "「会は明日ですか？」「いいえ、明後日です。」",
+        "english": "\"Is the meeting tomorrow?\" \"No, it's the day after tomorrow.\"",
         "vocabulary_slugs": [
-          "asatte",
-          "gakkou-v",
-          "iku-v"
+          "v-kai-4",
+          "ashita",
+          "iie",
+          "asatte"
         ]
       },
       {
-        "japanese": "明後日友達と会います。",
-        "english": "I'm meeting a friend the day after tomorrow.",
+        "japanese": "明後日、おじいさんとおばあさんが来ます。",
+        "english": "Grandpa and Grandma are coming the day after tomorrow.",
         "vocabulary_slugs": [
           "asatte",
-          "tomodachi",
-          "au"
+          "ojiisan",
+          "obaasan",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "明後日は忙しいです。",
-        "english": "I'm busy the day after tomorrow.",
+        "japanese": "じゃあ、明後日の七時でいいですか？",
+        "english": "So, is seven o'clock the day after tomorrow okay?",
         "vocabulary_slugs": [
+          "v-jaa",
           "asatte",
-          "isogashii"
+          "nana-v",
+          "ji-oclock",
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ashi-v": {
@@ -12396,36 +12401,40 @@
   "kaeru-change": {
     "example_sentences": [
       {
-        "japanese": "私は仕事を変えます。",
-        "english": "I'm going to change jobs.",
+        "japanese": "ホテルを変えましょう。ここはうるさいです。",
+        "english": "Let's change hotels. It's noisy here.",
         "vocabulary_slugs": [
-          "watashi",
-          "shigoto",
-          "kaeru-change"
+          "hoteru",
+          "kaeru-change",
+          "koko",
+          "v-urusai"
         ]
       },
       {
-        "japanese": "部屋の色を変えました。",
-        "english": "I changed the color of the room.",
+        "japanese": "あの人は毎年名前を変えます。",
+        "english": "That person changes their name every year.",
         "vocabulary_slugs": [
-          "heya",
-          "iro",
-          "kaeru-change"
-        ]
-      },
-      {
-        "japanese": "名前を変えてもいいですか。",
-        "english": "Is it okay to change my name?",
-        "vocabulary_slugs": [
+          "v-anohito",
+          "mainen",
           "namae",
+          "kaeru-change"
+        ]
+      },
+      {
+        "japanese": "すみません、コーヒーをお茶に変えます。",
+        "english": "Excuse me, I'll change my coffee to tea.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "koohii",
+          "ocha",
           "kaeru-change"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaeru-potential": {
@@ -12488,17 +12497,19 @@
         ]
       },
       {
-        "japanese": "あさって、うちへ帰ります。",
-        "english": "I'm going home the day after tomorrow.",
+        "japanese": "十時です。私は帰ります。おやすみなさい！",
+        "english": "It's ten o'clock. I'm going home. Good night!",
         "vocabulary_slugs": [
-          "asatte",
-          "uchi",
-          "kaeru-v"
+          "juu-v",
+          "ji-oclock",
+          "watashi",
+          "kaeru-v",
+          "oyasuminasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -14525,11 +14536,13 @@
   "kawaru": {
     "example_sentences": [
       {
-        "japanese": "天気がよく変わります。",
-        "english": "The weather changes a lot.",
+        "japanese": "レストランの入口が変わりました。あちらです。",
+        "english": "The restaurant entrance has changed. It's over there.",
         "vocabulary_slugs": [
-          "tenki",
-          "kawaru"
+          "resutoran",
+          "iriguchi",
+          "kawaru",
+          "achira"
         ]
       },
       {
@@ -14541,19 +14554,19 @@
         ]
       },
       {
-        "japanese": "この町は変わりましたね。",
-        "english": "This town has changed, hasn't it?",
+        "japanese": "赤ちゃんは毎日変わります。",
+        "english": "A baby changes every day.",
         "vocabulary_slugs": [
-          "kono",
-          "machi-v",
+          "akachan",
+          "mainichi",
           "kawaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kayou": {
@@ -15851,38 +15864,41 @@
   "kiru-wear": {
     "example_sentences": [
       {
-        "japanese": "私はシャツを着ます。",
-        "english": "I put on a shirt.",
+        "japanese": "明日のパーティーに何を着ますか？",
+        "english": "What are you wearing to the party tomorrow?",
         "vocabulary_slugs": [
-          "watashi",
-          "shatsu",
+          "ashita",
+          "v-paatii",
+          "nani",
           "kiru-wear"
         ]
       },
       {
-        "japanese": "彼女は新しい服を着た。",
-        "english": "She wore new clothes.",
+        "japanese": "おばあさんは毎日、着物を着ます。",
+        "english": "Grandma wears a kimono every day.",
         "vocabulary_slugs": [
-          "kanojo",
-          "atarashii-adj",
-          "fuku",
+          "obaasan",
+          "mainichi",
+          "v-kimono",
           "kiru-wear"
         ]
       },
       {
-        "japanese": "冬はコートを着ます。",
-        "english": "In winter I wear a coat.",
+        "japanese": "これは大人の物です。赤ちゃんは着ません。",
+        "english": "This is for grown-ups. Babies don't wear it.",
         "vocabulary_slugs": [
-          "fuyu",
-          "kooto",
+          "kore",
+          "otona",
+          "mono",
+          "akachan",
           "kiru-wear"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kissaten": {
@@ -36452,39 +36468,41 @@
   "ushiro": {
     "example_sentences": [
       {
-        "japanese": "後ろに猫がいます。",
-        "english": "There's a cat behind me.",
+        "japanese": "「もしもし、今どこですか？」「あなたの後ろです。」",
+        "english": "\"Hello, where are you now?\" \"Right behind you.\"",
         "vocabulary_slugs": [
-          "ushiro",
-          "neko",
-          "iru-exist"
+          "v-moshimoshi",
+          "ima",
+          "doko",
+          "anata",
+          "ushiro"
         ]
       },
       {
-        "japanese": "彼は私の後ろに立ちました。",
-        "english": "He stood behind me.",
+        "japanese": "カメラはテレビの後ろにありました。",
+        "english": "The camera was behind the TV.",
         "vocabulary_slugs": [
+          "kamera",
+          "terebi",
           "ushiro",
-          "kare",
-          "watashi",
-          "tatsu-v"
-        ]
-      },
-      {
-        "japanese": "かばんは椅子の後ろにありました。",
-        "english": "The bag was behind the chair.",
-        "vocabulary_slugs": [
-          "ushiro",
-          "kaban",
-          "isu",
           "aru"
+        ]
+      },
+      {
+        "japanese": "後ろの人がちょっとうるさいです。",
+        "english": "The person behind us is a bit noisy.",
+        "vocabulary_slugs": [
+          "ushiro",
+          "hito",
+          "chotto",
+          "v-urusai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "uta": {
@@ -49722,6 +49740,125 @@
         "vocabulary_slugs": [
           "v-jaa",
           "v-daiji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hen-2": {
+    "example_sentences": [
+      {
+        "japanese": "この食べ物はちょっと変です。食べましたか？",
+        "english": "This food is a bit strange. Did you eat any?",
+        "vocabulary_slugs": [
+          "kono",
+          "tabemono",
+          "chotto",
+          "v-hen-2",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "「私の日本語は変ですか？」「いいえ、変ではありません。」",
+        "english": "\"Is my Japanese strange?\" \"No, it isn't strange.\"",
+        "vocabulary_slugs": [
+          "watashi",
+          "nihongo",
+          "v-hen-2",
+          "iie"
+        ]
+      },
+      {
+        "japanese": "君は今日、変です。何がありましたか？",
+        "english": "You're acting odd today. What happened?",
+        "vocabulary_slugs": [
+          "kimi",
+          "kyou",
+          "v-hen-2",
+          "nani",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaeri": {
+    "example_sentences": [
+      {
+        "japanese": "今日、帰りは何時ですか？",
+        "english": "What time will you be back today?",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-kaeri",
+          "nannji"
+        ]
+      },
+      {
+        "japanese": "帰りにパンを買いました。",
+        "english": "I bought some bread on the way home.",
+        "vocabulary_slugs": [
+          "v-kaeri",
+          "pan",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "彼の帰りは来月の八日です。",
+        "english": "He'll be back on the eighth of next month.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-kaeri",
+          "raigetsu",
+          "youka"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ato": {
+    "example_sentences": [
+      {
+        "japanese": "この後、ちょっと時間がありますか？",
+        "english": "Do you have a little time after this?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ato",
+          "chotto",
+          "jikan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "見物の後、みんなでお茶に行きました。",
+        "english": "After sightseeing, we all went for tea.",
+        "vocabulary_slugs": [
+          "v-kenbutsu",
+          "v-ato",
+          "minna",
+          "ocha",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "会話は後です。ニュースの時間です！",
+        "english": "We can chat later. It's time for the news!",
+        "vocabulary_slugs": [
+          "v-kaiwa",
+          "v-ato",
+          "nyuusu",
+          "jikan"
         ]
       }
     ],
