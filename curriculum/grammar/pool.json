@@ -10580,6 +10580,18 @@
           {
             "japanese": "この店は一番安いです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "一番安いのはこの店です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この店が一番安い店です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一番安い店はこの店です。",
+            "kind": "valid"
           }
         ]
       },
@@ -10595,6 +10607,10 @@
           {
             "japanese": "ここのご飯は一番おいしい！",
             "kind": "valid"
+          },
+          {
+            "japanese": "一番おいしいのはここのご飯だ！",
+            "kind": "valid"
           }
         ]
       },
@@ -10609,6 +10625,18 @@
         "alternates": [
           {
             "japanese": "どの駅がいちばん近いですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一番近いのはどの駅ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一番近い駅はどの駅ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どの駅が一番近い駅ですか。",
             "kind": "valid"
           }
         ]
@@ -10630,6 +10658,18 @@
           {
             "japanese": "兄弟の中で一番速いのは誰ですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "兄弟の中では誰が一番速いですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄弟の中で一番速い人は誰ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたの兄弟の中で誰が一番速いですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -10645,6 +10685,18 @@
           {
             "japanese": "この部屋は一番明るいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "一番明るいのはこの部屋です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋が一番明るい部屋です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一番明るい部屋はこの部屋です。",
+            "kind": "valid"
           }
         ]
       },
@@ -10659,6 +10711,22 @@
         "alternates": [
           {
             "japanese": "昨日の映画は一番面白かったです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一番面白かったのは昨日の映画です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一番面白かったのは昨日の映画でした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一番面白かった映画は昨日の映画です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "昨日の映画が一番面白い映画でした。",
             "kind": "valid"
           }
         ]
@@ -10681,6 +10749,22 @@
           {
             "japanese": "この店で一番高い時計はこれです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "これがこの店で一番高い時計です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これはこの店の中で一番高い時計です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "これがこの店の中で一番高い時計です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この店ではこれが一番高い時計です。",
+            "kind": "valid"
           }
         ]
       },
@@ -10701,6 +10785,10 @@
           {
             "japanese": "動物の中で一番かわいいのは何ですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "動物の中では何が一番かわいいですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -10715,6 +10803,30 @@
         "alternates": [
           {
             "japanese": "今週は水曜日がいちばん楽しかったです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今週、水曜日が一番楽しかったです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "水曜日が今週一番楽しかったです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "水曜日が今週で一番楽しかったです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今週一番楽しかったのは水曜日です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今週一番楽しかったのは水曜日でした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今週の中で水曜日が一番楽しかったです。",
             "kind": "valid"
           }
         ]
@@ -10736,6 +10848,14 @@
           {
             "japanese": "どれがこの中で一番甘いですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この中ではどれが一番甘いですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この中で一番甘いのはどれですか。",
+            "kind": "valid"
           }
         ]
       }
@@ -10743,7 +10863,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "dou-desu-ka": {
@@ -11473,6 +11597,10 @@
           {
             "japanese": "私はこの本はいいと思います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この本はいい本だと思います。",
+            "kind": "valid"
           }
         ]
       },
@@ -11486,6 +11614,10 @@
         "alternates": [
           {
             "japanese": "彼が来ないと思う。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は彼が来ないと思う。",
             "kind": "valid"
           }
         ]
@@ -11502,6 +11634,10 @@
           {
             "japanese": "私はあの映画は面白いと思います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あの映画は面白い映画だと思います。",
+            "kind": "valid"
           }
         ]
       },
@@ -11517,6 +11653,14 @@
           {
             "japanese": "私はあの医者は親切だと思います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あの医者は親切な医者だと思います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あの医者は親切な人だと思います。",
+            "kind": "valid"
           }
         ]
       },
@@ -11531,6 +11675,10 @@
         "alternates": [
           {
             "japanese": "私はこの部屋はきれいだと思います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋はきれいな部屋だと思います。",
             "kind": "valid"
           }
         ]
@@ -11550,6 +11698,22 @@
           },
           {
             "japanese": "バスは明日遅れると思います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日バスは遅れると思います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "バスが明日遅れると思います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は明日バスが遅れると思います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は明日はバスが遅れると思います。",
             "kind": "valid"
           }
         ]
@@ -11574,6 +11738,10 @@
           {
             "japanese": "私は母の料理はおいしいと思います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の母の料理はおいしいと思います。",
+            "kind": "valid"
           }
         ]
       },
@@ -11594,6 +11762,10 @@
           {
             "japanese": "私は兄がその本を読んだと思います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の兄はその本を読んだと思います。",
+            "kind": "valid"
           }
         ]
       },
@@ -11610,6 +11782,10 @@
           {
             "japanese": "今、先生は病院にいると思う。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は先生が今、病院にいると思う。",
+            "kind": "valid"
           }
         ]
       }
@@ -11617,7 +11793,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "sugiru": {
