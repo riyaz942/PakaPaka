@@ -31921,43 +31921,45 @@
   "sugoi": {
     "example_sentences": [
       {
-        "japanese": "見て、すごい雪だよ。",
-        "english": "Look at all that snow!",
+        "japanese": "あの大学生は十歳です。すごいですね。",
+        "english": "That university student is ten years old. Amazing, isn't it?",
         "vocabulary_slugs": [
-          "miru-v",
-          "sugoi",
-          "yuki"
-        ]
-      },
-      {
-        "japanese": "三歳の娘がカタカナを全部書けて、すごいと思いました。",
-        "english": "My three-year-old daughter can write all the katakana. I thought that was amazing.",
-        "vocabulary_slugs": [
-          "san-v",
+          "ano",
+          "v-daigakusei",
+          "juu-v",
           "sai-age",
-          "musume",
-          "katakana",
-          "zenbu",
-          "kaku",
-          "sugoi",
-          "omou"
+          "sugoi"
         ]
       },
       {
-        "japanese": "駅の前はすごい人でした。",
-        "english": "There was a huge crowd in front of the station.",
+        "japanese": "今日のデパートはすごい人です。",
+        "english": "The department store is incredibly crowded today.",
         "vocabulary_slugs": [
-          "eki",
-          "mae",
+          "kyou",
+          "depaato",
           "sugoi",
           "hito"
+        ]
+      },
+      {
+        "japanese": "彼は二時間でこの本を全部読みました。すごいです。",
+        "english": "He read this whole book in two hours. It's amazing.",
+        "vocabulary_slugs": [
+          "kare",
+          "ni-v",
+          "jikan",
+          "kono",
+          "hon",
+          "zenbu",
+          "yomu",
+          "sugoi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sugosu": {
@@ -44428,39 +44430,40 @@
   "nani-demo": {
     "example_sentences": [
       {
-        "japanese": "何でも好きな物を注文してください。",
-        "english": "Order anything you like.",
+        "japanese": "うちの赤ちゃんは何でも食べます。本も食べます。",
+        "english": "Our baby eats anything. Even books.",
         "vocabulary_slugs": [
+          "uchi",
+          "akachan",
           "nani-demo",
-          "suki",
-          "mono",
-          "chuumon-suru"
+          "taberu",
+          "hon"
         ]
       },
       {
-        "japanese": "叔父は何でも直せる。",
-        "english": "My uncle can fix anything.",
+        "japanese": "あのデパートには何でもあります。",
+        "english": "That department store has everything.",
         "vocabulary_slugs": [
-          "oji",
+          "ano",
+          "depaato",
           "nani-demo",
-          "naosu"
+          "aru"
         ]
       },
       {
-        "japanese": "この豚は何でも食べます。",
-        "english": "This pig will eat anything.",
+        "japanese": "飲み物は何でもいいです。",
+        "english": "Anything is fine for my drink.",
         "vocabulary_slugs": [
-          "kono",
-          "buta",
+          "nomimono",
           "nani-demo",
-          "taberu"
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doko-demo": {
@@ -50657,6 +50660,329 @@
           "kare",
           "hanasu-v",
           "v-tsumori"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-papa": {
+    "example_sentences": [
+      {
+        "japanese": "パパ、今日は何時に帰るの？",
+        "english": "Dad, what time are you coming home today?",
+        "vocabulary_slugs": [
+          "v-papa",
+          "kyou",
+          "nannji",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "うちのパパは毎晩、赤ちゃんと話します。",
+        "english": "Our dad has a talk with the baby every night.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-papa",
+          "maiban",
+          "akachan",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "パパ、それはママの上着です！",
+        "english": "Dad, that's Mom's jacket!",
+        "vocabulary_slugs": [
+          "v-papa",
+          "sore",
+          "v-mama",
+          "v-uwagi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-un-2": {
+    "example_sentences": [
+      {
+        "japanese": "「このパン、食べる？」「うん、食べる。」",
+        "english": "\"Want some of this bread?\" \"Yeah, I do.\"",
+        "vocabulary_slugs": [
+          "kono",
+          "pan",
+          "taberu",
+          "v-un-2"
+        ]
+      },
+      {
+        "japanese": "うん、僕もパーティーに行く。",
+        "english": "Yeah, I'm going to the party too.",
+        "vocabulary_slugs": [
+          "v-un-2",
+          "boku",
+          "v-paatii",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "もしもし。うん、今アパートの入口にいる。",
+        "english": "Hello? Yeah, I'm at the entrance to the apartment building now.",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "v-un-2",
+          "ima",
+          "v-apaato",
+          "iriguchi",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mama": {
+    "example_sentences": [
+      {
+        "japanese": "ママ、僕のかばんがない！",
+        "english": "Mom, my bag's gone!",
+        "vocabulary_slugs": [
+          "v-mama",
+          "boku",
+          "kaban",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "ママの朝ご飯は毎日パンとコーヒーです。",
+        "english": "Mom's breakfast is bread and coffee every day.",
+        "vocabulary_slugs": [
+          "v-mama",
+          "asagohan",
+          "mainichi",
+          "pan",
+          "koohii"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんはママの手からご飯を食べました。",
+        "english": "The baby ate rice out of Mom's hand.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-mama",
+          "te-v",
+          "gohan",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nande": {
+    "example_sentences": [
+      {
+        "japanese": "なんでトイレにテレビがあるの？",
+        "english": "Why is there a TV in the bathroom?",
+        "vocabulary_slugs": [
+          "v-nande",
+          "toire",
+          "terebi",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "なんで毎朝六時に出かけるんですか。",
+        "english": "Why do you head out at six every morning?",
+        "vocabulary_slugs": [
+          "v-nande",
+          "maiasa",
+          "roku-v",
+          "ji-oclock",
+          "dekakeru"
+        ]
+      },
+      {
+        "japanese": "大学に行くの？なんで？今日は日曜日です。",
+        "english": "You're going to the university? What for? It's Sunday.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "iku-v",
+          "v-nande",
+          "kyou",
+          "nichiyoubi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shimau": {
+    "example_sentences": [
+      {
+        "japanese": "先生が来るので、ラジオをかばんにしまいました。",
+        "english": "The teacher was coming, so I put my radio away in my bag.",
+        "vocabulary_slugs": [
+          "sensei",
+          "kuru-v",
+          "rajio",
+          "kaban",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "おばあさんの着物はどこにしまいますか。",
+        "english": "Where do we put Grandma's kimono away?",
+        "vocabulary_slugs": [
+          "obaasan",
+          "v-kimono",
+          "doko",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "このナイフは、ここにしまいましょう。",
+        "english": "Let's put this knife away here.",
+        "vocabulary_slugs": [
+          "kono",
+          "naifu",
+          "koko",
+          "v-shimau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-go-3": {
+    "example_sentences": [
+      {
+        "japanese": "バスは五分後に来ます。",
+        "english": "The bus will come in five minutes.",
+        "vocabulary_slugs": [
+          "basu",
+          "go-v",
+          "fun",
+          "v-go-3",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "晩ご飯は一時間後です。",
+        "english": "Dinner is in an hour.",
+        "vocabulary_slugs": [
+          "bangohan",
+          "ichi-v",
+          "jikan",
+          "v-go-3"
+        ]
+      },
+      {
+        "japanese": "兄は三日後に日本から帰ります。",
+        "english": "My older brother is coming home from Japan in three days.",
+        "vocabulary_slugs": [
+          "ani",
+          "mikka",
+          "v-go-3",
+          "nihon",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-machigai": {
+    "example_sentences": [
+      {
+        "japanese": "今朝の新聞に間違いが二つありました。",
+        "english": "There were two mistakes in this morning's newspaper.",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "shinbun",
+          "v-machigai",
+          "futatsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "すみません、私の間違いです。パーティーは明後日です。",
+        "english": "Sorry, my mistake. The party is the day after tomorrow.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "watashi",
+          "v-machigai",
+          "v-paatii",
+          "asatte"
+        ]
+      },
+      {
+        "japanese": "大人も間違いをします。",
+        "english": "Adults make mistakes too.",
+        "vocabulary_slugs": [
+          "otona",
+          "v-machigai",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kimitachi": {
+    "example_sentences": [
+      {
+        "japanese": "君たち、うるさい！今、朝の五時です。",
+        "english": "You guys are so loud! It's five in the morning.",
+        "vocabulary_slugs": [
+          "v-kimitachi",
+          "v-urusai",
+          "ima",
+          "asa",
+          "go-v",
+          "ji-oclock"
+        ]
+      },
+      {
+        "japanese": "君たちの飲み物も買いました。",
+        "english": "I bought drinks for you guys too.",
+        "vocabulary_slugs": [
+          "v-kimitachi",
+          "nomimono",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "君たちもタクシーで帰りますか。",
+        "english": "Are you all going home by taxi too?",
+        "vocabulary_slugs": [
+          "v-kimitachi",
+          "takushii",
+          "kaeru-v"
         ]
       }
     ],
