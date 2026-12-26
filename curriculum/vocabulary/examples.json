@@ -114,43 +114,39 @@
   "agaru": {
     "example_sentences": [
       {
-        "japanese": "毎朝、二階に上がって窓を開けます。",
-        "english": "Every morning I go up to the second floor and open the window.",
+        "japanese": "ここが私のアパートです。ちょっと上がりませんか。",
+        "english": "This is my apartment. Won't you come up for a bit?",
         "vocabulary_slugs": [
-          "maiasa",
-          "ni-v",
-          "kai-floor",
-          "agaru",
-          "mado",
-          "akeru"
+          "koko",
+          "watashi",
+          "v-apaato",
+          "chotto",
+          "agaru"
         ]
       },
       {
-        "japanese": "雨が上がったら、公園を歩きましょう。",
-        "english": "Once the rain stops, let's walk in the park.",
+        "japanese": "テーブルに上がるのはだめです！",
+        "english": "No climbing up on the table!",
         "vocabulary_slugs": [
-          "ame-v",
+          "teeburu",
           "agaru",
-          "kouen",
-          "aruku"
+          "v-dame"
         ]
       },
       {
-        "japanese": "家に上がる前に靴を脱ぎます。",
-        "english": "I take off my shoes before entering the house.",
+        "japanese": "今日は手が上がりません。",
+        "english": "I can't lift my arm today.",
         "vocabulary_slugs": [
-          "ie",
-          "agaru",
-          "mae",
-          "kutsu",
-          "nugu"
+          "kyou",
+          "te-v",
+          "agaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ageru": {
@@ -3892,67 +3888,70 @@
         ]
       },
       {
-        "japanese": "出口は左にあります。",
-        "english": "The exit is on the left.",
+        "japanese": "それはトイレのドアです。出口ではありません。",
+        "english": "That's the toilet door. It's not the exit.",
         "vocabulary_slugs": [
-          "deguchi",
-          "hidari-v",
-          "aru"
+          "sore",
+          "toire",
+          "doa",
+          "deguchi"
         ]
       },
       {
-        "japanese": "出口を探しています。",
-        "english": "I'm looking for the exit.",
+        "japanese": "今はだめです。出口に先生がいます。",
+        "english": "Not now. The teacher's at the exit.",
         "vocabulary_slugs": [
+          "ima",
+          "v-dame",
           "deguchi",
-          "sagasu"
+          "sensei",
+          "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dekakeru": {
     "example_sentences": [
       {
-        "japanese": "日曜日は雨だったので、どこにも出かけませんでした。",
-        "english": "It rained on Sunday, so I didn't go out anywhere.",
+        "japanese": "「誰かいますか」「いいえ、みんな出かけました」",
+        "english": "\"Is anyone there?\" \"No, everyone's gone out.\"",
         "vocabulary_slugs": [
-          "nichiyoubi",
-          "ame-v",
-          "doko",
+          "v-dareka",
+          "iru-exist",
+          "iie",
+          "minna",
           "dekakeru"
         ]
       },
       {
-        "japanese": "祖母は毎朝、近くの公園へ出かけます。",
-        "english": "Every morning my grandmother heads out to the park nearby.",
+        "japanese": "ちょっとお茶に出かけませんか。",
+        "english": "Do you want to head out for some tea?",
         "vocabulary_slugs": [
-          "sobo",
-          "maiasa",
-          "chikaku",
-          "kouen",
+          "chotto",
+          "ocha",
           "dekakeru"
         ]
       },
       {
-        "japanese": "出かける前に、窓を閉めてください。",
-        "english": "Please close the windows before you head out.",
+        "japanese": "おじいさんは毎日、ラジオと出かけます。",
+        "english": "Grandpa heads out with his radio every day.",
         "vocabulary_slugs": [
-          "dekakeru",
-          "mae",
-          "mado",
-          "shimeru"
+          "ojiisan",
+          "mainichi",
+          "rajio",
+          "dekakeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dekiru": {
@@ -10798,29 +10797,32 @@
         ]
       },
       {
-        "japanese": "図書館の入口に猫がいました。",
-        "english": "There was a cat at the entrance of the library.",
+        "japanese": "じゃあ、八時にホテルの入口で！",
+        "english": "Okay, eight o'clock at the hotel entrance, then!",
         "vocabulary_slugs": [
-          "toshokan",
-          "iriguchi",
-          "neko",
-          "iru-exist"
+          "v-jaa",
+          "hachi-v",
+          "ji-oclock",
+          "hoteru",
+          "iriguchi"
         ]
       },
       {
-        "japanese": "入口で友達を待ちました。",
-        "english": "I waited for my friend at the entrance.",
+        "japanese": "すみません、入口のそばのテーブルがいいです。",
+        "english": "Excuse me, I'd like the table near the entrance.",
         "vocabulary_slugs": [
+          "sumimasen",
           "iriguchi",
-          "tomodachi",
-          "matsu"
+          "v-soba",
+          "teeburu",
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "iro": {
@@ -15561,14 +15563,12 @@
         ]
       },
       {
-        "japanese": "僕は君と一緒に公園に行く。",
-        "english": "I'm going to the park with you.",
+        "japanese": "あ、テレビに君がいる！",
+        "english": "Hey, you're on TV!",
         "vocabulary_slugs": [
-          "boku",
+          "terebi",
           "kimi",
-          "v-issho",
-          "kouen",
-          "iku-v"
+          "iru-exist"
         ]
       },
       {
@@ -15582,9 +15582,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kimochi": {
@@ -17860,37 +17860,39 @@
   "kuchi-v": {
     "example_sentences": [
       {
-        "japanese": "医者が私の口を見ます。",
-        "english": "The doctor looks at my mouth.",
+        "japanese": "じゃあ、ちょっと口を見ましょう。",
+        "english": "All right, let's have a quick look at your mouth.",
         "vocabulary_slugs": [
-          "isha",
-          "watashi",
+          "v-jaa",
+          "chotto",
           "kuchi-v",
           "miru-v"
         ]
       },
       {
-        "japanese": "口を閉めます。",
-        "english": "I close my mouth.",
+        "japanese": "あの人は口で名前を書きます。",
+        "english": "That person writes their name with their mouth.",
         "vocabulary_slugs": [
+          "v-anohito",
           "kuchi-v",
-          "shimeru"
+          "namae",
+          "kaku"
         ]
       },
       {
-        "japanese": "魚を口で食べます。",
-        "english": "I eat the fish with my mouth.",
+        "japanese": "先生、口にパンが！",
+        "english": "Sir, there's bread on your mouth!",
         "vocabulary_slugs": [
-          "sakana",
+          "sensei",
           "kuchi-v",
-          "taberu"
+          "pan"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kudamono": {
@@ -33515,28 +33517,32 @@
         ]
       },
       {
-        "japanese": "彼女の手を見ます。",
-        "english": "I look at her hands.",
+        "japanese": "これは誰の手ですか。私のコーヒーです！",
+        "english": "Whose hand is this? That's my coffee!",
         "vocabulary_slugs": [
-          "kanojo",
+          "kore",
+          "dare",
           "te-v",
-          "miru-v"
+          "watashi",
+          "koohii"
         ]
       },
       {
-        "japanese": "今、手が寒いです。",
-        "english": "My hands are cold right now.",
+        "japanese": "「分かる人は？」みんなの手が上がりました。",
+        "english": "\"Who knows the answer?\" Everyone's hand went up.",
         "vocabulary_slugs": [
-          "ima",
+          "wakaru",
+          "hito",
+          "minna",
           "te-v",
-          "samui"
+          "agaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tebukuro": {
@@ -49473,6 +49479,128 @@
           "ima",
           "doko",
           "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jinkou": {
+    "example_sentences": [
+      {
+        "japanese": "この本で日本の人口が分かります。",
+        "english": "You can find out Japan's population from this book.",
+        "vocabulary_slugs": [
+          "kono",
+          "hon",
+          "nihon",
+          "v-jinkou",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "ここの人口は七人です。みんなおじいさんとおばあさんです。",
+        "english": "The population here is seven. They're all grandpas and grandmas.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-jinkou",
+          "nana-v",
+          "minna",
+          "ojiisan",
+          "obaasan"
+        ]
+      },
+      {
+        "japanese": "今日、人口のニュースを見ましたか。",
+        "english": "Did you see the news about the population today?",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-jinkou",
+          "nyuusu",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kai-4": {
+    "example_sentences": [
+      {
+        "japanese": "来週の会に誰が来ますか。",
+        "english": "Who's coming to next week's meeting?",
+        "vocabulary_slugs": [
+          "raishuu",
+          "v-kai-4",
+          "dare",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "毎月、お茶の会に行きます。",
+        "english": "I go to a tea gathering every month.",
+        "vocabulary_slugs": [
+          "maitsuki",
+          "ocha",
+          "v-kai-4",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "私たちは「タバコをやめる会」です。",
+        "english": "We're the \"Quit Smoking Club.\"",
+        "vocabulary_slugs": [
+          "watashitachi",
+          "v-tabako",
+          "v-yameru",
+          "v-kai-4"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaiwa": {
+    "example_sentences": [
+      {
+        "japanese": "日本語の本は分かります。会話は分かりません。",
+        "english": "I understand Japanese books. Conversation, I don't.",
+        "vocabulary_slugs": [
+          "nihongo",
+          "hon",
+          "wakaru",
+          "v-kaiwa"
+        ]
+      },
+      {
+        "japanese": "すみません、私たちの会話はうるさいですか。",
+        "english": "Sorry, is our conversation too loud?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "watashitachi",
+          "v-kaiwa",
+          "v-urusai"
+        ]
+      },
+      {
+        "japanese": "今日、先生と五分会話をしました！",
+        "english": "I had a five-minute conversation with my teacher today!",
+        "vocabulary_slugs": [
+          "kyou",
+          "sensei",
+          "go-v",
+          "fun",
+          "v-kaiwa",
+          "suru"
         ]
       }
     ],
