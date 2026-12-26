@@ -10739,5 +10739,50 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-konoaida": {
+    "meaning_mnemonic": "Here この means “this”, and it points at the small gap <kanji form=\"間\">between</kanji> today and a day not long past. Something that happened in this gap happened <vocabulary form=\"この間\">the other day</vocabulary>.",
+    "reading_mnemonic": "You already read 間 as あいだ when it is a word by itself, so put この in front and <vocabulary form=\"この間\">the other day</vocabulary> is <reading>このあいだ</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-anohito": {
+    "meaning_mnemonic": "The <kanji form=\"人\">person</kanji> kanji keeps its meaning here, and あの only points at someone away from both of you. Together they say <vocabulary form=\"あの人\">that person</vocabulary>.",
+    "reading_mnemonic": "The word 人 already taught you ひと, and it does not change after あの, so <vocabulary form=\"あの人\">that person</vocabulary> is <reading>あのひと</reading>.",
+    "description": "Also a common way to say “he” or “she”. It can sound too direct for a teacher, a boss or a customer, so use the person's name or job title for them.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-san-4": {
+    "meaning_mnemonic": "A bare name feels cold, so the school sticks a warm paper <reading>sun</reading> after the name on every visitor's badge. That polite little <reading>さん</reading> is <vocabulary form=\"さん\">Mr / Ms (after a name)</vocabulary>.",
+    "description": "It works for men and women, married or not, after a family name or a first name. Never put it after your own name.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-jinkou": {
+    "meaning_mnemonic": "Every <kanji form=\"人\">person</kanji> in a town has exactly one <kanji form=\"口\">mouth</kanji> to feed. Count the mouths at dinner time and you know the town's <vocabulary form=\"人口\">population</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kai-4": {
+    "meaning_mnemonic": "Nothing is added to the <kanji form=\"会\">meet</kanji> kanji to make this word. When people meet, that event is a <vocabulary form=\"会\">meeting</vocabulary>.",
+    "description": "By itself this word usually means an organized gathering, such as a party or a club event. An office meeting normally uses a longer word that starts with this kanji.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
