@@ -5689,38 +5689,45 @@
   "fun": {
     "example_sentences": [
       {
-        "japanese": "五分待ちます。",
-        "english": "I'll wait five minutes.",
+        "japanese": "今、八時二分です。",
+        "english": "It's 8:02 now.",
         "vocabulary_slugs": [
-          "go-v",
-          "fun",
-          "matsu"
+          "ima",
+          "hachi-v",
+          "ji-oclock",
+          "ni-v",
+          "fun"
         ]
       },
       {
-        "japanese": "十分で帰ります。",
-        "english": "I'll head home in ten minutes.",
+        "japanese": "「もしもし、今どこですか」「すみません、二分ください」",
+        "english": "\"Hello, where are you now?\" \"Sorry, give me two minutes.\"",
         "vocabulary_slugs": [
-          "juu-v",
+          "v-moshimoshi",
+          "ima",
+          "doko",
+          "sumimasen",
+          "ni-v",
           "fun",
-          "kaeru-v"
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "三分だけ本を読みます。",
-        "english": "I'll read a book for just three minutes.",
+        "japanese": "このパンは七分です。九分ではありません。",
+        "english": "This bread takes seven minutes, not nine.",
         "vocabulary_slugs": [
-          "san-v",
+          "kono",
+          "pan",
+          "nana-v",
           "fun",
-          "hon",
-          "yomu"
+          "kyuu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "fun-counter": {
@@ -6631,37 +6638,43 @@
   "go-v": {
     "example_sentences": [
       {
-        "japanese": "私は五時に起きます。",
-        "english": "I get up at five.",
+        "japanese": "すみません、今、五分いいですか。",
+        "english": "Excuse me, do you have five minutes right now?",
         "vocabulary_slugs": [
-          "watashi",
+          "sumimasen",
+          "ima",
           "go-v",
-          "okiru"
+          "fun",
+          "ii"
         ]
       },
       {
-        "japanese": "本を五つ買います。",
-        "english": "I'll buy five books.",
+        "japanese": "あそこの五人は日本の大学生です。",
+        "english": "Those five over there are university students from Japan.",
         "vocabulary_slugs": [
-          "hon",
+          "asoko",
           "go-v",
-          "kau-v"
+          "hito",
+          "nihon",
+          "v-daigakusei"
         ]
       },
       {
-        "japanese": "五時に学校に行きます。",
-        "english": "I'm going to school at five.",
+        "japanese": "五時ですか。じゃあ、コーヒーはちょっと……。",
+        "english": "It's five o'clock? Then I'd better not have coffee…",
         "vocabulary_slugs": [
           "go-v",
-          "gakkou-v",
-          "iku-v"
+          "ji-oclock",
+          "v-jaa",
+          "koohii",
+          "chotto"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gochisousama": {
@@ -10399,35 +10412,35 @@
   "iku-v": {
     "example_sentences": [
       {
-        "japanese": "来月あそこに行きます。",
-        "english": "I'm going over there next month.",
+        "japanese": "あのレストラン、行きませんか。",
+        "english": "Do you want to go to that restaurant over there?",
         "vocabulary_slugs": [
-          "raigetsu",
-          "asoko",
+          "ano",
+          "resutoran",
           "iku-v"
         ]
       },
       {
-        "japanese": "あなたはいつ行きますか。",
-        "english": "When are you going?",
+        "japanese": "お茶、ごちそうさま。じゃあ、行きましょう。",
+        "english": "Thanks for the tea. Okay, let's go.",
         "vocabulary_slugs": [
-          "anata",
-          "itsu",
+          "ocha",
+          "gochisousama",
+          "v-jaa",
           "iku-v"
         ]
       },
       {
-        "japanese": "四日はどこにも行きません。",
-        "english": "I'm not going anywhere on the 4th.",
+        "japanese": "トイレは行きましたか。",
+        "english": "Have you been to the bathroom?",
         "vocabulary_slugs": [
-          "yokka",
-          "doko",
+          "toire",
           "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -11434,36 +11447,37 @@
   "ittekimasu": {
     "example_sentences": [
       {
-        "japanese": "今から学校に行ってきます。",
-        "english": "I'm off to school now.",
+        "japanese": "あ、かばん！……はい、行ってきます。",
+        "english": "Oh, my bag! …Okay, I'm off.",
         "vocabulary_slugs": [
-          "ima",
-          "gakkou-v",
+          "kaban",
+          "hai",
           "ittekimasu"
         ]
       },
       {
-        "japanese": "ちょっとコンビニに行ってきます。",
-        "english": "I'm just going to the convenience store.",
+        "japanese": "コーヒー、ありがとう。行ってきます！",
+        "english": "Thanks for the coffee. See you later!",
         "vocabulary_slugs": [
-          "chotto",
-          "konbini",
+          "koohii",
+          "arigatou",
           "ittekimasu"
         ]
       },
       {
-        "japanese": "銀行に行ってきます。",
-        "english": "I'm off to the bank.",
+        "japanese": "じゃあ、日本、行ってきます！",
+        "english": "Right, I'm off to Japan!",
         "vocabulary_slugs": [
-          "ginkou",
+          "v-jaa",
+          "nihon",
           "ittekimasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "iu-v": {
@@ -17327,36 +17341,39 @@
   "kotoshi": {
     "example_sentences": [
       {
-        "japanese": "今年は忙しいです。",
-        "english": "I'm busy this year.",
+        "japanese": "今年は何をしますか。",
+        "english": "What are you going to do this year?",
         "vocabulary_slugs": [
           "kotoshi",
-          "isogashii"
+          "nani",
+          "suru"
         ]
       },
       {
-        "japanese": "今年、彼女に会います。",
-        "english": "I'll meet her this year.",
+        "japanese": "これは今年のカメラですか。いくらですか。",
+        "english": "Is this one of this year's cameras? How much is it?",
         "vocabulary_slugs": [
+          "kore",
           "kotoshi",
-          "kanojo",
-          "au"
+          "kamera",
+          "ikura"
         ]
       },
       {
-        "japanese": "今年は海に行きました。",
-        "english": "I went to the ocean this year.",
+        "japanese": "今年の先生、いい人ですか。",
+        "english": "Is this year's teacher nice?",
         "vocabulary_slugs": [
           "kotoshi",
-          "umi",
-          "iku-v"
+          "sensei",
+          "ii",
+          "hito"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kotowaru": {
@@ -26930,37 +26947,38 @@
   "rainen": {
     "example_sentences": [
       {
-        "japanese": "来年海に行きます。",
-        "english": "I'm going to the sea next year.",
+        "japanese": "来年の今日は日本です！",
+        "english": "A year from today, I'll be in Japan!",
         "vocabulary_slugs": [
           "rainen",
-          "umi",
-          "iku-v"
+          "kyou",
+          "nihon"
         ]
       },
       {
-        "japanese": "来年は忙しいです。",
-        "english": "Next year will be busy.",
+        "japanese": "「大学生ですか」「いいえ、来年です」",
+        "english": "\"Are you in university?\" \"No, that's next year.\"",
         "vocabulary_slugs": [
-          "rainen",
-          "isogashii"
+          "v-daigakusei",
+          "iie",
+          "rainen"
         ]
       },
       {
-        "japanese": "来年友達と映画を見ます。",
-        "english": "I'll watch a movie with a friend next year.",
+        "japanese": "このレストランは来年ありません。",
+        "english": "This restaurant won't be here next year.",
         "vocabulary_slugs": [
+          "kono",
+          "resutoran",
           "rainen",
-          "tomodachi",
-          "eiga",
-          "miru-v"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "raishuu": {
@@ -27299,37 +27317,40 @@
   "roku-v": {
     "example_sentences": [
       {
-        "japanese": "六時に公園へ行きます。",
-        "english": "I go to the park at six.",
+        "japanese": "これは六ですか、九ですか。",
+        "english": "Is this a six or a nine?",
         "vocabulary_slugs": [
+          "kore",
           "roku-v",
-          "kouen",
-          "iku-v"
+          "kyuu-v"
         ]
       },
       {
-        "japanese": "彼女は六時に帰ります。",
-        "english": "She goes home at six.",
+        "japanese": "「今、六時です」「……おやすみなさい」",
+        "english": "\"It's six o'clock.\" \"…Good night.\"",
         "vocabulary_slugs": [
-          "kanojo",
+          "ima",
           "roku-v",
-          "kaeru-v"
+          "ji-oclock",
+          "oyasuminasai"
         ]
       },
       {
-        "japanese": "六時に映画を見ます。",
-        "english": "I watch a movie at six.",
+        "japanese": "六人ですか。どうぞ、このテーブルです。",
+        "english": "Party of six? This is your table. Go ahead.",
         "vocabulary_slugs": [
           "roku-v",
-          "eiga",
-          "miru-v"
+          "hito",
+          "douzo",
+          "kono",
+          "teeburu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ryokan": {
@@ -37777,12 +37798,13 @@
   "yokka": {
     "example_sentences": [
       {
-        "japanese": "四日に友達に会います。",
-        "english": "I'm meeting a friend on the 4th.",
+        "japanese": "もしもし。日本は今、四日ですか。",
+        "english": "Hello? Is it the 4th in Japan right now?",
         "vocabulary_slugs": [
-          "yokka",
-          "tomodachi",
-          "au"
+          "v-moshimoshi",
+          "nihon",
+          "ima",
+          "yokka"
         ]
       },
       {
@@ -37794,19 +37816,21 @@
         ]
       },
       {
-        "japanese": "四日、海で遊びます。",
-        "english": "I'll hang out at the sea for four days.",
+        "japanese": "四日ください。この本は日本語です！",
+        "english": "Give me four days. This book is in Japanese!",
         "vocabulary_slugs": [
           "yokka",
-          "umi",
-          "asobu"
+          "v-kudasai",
+          "kono",
+          "hon",
+          "nihongo"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yoku": {
@@ -37928,39 +37952,41 @@
   "yon-v": {
     "example_sentences": [
       {
-        "japanese": "私は本を四つ読みます。",
-        "english": "I'm going to read four books.",
+        "japanese": "どのドアですか。三？四？",
+        "english": "Which door is it? Three? Four?",
         "vocabulary_slugs": [
-          "watashi",
-          "hon",
-          "yon-v",
-          "yomu"
+          "dono",
+          "doa",
+          "san-v",
+          "yon-v"
         ]
       },
       {
-        "japanese": "彼は四時に帰ります。",
-        "english": "He's going home at four.",
+        "japanese": "四十人の名前？分かりません！",
+        "english": "Forty people's names? I have no idea!",
         "vocabulary_slugs": [
-          "kare",
           "yon-v",
-          "kaeru-v"
+          "juu-v",
+          "hito",
+          "namae",
+          "wakaru"
         ]
       },
       {
-        "japanese": "明日、友達が四人来ます。",
-        "english": "Tomorrow four friends are coming.",
+        "japanese": "そのパン、四つください。",
+        "english": "Four of those breads, please.",
         "vocabulary_slugs": [
-          "ashita",
-          "tomodachi",
+          "sono",
+          "pan",
           "yon-v",
-          "kuru-v"
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yorokobu": {
