@@ -602,6 +602,14 @@
           {
             "japanese": "来週行きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は来週行きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来週、私は行きます。",
+            "kind": "valid"
           }
         ]
       },
@@ -659,6 +667,18 @@
           {
             "japanese": "今食べます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は今食べます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今、私は食べます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今から食べます。",
+            "kind": "valid"
           }
         ]
       },
@@ -672,6 +692,26 @@
         "alternates": [
           {
             "japanese": "来月書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来月、それを書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は来月書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来月、私は書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それを来月書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は来月それを書きます。",
             "kind": "valid"
           }
         ]
@@ -687,6 +727,14 @@
           {
             "japanese": "誰か来ましたか。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "誰かが来ますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "誰かが来ましたか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -697,7 +745,16 @@
           "jikan",
           "aru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "時間がありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは時間がありますか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "来年、行きますか。",
@@ -714,6 +771,10 @@
           {
             "japanese": "あなたは来年行きますか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "来年、あなたは行きますか。",
+            "kind": "valid"
           }
         ]
       },
@@ -727,6 +788,14 @@
         "alternates": [
           {
             "japanese": "お茶はありましたか。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "お茶がありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お茶がありましたか。",
             "kind": "other_grammar"
           }
         ]
@@ -742,6 +811,14 @@
           {
             "japanese": "今週話します。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は今週話します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今週、私は話します。",
+            "kind": "valid"
           }
         ]
       }
@@ -749,7 +826,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "masen": {
@@ -939,6 +1020,14 @@
           {
             "japanese": "今日、来ませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼らは今日来ませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日、彼らは来ませんでした。",
+            "kind": "valid"
           }
         ]
       },
@@ -953,6 +1042,14 @@
           {
             "japanese": "今週行きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は今週行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今週、私は行きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -963,7 +1060,16 @@
           "sore",
           "miru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "それを見ましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたはそれを見ましたか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "今日、書きました。",
@@ -976,6 +1082,26 @@
           {
             "japanese": "今日書きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は今日書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日、私は書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日、それを書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それを今日書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は今日それを書きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -986,7 +1112,16 @@
           "ima",
           "hanasu-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私は今話しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今、私は話しました。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "先生は来ましたか。",
@@ -1009,7 +1144,16 @@
           "jikan",
           "aru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "時間がありましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは時間がありましたか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "今日は食べましたか。",
@@ -1026,6 +1170,10 @@
           {
             "japanese": "あなたは今日食べましたか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日、あなたは食べましたか。",
+            "kind": "valid"
           }
         ]
       },
@@ -1036,13 +1184,30 @@
           "are",
           "miru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あれを見ませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はあれを見ませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はあれは見ませんでした。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "wo": {
@@ -1246,6 +1411,10 @@
           {
             "japanese": "今食べましょう。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今から食べましょう。",
+            "kind": "valid"
           }
         ]
       },
@@ -1274,6 +1443,22 @@
           {
             "japanese": "今日書きましょうか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私が今日書きましょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日、私が書きましょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日、それを書きましょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それを今日書きましょうか。",
+            "kind": "valid"
           }
         ]
       },
@@ -1287,6 +1472,14 @@
         "alternates": [
           {
             "japanese": "来月見ましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来月、それを見ましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それを来月見ましょう。",
             "kind": "valid"
           }
         ]
@@ -1344,6 +1537,14 @@
           {
             "japanese": "今週しましょう。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今週、それをしましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それを今週しましょう。",
+            "kind": "valid"
           }
         ]
       }
@@ -1351,7 +1552,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "masen-ka": {
@@ -2336,7 +2541,12 @@
           "ima",
           "taberu"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あなたは今食べるの？",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "何を食べるんですか。",
@@ -2386,6 +2596,14 @@
           {
             "japanese": "今日はあなたが話すのです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日、あなたが話すんです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが今日話すんです。",
+            "kind": "valid"
           }
         ]
       },
@@ -2404,6 +2622,10 @@
           },
           {
             "japanese": "今日、時間がないんです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は今日時間がないんです。",
             "kind": "valid"
           }
         ]
@@ -2466,6 +2688,22 @@
           {
             "japanese": "今週するのです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今週、それをするんです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それは今週するんです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "それを今週するんです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は今週するんです。",
+            "kind": "valid"
           }
         ]
       },
@@ -2480,6 +2718,10 @@
           {
             "japanese": "今日行くの？",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは今日行くの？",
+            "kind": "valid"
           }
         ]
       }
@@ -2487,7 +2729,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "to-and": {
