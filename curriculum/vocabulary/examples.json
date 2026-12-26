@@ -13716,29 +13716,29 @@
         ]
       },
       {
-        "japanese": "僕は彼女と公園に行きます。",
-        "english": "I'm going to the park with her.",
+        "japanese": "弟の彼女は医学を学んでいます。",
+        "english": "My younger brother's girlfriend is studying medicine.",
         "vocabulary_slugs": [
-          "boku",
+          "otouto",
           "kanojo",
-          "kouen",
-          "iku-v"
+          "v-igaku",
+          "v-manabu"
         ]
       },
       {
-        "japanese": "彼女は今忙しいです。",
-        "english": "She's busy right now.",
+        "japanese": "彼女に何を話しましたか。",
+        "english": "What did you tell her?",
         "vocabulary_slugs": [
           "kanojo",
-          "ima",
-          "isogashii"
+          "nani",
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kansha-suru": {
@@ -17116,12 +17116,14 @@
         ]
       },
       {
-        "japanese": "このコートは高いです。",
-        "english": "This coat is expensive.",
+        "japanese": "すみません、この茶色のコートはどなたのですか。",
+        "english": "Excuse me, whose brown coat is this?",
         "vocabulary_slugs": [
+          "sumimasen",
           "kono",
+          "chairo",
           "kooto",
-          "takai-adj"
+          "donata"
         ]
       },
       {
@@ -17135,9 +17137,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koppu": {
@@ -24667,32 +24669,31 @@
         ]
       },
       {
-        "japanese": "明日叔母と一緒に海に行きます。",
-        "english": "Tomorrow I'm going to the sea with my aunt.",
+        "japanese": "これは叔母の着物です。大切に着てください。",
+        "english": "This is my aunt's kimono. Please take good care of it when you wear it.",
         "vocabulary_slugs": [
-          "ashita",
+          "kore",
           "oba",
-          "v-issho",
-          "umi",
-          "iku-v"
+          "v-kimono",
+          "taisetsu",
+          "kiru-wear"
         ]
       },
       {
-        "japanese": "先週叔母の家でご飯を食べました。",
-        "english": "Last week I ate a meal at my aunt's house.",
+        "japanese": "今朝、叔母から電話がありました。",
+        "english": "I got a phone call from my aunt this morning.",
         "vocabulary_slugs": [
-          "senshuu",
+          "v-konchou",
           "oba",
-          "ie",
-          "gohan",
-          "taberu"
+          "denwa",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "obaasan": {
@@ -25031,22 +25032,25 @@
   "oji": {
     "example_sentences": [
       {
-        "japanese": "叔父と公園で遊んだ。",
-        "english": "I played with my uncle at the park.",
+        "japanese": "叔父はアメリカの新聞社で働いています。",
+        "english": "My uncle works for an American newspaper company.",
         "vocabulary_slugs": [
           "oji",
-          "kouen",
-          "asobu"
+          "v-amerika",
+          "shinbun-sha",
+          "hataraku"
         ]
       },
       {
-        "japanese": "週末、叔父の家に行く。",
-        "english": "On the weekend, I go to my uncle's house.",
+        "japanese": "日曜日に叔父がうちへ来るので、ビールを買いました。",
+        "english": "My uncle is coming over on Sunday, so I bought some beer.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "nichiyoubi",
           "oji",
-          "ie",
-          "iku-v"
+          "uchi",
+          "kuru-v",
+          "biiru",
+          "kau-v"
         ]
       },
       {
@@ -25061,9 +25065,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ojiisan": {
@@ -26673,23 +26677,24 @@
   "otto": {
     "example_sentences": [
       {
-        "japanese": "私の夫は毎日忙しいです。",
-        "english": "My husband is busy every day.",
+        "japanese": "夫は火曜日と木曜日に料理をします。",
+        "english": "My husband does the cooking on Tuesdays and Thursdays.",
         "vocabulary_slugs": [
-          "watashi",
           "otto",
-          "mainichi",
-          "isogashii"
+          "kayoubi",
+          "mokuyoubi",
+          "ryouri",
+          "suru"
         ]
       },
       {
-        "japanese": "夫と一緒に映画を見ます。",
-        "english": "I watch movies with my husband.",
+        "japanese": "すみません、夫は今出かけています。",
+        "english": "I'm sorry, my husband is out at the moment.",
         "vocabulary_slugs": [
+          "sumimasen",
           "otto",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "ima",
+          "dekakeru"
         ]
       },
       {
@@ -26703,9 +26708,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "owari": {
@@ -26967,22 +26972,24 @@
   "pasokon": {
     "example_sentences": [
       {
-        "japanese": "私は家でパソコンを使います。",
-        "english": "I use a computer at home.",
+        "japanese": "パソコンが動きません。ちょっと見てください。",
+        "english": "My computer won't work. Please take a quick look.",
         "vocabulary_slugs": [
-          "watashi",
-          "ie",
           "pasokon",
-          "tsukau"
+          "ugoku",
+          "chotto",
+          "miru-v"
         ]
       },
       {
-        "japanese": "このパソコンは高いです。",
-        "english": "This computer is expensive.",
+        "japanese": "兄は新しいパソコンで物語を書いています。",
+        "english": "My older brother is writing a story on his new computer.",
         "vocabulary_slugs": [
-          "kono",
+          "ani",
+          "atarashii-adj",
           "pasokon",
-          "takai-adj"
+          "v-monogatari",
+          "kaku"
         ]
       },
       {
@@ -26996,9 +27003,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "pen": {
@@ -35402,36 +35409,39 @@
   "tsuki-v": {
     "example_sentences": [
       {
-        "japanese": "夜、月を見ます。",
-        "english": "At night, I look at the moon.",
+        "japanese": "今晩の月は大きいですね。",
+        "english": "The moon is big tonight, isn't it?",
         "vocabulary_slugs": [
-          "yoru",
+          "v-konban",
+          "tsuki-v",
+          "ookii"
+        ]
+      },
+      {
+        "japanese": "子供たちは外で月を見ています。",
+        "english": "The children are outside looking at the moon.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "soto",
           "tsuki-v",
           "miru-v"
         ]
       },
       {
-        "japanese": "空に月があります。",
-        "english": "There's a moon in the sky.",
+        "japanese": "月に三日、デパートで働いています。",
+        "english": "I work at a department store three days a month.",
         "vocabulary_slugs": [
-          "sora",
-          "tsuki-v"
-        ]
-      },
-      {
-        "japanese": "公園で月を見ます。",
-        "english": "I look at the moon in the park.",
-        "vocabulary_slugs": [
-          "kouen",
           "tsuki-v",
-          "miru-v"
+          "mikka",
+          "depaato",
+          "hataraku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsukue": {
@@ -54214,6 +54224,85 @@
           "v-kai-4",
           "v-shichinin",
           "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-noboru": {
+    "example_sentences": [
+      {
+        "japanese": "明日は何時に日が上りますか。",
+        "english": "What time does the sun come up tomorrow?",
+        "vocabulary_slugs": [
+          "ashita",
+          "nannji",
+          "hi-sun-v",
+          "v-noboru"
+        ]
+      },
+      {
+        "japanese": "出口はこちらです。ここを上ってください。",
+        "english": "The exit is this way. Please go up here.",
+        "vocabulary_slugs": [
+          "deguchi",
+          "kochira",
+          "koko",
+          "v-noboru"
+        ]
+      },
+      {
+        "japanese": "この国の人口は一千万人に上ります。",
+        "english": "This country's population climbs to ten million.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kuni",
+          "v-jinkou",
+          "sen-v",
+          "man-v",
+          "nin-counter",
+          "v-noboru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shou-5": {
+    "example_sentences": [
+      {
+        "japanese": "ご飯は小でお願いします。",
+        "english": "A small rice, please.",
+        "vocabulary_slugs": [
+          "gohan",
+          "v-shou-5",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "ビールの小はいくらですか。",
+        "english": "How much is a small beer?",
+        "vocabulary_slugs": [
+          "biiru",
+          "v-shou-5",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "この店の小は大きいですよ。",
+        "english": "The small at this place is big, you know.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "v-shou-5",
+          "ookii"
         ]
       }
     ],
