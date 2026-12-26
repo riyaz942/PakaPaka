@@ -1219,11 +1219,12 @@
   "asa": {
     "example_sentences": [
       {
-        "japanese": "朝は寒い。",
-        "english": "The morning is cold.",
+        "japanese": "朝から外がうるさいです。",
+        "english": "It's been noisy outside since this morning.",
         "vocabulary_slugs": [
           "asa",
-          "samui"
+          "soto",
+          "v-urusai"
         ]
       },
       {
@@ -1236,19 +1237,21 @@
         ]
       },
       {
-        "japanese": "明日の朝、起きる。",
-        "english": "I'll get up tomorrow morning.",
+        "japanese": "日曜日の朝、父とバスで出かけました。",
+        "english": "On Sunday morning, I went out by bus with my father.",
         "vocabulary_slugs": [
-          "ashita",
+          "nichiyoubi",
           "asa",
-          "okiru"
+          "chichi",
+          "basu",
+          "dekakeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "asagohan": {
@@ -7247,30 +7250,29 @@
         ]
       },
       {
-        "japanese": "私の母は学校の先生です。",
-        "english": "My mother is a school teacher.",
+        "japanese": "これは母の着物です。",
+        "english": "This is my mother's kimono.",
         "vocabulary_slugs": [
-          "watashi",
+          "kore",
           "haha",
-          "gakkou-v",
-          "sensei"
+          "v-kimono"
         ]
       },
       {
-        "japanese": "母と一緒に家に帰ります。",
-        "english": "I go home with my mother.",
+        "japanese": "母とデパートでかばんを買いました。",
+        "english": "I bought a bag at the department store with my mother.",
         "vocabulary_slugs": [
           "haha",
-          "v-issho",
-          "ie",
-          "kaeru-v"
+          "depaato",
+          "kaban",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hai": {
@@ -9996,30 +9998,31 @@
         ]
       },
       {
-        "japanese": "昨日、写真を百見ました。",
-        "english": "Yesterday I looked at a hundred photos.",
+        "japanese": "このボールペンは百円です。",
+        "english": "This ballpoint pen is a hundred yen.",
         "vocabulary_slugs": [
-          "kinou",
-          "shashin",
+          "kono",
+          "booru-pen",
           "hyaku-v",
-          "miru-v"
+          "en-money"
         ]
       },
       {
-        "japanese": "百の友達が公園で遊びます。",
-        "english": "A hundred friends play at the park.",
+        "japanese": "ここから大学まで百キロあります。",
+        "english": "It's a hundred kilometers from here to the university.",
         "vocabulary_slugs": [
+          "koko",
+          "daigaku",
           "hyaku-v",
-          "tomodachi",
-          "kouen",
-          "asobu"
+          "v-kiro",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ichi-v": {
@@ -12925,29 +12928,31 @@
         ]
       },
       {
-        "japanese": "今日は会社で忙しいです。",
-        "english": "I'm busy at the office today.",
+        "japanese": "兄の会社はあのホテルの後ろにあります。",
+        "english": "My older brother's office is behind that hotel.",
         "vocabulary_slugs": [
-          "kyou",
+          "ani",
           "kaisha",
-          "isogashii"
+          "ano",
+          "hoteru",
+          "ushiro",
+          "aru"
         ]
       },
       {
-        "japanese": "明日友達と会社で会います。",
-        "english": "Tomorrow I'm meeting a friend at the office.",
+        "japanese": "何時に会社から帰りますか。",
+        "english": "What time do you get home from the office?",
         "vocabulary_slugs": [
-          "ashita",
-          "tomodachi",
+          "nannji",
           "kaisha",
-          "au"
+          "kaeru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaishain": {
@@ -19213,30 +19218,31 @@
         ]
       },
       {
-        "japanese": "毎朝友達と公園に行きます。",
-        "english": "I go to the park with a friend every morning.",
+        "japanese": "おじいさんは毎朝六時に出かけます。",
+        "english": "Grandfather heads out at six every morning.",
         "vocabulary_slugs": [
+          "ojiisan",
           "maiasa",
-          "tomodachi",
-          "kouen",
-          "iku-v"
+          "roku-v",
+          "ji-oclock",
+          "dekakeru"
         ]
       },
       {
-        "japanese": "彼女は毎朝本を読みます。",
-        "english": "She reads a book every morning.",
+        "japanese": "毎朝、ノートに日本語を書きます。",
+        "english": "Every morning, I write Japanese in my notebook.",
         "vocabulary_slugs": [
-          "kanojo",
           "maiasa",
-          "hon",
-          "yomu"
+          "nooto",
+          "nihongo",
+          "kaku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "maiban": {
@@ -25046,29 +25052,29 @@
         ]
       },
       {
-        "japanese": "明日お母さんに会う。",
-        "english": "I'm meeting Mom tomorrow.",
+        "japanese": "お母さん、僕の上着はどこ？",
+        "english": "Mom, where's my jacket?",
         "vocabulary_slugs": [
-          "ashita",
           "okaasan",
-          "au"
+          "boku",
+          "v-uwagi",
+          "doko"
         ]
       },
       {
-        "japanese": "お母さんと一緒に公園に行く。",
-        "english": "I'm going to the park with Mom.",
+        "japanese": "お父さんとお母さんはうちですか。",
+        "english": "Are your mother and father at home?",
         "vocabulary_slugs": [
+          "otousan",
           "okaasan",
-          "v-issho",
-          "kouen",
-          "iku-v"
+          "uchi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "okaerinasai": {
@@ -39006,27 +39012,28 @@
         ]
       },
       {
-        "japanese": "お金を全部使いました。",
-        "english": "I used up all my money.",
+        "japanese": "全部でいくらですか。",
+        "english": "How much is it altogether?",
         "vocabulary_slugs": [
-          "okane",
           "zenbu",
-          "tsukau"
+          "ikura"
         ]
       },
       {
-        "japanese": "全部おいしかったです。",
-        "english": "Everything was delicious.",
+        "japanese": "赤ちゃんがパンを全部食べました。",
+        "english": "The baby ate all the bread.",
         "vocabulary_slugs": [
+          "akachan",
+          "pan",
           "zenbu",
-          "oishii"
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "zenzen": {
@@ -50189,6 +50196,117 @@
           "v-onna",
           "akachan",
           "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuni": {
+    "example_sentences": [
+      {
+        "japanese": "お国はどちらですか。",
+        "english": "Which country are you from?",
+        "vocabulary_slugs": [
+          "v-kuni",
+          "dochira"
+        ]
+      },
+      {
+        "japanese": "来年、国に帰ります。",
+        "english": "I'm going back to my country next year.",
+        "vocabulary_slugs": [
+          "rainen",
+          "v-kuni",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "パーティーでみんなの国の食べ物を食べました。",
+        "english": "At the party, we ate food from everyone's countries.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "minna",
+          "v-kuni",
+          "tabemono",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konchou": {
+    "example_sentences": [
+      {
+        "japanese": "今朝のニュースを見ましたか。",
+        "english": "Did you see this morning's news?",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "nyuusu",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "今朝はタクシーで来ました。",
+        "english": "I came by taxi this morning.",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "takushii",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "先生は今朝、日本に着きました。",
+        "english": "The teacher arrived in Japan this morning.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-konchou",
+          "nihon",
+          "v-tsuku-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konban": {
+    "example_sentences": [
+      {
+        "japanese": "今晩、レストランに行きませんか。",
+        "english": "Would you like to go to a restaurant tonight?",
+        "vocabulary_slugs": [
+          "v-konban",
+          "resutoran",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "今晩の飲み物は私が買います。",
+        "english": "I'll buy the drinks for tonight.",
+        "vocabulary_slugs": [
+          "v-konban",
+          "nomimono",
+          "watashi",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "今晩、誰か来ますか。",
+        "english": "Is anyone coming tonight?",
+        "vocabulary_slugs": [
+          "v-konban",
+          "v-dareka",
+          "kuru-v"
         ]
       }
     ],
