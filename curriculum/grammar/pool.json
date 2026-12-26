@@ -10595,6 +10595,20 @@
           "kono",
           "eiga",
           "tsumaranai"
+        ],
+        "alternates": [
+          {
+            "japanese": "この映画はつまらないかも。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この映画、つまらないかもしれない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この映画、つまらないかも。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10603,6 +10617,16 @@
         "vocabulary_slugs": [
           "koko",
           "byouin"
+        ],
+        "alternates": [
+          {
+            "japanese": "ここは病院かも。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここ、病院かもしれない。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -10623,6 +10647,10 @@
           },
           {
             "japanese": "私は明日は休むかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日、私は休むかもしれません。",
             "kind": "valid"
           }
         ]
@@ -10647,6 +10675,22 @@
           {
             "japanese": "もう電車が出たかもしれない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車はもう出たかも。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車がもう出たかも。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう電車は出たかも。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう電車が出たかも。",
+            "kind": "valid"
           }
         ]
       },
@@ -10661,6 +10705,14 @@
         "alternates": [
           {
             "japanese": "私の妹は医者になるかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "妹が医者になるかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の妹が医者になるかもしれません。",
             "kind": "valid"
           }
         ]
@@ -10684,6 +10736,10 @@
           {
             "japanese": "私は来週暇かもしれません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "来週、私は暇かもしれません。",
+            "kind": "valid"
           }
         ]
       },
@@ -10703,6 +10759,18 @@
           {
             "japanese": "私は教室で鍵を無くしたかもしれません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は鍵を教室で無くしたかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "教室で私の鍵を無くしたかもしれません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の鍵を教室で無くしたかもしれません。",
+            "kind": "valid"
           }
         ]
       },
@@ -10717,6 +10785,14 @@
         "alternates": [
           {
             "japanese": "この水は冷たいかもしれない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この水、冷たいかも。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この水、冷たいかもしれない。",
             "kind": "valid"
           }
         ]
@@ -10749,7 +10825,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "to-iu": {
@@ -13937,6 +14017,22 @@
           {
             "japanese": "私は体のために歩きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は体のため、歩きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "体のために、私は歩きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "体のために歩いています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は体のために歩いています。",
+            "kind": "valid"
           }
         ]
       },
@@ -13961,6 +14057,46 @@
           {
             "japanese": "私は日本語を勉強するために、日本へ来ました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "日本語を勉強するため、日本に来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語を勉強するために、日本に来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本に日本語を勉強するために来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本へ日本語を勉強するために来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語の勉強のために、日本に来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語の勉強のために、日本へ来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語を勉強するため、日本に来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語を勉強するため、日本へ来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語を勉強するために、私は日本に来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語を勉強するために、私は日本へ来ました。",
+            "kind": "valid"
           }
         ]
       },
@@ -13984,6 +14120,18 @@
           {
             "japanese": "私は会議のために、レポートを書きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は会議のため、レポートを書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議のために、私はレポートを書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はレポートを会議のために書きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -14006,6 +14154,22 @@
           },
           {
             "japanese": "何のために日本語を勉強していますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語を何のために勉強していますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは何のために日本語を勉強していますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "何のために日本語の勉強をしていますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "何のために日本語の勉強をしますか。",
             "kind": "valid"
           }
         ]
@@ -14032,6 +14196,30 @@
           {
             "japanese": "私は新しい車を買うために、仕事をします。",
             "kind": "valid"
+          },
+          {
+            "japanese": "新しい車を買うため、仕事します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しい車を買うために、仕事します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しい車を買うため、仕事をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しい車を買うために、私は仕事をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は新しい車を買うため、仕事します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しい車を買うために、私は仕事します。",
+            "kind": "valid"
           }
         ]
       },
@@ -14055,6 +14243,18 @@
           {
             "japanese": "私は旅行のため、カメラを買いました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は旅行のために、カメラを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "旅行のために、私はカメラを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はカメラを旅行のために買いました。",
+            "kind": "valid"
           }
         ]
       },
@@ -14077,6 +14277,22 @@
           },
           {
             "japanese": "私は母のために、晩ご飯を作りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は母のため、晩ご飯を作りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母のために、私は晩ご飯を作りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は晩ご飯を母のために作りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の母のために、晩ご飯を作りました。",
             "kind": "valid"
           }
         ]
@@ -14102,6 +14318,26 @@
           {
             "japanese": "私は電車に乗るために、駅まで走りました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車に乗るため、駅へ走りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車に乗るために、駅に走りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は電車に乗るため、駅まで走りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は電車に乗るために、駅へ走りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車に乗るために、私は駅まで走りました。",
+            "kind": "valid"
           }
         ]
       },
@@ -14121,6 +14357,18 @@
           {
             "japanese": "私は子供のために、ビールを飲みません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は子供のため、ビールを飲みません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "子供のために、私はビールを飲みません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の子供のために、ビールを飲みません。",
+            "kind": "valid"
           }
         ]
       }
@@ -14128,7 +14376,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "naru-become": {
