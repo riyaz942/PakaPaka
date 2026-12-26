@@ -10504,36 +10504,39 @@
   "ima": {
     "example_sentences": [
       {
-        "japanese": "今、昼ご飯を食べます。",
-        "english": "I'm eating lunch now.",
+        "japanese": "すみません、今、何時ですか。",
+        "english": "Excuse me, what time is it now?",
         "vocabulary_slugs": [
+          "sumimasen",
           "ima",
-          "hirugohan",
-          "taberu"
+          "nannji"
         ]
       },
       {
-        "japanese": "今は暑いです。",
-        "english": "It's hot right now.",
+        "japanese": "もしもし。あ、今、トイレです。",
+        "english": "Hello? Oh, I'm in the bathroom right now.",
         "vocabulary_slugs": [
+          "v-moshimoshi",
           "ima",
-          "atsui-hot"
+          "toire"
         ]
       },
       {
-        "japanese": "今、公園に行きます。",
-        "english": "I'm going to the park now.",
+        "japanese": "「今の人は？」「私の日本語の先生です」",
+        "english": "\"Who was that just now?\" \"My Japanese teacher.\"",
         "vocabulary_slugs": [
           "ima",
-          "kouen",
-          "iku-v"
+          "hito",
+          "watashi",
+          "nihongo",
+          "sensei"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "imi": {
@@ -12092,70 +12095,73 @@
         ]
       },
       {
-        "japanese": "明日十時に会います。",
-        "english": "I'll meet you at ten tomorrow.",
+        "japanese": "大学生は十人います。先生はいません。",
+        "english": "There are ten university students here. There's no teacher.",
         "vocabulary_slugs": [
-          "ashita",
+          "v-daigakusei",
           "juu-v",
-          "au"
+          "hito",
+          "iru-exist",
+          "sensei"
         ]
       },
       {
-        "japanese": "犬が十います。",
-        "english": "There are ten dogs.",
+        "japanese": "じゃあ、いい？一、二、三……十！",
+        "english": "Okay, ready? One, two, three… ten!",
         "vocabulary_slugs": [
-          "inu",
+          "v-jaa",
+          "ii",
+          "ichi-v",
+          "ni-v",
+          "san-v",
           "juu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "juubun": {
     "example_sentences": [
       {
-        "japanese": "この弁当は大きいので、一つで十分です。",
-        "english": "This boxed lunch is big, so one is plenty.",
+        "japanese": "水は十分ありますか。",
+        "english": "Is there enough water?",
         "vocabulary_slugs": [
-          "kono",
-          "bentou",
-          "ookii",
-          "hitotsu",
-          "juubun"
-        ]
-      },
-      {
-        "japanese": "冬の山に行くなら、このコートでは十分じゃないよ。",
-        "english": "If you are going up a mountain in winter, this coat won't be enough.",
-        "vocabulary_slugs": [
-          "fuyu",
-          "yama-v",
-          "iku-v",
-          "kono",
-          "kooto",
-          "juubun"
-        ]
-      },
-      {
-        "japanese": "弟は十分に練習したので、試験は大丈夫でしょう。",
-        "english": "My little brother practiced plenty, so he should be fine on the exam.",
-        "vocabulary_slugs": [
-          "otouto",
+          "mizu",
           "juubun",
-          "renshuu-suru",
-          "shiken",
-          "daijoubu"
+          "aru"
+        ]
+      },
+      {
+        "japanese": "「パン、どうぞ」「ありがとうございます。十分です」",
+        "english": "\"Have some bread.\" \"Thank you, but I've had plenty.\"",
+        "vocabulary_slugs": [
+          "pan",
+          "douzo",
+          "v-arigatougozaimasu",
+          "juubun"
+        ]
+      },
+      {
+        "japanese": "学生は十人です。テーブル二つは十分ではありません。",
+        "english": "There are ten students. Two tables aren't enough.",
+        "vocabulary_slugs": [
+          "gakusei",
+          "juu-v",
+          "hito",
+          "teeburu",
+          "futatsu",
+          "juubun"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "juusho": {
@@ -16685,36 +16691,39 @@
   "kongetsu": {
     "example_sentences": [
       {
-        "japanese": "今月は忙しいです。",
-        "english": "I'm busy this month.",
+        "japanese": "カメラですか。今月はちょっと……。",
+        "english": "A camera? This month is a bit difficult…",
         "vocabulary_slugs": [
+          "kamera",
           "kongetsu",
-          "isogashii"
+          "chotto"
         ]
       },
       {
-        "japanese": "今月、友達に会います。",
-        "english": "I'll meet a friend this month.",
+        "japanese": "今月の本はこれです。どうぞ。",
+        "english": "This is this month's book. Here you go.",
         "vocabulary_slugs": [
           "kongetsu",
-          "tomodachi",
-          "au"
+          "hon",
+          "kore",
+          "douzo"
         ]
       },
       {
-        "japanese": "今月は海に行きます。",
-        "english": "I'm going to the sea this month.",
+        "japanese": "鈴木先生は今月いません。私が先生です。",
+        "english": "Suzuki-sensei is away this month. I'm the teacher.",
         "vocabulary_slugs": [
+          "sensei",
           "kongetsu",
-          "umi",
-          "iku-v"
+          "iru-exist",
+          "watashi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "konna": {
@@ -18587,12 +18596,13 @@
   "kyou": {
     "example_sentences": [
       {
-        "japanese": "今日は学校に行きます。",
-        "english": "I'm going to school today.",
+        "japanese": "「お茶ですか」「いいえ、今日はコーヒーです」",
+        "english": "\"Is that tea?\" \"No, it's coffee today.\"",
         "vocabulary_slugs": [
+          "ocha",
+          "iie",
           "kyou",
-          "gakkou-v",
-          "iku-v"
+          "koohii"
         ]
       },
       {
@@ -18606,19 +18616,20 @@
         ]
       },
       {
-        "japanese": "今日は友達に会います。",
-        "english": "I'm meeting a friend today.",
+        "japanese": "今日のレストランはここです。どうぞ。",
+        "english": "Here's our restaurant for today. After you.",
         "vocabulary_slugs": [
           "kyou",
-          "tomodachi",
-          "au"
+          "resutoran",
+          "koko",
+          "douzo"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kyoudai": {
@@ -18732,12 +18743,15 @@
   "kyuu-v": {
     "example_sentences": [
       {
-        "japanese": "私は九時に起きます。",
-        "english": "I wake up at nine.",
+        "japanese": "七、八、十……。すみません、九はどこですか。",
+        "english": "Seven, eight, ten… Excuse me, where is number nine?",
         "vocabulary_slugs": [
-          "watashi",
+          "nana-v",
+          "hachi-v",
+          "juu-v",
+          "sumimasen",
           "kyuu-v",
-          "okiru"
+          "doko"
         ]
       },
       {
@@ -18749,19 +18763,21 @@
         ]
       },
       {
-        "japanese": "彼は九を書きます。",
-        "english": "He writes a nine.",
+        "japanese": "こんばんは。九人です。テーブルはありますか。",
+        "english": "Good evening. There are nine of us. Do you have a table?",
         "vocabulary_slugs": [
-          "kare",
+          "konbanwa",
           "kyuu-v",
-          "kaku"
+          "hito",
+          "teeburu",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "machi-v": {
@@ -22463,37 +22479,44 @@
   "nana-v": {
     "example_sentences": [
       {
-        "japanese": "七時に朝ご飯を食べます。",
-        "english": "I eat breakfast at seven.",
+        "japanese": "「それは一ですか」「いいえ、私の七です」",
+        "english": "\"Is that a one?\" \"No, that's how I write a seven.\"",
         "vocabulary_slugs": [
-          "nana-v",
-          "asagohan",
-          "taberu"
+          "sore",
+          "ichi-v",
+          "iie",
+          "watashi",
+          "nana-v"
         ]
       },
       {
-        "japanese": "本を七つ読みます。",
-        "english": "I read seven books.",
+        "japanese": "すみません、私のテーブルは七です。ここは八です。",
+        "english": "Excuse me, my table is number seven. This one is eight.",
         "vocabulary_slugs": [
-          "hon",
+          "sumimasen",
+          "watashi",
+          "teeburu",
           "nana-v",
-          "yomu"
+          "koko",
+          "hachi-v"
         ]
       },
       {
-        "japanese": "七時に友達と会います。",
-        "english": "I meet my friend at seven.",
+        "japanese": "日本語の学生は七十人です。",
+        "english": "There are seventy students of Japanese.",
         "vocabulary_slugs": [
+          "nihongo",
+          "gakusei",
           "nana-v",
-          "tomodachi",
-          "au"
+          "juu-v",
+          "hito"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nanatsu": {
@@ -27614,37 +27637,39 @@
   "sagaru": {
     "example_sentences": [
       {
-        "japanese": "飛行機が下がりました。",
-        "english": "The airplane descended.",
+        "japanese": "このカメラ、いくら下がりましたか。",
+        "english": "How much has the price of this camera come down?",
         "vocabulary_slugs": [
-          "sagaru",
-          "hikouki"
+          "kono",
+          "kamera",
+          "ikura",
+          "sagaru"
         ]
       },
       {
-        "japanese": "声が少し下がりました。",
-        "english": "The voice dropped a little.",
+        "japanese": "「水は？」「ちょっと下がりました」",
+        "english": "\"How's the water level?\" \"It's gone down a little.\"",
         "vocabulary_slugs": [
-          "sagaru",
-          "koe",
-          "sukoshi"
+          "mizu",
+          "chotto",
+          "sagaru"
         ]
       },
       {
-        "japanese": "パンが百円に下がりました。",
-        "english": "The bread's price dropped to 100 yen.",
+        "japanese": "すみません、このテーブルは下がりません。",
+        "english": "Sorry, this table doesn't go any lower.",
         "vocabulary_slugs": [
-          "sagaru",
-          "pan",
-          "hyaku-v",
-          "en-money"
+          "sumimasen",
+          "kono",
+          "teeburu",
+          "sagaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sagasu": {
@@ -34568,36 +34593,40 @@
   "tooka": {
     "example_sentences": [
       {
-        "japanese": "十日に友達と会います。",
-        "english": "I'm meeting a friend on the 10th.",
+        "japanese": "これは二日のパンです。今日は十日です！",
+        "english": "This bread is from the 2nd. Today is the 10th!",
         "vocabulary_slugs": [
-          "tooka",
-          "tomodachi",
-          "au"
+          "kore",
+          "futsuka",
+          "pan",
+          "kyou",
+          "tooka"
         ]
       },
       {
-        "japanese": "十日待ちます。",
-        "english": "I'll wait ten days.",
+        "japanese": "鈴木さん、十日はいますか。",
+        "english": "Suzuki-san, will you be here on the 10th?",
         "vocabulary_slugs": [
           "tooka",
-          "matsu"
+          "iru-exist"
         ]
       },
       {
-        "japanese": "来月の十日に帰ります。",
-        "english": "I'll go home on the 10th of next month.",
+        "japanese": "先生は二日いました。学生は十日いました。",
+        "english": "The teacher stayed for two days. The students stayed for ten.",
         "vocabulary_slugs": [
-          "raigetsu",
-          "tooka",
-          "kaeru-v"
+          "sensei",
+          "futsuka",
+          "iru-exist",
+          "gakusei",
+          "tooka"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tooru": {
@@ -48674,6 +48703,44 @@
           "ii",
           "hon",
           "v-arigatougozaimasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sageru": {
+    "example_sentences": [
+      {
+        "japanese": "もしもし。あ、すみません、ラジオを下げます。",
+        "english": "Hello? Oh, sorry, let me turn the radio down.",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "sumimasen",
+          "rajio",
+          "v-sageru"
+        ]
+      },
+      {
+        "japanese": "二つですか。じゃあ、ちょっと下げましょう。",
+        "english": "Two of them? All right, let's bring the price down a bit.",
+        "vocabulary_slugs": [
+          "futatsu",
+          "v-jaa",
+          "chotto",
+          "v-sageru"
+        ]
+      },
+      {
+        "japanese": "テーブルは下げました。テレビは下げません。",
+        "english": "I lowered the table. I'm not lowering the TV.",
+        "vocabulary_slugs": [
+          "teeburu",
+          "v-sageru",
+          "terebi"
         ]
       }
     ],
