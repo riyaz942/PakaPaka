@@ -13977,7 +13977,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -14053,34 +14053,32 @@
           "furigana": "すみません、ホテルの名[な]前[まえ]が分[わ]かりません。"
         },
         {
-          "japanese": "あ、カメラがホテルにあります！",
-          "english": "Oh no, my camera's at the hotel!",
+          "japanese": "ここは私のホテルではありません！",
+          "english": "This isn't my hotel!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kamera",
-            "hoteru",
-            "aru"
+            "koko",
+            "watashi",
+            "hoteru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kamera",
-              "start": 2,
-              "end": 5
+              "vocabulary_slug": "koko",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "watashi",
+              "start": 3,
+              "end": 4
             },
             {
               "vocabulary_slug": "hoteru",
-              "start": 6,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 10,
-              "end": 14,
-              "surface_form": "あります",
-              "inflection": "masu"
+              "start": 5,
+              "end": 8
             }
           ],
-          "furigana": "あ、カメラがホテルにあります！"
+          "furigana": "ここは私[わたし]のホテルではありません！"
         }
       ],
       "level": 3
@@ -14821,7 +14819,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -14875,44 +14873,38 @@
           "furigana": "あ、ズボンにお茶[ちゃ]が！"
         },
         {
-          "japanese": "「そのズボンでパーティーに行くんですか」「だめですか」",
-          "english": "\"You're going to the party in those trousers?\" \"Is that a problem?\"",
+          "japanese": "先生、そのズボンは私のです。",
+          "english": "Teacher, those trousers are mine.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "sensei",
             "sono",
             "zubon",
-            "v-paatii",
-            "iku-v",
-            "v-dame"
+            "watashi"
           ],
           "word_spans": [
             {
+              "vocabulary_slug": "sensei",
+              "start": 0,
+              "end": 2
+            },
+            {
               "vocabulary_slug": "sono",
-              "start": 1,
-              "end": 3
+              "start": 3,
+              "end": 5
             },
             {
               "vocabulary_slug": "zubon",
-              "start": 3,
-              "end": 6
+              "start": 5,
+              "end": 8
             },
             {
-              "vocabulary_slug": "v-paatii",
-              "start": 7,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 13,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "v-dame",
-              "start": 21,
-              "end": 23
+              "vocabulary_slug": "watashi",
+              "start": 9,
+              "end": 10
             }
           ],
-          "furigana": "「そのズボンでパーティーに行[い]くんですか」「だめですか」"
+          "furigana": "先[せん]生[せい]、そのズボンは私[わたし]のです。"
         }
       ],
       "level": 3
@@ -15209,7 +15201,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -15241,19 +15233,25 @@
           "furigana": "これは何[なん]のテープですか。"
         },
         {
-          "japanese": "あ、カメラにテープがありません！",
-          "english": "Oh no, there's no tape in the camera!",
+          "japanese": "ちょうどいいテープがあります。",
+          "english": "I have just the right tape.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kamera",
+            "v-choudo",
+            "ii",
             "v-teepu",
             "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kamera",
-              "start": 2,
-              "end": 5
+              "vocabulary_slug": "v-choudo",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 4,
+              "end": 6
             },
             {
               "vocabulary_slug": "v-teepu",
@@ -15263,12 +15261,12 @@
             {
               "vocabulary_slug": "aru",
               "start": 10,
-              "end": 15,
-              "surface_form": "ありません",
+              "end": 14,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
-          "furigana": "あ、カメラにテープがありません！"
+          "furigana": "ちょうどいいテープがあります。"
         },
         {
           "japanese": "テープの日本語が分かりません。",
@@ -15702,7 +15700,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -15742,40 +15740,27 @@
           "furigana": "毎[まい]年[ねん]、先[せん]生[せい]の名[な]前[まえ]を間[ま]違[ちが]えます。"
         },
         {
-          "japanese": "私は毎年本を読みます。",
-          "english": "I read books every year.",
+          "japanese": "毎年日本に行きましょう！",
+          "english": "Let's go to Japan every year!",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "watashi",
             "mainen",
-            "hon",
-            "yomu"
+            "nihon",
+            "iku-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "mainen",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "mainen",
+              "vocabulary_slug": "nihon",
               "start": 2,
               "end": 4
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "yomu",
-              "start": 6,
-              "end": 10,
-              "surface_form": "読みます",
-              "inflection": "masu"
             }
           ],
-          "furigana": "私[わたし]は毎[まい]年[ねん]本[ほん]を読[よ]みます。"
+          "furigana": "毎[まい]年[ねん]日本[にほん]に行[い]きましょう！"
         },
         {
           "japanese": "「毎年このホテルですか」「はい、毎年です」",
@@ -16851,38 +16836,30 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "明日そちらに行きます。",
-          "english": "I'll go that way tomorrow.",
+          "japanese": "トイレはそちらです。",
+          "english": "The toilet is that way.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "ashita",
-            "sochira",
-            "iku-v"
+            "toire",
+            "sochira"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ashita",
+              "vocabulary_slug": "toire",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "sochira",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 6,
-              "end": 10,
-              "surface_form": "行きます",
-              "inflection": "masu"
+              "start": 4,
+              "end": 7
             }
           ],
-          "furigana": "明日[あした]そちらに行[い]きます。"
+          "furigana": "トイレはそちらです。"
         },
         {
           "japanese": "もしもし、先生はそちらにいますか。",
@@ -17458,38 +17435,36 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "本を四つ買いました。",
-          "english": "I bought four books.",
+          "japanese": "お茶を四つお願いします。",
+          "english": "Four teas, please.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hon",
+            "ocha",
             "yottsu",
-            "kau-v"
+            "onegaishimasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "ocha",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
               "vocabulary_slug": "yottsu",
-              "start": 2,
-              "end": 4
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "買いました",
-              "inflection": "masu"
+              "vocabulary_slug": "onegaishimasu",
+              "start": 5,
+              "end": 11
             }
           ],
-          "furigana": "本[ほん]を四[よっ]つ買[か]いました。"
+          "furigana": "お茶[ちゃ]を四[よっ]つお願[ねが]いします。"
         },
         {
           "japanese": "このホテルにレストランが四つあります。",
@@ -17595,38 +17570,44 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "本を三つ買いました。",
-          "english": "I bought three books.",
+          "japanese": "ドアが三つあります。どれですか。",
+          "english": "There are three doors. Which one is it?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hon",
+            "doa",
             "mittsu",
-            "kau-v"
+            "aru",
+            "dore"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "doa",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
               "vocabulary_slug": "mittsu",
-              "start": 2,
-              "end": 4
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
+              "vocabulary_slug": "aru",
+              "start": 5,
               "end": 9,
-              "surface_form": "買いました",
+              "surface_form": "あります",
               "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "dore",
+              "start": 10,
+              "end": 12
             }
           ],
-          "furigana": "本[ほん]を三[みっ]つ買[か]いました。"
+          "furigana": "ドアが三[みっ]つあります。どれですか。"
         },
         {
           "japanese": "パンを三つ食べました。",
@@ -17720,38 +17701,42 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "本を五つ買いました。",
-          "english": "I bought five books.",
+          "japanese": "「かばんは一つですか」「いいえ、五つです」",
+          "english": "\"Just the one bag?\" \"No, five.\"",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hon",
-            "itsutsu",
-            "kau-v"
+            "kaban",
+            "hitotsu",
+            "iie",
+            "itsutsu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "itsutsu",
-              "start": 2,
+              "vocabulary_slug": "kaban",
+              "start": 1,
               "end": 4
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "買いました",
-              "inflection": "masu"
+              "vocabulary_slug": "hitotsu",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "itsutsu",
+              "start": 16,
+              "end": 18
             }
           ],
-          "furigana": "本[ほん]を五[いつ]つ買[か]いました。"
+          "furigana": "「かばんは一[ひと]つですか」「いいえ、五[いつ]つです」"
         },
         {
           "japanese": "この五つをください。",
@@ -17966,38 +17951,44 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "本を七つ買いました。",
-          "english": "I bought seven books.",
+          "japanese": "今週はパーティーが七つあります。",
+          "english": "I have seven parties this week.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hon",
+            "konshuu",
+            "v-paatii",
             "nanatsu",
-            "kau-v"
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "konshuu",
               "start": 0,
-              "end": 1
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 3,
+              "end": 8
             },
             {
               "vocabulary_slug": "nanatsu",
-              "start": 2,
-              "end": 4
+              "start": 9,
+              "end": 11
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "買いました",
+              "vocabulary_slug": "aru",
+              "start": 11,
+              "end": 15,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
-          "furigana": "本[ほん]を七[なな]つ買[か]いました。"
+          "furigana": "今[こん]週[しゅう]はパーティーが七[なな]つあります。"
         },
         {
           "japanese": "私のかばんはあの七つです。",
