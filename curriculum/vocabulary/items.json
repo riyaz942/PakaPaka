@@ -928,6 +928,12 @@
         }
       ],
       "furigana": "そうです",
+      "meaning_mnemonic": "Dess says a goose is driving the bus, and you laugh until it waves from the driver's seat. Now you must nod and say it is <reading>so, Dess</reading>, and <reading>そうです</reading> is that same nod: <vocabulary form=\"そうです\">that is so</vocabulary>.",
+      "_meta": {
+        "generator_model": "claude-opus-5-6",
+        "prompt_version": "6",
+        "review_status": "draft"
+      },
       "level": 1
     },
     {
@@ -1541,6 +1547,13 @@
         }
       ],
       "furigana": "ください",
+      "meaning_mnemonic": "The old dog under your table looks at your sausage and wonders: <reading>could a sigh</reading> get me that? It lets out one long, sad <reading>ください</reading>, and you know it means <vocabulary form=\"ください\">please (give me)</vocabulary>.",
+      "description": "This is the please for asking to receive something, such as an item in a shop. It is not the please for offering something or letting someone go first. Name the thing you want before it.",
+      "_meta": {
+        "generator_model": "claude-opus-5-6",
+        "prompt_version": "6",
+        "review_status": "draft"
+      },
       "level": 1
     },
     {
@@ -1801,12 +1814,12 @@
         }
       ],
       "furigana": "私[わたし]",
-      "meaning_mnemonic": "The <kanji>private</kanji> kanji and the <vocabulary>I / me</vocabulary> word are exactly the same, so they mean the same thing.",
-      "reading_mnemonic": "Behind the grain stalk, a shy farmer named <reading>Wattashee</reading> hugs the one seed sealed in its cocoon and whispers <reading>わたし</reading>: it belongs to <vocabulary form=\"私\">me</vocabulary> alone.",
+      "meaning_mnemonic": "The <kanji form=\"私\">I</kanji> kanji and the <vocabulary form=\"私\">I / me</vocabulary> word are exactly the same, so they mean the same thing.",
+      "reading_mnemonic": "A hungry sheep smells the grain in my silk cocoon and opens its mouth. <reading>What a sheep</reading>, I think, and I hug the cocoon and shout <reading>わたし</reading>, because only <vocabulary form=\"私\">I</vocabulary> get a bite.",
       "_meta": {
-        "generator_model": "claude-opus-5-5",
+        "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
