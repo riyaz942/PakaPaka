@@ -4098,22 +4098,22 @@
   "denki": {
     "example_sentences": [
       {
-        "japanese": "家の電気は高いです。",
-        "english": "The electricity at home is expensive.",
+        "japanese": "アパートの入口の電気が切れました。",
+        "english": "The light at the entrance of the apartment building burned out.",
         "vocabulary_slugs": [
-          "ie",
+          "v-apaato",
+          "iriguchi",
           "denki",
-          "takai-adj"
+          "v-kireru"
         ]
       },
       {
-        "japanese": "夜は部屋で電気を使います。",
-        "english": "At night I use the lights in my room.",
+        "japanese": "今朝から電気が来ません。",
+        "english": "We've had no electricity since this morning.",
         "vocabulary_slugs": [
-          "yoru",
-          "heya",
+          "v-konchou",
           "denki",
-          "tsukau"
+          "kuru-v"
         ]
       },
       {
@@ -4127,9 +4127,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "densha": {
@@ -6213,20 +6213,20 @@
         ]
       },
       {
-        "japanese": "今日、公園で外国人に会いました。",
-        "english": "Today I met a foreigner at the park.",
+        "japanese": "このレストランには外国人も来ますよ。",
+        "english": "Foreigners come to this restaurant too, you know.",
         "vocabulary_slugs": [
-          "kyou",
-          "kouen",
+          "kono",
+          "resutoran",
           "gaikokujin",
-          "au"
+          "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gakkou-v": {
@@ -6767,28 +6767,31 @@
         ]
       },
       {
-        "japanese": "今日の午後は忙しいです。",
-        "english": "I'm busy this afternoon.",
+        "japanese": "すみません、午後のバスは何時ですか。",
+        "english": "Excuse me, what time is the afternoon bus?",
         "vocabulary_slugs": [
-          "kyou",
+          "sumimasen",
           "gogo",
-          "isogashii"
+          "basu",
+          "nannji"
         ]
       },
       {
-        "japanese": "午後に公園で遊びます。",
-        "english": "I'll hang out at the park in the afternoon.",
+        "japanese": "父は午後六時まで働きます。",
+        "english": "My father works until 6 p.m.",
         "vocabulary_slugs": [
+          "chichi",
           "gogo",
-          "kouen",
-          "asobu"
+          "roku-v",
+          "ji-oclock",
+          "hataraku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gohan": {
@@ -11722,12 +11725,13 @@
         ]
       },
       {
-        "japanese": "自分の部屋で寝ます。",
-        "english": "I sleep in my own room.",
+        "japanese": "自分の名前を日本語で書きました。",
+        "english": "I wrote my own name in Japanese.",
         "vocabulary_slugs": [
           "jibun",
-          "heya",
-          "neru"
+          "namae",
+          "nihongo",
+          "kaku"
         ]
       },
       {
@@ -11741,9 +11745,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "jibun-time": {
@@ -14664,12 +14668,15 @@
   "kayoubi": {
     "example_sentences": [
       {
-        "japanese": "火曜日に映画を見ます。",
-        "english": "I'll watch a movie on Tuesday.",
+        "japanese": "このスーパーは、火曜日はりんごが百円です。",
+        "english": "At this supermarket, apples are 100 yen on Tuesdays.",
         "vocabulary_slugs": [
+          "kono",
+          "suupaa",
           "kayoubi",
-          "eiga",
-          "miru-v"
+          "v-ringo",
+          "hyaku-v",
+          "en-money"
         ]
       },
       {
@@ -14681,20 +14688,20 @@
         ]
       },
       {
-        "japanese": "来週の火曜日に友達と会います。",
-        "english": "I'll meet a friend next Tuesday.",
+        "japanese": "火曜日の晩、うちへ来ませんか。",
+        "english": "Won't you come over to my place on Tuesday evening?",
         "vocabulary_slugs": [
-          "raishuu",
           "kayoubi",
-          "tomodachi",
-          "au"
+          "ban",
+          "uchi",
+          "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kayui": {
@@ -16303,12 +16310,13 @@
   "kodomo-v": {
     "example_sentences": [
       {
-        "japanese": "子供が公園で遊ぶ。",
-        "english": "A child plays in the park.",
+        "japanese": "子供は五歳までただです。",
+        "english": "Children up to age five get in free.",
         "vocabulary_slugs": [
           "kodomo-v",
-          "kouen",
-          "asobu"
+          "go-v",
+          "sai-age",
+          "v-tada"
         ]
       },
       {
@@ -16322,20 +16330,19 @@
         ]
       },
       {
-        "japanese": "子供と一緒に映画を見る。",
-        "english": "I watch a movie with my child.",
+        "japanese": "子供が朝ご飯を食べません。",
+        "english": "My kid won't eat breakfast.",
         "vocabulary_slugs": [
           "kodomo-v",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "asagohan",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koe": {
@@ -21133,36 +21140,41 @@
   "mokuyoubi": {
     "example_sentences": [
       {
-        "japanese": "木曜日に学校に行きます。",
-        "english": "I go to school on Thursday.",
+        "japanese": "木曜日から日曜日まで日本にいます。",
+        "english": "I'm in Japan from Thursday to Sunday.",
         "vocabulary_slugs": [
           "mokuyoubi",
-          "gakkou-v",
-          "iku-v"
+          "nichiyoubi",
+          "nihon",
+          "iru-exist"
         ]
       },
       {
-        "japanese": "木曜日は忙しいです。",
-        "english": "Thursday is busy.",
+        "japanese": "先週の木曜日、姉に電話をしました。",
+        "english": "Last Thursday, I called my older sister.",
         "vocabulary_slugs": [
+          "senshuu",
           "mokuyoubi",
-          "isogashii"
+          "ane",
+          "denwa",
+          "suru"
         ]
       },
       {
-        "japanese": "来週の木曜日に会います。",
-        "english": "I'll meet (them) next Thursday.",
+        "japanese": "新しいカメラは木曜日に着きます。",
+        "english": "The new camera arrives on Thursday.",
         "vocabulary_slugs": [
-          "raishuu",
+          "atarashii-adj",
+          "kamera",
           "mokuyoubi",
-          "au"
+          "v-tsuku-2"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mondai": {
@@ -25927,29 +25939,29 @@
         ]
       },
       {
-        "japanese": "女の子が公園で遊びます。",
-        "english": "A girl plays in the park.",
+        "japanese": "大きいかばんの女の子は誰ですか。",
+        "english": "Who is the girl with the big bag?",
         "vocabulary_slugs": [
+          "ookii",
+          "kaban",
           "onnanoko",
-          "kouen",
-          "asobu"
+          "dare"
         ]
       },
       {
-        "japanese": "女の子と一緒に映画を見ます。",
-        "english": "I watch a movie with a girl.",
+        "japanese": "姉の赤ちゃんは女の子です。",
+        "english": "My older sister's baby is a girl.",
         "vocabulary_slugs": [
-          "onnanoko",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "ane",
+          "akachan",
+          "onnanoko"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ooi": {
@@ -30210,36 +30222,40 @@
   "shiro-color": {
     "example_sentences": [
       {
-        "japanese": "この紙は白いです。",
-        "english": "This paper is white.",
+        "japanese": "この上着の白はありますか。",
+        "english": "Do you have this jacket in white?",
         "vocabulary_slugs": [
           "kono",
-          "kami-paper",
-          "shiro-color"
-        ]
-      },
-      {
-        "japanese": "白い花を買いました。",
-        "english": "I bought white flowers.",
-        "vocabulary_slugs": [
+          "v-uwagi",
           "shiro-color",
-          "hana-v",
-          "kau-v"
+          "aru"
         ]
       },
       {
-        "japanese": "どれが白いですか。",
-        "english": "Which one is white?",
+        "japanese": "あの白のタクシーで帰りましょう。",
+        "english": "Let's go home in that white taxi.",
         "vocabulary_slugs": [
-          "dore",
+          "ano",
+          "shiro-color",
+          "takushii",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "うちは、テーブルもベッドも白です。",
+        "english": "At my place, both the table and the bed are white.",
+        "vocabulary_slugs": [
+          "uchi",
+          "teeburu",
+          "beddo",
           "shiro-color"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shiroi": {
@@ -52633,6 +52649,47 @@
           "v-ichinichi",
           "zenbu",
           "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chiisana": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんの小さな手が動きました。",
+        "english": "The baby's little hand moved.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-chiisana",
+          "te-v",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "名前に小さな間違いがありました。",
+        "english": "There was a small mistake in the name.",
+        "vocabulary_slugs": [
+          "namae",
+          "v-chiisana",
+          "v-machigai",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "母は毎朝、小さなパンを一つ食べます。",
+        "english": "My mother eats one small piece of bread every morning.",
+        "vocabulary_slugs": [
+          "haha",
+          "maiasa",
+          "v-chiisana",
+          "pan",
+          "hitotsu",
+          "taberu"
         ]
       }
     ],
