@@ -77161,63 +77161,80 @@
           ]
         },
         {
-          "japanese": "私の車は一番速くないです。",
-          "english": "My car is not the fastest.",
+          "japanese": "これはこの店で一番高い時計です。",
+          "english": "This is the most expensive watch in this shop.",
           "sort_order": 6,
           "vocabulary_slugs": [
-            "watashi",
-            "kuruma",
-            "hayai-fast"
+            "kore",
+            "kono",
+            "mise",
+            "takai-adj",
+            "tokei"
           ],
-          "furigana": "私[わたし]の車[くるま]は一[いち]番[ばん]速[はや]くないです。",
+          "furigana": "これはこの店[みせ]で一[いち]番[ばん]高[たか]い時計[とけい]です。",
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "kore",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "kuruma",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "kono",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "hayai-fast",
-              "start": 6,
-              "end": 10,
-              "surface_form": "速くない",
-              "inflection": "nai"
+              "vocabulary_slug": "mise",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "takai-adj",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "tokei",
+              "start": 11,
+              "end": 13
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 6
+            "start": 7,
+            "end": 9
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "私",
-              "reading": "わたし",
+              "surface": "これ",
+              "reading": "これ",
               "role": "word",
-              "vocabulary_slug": "watashi",
-              "in_grammar": false
-            },
-            {
-              "surface": "の",
-              "reading": "の",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "車",
-              "reading": "くるま",
-              "role": "word",
-              "vocabulary_slug": "kuruma",
+              "vocabulary_slug": "kore",
               "in_grammar": false
             },
             {
               "surface": "は",
               "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "この",
+              "reading": "この",
+              "role": "word",
+              "vocabulary_slug": "kono",
+              "in_grammar": false
+            },
+            {
+              "surface": "店",
+              "reading": "みせ",
+              "role": "word",
+              "vocabulary_slug": "mise",
+              "in_grammar": false
+            },
+            {
+              "surface": "で",
+              "reading": "で",
               "role": "particle",
               "in_grammar": false
             },
@@ -77228,41 +77245,55 @@
               "in_grammar": true
             },
             {
-              "surface": "速くないです",
-              "reading": "はやくないです",
+              "surface": "高い",
+              "reading": "たかい",
               "role": "word",
-              "vocabulary_slug": "hayai-fast",
+              "vocabulary_slug": "takai-adj",
+              "in_grammar": false
+            },
+            {
+              "surface": "時計です",
+              "reading": "とけいです",
+              "role": "word",
+              "vocabulary_slug": "tokei",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]の車[くるま]はいちばん速[はや]くないです。",
+              "furigana": "これはこの店[みせ]でいちばん高[たか]い時計[とけい]です。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "私",
-                  "reading": "わたし",
+                  "surface": "これ",
+                  "reading": "これ",
                   "role": "word",
-                  "vocabulary_slug": "watashi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
-                  "role": "word",
-                  "vocabulary_slug": "kuruma",
+                  "vocabulary_slug": "kore",
                   "in_grammar": false
                 },
                 {
                   "surface": "は",
                   "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "店",
+                  "reading": "みせ",
+                  "role": "word",
+                  "vocabulary_slug": "mise",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -77273,41 +77304,42 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "速くないです",
-                  "reading": "はやくないです",
+                  "surface": "高い",
+                  "reading": "たかい",
                   "role": "word",
-                  "vocabulary_slug": "hayai-fast",
+                  "vocabulary_slug": "takai-adj",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "時計です",
+                  "reading": "とけいです",
+                  "role": "word",
+                  "vocabulary_slug": "tokei",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "私[わたし]の車[くるま]は一[いち]番[ばん]速[はや]くありません。",
+              "furigana": "この店[みせ]で一[いち]番[ばん]高[たか]い時計[とけい]はこれです。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "私",
-                  "reading": "わたし",
+                  "surface": "この",
+                  "reading": "この",
                   "role": "word",
-                  "vocabulary_slug": "watashi",
+                  "vocabulary_slug": "kono",
                   "in_grammar": false
                 },
                 {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
+                  "surface": "店",
+                  "reading": "みせ",
                   "role": "word",
-                  "vocabulary_slug": "kuruma",
+                  "vocabulary_slug": "mise",
                   "in_grammar": false
                 },
                 {
-                  "surface": "は",
-                  "reading": "は",
+                  "surface": "で",
+                  "reading": "で",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -77318,16 +77350,30 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "速く",
-                  "reading": "はやく",
+                  "surface": "高い",
+                  "reading": "たかい",
                   "role": "word",
-                  "vocabulary_slug": "hayai-fast",
+                  "vocabulary_slug": "takai-adj",
                   "in_grammar": false
                 },
                 {
-                  "surface": "ありません",
-                  "reading": "ありません",
-                  "role": "other",
+                  "surface": "時計",
+                  "reading": "とけい",
+                  "role": "word",
+                  "vocabulary_slug": "tokei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "これです",
+                  "reading": "これです",
+                  "role": "word",
+                  "vocabulary_slug": "kore",
                   "in_grammar": false
                 }
               ]
@@ -79701,50 +79747,6 @@
                   "in_grammar": true
                 }
               ]
-            },
-            {
-              "furigana": "私[わたし]は彼[かれ]は来[こ]ないと思[おも]う。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "彼",
-                  "reading": "かれ",
-                  "role": "word",
-                  "vocabulary_slug": "kare",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "来ない",
-                  "reading": "こない",
-                  "role": "word",
-                  "vocabulary_slug": "kuru-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と思う",
-                  "reading": "とおもう",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },
@@ -80112,15 +80114,15 @@
           ]
         },
         {
-          "japanese": "明日はバスが遅いと思います。",
+          "japanese": "明日はバスが遅れると思います。",
           "english": "I think the bus will be late tomorrow.",
           "sort_order": 5,
           "vocabulary_slugs": [
             "ashita",
             "basu",
-            "osoi"
+            "okureru"
           ],
-          "furigana": "明日[あした]はバスが遅[おそ]いと思[おも]います。",
+          "furigana": "明日[あした]はバスが遅[おく]れると思[おも]います。",
           "word_spans": [
             {
               "vocabulary_slug": "ashita",
@@ -80133,14 +80135,14 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "osoi",
+              "vocabulary_slug": "okureru",
               "start": 6,
-              "end": 8
+              "end": 9
             }
           ],
           "grammar_span": {
-            "start": 8,
-            "end": 13
+            "start": 9,
+            "end": 14
           },
           "register": "polite",
           "answer_units": [
@@ -80171,10 +80173,10 @@
               "in_grammar": false
             },
             {
-              "surface": "遅い",
-              "reading": "おそい",
+              "surface": "遅れる",
+              "reading": "おくれる",
               "role": "word",
-              "vocabulary_slug": "osoi",
+              "vocabulary_slug": "okureru",
               "in_grammar": false
             },
             {
@@ -80186,71 +80188,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "バスは明日[あした]遅[おそ]いと思[おも]います。",
+              "furigana": "明日[あした]バスが遅[おく]れると思[おも]います。",
               "kind": "valid",
               "units": [
-                {
-                  "surface": "バス",
-                  "reading": "バス",
-                  "role": "word",
-                  "vocabulary_slug": "basu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
                 {
                   "surface": "明日",
                   "reading": "あした",
                   "role": "word",
                   "vocabulary_slug": "ashita",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "遅い",
-                  "reading": "おそい",
-                  "role": "word",
-                  "vocabulary_slug": "osoi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と思います",
-                  "reading": "とおもいます",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は明日[あした]はバスが遅[おそ]いと思[おも]います。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "明日",
-                  "reading": "あした",
-                  "role": "word",
-                  "vocabulary_slug": "ashita",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -80267,10 +80212,49 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "遅い",
-                  "reading": "おそい",
+                  "surface": "遅れる",
+                  "reading": "おくれる",
                   "role": "word",
-                  "vocabulary_slug": "osoi",
+                  "vocabulary_slug": "okureru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "と思います",
+                  "reading": "とおもいます",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "バスは明日[あした]遅[おく]れると思[おも]います。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "バス",
+                  "reading": "バス",
+                  "role": "word",
+                  "vocabulary_slug": "basu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "遅れる",
+                  "reading": "おくれる",
+                  "role": "word",
+                  "vocabulary_slug": "okureru",
                   "in_grammar": false
                 },
                 {
@@ -80567,70 +80551,6 @@
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は兄[あに]はその本[ほん]を読[よ]んだと思[おも]います。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "word",
-                  "vocabulary_slug": "sono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "本",
-                  "reading": "ほん",
-                  "role": "word",
-                  "vocabulary_slug": "hon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "読んだ",
-                  "reading": "よんだ",
-                  "role": "word",
-                  "vocabulary_slug": "yomu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と思います",
-                  "reading": "とおもいます",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
               "furigana": "兄[あに]がその本[ほん]を読[よ]んだと思[おも]います。",
               "kind": "valid",
               "units": [
@@ -80857,70 +80777,6 @@
                   "surface": "は",
                   "reading": "は",
                   "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "病院",
-                  "reading": "びょういん",
-                  "role": "word",
-                  "vocabulary_slug": "byouin",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いる",
-                  "reading": "いる",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と思う",
-                  "reading": "とおもう",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は先[せん]生[せい]は今[いま]、病[びょう]院[いん]にいると思[おも]う。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "先生",
-                  "reading": "せんせい",
-                  "role": "word",
-                  "vocabulary_slug": "sensei",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "今",
-                  "reading": "いま",
-                  "role": "word",
-                  "vocabulary_slug": "ima",
                   "in_grammar": false
                 },
                 {

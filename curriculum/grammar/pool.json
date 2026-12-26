@@ -10090,20 +10090,22 @@
         ]
       },
       {
-        "japanese": "私の車は一番速くないです。",
-        "english": "My car is not the fastest.",
+        "japanese": "これはこの店で一番高い時計です。",
+        "english": "This is the most expensive watch in this shop.",
         "vocabulary_slugs": [
-          "watashi",
-          "kuruma",
-          "hayai-fast"
+          "kore",
+          "kono",
+          "mise",
+          "takai-adj",
+          "tokei"
         ],
         "alternates": [
           {
-            "japanese": "私の車はいちばん速くないです。",
+            "japanese": "これはこの店でいちばん高い時計です。",
             "kind": "valid"
           },
           {
-            "japanese": "私の車は一番速くありません。",
+            "japanese": "この店で一番高い時計はこれです。",
             "kind": "valid"
           }
         ]
@@ -10165,13 +10167,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "dou-desu-ka": {
@@ -10915,10 +10913,6 @@
           {
             "japanese": "彼が来ないと思う。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は彼は来ないと思う。",
-            "kind": "valid"
           }
         ]
       },
@@ -10968,20 +10962,20 @@
         ]
       },
       {
-        "japanese": "明日はバスが遅いと思います。",
+        "japanese": "明日はバスが遅れると思います。",
         "english": "I think the bus will be late tomorrow.",
         "vocabulary_slugs": [
           "ashita",
           "basu",
-          "osoi"
+          "okureru"
         ],
         "alternates": [
           {
-            "japanese": "バスは明日遅いと思います。",
+            "japanese": "明日バスが遅れると思います。",
             "kind": "valid"
           },
           {
-            "japanese": "私は明日はバスが遅いと思います。",
+            "japanese": "バスは明日遅れると思います。",
             "kind": "valid"
           }
         ]
@@ -11020,10 +11014,6 @@
         ],
         "alternates": [
           {
-            "japanese": "私は兄はその本を読んだと思います。",
-            "kind": "valid"
-          },
-          {
             "japanese": "兄がその本を読んだと思います。",
             "kind": "valid"
           },
@@ -11046,22 +11036,14 @@
           {
             "japanese": "今、先生は病院にいると思う。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は先生は今、病院にいると思う。",
-            "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "sugiru": {
