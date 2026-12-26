@@ -35068,6 +35068,14 @@
           {
             "japanese": "私は日本に来て以来、毎日忙しいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は日本へ来て以来、毎日忙しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本へ来て以来、私は毎日忙しいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -35099,6 +35107,18 @@
           },
           {
             "japanese": "先生とは卒業して以来会っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "卒業以来、先生に会っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は卒業して以来、先生と会っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "卒業以来、先生と会っていません。",
             "kind": "valid"
           }
         ]
@@ -35185,6 +35205,14 @@
           {
             "japanese": "結婚して以来、私は毎日料理しています。",
             "kind": "valid"
+          },
+          {
+            "japanese": "結婚以来、毎日料理をしています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "結婚以来、毎日料理しています。",
+            "kind": "valid"
           }
         ]
       },
@@ -35205,6 +35233,14 @@
           },
           {
             "japanese": "私は子供が生まれて以来、あまり寝ていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私たちの子供が生まれて以来、私はあまり寝ていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私たちの子供が生まれて以来、あまり寝ていません。",
             "kind": "valid"
           }
         ]
@@ -35247,6 +35283,36 @@
           "tomodachi",
           "au",
           "iru-exist"
+        ],
+        "alternates": [
+          {
+            "japanese": "引っ越して以来、毎週友達と会っています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "引っ越して以来、友達に毎週会っています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "引っ越して以来、友達と毎週会っています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は引っ越して以来、毎週友達に会っています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "引っ越して以来、私は毎週友達に会っています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は引っ越して以来、毎週友達と会っています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "引っ越して以来、私は毎週友達と会っています。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -35297,7 +35363,11 @@
     "_meta": {
       "generator_model": "codex",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hantai-ni": {
