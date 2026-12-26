@@ -950,37 +950,41 @@
   "ao-color": {
     "example_sentences": [
       {
-        "japanese": "今日の空は青いです。",
-        "english": "Today's sky is blue.",
+        "japanese": "名前は青のボールペンで書きましょう。",
+        "english": "Let's write our names in blue pen.",
         "vocabulary_slugs": [
-          "kyou",
-          "sora",
-          "ao-color"
-        ]
-      },
-      {
-        "japanese": "青い帽子を買います。",
-        "english": "I'll buy a blue hat.",
-        "vocabulary_slugs": [
+          "namae",
           "ao-color",
-          "boushi",
-          "kau-v"
+          "booru-pen",
+          "kaku"
         ]
       },
       {
-        "japanese": "このペンは青いです。",
-        "english": "This pen is blue.",
+        "japanese": "大学のバスの色が青に変わりました。",
+        "english": "The university bus has changed color to blue.",
         "vocabulary_slugs": [
-          "kono",
-          "pen",
+          "daigaku",
+          "basu",
+          "iro",
+          "ao-color",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "僕のかばんは赤ではありません。青です。",
+        "english": "My bag isn't red. It's blue.",
+        "vocabulary_slugs": [
+          "boku",
+          "kaban",
+          "aka-color",
           "ao-color"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "aoi": {
@@ -9248,38 +9252,40 @@
   "hiru": {
     "example_sentences": [
       {
-        "japanese": "昼に公園へ行きます。",
-        "english": "I go to the park at noon.",
+        "japanese": "昼は外で食べませんか。",
+        "english": "Shall we eat out for lunch?",
         "vocabulary_slugs": [
           "hiru",
-          "kouen",
-          "iku-v"
+          "soto",
+          "taberu"
         ]
       },
       {
-        "japanese": "今日の昼は暑いです。",
-        "english": "It's hot this midday.",
+        "japanese": "おじいさんは毎日、昼のニュースを見ます。",
+        "english": "Grandpa watches the midday news every day.",
         "vocabulary_slugs": [
-          "kyou",
+          "ojiisan",
+          "mainichi",
           "hiru",
-          "atsui-hot"
+          "nyuusu",
+          "miru-v"
         ]
       },
       {
-        "japanese": "彼は昼に家へ帰ります。",
-        "english": "He goes home at noon.",
+        "japanese": "明日は昼まで大学にいます。",
+        "english": "I'll be at the university until noon tomorrow.",
         "vocabulary_slugs": [
-          "kare",
+          "ashita",
           "hiru",
-          "ie",
-          "kaeru-v"
+          "daigaku",
+          "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hirugohan": {
@@ -14826,37 +14832,39 @@
   "kaze-wind": {
     "example_sentences": [
       {
-        "japanese": "今日は風が寒いです。",
-        "english": "Today the wind is cold.",
+        "japanese": "外はすごい風ですね。",
+        "english": "It's really windy out there, isn't it?",
         "vocabulary_slugs": [
-          "kyou",
-          "kaze-wind",
-          "samui"
+          "soto",
+          "sugoi",
+          "kaze-wind"
         ]
       },
       {
-        "japanese": "窓から風が入る。",
-        "english": "Wind comes in through the window.",
+        "japanese": "風でドアが動きました。",
+        "english": "The door moved in the wind.",
         "vocabulary_slugs": [
-          "mado",
           "kaze-wind",
-          "hairu-v"
+          "doa",
+          "ugoku"
         ]
       },
       {
-        "japanese": "海の風がいいです。",
-        "english": "The ocean breeze feels nice.",
+        "japanese": "今朝は風があるので、上着を着てください。",
+        "english": "It's windy this morning, so please put on a jacket.",
         "vocabulary_slugs": [
-          "umi",
+          "v-konchou",
           "kaze-wind",
-          "ii"
+          "aru",
+          "v-uwagi",
+          "kiru-wear"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kazoku": {
@@ -14871,30 +14879,31 @@
         ]
       },
       {
-        "japanese": "週末は家族と公園に行きます。",
-        "english": "On weekends I go to the park with my family.",
+        "japanese": "彼の家族はみんな医者です。",
+        "english": "Everyone in his family is a doctor.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "kare",
           "kazoku",
-          "kouen",
-          "iku-v"
+          "minna",
+          "isha"
         ]
       },
       {
-        "japanese": "家族と一緒に朝ご飯を食べます。",
-        "english": "I eat breakfast together with my family.",
+        "japanese": "毎週、国の家族に電話をします。",
+        "english": "Every week I call my family back home.",
         "vocabulary_slugs": [
+          "maishuu",
+          "v-kuni",
           "kazoku",
-          "v-issho",
-          "asagohan",
-          "taberu"
+          "denwa",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "keeki": {
@@ -15706,36 +15715,40 @@
   "kinou": {
     "example_sentences": [
       {
-        "japanese": "昨日映画を見ました。",
-        "english": "I watched a movie yesterday.",
+        "japanese": "昨日、先生から電話がありました。",
+        "english": "I got a call from my teacher yesterday.",
         "vocabulary_slugs": [
           "kinou",
-          "eiga",
-          "miru-v"
+          "sensei",
+          "denwa",
+          "aru"
         ]
       },
       {
-        "japanese": "昨日友達と遊びました。",
-        "english": "I hung out with a friend yesterday.",
+        "japanese": "朝ご飯に昨日のパンを食べました。",
+        "english": "I had yesterday's bread for breakfast.",
         "vocabulary_slugs": [
+          "asagohan",
           "kinou",
-          "tomodachi",
-          "asobu"
+          "pan",
+          "taberu"
         ]
       },
       {
-        "japanese": "昨日は忙しかったです。",
-        "english": "Yesterday was busy.",
+        "japanese": "昨日はみんなでどこに行きましたか。",
+        "english": "Where did you all go yesterday?",
         "vocabulary_slugs": [
           "kinou",
-          "isogashii"
+          "minna",
+          "doko",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kinyoubi": {
@@ -26326,19 +26339,21 @@
         ]
       },
       {
-        "japanese": "コンビニのお手洗いに入ります。",
-        "english": "I'm going into the convenience store restroom.",
+        "japanese": "すみません、この店にお手洗いはありますか。",
+        "english": "Excuse me, does this shop have a restroom?",
         "vocabulary_slugs": [
-          "konbini",
+          "sumimasen",
+          "kono",
+          "mise",
           "otearai",
-          "hairu-v"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otokonohito": {
@@ -26490,36 +26505,41 @@
   "ototoi": {
     "example_sentences": [
       {
-        "japanese": "一昨日映画を見ました。",
-        "english": "I watched a movie the day before yesterday.",
+        "japanese": "一昨日は誰とビールを飲みましたか。",
+        "english": "Who did you have beers with the day before yesterday?",
         "vocabulary_slugs": [
           "ototoi",
-          "eiga",
-          "miru-v"
+          "dare",
+          "biiru",
+          "nomu-v"
         ]
       },
       {
-        "japanese": "一昨日友達と遊びました。",
-        "english": "I hung out with a friend the day before yesterday.",
+        "japanese": "一昨日からカメラが動きません。",
+        "english": "My camera hasn't worked since the day before yesterday.",
         "vocabulary_slugs": [
           "ototoi",
-          "tomodachi",
-          "asobu"
+          "kamera",
+          "ugoku"
         ]
       },
       {
-        "japanese": "一昨日は忙しかったです。",
-        "english": "I was busy the day before yesterday.",
+        "japanese": "一昨日ホテルに着いて、昨日は見物に出かけました。",
+        "english": "We got to the hotel the day before yesterday, and yesterday we went out sightseeing.",
         "vocabulary_slugs": [
           "ototoi",
-          "isogashii"
+          "hoteru",
+          "v-tsuku-2",
+          "kinou",
+          "v-kenbutsu",
+          "dekakeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otousan": {
@@ -27613,12 +27633,13 @@
   "ryouri": {
     "example_sentences": [
       {
-        "japanese": "この料理はおいしいです。",
-        "english": "This dish is delicious.",
+        "japanese": "これはどこの国の料理ですか。",
+        "english": "What country is this dish from?",
         "vocabulary_slugs": [
-          "kono",
-          "ryouri",
-          "oishii"
+          "kore",
+          "doko",
+          "v-kuni",
+          "ryouri"
         ]
       },
       {
@@ -27631,19 +27652,22 @@
         ]
       },
       {
-        "japanese": "友達の料理を食べました。",
-        "english": "I ate my friend's cooking.",
+        "japanese": "あの店の料理は昼と晩で違います。",
+        "english": "That place serves different food at lunch and dinner.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "ano",
+          "mise",
           "ryouri",
-          "taberu"
+          "hiru",
+          "ban",
+          "v-chigau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ryouri-suru": {
@@ -52738,6 +52762,84 @@
           "nin-counter",
           "v-paatii",
           "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ototoshi": {
+    "example_sentences": [
+      {
+        "japanese": "姉は一昨年、大学に入学しました。",
+        "english": "My older sister started university the year before last.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-ototoshi",
+          "daigaku",
+          "nyuugaku-suru"
+        ]
+      },
+      {
+        "japanese": "一昨年まで、ここにデパートがありました。",
+        "english": "There was a department store here until the year before last.",
+        "vocabulary_slugs": [
+          "v-ototoshi",
+          "koko",
+          "depaato",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "これは一昨年の新聞ですよ。",
+        "english": "This newspaper is from the year before last!",
+        "vocabulary_slugs": [
+          "kore",
+          "v-ototoshi",
+          "shinbun"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuube": {
+    "example_sentences": [
+      {
+        "japanese": "昨夜は何時に帰りましたか。",
+        "english": "What time did you get home last night?",
+        "vocabulary_slugs": [
+          "v-yuube",
+          "nannji",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "昨夜、アパートの外で動物を見ました。",
+        "english": "I saw an animal outside the apartment building last night.",
+        "vocabulary_slugs": [
+          "v-yuube",
+          "v-apaato",
+          "soto",
+          "doubutsu",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "うちの子は昨夜から何も食べません。",
+        "english": "My child has refused to eat anything since last night.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-ko",
+          "v-yuube",
+          "nani-mo",
+          "taberu"
         ]
       }
     ],
