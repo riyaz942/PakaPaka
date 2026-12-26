@@ -10924,17 +10924,18 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "来月友達に会います。",
-          "english": "I'll meet my friend next month.",
+          "japanese": "来月の十日は何をしますか。",
+          "english": "What are you doing on the 10th of next month?",
           "sort_order": 0,
           "vocabulary_slugs": [
             "raigetsu",
-            "tomodachi",
-            "au"
+            "tooka",
+            "nani",
+            "suru"
           ],
           "word_spans": [
             {
@@ -10943,77 +10944,81 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "tomodachi",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "tooka",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "au",
-              "start": 5,
-              "end": 9,
-              "surface_form": "会います",
+              "vocabulary_slug": "nani",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 8,
+              "end": 11,
+              "surface_form": "します",
               "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]月[げつ]友[とも]達[だち]に会[あ]います。"
+          "furigana": "来[らい]月[げつ]の十[とお]日[か]は何[なに]をしますか。"
         },
         {
-          "japanese": "来月は忙しいです。",
-          "english": "I'm busy next month.",
+          "japanese": "すみません、そのカメラは来月です。",
+          "english": "Sorry, that camera comes out next month.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "raigetsu",
-            "isogashii"
+            "sumimasen",
+            "sono",
+            "kamera",
+            "raigetsu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "raigetsu",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 2
+              "end": 5
             },
             {
-              "vocabulary_slug": "isogashii",
-              "start": 3,
-              "end": 6
+              "vocabulary_slug": "sono",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kamera",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "raigetsu",
+              "start": 12,
+              "end": 14
             }
           ],
-          "furigana": "来[らい]月[げつ]は忙[いそが]しいです。"
+          "furigana": "すみません、そのカメラは来[らい]月[げつ]です。"
         },
         {
-          "japanese": "彼は来月学校に行きます。",
-          "english": "He's going to school next month.",
+          "japanese": "じゃあ、来月行きましょう。",
+          "english": "Okay, let's go next month, then.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kare",
+            "v-jaa",
             "raigetsu",
-            "gakkou-v",
             "iku-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "v-jaa",
               "start": 0,
-              "end": 1
+              "end": 3
             },
             {
               "vocabulary_slug": "raigetsu",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "gakkou-v",
               "start": 4,
               "end": 6
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 7,
-              "end": 11,
-              "surface_form": "行きます",
-              "inflection": "masu"
             }
           ],
-          "furigana": "彼[かれ]は来[らい]月[げつ]学[がっ]校[こう]に行[い]きます。"
+          "furigana": "じゃあ、来[らい]月[げつ]行[い]きましょう。"
         }
       ],
       "level": 2
@@ -11050,94 +11055,88 @@
       },
       "example_sentences": [
         {
-          "japanese": "来月、ここに来ます。",
-          "english": "I'm coming here next month.",
+          "japanese": "あ、先生が来ました！",
+          "english": "Oh, the teacher's here!",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "raigetsu",
-            "koko",
+            "sensei",
             "kuru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "raigetsu",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "koko",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "sensei",
+              "start": 2,
+              "end": 4
             },
             {
               "vocabulary_slug": "kuru-v",
-              "start": 6,
+              "start": 5,
               "end": 9,
-              "surface_form": "来ます",
+              "surface_form": "来ました",
               "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]月[げつ]、ここに来[き]ます。"
+          "furigana": "あ、先[せん]生[せい]が来[き]ました！"
         },
         {
-          "japanese": "あなたは何時に来ますか。",
-          "english": "What time are you coming?",
+          "japanese": "「田中先生は？」「今月は来ません」",
+          "english": "\"What about Professor Tanaka?\" \"Not coming in this month.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "anata",
-            "nannji",
+            "sensei",
+            "kongetsu",
             "kuru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "anata",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "nannji",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "kuru-v",
-              "start": 7,
-              "end": 10,
-              "surface_form": "来ます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "あなたは何[なん]時[じ]に来[き]ますか。"
-        },
-        {
-          "japanese": "十日はここに来ません。",
-          "english": "I'm not coming here on the 10th.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "tooka",
-            "koko",
-            "kuru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tooka",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "koko",
+              "vocabulary_slug": "sensei",
               "start": 3,
               "end": 5
             },
             {
+              "vocabulary_slug": "kongetsu",
+              "start": 9,
+              "end": 11
+            },
+            {
               "vocabulary_slug": "kuru-v",
-              "start": 6,
-              "end": 10,
+              "start": 12,
+              "end": 16,
               "surface_form": "来ません",
               "inflection": "masu"
             }
           ],
-          "furigana": "十[とお]日[か]はここに来[き]ません。"
+          "furigana": "「田中[たなか]先[せん]生[せい]は？」「今[こん]月[げつ]は来[き]ません」"
+        },
+        {
+          "japanese": "もしもし、今日は来ますか。",
+          "english": "Hello? Are you coming today?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-moshimoshi",
+            "kyou",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-moshimoshi",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kyou",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 8,
+              "end": 11,
+              "surface_form": "来ます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "もしもし、今日[きょう]は来[き]ますか。"
         }
       ],
       "level": 2
@@ -11232,34 +11231,40 @@
           "furigana": "それは見[み]ません。"
         },
         {
-          "japanese": "来月、あそこで見ます。",
-          "english": "I'll see it over there next month.",
+          "japanese": "今日、日本のテレビを見ましたか。",
+          "english": "Did you watch any Japanese TV today?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "raigetsu",
-            "asoko",
+            "kyou",
+            "nihon",
+            "terebi",
             "miru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "raigetsu",
+              "vocabulary_slug": "kyou",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "asoko",
+              "vocabulary_slug": "nihon",
               "start": 3,
-              "end": 6
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "terebi",
+              "start": 6,
+              "end": 9
             },
             {
               "vocabulary_slug": "miru-v",
-              "start": 7,
-              "end": 10,
-              "surface_form": "見ます",
+              "start": 10,
+              "end": 14,
+              "surface_form": "見ました",
               "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]月[げつ]、あそこで見[み]ます。"
+          "furigana": "今日[きょう]、日本[にほん]のテレビを見[み]ましたか。"
         }
       ],
       "level": 2
@@ -11348,34 +11353,40 @@
           "furigana": "これを食[た]べませんか。"
         },
         {
-          "japanese": "パンを三つ食べました。",
-          "english": "I ate three pieces of bread.",
+          "japanese": "すみません、先生のパンを食べました。",
+          "english": "I'm sorry, I ate the teacher's bread.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "sumimasen",
+            "sensei",
             "pan",
-            "mittsu",
             "taberu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "pan",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "mittsu",
-              "start": 3,
               "end": 5
             },
             {
+              "vocabulary_slug": "sensei",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "pan",
+              "start": 9,
+              "end": 11
+            },
+            {
               "vocabulary_slug": "taberu",
-              "start": 5,
-              "end": 10,
+              "start": 12,
+              "end": 17,
               "surface_form": "食べました",
               "inflection": "masu"
             }
           ],
-          "furigana": "パンを三[みっ]つ食[た]べました。"
+          "furigana": "すみません、先[せん]生[せい]のパンを食[た]べました。"
         }
       ],
       "level": 2
@@ -11423,6 +11434,112 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "これは大学生の時の私です。",
+          "english": "This is me when I was in college.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kore",
+            "v-daigakusei",
+            "v-toki",
+            "watashi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-daigakusei",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-toki",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "watashi",
+              "start": 9,
+              "end": 10
+            }
+          ],
+          "furigana": "これは大[だい]学[がく]生[せい]の時[とき]の私[わたし]です。"
+        },
+        {
+          "japanese": "学生の時、テレビはありましたか。",
+          "english": "Did you have a TV when you were a student?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "gakusei",
+            "v-toki",
+            "terebi",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "gakusei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-toki",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "terebi",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 14,
+              "surface_form": "ありました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "学[がく]生[せい]の時[とき]、テレビはありましたか。"
+        },
+        {
+          "japanese": "あの時は、どうもありがとう。",
+          "english": "Thanks so much for that time.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ano",
+            "v-toki",
+            "doumo",
+            "arigatou"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-toki",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "doumo",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "arigatou",
+              "start": 8,
+              "end": 13
+            }
+          ],
+          "furigana": "あの時[とき]は、どうもありがとう。"
+        }
+      ],
       "level": 2
     },
     {
@@ -11454,7 +11571,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -11481,56 +11598,52 @@
           "furigana": "今[いま]何[なん]時[じ]ですか。"
         },
         {
-          "japanese": "授業は九時に始まります。",
-          "english": "Class starts at nine o'clock.",
+          "japanese": "「おはようございます」「今、三時です」",
+          "english": "\"Good morning.\" \"It's three o'clock.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "jugyou",
-            "kyuu-v",
-            "ji-oclock",
-            "hajimaru"
+            "v-ohayougozaimasu",
+            "ima",
+            "san-v",
+            "ji-oclock"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "jugyou",
-              "start": 0,
-              "end": 2
+              "vocabulary_slug": "v-ohayougozaimasu",
+              "start": 1,
+              "end": 10
             },
             {
-              "vocabulary_slug": "hajimaru",
-              "start": 6,
-              "end": 11,
-              "surface_form": "始まります",
-              "inflection": "masu"
+              "vocabulary_slug": "ima",
+              "start": 12,
+              "end": 13
             }
           ],
-          "furigana": "授[じゅ]業[ぎょう]は九[く]時[じ]に始[はじ]まります。"
+          "furigana": "「おはようございます」「今[いま]、三[さん]時[じ]です」"
         },
         {
-          "japanese": "私は七時に起きました。",
-          "english": "I woke up at seven o'clock.",
+          "japanese": "もしもし、レストランは六時ですか。",
+          "english": "Hello, is our table at the restaurant for six o'clock?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "watashi",
-            "nana-v",
-            "ji-oclock",
-            "okiru"
+            "v-moshimoshi",
+            "resutoran",
+            "roku-v",
+            "ji-oclock"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "v-moshimoshi",
               "start": 0,
-              "end": 1
+              "end": 4
             },
             {
-              "vocabulary_slug": "okiru",
+              "vocabulary_slug": "resutoran",
               "start": 5,
-              "end": 10,
-              "surface_form": "起きました",
-              "inflection": "masu"
+              "end": 10
             }
           ],
-          "furigana": "私[わたし]は七[しち]時[じ]に起[お]きました。"
+          "furigana": "もしもし、レストランは六[ろく]時[じ]ですか。"
         }
       ],
       "level": 2
@@ -11559,7 +11672,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -11585,12 +11698,12 @@
           "furigana": "今[いま]何[なん]時[じ]ですか。"
         },
         {
-          "japanese": "何時に起きますか。",
-          "english": "What time do you get up?",
+          "japanese": "何時がいいですか。",
+          "english": "What time works for you?",
           "sort_order": 1,
           "vocabulary_slugs": [
             "nannji",
-            "okiru"
+            "ii"
           ],
           "word_spans": [
             {
@@ -11599,36 +11712,46 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "okiru",
-              "start": 3,
-              "end": 7,
-              "surface_form": "起きます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "何[なん]時[じ]に起[お]きますか。"
-        },
-        {
-          "japanese": "映画は何時ですか。",
-          "english": "What time is the movie?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "eiga",
-            "nannji"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "eiga",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "nannji",
+              "vocabulary_slug": "ii",
               "start": 3,
               "end": 5
             }
           ],
-          "furigana": "映[えい]画[が]は何[なん]時[じ]ですか。"
+          "furigana": "何[なん]時[じ]がいいですか。"
+        },
+        {
+          "japanese": "先生、今日の日本語は何時ですか。",
+          "english": "What time is Japanese class today?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sensei",
+            "kyou",
+            "nihongo",
+            "nannji"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sensei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kyou",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "nannji",
+              "start": 10,
+              "end": 12
+            }
+          ],
+          "furigana": "先[せん]生[せい]、今日[きょう]の日本[にほん]語[ご]は何[なん]時[じ]ですか。"
         }
       ],
       "level": 2
@@ -11717,21 +11840,40 @@
           "furigana": "今日[きょう]、これを書[か]きました。"
         },
         {
-          "japanese": "ここに書きましょう。",
-          "english": "Let's write it here.",
+          "japanese": "名前を書きましたか。ペンをどうぞ。",
+          "english": "Have you written your name? Here's a pen.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "koko",
-            "kaku"
+            "namae",
+            "kaku",
+            "pen",
+            "douzo"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "koko",
+              "vocabulary_slug": "namae",
               "start": 0,
               "end": 2
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 3,
+              "end": 8,
+              "surface_form": "書きました",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "pen",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "douzo",
+              "start": 13,
+              "end": 16
             }
           ],
-          "furigana": "ここに書[か]きましょう。"
+          "furigana": "名[な]前[まえ]を書[か]きましたか。ペンをどうぞ。"
         }
       ],
       "level": 2
@@ -11760,16 +11902,17 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "今週は忙しいです。",
-          "english": "I'm busy this week.",
+          "japanese": "今週はテレビを見ません。",
+          "english": "I'm not watching TV this week.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "konshuu",
-            "isogashii"
+            "terebi",
+            "miru-v"
           ],
           "word_spans": [
             {
@@ -11778,42 +11921,47 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "isogashii",
+              "vocabulary_slug": "terebi",
               "start": 3,
               "end": 6
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 7,
+              "end": 11,
+              "surface_form": "見ません",
+              "inflection": "masu"
             }
           ],
-          "furigana": "今[こん]週[しゅう]は忙[いそが]しいです。"
+          "furigana": "今[こん]週[しゅう]はテレビを見[み]ません。"
         },
         {
-          "japanese": "今週、友達と遊びます。",
-          "english": "I'm hanging out with a friend this week.",
+          "japanese": "先生は今週、日本です。",
+          "english": "The teacher is in Japan this week.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "sensei",
             "konshuu",
-            "tomodachi",
-            "asobu"
+            "nihon"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "konshuu",
+              "vocabulary_slug": "sensei",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "konshuu",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "asobu",
+              "vocabulary_slug": "nihon",
               "start": 6,
-              "end": 10,
-              "surface_form": "遊びます",
-              "inflection": "masu"
+              "end": 8
             }
           ],
-          "furigana": "今[こん]週[しゅう]、友[とも]達[だち]と遊[あそ]びます。"
+          "furigana": "先[せん]生[せい]は今[こん]週[しゅう]、日本[にほん]です。"
         },
         {
           "japanese": "今週、何を食べますか。",

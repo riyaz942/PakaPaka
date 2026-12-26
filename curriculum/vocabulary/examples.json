@@ -11618,30 +11618,30 @@
         ]
       },
       {
-        "japanese": "授業は九時に始まります。",
-        "english": "Class starts at nine o'clock.",
+        "japanese": "「おはようございます」「今、三時です」",
+        "english": "\"Good morning.\" \"It's three o'clock.\"",
         "vocabulary_slugs": [
-          "jugyou",
-          "kyuu-v",
-          "ji-oclock",
-          "hajimaru"
+          "v-ohayougozaimasu",
+          "ima",
+          "san-v",
+          "ji-oclock"
         ]
       },
       {
-        "japanese": "私は七時に起きました。",
-        "english": "I woke up at seven o'clock.",
+        "japanese": "もしもし、レストランは六時ですか。",
+        "english": "Hello, is our table at the restaurant for six o'clock?",
         "vocabulary_slugs": [
-          "watashi",
-          "nana-v",
-          "ji-oclock",
-          "okiru"
+          "v-moshimoshi",
+          "resutoran",
+          "roku-v",
+          "ji-oclock"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "jibun": {
@@ -13208,16 +13208,18 @@
         ]
       },
       {
-        "japanese": "ここに書きましょう。",
-        "english": "Let's write it here.",
+        "japanese": "名前を書きましたか。ペンをどうぞ。",
+        "english": "Have you written your name? Here's a pen.",
         "vocabulary_slugs": [
-          "koko",
-          "kaku"
+          "namae",
+          "kaku",
+          "pen",
+          "douzo"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -16834,20 +16836,21 @@
   "konshuu": {
     "example_sentences": [
       {
-        "japanese": "今週は忙しいです。",
-        "english": "I'm busy this week.",
+        "japanese": "今週はテレビを見ません。",
+        "english": "I'm not watching TV this week.",
         "vocabulary_slugs": [
           "konshuu",
-          "isogashii"
+          "terebi",
+          "miru-v"
         ]
       },
       {
-        "japanese": "今週、友達と遊びます。",
-        "english": "I'm hanging out with a friend this week.",
+        "japanese": "先生は今週、日本です。",
+        "english": "The teacher is in Japan this week.",
         "vocabulary_slugs": [
+          "sensei",
           "konshuu",
-          "tomodachi",
-          "asobu"
+          "nihon"
         ]
       },
       {
@@ -16861,9 +16864,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koohii": {
@@ -18269,35 +18272,34 @@
   "kuru-v": {
     "example_sentences": [
       {
-        "japanese": "来月、ここに来ます。",
-        "english": "I'm coming here next month.",
+        "japanese": "あ、先生が来ました！",
+        "english": "Oh, the teacher's here!",
         "vocabulary_slugs": [
-          "raigetsu",
-          "koko",
+          "sensei",
           "kuru-v"
         ]
       },
       {
-        "japanese": "あなたは何時に来ますか。",
-        "english": "What time are you coming?",
+        "japanese": "「田中先生は？」「今月は来ません」",
+        "english": "\"What about Professor Tanaka?\" \"Not coming in this month.\"",
         "vocabulary_slugs": [
-          "anata",
-          "nannji",
+          "sensei",
+          "kongetsu",
           "kuru-v"
         ]
       },
       {
-        "japanese": "十日はここに来ません。",
-        "english": "I'm not coming here on the 10th.",
+        "japanese": "もしもし、今日は来ますか。",
+        "english": "Hello? Are you coming today?",
         "vocabulary_slugs": [
-          "tooka",
-          "koko",
+          "v-moshimoshi",
+          "kyou",
           "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -20508,17 +20510,18 @@
         ]
       },
       {
-        "japanese": "来月、あそこで見ます。",
-        "english": "I'll see it over there next month.",
+        "japanese": "今日、日本のテレビを見ましたか。",
+        "english": "Did you watch any Japanese TV today?",
         "vocabulary_slugs": [
-          "raigetsu",
-          "asoko",
+          "kyou",
+          "nihon",
+          "terebi",
           "miru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -22616,26 +22619,28 @@
         ]
       },
       {
-        "japanese": "何時に起きますか。",
-        "english": "What time do you get up?",
+        "japanese": "何時がいいですか。",
+        "english": "What time works for you?",
         "vocabulary_slugs": [
           "nannji",
-          "okiru"
+          "ii"
         ]
       },
       {
-        "japanese": "映画は何時ですか。",
-        "english": "What time is the movie?",
+        "japanese": "先生、今日の日本語は何時ですか。",
+        "english": "What time is Japanese class today?",
         "vocabulary_slugs": [
-          "eiga",
+          "sensei",
+          "kyou",
+          "nihongo",
           "nannji"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nanoka": {
@@ -26911,37 +26916,39 @@
   "raigetsu": {
     "example_sentences": [
       {
-        "japanese": "来月友達に会います。",
-        "english": "I'll meet my friend next month.",
+        "japanese": "来月の十日は何をしますか。",
+        "english": "What are you doing on the 10th of next month?",
         "vocabulary_slugs": [
           "raigetsu",
-          "tomodachi",
-          "au"
+          "tooka",
+          "nani",
+          "suru"
         ]
       },
       {
-        "japanese": "来月は忙しいです。",
-        "english": "I'm busy next month.",
+        "japanese": "すみません、そのカメラは来月です。",
+        "english": "Sorry, that camera comes out next month.",
         "vocabulary_slugs": [
-          "raigetsu",
-          "isogashii"
+          "sumimasen",
+          "sono",
+          "kamera",
+          "raigetsu"
         ]
       },
       {
-        "japanese": "彼は来月学校に行きます。",
-        "english": "He's going to school next month.",
+        "japanese": "じゃあ、来月行きましょう。",
+        "english": "Okay, let's go next month, then.",
         "vocabulary_slugs": [
-          "kare",
+          "v-jaa",
           "raigetsu",
-          "gakkou-v",
           "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "rainen": {
@@ -32674,17 +32681,18 @@
         ]
       },
       {
-        "japanese": "パンを三つ食べました。",
-        "english": "I ate three pieces of bread.",
+        "japanese": "すみません、先生のパンを食べました。",
+        "english": "I'm sorry, I ate the teacher's bread.",
         "vocabulary_slugs": [
+          "sumimasen",
+          "sensei",
           "pan",
-          "mittsu",
           "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -48767,6 +48775,45 @@
           "teeburu",
           "v-sageru",
           "terebi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toki": {
+    "example_sentences": [
+      {
+        "japanese": "これは大学生の時の私です。",
+        "english": "This is me when I was in college.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-daigakusei",
+          "v-toki",
+          "watashi"
+        ]
+      },
+      {
+        "japanese": "学生の時、テレビはありましたか。",
+        "english": "Did you have a TV when you were a student?",
+        "vocabulary_slugs": [
+          "gakusei",
+          "v-toki",
+          "terebi",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "あの時は、どうもありがとう。",
+        "english": "Thanks so much for that time.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-toki",
+          "doumo",
+          "arigatou"
         ]
       }
     ],
