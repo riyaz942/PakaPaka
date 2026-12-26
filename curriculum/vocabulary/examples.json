@@ -380,36 +380,41 @@
   "akachan": {
     "example_sentences": [
       {
-        "japanese": "家族に赤ちゃんがいます。",
-        "english": "There's a baby in the family.",
+        "japanese": "この赤ちゃんの名前は何ですか？",
+        "english": "What's this baby's name?",
         "vocabulary_slugs": [
-          "kazoku",
-          "akachan"
+          "kono",
+          "akachan",
+          "namae",
+          "nan"
         ]
       },
       {
-        "japanese": "お母さんが赤ちゃんと遊びます。",
-        "english": "Mom plays with the baby.",
+        "japanese": "あ、赤ちゃんが私のパンを食べました！",
+        "english": "Hey, the baby ate my bread!",
         "vocabulary_slugs": [
-          "okaasan",
           "akachan",
-          "asobu"
+          "watashi",
+          "pan",
+          "taberu"
         ]
       },
       {
-        "japanese": "公園で赤ちゃんを見ます。",
-        "english": "I see a baby at the park.",
+        "japanese": "ここに赤ちゃんがいます。タバコはだめです。",
+        "english": "There's a baby here. No smoking.",
         "vocabulary_slugs": [
-          "kouen",
+          "koko",
           "akachan",
-          "miru-v"
+          "iru-exist",
+          "v-tabako",
+          "v-dame"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "akai": {
@@ -1396,36 +1401,37 @@
   "ashita": {
     "example_sentences": [
       {
-        "japanese": "明日学校に行きます。",
-        "english": "I'm going to school tomorrow.",
+        "japanese": "明日は何時に出かけますか？",
+        "english": "What time are you heading out tomorrow?",
         "vocabulary_slugs": [
           "ashita",
-          "gakkou-v",
-          "iku-v"
+          "nannji",
+          "dekakeru"
         ]
       },
       {
-        "japanese": "明日は忙しいです。",
-        "english": "Tomorrow I'm busy.",
+        "japanese": "今日はしません。明日します。",
+        "english": "I'm not doing it today. I'll do it tomorrow.",
         "vocabulary_slugs": [
-          "ashita",
-          "isogashii"
+          "kyou",
+          "suru",
+          "ashita"
         ]
       },
       {
-        "japanese": "明日映画を見ます。",
-        "english": "I'm watching a movie tomorrow.",
+        "japanese": "あ、明日のパンがありません。",
+        "english": "Oh, there's no bread for tomorrow.",
         "vocabulary_slugs": [
           "ashita",
-          "eiga",
-          "miru-v"
+          "pan",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "asobu": {
@@ -13911,30 +13917,30 @@
         ]
       },
       {
-        "japanese": "彼と一緒に映画を見ます。",
-        "english": "I watch a movie with him.",
+        "japanese": "今週、彼とパーティーに行きます。",
+        "english": "I'm going to a party with my boyfriend this week.",
         "vocabulary_slugs": [
+          "konshuu",
           "kare",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "v-paatii",
+          "iku-v"
         ]
       },
       {
-        "japanese": "彼は今日家に帰ります。",
-        "english": "He's going home today.",
+        "japanese": "彼は毎日、時間を間違えます。",
+        "english": "He gets the time wrong every day.",
         "vocabulary_slugs": [
           "kare",
-          "kyou",
-          "ie",
-          "kaeru-v"
+          "mainichi",
+          "jikan",
+          "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "karee": {
@@ -17284,38 +17290,39 @@
   "koto": {
     "example_sentences": [
       {
-        "japanese": "私の言う事を聞いてください。",
-        "english": "Please listen to what I say.",
+        "japanese": "この間の事、ごめんなさい。",
+        "english": "Sorry about the other day.",
         "vocabulary_slugs": [
-          "watashi",
-          "iu-v",
-          "kiku-v",
-          "koto"
+          "v-konoaida",
+          "koto",
+          "gomennasai"
         ]
       },
       {
-        "japanese": "それは面白い事ですね。",
-        "english": "That's an interesting thing, isn't it.",
+        "japanese": "今日はする事がありません。",
+        "english": "I have nothing to do today.",
         "vocabulary_slugs": [
-          "sore",
-          "omoshiroi",
-          "koto"
-        ]
-      },
-      {
-        "japanese": "好きな事をしました。",
-        "english": "I did something I like.",
-        "vocabulary_slugs": [
-          "suki",
+          "kyou",
           "suru",
-          "koto"
+          "koto",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "この事は先生と話しましょう。",
+        "english": "Let's talk to the teacher about this.",
+        "vocabulary_slugs": [
+          "kono",
+          "koto",
+          "sensei",
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kotoba": {
@@ -21167,29 +21174,30 @@
         ]
       },
       {
-        "japanese": "その箱の物は何ですか。",
-        "english": "What are the things in that box?",
+        "japanese": "だめです！それはホテルの物です。",
+        "english": "You can't! That belongs to the hotel.",
         "vocabulary_slugs": [
-          "sono",
-          "hako",
-          "nani",
+          "v-dame",
+          "sore",
+          "hoteru",
           "mono"
         ]
       },
       {
-        "japanese": "その物を取ってください。",
-        "english": "Please take that thing.",
+        "japanese": "すみません、食べる物はありますか？",
+        "english": "Excuse me, do you have anything to eat?",
         "vocabulary_slugs": [
-          "sono",
-          "toru",
-          "mono"
+          "sumimasen",
+          "taberu",
+          "mono",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "morau": {
@@ -32579,38 +32587,38 @@
   "tabemono": {
     "example_sentences": [
       {
-        "japanese": "この食べ物はおいしいです。",
-        "english": "This food is delicious.",
+        "japanese": "パーティーの食べ物は十分ですか？",
+        "english": "Is there enough food for the party?",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "tabemono",
+          "juubun"
+        ]
+      },
+      {
+        "japanese": "だめ！ボールペンは食べ物ではありません。",
+        "english": "No! A ballpoint pen is not food.",
+        "vocabulary_slugs": [
+          "v-dame",
+          "booru-pen",
+          "tabemono"
+        ]
+      },
+      {
+        "japanese": "この食べ物は日本語で何ですか？",
+        "english": "What's this food called in Japanese?",
         "vocabulary_slugs": [
           "kono",
           "tabemono",
-          "oishii"
-        ]
-      },
-      {
-        "japanese": "明日、家で食べ物を食べます。",
-        "english": "Tomorrow I'll eat food at home.",
-        "vocabulary_slugs": [
-          "ashita",
-          "ie",
-          "tabemono",
-          "taberu"
-        ]
-      },
-      {
-        "japanese": "どんな食べ物がいいですか。",
-        "english": "What kind of food is good?",
-        "vocabulary_slugs": [
-          "donna",
-          "tabemono",
-          "ii"
+          "nihongo",
+          "nan"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taberareru": {
@@ -49601,6 +49609,119 @@
           "fun",
           "v-kaiwa",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kenbutsu": {
+    "example_sentences": [
+      {
+        "japanese": "今日は京都を見物しませんか？",
+        "english": "Would you like to go sightseeing in Kyoto today?",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-kenbutsu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "見物の時間は二時間です。五時にここで！",
+        "english": "You have two hours for sightseeing. Back here at five!",
+        "vocabulary_slugs": [
+          "v-kenbutsu",
+          "jikan",
+          "ji-oclock",
+          "koko"
+        ]
+      },
+      {
+        "japanese": "三日見物しました。十分です。",
+        "english": "I went sightseeing for three days. That's enough.",
+        "vocabulary_slugs": [
+          "mikka",
+          "v-kenbutsu",
+          "suru",
+          "juubun"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-karera": {
+    "example_sentences": [
+      {
+        "japanese": "彼らは来ません。私たちで食べましょう。",
+        "english": "They're not coming. Let's eat, just us.",
+        "vocabulary_slugs": [
+          "v-karera",
+          "kuru-v",
+          "watashitachi",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "彼らのアパートはホテルのそばです。",
+        "english": "Their apartment is near the hotel.",
+        "vocabulary_slugs": [
+          "v-karera",
+          "v-apaato",
+          "hoteru",
+          "v-soba"
+        ]
+      },
+      {
+        "japanese": "彼らと何を話しましたか？",
+        "english": "What did you talk about with them?",
+        "vocabulary_slugs": [
+          "v-karera",
+          "nani",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-daiji": {
+    "example_sentences": [
+      {
+        "japanese": "ここが大事です。みんな、分かりますか？",
+        "english": "This is the important part. Does everyone understand?",
+        "vocabulary_slugs": [
+          "koko",
+          "v-daiji",
+          "minna",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "テレビと私、どちらが大事ですか？",
+        "english": "Which matters more to you, the TV or me?",
+        "vocabulary_slugs": [
+          "terebi",
+          "watashi",
+          "dochira",
+          "v-daiji"
+        ]
+      },
+      {
+        "japanese": "じゃあ、お大事に。",
+        "english": "Well then, take care of yourself.",
+        "vocabulary_slugs": [
+          "v-jaa",
+          "v-daiji"
         ]
       }
     ],
