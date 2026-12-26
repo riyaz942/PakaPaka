@@ -27060,6 +27060,12 @@
           "shizuka",
           "otouto",
           "nigiyaka"
+        ],
+        "alternates": [
+          {
+            "japanese": "兄は静かです。一方で、弟は賑やかです。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -27071,6 +27077,12 @@
           "omou",
           "totemo",
           "samui"
+        ],
+        "alternates": [
+          {
+            "japanese": "今日は暑いと思った。ところが、とても寒かった。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -27081,18 +27093,22 @@
           "isogashii",
           "iu-v",
           "hima"
-        ]
+        ],
+        "alternates": []
       },
       {
-        "japanese": "テストは簡単だと思ったが、反対にとても難しかった。",
-        "english": "I thought the test would be easy, but on the contrary it was very difficult.",
+        "japanese": "この町は夏に人が多いが、反対に冬は少ない。",
+        "english": "This town is crowded in summer, but conversely it has few people in winter.",
         "vocabulary_slugs": [
-          "tesuto",
-          "kantan-n4",
-          "omou",
-          "totemo",
-          "muzukashii"
-        ]
+          "kono",
+          "machi-v",
+          "natsu",
+          "hito",
+          "ooi",
+          "fuyu",
+          "v-sukunai"
+        ],
+        "alternates": []
       },
       {
         "japanese": "雨が降ると思った。反対に、いい天気になった。",
@@ -27104,6 +27120,12 @@
           "ii",
           "tenki",
           "naru-become"
+        ],
+        "alternates": [
+          {
+            "japanese": "雨が降ると思った。ところが、いい天気になった。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -27115,6 +27137,12 @@
           "omou",
           "totemo",
           "kibishii"
+        ],
+        "alternates": [
+          {
+            "japanese": "彼女は優しいと思った。ところが、とても厳しかった。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -27126,6 +27154,12 @@
           "suki",
           "haha",
           "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "父は肉が好きです。一方で、母は肉を食べません。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -27138,7 +27172,12 @@
           "ane",
           "suki"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "兄は野菜が嫌いです。一方で、姉は野菜が好きです。",
+            "kind": "other_grammar"
+          }
+        ]
       },
       {
         "japanese": "薬を飲んだのに、反対に熱が上がった。",
@@ -27148,24 +27187,14 @@
           "nomu-v",
           "netsu",
           "agaru"
-        ]
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "兄は野菜が嫌いです。反対に、あなたは好きですか。",
-          "new": "兄は野菜が嫌いです。反対に、姉は野菜が好きです。",
-          "reason": "hand fix: checker marked it unfixable"
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "koso": {
@@ -27178,27 +27207,28 @@
     ],
     "sentences": [
       {
-        "japanese": "今年こそ、日本語を頑張ります。",
-        "english": "This year for sure, I'll work hard at Japanese.",
+        "japanese": "今年こそ、タバコをやめます。",
+        "english": "This year for sure, I'll quit smoking.",
         "vocabulary_slugs": [
           "kotoshi",
-          "nihongo",
-          "ganbaru"
+          "v-tabako",
+          "v-yameru"
         ],
         "alternates": [
           {
-            "japanese": "今年も、日本語を頑張ります。",
+            "japanese": "今年は、タバコをやめます。",
             "kind": "other_grammar"
           }
         ]
       },
       {
-        "japanese": "あなたこそ頑張りました。",
-        "english": "You're the one who really worked hard.",
+        "japanese": "こちらこそ、ありがとうございます。",
+        "english": "No, thank YOU.",
         "vocabulary_slugs": [
-          "anata",
-          "ganbaru"
-        ]
+          "kochira",
+          "v-arigatougozaimasu"
+        ],
+        "alternates": []
       },
       {
         "japanese": "彼こそ私の一番の友達です。",
@@ -27222,7 +27252,8 @@
         "vocabulary_slugs": [
           "isogashii",
           "yasumu"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "彼女こそ真面目です。",
@@ -27230,7 +27261,8 @@
         "vocabulary_slugs": [
           "kanojo",
           "majime"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "今日こそ部屋を掃除します。",
@@ -27258,7 +27290,8 @@
           "ashita",
           "hayai-early",
           "okiru"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "次こそ試験に合格したい。",
@@ -27267,19 +27300,21 @@
           "tsugi",
           "shiken",
           "goukaku-suru"
-        ]
+        ],
+        "alternates": []
       },
       {
-        "japanese": "今日こそ遅刻しません。",
-        "english": "Today, for sure, I won't be late.",
+        "japanese": "今度こそ約束を守ります。",
+        "english": "This time for sure, I'll keep my promise.",
         "vocabulary_slugs": [
-          "kyou",
-          "chikoku-suru"
+          "v-kondo",
+          "yakusoku",
+          "v-mamoru"
         ],
         "alternates": [
           {
-            "japanese": "今日こそ遅刻をしません。",
-            "kind": "valid"
+            "japanese": "今度は約束を守ります。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -27289,24 +27324,14 @@
         "vocabulary_slugs": [
           "anata",
           "daijoubu"
-        ]
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "今日こそ忙しいです。",
-          "new": "今日こそ部屋を掃除します。",
-          "reason": "hand fix: checker marked it unfixable"
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "sae": {
@@ -27326,20 +27351,16 @@
         ],
         "alternates": [
           {
-            "japanese": "子供も分かります。",
-            "kind": "other_grammar"
+            "japanese": "子供さえも分かります。",
+            "kind": "valid"
           },
           {
             "japanese": "子供でさえ分かります。",
             "kind": "valid"
           },
           {
-            "japanese": "子供でも分かります。",
+            "japanese": "子供も分かります。",
             "kind": "other_grammar"
-          },
-          {
-            "japanese": "子供さえも分かります。",
-            "kind": "valid"
           }
         ]
       },
@@ -27415,23 +27436,26 @@
         ]
       },
       {
-        "japanese": "そのテストは簡単で、子供さえ分かった。",
-        "english": "That test was easy; even a child understood it.",
+        "japanese": "この漢字は先生さえ知らなかった。",
+        "english": "Even the teacher didn't know this kanji.",
         "vocabulary_slugs": [
-          "sono",
-          "tesuto",
-          "kantan-n4",
-          "kodomo-v",
-          "wakaru"
+          "kono",
+          "kanji-word",
+          "sensei",
+          "shiru"
         ],
         "alternates": [
           {
-            "japanese": "そのテストは簡単で、子供でさえ分かった。",
+            "japanese": "この漢字は先生さえも知らなかった。",
             "kind": "valid"
           },
           {
-            "japanese": "そのテストは簡単で、子供さえも分かった。",
+            "japanese": "この漢字は先生でさえ知らなかった。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この漢字は先生も知らなかった。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -27497,20 +27521,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "弟は自分の部屋さえ掃除しないんですか。",
-          "new": "弟さんは自分の部屋さえ掃除しないんですか。",
-          "reason": "bare 弟 means my brother; the English says your brother, which needs 弟さん"
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "saeba": {
@@ -27675,26 +27688,22 @@
         ]
       },
       {
-        "japanese": "会社の入口は社員のみ使えます。",
-        "english": "Only employees can use the company entrance.",
+        "japanese": "この薬は夜のみ飲みます。",
+        "english": "I take this medicine only at night.",
         "vocabulary_slugs": [
-          "kaisha",
-          "iriguchi",
-          "shain",
-          "tsukaeru"
+          "kono",
+          "kusuri",
+          "yoru",
+          "nomu-v"
         ],
         "alternates": [
           {
-            "japanese": "会社の入口は社員だけ使えます。",
+            "japanese": "この薬は夜だけ飲みます。",
             "kind": "other_grammar"
           },
           {
-            "japanese": "会社の入口は社員のみが使えます。",
+            "japanese": "この薬は夜にのみ飲みます。",
             "kind": "valid"
-          },
-          {
-            "japanese": "会社の入口は社員だけが使えます。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -27714,33 +27723,16 @@
         ]
       },
       {
-        "japanese": "試験の間は日本語のみ話せます。",
-        "english": "During the exam, only Japanese may be spoken.",
+        "japanese": "試験は日本語のみで行います。",
+        "english": "The exam is conducted in Japanese only.",
         "vocabulary_slugs": [
           "shiken",
-          "aida",
           "nihongo",
-          "hanaseru"
+          "okonau"
         ],
         "alternates": [
           {
-            "japanese": "試験の間は日本語だけ話せます。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "試験の間は日本語のみが話せます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "試験の間は日本語だけが話せます。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "試験の間、日本語のみ話せます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "試験の間、日本語だけ話せます。",
+            "japanese": "試験は日本語だけで行います。",
             "kind": "other_grammar"
           }
         ]
@@ -27816,24 +27808,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "昨日の会議には部長だけが出席した。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "昨日の会議に部長のみ出席した。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "昨日の会議に部長だけ出席した。",
-            "kind": "other_grammar"
-          },
-          {
             "japanese": "部長のみ昨日の会議に出席した。",
             "kind": "valid"
-          },
-          {
-            "japanese": "部長だけ昨日の会議に出席した。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -27869,13 +27845,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hoka-nai": {
