@@ -16490,6 +16490,14 @@
           {
             "japanese": "今もこの歌はよく歌われる？",
             "kind": "valid"
+          },
+          {
+            "japanese": "この歌は今でもよく歌われる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この歌、今もよく歌われる？",
+            "kind": "valid"
           }
         ]
       },
@@ -16508,6 +16516,18 @@
           },
           {
             "japanese": "私は弟にパンを食べられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はパンを弟に食べられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟に私のパンを食べられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私のパンを弟に食べられる。",
             "kind": "valid"
           }
         ]
@@ -16542,6 +16562,18 @@
           {
             "japanese": "私は猫に魚を取られる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は魚を猫に取られる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫に私の魚を取られる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の魚を猫に取られる。",
+            "kind": "valid"
           }
         ]
       },
@@ -16553,6 +16585,16 @@
           "tsukau",
           "namae",
           "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "妹に使われるので、私は名前を書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "妹に使われるので、私の名前を書きます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16572,6 +16614,10 @@
           {
             "japanese": "私はみんなに読まれる本を書きたい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私はみんなに読まれる本が書きたい。",
+            "kind": "valid"
           }
         ]
       },
@@ -16588,6 +16634,14 @@
           {
             "japanese": "外で名前を呼ばれるまで待ちました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は名前を呼ばれるまで、外で待ちました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "名前を呼ばれるまで、私は外で待ちました。",
+            "kind": "valid"
           }
         ]
       },
@@ -16599,6 +16653,16 @@
           "furu-rain",
           "kasa",
           "motsu"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は雨に降られるので、傘を持ちます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "雨に降られるので、私は傘を持ちます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16615,6 +16679,22 @@
           {
             "japanese": "母に色々言われるので、テストを見せません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "色々母に言われるから、テストを見せません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は母に色々言われるから、テストを見せません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母に色々と言われるから、テストを見せません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母に色々言われるから、私はテストを見せません。",
+            "kind": "valid"
           }
         ]
       },
@@ -16626,13 +16706,35 @@
           "akachan",
           "naku",
           "taihen"
+        ],
+        "alternates": [
+          {
+            "japanese": "夜に赤ちゃんに泣かれるので、大変です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "赤ちゃんに夜泣かれるので、大変です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "赤ちゃんに夜に泣かれるので、大変です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は夜、赤ちゃんに泣かれるので、大変です。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "causative": {
@@ -16658,6 +16760,14 @@
           {
             "japanese": "母は野菜を弟に食べさせる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "母が弟に野菜を食べさせる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母が野菜を弟に食べさせる。",
+            "kind": "valid"
           }
         ]
       },
@@ -16673,6 +16783,18 @@
         "alternates": [
           {
             "japanese": "先生は校庭で生徒を走らせる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生が生徒を校庭で走らせる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "校庭で先生は生徒を走らせる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生が校庭で生徒を走らせる。",
             "kind": "valid"
           }
         ]
@@ -16711,6 +16833,14 @@
           {
             "japanese": "私は母を休ませるために、料理を手伝いました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "母を休ませるために、私は料理を手伝いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母を休ませるため、料理を手伝いました。",
+            "kind": "valid"
           }
         ]
       },
@@ -16728,6 +16858,14 @@
           {
             "japanese": "冷たい水を赤ちゃんに飲ませるのは良くない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "赤ちゃんに冷たい水を飲ませることは良くない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "冷たい水を赤ちゃんに飲ませることは良くない。",
+            "kind": "valid"
           }
         ]
       },
@@ -16744,6 +16882,14 @@
         "alternates": [
           {
             "japanese": "子供に橋を一人で渡らせるのは危ない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "橋を子供に一人で渡らせるのは危ない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "子供に一人で橋を渡らせることは危ない。",
             "kind": "valid"
           }
         ]
@@ -16765,6 +16911,18 @@
           {
             "japanese": "服を夫に洗わせるのは大変です。",
             "kind": "valid"
+          },
+          {
+            "japanese": "服を夫に洗わせるのが大変です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夫に服を洗わせることは大変です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は夫に服を洗わせるのが大変です。",
+            "kind": "valid"
           }
         ]
       },
@@ -16784,6 +16942,10 @@
           {
             "japanese": "私は犬を川で泳がせる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は川で犬を泳がせる。",
+            "kind": "valid"
           }
         ]
       },
@@ -16798,6 +16960,14 @@
         "alternates": [
           {
             "japanese": "箱を弟に運ばせる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟に箱を運ばせるの？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "箱を弟に運ばせるの？",
             "kind": "valid"
           }
         ]
@@ -16826,7 +16996,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "causative-passive": {
@@ -16855,6 +17029,14 @@
           {
             "japanese": "弟は野菜を毎晩食べさせられる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "弟が毎晩野菜を食べさせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎晩、弟が野菜を食べさせられる。",
+            "kind": "valid"
           }
         ]
       },
@@ -16875,6 +17057,18 @@
           {
             "japanese": "会議で私は日本語を話させられる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "会議では日本語を話させられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語を会議で話させられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語を会議で話させられる。",
+            "kind": "valid"
           }
         ]
       },
@@ -16894,6 +17088,18 @@
           {
             "japanese": "今日もまた仕事させられる？",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日もまた仕事をさせられるの？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "また今日も仕事させられる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日もまた仕事させられるの？",
+            "kind": "valid"
           }
         ]
       },
@@ -16905,6 +17111,16 @@
           "mae",
           "ie",
           "deru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は手伝わせられる前に、家を出ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "手伝わせられる前に、私は家を出ました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16918,6 +17134,18 @@
         "alternates": [
           {
             "japanese": "私は毎朝、犬に走らせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "犬に毎朝走らせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は犬に毎朝走らせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎朝、私は犬に走らせられる。",
             "kind": "valid"
           }
         ]
@@ -16943,6 +17171,22 @@
           {
             "japanese": "私は兄に重い箱を運ばせられる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "重い箱を兄に運ばされる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は兄に重い箱を運ばされる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は重い箱を兄に運ばせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は重い箱を兄に運ばされる。",
+            "kind": "valid"
           }
         ]
       },
@@ -16954,6 +17198,12 @@
           "nagai-adj",
           "jikan",
           "matsu"
+        ],
+        "alternates": [
+          {
+            "japanese": "長い時間病院で待たせられる？",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16968,6 +17218,22 @@
         "alternates": [
           {
             "japanese": "いつも教室で教科書を読ませられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は教室でいつも教科書を読ませられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はいつも教室で教科書を読ませられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "教室ではいつも教科書を読ませられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "教室で教科書をいつも読ませられる。",
             "kind": "valid"
           }
         ]
@@ -16984,6 +17250,22 @@
         "alternates": [
           {
             "japanese": "日曜日、父に車を洗わせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日曜日に父に車を洗わせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日曜日に父に車を洗わせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日曜日は車を父に洗わせられる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日曜日には父に車を洗わせられる。",
             "kind": "valid"
           }
         ]
@@ -17002,6 +17284,10 @@
           {
             "japanese": "どうして私がいつもごみを出させられるの？",
             "kind": "valid"
+          },
+          {
+            "japanese": "どうしてごみをいつも私が出させられるの？",
+            "kind": "valid"
           }
         ]
       }
@@ -17009,7 +17295,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "youni": {
@@ -17032,6 +17322,18 @@
           {
             "japanese": "私は忘れないように、ノートに書きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "忘れないように、私はノートに書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忘れないように、私のノートに書きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忘れないように、それをノートに書きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17042,6 +17344,20 @@
           "machigaeru",
           "yukkuri",
           "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は間違えないように、ゆっくり書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "間違えないように、私はゆっくり書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "間違えないようにゆっくりと書きます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17053,6 +17369,20 @@
           "ookii",
           "koe",
           "hanasu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私はみんなに聞こえるように、大きい声で話しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "大きい声でみんなに聞こえるように話しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "みんなに聞こえるように、私は大きい声で話しました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17062,6 +17392,16 @@
           "okureru",
           "hayai-early",
           "deru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は遅れないように、早く出ます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "遅れないように、私は早く出ます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17077,6 +17417,14 @@
           {
             "japanese": "子供でも食べられるように、小さく切りました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は子供にも食べられるように、小さく切りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は子供でも食べられるように、小さく切りました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17088,6 +17436,16 @@
           "naru-become",
           "yasai",
           "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は病気にならないように、野菜を食べます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "病気にならないように、私は野菜を食べます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17098,6 +17456,12 @@
           "mieru",
           "mae",
           "suwaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "よく見えるように、前の方に座りませんか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17108,6 +17472,16 @@
           "naku",
           "uta",
           "utau"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は赤ちゃんが泣かないように、歌を歌いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "赤ちゃんが泣かないように、私は歌を歌いました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17118,6 +17492,16 @@
           "hairu-v",
           "mado",
           "shimeru"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は猫が入らないように、窓を閉めました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫が入らないように、私は窓を閉めました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17134,6 +17518,38 @@
           {
             "japanese": "日本語が上手になるように、毎日勉強をします。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語が上手になるように、毎日勉強します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語が上手になるように、毎日勉強をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語が上手になるように、私は毎日勉強します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日、日本語が上手になるように勉強します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日、日本語が上手になるように勉強をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の日本語が上手になるように、毎日勉強します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本語が上手になるように、私は毎日勉強をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は毎日、日本語が上手になるように勉強します。",
+            "kind": "valid"
           }
         ]
       }
@@ -17141,7 +17557,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "youninaru": {
@@ -17170,6 +17590,10 @@
           {
             "japanese": "私は人の名前が覚えられるようになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は人の名前を覚えられるようになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17183,6 +17607,14 @@
         "alternates": [
           {
             "japanese": "魚を食べられるようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は魚が食べられるようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は魚を食べられるようになりました。",
             "kind": "valid"
           }
         ]
@@ -17199,6 +17631,18 @@
           {
             "japanese": "牛乳を毎朝飲むようになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は毎朝牛乳を飲むようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は牛乳を毎朝飲むようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎朝、私は牛乳を飲むようになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17214,6 +17658,18 @@
         "alternates": [
           {
             "japanese": "弟は服を自分で着られるようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟は自分で服が着られるようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟が自分で服を着られるようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟は服が自分で着られるようになりました。",
             "kind": "valid"
           }
         ]
@@ -17235,6 +17691,30 @@
           {
             "japanese": "夫が最近、料理をするようになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "最近、夫が料理するようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "最近、夫は料理するようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夫は最近、料理をするようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夫は最近、料理するようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "夫が最近、料理するようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "最近、私の夫が料理をするようになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17250,6 +17730,14 @@
         "alternates": [
           {
             "japanese": "少し日本語の歌が分かるようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は日本語の歌が少し分かるようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は少し日本語の歌が分かるようになりました。",
             "kind": "valid"
           }
         ]
@@ -17267,6 +17755,10 @@
           {
             "japanese": "猫は私の椅子に座るようになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の椅子に猫が座るようになりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17281,6 +17773,10 @@
         "alternates": [
           {
             "japanese": "朝早く起きられるようになりましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは朝早く起きられるようになりましたか。",
             "kind": "valid"
           }
         ]
@@ -17297,6 +17793,10 @@
         "alternates": [
           {
             "japanese": "だんだん子供は一人で寝られるようになる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "子供はだんだんと一人で寝られるようになる。",
             "kind": "valid"
           }
         ]
@@ -17319,6 +17819,26 @@
           {
             "japanese": "父は毎晩家に早く帰るようになりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "毎晩、父は早く家に帰るようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父が毎晩家に早く帰るようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎晩、父が早く家に帰るようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父は毎晩早く家へ帰るようになりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の父は毎晩早く家に帰るようになりました。",
+            "kind": "valid"
           }
         ]
       }
@@ -17326,7 +17846,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "younaru": {
@@ -17349,6 +17873,10 @@
         "alternates": [
           {
             "japanese": "兄がコーヒーを飲まなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の兄はコーヒーを飲まなくなりました。",
             "kind": "valid"
           }
         ]
@@ -17380,6 +17908,10 @@
           {
             "japanese": "山が雨で見えなくなりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "山は雨で見えなくなりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17390,6 +17922,12 @@
           "kare",
           "namae",
           "wakaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は彼の名前が分からなくなりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17404,6 +17942,18 @@
         "alternates": [
           {
             "japanese": "歯が痛くて、肉を食べられなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は歯が痛くて、肉が食べられなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は歯が痛くて、肉を食べられなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "歯が痛くて、私は肉が食べられなくなりました。",
             "kind": "valid"
           }
         ]
@@ -17421,6 +17971,14 @@
           {
             "japanese": "姉は結婚してから、手紙を書かなくなりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "姉は結婚をしてから、手紙を書かなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "結婚をしてから、姉は手紙を書かなくなりました。",
+            "kind": "valid"
           }
         ]
       },
@@ -17431,6 +17989,16 @@
           "isogashii",
           "hon",
           "yomu"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は忙しくて、本を読まなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忙しくて、私は本を読まなくなりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17439,6 +18007,12 @@
         "vocabulary_slugs": [
           "tokei",
           "ugoku"
+        ],
+        "alternates": [
+          {
+            "japanese": "時計は動かなくなりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -17453,6 +18027,14 @@
         "alternates": [
           {
             "japanese": "彼はどうして学校に来なくなりましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どうして彼は学校へ来なくなりましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼はどうして学校へ来なくなりましたか。",
             "kind": "valid"
           }
         ]
@@ -17473,6 +18055,14 @@
           {
             "japanese": "子供がだんだん泣かなくなる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "だんだん子供が泣かなくなる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "子供はだんだんと泣かなくなる。",
+            "kind": "valid"
           }
         ]
       }
@@ -17480,7 +18070,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hazu": {
