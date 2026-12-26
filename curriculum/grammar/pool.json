@@ -1877,6 +1877,18 @@
           {
             "japanese": "パンを日曜日に買いました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は日曜日にパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日曜日に私はパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は、パンを日曜日に買いました。",
+            "kind": "valid"
           }
         ]
       },
@@ -1887,7 +1899,12 @@
           "nannji",
           "kaeru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あなたは何時に帰りますか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "あそこに赤ちゃんがいます。",
@@ -1920,6 +1937,14 @@
           {
             "japanese": "ここに飲み物がありません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "ここには飲み物はありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここには飲み物がありません。",
+            "kind": "valid"
           }
         ]
       },
@@ -1930,7 +1955,12 @@
           "obaasan",
           "hanasu-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私はおばあさんに話しました。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "金曜日に来ますか。",
@@ -1939,7 +1969,12 @@
           "kinyoubi",
           "kuru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あなたは金曜日に来ますか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "どこに食べ物がありますか。",
@@ -1980,6 +2015,22 @@
           {
             "japanese": "今日どこへ行きましたか。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "あなたは今日どこに行きましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは今日どこへ行きましたか。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "今日、あなたはどこに行きましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日、あなたはどこへ行きましたか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -1999,6 +2050,14 @@
           {
             "japanese": "そこに大人がいません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "そこには大人はいません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "そこには大人がいません。",
+            "kind": "valid"
           }
         ]
       },
@@ -2015,7 +2074,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "he-direction": {
