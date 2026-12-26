@@ -749,37 +749,39 @@
   "ane": {
     "example_sentences": [
       {
-        "japanese": "姉は今忙しいです。",
-        "english": "My older sister is busy right now.",
+        "japanese": "姉は二十歳の大学生です。",
+        "english": "My older sister is a 20-year-old university student.",
         "vocabulary_slugs": [
           "ane",
-          "ima",
-          "isogashii"
+          "v-hatachi",
+          "v-daigakusei"
         ]
       },
       {
-        "japanese": "姉と映画を見ます。",
-        "english": "I watch a movie with my older sister.",
+        "japanese": "姉が私のパンを全部食べました。",
+        "english": "My older sister ate all my bread.",
         "vocabulary_slugs": [
           "ane",
-          "eiga",
-          "miru-v"
+          "watashi",
+          "pan",
+          "zenbu",
+          "taberu"
         ]
       },
       {
-        "japanese": "姉は学校に行きます。",
-        "english": "My older sister goes to school.",
+        "japanese": "それは姉の上着ですよ。",
+        "english": "That's my older sister's jacket, you know.",
         "vocabulary_slugs": [
+          "sore",
           "ane",
-          "gakkou-v",
-          "iku-v"
+          "v-uwagi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ani": {
@@ -6392,21 +6394,20 @@
         ]
       },
       {
-        "japanese": "今年の十二月は忙しいです。",
-        "english": "This December is busy.",
+        "japanese": "パーティーは十月二十日です。",
+        "english": "The party is on October 20th.",
         "vocabulary_slugs": [
-          "kotoshi",
+          "v-paatii",
           "juu-v",
-          "ni-v",
           "gatsu-month",
-          "isogashii"
+          "hatsuka"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "genin": {
@@ -7632,29 +7633,33 @@
         ]
       },
       {
-        "japanese": "七時半に起きます。",
-        "english": "I get up at seven-thirty.",
+        "japanese": "バスは八時半に来ますよ。",
+        "english": "The bus comes at eight-thirty.",
         "vocabulary_slugs": [
-          "nana-v",
+          "basu",
+          "hachi-v",
+          "ji-oclock",
           "han-time",
-          "okiru"
+          "kuru-v"
         ]
       },
       {
-        "japanese": "友達と二時半に会います。",
-        "english": "I'm meeting a friend at two-thirty.",
+        "japanese": "毎晩、十時半までテレビを見ます。",
+        "english": "I watch TV until ten-thirty every night.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "ni-v",
+          "maiban",
+          "juu-v",
+          "ji-oclock",
           "han-time",
-          "au"
+          "terebi",
+          "miru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hana-nose": {
@@ -8243,19 +8248,20 @@
         ]
       },
       {
-        "japanese": "父は病院で働いています。",
-        "english": "My father works at a hospital.",
+        "japanese": "兄は日曜日もスーパーで働きます。",
+        "english": "My older brother works at a supermarket on Sundays too.",
         "vocabulary_slugs": [
-          "chichi",
-          "byouin",
+          "ani",
+          "nichiyoubi",
+          "suupaa",
           "hataraku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hatsuka": {
@@ -16177,12 +16183,12 @@
   "kitte": {
     "example_sentences": [
       {
-        "japanese": "郵便局で切手を買います。",
-        "english": "I'll buy stamps at the post office.",
+        "japanese": "コンビニにも切手がありますよ。",
+        "english": "Convenience stores have stamps too, you know.",
         "vocabulary_slugs": [
-          "yuubinkyoku",
+          "konbini",
           "kitte",
-          "kau-v"
+          "aru"
         ]
       },
       {
@@ -16195,20 +16201,20 @@
         ]
       },
       {
-        "japanese": "明日、切手を買いに行きます。",
-        "english": "Tomorrow I'm going to buy stamps.",
+        "japanese": "おじいさんの切手は全部本物です。",
+        "english": "Grandpa's stamps are all genuine.",
         "vocabulary_slugs": [
-          "ashita",
+          "ojiisan",
           "kitte",
-          "kau-v",
-          "iku-v"
+          "zenbu",
+          "v-honmono"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ko-counter": {
@@ -23999,32 +24005,32 @@
         ]
       },
       {
-        "japanese": "友達と三人で公園に行きました。",
-        "english": "I went to the park with two friends.",
+        "japanese": "このタクシーは五人までです。",
+        "english": "This taxi takes up to five people.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "san-v",
-          "kouen",
-          "iku-v",
+          "kono",
+          "takushii",
+          "go-v",
           "nin-counter"
         ]
       },
       {
-        "japanese": "部屋に人が五人います。",
-        "english": "There are five people in the room.",
+        "japanese": "先週のパーティーに二十人来ました。",
+        "english": "Twenty people came to last week's party.",
         "vocabulary_slugs": [
-          "heya",
-          "hito",
-          "go-v",
-          "iru-exist",
-          "nin-counter"
+          "senshuu",
+          "v-paatii",
+          "ni-v",
+          "juu-v",
+          "nin-counter",
+          "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nishi-v": {
@@ -25980,37 +25986,39 @@
   "ookii": {
     "example_sentences": [
       {
-        "japanese": "この部屋は大きいです。",
-        "english": "This room is big.",
+        "japanese": "あの大きい物は何ですか。",
+        "english": "What's that big thing over there?",
         "vocabulary_slugs": [
-          "kono",
-          "heya",
-          "ookii"
+          "ano",
+          "ookii",
+          "mono",
+          "nan"
         ]
       },
       {
-        "japanese": "大きい箱を買いました。",
-        "english": "I bought a big box.",
+        "japanese": "デパートで大きいかばんを買いました。",
+        "english": "I bought a big bag at the department store.",
         "vocabulary_slugs": [
+          "depaato",
           "ookii",
-          "hako",
+          "kaban",
           "kau-v"
         ]
       },
       {
-        "japanese": "あの山は大きいです。",
-        "english": "That mountain over there is big.",
+        "japanese": "父のズボンですから、大きいです。",
+        "english": "They're my dad's trousers, so they're big.",
         "vocabulary_slugs": [
-          "ano",
-          "yama-v",
+          "chichi",
+          "zubon",
           "ookii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oriru": {
@@ -52381,6 +52389,123 @@
           "oniisan",
           "v-nansai",
           "v-chigau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saki-2": {
+    "example_sentences": [
+      {
+        "japanese": "出口はこの先です。",
+        "english": "The exit is just ahead.",
+        "vocabulary_slugs": [
+          "deguchi",
+          "kono",
+          "v-saki-2"
+        ]
+      },
+      {
+        "japanese": "ビールは後ですよ。ご飯が先です。",
+        "english": "Beer comes later. Food comes first.",
+        "vocabulary_slugs": [
+          "biiru",
+          "v-ato",
+          "gohan",
+          "v-saki-2"
+        ]
+      },
+      {
+        "japanese": "このペンの先はちょっと変です。",
+        "english": "The tip of this pen is a little odd.",
+        "vocabulary_slugs": [
+          "kono",
+          "pen",
+          "v-saki-2",
+          "chotto",
+          "v-hen-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitori": {
+    "example_sentences": [
+      {
+        "japanese": "今晩、うちは僕一人です。",
+        "english": "I'm home alone tonight.",
+        "vocabulary_slugs": [
+          "v-konban",
+          "uchi",
+          "boku",
+          "v-hitori"
+        ]
+      },
+      {
+        "japanese": "君が一人でこれを書きましたか。",
+        "english": "Did you write this all by yourself?",
+        "vocabulary_slugs": [
+          "kimi",
+          "v-hitori",
+          "kore",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "先生は一人、学生も一人です。",
+        "english": "There's one teacher, and one student too.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-hitori",
+          "gakusei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-futari": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、大人二人、お願いします。",
+        "english": "Excuse me, two adults, please.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "otona",
+          "v-futari",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "あの二人は何も話しませんね。",
+        "english": "Those two don't say a word, do they?",
+        "vocabulary_slugs": [
+          "ano",
+          "v-futari",
+          "nani-mo",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "外に女の人が二人います。",
+        "english": "There are two women outside.",
+        "vocabulary_slugs": [
+          "soto",
+          "v-onna",
+          "hito",
+          "v-futari",
+          "iru-exist"
         ]
       }
     ],
