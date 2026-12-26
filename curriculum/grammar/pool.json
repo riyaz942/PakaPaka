@@ -36543,30 +36543,6 @@
           {
             "japanese": "買い物するついでに、郵便局に行きました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "買い物をするついでに、郵便局へ行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "買い物をするついでに、郵便局に行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は買い物のついでに、郵便局へ行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は買い物のついでに、郵便局に行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "郵便局へ買い物のついでに行きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "郵便局に買い物のついでに行きました。",
-            "kind": "valid"
           }
         ]
       },
@@ -36615,53 +36591,25 @@
           {
             "japanese": "買い物のついでに、本を図書館に返す。",
             "kind": "valid"
-          },
-          {
-            "japanese": "買い物するついでに、図書館で本を返す。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "買い物をするついでに、図書館で本を返す。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "買い物するついでに、図書館に本を返す。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "買い物をするついでに、図書館に本を返す。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "買い物をするついでに、本を図書館に返す。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "本を買い物のついでに図書館で返す。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "台所を掃除するついでに、冷蔵庫も洗う。",
-        "english": "While I'm cleaning the kitchen, I'll wash out the fridge too.",
+        "japanese": "台所を掃除するついでに、お皿も洗う。",
+        "english": "While I'm cleaning the kitchen, I'll wash the dishes too.",
         "vocabulary_slugs": [
           "daidokoro",
           "souji-suru",
-          "reizouko",
+          "v-osara",
           "arau"
         ],
         "alternates": [
           {
-            "japanese": "台所の掃除をするついでに、冷蔵庫も洗う。",
+            "japanese": "台所の掃除をするついでに、お皿も洗う。",
             "kind": "valid"
           },
           {
-            "japanese": "台所の掃除のついでに、冷蔵庫も洗う。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は台所を掃除するついでに、冷蔵庫も洗う。",
+            "japanese": "台所の掃除のついでに、お皿も洗う。",
             "kind": "valid"
           }
         ]
@@ -36687,10 +36635,6 @@
           },
           {
             "japanese": "郵便局へ行くついでに、お金を銀行で下ろす。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "郵便局に行くついでに、銀行からお金を下ろす。",
             "kind": "valid"
           }
         ]
@@ -36741,22 +36685,6 @@
           {
             "japanese": "散歩するついでに、父はパンを買いました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "散歩のついでに、父はパンを買いました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "散歩をするついでに、父はパンを買いました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "父はパンを散歩のついでに買いました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "父はパンを散歩するついでに買いました。",
-            "kind": "valid"
           }
         ]
       },
@@ -36781,18 +36709,6 @@
           },
           {
             "japanese": "借りた本を友達に会うついでに返しました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "借りた本を友達と会うついでに返しました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達に会うついでに、借りていた本を返しました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達と会うついでに、借りていた本を返しました。",
             "kind": "valid"
           }
         ]
@@ -36821,11 +36737,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ue-de": {
