@@ -209310,63 +209310,51 @@
           ]
         },
         {
-          "japanese": "姉は大学を卒業した一方で、兄はまだ学生です。",
-          "english": "My older sister graduated from university, while my older brother is still a student.",
+          "japanese": "先週は忙しかった一方で、今週は暇です。",
+          "english": "Last week was busy, but this week, on the other hand, I'm free.",
           "sort_order": 6,
           "vocabulary_slugs": [
-            "ane",
-            "daigaku",
-            "sotsugyou-suru",
-            "ani",
-            "mada",
-            "gakusei"
+            "senshuu",
+            "isogashii",
+            "konshuu",
+            "hima"
           ],
-          "furigana": "姉[あね]は大[だい]学[がく]を卒[そつ]業[ぎょう]した一[いっ]方[ぽう]で、兄[あに]はまだ学[がく]生[せい]です。",
+          "furigana": "先[せん]週[しゅう]は忙[いそが]しかった一[いっ]方[ぽう]で、今[こん]週[しゅう]は暇[ひま]です。",
           "word_spans": [
             {
-              "vocabulary_slug": "ane",
+              "vocabulary_slug": "senshuu",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "daigaku",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "sotsugyou-suru",
-              "start": 5,
-              "end": 9,
-              "surface_form": "卒業した",
+              "vocabulary_slug": "isogashii",
+              "start": 3,
+              "end": 8,
+              "surface_form": "忙しかった",
               "inflection": "ta"
             },
             {
-              "vocabulary_slug": "ani",
-              "start": 13,
+              "vocabulary_slug": "konshuu",
+              "start": 12,
               "end": 14
             },
             {
-              "vocabulary_slug": "mada",
+              "vocabulary_slug": "hima",
               "start": 15,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "gakusei",
-              "start": 17,
-              "end": 19
+              "end": 16
             }
           ],
           "grammar_span": {
-            "start": 9,
-            "end": 12
+            "start": 8,
+            "end": 11
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "姉",
-              "reading": "あね",
+              "surface": "先週",
+              "reading": "せんしゅう",
               "role": "word",
-              "vocabulary_slug": "ane",
+              "vocabulary_slug": "senshuu",
               "in_grammar": false
             },
             {
@@ -209376,23 +209364,10 @@
               "in_grammar": false
             },
             {
-              "surface": "大学",
-              "reading": "だいがく",
+              "surface": "忙しかった",
+              "reading": "いそがしかった",
               "role": "word",
-              "vocabulary_slug": "daigaku",
-              "in_grammar": false
-            },
-            {
-              "surface": "を",
-              "reading": "を",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "卒業した",
-              "reading": "そつぎょうした",
-              "role": "word",
-              "vocabulary_slug": "sotsugyou-suru",
+              "vocabulary_slug": "isogashii",
               "in_grammar": false
             },
             {
@@ -209402,10 +209377,10 @@
               "in_grammar": true
             },
             {
-              "surface": "兄",
-              "reading": "あに",
+              "surface": "今週",
+              "reading": "こんしゅう",
               "role": "word",
-              "vocabulary_slug": "ani",
+              "vocabulary_slug": "konshuu",
               "in_grammar": false
             },
             {
@@ -209415,92 +209390,17 @@
               "in_grammar": false
             },
             {
-              "surface": "まだ",
-              "reading": "まだ",
+              "surface": "暇です",
+              "reading": "ひまです",
               "role": "word",
-              "vocabulary_slug": "mada",
-              "in_grammar": false
-            },
-            {
-              "surface": "学生です",
-              "reading": "がくせいです",
-              "role": "word",
-              "vocabulary_slug": "gakusei",
+              "vocabulary_slug": "hima",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "姉[あね]が大[だい]学[がく]を卒[そつ]業[ぎょう]した一[いっ]方[ぽう]で、兄[あに]はまだ学[がく]生[せい]です。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "姉",
-                  "reading": "あね",
-                  "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "大学",
-                  "reading": "だいがく",
-                  "role": "word",
-                  "vocabulary_slug": "daigaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "卒業した",
-                  "reading": "そつぎょうした",
-                  "role": "word",
-                  "vocabulary_slug": "sotsugyou-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "学生です",
-                  "reading": "がくせいです",
-                  "role": "word",
-                  "vocabulary_slug": "gakusei",
-                  "in_grammar": false
-                }
-              ]
+              "furigana": "先[せん]週[しゅう]は忙[いそが]しかったのに、今[こん]週[しゅう]は暇[ひま]です。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -211471,118 +211371,6 @@
             {
               "furigana": "会[かい]議[ぎ]で、部[ぶ]長[ちょう]は文[ぶん]化[か]について質[しつ]問[もん]をした。",
               "kind": "other_grammar"
-            },
-            {
-              "furigana": "部[ぶ]長[ちょう]は会[かい]議[ぎ]で文[ぶん]化[か]に関[かん]して質[しつ]問[もん]した。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "部長",
-                  "reading": "ぶちょう",
-                  "role": "word",
-                  "vocabulary_slug": "buchou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "文化",
-                  "reading": "ぶんか",
-                  "role": "word",
-                  "vocabulary_slug": "bunka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に関して",
-                  "reading": "にかんして",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "質問した",
-                  "reading": "しつもんした",
-                  "role": "word",
-                  "vocabulary_slug": "shitsumon-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "部[ぶ]長[ちょう]は会[かい]議[ぎ]で文[ぶん]化[か]について質[しつ]問[もん]した。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "会[かい]議[ぎ]で、部[ぶ]長[ちょう]が文[ぶん]化[か]に関[かん]して質[しつ]問[もん]した。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "部長",
-                  "reading": "ぶちょう",
-                  "role": "word",
-                  "vocabulary_slug": "buchou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "文化",
-                  "reading": "ぶんか",
-                  "role": "word",
-                  "vocabulary_slug": "bunka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に関して",
-                  "reading": "にかんして",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "質問した",
-                  "reading": "しつもんした",
-                  "role": "word",
-                  "vocabulary_slug": "shitsumon-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "会[かい]議[ぎ]で、部[ぶ]長[ちょう]が文[ぶん]化[か]について質[しつ]問[もん]した。",
-              "kind": "other_grammar"
             }
           ]
         },
@@ -211758,45 +211546,45 @@
           ]
         },
         {
-          "japanese": "健康に関する本を読みました。",
-          "english": "I read a book about health.",
+          "japanese": "星に関する本を読みました。",
+          "english": "I read a book about the stars.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "kenkou",
+            "hoshi",
             "hon",
             "yomu"
           ],
-          "furigana": "健[けん]康[こう]に関[かん]する本[ほん]を読[よ]みました。",
+          "furigana": "星[ほし]に関[かん]する本[ほん]を読[よ]みました。",
           "word_spans": [
             {
-              "vocabulary_slug": "kenkou",
+              "vocabulary_slug": "hoshi",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
               "vocabulary_slug": "hon",
-              "start": 6,
-              "end": 7
+              "start": 5,
+              "end": 6
             },
             {
               "vocabulary_slug": "yomu",
-              "start": 8,
-              "end": 13,
+              "start": 7,
+              "end": 12,
               "surface_form": "読みました",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 2,
-            "end": 6
+            "start": 1,
+            "end": 5
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "健康",
-              "reading": "けんこう",
+              "surface": "星",
+              "reading": "ほし",
               "role": "word",
-              "vocabulary_slug": "kenkou",
+              "vocabulary_slug": "hoshi",
               "in_grammar": false
             },
             {
@@ -211828,7 +211616,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は健[けん]康[こう]に関[かん]する本[ほん]を読[よ]みました。",
+              "furigana": "私[わたし]は星[ほし]に関[かん]する本[ほん]を読[よ]みました。",
               "kind": "valid",
               "units": [
                 {
@@ -211844,10 +211632,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "健康",
-                  "reading": "けんこう",
+                  "surface": "星",
+                  "reading": "ほし",
                   "role": "word",
-                  "vocabulary_slug": "kenkou",
+                  "vocabulary_slug": "hoshi",
                   "in_grammar": false
                 },
                 {
@@ -212436,75 +212224,6 @@
             },
             {
               "furigana": "店[みせ]の人[ひと]に安[あん]全[ぜん]について話[はなし]を聞[き]きました。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "安[あん]全[ぜん]に関[かん]して、店[みせ]の人[ひと]から話[はなし]を聞[き]きました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "安全",
-                  "reading": "あんぜん",
-                  "role": "word",
-                  "vocabulary_slug": "anzen",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に関して",
-                  "reading": "にかんして",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "店",
-                  "reading": "みせ",
-                  "role": "word",
-                  "vocabulary_slug": "mise",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "話",
-                  "reading": "はなし",
-                  "role": "word",
-                  "vocabulary_slug": "hanashi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "聞きました",
-                  "reading": "ききました",
-                  "role": "word",
-                  "vocabulary_slug": "kiku-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "安[あん]全[ぜん]について、店[みせ]の人[ひと]から話[はなし]を聞[き]きました。",
               "kind": "other_grammar"
             }
           ]
@@ -213522,45 +213241,51 @@
           ]
         },
         {
-          "japanese": "友達ってば、また遅刻した。",
-          "english": "My friend, honestly, was late again.",
+          "japanese": "母ってば、また鍵を無くした。",
+          "english": "My mom, honestly, lost her keys again.",
           "sort_order": 6,
           "vocabulary_slugs": [
-            "tomodachi",
+            "haha",
             "mata",
-            "chikoku-suru"
+            "kagi",
+            "nakusu"
           ],
-          "furigana": "友[とも]達[だち]ってば、また遅[ち]刻[こく]した。",
+          "furigana": "母[はは]ってば、また鍵[かぎ]を無[な]くした。",
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "haha",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
               "vocabulary_slug": "mata",
-              "start": 6,
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kagi",
+              "start": 7,
               "end": 8
             },
             {
-              "vocabulary_slug": "chikoku-suru",
-              "start": 8,
-              "end": 12,
-              "surface_form": "遅刻した",
+              "vocabulary_slug": "nakusu",
+              "start": 9,
+              "end": 13,
+              "surface_form": "無くした",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 2,
-            "end": 5
+            "start": 1,
+            "end": 4
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "友達",
-              "reading": "ともだち",
+              "surface": "母",
+              "reading": "はは",
               "role": "word",
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "haha",
               "in_grammar": false
             },
             {
@@ -213577,23 +213302,36 @@
               "in_grammar": false
             },
             {
-              "surface": "遅刻した",
-              "reading": "ちこくした",
+              "surface": "鍵",
+              "reading": "かぎ",
               "role": "word",
-              "vocabulary_slug": "chikoku-suru",
+              "vocabulary_slug": "kagi",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "無くした",
+              "reading": "なくした",
+              "role": "word",
+              "vocabulary_slug": "nakusu",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "友[とも]達[だち]ったら、また遅[ち]刻[こく]した。",
+              "furigana": "母[はは]ったら、また鍵[かぎ]を無[な]くした。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "友達",
-                  "reading": "ともだち",
+                  "surface": "母",
+                  "reading": "はは",
                   "role": "word",
-                  "vocabulary_slug": "tomodachi",
+                  "vocabulary_slug": "haha",
                   "in_grammar": false
                 },
                 {
@@ -213610,10 +213348,69 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "遅刻した",
-                  "reading": "ちこくした",
+                  "surface": "鍵",
+                  "reading": "かぎ",
                   "role": "word",
-                  "vocabulary_slug": "chikoku-suru",
+                  "vocabulary_slug": "kagi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "無くした",
+                  "reading": "なくした",
+                  "role": "word",
+                  "vocabulary_slug": "nakusu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "母[はは]ってば、鍵[かぎ]をまた無[な]くした。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "母",
+                  "reading": "はは",
+                  "role": "word",
+                  "vocabulary_slug": "haha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ってば",
+                  "reading": "ってば",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "鍵",
+                  "reading": "かぎ",
+                  "role": "word",
+                  "vocabulary_slug": "kagi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "また",
+                  "reading": "また",
+                  "role": "word",
+                  "vocabulary_slug": "mata",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "無くした",
+                  "reading": "なくした",
+                  "role": "word",
+                  "vocabulary_slug": "nakusu",
                   "in_grammar": false
                 }
               ]
@@ -213896,87 +213693,62 @@
           ]
         },
         {
-          "japanese": "彼女の新しい仕事は給料がいい反面、休暇が短い。",
-          "english": "Her new job pays well, but the flip side is that vacation is short.",
+          "japanese": "この部屋は明るい反面、夏は暑い。",
+          "english": "This room is bright, but the flip side is that it's hot in summer.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kanojo",
-            "atarashii-adj",
-            "shigoto",
-            "kyuuryou",
-            "ii",
-            "kyuuka",
-            "mijikai"
+            "kono",
+            "heya",
+            "akarui",
+            "natsu",
+            "atsui-hot"
           ],
-          "furigana": "彼[かの]女[じょ]の新[あたら]しい仕[し]事[ごと]は給[きゅう]料[りょう]がいい反[はん]面[めん]、休[きゅう]暇[か]が短[みじか]い。",
+          "furigana": "この部屋[へや]は明[あか]るい反[はん]面[めん]、夏[なつ]は暑[あつ]い。",
           "word_spans": [
             {
-              "vocabulary_slug": "kanojo",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "atarashii-adj",
-              "start": 3,
-              "end": 6
+              "vocabulary_slug": "heya",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "shigoto",
-              "start": 6,
+              "vocabulary_slug": "akarui",
+              "start": 5,
               "end": 8
             },
             {
-              "vocabulary_slug": "kyuuryou",
-              "start": 9,
-              "end": 11
+              "vocabulary_slug": "natsu",
+              "start": 11,
+              "end": 12
             },
             {
-              "vocabulary_slug": "ii",
-              "start": 12,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "kyuuka",
-              "start": 17,
-              "end": 19
-            },
-            {
-              "vocabulary_slug": "mijikai",
-              "start": 20,
-              "end": 22
+              "vocabulary_slug": "atsui-hot",
+              "start": 13,
+              "end": 15
             }
           ],
           "grammar_span": {
-            "start": 14,
-            "end": 16
+            "start": 8,
+            "end": 10
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "彼女",
-              "reading": "かのじょ",
+              "surface": "この",
+              "reading": "この",
               "role": "word",
-              "vocabulary_slug": "kanojo",
+              "vocabulary_slug": "kono",
               "in_grammar": false
             },
             {
-              "surface": "の",
-              "reading": "の",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "新しい",
-              "reading": "あたらしい",
+              "surface": "部屋",
+              "reading": "へや",
               "role": "word",
-              "vocabulary_slug": "atarashii-adj",
-              "in_grammar": false
-            },
-            {
-              "surface": "仕事",
-              "reading": "しごと",
-              "role": "word",
-              "vocabulary_slug": "shigoto",
+              "vocabulary_slug": "heya",
               "in_grammar": false
             },
             {
@@ -213986,23 +213758,10 @@
               "in_grammar": false
             },
             {
-              "surface": "給料",
-              "reading": "きゅうりょう",
+              "surface": "明るい",
+              "reading": "あかるい",
               "role": "word",
-              "vocabulary_slug": "kyuuryou",
-              "in_grammar": false
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "いい",
-              "reading": "いい",
-              "role": "word",
-              "vocabulary_slug": "ii",
+              "vocabulary_slug": "akarui",
               "in_grammar": false
             },
             {
@@ -214012,24 +213771,30 @@
               "in_grammar": true
             },
             {
-              "surface": "休暇",
-              "reading": "きゅうか",
+              "surface": "夏",
+              "reading": "なつ",
               "role": "word",
-              "vocabulary_slug": "kyuuka",
+              "vocabulary_slug": "natsu",
               "in_grammar": false
             },
             {
-              "surface": "が",
-              "reading": "が",
+              "surface": "は",
+              "reading": "は",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "短い",
-              "reading": "みじかい",
+              "surface": "暑い",
+              "reading": "あつい",
               "role": "word",
-              "vocabulary_slug": "mijikai",
+              "vocabulary_slug": "atsui-hot",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "この部屋[へや]は明[あか]るい一[いっ]方[ぽう]で、夏[なつ]は暑[あつ]い。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -214259,9 +214024,242 @@
           ]
         },
         {
+          "japanese": "彼は日本語を話すのが上手な反面、書くのが苦手だ。",
+          "english": "He's good at speaking Japanese, but on the other hand he's bad at writing.",
+          "sort_order": 4,
+          "vocabulary_slugs": [
+            "kare",
+            "nihongo",
+            "hanasu-v",
+            "jouzu",
+            "kaku",
+            "nigate"
+          ],
+          "furigana": "彼[かれ]は日本[にほん]語[ご]を話[はな]すのが上手[じょうず]な反[はん]面[めん]、書[か]くのが苦[にが]手[て]だ。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "kare",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "jouzu",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 16,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "nigate",
+              "start": 20,
+              "end": 22
+            }
+          ],
+          "grammar_span": {
+            "start": 13,
+            "end": 15
+          },
+          "register": "plain",
+          "answer_units": [
+            {
+              "surface": "彼",
+              "reading": "かれ",
+              "role": "word",
+              "vocabulary_slug": "kare",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "日本語",
+              "reading": "にほんご",
+              "role": "word",
+              "vocabulary_slug": "nihongo",
+              "in_grammar": false
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "話す",
+              "reading": "はなす",
+              "role": "word",
+              "vocabulary_slug": "hanasu-v",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "上手な",
+              "reading": "じょうずな",
+              "role": "word",
+              "vocabulary_slug": "jouzu",
+              "in_grammar": false
+            },
+            {
+              "surface": "反面",
+              "reading": "はんめん",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "書く",
+              "reading": "かく",
+              "role": "word",
+              "vocabulary_slug": "kaku",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "苦手だ",
+              "reading": "にがてだ",
+              "role": "word",
+              "vocabulary_slug": "nigate",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "彼[かれ]は日本[にほん]語[ご]を話[はな]すのが上手[じょうず]な一[いっ]方[ぽう]で、書[か]くのが苦[にが]手[て]だ。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "彼[かれ]は日本[にほん]語[ご]を話[はな]すのが上手[じょうず]な反[はん]面[めん]、書[か]くのは苦[にが]手[て]だ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "日本語",
+                  "reading": "にほんご",
+                  "role": "word",
+                  "vocabulary_slug": "nihongo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話す",
+                  "reading": "はなす",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "上手な",
+                  "reading": "じょうずな",
+                  "role": "word",
+                  "vocabulary_slug": "jouzu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "反面",
+                  "reading": "はんめん",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "書く",
+                  "reading": "かく",
+                  "role": "word",
+                  "vocabulary_slug": "kaku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "苦手だ",
+                  "reading": "にがてだ",
+                  "role": "word",
+                  "vocabulary_slug": "nigate",
+                  "in_grammar": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "japanese": "彼女はお酒を飲まない反面、よく食べる。",
           "english": "She doesn't drink alcohol, but on the other hand she eats a lot.",
-          "sort_order": 4,
+          "sort_order": 5,
           "vocabulary_slugs": [
             "kanojo",
             "osake",
@@ -214363,7 +214361,7 @@
         {
           "japanese": "彼の仕事は忙しい反面、楽しい。",
           "english": "His job is busy, but on the flip side, it's fun.",
-          "sort_order": 5,
+          "sort_order": 6,
           "vocabulary_slugs": [
             "kare",
             "shigoto",
@@ -214450,7 +214448,7 @@
         {
           "japanese": "一人で住むのは自由な反面、寂しくないですか。",
           "english": "Living alone gives you freedom, but isn't it lonely at the same time?",
-          "sort_order": 6,
+          "sort_order": 7,
           "vocabulary_slugs": [
             "hitori-de",
             "sumu",
@@ -214545,7 +214543,7 @@
         {
           "japanese": "その旅行は楽しかった反面、大変だった。",
           "english": "That trip was fun, but at the same time it was hard work.",
-          "sort_order": 7,
+          "sort_order": 8,
           "vocabulary_slugs": [
             "sono",
             "ryokou-suru",
@@ -214630,7 +214628,7 @@
         {
           "japanese": "子供はかわいい反面、育てるのが難しい。",
           "english": "Kids are cute, but on the other hand they're hard to raise.",
-          "sort_order": 8,
+          "sort_order": 9,
           "vocabulary_slugs": [
             "kodomo-v",
             "kawaii",

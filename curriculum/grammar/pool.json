@@ -24090,7 +24090,8 @@
           "mise",
           "yasui-adj",
           "kitanai"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "姉は真面目な一方で、厳しいです。",
@@ -24099,23 +24100,22 @@
           "ane",
           "majime",
           "kibishii"
-        ]
+        ],
+        "alternates": []
       },
       {
-        "japanese": "姉は大学を卒業した一方で、兄はまだ学生です。",
-        "english": "My older sister graduated from university, while my older brother is still a student.",
+        "japanese": "先週は忙しかった一方で、今週は暇です。",
+        "english": "Last week was busy, but this week, on the other hand, I'm free.",
         "vocabulary_slugs": [
-          "ane",
-          "daigaku",
-          "sotsugyou-suru",
-          "ani",
-          "mada",
-          "gakusei"
+          "senshuu",
+          "isogashii",
+          "konshuu",
+          "hima"
         ],
         "alternates": [
           {
-            "japanese": "姉が大学を卒業した一方で、兄はまだ学生です。",
-            "kind": "valid"
+            "japanese": "先週は忙しかったのに、今週は暇です。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -24144,24 +24144,14 @@
           "omoshiroi",
           "totemo",
           "isogashii"
-        ]
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "この町は静かな一方で、不便ですか。",
-          "new": "この町は静かな一方で、不便なんですか。",
-          "reason": "A bare yes/no question after the 一方で contrast sounds abrupt; んですか makes it a natural check of the downside."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nitotte": {
@@ -24382,22 +24372,6 @@
           {
             "japanese": "会議で、部長は文化について質問をした。",
             "kind": "other_grammar"
-          },
-          {
-            "japanese": "部長は会議で文化に関して質問した。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "部長は会議で文化について質問した。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "会議で、部長が文化に関して質問した。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "会議で、部長が文化について質問した。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -24427,16 +24401,16 @@
         ]
       },
       {
-        "japanese": "健康に関する本を読みました。",
-        "english": "I read a book about health.",
+        "japanese": "星に関する本を読みました。",
+        "english": "I read a book about the stars.",
         "vocabulary_slugs": [
-          "kenkou",
+          "hoshi",
           "hon",
           "yomu"
         ],
         "alternates": [
           {
-            "japanese": "私は健康に関する本を読みました。",
+            "japanese": "私は星に関する本を読みました。",
             "kind": "valid"
           }
         ]
@@ -24513,14 +24487,6 @@
           {
             "japanese": "店の人に安全について話を聞きました。",
             "kind": "other_grammar"
-          },
-          {
-            "japanese": "安全に関して、店の人から話を聞きました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "安全について、店の人から話を聞きました。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -24537,13 +24503,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tte": {
@@ -24837,16 +24799,21 @@
         ]
       },
       {
-        "japanese": "友達ってば、また遅刻した。",
-        "english": "My friend, honestly, was late again.",
+        "japanese": "母ってば、また鍵を無くした。",
+        "english": "My mom, honestly, lost her keys again.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "haha",
           "mata",
-          "chikoku-suru"
+          "kagi",
+          "nakusu"
         ],
         "alternates": [
           {
-            "japanese": "友達ったら、また遅刻した。",
+            "japanese": "母ったら、また鍵を無くした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母ってば、鍵をまた無くした。",
             "kind": "valid"
           }
         ]
@@ -24871,20 +24838,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "猫がまた花を壊したってば。",
-          "new": "猫がまた私の魚を食べたってば。",
-          "reason": "hand fix: checker marked it unfixable"
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ka-douka": {
@@ -25687,19 +25643,24 @@
           "benri",
           "kiken",
           "aru"
-        ]
+        ],
+        "alternates": []
       },
       {
-        "japanese": "彼女の新しい仕事は給料がいい反面、休暇が短い。",
-        "english": "Her new job pays well, but the flip side is that vacation is short.",
+        "japanese": "この部屋は明るい反面、夏は暑い。",
+        "english": "This room is bright, but the flip side is that it's hot in summer.",
         "vocabulary_slugs": [
-          "kanojo",
-          "atarashii-adj",
-          "shigoto",
-          "kyuuryou",
-          "ii",
-          "kyuuka",
-          "mijikai"
+          "kono",
+          "heya",
+          "akarui",
+          "natsu",
+          "atsui-hot"
+        ],
+        "alternates": [
+          {
+            "japanese": "この部屋は明るい一方で、夏は暑い。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -25729,21 +25690,27 @@
           "benri",
           "hito",
           "ooi"
-        ]
+        ],
+        "alternates": []
       },
       {
-        "japanese": "彼は日本語を話せる反面、書くのが苦手だ。",
-        "english": "He can speak Japanese, but on the other hand he's bad at writing.",
+        "japanese": "彼は日本語を話すのが上手な反面、書くのが苦手だ。",
+        "english": "He's good at speaking Japanese, but on the other hand he's bad at writing.",
         "vocabulary_slugs": [
           "kare",
           "nihongo",
-          "hanaseru",
+          "hanasu-v",
+          "jouzu",
           "kaku",
           "nigate"
         ],
         "alternates": [
           {
-            "japanese": "彼は日本語が話せる反面、書くのが苦手だ。",
+            "japanese": "彼は日本語を話すのが上手な一方で、書くのが苦手だ。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "彼は日本語を話すのが上手な反面、書くのは苦手だ。",
             "kind": "valid"
           }
         ]
@@ -25757,7 +25724,8 @@
           "nomu-v",
           "yoku",
           "taberu"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "彼の仕事は忙しい反面、楽しい。",
@@ -25767,7 +25735,8 @@
           "shigoto",
           "isogashii",
           "tanoshii"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "一人で住むのは自由な反面、寂しくないですか。",
@@ -25777,7 +25746,8 @@
           "sumu",
           "jiyuu",
           "sabishii"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "その旅行は楽しかった反面、大変だった。",
@@ -25787,7 +25757,8 @@
           "ryokou-suru",
           "tanoshii",
           "taihen"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "子供はかわいい反面、育てるのが難しい。",
@@ -25797,17 +25768,14 @@
           "kawaii",
           "sodateru",
           "muzukashii"
-        ]
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tokoroga": {
