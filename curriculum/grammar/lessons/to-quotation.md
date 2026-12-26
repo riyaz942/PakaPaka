@@ -36,7 +36,7 @@ Now you put the news in your own words.
 
 Same news, two styles. The first is a **direct quote** (her words, untouched). The second is an **indirect quote** (you report the content, and the brackets disappear). と does the same job in both. That is the whole pattern. The rest of this lesson is about what may sit in front of と and which verbs may come after it.
 
-Why does Japanese need a particle here at all? Think about what happens in spoken English: your voice changes, or you write quotation marks. Japanese lets a small word do that work, so even a quote with no brackets and no pause has a clear edge. Everything before と is the content, and everything after it is you talking again.
+Look again at 母は明日帰ると言いました. Who spoke? 母は tells us it was Mom. What did she say? The part you are reporting is 明日帰る. The と marks where those words end, even when there are no brackets. The final 言いました means *said*.
 
 ## How it works
 
