@@ -18392,6 +18392,18 @@
           {
             "japanese": "今日彼は休むらしい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼が今日休むらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日彼が休むらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日休むらしい。",
+            "kind": "valid"
           }
         ]
       },
@@ -18416,6 +18428,30 @@
           {
             "japanese": "友達は先週旅行へ行ったらしい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "先週友達が旅行に行ったらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先週友達が旅行へ行ったらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先週友達は旅行へ行ったらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達が先週旅行へ行ったらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の友達は先週旅行に行ったらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の友達が先週旅行に行ったらしい。",
+            "kind": "valid"
           }
         ]
       },
@@ -18428,7 +18464,12 @@
           "ryouri",
           "oishii"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "あの店は料理がおいしいらしい。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "新しいレストランは有名らしい。",
@@ -18441,7 +18482,7 @@
         "alternates": []
       },
       {
-        "japanese": "友達が言ったから、今日の午後は雨が降るらしい。",
+        "japanese": "友達が言ってたから、今日の午後は雨が降るらしい。",
         "english": "My friend told me, so it seems it'll rain this afternoon.",
         "vocabulary_slugs": [
           "tomodachi",
@@ -18453,7 +18494,35 @@
         ],
         "alternates": [
           {
-            "japanese": "友達が言ったから、今日の午後雨が降るらしい。",
+            "japanese": "友達が言っていたから、今日の午後は雨が降るらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達が言っていたから、今日の午後雨が降るらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達が言ってたから、今日の午後雨が降るらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達が言っていたから、今日は午後雨が降るらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達が言っていたから、今日は午後に雨が降るらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達が言っていたから、今日の午後に雨が降るらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達が言ってたから、今日の午後に雨が降るらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の友達が言っていたから、今日の午後は雨が降るらしい。",
             "kind": "valid"
           }
         ]
@@ -18496,6 +18565,22 @@
           {
             "japanese": "来月彼女は結婚するらしいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "来月結婚するらしいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼女が来月結婚するらしいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "来月彼女が結婚するらしいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼女は来月結婚をするらしいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -18516,6 +18601,14 @@
           {
             "japanese": "兄は今年の夏は帰らないらしい。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今年の夏、兄が帰らないらしい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄が今年の夏、帰らないらしい。",
+            "kind": "valid"
           }
         ]
       }
@@ -18523,7 +18616,18 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "sentence_fixes": [
+        {
+          "old": "友達が言ったから、今日の午後は雨が降るらしい。",
+          "new": "友達が言ってたから、今日の午後は雨が降るらしい。",
+          "reason": "relaying what someone told you takes 言って(い)た; 言ったから reads as if saying it causes the rain"
+        }
+      ],
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "youda": {
@@ -18542,7 +18646,12 @@
           "soto",
           "samui"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "外が寒いようです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "母は家にいないようだ。",
@@ -18555,6 +18664,18 @@
         "alternates": [
           {
             "japanese": "家に母はいないようだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母が家にいないようだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家に母がいないようだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の母は家にいないようだ。",
             "kind": "valid"
           }
         ]
@@ -18593,7 +18714,20 @@
           "tomodachi",
           "byouki"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "友達が病気のようだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の友達は病気のようだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の友達が病気のようだ。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "弟は部屋で寝ているようです。",
@@ -18607,6 +18741,22 @@
         "alternates": [
           {
             "japanese": "部屋で弟は寝ているようです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟が部屋で寝ているようです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟は自分の部屋で寝ているようです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟が自分の部屋で寝ているようです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の弟は部屋で寝ているようです。",
             "kind": "valid"
           }
         ]
@@ -18640,6 +18790,14 @@
           {
             "japanese": "猫が全部魚を食べたようです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "魚を猫が全部食べたようです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫が全部の魚を食べたようです。",
+            "kind": "valid"
           }
         ]
       },
@@ -18657,7 +18815,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mitai": {
@@ -18818,6 +18980,14 @@
           {
             "japanese": "父の靴がとても汚れている。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の父の靴はとても汚れている。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の父の靴がとても汚れている。",
+            "kind": "valid"
           }
         ]
       },
@@ -18833,6 +19003,10 @@
           {
             "japanese": "先生を知っている。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は先生のことを知っている。",
+            "kind": "valid"
           }
         ]
       },
@@ -18844,7 +19018,16 @@
           "isha",
           "kekkon-suru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私の姉は医者と結婚している。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "姉は医者と結婚をしている。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "映画はもう始まっている。",
@@ -18887,6 +19070,14 @@
           {
             "japanese": "郵便局は閉まっているから、明日また来ます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "郵便局が閉まっているから、また明日来ます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "郵便局が閉まっているから、私は明日また来ます。",
+            "kind": "valid"
           }
         ]
       },
@@ -18902,6 +19093,18 @@
         "alternates": [
           {
             "japanese": "箱に乾いている服を入れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は乾いている服を箱に入れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は箱に乾いている服を入れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "乾いている服を箱の中に入れました。",
             "kind": "valid"
           }
         ]
@@ -18923,6 +19126,22 @@
           },
           {
             "japanese": "もう弟の部屋の電気は消えている？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう弟の部屋の電気が消えている？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟の部屋は電気がもう消えている？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟の部屋はもう電気が消えている？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の弟の部屋の電気はもう消えている？",
             "kind": "valid"
           }
         ]
@@ -18949,6 +19168,14 @@
           {
             "japanese": "今日は電車が止まっているので、会社に行かない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車が止まっているので、私は今日会社に行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車が止まっているので、私は今日は会社に行かない。",
+            "kind": "valid"
           }
         ]
       },
@@ -18968,7 +19195,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tearu": {
@@ -19015,6 +19246,10 @@
           {
             "japanese": "水がコップに入れてある。",
             "kind": "valid"
+          },
+          {
+            "japanese": "コップの中に水が入れてある。",
+            "kind": "valid"
           }
         ]
       },
@@ -19043,6 +19278,10 @@
         "alternates": [
           {
             "japanese": "ドアには鍵が掛けてある。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ドアの鍵が掛けてある。",
             "kind": "valid"
           }
         ]
@@ -19074,7 +19313,12 @@
           "shatsu",
           "kiru-wear"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私は洗ってあるシャツを着ました。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "飲み物はもう買ってある？",
@@ -19092,6 +19336,10 @@
           {
             "japanese": "飲み物がもう買ってある？",
             "kind": "valid"
+          },
+          {
+            "japanese": "もう飲み物が買ってある？",
+            "kind": "valid"
           }
         ]
       },
@@ -19107,6 +19355,10 @@
         "alternates": [
           {
             "japanese": "部屋の電気はつけてあるから、暗くない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部屋は電気がつけてあるから、暗くない。",
             "kind": "valid"
           }
         ]
@@ -19127,6 +19379,10 @@
           {
             "japanese": "晩ご飯がもう作ってある。",
             "kind": "valid"
+          },
+          {
+            "japanese": "もう晩ご飯が作ってある。",
+            "kind": "valid"
           }
         ]
       }
@@ -19134,7 +19390,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "teoku": {
