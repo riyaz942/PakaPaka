@@ -26040,39 +26040,40 @@
   "orosu": {
     "example_sentences": [
       {
-        "japanese": "机の上から本を下ろしました。",
-        "english": "I took the book down from on top of the desk.",
+        "japanese": "タクシーからかばんを三つ下ろしました。",
+        "english": "I took three bags out of the taxi.",
         "vocabulary_slugs": [
-          "tsukue",
-          "ue",
-          "hon",
-          "orosu"
-        ]
-      },
-      {
-        "japanese": "かばんを椅子の下に下ろしてください。",
-        "english": "Please put your bag down under the chair.",
-        "vocabulary_slugs": [
+          "takushii",
           "kaban",
-          "isu",
+          "mittsu",
           "orosu"
         ]
       },
       {
-        "japanese": "父は荷物を車から下ろしました。",
-        "english": "My father took the luggage down from the car.",
+        "japanese": "はい、ありがとう。手を下ろしましょう。",
+        "english": "OK, thank you. Let's put our hands down.",
+        "vocabulary_slugs": [
+          "hai",
+          "arigatou",
+          "te-v",
+          "orosu"
+        ]
+      },
+      {
+        "japanese": "父とテーブルからテレビを下ろしました。",
+        "english": "My dad and I took the TV down off the table.",
         "vocabulary_slugs": [
           "chichi",
-          "nimotsu",
-          "kuruma",
+          "teeburu",
+          "terebi",
           "orosu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "osake": {
@@ -51365,6 +51366,330 @@
           "v-zen-4",
           "nana-v",
           "jikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chigai": {
+    "example_sentences": [
+      {
+        "japanese": "この二つのペンの違いは何ですか。",
+        "english": "What's the difference between these two pens?",
+        "vocabulary_slugs": [
+          "kono",
+          "futatsu",
+          "pen",
+          "v-chigai",
+          "nan"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんもパパとママの違いが分かります。",
+        "english": "Even a baby can tell Mom and Dad apart.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-papa",
+          "v-mama",
+          "v-chigai",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "違いは十円ですから、いい物を買いましょう。",
+        "english": "The difference is only ten yen, so let's buy the good one.",
+        "vocabulary_slugs": [
+          "v-chigai",
+          "juu-v",
+          "en-money",
+          "ii",
+          "mono",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-manabu": {
+    "example_sentences": [
+      {
+        "japanese": "兄は大学で人の体のことを学びました。",
+        "english": "My older brother studied the human body at university.",
+        "vocabulary_slugs": [
+          "ani",
+          "daigaku",
+          "hito",
+          "karada",
+          "koto",
+          "v-manabu"
+        ]
+      },
+      {
+        "japanese": "人は間違いから学びます。",
+        "english": "People learn from their mistakes.",
+        "vocabulary_slugs": [
+          "hito",
+          "v-machigai",
+          "v-manabu"
+        ]
+      },
+      {
+        "japanese": "来年、どこで日本語を学びますか。",
+        "english": "Where are you going to study Japanese next year?",
+        "vocabulary_slugs": [
+          "rainen",
+          "doko",
+          "nihongo",
+          "v-manabu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bokutachi": {
+    "example_sentences": [
+      {
+        "japanese": "これは僕たちのタクシーではありません。",
+        "english": "This isn't our taxi.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-bokutachi",
+          "takushii"
+        ]
+      },
+      {
+        "japanese": "さあ、僕たちも帰りましょう。",
+        "english": "Come on, let's head home too.",
+        "vocabulary_slugs": [
+          "v-saa",
+          "v-bokutachi",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "僕たちは毎週ここで晩ご飯を食べます。",
+        "english": "We eat dinner here every week.",
+        "vocabulary_slugs": [
+          "v-bokutachi",
+          "maishuu",
+          "koko",
+          "bangohan",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gaku-2": {
+    "example_sentences": [
+      {
+        "japanese": "私は学がないので、その本は分かりません。",
+        "english": "I'm not well educated, so I don't understand that book.",
+        "vocabulary_slugs": [
+          "watashi",
+          "v-gaku-2",
+          "v-nai-2",
+          "sono",
+          "hon",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "学がある人も毎日間違えます。",
+        "english": "Even educated people make mistakes every day.",
+        "vocabulary_slugs": [
+          "v-gaku-2",
+          "aru",
+          "hito",
+          "mainichi",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "彼の学は本物です。",
+        "english": "His learning is the real thing.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-gaku-2",
+          "v-honmono"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sonotoki": {
+    "example_sentences": [
+      {
+        "japanese": "その時、あなたはどこにいましたか。",
+        "english": "Where were you at that time?",
+        "vocabulary_slugs": [
+          "v-sonotoki",
+          "anata",
+          "doko",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "水曜日に会社へ行くので、その時に話しましょう。",
+        "english": "I'm going to the office on Wednesday, so let's talk then.",
+        "vocabulary_slugs": [
+          "suiyoubi",
+          "kaisha",
+          "iku-v",
+          "v-sonotoki",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "その時、母は二十歳でした。",
+        "english": "My mother was twenty at the time.",
+        "vocabulary_slugs": [
+          "v-sonotoki",
+          "haha",
+          "v-hatachi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-itterasshai": {
+    "example_sentences": [
+      {
+        "japanese": "いってらっしゃい。今日は何時に帰りますか。",
+        "english": "Have a good day! What time will you be home today?",
+        "vocabulary_slugs": [
+          "v-itterasshai",
+          "kyou",
+          "nannji",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "おじいさんの「いってらっしゃい」は毎朝うるさいです。",
+        "english": "Grandpa's \"Have a good day!\" is loud every morning.",
+        "vocabulary_slugs": [
+          "ojiisan",
+          "v-itterasshai",
+          "maiasa",
+          "v-urusai"
+        ]
+      },
+      {
+        "japanese": "ママも出かけるの？いってらっしゃい。",
+        "english": "You're going out too, Mom? See you later!",
+        "vocabulary_slugs": [
+          "v-mama",
+          "dekakeru",
+          "v-itterasshai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-akiraka": {
+    "example_sentences": [
+      {
+        "japanese": "この二つのかばんは明らかに違います。",
+        "english": "These two bags are clearly different.",
+        "vocabulary_slugs": [
+          "kono",
+          "futatsu",
+          "kaban",
+          "v-akiraka",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "今日の新聞に明らかな間違いがあります。",
+        "english": "There's an obvious mistake in today's newspaper.",
+        "vocabulary_slugs": [
+          "kyou",
+          "shinbun",
+          "v-akiraka",
+          "v-machigai",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "彼が学生ではないのは明らかです。",
+        "english": "It's obvious that he isn't a student.",
+        "vocabulary_slugs": [
+          "kare",
+          "gakusei",
+          "v-akiraka"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sonoato": {
+    "example_sentences": [
+      {
+        "japanese": "朝ご飯を食べました。その後、新聞を読みました。",
+        "english": "I ate breakfast. After that, I read the newspaper.",
+        "vocabulary_slugs": [
+          "asagohan",
+          "taberu",
+          "v-sonoato",
+          "shinbun",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "会は六時までです。その後、レストランへ行きませんか。",
+        "english": "The meeting goes until six. Would you like to go to a restaurant after that?",
+        "vocabulary_slugs": [
+          "v-kai-4",
+          "roku-v",
+          "ji-oclock",
+          "v-sonoato",
+          "resutoran",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "三時にホテルに着きます。その後は何をしますか。",
+        "english": "We get to the hotel at three. What are we doing after that?",
+        "vocabulary_slugs": [
+          "san-v",
+          "ji-oclock",
+          "hoteru",
+          "v-tsuku-2",
+          "v-sonoato",
+          "nani",
+          "suru"
         ]
       }
     ],

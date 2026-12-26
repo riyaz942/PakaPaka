@@ -35673,6 +35673,121 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この二つのペンの違いは何ですか。",
+          "english": "What's the difference between these two pens?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "futatsu",
+            "pen",
+            "v-chigai",
+            "nan"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "futatsu",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "pen",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-chigai",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "nan",
+              "start": 11,
+              "end": 12
+            }
+          ],
+          "furigana": "この二[ふた]つのペンの違[ちが]いは何[なん]ですか。"
+        },
+        {
+          "japanese": "赤ちゃんもパパとママの違いが分かります。",
+          "english": "Even a baby can tell Mom and Dad apart.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "akachan",
+            "v-papa",
+            "v-mama",
+            "v-chigai",
+            "wakaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "akachan",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-papa",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-mama",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-chigai",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "wakaru",
+              "start": 14,
+              "end": 19,
+              "surface_form": "分かります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "赤[あか]ちゃんもパパとママの違[ちが]いが分[わ]かります。"
+        },
+        {
+          "japanese": "違いは十円ですから、いい物を買いましょう。",
+          "english": "The difference is only ten yen, so let's buy the good one.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-chigai",
+            "juu-v",
+            "en-money",
+            "ii",
+            "mono",
+            "kau-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-chigai",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "mono",
+              "start": 12,
+              "end": 13
+            }
+          ],
+          "furigana": "違[ちが]いは十[じゅう]円[えん]ですから、いい物[もの]を買[か]いましょう。"
+        }
+      ],
       "level": 4
     },
     {
@@ -35710,6 +35825,117 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "兄は大学で人の体のことを学びました。",
+          "english": "My older brother studied the human body at university.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ani",
+            "daigaku",
+            "hito",
+            "karada",
+            "koto",
+            "v-manabu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ani",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "karada",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-manabu",
+              "start": 12,
+              "end": 17,
+              "surface_form": "学びました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "兄[あに]は大[だい]学[がく]で人[ひと]の体[からだ]のことを学[まな]びました。"
+        },
+        {
+          "japanese": "人は間違いから学びます。",
+          "english": "People learn from their mistakes.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "hito",
+            "v-machigai",
+            "v-manabu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hito",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-machigai",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-manabu",
+              "start": 7,
+              "end": 11,
+              "surface_form": "学びます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "人[ひと]は間[ま]違[ちが]いから学[まな]びます。"
+        },
+        {
+          "japanese": "来年、どこで日本語を学びますか。",
+          "english": "Where are you going to study Japanese next year?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "rainen",
+            "doko",
+            "nihongo",
+            "v-manabu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "rainen",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-manabu",
+              "start": 10,
+              "end": 14,
+              "surface_form": "学びます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "来[らい]年[ねん]、どこで日本[にほん]語[ご]を学[まな]びますか。"
+        }
+      ],
       "level": 4
     },
     {
@@ -35743,6 +35969,101 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "これは僕たちのタクシーではありません。",
+          "english": "This isn't our taxi.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kore",
+            "v-bokutachi",
+            "takushii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-bokutachi",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "takushii",
+              "start": 7,
+              "end": 11
+            }
+          ],
+          "furigana": "これは僕[ぼく]たちのタクシーではありません。"
+        },
+        {
+          "japanese": "さあ、僕たちも帰りましょう。",
+          "english": "Come on, let's head home too.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-saa",
+            "v-bokutachi",
+            "kaeru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-saa",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-bokutachi",
+              "start": 3,
+              "end": 6
+            }
+          ],
+          "furigana": "さあ、僕[ぼく]たちも帰[かえ]りましょう。"
+        },
+        {
+          "japanese": "僕たちは毎週ここで晩ご飯を食べます。",
+          "english": "We eat dinner here every week.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-bokutachi",
+            "maishuu",
+            "koko",
+            "bangohan",
+            "taberu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-bokutachi",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "maishuu",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "koko",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "bangohan",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 13,
+              "end": 17,
+              "surface_form": "食べます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "僕[ぼく]たちは毎[まい]週[しゅう]ここで晩[ばん]ご飯[はん]を食[た]べます。"
+        }
+      ],
       "level": 4
     },
     {
@@ -35780,6 +36101,136 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "朝ご飯を食べました。その後、新聞を読みました。",
+          "english": "I ate breakfast. After that, I read the newspaper.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "asagohan",
+            "taberu",
+            "v-sonoato",
+            "shinbun",
+            "yomu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "asagohan",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 4,
+              "end": 9,
+              "surface_form": "食べました",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "v-sonoato",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "shinbun",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "yomu",
+              "start": 17,
+              "end": 22,
+              "surface_form": "読みました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "朝[あさ]ご飯[はん]を食[た]べました。その後[あと]、新[しん]聞[ぶん]を読[よ]みました。"
+        },
+        {
+          "japanese": "会は六時までです。その後、レストランへ行きませんか。",
+          "english": "The meeting goes until six. Would you like to go to a restaurant after that?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kai-4",
+            "roku-v",
+            "ji-oclock",
+            "v-sonoato",
+            "resutoran",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-kai-4",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-sonoato",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "resutoran",
+              "start": 13,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 19,
+              "end": 24,
+              "surface_form": "行きません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "会[かい]は六[ろく]時[じ]までです。その後[あと]、レストランへ行[い]きませんか。"
+        },
+        {
+          "japanese": "三時にホテルに着きます。その後は何をしますか。",
+          "english": "We get to the hotel at three. What are we doing after that?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "san-v",
+            "ji-oclock",
+            "hoteru",
+            "v-tsuku-2",
+            "v-sonoato",
+            "nani",
+            "suru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 7,
+              "end": 11,
+              "surface_form": "着きます",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "v-sonoato",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "nani",
+              "start": 16,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 18,
+              "end": 21,
+              "surface_form": "します",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "三[さん]時[じ]にホテルに着[つ]きます。その後[あと]は何[なに]をしますか。"
+        }
+      ],
       "level": 4
     },
     {
@@ -35824,83 +36275,82 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "机の上から本を下ろしました。",
-          "english": "I took the book down from on top of the desk.",
+          "japanese": "タクシーからかばんを三つ下ろしました。",
+          "english": "I took three bags out of the taxi.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "tsukue",
-            "ue",
-            "hon",
+            "takushii",
+            "kaban",
+            "mittsu",
             "orosu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tsukue",
+              "vocabulary_slug": "takushii",
               "start": 0,
-              "end": 1
+              "end": 4
             },
             {
-              "vocabulary_slug": "ue",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "kaban",
+              "start": 6,
+              "end": 9
             },
             {
-              "vocabulary_slug": "hon",
-              "start": 5,
-              "end": 6
+              "vocabulary_slug": "mittsu",
+              "start": 10,
+              "end": 12
             },
             {
               "vocabulary_slug": "orosu",
-              "start": 7,
-              "end": 13,
+              "start": 12,
+              "end": 18,
               "surface_form": "下ろしました",
               "inflection": "masu"
             }
           ],
-          "furigana": "机[つくえ]の上[うえ]から本[ほん]を下[お]ろしました。"
+          "furigana": "タクシーからかばんを三[みっ]つ下[お]ろしました。"
         },
         {
-          "japanese": "かばんを椅子の下に下ろしてください。",
-          "english": "Please put your bag down under the chair.",
+          "japanese": "はい、ありがとう。手を下ろしましょう。",
+          "english": "OK, thank you. Let's put our hands down.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kaban",
-            "isu",
+            "hai",
+            "arigatou",
+            "te-v",
             "orosu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kaban",
+              "vocabulary_slug": "hai",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "isu",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "arigatou",
+              "start": 3,
+              "end": 8
             },
             {
-              "vocabulary_slug": "orosu",
+              "vocabulary_slug": "te-v",
               "start": 9,
-              "end": 13,
-              "surface_form": "下ろして",
-              "inflection": "te"
+              "end": 10
             }
           ],
-          "furigana": "かばんを椅[い]子[す]の下[した]に下[お]ろしてください。"
+          "furigana": "はい、ありがとう。手[て]を下[お]ろしましょう。"
         },
         {
-          "japanese": "父は荷物を車から下ろしました。",
-          "english": "My father took the luggage down from the car.",
+          "japanese": "父とテーブルからテレビを下ろしました。",
+          "english": "My dad and I took the TV down off the table.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "chichi",
-            "nimotsu",
-            "kuruma",
+            "teeburu",
+            "terebi",
             "orosu"
           ],
           "word_spans": [
@@ -35910,24 +36360,24 @@
               "end": 1
             },
             {
-              "vocabulary_slug": "nimotsu",
+              "vocabulary_slug": "teeburu",
               "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "kuruma",
-              "start": 5,
               "end": 6
             },
             {
-              "vocabulary_slug": "orosu",
+              "vocabulary_slug": "terebi",
               "start": 8,
-              "end": 14,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "orosu",
+              "start": 12,
+              "end": 18,
               "surface_form": "下ろしました",
               "inflection": "masu"
             }
           ],
-          "furigana": "父[ちち]は荷[に]物[もつ]を車[くるま]から下[お]ろしました。"
+          "furigana": "父[ちち]とテーブルからテレビを下[お]ろしました。"
         }
       ],
       "level": 4
@@ -35967,6 +36417,120 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この二つのかばんは明らかに違います。",
+          "english": "These two bags are clearly different.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "futatsu",
+            "kaban",
+            "v-akiraka",
+            "v-chigau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "futatsu",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-akiraka",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-chigau",
+              "start": 13,
+              "end": 17,
+              "surface_form": "違います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この二[ふた]つのかばんは明[あき]らかに違[ちが]います。"
+        },
+        {
+          "japanese": "今日の新聞に明らかな間違いがあります。",
+          "english": "There's an obvious mistake in today's newspaper.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kyou",
+            "shinbun",
+            "v-akiraka",
+            "v-machigai",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kyou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "shinbun",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-akiraka",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-machigai",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 14,
+              "end": 18,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "今日[きょう]の新[しん]聞[ぶん]に明[あき]らかな間[ま]違[ちが]いがあります。"
+        },
+        {
+          "japanese": "彼が学生ではないのは明らかです。",
+          "english": "It's obvious that he isn't a student.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kare",
+            "gakusei",
+            "v-akiraka"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kare",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "gakusei",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-akiraka",
+              "start": 10,
+              "end": 13
+            }
+          ],
+          "furigana": "彼[かれ]が学[がく]生[せい]ではないのは明[あき]らかです。"
+        }
+      ],
       "level": 4
     },
     {
@@ -36003,6 +36567,126 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "私は学がないので、その本は分かりません。",
+          "english": "I'm not well educated, so I don't understand that book.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "watashi",
+            "v-gaku-2",
+            "v-nai-2",
+            "sono",
+            "hon",
+            "wakaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "watashi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-gaku-2",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-nai-2",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "sono",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "wakaru",
+              "start": 13,
+              "end": 19,
+              "surface_form": "分かりません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "私[わたし]は学[がく]がないので、その本[ほん]は分[わ]かりません。"
+        },
+        {
+          "japanese": "学がある人も毎日間違えます。",
+          "english": "Even educated people make mistakes every day.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-gaku-2",
+            "aru",
+            "hito",
+            "mainichi",
+            "machigaeru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-gaku-2",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "mainichi",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "machigaeru",
+              "start": 8,
+              "end": 13,
+              "surface_form": "間違えます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "学[がく]がある人[ひと]も毎[まい]日[にち]間[ま]違[ちが]えます。"
+        },
+        {
+          "japanese": "彼の学は本物です。",
+          "english": "His learning is the real thing.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kare",
+            "v-gaku-2",
+            "v-honmono"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kare",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-gaku-2",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-honmono",
+              "start": 4,
+              "end": 6
+            }
+          ],
+          "furigana": "彼[かれ]の学[がく]は本[ほん]物[もの]です。"
+        }
+      ],
       "level": 4
     },
     {
@@ -36039,6 +36723,107 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "その時、あなたはどこにいましたか。",
+          "english": "Where were you at that time?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-sonotoki",
+            "anata",
+            "doko",
+            "iru-exist"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-sonotoki",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "anata",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 11,
+              "end": 15,
+              "surface_form": "いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "その時[とき]、あなたはどこにいましたか。"
+        },
+        {
+          "japanese": "水曜日に会社へ行くので、その時に話しましょう。",
+          "english": "I'm going to the office on Wednesday, so let's talk then.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "suiyoubi",
+            "kaisha",
+            "iku-v",
+            "v-sonotoki",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "suiyoubi",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "kaisha",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-sonotoki",
+              "start": 12,
+              "end": 15
+            }
+          ],
+          "furigana": "水[すい]曜[よう]日[び]に会[かい]社[しゃ]へ行[い]くので、その時[とき]に話[はな]しましょう。"
+        },
+        {
+          "japanese": "その時、母は二十歳でした。",
+          "english": "My mother was twenty at the time.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-sonotoki",
+            "haha",
+            "v-hatachi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-sonotoki",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "haha",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-hatachi",
+              "start": 6,
+              "end": 9
+            }
+          ],
+          "furigana": "その時[とき]、母[はは]は二十歳[はたち]でした。"
+        }
+      ],
       "level": 4
     },
     {
@@ -36079,6 +36864,106 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "いってらっしゃい。今日は何時に帰りますか。",
+          "english": "Have a good day! What time will you be home today?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-itterasshai",
+            "kyou",
+            "nannji",
+            "kaeru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-itterasshai",
+              "start": 0,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kyou",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "nannji",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "kaeru-v",
+              "start": 15,
+              "end": 19,
+              "surface_form": "帰ります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "いってらっしゃい。今日[きょう]は何[なん]時[じ]に帰[かえ]りますか。"
+        },
+        {
+          "japanese": "おじいさんの「いってらっしゃい」は毎朝うるさいです。",
+          "english": "Grandpa's \"Have a good day!\" is loud every morning.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ojiisan",
+            "v-itterasshai",
+            "maiasa",
+            "v-urusai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ojiisan",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-itterasshai",
+              "start": 7,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "maiasa",
+              "start": 17,
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "v-urusai",
+              "start": 19,
+              "end": 23
+            }
+          ],
+          "furigana": "おじいさんの「いってらっしゃい」は毎[まい]朝[あさ]うるさいです。"
+        },
+        {
+          "japanese": "ママも出かけるの？いってらっしゃい。",
+          "english": "You're going out too, Mom? See you later!",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-mama",
+            "dekakeru",
+            "v-itterasshai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-mama",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "dekakeru",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-itterasshai",
+              "start": 9,
+              "end": 17
+            }
+          ],
+          "furigana": "ママも出[で]かけるの？いってらっしゃい。"
+        }
+      ],
       "level": 4
     },
     {
