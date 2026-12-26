@@ -2823,12 +2823,12 @@
         ]
       },
       {
-        "japanese": "父と一緒に公園に行きます。",
-        "english": "I go to the park with my father.",
+        "japanese": "来年、父と日本へ行きます。",
+        "english": "Next year I'm going to Japan with my father.",
         "vocabulary_slugs": [
+          "rainen",
           "chichi",
-          "v-issho",
-          "kouen",
+          "nihon",
           "iku-v"
         ]
       },
@@ -2843,9 +2843,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chiisai": {
@@ -4324,19 +4324,19 @@
         ]
       },
       {
-        "japanese": "このデパートは安いです。",
-        "english": "This department store is cheap.",
+        "japanese": "デパートの入口はどこですか。",
+        "english": "Where's the entrance to the department store?",
         "vocabulary_slugs": [
-          "kono",
           "depaato",
-          "yasui-adj"
+          "iriguchi",
+          "doko"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "deru-v": {
@@ -7894,20 +7894,20 @@
         ]
       },
       {
-        "japanese": "お金の半分を弟にあげました。",
-        "english": "I gave half the money to my younger brother.",
+        "japanese": "この本を半分まで読みました。",
+        "english": "I've read up to the halfway point of this book.",
         "vocabulary_slugs": [
-          "okane",
+          "kono",
+          "hon",
           "hanbun",
-          "otouto",
-          "ageru"
+          "yomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hantai": {
@@ -13872,29 +13872,30 @@
         ]
       },
       {
-        "japanese": "医者は私の体を見ます。",
-        "english": "The doctor examines my body.",
+        "japanese": "毎日の食べ物で体は変わります。",
+        "english": "Your body changes with the food you eat every day.",
         "vocabulary_slugs": [
-          "isha",
-          "watashi",
+          "mainichi",
+          "tabemono",
           "karada",
-          "miru-v"
+          "kawaru"
         ]
       },
       {
-        "japanese": "毎日体を使います。",
-        "english": "I use my body every day.",
+        "japanese": "今日は体がちょっと変です。",
+        "english": "My body feels a little off today.",
         "vocabulary_slugs": [
-          "mainichi",
+          "kyou",
           "karada",
-          "tsukau"
+          "chotto",
+          "v-hen-2"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "karai": {
@@ -19517,40 +19518,45 @@
   "man-v": {
     "example_sentences": [
       {
-        "japanese": "部屋に本が一万あります。",
-        "english": "There are ten thousand books in the room.",
+        "japanese": "このアパートは毎月六万円です。",
+        "english": "This apartment is 60,000 yen a month.",
         "vocabulary_slugs": [
-          "heya",
-          "hon",
-          "ichi-v",
-          "man-v"
-        ]
-      },
-      {
-        "japanese": "お金は二万です。",
-        "english": "The money is twenty thousand.",
-        "vocabulary_slugs": [
-          "okane",
-          "ni-v",
-          "man-v"
-        ]
-      },
-      {
-        "japanese": "昨日、写真を一万見ました。",
-        "english": "Yesterday I looked at ten thousand photos.",
-        "vocabulary_slugs": [
-          "kinou",
-          "shashin",
-          "ichi-v",
+          "kono",
+          "v-apaato",
+          "maitsuki",
+          "roku-v",
           "man-v",
-          "miru-v"
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "ここの人口は五万人です。",
+        "english": "The population here is fifty thousand.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-jinkou",
+          "go-v",
+          "man-v",
+          "hito"
+        ]
+      },
+      {
+        "japanese": "兄は三万円の上着を買いました。",
+        "english": "My older brother bought a 30,000-yen jacket.",
+        "vocabulary_slugs": [
+          "ani",
+          "san-v",
+          "man-v",
+          "en-money",
+          "v-uwagi",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mannaka": {
@@ -26465,22 +26471,22 @@
   "otousan": {
     "example_sentences": [
       {
-        "japanese": "お父さんは今忙しいです。",
-        "english": "Father is busy right now.",
+        "japanese": "お父さん、テレビがうるさいです。",
+        "english": "Dad, the TV is too loud.",
         "vocabulary_slugs": [
           "otousan",
-          "ima",
-          "isogashii"
+          "terebi",
+          "v-urusai"
         ]
       },
       {
-        "japanese": "週末にお父さんと公園に行きます。",
-        "english": "On the weekend I go to the park with my father.",
+        "japanese": "田中さんのお父さんは大学の先生です。",
+        "english": "Tanaka's father is a university professor.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "v-san-4",
           "otousan",
-          "kouen",
-          "iku-v"
+          "daigaku",
+          "sensei"
         ]
       },
       {
@@ -26495,9 +26501,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otouto": {
@@ -31745,35 +31751,38 @@
   "soto": {
     "example_sentences": [
       {
-        "japanese": "外は寒いです。",
-        "english": "It's cold outside.",
+        "japanese": "タバコは外でお願いします。",
+        "english": "Please smoke outside.",
         "vocabulary_slugs": [
+          "v-tabako",
           "soto",
-          "samui"
+          "onegaishimasu"
         ]
       },
       {
-        "japanese": "犬は外にいます。",
-        "english": "The dog is outside.",
+        "japanese": "ドアの外に誰かいます。",
+        "english": "There's someone outside the door.",
         "vocabulary_slugs": [
-          "inu",
+          "doa",
           "soto",
+          "v-dareka",
           "iru-exist"
         ]
       },
       {
-        "japanese": "外で遊びましょう。",
-        "english": "Let's play outside.",
+        "japanese": "金曜日は外で食べませんか。",
+        "english": "Why don't we eat out on Friday?",
         "vocabulary_slugs": [
+          "kinyoubi",
           "soto",
-          "asobu"
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "souji-suru": {
@@ -33185,29 +33194,29 @@
         ]
       },
       {
-        "japanese": "私たちは駅でタクシーを待つ。",
-        "english": "We wait for a taxi at the station.",
+        "japanese": "タクシーは何時に来ますか。",
+        "english": "What time is the taxi coming?",
         "vocabulary_slugs": [
-          "watashitachi",
-          "eki",
           "takushii",
-          "matsu"
+          "nannji",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "あのタクシーは安い。",
-        "english": "That taxi over there is cheap.",
+        "japanese": "ホテルまでタクシーで五分です。",
+        "english": "It's five minutes to the hotel by taxi.",
         "vocabulary_slugs": [
-          "ano",
+          "hoteru",
           "takushii",
-          "yasui-adj"
+          "go-v",
+          "fun"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tama-ni": {
@@ -45599,41 +45608,40 @@
   "taisetsu": {
     "example_sentences": [
       {
-        "japanese": "これは叔母にもらった大切な指輪です。",
-        "english": "This is a precious ring my aunt gave me.",
+        "japanese": "これはおじいさんの大切なカメラです。",
+        "english": "This is Grandfather's precious camera.",
         "vocabulary_slugs": [
           "kore",
-          "oba",
-          "morau",
+          "ojiisan",
           "taisetsu",
-          "yubiwa"
+          "kamera"
         ]
       },
       {
-        "japanese": "図書館の本は大切に使ってください。",
-        "english": "Please take good care of library books.",
+        "japanese": "日本語は毎日の会話が大切です。",
+        "english": "With Japanese, everyday conversation is important.",
         "vocabulary_slugs": [
-          "toshokan",
-          "hon",
-          "taisetsu",
-          "tsukau"
+          "nihongo",
+          "mainichi",
+          "v-kaiwa",
+          "taisetsu"
         ]
       },
       {
-        "japanese": "健康は、お金より大切だと思います。",
-        "english": "I think health is more important than money.",
+        "japanese": "みんなの時間を大切にしましょう。",
+        "english": "Let's value everyone's time.",
         "vocabulary_slugs": [
-          "kenkou",
-          "okane",
+          "minna",
+          "jikan",
           "taisetsu",
-          "omou"
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kanou": {
@@ -50142,6 +50150,45 @@
           "v-aa",
           "nihongo",
           "sensei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-onna": {
+    "example_sentences": [
+      {
+        "japanese": "あの女の人は誰ですか。",
+        "english": "Who is that woman over there?",
+        "vocabulary_slugs": [
+          "ano",
+          "v-onna",
+          "hito",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "会話の先生は女の人です。",
+        "english": "My conversation teacher is a woman.",
+        "vocabulary_slugs": [
+          "v-kaiwa",
+          "sensei",
+          "v-onna",
+          "hito"
+        ]
+      },
+      {
+        "japanese": "バスに女の赤ちゃんがいます。",
+        "english": "There's a baby girl on the bus.",
+        "vocabulary_slugs": [
+          "basu",
+          "v-onna",
+          "akachan",
+          "iru-exist"
         ]
       }
     ],
