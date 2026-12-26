@@ -56946,6 +56946,102 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "昼間からビールを飲んでいるんですか。",
+          "english": "You're drinking beer in the middle of the day?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-hiruma",
+            "biiru",
+            "nomu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-hiruma",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "biiru",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "nomu-v",
+              "start": 8,
+              "end": 11,
+              "surface_form": "飲んで",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "昼[ひる]間[ま]からビールを飲[の]んでいるんですか。"
+        },
+        {
+          "japanese": "うちは昼間、誰もいません。",
+          "english": "Nobody's home during the day.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-hiruma",
+            "uchi",
+            "dare",
+            "iru-exist"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "uchi",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-hiruma",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "dare",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 8,
+              "end": 12,
+              "surface_form": "いません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "うちは昼[ひる]間[ま]、誰[だれ]もいません。"
+        },
+        {
+          "japanese": "電話は昼間にお願いします。",
+          "english": "Please call during the day.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "denwa",
+            "v-hiruma",
+            "onegaishimasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "denwa",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-hiruma",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "onegaishimasu",
+              "start": 6,
+              "end": 12
+            }
+          ],
+          "furigana": "電[でん]話[わ]は昼[ひる]間[ま]にお願[ねが]いします。"
+        }
+      ],
       "level": 5
     },
     {
@@ -56976,7 +57072,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -57016,76 +57112,74 @@
           "furigana": "祖[そ]父[ふ]は毎[まい]朝[あさ]お茶[ちゃ]を飲[の]みます。"
         },
         {
-          "japanese": "僕は祖父と公園で遊びます。",
-          "english": "I play with my grandfather at the park.",
+          "japanese": "このカメラは祖父の物です。",
+          "english": "This camera belongs to my grandfather.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "boku",
+            "kono",
+            "kamera",
             "sofu",
-            "kouen",
-            "asobu"
+            "mono"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "boku",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "sofu",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "kouen",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "asobu",
-              "start": 8,
-              "end": 12,
-              "surface_form": "遊びます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "僕[ぼく]は祖[そ]父[ふ]と公[こう]園[えん]で遊[あそ]びます。"
-        },
-        {
-          "japanese": "明日、祖父と映画を見ます。",
-          "english": "Tomorrow I'll watch a movie with my grandfather.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "ashita",
-            "sofu",
-            "eiga",
-            "miru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "ashita",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "sofu",
-              "start": 3,
+              "vocabulary_slug": "kamera",
+              "start": 2,
               "end": 5
             },
             {
-              "vocabulary_slug": "eiga",
+              "vocabulary_slug": "sofu",
               "start": 6,
               "end": 8
             },
             {
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "mono",
               "start": 9,
-              "end": 12,
-              "surface_form": "見ます",
+              "end": 10
+            }
+          ],
+          "furigana": "このカメラは祖[そ]父[ふ]の物[もの]です。"
+        },
+        {
+          "japanese": "祖父はパソコンで何でも買います。",
+          "english": "My grandfather buys everything on his computer.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sofu",
+            "pasokon",
+            "nani-demo",
+            "kau-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sofu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "pasokon",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "nani-demo",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 11,
+              "end": 15,
+              "surface_form": "買います",
               "inflection": "masu"
             }
           ],
-          "furigana": "明日[あした]、祖[そ]父[ふ]と映[えい]画[が]を見[み]ます。"
+          "furigana": "祖[そ]父[ふ]はパソコンで何[なん]でも買[か]います。"
         }
       ],
       "level": 5
@@ -57118,7 +57212,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -57158,70 +57252,90 @@
           "furigana": "私[わたし]の祖[そ]母[ぼ]は本[ほん]を読[よ]みます。"
         },
         {
-          "japanese": "週末に祖母と公園へ行きます。",
-          "english": "On the weekend I go to the park with my grandmother.",
+          "japanese": "毎週日曜日、祖母に電話をします。",
+          "english": "I call my grandmother every Sunday.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "shuumatsu",
+            "maishuu",
+            "nichiyoubi",
             "sobo",
-            "kouen",
-            "iku-v"
+            "denwa",
+            "suru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shuumatsu",
+              "vocabulary_slug": "maishuu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "sobo",
-              "start": 3,
+              "vocabulary_slug": "nichiyoubi",
+              "start": 2,
               "end": 5
             },
             {
-              "vocabulary_slug": "kouen",
+              "vocabulary_slug": "sobo",
               "start": 6,
               "end": 8
             },
             {
-              "vocabulary_slug": "iku-v",
+              "vocabulary_slug": "denwa",
               "start": 9,
-              "end": 13,
-              "surface_form": "行きます",
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 12,
+              "end": 15,
+              "surface_form": "します",
               "inflection": "masu"
             }
           ],
-          "furigana": "週[しゅう]末[まつ]に祖[そ]母[ぼ]と公[こう]園[えん]へ行[い]きます。"
+          "furigana": "毎[まい]週[しゅう]日[にち]曜[よう]日[び]、祖[そ]母[ぼ]に電[でん]話[わ]をします。"
         },
         {
-          "japanese": "昨日、祖母に会いました。",
-          "english": "Yesterday I met my grandmother.",
+          "japanese": "祖母は着物を着て、コンビニへ行きました。",
+          "english": "My grandmother put on a kimono and went to the convenience store.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kinou",
             "sobo",
-            "au"
+            "v-kimono",
+            "kiru-wear",
+            "konbini",
+            "iku-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kinou",
+              "vocabulary_slug": "sobo",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "sobo",
+              "vocabulary_slug": "v-kimono",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "au",
+              "vocabulary_slug": "kiru-wear",
               "start": 6,
-              "end": 11,
-              "surface_form": "会いました",
+              "end": 8,
+              "surface_form": "着て",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "konbini",
+              "start": 9,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 14,
+              "end": 19,
+              "surface_form": "行きました",
               "inflection": "masu"
             }
           ],
-          "furigana": "昨日[きのう]、祖[そ]母[ぼ]に会[あ]いました。"
+          "furigana": "祖[そ]母[ぼ]は着[き]物[もの]を着[き]て、コンビニへ行[い]きました。"
         }
       ],
       "level": 5
@@ -57252,6 +57366,121 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "台風が来るので、食料を買いました。",
+          "english": "A typhoon is coming, so I bought food.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "taifuu",
+            "kuru-v",
+            "v-shokuryou",
+            "kau-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "taifuu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-shokuryou",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 11,
+              "end": 16,
+              "surface_form": "買いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "台[たい]風[ふう]が来[く]るので、食[しょく]料[りょう]を買[か]いました。"
+        },
+        {
+          "japanese": "弟が二日で食料を全部食べました。",
+          "english": "My little brother ate all the food in two days.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "otouto",
+            "futsuka",
+            "v-shokuryou",
+            "zenbu",
+            "taberu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "futsuka",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-shokuryou",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "zenbu",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 10,
+              "end": 15,
+              "surface_form": "食べました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "弟[おとうと]が二日[ふつか]で食[しょく]料[りょう]を全[ぜん]部[ぶ]食[た]べました。"
+        },
+        {
+          "japanese": "あの店で水や食料を買いましょう。",
+          "english": "Let's get water, food and so on at that shop.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ano",
+            "mise",
+            "mizu",
+            "v-shokuryou",
+            "kau-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mise",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "mizu",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-shokuryou",
+              "start": 6,
+              "end": 8
+            }
+          ],
+          "furigana": "あの店[みせ]で水[みず]や食[しょく]料[りょう]を買[か]いましょう。"
+        }
+      ],
       "level": 5
     },
     {
@@ -57279,6 +57508,116 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "男の子が歯医者の入口で動きません。",
+          "english": "A little boy won't budge from the dentist's entrance.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "otokonoko",
+            "v-haisha-2",
+            "iriguchi",
+            "ugoku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otokonoko",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-haisha-2",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "iriguchi",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "ugoku",
+              "start": 11,
+              "end": 16,
+              "surface_form": "動きません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "男[おとこ]の子[こ]が歯[は]医[い]者[しゃ]の入[いり]口[ぐち]で動[うご]きません。"
+        },
+        {
+          "japanese": "今から歯医者なので、先に食べてください。",
+          "english": "I have the dentist now, so please eat without me.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ima",
+            "v-haisha-2",
+            "v-sakini",
+            "taberu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ima",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-haisha-2",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-sakini",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 12,
+              "end": 15,
+              "surface_form": "食べて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "今[いま]から歯[は]医[い]者[しゃ]なので、先[さき]に食[た]べてください。"
+        },
+        {
+          "japanese": "叔母はアメリカで歯医者をしています。",
+          "english": "My aunt is a dentist in America.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "oba",
+            "v-amerika",
+            "v-haisha-2",
+            "suru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "oba",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-amerika",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-haisha-2",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 12,
+              "end": 14,
+              "surface_form": "して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "叔母[おば]はアメリカで歯[は]医[い]者[しゃ]をしています。"
+        }
+      ],
       "level": 5
     },
     {
@@ -57316,6 +57655,110 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "彼らは朝まで会話を楽しみました。",
+          "english": "They enjoyed talking until morning.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-karera",
+            "asa",
+            "v-kaiwa",
+            "v-tanoshimu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-karera",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "asa",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-kaiwa",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-tanoshimu",
+              "start": 9,
+              "end": 15,
+              "surface_form": "楽しみました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "彼[かれ]らは朝[あさ]まで会[かい]話[わ]を楽[たの]しみました。"
+        },
+        {
+          "japanese": "どうぞ、食事を楽しんでください。",
+          "english": "Please enjoy your meal.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "douzo",
+            "shokuji",
+            "v-tanoshimu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "douzo",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "shokuji",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-tanoshimu",
+              "start": 7,
+              "end": 11,
+              "surface_form": "楽しんで",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "どうぞ、食[しょく]事[じ]を楽[たの]しんでください。"
+        },
+        {
+          "japanese": "叔父は一人の時間を楽しんでいます。",
+          "english": "My uncle is enjoying his time alone.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "oji",
+            "v-hitori",
+            "jikan",
+            "v-tanoshimu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "oji",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-hitori",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-tanoshimu",
+              "start": 9,
+              "end": 13,
+              "surface_form": "楽しんで",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "叔父[おじ]は一人[ひとり]の時[じ]間[かん]を楽[たの]しんでいます。"
+        }
+      ],
       "level": 5
     },
     {
@@ -57373,6 +57816,113 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "夫の楽しみは毎晩のビールです。",
+          "english": "My husband's great pleasure is his nightly beer.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "otto",
+            "v-tanoshimi",
+            "maiban",
+            "biiru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-tanoshimi",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "maiban",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "biiru",
+              "start": 9,
+              "end": 12
+            }
+          ],
+          "furigana": "夫[おっと]の楽[たの]しみは毎[まい]晩[ばん]のビールです。"
+        },
+        {
+          "japanese": "今夜の料理が楽しみですね。",
+          "english": "I can't wait to see what's for dinner tonight, can you?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-konya",
+            "ryouri",
+            "v-tanoshimi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-konya",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "ryouri",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-tanoshimi",
+              "start": 6,
+              "end": 9
+            }
+          ],
+          "furigana": "今[こん]夜[や]の料[りょう]理[り]が楽[たの]しみですね。"
+        },
+        {
+          "japanese": "学生たちは金曜日のパーティーを楽しみにしています。",
+          "english": "The students are looking forward to Friday's party.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "gakusei",
+            "v-tachi-2",
+            "kinyoubi",
+            "v-paatii",
+            "v-tanoshimi",
+            "suru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "gakusei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kinyoubi",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 9,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "v-tanoshimi",
+              "start": 15,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 19,
+              "end": 21,
+              "surface_form": "して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "学[がく]生[せい]たちは金[きん]曜[よう]日[び]のパーティーを楽[たの]しみにしています。"
+        }
+      ],
       "level": 5
     },
     {
@@ -57422,6 +57972,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "このシャツは楽なので、毎日着ています。",
+          "english": "This shirt is comfortable, so I wear it every day.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "shatsu",
+            "v-raku",
+            "mainichi",
+            "kiru-wear"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "shatsu",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-raku",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "mainichi",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "kiru-wear",
+              "start": 13,
+              "end": 15,
+              "surface_form": "着て",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "このシャツは楽[らく]なので、毎[まい]日[にち]着[き]ています。"
+        },
+        {
+          "japanese": "大学へはバスが楽ですよ。",
+          "english": "The bus is the easy way to get to the university.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "daigaku",
+            "basu",
+            "v-raku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "basu",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-raku",
+              "start": 7,
+              "end": 8
+            }
+          ],
+          "furigana": "大[だい]学[がく]へはバスが楽[らく]ですよ。"
+        },
+        {
+          "japanese": "どうぞ、楽にしてください。",
+          "english": "Please make yourself comfortable.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "douzo",
+            "v-raku",
+            "suru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "douzo",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-raku",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 6,
+              "end": 8,
+              "surface_form": "して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "どうぞ、楽[らく]にしてください。"
+        }
+      ],
       "level": 5
     },
     {
@@ -57448,32 +58100,37 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "駅員に聞きます。",
-          "english": "I'll ask the station staff.",
+          "japanese": "すみません、駅員さんはどこですか。",
+          "english": "Excuse me, where can I find a station attendant?",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "sumimasen",
             "ekiin",
-            "kiku-v"
+            "v-san-4",
+            "doko"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ekiin",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 2
+              "end": 5
             },
             {
-              "vocabulary_slug": "kiku-v",
-              "start": 3,
-              "end": 7,
-              "surface_form": "聞きます",
-              "inflection": "masu"
+              "vocabulary_slug": "ekiin",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 11,
+              "end": 13
             }
           ],
-          "furigana": "駅[えき]員[いん]に聞[き]きます。"
+          "furigana": "すみません、駅[えき]員[いん]さんはどこですか。"
         },
         {
           "japanese": "彼女は駅員です。",
@@ -57498,34 +58155,40 @@
           "furigana": "彼[かの]女[じょ]は駅[えき]員[いん]です。"
         },
         {
-          "japanese": "今日駅員に会いました。",
-          "english": "I met the station staff today.",
+          "japanese": "男の人が出口で駅員と話しています。",
+          "english": "A man is talking with a station attendant at the exit.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kyou",
+            "otokonohito",
+            "deguchi",
             "ekiin",
-            "au"
+            "hanasu-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "otokonohito",
               "start": 0,
-              "end": 2
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "deguchi",
+              "start": 4,
+              "end": 6
             },
             {
               "vocabulary_slug": "ekiin",
-              "start": 2,
-              "end": 4
+              "start": 7,
+              "end": 9
             },
             {
-              "vocabulary_slug": "au",
-              "start": 5,
-              "end": 10,
-              "surface_form": "会いました",
-              "inflection": "masu"
+              "vocabulary_slug": "hanasu-v",
+              "start": 10,
+              "end": 13,
+              "surface_form": "話して",
+              "inflection": "te"
             }
           ],
-          "furigana": "今日[きょう]駅[えき]員[いん]に会[あ]いました。"
+          "furigana": "男[おとこ]の人[ひと]が出[で]口[ぐち]で駅[えき]員[いん]と話[はな]しています。"
         }
       ],
       "level": 5

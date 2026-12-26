@@ -5150,11 +5150,13 @@
   "ekiin": {
     "example_sentences": [
       {
-        "japanese": "駅員に聞きます。",
-        "english": "I'll ask the station staff.",
+        "japanese": "すみません、駅員さんはどこですか。",
+        "english": "Excuse me, where can I find a station attendant?",
         "vocabulary_slugs": [
+          "sumimasen",
           "ekiin",
-          "kiku-v"
+          "v-san-4",
+          "doko"
         ]
       },
       {
@@ -5166,19 +5168,20 @@
         ]
       },
       {
-        "japanese": "今日駅員に会いました。",
-        "english": "I met the station staff today.",
+        "japanese": "男の人が出口で駅員と話しています。",
+        "english": "A man is talking with a station attendant at the exit.",
         "vocabulary_slugs": [
-          "kyou",
+          "otokonohito",
+          "deguchi",
           "ekiin",
-          "au"
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "en-money": {
@@ -31363,29 +31366,32 @@
         ]
       },
       {
-        "japanese": "週末に祖母と公園へ行きます。",
-        "english": "On the weekend I go to the park with my grandmother.",
+        "japanese": "毎週日曜日、祖母に電話をします。",
+        "english": "I call my grandmother every Sunday.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "maishuu",
+          "nichiyoubi",
           "sobo",
-          "kouen",
-          "iku-v"
+          "denwa",
+          "suru"
         ]
       },
       {
-        "japanese": "昨日、祖母に会いました。",
-        "english": "Yesterday I met my grandmother.",
+        "japanese": "祖母は着物を着て、コンビニへ行きました。",
+        "english": "My grandmother put on a kimono and went to the convenience store.",
         "vocabulary_slugs": [
-          "kinou",
           "sobo",
-          "au"
+          "v-kimono",
+          "kiru-wear",
+          "konbini",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sochira": {
@@ -31523,30 +31529,30 @@
         ]
       },
       {
-        "japanese": "僕は祖父と公園で遊びます。",
-        "english": "I play with my grandfather at the park.",
+        "japanese": "このカメラは祖父の物です。",
+        "english": "This camera belongs to my grandfather.",
         "vocabulary_slugs": [
-          "boku",
+          "kono",
+          "kamera",
           "sofu",
-          "kouen",
-          "asobu"
+          "mono"
         ]
       },
       {
-        "japanese": "明日、祖父と映画を見ます。",
-        "english": "Tomorrow I'll watch a movie with my grandfather.",
+        "japanese": "祖父はパソコンで何でも買います。",
+        "english": "My grandfather buys everything on his computer.",
         "vocabulary_slugs": [
-          "ashita",
           "sofu",
-          "eiga",
-          "miru-v"
+          "pasokon",
+          "nani-demo",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "soko": {
@@ -54828,6 +54834,239 @@
           "kamera",
           "v-jidou-2",
           "ugoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shokuryou": {
+    "example_sentences": [
+      {
+        "japanese": "台風が来るので、食料を買いました。",
+        "english": "A typhoon is coming, so I bought food.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "kuru-v",
+          "v-shokuryou",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "弟が二日で食料を全部食べました。",
+        "english": "My little brother ate all the food in two days.",
+        "vocabulary_slugs": [
+          "otouto",
+          "futsuka",
+          "v-shokuryou",
+          "zenbu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "あの店で水や食料を買いましょう。",
+        "english": "Let's get water, food and so on at that shop.",
+        "vocabulary_slugs": [
+          "ano",
+          "mise",
+          "mizu",
+          "v-shokuryou",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-haisha-2": {
+    "example_sentences": [
+      {
+        "japanese": "男の子が歯医者の入口で動きません。",
+        "english": "A little boy won't budge from the dentist's entrance.",
+        "vocabulary_slugs": [
+          "otokonoko",
+          "v-haisha-2",
+          "iriguchi",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "今から歯医者なので、先に食べてください。",
+        "english": "I have the dentist now, so please eat without me.",
+        "vocabulary_slugs": [
+          "ima",
+          "v-haisha-2",
+          "v-sakini",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "叔母はアメリカで歯医者をしています。",
+        "english": "My aunt is a dentist in America.",
+        "vocabulary_slugs": [
+          "oba",
+          "v-amerika",
+          "v-haisha-2",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tanoshimu": {
+    "example_sentences": [
+      {
+        "japanese": "彼らは朝まで会話を楽しみました。",
+        "english": "They enjoyed talking until morning.",
+        "vocabulary_slugs": [
+          "v-karera",
+          "asa",
+          "v-kaiwa",
+          "v-tanoshimu"
+        ]
+      },
+      {
+        "japanese": "どうぞ、食事を楽しんでください。",
+        "english": "Please enjoy your meal.",
+        "vocabulary_slugs": [
+          "douzo",
+          "shokuji",
+          "v-tanoshimu"
+        ]
+      },
+      {
+        "japanese": "叔父は一人の時間を楽しんでいます。",
+        "english": "My uncle is enjoying his time alone.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-hitori",
+          "jikan",
+          "v-tanoshimu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tanoshimi": {
+    "example_sentences": [
+      {
+        "japanese": "夫の楽しみは毎晩のビールです。",
+        "english": "My husband's great pleasure is his nightly beer.",
+        "vocabulary_slugs": [
+          "otto",
+          "v-tanoshimi",
+          "maiban",
+          "biiru"
+        ]
+      },
+      {
+        "japanese": "今夜の料理が楽しみですね。",
+        "english": "I can't wait to see what's for dinner tonight, can you?",
+        "vocabulary_slugs": [
+          "v-konya",
+          "ryouri",
+          "v-tanoshimi"
+        ]
+      },
+      {
+        "japanese": "学生たちは金曜日のパーティーを楽しみにしています。",
+        "english": "The students are looking forward to Friday's party.",
+        "vocabulary_slugs": [
+          "gakusei",
+          "v-tachi-2",
+          "kinyoubi",
+          "v-paatii",
+          "v-tanoshimi",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-raku": {
+    "example_sentences": [
+      {
+        "japanese": "このシャツは楽なので、毎日着ています。",
+        "english": "This shirt is comfortable, so I wear it every day.",
+        "vocabulary_slugs": [
+          "kono",
+          "shatsu",
+          "v-raku",
+          "mainichi",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "大学へはバスが楽ですよ。",
+        "english": "The bus is the easy way to get to the university.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "basu",
+          "v-raku"
+        ]
+      },
+      {
+        "japanese": "どうぞ、楽にしてください。",
+        "english": "Please make yourself comfortable.",
+        "vocabulary_slugs": [
+          "douzo",
+          "v-raku",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hiruma": {
+    "example_sentences": [
+      {
+        "japanese": "昼間からビールを飲んでいるんですか。",
+        "english": "You're drinking beer in the middle of the day?",
+        "vocabulary_slugs": [
+          "v-hiruma",
+          "biiru",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "うちは昼間、誰もいません。",
+        "english": "Nobody's home during the day.",
+        "vocabulary_slugs": [
+          "v-hiruma",
+          "uchi",
+          "dare",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "電話は昼間にお願いします。",
+        "english": "Please call during the day.",
+        "vocabulary_slugs": [
+          "denwa",
+          "v-hiruma",
+          "onegaishimasu"
         ]
       }
     ],
