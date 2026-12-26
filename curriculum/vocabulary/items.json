@@ -4756,7 +4756,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -4788,32 +4788,32 @@
           "furigana": "もしもし、先[せん]生[せい]ですか。学[がく]生[せい]の田中[たなか]です。"
         },
         {
-          "japanese": "もしもし、そこはレストランですか。",
-          "english": "Hello, is this the restaurant?",
+          "japanese": "「もしもし、レストラン山田ですか」「いいえ、佐藤です」",
+          "english": "\"Hello, is this Restaurant Yamada?\" \"No, this is Sato.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
             "v-moshimoshi",
-            "soko",
-            "resutoran"
+            "resutoran",
+            "iie"
           ],
           "word_spans": [
             {
               "vocabulary_slug": "v-moshimoshi",
-              "start": 0,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "soko",
-              "start": 5,
-              "end": 7
+              "start": 1,
+              "end": 5
             },
             {
               "vocabulary_slug": "resutoran",
-              "start": 8,
-              "end": 13
+              "start": 6,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 18,
+              "end": 21
             }
           ],
-          "furigana": "もしもし、そこはレストランですか。"
+          "furigana": "「もしもし、レストラン山田[やまだ]ですか」「いいえ、佐藤[さとう]です」"
         },
         {
           "japanese": "「もしもし」「山田さん、こんばんは。鈴木です」",
@@ -4867,7 +4867,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -4933,38 +4933,26 @@
           "furigana": "「あの人[ひと]は大[だい]学[がく]生[せい]ですか」「いいえ、先[せん]生[せい]です」"
         },
         {
-          "japanese": "これは大学生の日本語の本です。",
-          "english": "This is a Japanese book for university students.",
+          "japanese": "はじめまして。大学生の中村です。",
+          "english": "Nice to meet you. I'm Nakamura, a university student.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kore",
-            "v-daigakusei",
-            "nihongo",
-            "hon"
+            "hajimemashite",
+            "v-daigakusei"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kore",
+              "vocabulary_slug": "hajimemashite",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "v-daigakusei",
-              "start": 3,
               "end": 6
             },
             {
-              "vocabulary_slug": "nihongo",
+              "vocabulary_slug": "v-daigakusei",
               "start": 7,
               "end": 10
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 11,
-              "end": 12
             }
           ],
-          "furigana": "これは大[だい]学[がく]生[せい]の日本[にほん]語[ご]の本[ほん]です。"
+          "furigana": "はじめまして。大[だい]学[がく]生[せい]の中村[なかむら]です。"
         }
       ],
       "level": 2
@@ -6838,7 +6826,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -6870,46 +6858,38 @@
           "furigana": "これ、二[ふた]つください。"
         },
         {
-          "japanese": "ドアが二つあります。トイレはどれですか。",
-          "english": "There are two doors. Which one is the restroom?",
+          "japanese": "「かばんは一つですか」「いいえ、二つです」",
+          "english": "\"Just the one bag?\" \"No, two.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "doa",
-            "futatsu",
-            "aru",
-            "toire",
-            "dore"
+            "kaban",
+            "hitotsu",
+            "iie",
+            "futatsu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "doa",
-              "start": 0,
-              "end": 2
+              "vocabulary_slug": "kaban",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hitotsu",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 12,
+              "end": 15
             },
             {
               "vocabulary_slug": "futatsu",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 5,
-              "end": 9,
-              "surface_form": "あります",
-              "inflection": "masu"
-            },
-            {
-              "vocabulary_slug": "toire",
-              "start": 10,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "dore",
-              "start": 14,
-              "end": 16
+              "start": 16,
+              "end": 18
             }
           ],
-          "furigana": "ドアが二[ふた]つあります。トイレはどれですか。"
+          "furigana": "「かばんは一[ひと]つですか」「いいえ、二[ふた]つです」"
         },
         {
           "japanese": "あのレストランのテーブルは二つです。",
@@ -7961,7 +7941,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -8033,38 +8013,50 @@
           "furigana": "「いただきます！」「あ、それは私[わたし]のパンです！」"
         },
         {
-          "japanese": "これは何ですか。じゃあ、いただきます。",
-          "english": "What is this? Well then, here goes.",
+          "japanese": "「これは何ですか」「日本のパンです」「じゃあ、いただきます」",
+          "english": "\"What is this?\" \"It's bread from Japan.\" \"In that case, I'll have some.\"",
           "sort_order": 2,
           "vocabulary_slugs": [
             "kore",
             "nan",
+            "nihon",
+            "pan",
             "v-jaa",
             "itadakimasu"
           ],
           "word_spans": [
             {
               "vocabulary_slug": "kore",
-              "start": 0,
-              "end": 2
+              "start": 1,
+              "end": 3
             },
             {
               "vocabulary_slug": "nan",
-              "start": 3,
-              "end": 4
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "nihon",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "pan",
+              "start": 13,
+              "end": 15
             },
             {
               "vocabulary_slug": "v-jaa",
-              "start": 8,
-              "end": 11
+              "start": 19,
+              "end": 22
             },
             {
               "vocabulary_slug": "itadakimasu",
-              "start": 12,
-              "end": 18
+              "start": 23,
+              "end": 29
             }
           ],
-          "furigana": "これは何[なん]ですか。じゃあ、いただきます。"
+          "furigana": "「これは何[なん]ですか」「日本[にほん]のパンです」「じゃあ、いただきます」"
         }
       ],
       "level": 2
@@ -8701,7 +8693,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -8735,40 +8727,24 @@
           "furigana": "「それは一[いち]ですか」「いいえ、私[わたし]の七[なな]です」"
         },
         {
-          "japanese": "すみません、私のテーブルは七です。ここは八です。",
-          "english": "Excuse me, my table is number seven. This one is eight.",
+          "japanese": "七、八、九、十！どこですか？",
+          "english": "Seven, eight, nine, ten! Where are you?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "sumimasen",
-            "watashi",
-            "teeburu",
             "nana-v",
-            "koko",
-            "hachi-v"
+            "hachi-v",
+            "kyuu-v",
+            "juu-v",
+            "doko"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sumimasen",
-              "start": 0,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "teeburu",
+              "vocabulary_slug": "doko",
               "start": 8,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "koko",
-              "start": 17,
-              "end": 19
+              "end": 10
             }
           ],
-          "furigana": "すみません、私[わたし]のテーブルは七[なな]です。ここは八[はち]です。"
+          "furigana": "七[なな]、八[はち]、九[きゅう]、十[じゅう]！どこですか？"
         },
         {
           "japanese": "日本語の学生は七十人です。",
@@ -8942,7 +8918,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -8982,34 +8958,46 @@
           "furigana": "このカメラ、いくら下[さ]がりましたか。"
         },
         {
-          "japanese": "「水は？」「ちょっと下がりました」",
-          "english": "\"How's the water level?\" \"It's gone down a little.\"",
+          "japanese": "このテレビはいくらですか。ちょっと下がりますか。",
+          "english": "How much is this TV? Can the price come down a little?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "mizu",
+            "kono",
+            "terebi",
+            "ikura",
             "chotto",
             "sagaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "mizu",
-              "start": 1,
+              "vocabulary_slug": "kono",
+              "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "chotto",
+              "vocabulary_slug": "terebi",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ikura",
               "start": 6,
-              "end": 10
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "chotto",
+              "start": 13,
+              "end": 17
             },
             {
               "vocabulary_slug": "sagaru",
-              "start": 10,
-              "end": 16,
-              "surface_form": "下がりました",
+              "start": 17,
+              "end": 22,
+              "surface_form": "下がります",
               "inflection": "masu"
             }
           ],
-          "furigana": "「水[みず]は？」「ちょっと下[さ]がりました」"
+          "furigana": "このテレビはいくらですか。ちょっと下[さ]がりますか。"
         },
         {
           "japanese": "すみません、このテーブルは下がりません。",
@@ -9088,44 +9076,38 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "もしもし。あ、すみません、ラジオを下げます。",
-          "english": "Hello? Oh, sorry, let me turn the radio down.",
+          "japanese": "あ、ごめんなさい。カメラを下げます。",
+          "english": "Oh, I'm sorry. I'll lower my camera.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "v-moshimoshi",
-            "sumimasen",
-            "rajio",
+            "gomennasai",
+            "kamera",
             "v-sageru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-moshimoshi",
-              "start": 0,
-              "end": 4
+              "vocabulary_slug": "gomennasai",
+              "start": 2,
+              "end": 8
             },
             {
-              "vocabulary_slug": "sumimasen",
-              "start": 7,
+              "vocabulary_slug": "kamera",
+              "start": 9,
               "end": 12
             },
             {
-              "vocabulary_slug": "rajio",
-              "start": 13,
-              "end": 16
-            },
-            {
               "vocabulary_slug": "v-sageru",
-              "start": 17,
-              "end": 21,
+              "start": 13,
+              "end": 17,
               "surface_form": "下げます",
               "inflection": "masu"
             }
           ],
-          "furigana": "もしもし。あ、すみません、ラジオを下[さ]げます。"
+          "furigana": "あ、ごめんなさい。カメラを下[さ]げます。"
         },
         {
           "japanese": "二つですか。じゃあ、ちょっと下げましょう。",
@@ -9618,7 +9600,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -9686,40 +9668,47 @@
           "furigana": "「パン、どうぞ」「ありがとうございます。十[じゅう]分[ぶん]です」"
         },
         {
-          "japanese": "学生は十人です。テーブル二つは十分ではありません。",
-          "english": "There are ten students. Two tables aren't enough.",
+          "japanese": "ペンは十分あります。ノートはありません。",
+          "english": "We have plenty of pens. We don't have any notebooks.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "gakusei",
-            "juu-v",
-            "hito",
-            "teeburu",
-            "futatsu",
-            "juubun"
+            "pen",
+            "juubun",
+            "aru",
+            "nooto"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "gakusei",
+              "vocabulary_slug": "pen",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "teeburu",
-              "start": 8,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "futatsu",
-              "start": 12,
-              "end": 14
-            },
-            {
               "vocabulary_slug": "juubun",
-              "start": 15,
-              "end": 17
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 5,
+              "end": 9,
+              "surface_form": "あります",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "nooto",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 14,
+              "end": 19,
+              "surface_form": "ありません",
+              "inflection": "masu"
             }
           ],
-          "furigana": "学[がく]生[せい]は十[じゅう]人[にん]です。テーブル二[ふた]つは十[じゅう]分[ぶん]ではありません。"
+          "furigana": "ペンは十[じゅう]分[ぶん]あります。ノートはありません。"
         }
       ],
       "level": 2
@@ -9750,7 +9739,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -9778,28 +9767,52 @@
           "furigana": "これは分[わ]かります。"
         },
         {
-          "japanese": "あそこは分かりますか。",
-          "english": "Do you know where that place over there is?",
+          "japanese": "先生の日本語は分かります。テレビの日本語は分かりません。",
+          "english": "I understand my teacher's Japanese. I don't understand the Japanese on TV.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "asoko",
-            "wakaru"
+            "sensei",
+            "nihongo",
+            "wakaru",
+            "terebi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "asoko",
+              "vocabulary_slug": "sensei",
               "start": 0,
-              "end": 3
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 3,
+              "end": 6
             },
             {
               "vocabulary_slug": "wakaru",
-              "start": 4,
-              "end": 9,
+              "start": 7,
+              "end": 12,
               "surface_form": "分かります",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "terebi",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 17,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "wakaru",
+              "start": 21,
+              "end": 27,
+              "surface_form": "分かりません",
               "inflection": "masu"
             }
           ],
-          "furigana": "あそこは分[わ]かりますか。"
+          "furigana": "先[せん]生[せい]の日本[にほん]語[ご]は分[わ]かります。テレビの日本[にほん]語[ご]は分[わ]かりません。"
         },
         {
           "japanese": "どれが分かりませんか。",
@@ -10206,7 +10219,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -10261,33 +10274,38 @@
           "furigana": "四[よん]十[じゅう]人[にん]の名[な]前[まえ]？分[わ]かりません！"
         },
         {
-          "japanese": "そのパン、四つください。",
-          "english": "Four of those breads, please.",
+          "japanese": "一、二、三、四…。あ、かばんが一つありません！",
+          "english": "One, two, three, four... Oh, one bag is missing!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "sono",
-            "pan",
+            "ichi-v",
+            "ni-v",
+            "san-v",
             "yon-v",
-            "v-kudasai"
+            "kaban",
+            "hitotsu",
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sono",
-              "start": 0,
-              "end": 2
+              "vocabulary_slug": "kaban",
+              "start": 11,
+              "end": 14
             },
             {
-              "vocabulary_slug": "pan",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "hitotsu",
+              "start": 15,
+              "end": 17
             },
             {
-              "vocabulary_slug": "v-kudasai",
-              "start": 7,
-              "end": 11
+              "vocabulary_slug": "aru",
+              "start": 17,
+              "end": 22,
+              "surface_form": "ありません",
+              "inflection": "masu"
             }
           ],
-          "furigana": "そのパン、四[よっ]つください。"
+          "furigana": "一[いち]、二[に]、三[さん]、四[よん]…。あ、かばんが一[ひと]つありません！"
         }
       ],
       "level": 2
@@ -10802,7 +10820,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -10862,40 +10880,34 @@
           "furigana": "「大[だい]学[がく]生[せい]ですか」「いいえ、来[らい]年[ねん]です」"
         },
         {
-          "japanese": "このレストランは来年ありません。",
-          "english": "This restaurant won't be here next year.",
+          "japanese": "今年は行きません。来年、行きましょう！",
+          "english": "I'm not going this year. Let's go next year!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kono",
-            "resutoran",
-            "rainen",
-            "aru"
+            "kotoshi",
+            "iku-v",
+            "rainen"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "kotoshi",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "resutoran",
-              "start": 2,
-              "end": 7
+              "vocabulary_slug": "iku-v",
+              "start": 3,
+              "end": 8,
+              "surface_form": "行きません",
+              "inflection": "masu"
             },
             {
               "vocabulary_slug": "rainen",
-              "start": 8,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 10,
-              "end": 15,
-              "surface_form": "ありません",
-              "inflection": "masu"
+              "start": 9,
+              "end": 11
             }
           ],
-          "furigana": "このレストランは来[らい]年[ねん]ありません。"
+          "furigana": "今年[ことし]は行[い]きません。来[らい]年[ねん]、行[い]きましょう！"
         }
       ],
       "level": 2
@@ -12160,7 +12172,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -12204,46 +12216,44 @@
           "furigana": "トイレはあの二[ふた]つのドアの間[あいだ]です。"
         },
         {
-          "japanese": "先生がいる間は、テレビを見ません。",
-          "english": "We don't watch TV while the teacher is here.",
+          "japanese": "私のかばんは二つのテーブルの間です。",
+          "english": "My bag is between the two tables.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "sensei",
-            "iru-exist",
-            "aida",
-            "terebi",
-            "miru-v"
+            "watashi",
+            "kaban",
+            "futatsu",
+            "teeburu",
+            "aida"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sensei",
+              "vocabulary_slug": "watashi",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "iru-exist",
-              "start": 3,
+              "vocabulary_slug": "kaban",
+              "start": 2,
               "end": 5
             },
             {
+              "vocabulary_slug": "futatsu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "teeburu",
+              "start": 9,
+              "end": 13
+            },
+            {
               "vocabulary_slug": "aida",
-              "start": 5,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "terebi",
-              "start": 8,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 12,
-              "end": 16,
-              "surface_form": "見ません",
-              "inflection": "masu"
+              "start": 14,
+              "end": 15
             }
           ],
-          "furigana": "先[せん]生[せい]がいる間[あいだ]は、テレビを見[み]ません。"
+          "furigana": "私[わたし]のかばんは二[ふた]つのテーブルの間[あいだ]です。"
         },
         {
           "japanese": "「ペンは？」「あ、本の間です！」",

@@ -236,14 +236,14 @@
         ]
       },
       {
-        "japanese": "先生がいる間は、テレビを見ません。",
-        "english": "We don't watch TV while the teacher is here.",
+        "japanese": "私のかばんは二つのテーブルの間です。",
+        "english": "My bag is between the two tables.",
         "vocabulary_slugs": [
-          "sensei",
-          "iru-exist",
-          "aida",
-          "terebi",
-          "miru-v"
+          "watashi",
+          "kaban",
+          "futatsu",
+          "teeburu",
+          "aida"
         ]
       },
       {
@@ -5904,14 +5904,13 @@
         ]
       },
       {
-        "japanese": "ドアが二つあります。トイレはどれですか。",
-        "english": "There are two doors. Which one is the restroom?",
+        "japanese": "「かばんは一つですか」「いいえ、二つです」",
+        "english": "\"Just the one bag?\" \"No, two.\"",
         "vocabulary_slugs": [
-          "doa",
-          "futatsu",
-          "aru",
-          "toire",
-          "dore"
+          "kaban",
+          "hitotsu",
+          "iie",
+          "futatsu"
         ]
       },
       {
@@ -11189,11 +11188,13 @@
         ]
       },
       {
-        "japanese": "これは何ですか。じゃあ、いただきます。",
-        "english": "What is this? Well then, here goes.",
+        "japanese": "「これは何ですか」「日本のパンです」「じゃあ、いただきます」",
+        "english": "\"What is this?\" \"It's bread from Japan.\" \"In that case, I'll have some.\"",
         "vocabulary_slugs": [
           "kore",
           "nan",
+          "nihon",
+          "pan",
           "v-jaa",
           "itadakimasu"
         ]
@@ -12185,15 +12186,13 @@
         ]
       },
       {
-        "japanese": "学生は十人です。テーブル二つは十分ではありません。",
-        "english": "There are ten students. Two tables aren't enough.",
+        "japanese": "ペンは十分あります。ノートはありません。",
+        "english": "We have plenty of pens. We don't have any notebooks.",
         "vocabulary_slugs": [
-          "gakusei",
-          "juu-v",
-          "hito",
-          "teeburu",
-          "futatsu",
-          "juubun"
+          "pen",
+          "juubun",
+          "aru",
+          "nooto"
         ]
       }
     ],
@@ -22559,15 +22558,14 @@
         ]
       },
       {
-        "japanese": "すみません、私のテーブルは七です。ここは八です。",
-        "english": "Excuse me, my table is number seven. This one is eight.",
+        "japanese": "七、八、九、十！どこですか？",
+        "english": "Seven, eight, nine, ten! Where are you?",
         "vocabulary_slugs": [
-          "sumimasen",
-          "watashi",
-          "teeburu",
           "nana-v",
-          "koko",
-          "hachi-v"
+          "hachi-v",
+          "kyuu-v",
+          "juu-v",
+          "doko"
         ]
       },
       {
@@ -27030,13 +27028,12 @@
         ]
       },
       {
-        "japanese": "このレストランは来年ありません。",
-        "english": "This restaurant won't be here next year.",
+        "japanese": "今年は行きません。来年、行きましょう！",
+        "english": "I'm not going this year. Let's go next year!",
         "vocabulary_slugs": [
-          "kono",
-          "resutoran",
-          "rainen",
-          "aru"
+          "kotoshi",
+          "iku-v",
+          "rainen"
         ]
       }
     ],
@@ -27736,10 +27733,12 @@
         ]
       },
       {
-        "japanese": "「水は？」「ちょっと下がりました」",
-        "english": "\"How's the water level?\" \"It's gone down a little.\"",
+        "japanese": "このテレビはいくらですか。ちょっと下がりますか。",
+        "english": "How much is this TV? Can the price come down a little?",
         "vocabulary_slugs": [
-          "mizu",
+          "kono",
+          "terebi",
+          "ikura",
           "chotto",
           "sagaru"
         ]
@@ -36766,11 +36765,13 @@
         ]
       },
       {
-        "japanese": "あそこは分かりますか。",
-        "english": "Do you know where that place over there is?",
+        "japanese": "先生の日本語は分かります。テレビの日本語は分かりません。",
+        "english": "I understand my teacher's Japanese. I don't understand the Japanese on TV.",
         "vocabulary_slugs": [
-          "asoko",
-          "wakaru"
+          "sensei",
+          "nihongo",
+          "wakaru",
+          "terebi"
         ]
       },
       {
@@ -36783,7 +36784,7 @@
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -38051,13 +38052,16 @@
         ]
       },
       {
-        "japanese": "そのパン、四つください。",
-        "english": "Four of those breads, please.",
+        "japanese": "一、二、三、四…。あ、かばんが一つありません！",
+        "english": "One, two, three, four... Oh, one bag is missing!",
         "vocabulary_slugs": [
-          "sono",
-          "pan",
+          "ichi-v",
+          "ni-v",
+          "san-v",
           "yon-v",
-          "v-kudasai"
+          "kaban",
+          "hitotsu",
+          "aru"
         ]
       }
     ],
@@ -48627,12 +48631,12 @@
         ]
       },
       {
-        "japanese": "もしもし、そこはレストランですか。",
-        "english": "Hello, is this the restaurant?",
+        "japanese": "「もしもし、レストラン山田ですか」「いいえ、佐藤です」",
+        "english": "\"Hello, is this Restaurant Yamada?\" \"No, this is Sato.\"",
         "vocabulary_slugs": [
           "v-moshimoshi",
-          "soko",
-          "resutoran"
+          "resutoran",
+          "iie"
         ]
       },
       {
@@ -48672,13 +48676,11 @@
         ]
       },
       {
-        "japanese": "これは大学生の日本語の本です。",
-        "english": "This is a Japanese book for university students.",
+        "japanese": "はじめまして。大学生の中村です。",
+        "english": "Nice to meet you. I'm Nakamura, a university student.",
         "vocabulary_slugs": [
-          "kore",
-          "v-daigakusei",
-          "nihongo",
-          "hon"
+          "hajimemashite",
+          "v-daigakusei"
         ]
       }
     ],
@@ -48802,12 +48804,11 @@
   "v-sageru": {
     "example_sentences": [
       {
-        "japanese": "もしもし。あ、すみません、ラジオを下げます。",
-        "english": "Hello? Oh, sorry, let me turn the radio down.",
+        "japanese": "あ、ごめんなさい。カメラを下げます。",
+        "english": "Oh, I'm sorry. I'll lower my camera.",
         "vocabulary_slugs": [
-          "v-moshimoshi",
-          "sumimasen",
-          "rajio",
+          "gomennasai",
+          "kamera",
           "v-sageru"
         ]
       },
