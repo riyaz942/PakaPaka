@@ -11659,5 +11659,50 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-iiko": {
+    "meaning_mnemonic": "The <kanji form=\"子\">child</kanji> kanji keeps its meaning here, and the word in front of it is the plain word for good. Together they simply say <vocabulary form=\"いい子\">good child</vocabulary>.",
+    "reading_mnemonic": "You already read 子 as こ when it stands alone, so with いい in front of it, a <vocabulary form=\"いい子\">good child</vocabulary> is <reading>いいこ</reading>.",
+    "description": "People say this to praise a small child or a pet, like \"good boy\" or \"good girl\" in English. Said directly to an adult, it can sound as if you are talking down to them.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-seibutsu": {
+    "meaning_mnemonic": "Lift the sheet off the cow, and the <kanji form=\"物\">thing</kanji> under it is warm and breathing. It has <kanji form=\"生\">life</kanji> in it, so it is a <vocabulary form=\"生物\">living thing</vocabulary>.",
+    "description": "This is the scientific word for anything alive, and it is also the name of the school subject biology. The same two characters have a second reading, and with that reading they mean raw food.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-migoto": {
+    "meaning_mnemonic": "A <kanji form=\"事\">matter</kanji> that people walk a long way just to <kanji form=\"見\">see</kanji> must be <vocabulary form=\"見事\">splendid</vocabulary>. This is a な adjective, so な goes between it and the noun.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-tegakari": {
+    "meaning_mnemonic": "On a cliff, this word is a small edge that your <kanji form=\"手\">hand</kanji> can hold so you can climb higher. In a mystery, it is a <vocabulary form=\"手がかり\">clue</vocabulary>, the first small thing you can hold on to.",
+    "reading_mnemonic": "The word 手 already gave you て, and a <vocabulary form=\"手がかり\">clue</vocabulary> starts with that same hand: <reading>てがかり</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-dekigoto": {
+    "meaning_mnemonic": "Nobody talks about a <kanji form=\"事\">matter</kanji> while it is shut in a box. Let it <kanji form=\"出\">exit</kanji> the box and <kanji form=\"来\">come</kanji> out in front of everyone, and it is an <vocabulary form=\"出来事\">occurrence</vocabulary>.",
+    "description": "This is something that happens, good or bad, large or small. It is not the word for a planned event such as a concert or a festival.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
