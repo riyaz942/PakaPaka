@@ -27942,6 +27942,10 @@
           {
             "japanese": "彼は、私が知っている限り、正直です。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私が知っている限りでは、彼は正直です。",
+            "kind": "valid"
           }
         ]
       },
@@ -27962,6 +27966,18 @@
           },
           {
             "japanese": "私の覚えている限り、その店は安かった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "覚えている限りでは、その店は安かった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その店は、私が覚えている限り、安かった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が覚えている限りでは、その店は安かった。",
             "kind": "valid"
           }
         ]
@@ -27989,6 +28005,26 @@
           {
             "japanese": "私が知る限り、今日、彼女は家にいる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私が知っている限り、彼女は今日、家にいる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の知っている限り、彼女は今日、家にいる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が知っている限り、今日彼女は家にいる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の知る限りでは、彼女は今日、家にいる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼女は私の知る限り、今日、家にいる。",
+            "kind": "valid"
           }
         ]
       },
@@ -28012,6 +28048,18 @@
           },
           {
             "japanese": "見る限り、今日は天気がいい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "見る限りでは、今日の天気はいい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が見る限り、今日は天気がいい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "見る限り、今日はいい天気だ。",
             "kind": "valid"
           }
         ]
@@ -28125,6 +28173,30 @@
           {
             "japanese": "私が聞いた限り、試験は難しくありません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私が聞いた限りでは、試験は難しくないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "聞いた限りでは、試験は難しくないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "試験は私が聞いた限り、難しくないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "聞いた限り、試験は難しくありません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の聞いた限りでは、試験は難しくないです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が聞いた限りでは、試験は難しくありません。",
+            "kind": "valid"
           }
         ]
       }
@@ -28132,7 +28204,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tatoe-temo": {
@@ -28165,6 +28241,14 @@
           {
             "japanese": "たとえ雨が降っても、山に登ります。",
             "kind": "valid"
+          },
+          {
+            "japanese": "たとえ雨が降っても、山を登ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ雨が降っても、私たちは山へ登ります。",
+            "kind": "valid"
           }
         ]
       },
@@ -28189,6 +28273,18 @@
           {
             "japanese": "この本がたとえ高くても、買います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この本はたとえ高くても、買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ高くても、この本を買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ高くても、私はこの本を買います。",
+            "kind": "valid"
           }
         ]
       },
@@ -28208,6 +28304,22 @@
           },
           {
             "japanese": "明日、たとえ雪でも、学校はあります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ明日雪でも、学校があります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日はたとえ雪でも、学校があります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日はたとえ雪でも、学校はあります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ雪でも、明日学校はあります。",
             "kind": "valid"
           }
         ]
@@ -28233,6 +28345,26 @@
           {
             "japanese": "たとえ眠くても、私は毎日勉強をします。",
             "kind": "valid"
+          },
+          {
+            "japanese": "たとえ眠くても、毎日私は勉強します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ眠くても、毎日勉強をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はたとえ眠くても、毎日勉強をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は毎日、たとえ眠くても勉強します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日、たとえ眠くても勉強します。",
+            "kind": "valid"
           }
         ]
       },
@@ -28257,6 +28389,26 @@
           {
             "japanese": "たとえ暇でも、あの店へは行かない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私はたとえ暇でも、あの店には行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あの店にはたとえ暇でも、行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ暇でも、私はあの店に行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ暇でも、あの店へ行かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はたとえ暇でも、あの店に行かない。",
+            "kind": "valid"
           }
         ]
       },
@@ -28280,6 +28432,26 @@
           },
           {
             "japanese": "毎朝、たとえ風が強くても散歩します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はたとえ風が強くても、毎朝散歩します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ風が強くても、私は毎朝散歩をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は毎朝、たとえ風が強くても散歩します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はたとえ風が強くても、毎朝散歩をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎朝、たとえ風が強くても散歩をします。",
             "kind": "valid"
           }
         ]
@@ -28338,6 +28510,30 @@
           {
             "japanese": "たとえ仕事が忙しくても、私は毎晩料理を作ります。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私はたとえ仕事が忙しくても、毎晩料理を作ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎晩、たとえ仕事が忙しくても料理を作ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ仕事で忙しくても、毎晩料理を作ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ仕事が忙しくても、料理を毎晩作ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "たとえ仕事で忙しくても、私は毎晩料理を作ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は毎晩、たとえ仕事が忙しくても料理を作ります。",
+            "kind": "valid"
           }
         ]
       }
@@ -28345,7 +28541,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "kke": {
@@ -29150,6 +29350,18 @@
           {
             "japanese": "長い時間鍵を探したあげく、見つかりませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "長い時間鍵を探したあげくに、見つかりませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "長い時間探したあげく、鍵は見つかりませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "長い時間探したあげく、鍵が見つかりませんでした。",
+            "kind": "valid"
           }
         ]
       },
@@ -29170,6 +29382,14 @@
           {
             "japanese": "私は傘を探したあげく、バスに遅れました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "傘を探したあげく、私はバスに遅れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は傘を探したあげくに、バスに遅れました。",
+            "kind": "valid"
           }
         ]
       },
@@ -29185,6 +29405,10 @@
         "alternates": [
           {
             "japanese": "みんなで話し合ったあげくに、何も決まりませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "みんなが話し合ったあげく、何も決まりませんでした。",
             "kind": "valid"
           }
         ]
@@ -29211,6 +29435,10 @@
           {
             "japanese": "雨の中待ったあげく、バスは来ませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "雨の中で待ったあげくに、バスが来ませんでした。",
+            "kind": "valid"
           }
         ]
       },
@@ -29231,6 +29459,30 @@
           {
             "japanese": "長く何を買うか悩んだあげく、何も買いませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "何を買うかを長く悩んだあげく、何も買いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "何を買うか長く悩んだあげく、私は何も買いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は何を買うか長く悩んだあげく、何も買いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "何を買うか長い間悩んだあげく、何も買いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "長い間何を買うか悩んだあげく、何も買いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "何を買うか長い時間悩んだあげく、何も買いませんでした。",
+            "kind": "valid"
           }
         ]
       },
@@ -29247,6 +29499,18 @@
         "alternates": [
           {
             "japanese": "色々な店を回ったあげくに、最初の店で買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は色々な店を回ったあげく、最初の店で買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "色々な店を回ったあげく、私は最初の店で買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "色々店を回ったあげく、最初の店で買いました。",
             "kind": "valid"
           }
         ]
@@ -29268,6 +29532,22 @@
           {
             "japanese": "毎日練習をしたあげく、試験に落ちました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は毎日練習したあげく、試験に落ちました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日練習したあげく、私は試験に落ちました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日練習したあげく、試験に落ちてしまいました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日練習をしたあげくに、試験に落ちました。",
+            "kind": "valid"
           }
         ]
       },
@@ -29285,6 +29565,14 @@
         "alternates": [
           {
             "japanese": "地図を見ながら歩いたあげくに、道が分からなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は地図を見ながら歩いたあげく、道が分からなくなりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "地図を見ながら歩いたあげく、私は道が分からなくなりました。",
             "kind": "valid"
           }
         ]
@@ -29310,6 +29598,10 @@
           {
             "japanese": "長い間考えたあげく、私は行きませんでした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "長い間考えたあげくに、私は行きませんでした。",
+            "kind": "valid"
           }
         ]
       }
@@ -29317,7 +29609,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "wake": {
@@ -29335,6 +29631,16 @@
         "vocabulary_slugs": [
           "konshuu",
           "isogashii"
+        ],
+        "alternates": [
+          {
+            "japanese": "今週が忙しいわけだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "だから今週は忙しいわけだ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -29348,6 +29654,10 @@
           {
             "japanese": "電車は遅れたわけだ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車が遅れたというわけだ。",
+            "kind": "valid"
           }
         ]
       },
@@ -29357,6 +29667,16 @@
         "vocabulary_slugs": [
           "kare",
           "byouki"
+        ],
+        "alternates": [
+          {
+            "japanese": "彼が病気なわけだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "だから彼は病気なわけだ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -29384,6 +29704,12 @@
           "furu-rain",
           "iru-exist",
           "samui"
+        ],
+        "alternates": [
+          {
+            "japanese": "雪が降っていますから、寒いわけです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -29409,6 +29735,18 @@
           {
             "japanese": "彼が日本に住んでいたから、日本語が上手なわけです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼は日本に住んでいましたから、日本語が上手なわけです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本に住んでいましたから、彼は日本語が上手なわけです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本に住んでいたから、彼の日本語は上手なわけです。",
+            "kind": "valid"
           }
         ]
       },
@@ -29425,6 +29763,22 @@
           {
             "japanese": "毎日練習をしたから、上手になったわけだ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは毎日練習したから、上手になったわけだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日練習したから、あなたは上手になったわけだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは毎日練習をしたから、上手になったわけだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日練習していたから、上手になったわけだ。",
+            "kind": "valid"
           }
         ]
       },
@@ -29439,6 +29793,10 @@
         "alternates": [
           {
             "japanese": "だから、彼女が来なかったわけですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "だから、彼女は来なかったというわけですか。",
             "kind": "valid"
           }
         ]
@@ -29457,6 +29815,18 @@
           {
             "japanese": "窓が開けてあるから、部屋は寒いわけです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "窓が開けてありますから、部屋が寒いわけです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "窓を開けてあるから、部屋が寒いわけです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "窓を開けてありますから、部屋が寒いわけです。",
+            "kind": "valid"
           }
         ]
       }
@@ -29464,7 +29834,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "wakeganai": {
