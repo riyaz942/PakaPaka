@@ -16675,6 +16675,14 @@
           {
             "japanese": "あなたが学生であれば、安いです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "学生ならば、安いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが学生なら、安いです。",
+            "kind": "valid"
           }
         ]
       },
@@ -16699,6 +16707,10 @@
           {
             "japanese": "私はこの傘が安ければ、買います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "安ければ、私はこの傘を買います。",
+            "kind": "valid"
           }
         ]
       },
@@ -16722,6 +16734,10 @@
           {
             "japanese": "あなたがゆっくり話せば、私は分かります。",
             "kind": "valid"
+          },
+          {
+            "japanese": "ゆっくりと話せば、分かります。",
+            "kind": "valid"
           }
         ]
       },
@@ -16744,6 +16760,10 @@
           },
           {
             "japanese": "どうすればいいんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どうすればいいのですか。",
             "kind": "valid"
           }
         ]
@@ -16769,6 +16789,14 @@
           {
             "japanese": "時間があれば、私は図書館に行きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "時間があれば、私は図書館へ行きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は時間があれば、図書館へ行きます。",
+            "kind": "valid"
           }
         ]
       },
@@ -16793,6 +16821,22 @@
           {
             "japanese": "毎日勉強をすれば、上手になりますよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは毎日勉強すれば、上手になります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは毎日勉強をすれば、上手になります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが毎日勉強すれば、上手になります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "勉強を毎日すれば、上手になります。",
+            "kind": "valid"
           }
         ]
       },
@@ -16808,6 +16852,14 @@
         "alternates": [
           {
             "japanese": "早く出れば、会議に遅れませんよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは早く出れば、会議に遅れません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "早く出れば、あなたは会議に遅れません。",
             "kind": "valid"
           }
         ]
@@ -16834,6 +16886,18 @@
           {
             "japanese": "そのかばんが重ければ、僕が持ちます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "重ければ、私がそのかばんを持ちます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "重ければ、そのかばんを私が持ちます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "重ければ、そのかばんを持ちます。",
+            "kind": "valid"
           }
         ]
       },
@@ -16857,6 +16921,10 @@
           },
           {
             "japanese": "あなたの家が駅から近ければ、便利です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "駅から家が近ければ、便利です。",
             "kind": "valid"
           }
         ]
@@ -16884,6 +16952,14 @@
           {
             "japanese": "まっすぐこの道を行けば、駅がありますよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "まっすぐこの道を行けば、駅があります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この道をまっすぐに行けば、駅があります。",
+            "kind": "valid"
           }
         ]
       }
@@ -16891,7 +16967,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nara": {
