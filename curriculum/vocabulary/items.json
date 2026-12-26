@@ -1534,57 +1534,42 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "私は毎日日本語を勉強します。",
-          "english": "I study Japanese every day.",
+          "japanese": "「ありがとう」は日本語です。",
+          "english": "\"Arigatou\" is Japanese.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
-            "mainichi",
-            "nihongo",
-            "benkyou-suru"
+            "arigatou",
+            "nihongo"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "mainichi",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "arigatou",
+              "start": 1,
+              "end": 6
             },
             {
               "vocabulary_slug": "nihongo",
-              "start": 4,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "benkyou-suru",
               "start": 8,
-              "end": 13,
-              "surface_form": "勉強します",
-              "inflection": "masu"
+              "end": 11
             }
           ],
-          "furigana": "私[わたし]は毎[まい]日[にち]日本[にほん]語[ご]を勉[べん]強[きょう]します。"
+          "furigana": "「ありがとう」は日本[にほん]語[ご]です。"
         },
         {
-          "japanese": "先生は日本語で話しました。",
-          "english": "The teacher spoke in Japanese.",
+          "japanese": "それは日本語ですか。",
+          "english": "Is that Japanese?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "sensei",
-            "nihongo",
-            "hanasu-v"
+            "sore",
+            "nihongo"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sensei",
+              "vocabulary_slug": "sore",
               "start": 0,
               "end": 2
             },
@@ -1592,44 +1577,43 @@
               "vocabulary_slug": "nihongo",
               "start": 3,
               "end": 6
-            },
-            {
-              "vocabulary_slug": "hanasu-v",
-              "start": 7,
-              "end": 12,
-              "surface_form": "話しました",
-              "inflection": "masu"
             }
           ],
-          "furigana": "先[せん]生[せい]は日本[にほん]語[ご]で話[はな]しました。"
+          "furigana": "それは日本[にほん]語[ご]ですか。"
         },
         {
-          "japanese": "彼女は日本語が上手です。",
-          "english": "She is good at Japanese.",
+          "japanese": "すみません、日本語の本、ください。",
+          "english": "Excuse me, a Japanese book, please.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kanojo",
+            "sumimasen",
             "nihongo",
-            "jouzu"
+            "hon",
+            "v-kudasai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kanojo",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 2
+              "end": 5
             },
             {
               "vocabulary_slug": "nihongo",
-              "start": 3,
-              "end": 6
+              "start": 6,
+              "end": 9
             },
             {
-              "vocabulary_slug": "jouzu",
-              "start": 7,
-              "end": 9
+              "vocabulary_slug": "hon",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 12,
+              "end": 16
             }
           ],
-          "furigana": "彼[かの]女[じょ]は日本[にほん]語[ご]が上手[じょうず]です。"
+          "furigana": "すみません、日本[にほん]語[ご]の本[ほん]、ください。"
         }
       ],
       "level": 1
@@ -1671,62 +1655,72 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "あれは猫です。",
-          "english": "That over there is a cat.",
+          "japanese": "すみません、あれは何ですか。",
+          "english": "Excuse me, what is that over there?",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "sumimasen",
             "are",
-            "neko"
+            "nan"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "are",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 2
+              "end": 5
             },
             {
-              "vocabulary_slug": "neko",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "are",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "nan",
+              "start": 9,
+              "end": 10
             }
           ],
-          "furigana": "あれは猫[ねこ]です。"
+          "furigana": "すみません、あれは何[なん]ですか。"
         },
         {
-          "japanese": "あれを買います。",
-          "english": "I'll buy that over there.",
+          "japanese": "「それですか」「いいえ、あれです」",
+          "english": "\"That one?\" \"No, the one way over there.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "are",
-            "kau-v"
+            "sore",
+            "iie",
+            "are"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "are",
-              "start": 0,
-              "end": 2
+              "vocabulary_slug": "sore",
+              "start": 1,
+              "end": 3
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 3,
-              "end": 7,
-              "surface_form": "買います",
-              "inflection": "masu"
+              "vocabulary_slug": "iie",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "are",
+              "start": 12,
+              "end": 14
             }
           ],
-          "furigana": "あれを買[か]います。"
+          "furigana": "「それですか」「いいえ、あれです」"
         },
         {
-          "japanese": "あれはおいしいです。",
-          "english": "That over there is delicious.",
+          "japanese": "あれはレストランです。",
+          "english": "That place over there is a restaurant.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "are",
-            "oishii"
+            "resutoran"
           ],
           "word_spans": [
             {
@@ -1735,12 +1729,12 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "oishii",
+              "vocabulary_slug": "resutoran",
               "start": 3,
-              "end": 7
+              "end": 8
             }
           ],
-          "furigana": "あれはおいしいです。"
+          "furigana": "あれはレストランです。"
         }
       ],
       "level": 1
@@ -1769,88 +1763,92 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "毎朝パンを食べます。",
-          "english": "I eat bread every morning.",
+          "japanese": "パン、ください。",
+          "english": "Some bread, please.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "maiasa",
             "pan",
-            "taberu"
+            "v-kudasai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "maiasa",
+              "vocabulary_slug": "pan",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "pan",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 5,
-              "end": 9,
-              "surface_form": "食べます",
-              "inflection": "masu"
+              "vocabulary_slug": "v-kudasai",
+              "start": 3,
+              "end": 7
             }
           ],
-          "furigana": "毎[まい]朝[あさ]パンを食[た]べます。"
+          "furigana": "パン、ください。"
         },
         {
-          "japanese": "このパンはおいしいです。",
-          "english": "This bread is delicious.",
+          "japanese": "「これは本ですか」「いいえ、パンです」",
+          "english": "\"Is this a book?\" \"No, it's bread.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kono",
-            "pan",
-            "oishii"
+            "kore",
+            "hon",
+            "iie",
+            "pan"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "kore",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "pan",
+              "start": 14,
+              "end": 16
+            }
+          ],
+          "furigana": "「これは本[ほん]ですか」「いいえ、パンです」"
+        },
+        {
+          "japanese": "それは私のパンです。",
+          "english": "That's my bread.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sore",
+            "watashi",
+            "pan"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "pan",
-              "start": 2,
+              "vocabulary_slug": "watashi",
+              "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "oishii",
-              "start": 5,
-              "end": 9
-            }
-          ],
-          "furigana": "このパンはおいしいです。"
-        },
-        {
-          "japanese": "パンはいくらですか。",
-          "english": "How much is the bread?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "pan",
-            "ikura"
-          ],
-          "word_spans": [
-            {
               "vocabulary_slug": "pan",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "ikura",
-              "start": 3,
-              "end": 6
+              "start": 5,
+              "end": 7
             }
           ],
-          "furigana": "パンはいくらですか。"
+          "furigana": "それは私[わたし]のパンです。"
         }
       ],
       "level": 1
@@ -1879,7 +1877,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -1911,13 +1909,46 @@
           "furigana": "これは私[わたし]のペンです。"
         },
         {
-          "japanese": "ペンで紙に書きます。",
-          "english": "I write on paper with a pen.",
+          "japanese": "「はい、何ですか」「ペン、ください」",
+          "english": "\"Yes, what is it?\" \"A pen, please.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "hai",
+            "nan",
             "pen",
-            "kami-paper",
-            "kaku"
+            "v-kudasai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hai",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "nan",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "pen",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 13,
+              "end": 17
+            }
+          ],
+          "furigana": "「はい、何[なん]ですか」「ペン、ください」"
+        },
+        {
+          "japanese": "ペンです。ありがとう。",
+          "english": "Here's your pen. Thank you.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "pen",
+            "arigatou"
           ],
           "word_spans": [
             {
@@ -1926,49 +1957,12 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "kami-paper",
-              "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "kaku",
+              "vocabulary_slug": "arigatou",
               "start": 5,
-              "end": 9,
-              "surface_form": "書きます",
-              "inflection": "masu"
+              "end": 10
             }
           ],
-          "furigana": "ペンで紙[かみ]に書[か]きます。"
-        },
-        {
-          "japanese": "コンビニでペンを買った。",
-          "english": "I bought a pen at the convenience store.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "konbini",
-            "pen",
-            "kau-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "konbini",
-              "start": 0,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "pen",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 8,
-              "end": 11,
-              "surface_form": "買った",
-              "inflection": "ta"
-            }
-          ],
-          "furigana": "コンビニでペンを買[か]った。"
+          "furigana": "ペンです。ありがとう。"
         }
       ],
       "level": 1
@@ -1997,90 +1991,92 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "かばんはどこですか。",
-          "english": "Where is the bag?",
+          "japanese": "あなたのかばんはこれですか。",
+          "english": "Is this your bag?",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "anata",
             "kaban",
-            "doko"
+            "kore"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kaban",
+              "vocabulary_slug": "anata",
               "start": 0,
               "end": 3
             },
             {
-              "vocabulary_slug": "doko",
+              "vocabulary_slug": "kaban",
               "start": 4,
-              "end": 6
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kore",
+              "start": 8,
+              "end": 10
             }
           ],
-          "furigana": "かばんはどこですか。"
+          "furigana": "あなたのかばんはこれですか。"
         },
         {
-          "japanese": "彼女のかばんを見ました。",
-          "english": "I saw her bag.",
+          "japanese": "田中さん、それ、かばんですか。",
+          "english": "Tanaka, is that a bag?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kanojo",
-            "kaban",
-            "miru-v"
+            "sore",
+            "kaban"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kanojo",
-              "start": 0,
-              "end": 2
+              "vocabulary_slug": "sore",
+              "start": 5,
+              "end": 7
             },
             {
               "vocabulary_slug": "kaban",
-              "start": 3,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 7,
-              "end": 11,
-              "surface_form": "見ました",
-              "inflection": "masu"
+              "start": 8,
+              "end": 11
             }
           ],
-          "furigana": "彼[かの]女[じょ]のかばんを見[み]ました。"
+          "furigana": "田中[たなか]さん、それ、かばんですか。"
         },
         {
-          "japanese": "スーパーでかばんを買います。",
-          "english": "I'll buy a bag at the supermarket.",
+          "japanese": "「これですか」「いいえ、かばんはあれです」",
+          "english": "\"This one?\" \"No, the bag is that one over there.\"",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "suupaa",
+            "kore",
+            "iie",
             "kaban",
-            "kau-v"
+            "are"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "suupaa",
-              "start": 0,
-              "end": 4
+              "vocabulary_slug": "kore",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 8,
+              "end": 11
             },
             {
               "vocabulary_slug": "kaban",
-              "start": 5,
-              "end": 8
+              "start": 12,
+              "end": 15
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 9,
-              "end": 13,
-              "surface_form": "買います",
-              "inflection": "masu"
+              "vocabulary_slug": "are",
+              "start": 16,
+              "end": 18
             }
           ],
-          "furigana": "スーパーでかばんを買[か]います。"
+          "furigana": "「これですか」「いいえ、かばんはあれです」"
         }
       ],
       "level": 1
@@ -2113,96 +2109,80 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "今、テレビを見ています。",
-          "english": "I'm watching TV right now.",
+          "japanese": "テレビは日本語ですか。",
+          "english": "Is the TV in Japanese?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "ima",
             "terebi",
-            "miru-v"
+            "nihongo"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ima",
-              "start": 0,
-              "end": 1
-            },
-            {
               "vocabulary_slug": "terebi",
-              "start": 2,
-              "end": 5
+              "start": 0,
+              "end": 3
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 6,
-              "end": 8,
-              "surface_form": "見て",
-              "inflection": "te"
+              "vocabulary_slug": "nihongo",
+              "start": 4,
+              "end": 7
             }
           ],
-          "furigana": "今[いま]、テレビを見[み]ています。"
+          "furigana": "テレビは日本[にほん]語[ご]ですか。"
         },
         {
-          "japanese": "このテレビは安いです。",
-          "english": "This TV is cheap.",
+          "japanese": "「ラジオですか」「いいえ、テレビです」",
+          "english": "\"Is that the radio?\" \"No, it's the TV.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kono",
-            "terebi",
-            "yasui-adj"
+            "rajio",
+            "iie",
+            "terebi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
-              "start": 0,
-              "end": 2
+              "vocabulary_slug": "rajio",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 9,
+              "end": 12
             },
             {
               "vocabulary_slug": "terebi",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "yasui-adj",
-              "start": 6,
-              "end": 8
+              "start": 13,
+              "end": 16
             }
           ],
-          "furigana": "このテレビは安[やす]いです。"
+          "furigana": "「ラジオですか」「いいえ、テレビです」"
         },
         {
-          "japanese": "妹はテレビを買いました。",
-          "english": "My little sister bought a TV.",
+          "japanese": "テレビ、ありがとう。",
+          "english": "Thanks for the TV.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "imouto",
             "terebi",
-            "kau-v"
+            "arigatou"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "imouto",
-              "start": 0,
-              "end": 1
-            },
-            {
               "vocabulary_slug": "terebi",
-              "start": 2,
-              "end": 5
+              "start": 0,
+              "end": 3
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 6,
-              "end": 11,
-              "surface_form": "買いました",
-              "inflection": "masu"
+              "vocabulary_slug": "arigatou",
+              "start": 4,
+              "end": 9
             }
           ],
-          "furigana": "妹[いもうと]はテレビを買[か]いました。"
+          "furigana": "テレビ、ありがとう。"
         }
       ],
       "level": 1
@@ -2239,90 +2219,74 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "トイレに行きます。",
-          "english": "I'm going to the toilet.",
+          "japanese": "すみません、あれはトイレですか。",
+          "english": "Excuse me, is that the toilet over there?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "toire",
-            "iku-v"
+            "sumimasen",
+            "are",
+            "toire"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "are",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "toire",
+              "start": 9,
+              "end": 12
+            }
+          ],
+          "furigana": "すみません、あれはトイレですか。"
+        },
+        {
+          "japanese": "「山田さんは？」「トイレです」",
+          "english": "\"Where's Yamada?\" \"In the bathroom.\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "toire"
           ],
           "word_spans": [
             {
               "vocabulary_slug": "toire",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 4,
-              "end": 8,
-              "surface_form": "行きます",
-              "inflection": "masu"
+              "start": 9,
+              "end": 12
             }
           ],
-          "furigana": "トイレに行[い]きます。"
+          "furigana": "「山田[やまだ]さんは？」「トイレです」"
         },
         {
-          "japanese": "このトイレを使います。",
-          "english": "I'll use this toilet.",
-          "sort_order": 1,
+          "japanese": "それはトイレではありません。",
+          "english": "That is not a toilet.",
+          "sort_order": 2,
           "vocabulary_slugs": [
-            "kono",
-            "toire",
-            "tsukau"
+            "sore",
+            "toire"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "sore",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "toire",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "tsukau",
-              "start": 6,
-              "end": 10,
-              "surface_form": "使います",
-              "inflection": "masu"
+              "start": 3,
+              "end": 6
             }
           ],
-          "furigana": "このトイレを使[つか]います。"
-        },
-        {
-          "japanese": "駅のトイレはあそこです。",
-          "english": "The station toilet is over there.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "eki",
-            "toire",
-            "asoko"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "eki",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "toire",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "asoko",
-              "start": 6,
-              "end": 9
-            }
-          ],
-          "furigana": "駅[えき]のトイレはあそこです。"
+          "furigana": "それはトイレではありません。"
         }
       ],
       "level": 1
@@ -2351,96 +2315,86 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "毎朝ラジオを聞きます。",
-          "english": "I listen to the radio every morning.",
+          "japanese": "これはテレビですか、ラジオですか。",
+          "english": "Is this a TV or a radio?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "maiasa",
-            "rajio",
-            "kiku-v"
+            "kore",
+            "terebi",
+            "rajio"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "maiasa",
+              "vocabulary_slug": "kore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "rajio",
-              "start": 2,
-              "end": 5
+              "vocabulary_slug": "terebi",
+              "start": 3,
+              "end": 6
             },
             {
-              "vocabulary_slug": "kiku-v",
-              "start": 6,
-              "end": 10,
-              "surface_form": "聞きます",
-              "inflection": "masu"
+              "vocabulary_slug": "rajio",
+              "start": 10,
+              "end": 13
             }
           ],
-          "furigana": "毎[まい]朝[あさ]ラジオを聞[き]きます。"
+          "furigana": "これはテレビですか、ラジオですか。"
         },
         {
-          "japanese": "このラジオは安いです。",
-          "english": "This radio is cheap.",
+          "japanese": "こんにちは。日本語ラジオです。",
+          "english": "Hello, this is Japanese Radio.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kono",
-            "rajio",
-            "yasui-adj"
+            "konnichiwa",
+            "nihongo",
+            "rajio"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "konnichiwa",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "rajio",
-              "start": 2,
               "end": 5
             },
             {
-              "vocabulary_slug": "yasui-adj",
+              "vocabulary_slug": "nihongo",
               "start": 6,
-              "end": 8
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "rajio",
+              "start": 9,
+              "end": 12
             }
           ],
-          "furigana": "このラジオは安[やす]いです。"
+          "furigana": "こんにちは。日本[にほん]語[ご]ラジオです。"
         },
         {
-          "japanese": "店でラジオを買いました。",
-          "english": "I bought a radio at the store.",
+          "japanese": "田中さんのラジオはあれです。",
+          "english": "Tanaka's radio is that one over there.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "mise",
             "rajio",
-            "kau-v"
+            "are"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "mise",
-              "start": 0,
-              "end": 1
-            },
-            {
               "vocabulary_slug": "rajio",
-              "start": 2,
-              "end": 5
+              "start": 5,
+              "end": 8
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 6,
-              "end": 11,
-              "surface_form": "買いました",
-              "inflection": "masu"
+              "vocabulary_slug": "are",
+              "start": 9,
+              "end": 11
             }
           ],
-          "furigana": "店[みせ]でラジオを買[か]いました。"
+          "furigana": "田中[たなか]さんのラジオはあれです。"
         }
       ],
       "level": 1
@@ -2469,47 +2423,17 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "コンビニでボールペンを買います。",
-          "english": "I'll buy a ballpoint pen at the convenience store.",
+          "japanese": "私のペンはボールペンです。",
+          "english": "My pen is a ballpoint.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "konbini",
-            "booru-pen",
-            "kau-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "konbini",
-              "start": 0,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "booru-pen",
-              "start": 5,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 11,
-              "end": 15,
-              "surface_form": "買います",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "コンビニでボールペンを買[か]います。"
-        },
-        {
-          "japanese": "私はボールペンで書きます。",
-          "english": "I write with a ballpoint pen.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
             "watashi",
-            "booru-pen",
-            "kaku"
+            "pen",
+            "booru-pen"
           ],
           "word_spans": [
             {
@@ -2518,47 +2442,79 @@
               "end": 1
             },
             {
-              "vocabulary_slug": "booru-pen",
+              "vocabulary_slug": "pen",
               "start": 2,
-              "end": 7
+              "end": 4
             },
             {
-              "vocabulary_slug": "kaku",
-              "start": 8,
-              "end": 12,
-              "surface_form": "書きます",
-              "inflection": "masu"
+              "vocabulary_slug": "booru-pen",
+              "start": 5,
+              "end": 10
             }
           ],
-          "furigana": "私[わたし]はボールペンで書[か]きます。"
+          "furigana": "私[わたし]のペンはボールペンです。"
         },
         {
-          "japanese": "そのボールペンは安いです。",
-          "english": "That ballpoint pen is cheap.",
-          "sort_order": 2,
+          "japanese": "「あなたのボールペンですか」「はい、そうです」",
+          "english": "\"Is this your ballpoint pen?\" \"Yes, it is.\"",
+          "sort_order": 1,
           "vocabulary_slugs": [
-            "sono",
+            "anata",
             "booru-pen",
-            "yasui-adj"
+            "hai",
+            "v-soudesu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sono",
+              "vocabulary_slug": "anata",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "booru-pen",
+              "start": 5,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hai",
+              "start": 15,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "v-soudesu",
+              "start": 18,
+              "end": 22
+            }
+          ],
+          "furigana": "「あなたのボールペンですか」「はい、そうです」"
+        },
+        {
+          "japanese": "これは日本のボールペンです。",
+          "english": "This is a ballpoint pen from Japan.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kore",
+            "nihon",
+            "booru-pen"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "booru-pen",
-              "start": 2,
-              "end": 7
+              "vocabulary_slug": "nihon",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "yasui-adj",
-              "start": 8,
-              "end": 10
+              "vocabulary_slug": "booru-pen",
+              "start": 6,
+              "end": 11
             }
           ],
-          "furigana": "そのボールペンは安[やす]いです。"
+          "furigana": "これは日本[にほん]のボールペンです。"
         }
       ],
       "level": 1

@@ -1087,34 +1087,36 @@
   "are": {
     "example_sentences": [
       {
-        "japanese": "あれは猫です。",
-        "english": "That over there is a cat.",
+        "japanese": "すみません、あれは何ですか。",
+        "english": "Excuse me, what is that over there?",
         "vocabulary_slugs": [
+          "sumimasen",
           "are",
-          "neko"
+          "nan"
         ]
       },
       {
-        "japanese": "あれを買います。",
-        "english": "I'll buy that over there.",
+        "japanese": "「それですか」「いいえ、あれです」",
+        "english": "\"That one?\" \"No, the one way over there.\"",
         "vocabulary_slugs": [
-          "are",
-          "kau-v"
+          "sore",
+          "iie",
+          "are"
         ]
       },
       {
-        "japanese": "あれはおいしいです。",
-        "english": "That over there is delicious.",
+        "japanese": "あれはレストランです。",
+        "english": "That place over there is a restaurant.",
         "vocabulary_slugs": [
           "are",
-          "oishii"
+          "resutoran"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "arigatou": {
@@ -2377,37 +2379,38 @@
   "booru-pen": {
     "example_sentences": [
       {
-        "japanese": "コンビニでボールペンを買います。",
-        "english": "I'll buy a ballpoint pen at the convenience store.",
-        "vocabulary_slugs": [
-          "konbini",
-          "booru-pen",
-          "kau-v"
-        ]
-      },
-      {
-        "japanese": "私はボールペンで書きます。",
-        "english": "I write with a ballpoint pen.",
+        "japanese": "私のペンはボールペンです。",
+        "english": "My pen is a ballpoint.",
         "vocabulary_slugs": [
           "watashi",
-          "booru-pen",
-          "kaku"
+          "pen",
+          "booru-pen"
         ]
       },
       {
-        "japanese": "そのボールペンは安いです。",
-        "english": "That ballpoint pen is cheap.",
+        "japanese": "「あなたのボールペンですか」「はい、そうです」",
+        "english": "\"Is this your ballpoint pen?\" \"Yes, it is.\"",
         "vocabulary_slugs": [
-          "sono",
+          "anata",
           "booru-pen",
-          "yasui-adj"
+          "hai",
+          "v-soudesu"
+        ]
+      },
+      {
+        "japanese": "これは日本のボールペンです。",
+        "english": "This is a ballpoint pen from Japan.",
+        "vocabulary_slugs": [
+          "kore",
+          "nihon",
+          "booru-pen"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "boueki": {
@@ -12255,36 +12258,37 @@
   "kaban": {
     "example_sentences": [
       {
-        "japanese": "かばんはどこですか。",
-        "english": "Where is the bag?",
+        "japanese": "あなたのかばんはこれですか。",
+        "english": "Is this your bag?",
         "vocabulary_slugs": [
+          "anata",
           "kaban",
-          "doko"
+          "kore"
         ]
       },
       {
-        "japanese": "彼女のかばんを見ました。",
-        "english": "I saw her bag.",
+        "japanese": "田中さん、それ、かばんですか。",
+        "english": "Tanaka, is that a bag?",
         "vocabulary_slugs": [
-          "kanojo",
-          "kaban",
-          "miru-v"
+          "sore",
+          "kaban"
         ]
       },
       {
-        "japanese": "スーパーでかばんを買います。",
-        "english": "I'll buy a bag at the supermarket.",
+        "japanese": "「これですか」「いいえ、かばんはあれです」",
+        "english": "\"This one?\" \"No, the bag is that one over there.\"",
         "vocabulary_slugs": [
-          "suupaa",
+          "kore",
+          "iie",
           "kaban",
-          "kau-v"
+          "are"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kado": {
@@ -23699,38 +23703,36 @@
   "nihongo": {
     "example_sentences": [
       {
-        "japanese": "私は毎日日本語を勉強します。",
-        "english": "I study Japanese every day.",
+        "japanese": "「ありがとう」は日本語です。",
+        "english": "\"Arigatou\" is Japanese.",
         "vocabulary_slugs": [
-          "watashi",
-          "mainichi",
-          "nihongo",
-          "benkyou-suru"
+          "arigatou",
+          "nihongo"
         ]
       },
       {
-        "japanese": "先生は日本語で話しました。",
-        "english": "The teacher spoke in Japanese.",
+        "japanese": "それは日本語ですか。",
+        "english": "Is that Japanese?",
         "vocabulary_slugs": [
-          "sensei",
-          "nihongo",
-          "hanasu-v"
+          "sore",
+          "nihongo"
         ]
       },
       {
-        "japanese": "彼女は日本語が上手です。",
-        "english": "She is good at Japanese.",
+        "japanese": "すみません、日本語の本、ください。",
+        "english": "Excuse me, a Japanese book, please.",
         "vocabulary_slugs": [
-          "kanojo",
+          "sumimasen",
           "nihongo",
-          "jouzu"
+          "hon",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "niku": {
@@ -26690,36 +26692,37 @@
   "pan": {
     "example_sentences": [
       {
-        "japanese": "毎朝パンを食べます。",
-        "english": "I eat bread every morning.",
+        "japanese": "パン、ください。",
+        "english": "Some bread, please.",
         "vocabulary_slugs": [
-          "maiasa",
           "pan",
-          "taberu"
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "このパンはおいしいです。",
-        "english": "This bread is delicious.",
+        "japanese": "「これは本ですか」「いいえ、パンです」",
+        "english": "\"Is this a book?\" \"No, it's bread.\"",
         "vocabulary_slugs": [
-          "kono",
-          "pan",
-          "oishii"
+          "kore",
+          "hon",
+          "iie",
+          "pan"
         ]
       },
       {
-        "japanese": "パンはいくらですか。",
-        "english": "How much is the bread?",
+        "japanese": "それは私のパンです。",
+        "english": "That's my bread.",
         "vocabulary_slugs": [
-          "pan",
-          "ikura"
+          "sore",
+          "watashi",
+          "pan"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "pasokon": {
@@ -26771,28 +26774,28 @@
         ]
       },
       {
-        "japanese": "ペンで紙に書きます。",
-        "english": "I write on paper with a pen.",
+        "japanese": "「はい、何ですか」「ペン、ください」",
+        "english": "\"Yes, what is it?\" \"A pen, please.\"",
         "vocabulary_slugs": [
+          "hai",
+          "nan",
           "pen",
-          "kami-paper",
-          "kaku"
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "コンビニでペンを買った。",
-        "english": "I bought a pen at the convenience store.",
+        "japanese": "ペンです。ありがとう。",
+        "english": "Here's your pen. Thank you.",
         "vocabulary_slugs": [
-          "konbini",
           "pen",
-          "kau-v"
+          "arigatou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "raamen": {
@@ -26947,37 +26950,36 @@
   "rajio": {
     "example_sentences": [
       {
-        "japanese": "毎朝ラジオを聞きます。",
-        "english": "I listen to the radio every morning.",
+        "japanese": "これはテレビですか、ラジオですか。",
+        "english": "Is this a TV or a radio?",
         "vocabulary_slugs": [
-          "maiasa",
-          "rajio",
-          "kiku-v"
+          "kore",
+          "terebi",
+          "rajio"
         ]
       },
       {
-        "japanese": "このラジオは安いです。",
-        "english": "This radio is cheap.",
+        "japanese": "こんにちは。日本語ラジオです。",
+        "english": "Hello, this is Japanese Radio.",
         "vocabulary_slugs": [
-          "kono",
-          "rajio",
-          "yasui-adj"
+          "konnichiwa",
+          "nihongo",
+          "rajio"
         ]
       },
       {
-        "japanese": "店でラジオを買いました。",
-        "english": "I bought a radio at the store.",
+        "japanese": "田中さんのラジオはあれです。",
+        "english": "Tanaka's radio is that one over there.",
         "vocabulary_slugs": [
-          "mise",
           "rajio",
-          "kau-v"
+          "are"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "rei": {
@@ -33735,37 +33737,35 @@
   "terebi": {
     "example_sentences": [
       {
-        "japanese": "今、テレビを見ています。",
-        "english": "I'm watching TV right now.",
+        "japanese": "テレビは日本語ですか。",
+        "english": "Is the TV in Japanese?",
         "vocabulary_slugs": [
-          "ima",
           "terebi",
-          "miru-v"
+          "nihongo"
         ]
       },
       {
-        "japanese": "このテレビは安いです。",
-        "english": "This TV is cheap.",
+        "japanese": "「ラジオですか」「いいえ、テレビです」",
+        "english": "\"Is that the radio?\" \"No, it's the TV.\"",
         "vocabulary_slugs": [
-          "kono",
-          "terebi",
-          "yasui-adj"
+          "rajio",
+          "iie",
+          "terebi"
         ]
       },
       {
-        "japanese": "妹はテレビを買いました。",
-        "english": "My little sister bought a TV.",
+        "japanese": "テレビ、ありがとう。",
+        "english": "Thanks for the TV.",
         "vocabulary_slugs": [
-          "imouto",
           "terebi",
-          "kau-v"
+          "arigatou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tesuto": {
@@ -34049,36 +34049,34 @@
   "toire": {
     "example_sentences": [
       {
-        "japanese": "トイレに行きます。",
-        "english": "I'm going to the toilet.",
+        "japanese": "すみません、あれはトイレですか。",
+        "english": "Excuse me, is that the toilet over there?",
         "vocabulary_slugs": [
-          "toire",
-          "iku-v"
+          "sumimasen",
+          "are",
+          "toire"
         ]
       },
       {
-        "japanese": "このトイレを使います。",
-        "english": "I'll use this toilet.",
+        "japanese": "「山田さんは？」「トイレです」",
+        "english": "\"Where's Yamada?\" \"In the bathroom.\"",
         "vocabulary_slugs": [
-          "kono",
-          "toire",
-          "tsukau"
+          "toire"
         ]
       },
       {
-        "japanese": "駅のトイレはあそこです。",
-        "english": "The station toilet is over there.",
+        "japanese": "それはトイレではありません。",
+        "english": "That is not a toilet.",
         "vocabulary_slugs": [
-          "eki",
-          "toire",
-          "asoko"
+          "sore",
+          "toire"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tokei": {
