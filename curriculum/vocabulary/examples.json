@@ -226,42 +226,41 @@
   "aida": {
     "example_sentences": [
       {
-        "japanese": "授業の間、静かに座っていました。",
-        "english": "I sat quietly during class.",
+        "japanese": "トイレはあの二つのドアの間です。",
+        "english": "The toilet is between those two doors.",
         "vocabulary_slugs": [
-          "jugyou",
-          "aida",
-          "shizuka",
-          "suwaru"
+          "toire",
+          "ano",
+          "futatsu",
+          "doa",
+          "aida"
         ]
       },
       {
-        "japanese": "友達を待っている間に、コーヒーを飲みました。",
-        "english": "While I was waiting for my friend, I drank some coffee.",
+        "japanese": "先生がいる間は、テレビを見ません。",
+        "english": "We don't watch TV while the teacher is here.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "matsu",
+          "sensei",
+          "iru-exist",
           "aida",
-          "koohii",
-          "nomu-v"
+          "terebi",
+          "miru-v"
         ]
       },
       {
-        "japanese": "朝と晩の間に、宿題をしました。",
-        "english": "I did my homework sometime between morning and evening.",
+        "japanese": "「ペンは？」「あ、本の間です！」",
+        "english": "\"Where's the pen?\" \"Oh, it's between the pages of the book!\"",
         "vocabulary_slugs": [
-          "asa",
-          "ban",
-          "aida",
-          "shukudai",
-          "suru"
+          "pen",
+          "hon",
+          "aida"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "aisukuriimu": {
@@ -3777,28 +3776,29 @@
         ]
       },
       {
-        "japanese": "誰が学校に行きますか？",
-        "english": "Who is going to school?",
+        "japanese": "これは誰のコーヒーですか。",
+        "english": "Whose coffee is this?",
         "vocabulary_slugs": [
+          "kore",
           "dare",
-          "gakkou-v",
-          "iku-v"
+          "koohii"
         ]
       },
       {
-        "japanese": "明日は誰と会いますか？",
-        "english": "Who are you meeting tomorrow?",
+        "japanese": "誰がこの本を書きましたか。",
+        "english": "Who wrote this book?",
         "vocabulary_slugs": [
-          "ashita",
           "dare",
-          "au"
+          "kono",
+          "hon",
+          "kaku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dashi": {
@@ -7837,17 +7837,17 @@
         ]
       },
       {
-        "japanese": "来週、あそこで話しましょう。",
-        "english": "Let's talk over there next week.",
+        "japanese": "じゃあ、日本語を話しましょう！",
+        "english": "All right, let's speak Japanese!",
         "vocabulary_slugs": [
-          "raishuu",
-          "asoko",
+          "v-jaa",
+          "nihongo",
           "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -11727,28 +11727,30 @@
         ]
       },
       {
-        "japanese": "二時間待ちました。",
-        "english": "I waited for two hours.",
+        "japanese": "テレビを三時間見ました！",
+        "english": "I watched TV for three hours!",
         "vocabulary_slugs": [
-          "ni-v",
+          "terebi",
+          "san-v",
           "jikan",
-          "matsu"
+          "miru-v"
         ]
       },
       {
-        "japanese": "友達と遊ぶ時間があります。",
-        "english": "I have time to hang out with friends.",
+        "japanese": "はい、時間です。ノートをください。",
+        "english": "Okay, time's up. Notebooks, please.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "asobu",
-          "jikan"
+          "hai",
+          "jikan",
+          "nooto",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "jikan-counter": {
@@ -18839,42 +18841,38 @@
   "machigaeru": {
     "example_sentences": [
       {
-        "japanese": "電車を間違えて、知らない町に行ってしまいました。",
-        "english": "I got on the wrong train and ended up in a town I didn't know.",
+        "japanese": "すみません、かばんを間違えました。",
+        "english": "Sorry, I took the wrong bag.",
         "vocabulary_slugs": [
-          "densha",
-          "machigaeru",
-          "shiru",
-          "machi-v",
-          "iku-v"
-        ]
-      },
-      {
-        "japanese": "喫茶店の店員は、いつも私の名前を間違えます。",
-        "english": "The clerk at the coffee shop always gets my name wrong.",
-        "vocabulary_slugs": [
-          "kissaten",
-          "ten-in",
-          "itsumo",
-          "watashi",
-          "namae",
+          "sumimasen",
+          "kaban",
           "machigaeru"
         ]
       },
       {
-        "japanese": "塩と砂糖を間違えないでください。",
-        "english": "Please don't mix up the salt and the sugar.",
+        "japanese": "これ、どこを間違えましたか。",
+        "english": "Where did I go wrong on this?",
         "vocabulary_slugs": [
-          "shio",
-          "satou",
+          "kore",
+          "doko",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "今日、先生の名前を間違えました。",
+        "english": "I got the teacher's name wrong today.",
+        "vocabulary_slugs": [
+          "kyou",
+          "sensei",
+          "namae",
           "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "machigau": {
@@ -25634,27 +25632,28 @@
         ]
       },
       {
-        "japanese": "先生、質問をお願いします。",
-        "english": "Teacher, I have a question, please.",
+        "japanese": "はじめまして。よろしくお願いします。",
+        "english": "Nice to meet you. I look forward to getting to know you.",
         "vocabulary_slugs": [
-          "sensei",
-          "shitsumon-suru",
+          "hajimemashite",
+          "yoroshiku",
           "onegaishimasu"
         ]
       },
       {
-        "japanese": "領収書をお願いします。",
-        "english": "A receipt, please.",
+        "japanese": "ここ、名前をお願いします。",
+        "english": "Your name here, please.",
         "vocabulary_slugs": [
-          "ryoushuusho",
+          "koko",
+          "namae",
           "onegaishimasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ongaku": {
@@ -26991,36 +26990,39 @@
   "raishuu": {
     "example_sentences": [
       {
-        "japanese": "来週友達に会います。",
-        "english": "I'll meet a friend next week.",
+        "japanese": "来週は先生がいません。",
+        "english": "Our teacher is away next week.",
         "vocabulary_slugs": [
           "raishuu",
-          "tomodachi",
-          "au"
+          "sensei",
+          "iru-exist"
         ]
       },
       {
-        "japanese": "来週映画を見ます。",
-        "english": "I'll watch a movie next week.",
+        "japanese": "いいレストランがあります。来週行きませんか。",
+        "english": "There's a good restaurant. Want to go next week?",
         "vocabulary_slugs": [
+          "ii",
+          "resutoran",
+          "aru",
           "raishuu",
-          "eiga",
-          "miru-v"
+          "iku-v"
         ]
       },
       {
-        "japanese": "来週は忙しいです。",
-        "english": "I'm busy next week.",
+        "japanese": "来週、テレビが来ます！",
+        "english": "Our TV is coming next week!",
         "vocabulary_slugs": [
           "raishuu",
-          "isogashii"
+          "terebi",
+          "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "rajio": {
@@ -48814,6 +48816,80 @@
           "v-toki",
           "doumo",
           "arigatou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chigau": {
+    "example_sentences": [
+      {
+        "japanese": "この二つ、どこが違いますか。",
+        "english": "What's the difference between these two?",
+        "vocabulary_slugs": [
+          "kono",
+          "futatsu",
+          "doko",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "「トイレはここですか」「違います！」",
+        "english": "\"Is this the toilet?\" \"No, it isn't!\"",
+        "vocabulary_slugs": [
+          "toire",
+          "koko",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "今日は違う先生が来ました。",
+        "english": "A different teacher came today.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-chigau",
+          "sensei",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dareka": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、誰かいますか。",
+        "english": "Excuse me, is anyone there?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-dareka",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "誰か、水をください！",
+        "english": "Somebody, give me some water, please!",
+        "vocabulary_slugs": [
+          "v-dareka",
+          "mizu",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "あ、誰かのカメラがあります。",
+        "english": "Oh, someone's camera is here.",
+        "vocabulary_slugs": [
+          "v-dareka",
+          "kamera",
+          "aru"
         ]
       }
     ],

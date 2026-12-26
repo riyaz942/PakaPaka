@@ -12020,17 +12020,17 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "来週友達に会います。",
-          "english": "I'll meet a friend next week.",
+          "japanese": "来週は先生がいません。",
+          "english": "Our teacher is away next week.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "raishuu",
-            "tomodachi",
-            "au"
+            "sensei",
+            "iru-exist"
           ],
           "word_spans": [
             {
@@ -12039,57 +12039,72 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "tomodachi",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "sensei",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "au",
-              "start": 5,
-              "end": 9,
-              "surface_form": "会います",
+              "vocabulary_slug": "iru-exist",
+              "start": 6,
+              "end": 10,
+              "surface_form": "いません",
               "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]週[しゅう]友[とも]達[だち]に会[あ]います。"
+          "furigana": "来[らい]週[しゅう]は先[せん]生[せい]がいません。"
         },
         {
-          "japanese": "来週映画を見ます。",
-          "english": "I'll watch a movie next week.",
+          "japanese": "いいレストランがあります。来週行きませんか。",
+          "english": "There's a good restaurant. Want to go next week?",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "ii",
+            "resutoran",
+            "aru",
             "raishuu",
-            "eiga",
-            "miru-v"
+            "iku-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "raishuu",
+              "vocabulary_slug": "ii",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "eiga",
+              "vocabulary_slug": "resutoran",
               "start": 2,
-              "end": 4
+              "end": 7
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 5,
-              "end": 8,
-              "surface_form": "見ます",
+              "vocabulary_slug": "aru",
+              "start": 8,
+              "end": 12,
+              "surface_form": "あります",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "raishuu",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 15,
+              "end": 20,
+              "surface_form": "行きません",
               "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]週[しゅう]映[えい]画[が]を見[み]ます。"
+          "furigana": "いいレストランがあります。来[らい]週[しゅう]行[い]きませんか。"
         },
         {
-          "japanese": "来週は忙しいです。",
-          "english": "I'm busy next week.",
+          "japanese": "来週、テレビが来ます！",
+          "english": "Our TV is coming next week!",
           "sort_order": 2,
           "vocabulary_slugs": [
             "raishuu",
-            "isogashii"
+            "terebi",
+            "kuru-v"
           ],
           "word_spans": [
             {
@@ -12098,12 +12113,19 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "isogashii",
+              "vocabulary_slug": "terebi",
               "start": 3,
               "end": 6
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 7,
+              "end": 10,
+              "surface_form": "来ます",
+              "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]週[しゅう]は忙[いそが]しいです。"
+          "furigana": "来[らい]週[しゅう]、テレビが来[き]ます！"
         }
       ],
       "level": 2
@@ -12138,130 +12160,118 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "授業の間、静かに座っていました。",
-          "english": "I sat quietly during class.",
+          "japanese": "トイレはあの二つのドアの間です。",
+          "english": "The toilet is between those two doors.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "jugyou",
-            "aida",
-            "shizuka",
-            "suwaru"
+            "toire",
+            "ano",
+            "futatsu",
+            "doa",
+            "aida"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "jugyou",
+              "vocabulary_slug": "toire",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "aida",
-              "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "shizuka",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "suwaru",
-              "start": 8,
-              "end": 11,
-              "surface_form": "座って",
-              "inflection": "te"
-            }
-          ],
-          "furigana": "授[じゅ]業[ぎょう]の間[あいだ]、静[しず]かに座[すわ]っていました。"
-        },
-        {
-          "japanese": "友達を待っている間に、コーヒーを飲みました。",
-          "english": "While I was waiting for my friend, I drank some coffee.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "tomodachi",
-            "matsu",
-            "aida",
-            "koohii",
-            "nomu-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tomodachi",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "matsu",
-              "start": 3,
-              "end": 6,
-              "surface_form": "待って",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "aida",
-              "start": 8,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "koohii",
-              "start": 11,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "nomu-v",
-              "start": 16,
-              "end": 21,
-              "surface_form": "飲みました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "友[とも]達[だち]を待[ま]っている間[あいだ]に、コーヒーを飲[の]みました。"
-        },
-        {
-          "japanese": "朝と晩の間に、宿題をしました。",
-          "english": "I did my homework sometime between morning and evening.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "asa",
-            "ban",
-            "aida",
-            "shukudai",
-            "suru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "asa",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "ban",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "aida",
+              "vocabulary_slug": "ano",
               "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "futatsu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "doa",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "aida",
+              "start": 12,
+              "end": 13
+            }
+          ],
+          "furigana": "トイレはあの二[ふた]つのドアの間[あいだ]です。"
+        },
+        {
+          "japanese": "先生がいる間は、テレビを見ません。",
+          "english": "We don't watch TV while the teacher is here.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "sensei",
+            "iru-exist",
+            "aida",
+            "terebi",
+            "miru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sensei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "shukudai",
-              "start": 7,
-              "end": 9
+              "vocabulary_slug": "aida",
+              "start": 5,
+              "end": 6
             },
             {
-              "vocabulary_slug": "suru",
-              "start": 10,
-              "end": 14,
-              "surface_form": "しました",
+              "vocabulary_slug": "terebi",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 12,
+              "end": 16,
+              "surface_form": "見ません",
               "inflection": "masu"
             }
           ],
-          "furigana": "朝[あさ]と晩[ばん]の間[あいだ]に、宿[しゅく]題[だい]をしました。"
+          "furigana": "先[せん]生[せい]がいる間[あいだ]は、テレビを見[み]ません。"
+        },
+        {
+          "japanese": "「ペンは？」「あ、本の間です！」",
+          "english": "\"Where's the pen?\" \"Oh, it's between the pages of the book!\"",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "pen",
+            "hon",
+            "aida"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "pen",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "aida",
+              "start": 11,
+              "end": 12
+            }
+          ],
+          "furigana": "「ペンは？」「あ、本[ほん]の間[あいだ]です！」"
         }
       ],
       "level": 2
@@ -12290,7 +12300,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -12316,52 +12326,64 @@
           "furigana": "今[いま]は時[じ]間[かん]がありません。"
         },
         {
-          "japanese": "二時間待ちました。",
-          "english": "I waited for two hours.",
+          "japanese": "テレビを三時間見ました！",
+          "english": "I watched TV for three hours!",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "ni-v",
+            "terebi",
+            "san-v",
             "jikan",
-            "matsu"
+            "miru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "matsu",
-              "start": 3,
-              "end": 8,
-              "surface_form": "待ちました",
+              "vocabulary_slug": "terebi",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 7,
+              "end": 11,
+              "surface_form": "見ました",
               "inflection": "masu"
             }
           ],
-          "furigana": "二[に]時[じ]間[かん]待[ま]ちました。"
+          "furigana": "テレビを三[さん]時[じ]間[かん]見[み]ました！"
         },
         {
-          "japanese": "友達と遊ぶ時間があります。",
-          "english": "I have time to hang out with friends.",
+          "japanese": "はい、時間です。ノートをください。",
+          "english": "Okay, time's up. Notebooks, please.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "tomodachi",
-            "asobu",
-            "jikan"
+            "hai",
+            "jikan",
+            "nooto",
+            "v-kudasai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "hai",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "asobu",
+              "vocabulary_slug": "jikan",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "jikan",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "nooto",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 12,
+              "end": 16
             }
           ],
-          "furigana": "友[とも]達[だち]と遊[あそ]ぶ時[じ]間[かん]があります。"
+          "furigana": "はい、時[じ]間[かん]です。ノートをください。"
         }
       ],
       "level": 2
@@ -12392,132 +12414,104 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "電車を間違えて、知らない町に行ってしまいました。",
-          "english": "I got on the wrong train and ended up in a town I didn't know.",
+          "japanese": "すみません、かばんを間違えました。",
+          "english": "Sorry, I took the wrong bag.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "densha",
-            "machigaeru",
-            "shiru",
-            "machi-v",
-            "iku-v"
+            "sumimasen",
+            "kaban",
+            "machigaeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "densha",
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "machigaeru",
+              "start": 10,
+              "end": 16,
+              "surface_form": "間違えました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "すみません、かばんを間[ま]違[ちが]えました。"
+        },
+        {
+          "japanese": "これ、どこを間違えましたか。",
+          "english": "Where did I go wrong on this?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kore",
+            "doko",
+            "machigaeru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "machigaeru",
+              "vocabulary_slug": "doko",
               "start": 3,
-              "end": 7,
-              "surface_form": "間違えて",
-              "inflection": "te"
+              "end": 5
             },
             {
-              "vocabulary_slug": "shiru",
-              "start": 8,
+              "vocabulary_slug": "machigaeru",
+              "start": 6,
               "end": 12,
-              "surface_form": "知らない",
-              "inflection": "nai"
-            },
-            {
-              "vocabulary_slug": "machi-v",
-              "start": 12,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 14,
-              "end": 17,
-              "surface_form": "行って",
-              "inflection": "te"
+              "surface_form": "間違えました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "電[でん]車[しゃ]を間[ま]違[ちが]えて、知[し]らない町[まち]に行[い]ってしまいました。"
+          "furigana": "これ、どこを間[ま]違[ちが]えましたか。"
         },
         {
-          "japanese": "喫茶店の店員は、いつも私の名前を間違えます。",
-          "english": "The clerk at the coffee shop always gets my name wrong.",
-          "sort_order": 1,
+          "japanese": "今日、先生の名前を間違えました。",
+          "english": "I got the teacher's name wrong today.",
+          "sort_order": 2,
           "vocabulary_slugs": [
-            "kissaten",
-            "ten-in",
-            "itsumo",
-            "watashi",
+            "kyou",
+            "sensei",
             "namae",
             "machigaeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kissaten",
+              "vocabulary_slug": "kyou",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "ten-in",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "itsumo",
-              "start": 8,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 11,
-              "end": 12
+              "vocabulary_slug": "sensei",
+              "start": 3,
+              "end": 5
             },
             {
               "vocabulary_slug": "namae",
-              "start": 13,
-              "end": 15
+              "start": 6,
+              "end": 8
             },
             {
               "vocabulary_slug": "machigaeru",
-              "start": 16,
-              "end": 21,
-              "surface_form": "間違えます",
+              "start": 9,
+              "end": 15,
+              "surface_form": "間違えました",
               "inflection": "masu"
             }
           ],
-          "furigana": "喫[きっ]茶[さ]店[てん]の店[てん]員[いん]は、いつも私[わたし]の名[な]前[まえ]を間[ま]違[ちが]えます。"
-        },
-        {
-          "japanese": "塩と砂糖を間違えないでください。",
-          "english": "Please don't mix up the salt and the sugar.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "shio",
-            "satou",
-            "machigaeru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "shio",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "satou",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "machigaeru",
-              "start": 5,
-              "end": 11,
-              "surface_form": "間違えないで",
-              "inflection": "nai"
-            }
-          ],
-          "furigana": "塩[しお]と砂[さ]糖[とう]を間[ま]違[ちが]えないでください。"
+          "furigana": "今日[きょう]、先[せん]生[せい]の名[な]前[まえ]を間[ま]違[ちが]えました。"
         }
       ],
       "level": 2
@@ -12570,6 +12564,110 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この二つ、どこが違いますか。",
+          "english": "What's the difference between these two?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "futatsu",
+            "doko",
+            "v-chigau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "futatsu",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-chigau",
+              "start": 8,
+              "end": 12,
+              "surface_form": "違います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この二[ふた]つ、どこが違[ちが]いますか。"
+        },
+        {
+          "japanese": "「トイレはここですか」「違います！」",
+          "english": "\"Is this the toilet?\" \"No, it isn't!\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "toire",
+            "koko",
+            "v-chigau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "toire",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "koko",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-chigau",
+              "start": 12,
+              "end": 16,
+              "surface_form": "違います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "「トイレはここですか」「違[ちが]います！」"
+        },
+        {
+          "japanese": "今日は違う先生が来ました。",
+          "english": "A different teacher came today.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kyou",
+            "v-chigau",
+            "sensei",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kyou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-chigau",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "sensei",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 8,
+              "end": 12,
+              "surface_form": "来ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "今日[きょう]は違[ちが]う先[せん]生[せい]が来[き]ました。"
+        }
+      ],
       "level": 2
     },
     {
@@ -12676,27 +12774,27 @@
           "furigana": "今日[きょう]、何[なに]を話[はな]しましたか。"
         },
         {
-          "japanese": "来週、あそこで話しましょう。",
-          "english": "Let's talk over there next week.",
+          "japanese": "じゃあ、日本語を話しましょう！",
+          "english": "All right, let's speak Japanese!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "raishuu",
-            "asoko",
+            "v-jaa",
+            "nihongo",
             "hanasu-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "raishuu",
+              "vocabulary_slug": "v-jaa",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "asoko",
-              "start": 3,
-              "end": 6
+              "vocabulary_slug": "nihongo",
+              "start": 4,
+              "end": 7
             }
           ],
-          "furigana": "来[らい]週[しゅう]、あそこで話[はな]しましょう。"
+          "furigana": "じゃあ、日本[にほん]語[ご]を話[はな]しましょう！"
         }
       ],
       "level": 2
@@ -12731,6 +12829,96 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "すみません、誰かいますか。",
+          "english": "Excuse me, is anyone there?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "sumimasen",
+            "v-dareka",
+            "iru-exist"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-dareka",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 8,
+              "end": 11,
+              "surface_form": "います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "すみません、誰[だれ]かいますか。"
+        },
+        {
+          "japanese": "誰か、水をください！",
+          "english": "Somebody, give me some water, please!",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-dareka",
+            "mizu",
+            "v-kudasai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-dareka",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mizu",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 5,
+              "end": 9
+            }
+          ],
+          "furigana": "誰[だれ]か、水[みず]をください！"
+        },
+        {
+          "japanese": "あ、誰かのカメラがあります。",
+          "english": "Oh, someone's camera is here.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-dareka",
+            "kamera",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-dareka",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kamera",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "あ、誰[だれ]かのカメラがあります。"
+        }
+      ],
       "level": 2
     },
     {
@@ -12758,7 +12946,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -12784,47 +12972,17 @@
           "furigana": "あれは誰[だれ]ですか？"
         },
         {
-          "japanese": "誰が学校に行きますか？",
-          "english": "Who is going to school?",
+          "japanese": "これは誰のコーヒーですか。",
+          "english": "Whose coffee is this?",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "kore",
             "dare",
-            "gakkou-v",
-            "iku-v"
+            "koohii"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "dare",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "gakkou-v",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 5,
-              "end": 9,
-              "surface_form": "行きます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "誰[だれ]が学[がっ]校[こう]に行[い]きますか？"
-        },
-        {
-          "japanese": "明日は誰と会いますか？",
-          "english": "Who are you meeting tomorrow?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "ashita",
-            "dare",
-            "au"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "ashita",
+              "vocabulary_slug": "kore",
               "start": 0,
               "end": 2
             },
@@ -12834,14 +12992,48 @@
               "end": 4
             },
             {
-              "vocabulary_slug": "au",
+              "vocabulary_slug": "koohii",
               "start": 5,
-              "end": 9,
-              "surface_form": "会います",
+              "end": 9
+            }
+          ],
+          "furigana": "これは誰[だれ]のコーヒーですか。"
+        },
+        {
+          "japanese": "誰がこの本を書きましたか。",
+          "english": "Who wrote this book?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "dare",
+            "kono",
+            "hon",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "dare",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "kono",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 6,
+              "end": 11,
+              "surface_form": "書きました",
               "inflection": "masu"
             }
           ],
-          "furigana": "明日[あした]は誰[だれ]と会[あ]いますか？"
+          "furigana": "誰[だれ]がこの本[ほん]を書[か]きましたか。"
         }
       ],
       "level": 2
@@ -12872,7 +13064,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -12898,26 +13090,52 @@
           "furigana": "水[みず]をお願[ねが]いします。"
         },
         {
-          "japanese": "先生、質問をお願いします。",
-          "english": "Teacher, I have a question, please.",
+          "japanese": "はじめまして。よろしくお願いします。",
+          "english": "Nice to meet you. I look forward to getting to know you.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "sensei",
-            "shitsumon-suru",
+            "hajimemashite",
+            "yoroshiku",
             "onegaishimasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sensei",
+              "vocabulary_slug": "hajimemashite",
+              "start": 0,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "yoroshiku",
+              "start": 7,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "onegaishimasu",
+              "start": 11,
+              "end": 17
+            }
+          ],
+          "furigana": "はじめまして。よろしくお願[ねが]いします。"
+        },
+        {
+          "japanese": "ここ、名前をお願いします。",
+          "english": "Your name here, please.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "koko",
+            "namae",
+            "onegaishimasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "koko",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "shitsumon-suru",
+              "vocabulary_slug": "namae",
               "start": 3,
-              "end": 5,
-              "surface_form": "質問",
-              "inflection": "stem"
+              "end": 5
             },
             {
               "vocabulary_slug": "onegaishimasu",
@@ -12925,29 +13143,7 @@
               "end": 12
             }
           ],
-          "furigana": "先[せん]生[せい]、質[しつ]問[もん]をお願[ねが]いします。"
-        },
-        {
-          "japanese": "領収書をお願いします。",
-          "english": "A receipt, please.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "ryoushuusho",
-            "onegaishimasu"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "ryoushuusho",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "onegaishimasu",
-              "start": 4,
-              "end": 10
-            }
-          ],
-          "furigana": "領[りょう]収[しゅう]書[しょ]をお願[ねが]いします。"
+          "furigana": "ここ、名[な]前[まえ]をお願[ねが]いします。"
         }
       ],
       "level": 2
