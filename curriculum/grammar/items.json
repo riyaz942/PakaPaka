@@ -278033,10 +278033,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "飛[ひ]行[こう]機[き]が雪[ゆき]で遅[おく]れました。",
-              "kind": "other_grammar"
             }
           ]
         },
@@ -278346,10 +278342,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "電[でん]車[しゃ]が台[たい]風[ふう]で止[と]まった。",
-              "kind": "other_grammar"
             }
           ]
         },
@@ -278421,6 +278413,51 @@
               "vocabulary_slug": "sodateru",
               "in_grammar": false
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "彼[かの]女[じょ]は祖[そ]母[ぼ]により育[そだ]てられた。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼女",
+                  "reading": "かのじょ",
+                  "role": "word",
+                  "vocabulary_slug": "kanojo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "祖母",
+                  "reading": "そぼ",
+                  "role": "word",
+                  "vocabulary_slug": "sobo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "により",
+                  "reading": "により",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "育てられた",
+                  "reading": "そだてられた",
+                  "role": "word",
+                  "vocabulary_slug": "sodateru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かの]女[じょ]は祖[そ]母[ぼ]に育[そだ]てられた。",
+              "kind": "other_grammar"
+            }
           ]
         },
         {
@@ -278488,6 +278525,86 @@
               "role": "word",
               "vocabulary_slug": "kawaru",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "意[い]見[けん]は人[ひと]によって変[か]わる。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "意見",
+                  "reading": "いけん",
+                  "role": "word",
+                  "vocabulary_slug": "iken",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "人",
+                  "reading": "ひと",
+                  "role": "word",
+                  "vocabulary_slug": "hito",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "によって",
+                  "reading": "によって",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "変わる",
+                  "reading": "かわる",
+                  "role": "word",
+                  "vocabulary_slug": "kawaru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "人[ひと]により意[い]見[けん]が変[か]わる。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "人",
+                  "reading": "ひと",
+                  "role": "word",
+                  "vocabulary_slug": "hito",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "により",
+                  "reading": "により",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "意見",
+                  "reading": "いけん",
+                  "role": "word",
+                  "vocabulary_slug": "iken",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "変わる",
+                  "reading": "かわる",
+                  "role": "word",
+                  "vocabulary_slug": "kawaru",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -278578,54 +278695,112 @@
               "vocabulary_slug": "komaru",
               "in_grammar": false
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "たくさんの人[ひと]が地[じ]震[しん]によって困[こま]った。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "たくさん",
+                  "reading": "たくさん",
+                  "role": "word",
+                  "vocabulary_slug": "takusan",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "人",
+                  "reading": "ひと",
+                  "role": "word",
+                  "vocabulary_slug": "hito",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "地震",
+                  "reading": "じしん",
+                  "role": "word",
+                  "vocabulary_slug": "jishin",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "によって",
+                  "reading": "によって",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "困った",
+                  "reading": "こまった",
+                  "role": "word",
+                  "vocabulary_slug": "komaru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "地[じ]震[しん]で、たくさんの人[ひと]が困[こま]った。",
+              "kind": "other_grammar"
+            }
           ]
         },
         {
-          "japanese": "会議によって、新しい予定が決まった。",
-          "english": "The new schedule was settled through the meeting.",
+          "japanese": "話し合いによって、新しい予定が決まった。",
+          "english": "The new schedule was decided through discussion.",
           "sort_order": 6,
           "vocabulary_slugs": [
-            "kaigi",
+            "v-hanashiai",
             "atarashii-adj",
             "yotei",
             "kimaru"
           ],
-          "furigana": "会[かい]議[ぎ]によって、新[あたら]しい予[よ]定[てい]が決[き]まった。",
+          "furigana": "話[はな]し合[あ]いによって、新[あたら]しい予[よ]定[てい]が決[き]まった。",
           "word_spans": [
             {
-              "vocabulary_slug": "kaigi",
+              "vocabulary_slug": "v-hanashiai",
               "start": 0,
-              "end": 2
+              "end": 4
             },
             {
               "vocabulary_slug": "atarashii-adj",
-              "start": 7,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "yotei",
-              "start": 10,
+              "start": 9,
               "end": 12
             },
             {
+              "vocabulary_slug": "yotei",
+              "start": 12,
+              "end": 14
+            },
+            {
               "vocabulary_slug": "kimaru",
-              "start": 13,
-              "end": 17,
+              "start": 15,
+              "end": 19,
               "surface_form": "決まった",
               "inflection": "ta"
             }
           ],
           "grammar_span": {
-            "start": 2,
-            "end": 6
+            "start": 4,
+            "end": 8
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "会議",
-              "reading": "かいぎ",
+              "surface": "話し合い",
+              "reading": "はなしあい",
               "role": "word",
-              "vocabulary_slug": "kaigi",
+              "vocabulary_slug": "v-hanashiai",
               "in_grammar": false
             },
             {
@@ -278664,7 +278839,53 @@
           ],
           "build_alternates": [
             {
-              "furigana": "新[あたら]しい予[よ]定[てい]が会[かい]議[ぎ]によって決[き]まった。",
+              "furigana": "話[はな]し合[あ]いにより、新[あたら]しい予[よ]定[てい]が決[き]まった。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "話し合い",
+                  "reading": "はなしあい",
+                  "role": "word",
+                  "vocabulary_slug": "v-hanashiai",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "により",
+                  "reading": "により",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "新しい",
+                  "reading": "あたらしい",
+                  "role": "word",
+                  "vocabulary_slug": "atarashii-adj",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "予定",
+                  "reading": "よてい",
+                  "role": "word",
+                  "vocabulary_slug": "yotei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "決まった",
+                  "reading": "きまった",
+                  "role": "word",
+                  "vocabulary_slug": "kimaru",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "新[あたら]しい予[よ]定[てい]が話[はな]し合[あ]いによって決[き]まった。",
               "kind": "valid",
               "units": [
                 {
@@ -278688,10 +278909,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "会議",
-                  "reading": "かいぎ",
+                  "surface": "話し合い",
+                  "reading": "はなしあい",
                   "role": "word",
-                  "vocabulary_slug": "kaigi",
+                  "vocabulary_slug": "v-hanashiai",
                   "in_grammar": false
                 },
                 {
@@ -278708,6 +278929,10 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "話[はな]し合[あ]いで、新[あたら]しい予[よ]定[てい]が決[き]まった。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -278979,6 +279204,61 @@
               "role": "word",
               "vocabulary_slug": "kaku",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "この小[しょう]説[せつ]は若[わか]い女[じょ]性[せい]により書[か]かれた。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "小説",
+                  "reading": "しょうせつ",
+                  "role": "word",
+                  "vocabulary_slug": "shousetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "若い",
+                  "reading": "わかい",
+                  "role": "word",
+                  "vocabulary_slug": "wakai",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "女性",
+                  "reading": "じょせい",
+                  "role": "word",
+                  "vocabulary_slug": "josei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "により",
+                  "reading": "により",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "書かれた",
+                  "reading": "かかれた",
+                  "role": "word",
+                  "vocabulary_slug": "kaku",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         }
@@ -279905,17 +280185,17 @@
           ]
         },
         {
-          "japanese": "郵便局に行くついでに、銀行でもお金を出す。",
-          "english": "While I'm at the post office, I'll also take out money at the bank.",
+          "japanese": "郵便局に行くついでに、銀行でお金を下ろす。",
+          "english": "On my way to the post office, I'll take out money at the bank.",
           "sort_order": 4,
           "vocabulary_slugs": [
             "yuubinkyoku",
             "iku-v",
             "ginkou",
             "okane",
-            "dasu"
+            "orosu"
           ],
-          "furigana": "郵[ゆう]便[びん]局[きょく]に行[い]くついでに、銀[ぎん]行[こう]でもお金[かね]を出[だ]す。",
+          "furigana": "郵[ゆう]便[びん]局[きょく]に行[い]くついでに、銀[ぎん]行[こう]でお金[かね]を下[お]ろす。",
           "word_spans": [
             {
               "vocabulary_slug": "yuubinkyoku",
@@ -279934,12 +280214,12 @@
             },
             {
               "vocabulary_slug": "okane",
-              "start": 15,
-              "end": 17
+              "start": 14,
+              "end": 16
             },
             {
-              "vocabulary_slug": "dasu",
-              "start": 18,
+              "vocabulary_slug": "orosu",
+              "start": 17,
               "end": 20
             }
           ],
@@ -279989,12 +280269,6 @@
               "in_grammar": false
             },
             {
-              "surface": "も",
-              "reading": "も",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
               "surface": "お金",
               "reading": "おかね",
               "role": "word",
@@ -280008,16 +280282,16 @@
               "in_grammar": false
             },
             {
-              "surface": "出す",
-              "reading": "だす",
+              "surface": "下ろす",
+              "reading": "おろす",
               "role": "word",
-              "vocabulary_slug": "dasu",
+              "vocabulary_slug": "orosu",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "郵[ゆう]便[びん]局[きょく]へ行[い]くついでに、銀[ぎん]行[こう]でもお金[かね]を出[だ]す。",
+              "furigana": "郵[ゆう]便[びん]局[きょく]へ行[い]くついでに、銀[ぎん]行[こう]でお金[かね]を下[お]ろす。",
               "kind": "valid",
               "units": [
                 {
@@ -280060,10 +280334,56 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "も",
-                  "reading": "も",
+                  "surface": "お金",
+                  "reading": "おかね",
+                  "role": "word",
+                  "vocabulary_slug": "okane",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
                   "role": "particle",
                   "in_grammar": false
+                },
+                {
+                  "surface": "下ろす",
+                  "reading": "おろす",
+                  "role": "word",
+                  "vocabulary_slug": "orosu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "郵[ゆう]便[びん]局[きょく]に行[い]くついでに、お金[かね]を銀[ぎん]行[こう]で下[お]ろす。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "郵便局",
+                  "reading": "ゆうびんきょく",
+                  "role": "word",
+                  "vocabulary_slug": "yuubinkyoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行く",
+                  "reading": "いく",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ついでに",
+                  "reading": "ついでに",
+                  "role": "other",
+                  "in_grammar": true
                 },
                 {
                   "surface": "お金",
@@ -280079,10 +280399,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "出す",
-                  "reading": "だす",
+                  "surface": "銀行",
+                  "reading": "ぎんこう",
                   "role": "word",
-                  "vocabulary_slug": "dasu",
+                  "vocabulary_slug": "ginkou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "下ろす",
+                  "reading": "おろす",
+                  "role": "word",
+                  "vocabulary_slug": "orosu",
                   "in_grammar": false
                 }
               ]
@@ -287474,285 +287807,22 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "まだ会[かい]議[ぎ]の場[ば]所[しょ]および時[じ]間[かん]は決[き]まっていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "場所",
-                  "reading": "ばしょ",
-                  "role": "word",
-                  "vocabulary_slug": "basho",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "決まって",
-                  "reading": "きまって",
-                  "role": "word",
-                  "vocabulary_slug": "kimaru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "まだ会[かい]議[ぎ]の場[ば]所[しょ]および時[じ]間[かん]が決[き]まっていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "場所",
-                  "reading": "ばしょ",
-                  "role": "word",
-                  "vocabulary_slug": "basho",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "決まって",
-                  "reading": "きまって",
-                  "role": "word",
-                  "vocabulary_slug": "kimaru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "会[かい]議[ぎ]は場[ば]所[しょ]および時[じ]間[かん]がまだ決[き]まっていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "場所",
-                  "reading": "ばしょ",
-                  "role": "word",
-                  "vocabulary_slug": "basho",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "決まって",
-                  "reading": "きまって",
-                  "role": "word",
-                  "vocabulary_slug": "kimaru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "会[かい]議[ぎ]の時[じ]間[かん]および場[ば]所[しょ]が、まだ決[き]まっていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "会議",
-                  "reading": "かいぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kaigi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "時間",
-                  "reading": "じかん",
-                  "role": "word",
-                  "vocabulary_slug": "jikan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "場所",
-                  "reading": "ばしょ",
-                  "role": "word",
-                  "vocabulary_slug": "basho",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "まだ",
-                  "reading": "まだ",
-                  "role": "word",
-                  "vocabulary_slug": "mada",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "決まって",
-                  "reading": "きまって",
-                  "role": "word",
-                  "vocabulary_slug": "kimaru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
         {
-          "japanese": "試験の結果および説明は、金曜日に伝えます。",
-          "english": "The exam results and the explanation will be given on Friday.",
+          "japanese": "試験の結果および来週の予定は、金曜日に伝えます。",
+          "english": "The exam results and next week's schedule will be given on Friday.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "shiken",
             "kekka",
-            "setsumei-suru",
+            "raishuu",
+            "yotei",
             "kinyoubi",
             "tsutaeru"
           ],
-          "furigana": "試[し]験[けん]の結[けっ]果[か]および説[せつ]明[めい]は、金[きん]曜[よう]日[び]に伝[つた]えます。",
+          "furigana": "試[し]験[けん]の結[けっ]果[か]および来[らい]週[しゅう]の予[よ]定[てい]は、金[きん]曜[よう]日[び]に伝[つた]えます。",
           "word_spans": [
             {
               "vocabulary_slug": "shiken",
@@ -287765,21 +287835,24 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "setsumei-suru",
+              "vocabulary_slug": "raishuu",
               "start": 8,
-              "end": 10,
-              "surface_form": "説明",
-              "inflection": "stem"
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "yotei",
+              "start": 11,
+              "end": 13
             },
             {
               "vocabulary_slug": "kinyoubi",
-              "start": 12,
-              "end": 15
+              "start": 15,
+              "end": 18
             },
             {
               "vocabulary_slug": "tsutaeru",
-              "start": 16,
-              "end": 20,
+              "start": 19,
+              "end": 23,
               "surface_form": "伝えます",
               "inflection": "masu"
             }
@@ -287817,10 +287890,23 @@
               "in_grammar": true
             },
             {
-              "surface": "説明",
-              "reading": "せつめい",
+              "surface": "来週",
+              "reading": "らいしゅう",
               "role": "word",
-              "vocabulary_slug": "setsumei-suru",
+              "vocabulary_slug": "raishuu",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "予定",
+              "reading": "よてい",
+              "role": "word",
+              "vocabulary_slug": "yotei",
               "in_grammar": false
             },
             {
@@ -287852,7 +287938,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "金[きん]曜[よう]日[び]に、試[し]験[けん]の結[けっ]果[か]および説[せつ]明[めい]を伝[つた]えます。",
+              "furigana": "金[きん]曜[よう]日[び]に、試[し]験[けん]の結[けっ]果[か]および来[らい]週[しゅう]の予[よ]定[てい]を伝[つた]えます。",
               "kind": "valid",
               "units": [
                 {
@@ -287895,10 +287981,23 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "説明",
-                  "reading": "せつめい",
+                  "surface": "来週",
+                  "reading": "らいしゅう",
                   "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
+                  "vocabulary_slug": "raishuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "予定",
+                  "reading": "よてい",
+                  "role": "word",
+                  "vocabulary_slug": "yotei",
                   "in_grammar": false
                 },
                 {
@@ -287917,7 +288016,7 @@
               ]
             },
             {
-              "furigana": "試[し]験[けん]の結[けっ]果[か]および説[せつ]明[めい]を、金[きん]曜[よう]日[び]に伝[つた]えます。",
+              "furigana": "試[し]験[けん]の結[けっ]果[か]および来[らい]週[しゅう]の予[よ]定[てい]を、金[きん]曜[よう]日[び]に伝[つた]えます。",
               "kind": "valid",
               "units": [
                 {
@@ -287947,10 +288046,23 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "説明",
-                  "reading": "せつめい",
+                  "surface": "来週",
+                  "reading": "らいしゅう",
                   "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
+                  "vocabulary_slug": "raishuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "予定",
+                  "reading": "よてい",
+                  "role": "word",
+                  "vocabulary_slug": "yotei",
                   "in_grammar": false
                 },
                 {
@@ -287982,9 +288094,35 @@
               ]
             },
             {
-              "furigana": "試[し]験[けん]の結[けっ]果[か]および説[せつ]明[めい]は、金[きん]曜[よう]日[び]に伝[つた]えられます。",
+              "furigana": "来[らい]週[しゅう]の予[よ]定[てい]および試[し]験[けん]の結[けっ]果[か]は、金[きん]曜[よう]日[び]に伝[つた]えます。",
               "kind": "valid",
               "units": [
+                {
+                  "surface": "来週",
+                  "reading": "らいしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "raishuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "予定",
+                  "reading": "よてい",
+                  "role": "word",
+                  "vocabulary_slug": "yotei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "および",
+                  "reading": "および",
+                  "role": "other",
+                  "in_grammar": true
+                },
                 {
                   "surface": "試験",
                   "reading": "しけん",
@@ -288003,19 +288141,6 @@
                   "reading": "けっか",
                   "role": "word",
                   "vocabulary_slug": "kekka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "説明",
-                  "reading": "せつめい",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
                   "in_grammar": false
                 },
                 {
@@ -288038,138 +288163,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "伝えられます",
-                  "reading": "つたえられます",
-                  "role": "word",
-                  "vocabulary_slug": "tsutaeru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "金[きん]曜[よう]日[び]に試[し]験[けん]の結[けっ]果[か]および説[せつ]明[めい]が伝[つた]えられます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "金曜日",
-                  "reading": "きんようび",
-                  "role": "word",
-                  "vocabulary_slug": "kinyoubi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "試験",
-                  "reading": "しけん",
-                  "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "結果",
-                  "reading": "けっか",
-                  "role": "word",
-                  "vocabulary_slug": "kekka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "説明",
-                  "reading": "せつめい",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "伝えられます",
-                  "reading": "つたえられます",
-                  "role": "word",
-                  "vocabulary_slug": "tsutaeru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "試[し]験[けん]の結[けっ]果[か]および説[せつ]明[めい]が、金[きん]曜[よう]日[び]に伝[つた]えられます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "試験",
-                  "reading": "しけん",
-                  "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "結果",
-                  "reading": "けっか",
-                  "role": "word",
-                  "vocabulary_slug": "kekka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "説明",
-                  "reading": "せつめい",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "金曜日",
-                  "reading": "きんようび",
-                  "role": "word",
-                  "vocabulary_slug": "kinyoubi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "伝えられます",
-                  "reading": "つたえられます",
+                  "surface": "伝えます",
+                  "reading": "つたえます",
                   "role": "word",
                   "vocabulary_slug": "tsutaeru",
                   "in_grammar": false
@@ -288406,262 +288401,6 @@
                   "reading": "なまえ",
                   "role": "word",
                   "vocabulary_slug": "namae",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "書きます",
-                  "reading": "かきます",
-                  "role": "word",
-                  "vocabulary_slug": "kaku",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "あなたの名[な]前[まえ]および住[じゅう]所[しょ]を、ここに書[か]きます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "名前",
-                  "reading": "なまえ",
-                  "role": "word",
-                  "vocabulary_slug": "namae",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "住所",
-                  "reading": "じゅうしょ",
-                  "role": "word",
-                  "vocabulary_slug": "juusho",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ここ",
-                  "reading": "ここ",
-                  "role": "word",
-                  "vocabulary_slug": "koko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "書きます",
-                  "reading": "かきます",
-                  "role": "word",
-                  "vocabulary_slug": "kaku",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "あなたは名[な]前[まえ]および住[じゅう]所[しょ]を、ここに書[か]きます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "名前",
-                  "reading": "なまえ",
-                  "role": "word",
-                  "vocabulary_slug": "namae",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "住所",
-                  "reading": "じゅうしょ",
-                  "role": "word",
-                  "vocabulary_slug": "juusho",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ここ",
-                  "reading": "ここ",
-                  "role": "word",
-                  "vocabulary_slug": "koko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "書きます",
-                  "reading": "かきます",
-                  "role": "word",
-                  "vocabulary_slug": "kaku",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "ここに、あなたの名[な]前[まえ]および住[じゅう]所[しょ]を書[か]きます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "ここ",
-                  "reading": "ここ",
-                  "role": "word",
-                  "vocabulary_slug": "koko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "名前",
-                  "reading": "なまえ",
-                  "role": "word",
-                  "vocabulary_slug": "namae",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "住所",
-                  "reading": "じゅうしょ",
-                  "role": "word",
-                  "vocabulary_slug": "juusho",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "書きます",
-                  "reading": "かきます",
-                  "role": "word",
-                  "vocabulary_slug": "kaku",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "あなたはここに名[な]前[まえ]および住[じゅう]所[しょ]を書[か]きます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ここ",
-                  "reading": "ここ",
-                  "role": "word",
-                  "vocabulary_slug": "koko",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "名前",
-                  "reading": "なまえ",
-                  "role": "word",
-                  "vocabulary_slug": "namae",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "住所",
-                  "reading": "じゅうしょ",
-                  "role": "word",
-                  "vocabulary_slug": "juusho",
                   "in_grammar": false
                 },
                 {
@@ -288959,173 +288698,61 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "先[せん]生[せい]および学[がく]生[せい]が、この入[いり]口[ぐち]から入[はい]ります。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "先生",
-                  "reading": "せんせい",
-                  "role": "word",
-                  "vocabulary_slug": "sensei",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "学生",
-                  "reading": "がくせい",
-                  "role": "word",
-                  "vocabulary_slug": "gakusei",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "入口",
-                  "reading": "いりぐち",
-                  "role": "word",
-                  "vocabulary_slug": "iriguchi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "入ります",
-                  "reading": "はいります",
-                  "role": "word",
-                  "vocabulary_slug": "hairu-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "この入[いり]口[ぐち]から、先[せん]生[せい]および学[がく]生[せい]が入[はい]ります。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "入口",
-                  "reading": "いりぐち",
-                  "role": "word",
-                  "vocabulary_slug": "iriguchi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "から",
-                  "reading": "から",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "先生",
-                  "reading": "せんせい",
-                  "role": "word",
-                  "vocabulary_slug": "sensei",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "学生",
-                  "reading": "がくせい",
-                  "role": "word",
-                  "vocabulary_slug": "gakusei",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "入ります",
-                  "reading": "はいります",
-                  "role": "word",
-                  "vocabulary_slug": "hairu-v",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
         {
-          "japanese": "書類および荷物は、受付に出します。",
-          "english": "Documents and luggage are handed in at the reception desk.",
+          "japanese": "コートおよび荷物は、ここに置いてください。",
+          "english": "Please leave coats and luggage here.",
           "sort_order": 4,
           "vocabulary_slugs": [
-            "shorui",
+            "kooto",
             "nimotsu",
-            "uketsuke",
-            "dasu"
+            "koko",
+            "oku",
+            "v-kudasai"
           ],
-          "furigana": "書[しょ]類[るい]および荷[に]物[もつ]は、受[うけ]付[つけ]に出[だ]します。",
+          "furigana": "コートおよび荷[に]物[もつ]は、ここに置[お]いてください。",
           "word_spans": [
             {
-              "vocabulary_slug": "shorui",
+              "vocabulary_slug": "kooto",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "nimotsu",
-              "start": 5,
-              "end": 7
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "uketsuke",
-              "start": 9,
-              "end": 11
+              "vocabulary_slug": "koko",
+              "start": 10,
+              "end": 12
             },
             {
-              "vocabulary_slug": "dasu",
-              "start": 12,
+              "vocabulary_slug": "oku",
+              "start": 13,
               "end": 16,
-              "surface_form": "出します",
-              "inflection": "masu"
+              "surface_form": "置いて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 16,
+              "end": 20
             }
           ],
           "grammar_span": {
-            "start": 2,
-            "end": 5
+            "start": 3,
+            "end": 6
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "書類",
-              "reading": "しょるい",
+              "surface": "コート",
+              "reading": "コート",
               "role": "word",
-              "vocabulary_slug": "shorui",
+              "vocabulary_slug": "kooto",
               "in_grammar": false
             },
             {
@@ -289148,10 +288775,10 @@
               "in_grammar": false
             },
             {
-              "surface": "受付",
-              "reading": "うけつけ",
+              "surface": "ここ",
+              "reading": "ここ",
               "role": "word",
-              "vocabulary_slug": "uketsuke",
+              "vocabulary_slug": "koko",
               "in_grammar": false
             },
             {
@@ -289161,23 +288788,30 @@
               "in_grammar": false
             },
             {
-              "surface": "出します",
-              "reading": "だします",
+              "surface": "置いて",
+              "reading": "おいて",
               "role": "word",
-              "vocabulary_slug": "dasu",
+              "vocabulary_slug": "oku",
+              "in_grammar": false
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "role": "word",
+              "vocabulary_slug": "v-kudasai",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "書[しょ]類[るい]および荷[に]物[もつ]を、受[うけ]付[つけ]に出[だ]します。",
+              "furigana": "コートおよび荷[に]物[もつ]を、ここに置[お]いてください。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "書類",
-                  "reading": "しょるい",
+                  "surface": "コート",
+                  "reading": "コート",
                   "role": "word",
-                  "vocabulary_slug": "shorui",
+                  "vocabulary_slug": "kooto",
                   "in_grammar": false
                 },
                 {
@@ -289200,10 +288834,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "受付",
-                  "reading": "うけつけ",
+                  "surface": "ここ",
+                  "reading": "ここ",
                   "role": "word",
-                  "vocabulary_slug": "uketsuke",
+                  "vocabulary_slug": "koko",
                   "in_grammar": false
                 },
                 {
@@ -289213,68 +288847,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "出します",
-                  "reading": "だします",
+                  "surface": "置いて",
+                  "reading": "おいて",
                   "role": "word",
-                  "vocabulary_slug": "dasu",
+                  "vocabulary_slug": "oku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ください",
+                  "reading": "ください",
+                  "role": "word",
+                  "vocabulary_slug": "v-kudasai",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "受[うけ]付[つけ]に書[しょ]類[るい]および荷[に]物[もつ]を出[だ]します。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "受付",
-                  "reading": "うけつけ",
-                  "role": "word",
-                  "vocabulary_slug": "uketsuke",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "書類",
-                  "reading": "しょるい",
-                  "role": "word",
-                  "vocabulary_slug": "shorui",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "荷物",
-                  "reading": "にもつ",
-                  "role": "word",
-                  "vocabulary_slug": "nimotsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "出します",
-                  "reading": "だします",
-                  "role": "word",
-                  "vocabulary_slug": "dasu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "荷[に]物[もつ]および書[しょ]類[るい]は、受[うけ]付[つけ]に出[だ]します。",
+              "furigana": "荷[に]物[もつ]およびコートは、ここに置[お]いてください。",
               "kind": "valid",
               "units": [
                 {
@@ -289291,10 +288880,10 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "書類",
-                  "reading": "しょるい",
+                  "surface": "コート",
+                  "reading": "コート",
                   "role": "word",
-                  "vocabulary_slug": "shorui",
+                  "vocabulary_slug": "kooto",
                   "in_grammar": false
                 },
                 {
@@ -289304,10 +288893,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "受付",
-                  "reading": "うけつけ",
+                  "surface": "ここ",
+                  "reading": "ここ",
                   "role": "word",
-                  "vocabulary_slug": "uketsuke",
+                  "vocabulary_slug": "koko",
                   "in_grammar": false
                 },
                 {
@@ -289317,23 +288906,43 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "出します",
-                  "reading": "だします",
+                  "surface": "置いて",
+                  "reading": "おいて",
                   "role": "word",
-                  "vocabulary_slug": "dasu",
+                  "vocabulary_slug": "oku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ください",
+                  "reading": "ください",
+                  "role": "word",
+                  "vocabulary_slug": "v-kudasai",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "荷[に]物[もつ]および書[しょ]類[るい]を、受[うけ]付[つけ]に出[だ]します。",
+              "furigana": "ここにコートおよび荷[に]物[もつ]を置[お]いてください。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "荷物",
-                  "reading": "にもつ",
+                  "surface": "ここ",
+                  "reading": "ここ",
                   "role": "word",
-                  "vocabulary_slug": "nimotsu",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "コート",
+                  "reading": "コート",
+                  "role": "word",
+                  "vocabulary_slug": "kooto",
                   "in_grammar": false
                 },
                 {
@@ -289343,58 +288952,6 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "書類",
-                  "reading": "しょるい",
-                  "role": "word",
-                  "vocabulary_slug": "shorui",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "受付",
-                  "reading": "うけつけ",
-                  "role": "word",
-                  "vocabulary_slug": "uketsuke",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "出します",
-                  "reading": "だします",
-                  "role": "word",
-                  "vocabulary_slug": "dasu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "受[うけ]付[つけ]に、荷[に]物[もつ]および書[しょ]類[るい]を出[だ]します。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "受付",
-                  "reading": "うけつけ",
-                  "role": "word",
-                  "vocabulary_slug": "uketsuke",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
                   "surface": "荷物",
                   "reading": "にもつ",
                   "role": "word",
@@ -289402,29 +288959,23 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "書類",
-                  "reading": "しょるい",
-                  "role": "word",
-                  "vocabulary_slug": "shorui",
-                  "in_grammar": false
-                },
-                {
                   "surface": "を",
                   "reading": "を",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "出します",
-                  "reading": "だします",
+                  "surface": "置いて",
+                  "reading": "おいて",
                   "role": "word",
-                  "vocabulary_slug": "dasu",
+                  "vocabulary_slug": "oku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ください",
+                  "reading": "ください",
+                  "role": "word",
+                  "vocabulary_slug": "v-kudasai",
                   "in_grammar": false
                 }
               ]
@@ -289706,201 +289257,6 @@
                   "reading": "たべもの",
                   "role": "word",
                   "vocabulary_slug": "tabemono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "売って",
-                  "reading": "うって",
-                  "role": "word",
-                  "vocabulary_slug": "uru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "図[と]書[しょ]館[かん]は、食[た]べ物[もの]および飲[の]み物[もの]を売[う]っていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "図書館",
-                  "reading": "としょかん",
-                  "role": "word",
-                  "vocabulary_slug": "toshokan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べ物",
-                  "reading": "たべもの",
-                  "role": "word",
-                  "vocabulary_slug": "tabemono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "飲み物",
-                  "reading": "のみもの",
-                  "role": "word",
-                  "vocabulary_slug": "nomimono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "売って",
-                  "reading": "うって",
-                  "role": "word",
-                  "vocabulary_slug": "uru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "その図[と]書[しょ]館[かん]では、飲[の]み物[もの]および食[た]べ物[もの]を売[う]っていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "図書館",
-                  "reading": "としょかん",
-                  "role": "word",
-                  "vocabulary_slug": "toshokan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "飲み物",
-                  "reading": "のみもの",
-                  "role": "word",
-                  "vocabulary_slug": "nomimono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "食べ物",
-                  "reading": "たべもの",
-                  "role": "word",
-                  "vocabulary_slug": "tabemono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "売って",
-                  "reading": "うって",
-                  "role": "word",
-                  "vocabulary_slug": "uru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "図[と]書[しょ]館[かん]では、食[た]べ物[もの]および飲[の]み物[もの]は売[う]っていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "図書館",
-                  "reading": "としょかん",
-                  "role": "word",
-                  "vocabulary_slug": "toshokan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べ物",
-                  "reading": "たべもの",
-                  "role": "word",
-                  "vocabulary_slug": "tabemono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "飲み物",
-                  "reading": "のみもの",
-                  "role": "word",
-                  "vocabulary_slug": "nomimono",
                   "in_grammar": false
                 },
                 {
@@ -290278,243 +289634,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "日本[にほん]の文[ぶん]化[か]および音[おん]楽[がく]に、あなたは興[きょう]味[み]がありますか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "日本",
-                  "reading": "にほん",
-                  "role": "word",
-                  "vocabulary_slug": "nihon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "文化",
-                  "reading": "ぶんか",
-                  "role": "word",
-                  "vocabulary_slug": "bunka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "音楽",
-                  "reading": "おんがく",
-                  "role": "word",
-                  "vocabulary_slug": "ongaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "興味",
-                  "reading": "きょうみ",
-                  "role": "word",
-                  "vocabulary_slug": "kyoumi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あります",
-                  "reading": "あります",
-                  "role": "word",
-                  "vocabulary_slug": "aru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "日本[にほん]の文[ぶん]化[か]および音[おん]楽[がく]に、興[きょう]味[み]はありますか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "日本",
-                  "reading": "にほん",
-                  "role": "word",
-                  "vocabulary_slug": "nihon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "文化",
-                  "reading": "ぶんか",
-                  "role": "word",
-                  "vocabulary_slug": "bunka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "音楽",
-                  "reading": "おんがく",
-                  "role": "word",
-                  "vocabulary_slug": "ongaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "興味",
-                  "reading": "きょうみ",
-                  "role": "word",
-                  "vocabulary_slug": "kyoumi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あります",
-                  "reading": "あります",
-                  "role": "word",
-                  "vocabulary_slug": "aru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "あなたは日本[にほん]の音[おん]楽[がく]および文[ぶん]化[か]に興[きょう]味[み]がありますか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "あなた",
-                  "reading": "あなた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "日本",
-                  "reading": "にほん",
-                  "role": "word",
-                  "vocabulary_slug": "nihon",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "音楽",
-                  "reading": "おんがく",
-                  "role": "word",
-                  "vocabulary_slug": "ongaku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "文化",
-                  "reading": "ぶんか",
-                  "role": "word",
-                  "vocabulary_slug": "bunka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "興味",
-                  "reading": "きょうみ",
-                  "role": "word",
-                  "vocabulary_slug": "kyoumi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "あります",
-                  "reading": "あります",
-                  "role": "word",
-                  "vocabulary_slug": "aru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
@@ -290715,98 +289834,6 @@
                   "reading": "ゆにゅう",
                   "role": "word",
                   "vocabulary_slug": "yunyuu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "去年",
-                  "reading": "きょねん",
-                  "role": "word",
-                  "vocabulary_slug": "kyonen",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "増えました",
-                  "reading": "ふえました",
-                  "role": "word",
-                  "vocabulary_slug": "fueru-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "輸[ゆ]入[にゅう]および輸[ゆ]出[しゅつ]が、去[きょ]年[ねん]増[ふ]えました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "輸入",
-                  "reading": "ゆにゅう",
-                  "role": "word",
-                  "vocabulary_slug": "yunyuu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "輸出",
-                  "reading": "ゆしゅつ",
-                  "role": "word",
-                  "vocabulary_slug": "yushutsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "去年",
-                  "reading": "きょねん",
-                  "role": "word",
-                  "vocabulary_slug": "kyonen",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "増えました",
-                  "reading": "ふえました",
-                  "role": "word",
-                  "vocabulary_slug": "fueru-v",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "輸[ゆ]入[にゅう]および輸[ゆ]出[しゅつ]は、去[きょ]年[ねん]増[ふ]えました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "輸入",
-                  "reading": "ゆにゅう",
-                  "role": "word",
-                  "vocabulary_slug": "yunyuu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "輸出",
-                  "reading": "ゆしゅつ",
-                  "role": "word",
-                  "vocabulary_slug": "yushutsu",
                   "in_grammar": false
                 },
                 {
@@ -291151,78 +290178,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "社[しゃ]員[いん]およびその家[か]族[ぞく]が、この病[びょう]院[いん]を使[つか]っています。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "社員",
-                  "reading": "しゃいん",
-                  "role": "word",
-                  "vocabulary_slug": "shain",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "word",
-                  "vocabulary_slug": "sono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "家族",
-                  "reading": "かぞく",
-                  "role": "word",
-                  "vocabulary_slug": "kazoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "病院",
-                  "reading": "びょういん",
-                  "role": "word",
-                  "vocabulary_slug": "byouin",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "使って",
-                  "reading": "つかって",
-                  "role": "word",
-                  "vocabulary_slug": "tsukau",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "います",
-                  "reading": "います",
-                  "role": "other",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
@@ -291517,362 +290472,6 @@
                 {
                   "surface": "が",
                   "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "説明しました",
-                  "reading": "せつめいしました",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "店[てん]員[いん]が車[くるま]の値[ね]段[だん]および色[いろ]を説[せつ]明[めい]しました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "店員",
-                  "reading": "てんいん",
-                  "role": "word",
-                  "vocabulary_slug": "ten-in",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
-                  "role": "word",
-                  "vocabulary_slug": "kuruma",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "値段",
-                  "reading": "ねだん",
-                  "role": "word",
-                  "vocabulary_slug": "nedan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "色",
-                  "reading": "いろ",
-                  "role": "word",
-                  "vocabulary_slug": "iro",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "説明しました",
-                  "reading": "せつめいしました",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "店[てん]員[いん]は車[くるま]の値[ね]段[だん]および色[いろ]を説[せつ]明[めい]しました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "店員",
-                  "reading": "てんいん",
-                  "role": "word",
-                  "vocabulary_slug": "ten-in",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
-                  "role": "word",
-                  "vocabulary_slug": "kuruma",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "値段",
-                  "reading": "ねだん",
-                  "role": "word",
-                  "vocabulary_slug": "nedan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "色",
-                  "reading": "いろ",
-                  "role": "word",
-                  "vocabulary_slug": "iro",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "説明しました",
-                  "reading": "せつめいしました",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "その店[てん]員[いん]は車[くるま]の色[いろ]および値[ね]段[だん]を説[せつ]明[めい]しました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "その",
-                  "reading": "その",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "店員",
-                  "reading": "てんいん",
-                  "role": "word",
-                  "vocabulary_slug": "ten-in",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
-                  "role": "word",
-                  "vocabulary_slug": "kuruma",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "色",
-                  "reading": "いろ",
-                  "role": "word",
-                  "vocabulary_slug": "iro",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "値段",
-                  "reading": "ねだん",
-                  "role": "word",
-                  "vocabulary_slug": "nedan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "説明しました",
-                  "reading": "せつめいしました",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "店[てん]員[いん]が車[くるま]の色[いろ]および値[ね]段[だん]の説[せつ]明[めい]をしました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "店員",
-                  "reading": "てんいん",
-                  "role": "word",
-                  "vocabulary_slug": "ten-in",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
-                  "role": "word",
-                  "vocabulary_slug": "kuruma",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "色",
-                  "reading": "いろ",
-                  "role": "word",
-                  "vocabulary_slug": "iro",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "値段",
-                  "reading": "ねだん",
-                  "role": "word",
-                  "vocabulary_slug": "nedan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "説明",
-                  "reading": "せつめい",
-                  "role": "word",
-                  "vocabulary_slug": "setsumei-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "しました",
-                  "reading": "しました",
-                  "role": "other",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "店[てん]員[いん]が車[くるま]の色[いろ]および車[くるま]の値[ね]段[だん]を説[せつ]明[めい]しました。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "店員",
-                  "reading": "てんいん",
-                  "role": "word",
-                  "vocabulary_slug": "ten-in",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
-                  "role": "word",
-                  "vocabulary_slug": "kuruma",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "色",
-                  "reading": "いろ",
-                  "role": "word",
-                  "vocabulary_slug": "iro",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "および",
-                  "reading": "および",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "車",
-                  "reading": "くるま",
-                  "role": "word",
-                  "vocabulary_slug": "kuruma",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "値段",
-                  "reading": "ねだん",
-                  "role": "word",
-                  "vocabulary_slug": "nedan",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
                   "role": "particle",
                   "in_grammar": false
                 },

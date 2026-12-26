@@ -32467,10 +32467,6 @@
           {
             "japanese": "飛行機が雪によって遅れました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "飛行機が雪で遅れました。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -32510,10 +32506,6 @@
           {
             "japanese": "電車が台風によって止まった。",
             "kind": "valid"
-          },
-          {
-            "japanese": "電車が台風で止まった。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -32524,6 +32516,16 @@
           "kanojo",
           "sobo",
           "sodateru"
+        ],
+        "alternates": [
+          {
+            "japanese": "彼女は祖母により育てられた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼女は祖母に育てられた。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -32533,6 +32535,16 @@
           "hito",
           "iken",
           "kawaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "意見は人によって変わる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "人により意見が変わる。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -32544,21 +32556,38 @@
           "hito",
           "komaru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "たくさんの人が地震によって困った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "地震で、たくさんの人が困った。",
+            "kind": "other_grammar"
+          }
+        ]
       },
       {
-        "japanese": "会議によって、新しい予定が決まった。",
-        "english": "The new schedule was settled through the meeting.",
+        "japanese": "話し合いによって、新しい予定が決まった。",
+        "english": "The new schedule was decided through discussion.",
         "vocabulary_slugs": [
-          "kaigi",
+          "v-hanashiai",
           "atarashii-adj",
           "yotei",
           "kimaru"
         ],
         "alternates": [
           {
-            "japanese": "新しい予定が会議によって決まった。",
+            "japanese": "話し合いにより、新しい予定が決まった。",
             "kind": "valid"
+          },
+          {
+            "japanese": "新しい予定が話し合いによって決まった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "話し合いで、新しい予定が決まった。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -32588,29 +32617,19 @@
           "wakai",
           "josei",
           "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "この小説は若い女性により書かれた。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "地震により、たくさんの人が困った。",
-          "new": "地震によって、たくさんの人が困った。",
-          "reason": "Formal written により clashes with casual たくさん/困った; the card teaches によって."
-        },
-        {
-          "old": "時間によって、このバスは駅に止まりません。",
-          "new": "時間によっては、このバスは駅に止まりません。",
-          "reason": "The outcome does not vary; 'at some times, it doesn't stop' needs によっては."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tsuide-ni": {
@@ -32694,18 +32713,22 @@
         ]
       },
       {
-        "japanese": "郵便局に行くついでに、銀行でもお金を出す。",
-        "english": "While I'm at the post office, I'll also take out money at the bank.",
+        "japanese": "郵便局に行くついでに、銀行でお金を下ろす。",
+        "english": "On my way to the post office, I'll take out money at the bank.",
         "vocabulary_slugs": [
           "yuubinkyoku",
           "iku-v",
           "ginkou",
           "okane",
-          "dasu"
+          "orosu"
         ],
         "alternates": [
           {
-            "japanese": "郵便局へ行くついでに、銀行でもお金を出す。",
+            "japanese": "郵便局へ行くついでに、銀行でお金を下ろす。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "郵便局に行くついでに、お金を銀行で下ろす。",
             "kind": "valid"
           }
         ]
@@ -32768,24 +32791,14 @@
           "ireru-v",
           "watashi",
           "kureru"
-        ]
+        ],
+        "alternates": []
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "郵便局に行くついでに、銀行にもお金を出す。",
-          "new": "郵便局に行くついでに、銀行でもお金を出す。",
-          "reason": "Taking money out at a bank is an action at a place, so it needs で, not に."
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ue-de": {
@@ -33385,54 +33398,31 @@
           {
             "japanese": "会議の場所および会議の時間は、まだ決まっていません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "まだ会議の場所および時間は決まっていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ会議の場所および時間が決まっていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "会議は場所および時間がまだ決まっていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "会議の時間および場所が、まだ決まっていません。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "試験の結果および説明は、金曜日に伝えます。",
-        "english": "The exam results and the explanation will be given on Friday.",
+        "japanese": "試験の結果および来週の予定は、金曜日に伝えます。",
+        "english": "The exam results and next week's schedule will be given on Friday.",
         "vocabulary_slugs": [
           "shiken",
           "kekka",
-          "setsumei-suru",
+          "raishuu",
+          "yotei",
           "kinyoubi",
           "tsutaeru"
         ],
         "alternates": [
           {
-            "japanese": "金曜日に、試験の結果および説明を伝えます。",
+            "japanese": "金曜日に、試験の結果および来週の予定を伝えます。",
             "kind": "valid"
           },
           {
-            "japanese": "試験の結果および説明を、金曜日に伝えます。",
+            "japanese": "試験の結果および来週の予定を、金曜日に伝えます。",
             "kind": "valid"
           },
           {
-            "japanese": "試験の結果および説明は、金曜日に伝えられます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "金曜日に試験の結果および説明が伝えられます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "試験の結果および説明が、金曜日に伝えられます。",
+            "japanese": "来週の予定および試験の結果は、金曜日に伝えます。",
             "kind": "valid"
           }
         ]
@@ -33457,22 +33447,6 @@
           },
           {
             "japanese": "ここに住所および名前を書きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたの名前および住所を、ここに書きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは名前および住所を、ここに書きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ここに、あなたの名前および住所を書きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたはここに名前および住所を書きます。",
             "kind": "valid"
           }
         ]
@@ -33499,45 +33473,30 @@
           {
             "japanese": "この入口から、学生および先生が入ります。",
             "kind": "valid"
-          },
-          {
-            "japanese": "先生および学生が、この入口から入ります。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "この入口から、先生および学生が入ります。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "書類および荷物は、受付に出します。",
-        "english": "Documents and luggage are handed in at the reception desk.",
+        "japanese": "コートおよび荷物は、ここに置いてください。",
+        "english": "Please leave coats and luggage here.",
         "vocabulary_slugs": [
-          "shorui",
+          "kooto",
           "nimotsu",
-          "uketsuke",
-          "dasu"
+          "koko",
+          "oku",
+          "v-kudasai"
         ],
         "alternates": [
           {
-            "japanese": "書類および荷物を、受付に出します。",
+            "japanese": "コートおよび荷物を、ここに置いてください。",
             "kind": "valid"
           },
           {
-            "japanese": "受付に書類および荷物を出します。",
+            "japanese": "荷物およびコートは、ここに置いてください。",
             "kind": "valid"
           },
           {
-            "japanese": "荷物および書類は、受付に出します。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "荷物および書類を、受付に出します。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "受付に、荷物および書類を出します。",
+            "japanese": "ここにコートおよび荷物を置いてください。",
             "kind": "valid"
           }
         ]
@@ -33564,18 +33523,6 @@
           {
             "japanese": "図書館では、飲み物および食べ物は売っていません。",
             "kind": "valid"
-          },
-          {
-            "japanese": "図書館は、食べ物および飲み物を売っていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "その図書館では、飲み物および食べ物を売っていません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "図書館では、食べ物および飲み物は売っていません。",
-            "kind": "valid"
           }
         ]
       },
@@ -33601,18 +33548,6 @@
           {
             "japanese": "日本の文化および日本の音楽に興味がありますか。",
             "kind": "valid"
-          },
-          {
-            "japanese": "日本の文化および音楽に、あなたは興味がありますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "日本の文化および音楽に、興味はありますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは日本の音楽および文化に興味がありますか。",
-            "kind": "valid"
           }
         ]
       },
@@ -33636,14 +33571,6 @@
           },
           {
             "japanese": "輸出および輸入は、去年増えました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "輸入および輸出が、去年増えました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "輸入および輸出は、去年増えました。",
             "kind": "valid"
           }
         ]
@@ -33671,10 +33598,6 @@
           {
             "japanese": "社員およびその家族は、この病院を使っています。",
             "kind": "valid"
-          },
-          {
-            "japanese": "社員およびその家族が、この病院を使っています。",
-            "kind": "valid"
           }
         ]
       },
@@ -33700,26 +33623,6 @@
           {
             "japanese": "車の値段および色を、店員が説明しました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "店員が車の値段および色を説明しました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "店員は車の値段および色を説明しました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "その店員は車の色および値段を説明しました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "店員が車の色および値段の説明をしました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "店員が車の色および車の値段を説明しました。",
-            "kind": "valid"
           }
         ]
       }
@@ -33727,11 +33630,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ni-taishite": {
