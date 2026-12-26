@@ -32596,17 +32596,18 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "ごめん、バスを間違えました。",
-          "english": "Sorry, I took the wrong bus.",
+          "japanese": "ごめん、晩ご飯は外で食べる。",
+          "english": "Sorry, I'm eating out for dinner tonight.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "v-gomen",
-            "basu",
-            "machigaeru"
+            "bangohan",
+            "soto",
+            "taberu"
           ],
           "word_spans": [
             {
@@ -32615,19 +32616,22 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "basu",
+              "vocabulary_slug": "bangohan",
               "start": 4,
-              "end": 6
+              "end": 7
             },
             {
-              "vocabulary_slug": "machigaeru",
-              "start": 7,
-              "end": 13,
-              "surface_form": "間違えました",
-              "inflection": "masu"
+              "vocabulary_slug": "soto",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 10,
+              "end": 13
             }
           ],
-          "furigana": "ごめん、バスを間[ま]違[ちが]えました。"
+          "furigana": "ごめん、晩[ばん]ご飯[はん]は外[そと]で食[た]べる。"
         },
         {
           "japanese": "ごめん、金曜日のパーティーはちょっと…。",
@@ -34490,52 +34494,44 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "毎朝、何万の人々がバスで会社に行きます。",
-          "english": "Every morning, tens of thousands of people take the bus to work.",
+          "japanese": "ラジオは人々の毎日を変えました。",
+          "english": "Radio changed people's everyday lives.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "maiasa",
-            "nan",
-            "man-v",
+            "rajio",
             "v-hitobito",
-            "basu",
-            "kaisha",
-            "iku-v"
+            "mainichi",
+            "kaeru-change"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "maiasa",
+              "vocabulary_slug": "rajio",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "v-hitobito",
-              "start": 6,
-              "end": 8
+              "start": 4,
+              "end": 6
             },
             {
-              "vocabulary_slug": "basu",
-              "start": 9,
-              "end": 11
+              "vocabulary_slug": "mainichi",
+              "start": 7,
+              "end": 9
             },
             {
-              "vocabulary_slug": "kaisha",
-              "start": 12,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 15,
-              "end": 19,
-              "surface_form": "行きます",
+              "vocabulary_slug": "kaeru-change",
+              "start": 10,
+              "end": 15,
+              "surface_form": "変えました",
               "inflection": "masu"
             }
           ],
-          "furigana": "毎[まい]朝[あさ]、何[なん]万[まん]の人[ひと]々[びと]がバスで会[かい]社[しゃ]に行[い]きます。"
+          "furigana": "ラジオは人[ひと]々[びと]の毎[まい]日[にち]を変[か]えました。"
         },
         {
           "japanese": "その国の人々は朝ご飯に何を食べますか。",
