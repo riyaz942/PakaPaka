@@ -35259,7 +35259,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -35333,36 +35333,42 @@
           "furigana": "このアパートは年[ねん]間[かん]六[ろく]十[じゅう]万[まん]円[えん]です。"
         },
         {
-          "japanese": "日本の三年間に何をしましたか。",
-          "english": "What did you do during your three years in Japan?",
+          "japanese": "この十年間で、日本の朝ご飯は変わりました。",
+          "english": "Japanese breakfasts have changed over the past ten years.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "nihon",
-            "san-v",
+            "kono",
+            "juu-v",
             "v-nenkan",
-            "nani",
-            "suru"
+            "nihon",
+            "asagohan",
+            "kawaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "nihon",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "nani",
+              "vocabulary_slug": "nihon",
               "start": 7,
-              "end": 8
+              "end": 9
             },
             {
-              "vocabulary_slug": "suru",
-              "start": 9,
-              "end": 13,
-              "surface_form": "しました",
+              "vocabulary_slug": "asagohan",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "kawaru",
+              "start": 14,
+              "end": 20,
+              "surface_form": "変わりました",
               "inflection": "masu"
             }
           ],
-          "furigana": "日本[にほん]の三[さん]年[ねん]間[かん]に何[なに]をしましたか。"
+          "furigana": "この十[じゅう]年[ねん]間[かん]で、日本[にほん]の朝[あさ]ご飯[はん]は変[か]わりました。"
         }
       ],
       "level": 4
@@ -35698,7 +35704,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -35784,35 +35790,42 @@
           "furigana": "赤[あか]ちゃんもパパとママの違[ちが]いが分[わ]かります。"
         },
         {
-          "japanese": "違いは十円ですから、いい物を買いましょう。",
-          "english": "The difference is only ten yen, so let's buy the good one.",
+          "japanese": "百円のお茶と千円のお茶に違いはありますか。",
+          "english": "Is there any difference between 100-yen tea and 1,000-yen tea?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-chigai",
-            "juu-v",
+            "hyaku-v",
             "en-money",
-            "ii",
-            "mono",
-            "kau-v"
+            "ocha",
+            "sen-v",
+            "v-chigai",
+            "aru"
           ],
           "word_spans": [
             {
+              "vocabulary_slug": "ocha",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ocha",
+              "start": 9,
+              "end": 11
+            },
+            {
               "vocabulary_slug": "v-chigai",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "ii",
-              "start": 10,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "mono",
               "start": 12,
-              "end": 13
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 15,
+              "end": 19,
+              "surface_form": "あります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "違[ちが]いは十[じゅう]円[えん]ですから、いい物[もの]を買[か]いましょう。"
+          "furigana": "百[ひゃく]円[えん]のお茶[ちゃ]と千[せん]円[えん]のお茶[ちゃ]に違[ちが]いはありますか。"
         }
       ],
       "level": 4
@@ -37029,7 +37042,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -37063,40 +37076,40 @@
           "furigana": "そんな物[もの]は食[た]べません。"
         },
         {
-          "japanese": "誰がそんな事を話しましたか。",
-          "english": "Who said something like that?",
+          "japanese": "朝ご飯ですか。そんな時間はありません。",
+          "english": "Breakfast? I don't have time for that.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "dare",
+            "asagohan",
             "sonna",
-            "koto",
-            "hanasu-v"
+            "jikan",
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "dare",
+              "vocabulary_slug": "asagohan",
               "start": 0,
-              "end": 1
+              "end": 3
             },
             {
               "vocabulary_slug": "sonna",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "koto",
-              "start": 5,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hanasu-v",
               "start": 7,
-              "end": 12,
-              "surface_form": "話しました",
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 13,
+              "end": 18,
+              "surface_form": "ありません",
               "inflection": "masu"
             }
           ],
-          "furigana": "誰[だれ]がそんな事[こと]を話[はな]しましたか。"
+          "furigana": "朝[あさ]ご飯[はん]ですか。そんな時[じ]間[かん]はありません。"
         },
         {
           "japanese": "そんな時は、先生に電話をします。",
@@ -37180,7 +37193,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -37262,33 +37275,52 @@
           "furigana": "なぜあんなズボンを買[か]いましたか。"
         },
         {
-          "japanese": "来年は、あんなパーティーをやめましょう。",
-          "english": "Next year, let's not have a party like that.",
+          "japanese": "母は二十歳の時に、あんな着物を着ました。",
+          "english": "My mother wore a kimono like that when she was twenty.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "rainen",
+            "haha",
+            "v-hatachi",
+            "v-toki",
             "anna",
-            "v-paatii",
-            "v-yameru"
+            "v-kimono",
+            "kiru-wear"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "rainen",
+              "vocabulary_slug": "haha",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "anna",
-              "start": 4,
+              "vocabulary_slug": "v-hatachi",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-toki",
+              "start": 6,
               "end": 7
             },
             {
-              "vocabulary_slug": "v-paatii",
-              "start": 7,
+              "vocabulary_slug": "anna",
+              "start": 9,
               "end": 12
+            },
+            {
+              "vocabulary_slug": "v-kimono",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "kiru-wear",
+              "start": 15,
+              "end": 19,
+              "surface_form": "着ました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]年[ねん]は、あんなパーティーをやめましょう。"
+          "furigana": "母[はは]は二十歳[はたち]の時[とき]に、あんな着[き]物[もの]を着[き]ました。"
         }
       ],
       "level": 4
@@ -38497,7 +38529,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -38581,53 +38613,40 @@
           "furigana": "コーヒーが切[き]れましたから、今[いま]すぐコンビニへ行[い]きます。"
         },
         {
-          "japanese": "うちのナイフは切れません。明日、いい物を買いましょう。",
-          "english": "Our knife doesn't cut. Let's buy a good one tomorrow.",
+          "japanese": "今朝、パンで口が切れました。",
+          "english": "I cut my mouth on some bread this morning.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "uchi",
-            "naifu",
-            "v-kireru",
-            "ashita",
-            "ii",
-            "mono",
-            "kau-v"
+            "v-konchou",
+            "pan",
+            "kuchi-v",
+            "v-kireru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "uchi",
+              "vocabulary_slug": "v-konchou",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "naifu",
+              "vocabulary_slug": "pan",
               "start": 3,
-              "end": 6
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kuchi-v",
+              "start": 6,
+              "end": 7
             },
             {
               "vocabulary_slug": "v-kireru",
-              "start": 7,
-              "end": 12,
-              "surface_form": "切れません",
+              "start": 8,
+              "end": 13,
+              "surface_form": "切れました",
               "inflection": "masu"
-            },
-            {
-              "vocabulary_slug": "ashita",
-              "start": 13,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "ii",
-              "start": 16,
-              "end": 18
-            },
-            {
-              "vocabulary_slug": "mono",
-              "start": 18,
-              "end": 19
             }
           ],
-          "furigana": "うちのナイフは切[き]れません。明日[あした]、いい物[もの]を買[か]いましょう。"
+          "furigana": "今朝[けさ]、パンで口[くち]が切[き]れました。"
         }
       ],
       "level": 4
@@ -38816,7 +38835,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -38856,40 +38875,46 @@
           "furigana": "誰[だれ]がトイレのドアを外[はず]しましたか。"
         },
         {
-          "japanese": "先に、カメラのテープを外します。",
-          "english": "First, I take the tape off the camera.",
+          "japanese": "先週、会社の入口のカメラを外しました。",
+          "english": "Last week we took down the camera at the company entrance.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "v-sakini",
+            "senshuu",
+            "kaisha",
+            "iriguchi",
             "kamera",
-            "v-teepu",
             "v-hazusu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-sakini",
+              "vocabulary_slug": "senshuu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "kamera",
+              "vocabulary_slug": "kaisha",
               "start": 3,
-              "end": 6
+              "end": 5
             },
             {
-              "vocabulary_slug": "v-teepu",
-              "start": 7,
-              "end": 10
+              "vocabulary_slug": "iriguchi",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kamera",
+              "start": 9,
+              "end": 12
             },
             {
               "vocabulary_slug": "v-hazusu",
-              "start": 11,
-              "end": 15,
-              "surface_form": "外します",
+              "start": 13,
+              "end": 18,
+              "surface_form": "外しました",
               "inflection": "masu"
             }
           ],
-          "furigana": "先[さき]に、カメラのテープを外[はず]します。"
+          "furigana": "先[せん]週[しゅう]、会[かい]社[しゃ]の入[いり]口[ぐち]のカメラを外[はず]しました。"
         },
         {
           "japanese": "彼は来ませんから、名前を外しましょう。",
@@ -39952,38 +39977,50 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "今朝からカメラが動きません。",
-          "english": "My camera hasn't been working since this morning.",
+          "japanese": "父は日曜日、テレビのそばから動きません。",
+          "english": "On Sundays my father doesn't budge from beside the TV.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "v-konchou",
-            "kamera",
+            "chichi",
+            "nichiyoubi",
+            "terebi",
+            "v-soba",
             "ugoku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-konchou",
+              "vocabulary_slug": "chichi",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "kamera",
-              "start": 4,
-              "end": 7
+              "vocabulary_slug": "nichiyoubi",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "terebi",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-soba",
+              "start": 10,
+              "end": 12
             },
             {
               "vocabulary_slug": "ugoku",
-              "start": 8,
-              "end": 13,
+              "start": 14,
+              "end": 19,
               "surface_form": "動きません",
               "inflection": "masu"
             }
           ],
-          "furigana": "今朝[けさ]からカメラが動[うご]きません。"
+          "furigana": "父[ちち]は日[にち]曜[よう]日[び]、テレビのそばから動[うご]きません。"
         },
         {
           "japanese": "赤ちゃんの手が動きました。",
