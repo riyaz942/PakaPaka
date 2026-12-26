@@ -26391,19 +26391,20 @@
         ]
       },
       {
-        "japanese": "公園で男の人が待ちます。",
-        "english": "A man will wait at the park.",
+        "japanese": "入口に男の人が二人います。",
+        "english": "There are two men at the entrance.",
         "vocabulary_slugs": [
-          "kouen",
+          "iriguchi",
           "otokonohito",
-          "matsu"
+          "v-futari",
+          "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otokonoko": {
@@ -32990,41 +32991,41 @@
   "taifuu": {
     "example_sentences": [
       {
-        "japanese": "台風の日は、外に出ないでください。",
-        "english": "Please don't go outside on typhoon days.",
+        "japanese": "台風でバスが来ません。タクシーで帰りましょう。",
+        "english": "The bus isn't coming because of the typhoon. Let's go home by taxi.",
         "vocabulary_slugs": [
           "taifuu",
-          "hi-sun-v",
-          "soto",
-          "deru-v"
-        ]
-      },
-      {
-        "japanese": "台風の風で、傘が壊れてしまいました。",
-        "english": "The typhoon wind broke my umbrella.",
-        "vocabulary_slugs": [
-          "taifuu",
-          "kaze-wind",
-          "kasa",
-          "kowareru"
-        ]
-      },
-      {
-        "japanese": "台風が来る場合は、飛行機が遅れることがあります。",
-        "english": "When a typhoon comes, flights are sometimes delayed.",
-        "vocabulary_slugs": [
-          "taifuu",
+          "basu",
           "kuru-v",
-          "hikouki",
-          "okureru",
-          "koto"
+          "takushii",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "台風は今、どこですか。",
+        "english": "Where is the typhoon now?",
+        "vocabulary_slugs": [
+          "taifuu",
+          "ima",
+          "doko"
+        ]
+      },
+      {
+        "japanese": "明後日は台風ですから、水とパンを買ってください。",
+        "english": "There's a typhoon the day after tomorrow, so please buy water and bread.",
+        "vocabulary_slugs": [
+          "asatte",
+          "taifuu",
+          "mizu",
+          "pan",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taihen": {
@@ -33974,29 +33975,30 @@
         ]
       },
       {
-        "japanese": "あの店員はとても親切です。",
-        "english": "That shop clerk is very kind.",
+        "japanese": "すみません、店員さんはどこですか。",
+        "english": "Excuse me, where is the shop clerk?",
         "vocabulary_slugs": [
-          "ano",
+          "sumimasen",
           "ten-in",
-          "totemo",
-          "shinsetsu"
+          "v-san-4",
+          "doko"
         ]
       },
       {
-        "japanese": "店員に道を聞きました。",
-        "english": "I asked the shop clerk for directions.",
+        "japanese": "店員がテーブルを外へ動かしています。",
+        "english": "The shop clerk is moving a table outside.",
         "vocabulary_slugs": [
           "ten-in",
-          "michi-v",
-          "kiku-v"
+          "teeburu",
+          "soto",
+          "ugokasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tenki": {
@@ -54586,6 +54588,246 @@
           "iru-exist",
           "v-ki",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-honki": {
+    "example_sentences": [
+      {
+        "japanese": "兄は本気で医学を学んでいます。",
+        "english": "My older brother is seriously studying medicine.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-honki",
+          "v-igaku",
+          "v-manabu"
+        ]
+      },
+      {
+        "japanese": "本気で会社をやめるんですか。",
+        "english": "Are you seriously going to quit your job?",
+        "vocabulary_slugs": [
+          "v-honki",
+          "kaisha",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "ママは本気ですよ。テレビを見てはいけません。",
+        "english": "Mom is serious, you know. You mustn't watch TV.",
+        "vocabulary_slugs": [
+          "v-mama",
+          "v-honki",
+          "terebi",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ooku": {
+    "example_sentences": [
+      {
+        "japanese": "この大学には多くの外国人がいます。",
+        "english": "There are many foreigners at this university.",
+        "vocabulary_slugs": [
+          "kono",
+          "daigaku",
+          "v-ooku",
+          "gaikokujin",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "毎朝、多くの人がここでコーヒーを買います。",
+        "english": "Many people buy coffee here every morning.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "v-ooku",
+          "hito",
+          "koko",
+          "koohii",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "叔父は多くを語りません。",
+        "english": "My uncle doesn't say much.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-ooku",
+          "v-kataru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mono": {
+    "example_sentences": [
+      {
+        "japanese": "はじめまして。新聞社の者です。",
+        "english": "Nice to meet you. I'm from the newspaper.",
+        "vocabulary_slugs": [
+          "hajimemashite",
+          "shinbun-sha",
+          "v-mono"
+        ]
+      },
+      {
+        "japanese": "明日、会社の者がそちらへ行きます。",
+        "english": "Someone from our company will come to you tomorrow.",
+        "vocabulary_slugs": [
+          "ashita",
+          "kaisha",
+          "v-mono",
+          "sochira",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "うちの者は今、出かけています。",
+        "english": "My family is out right now.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-mono",
+          "ima",
+          "dekakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nanimono": {
+    "example_sentences": [
+      {
+        "japanese": "何者かが台所の食べ物を全部食べました。",
+        "english": "Someone ate all the food in the kitchen.",
+        "vocabulary_slugs": [
+          "v-nanimono",
+          "daidokoro",
+          "tabemono",
+          "zenbu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "昨日の男は何者ですか。名前も分かりません。",
+        "english": "Who was that man yesterday? I don't even know his name.",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-otoko",
+          "v-nanimono",
+          "namae",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "僕は何者でもありません。ただの学生です。",
+        "english": "I'm nobody special. I'm just a student.",
+        "vocabulary_slugs": [
+          "boku",
+          "v-nanimono",
+          "v-tada",
+          "gakusei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konya": {
+    "example_sentences": [
+      {
+        "japanese": "今夜、外で月を見ませんか。",
+        "english": "Would you like to look at the moon outside tonight?",
+        "vocabulary_slugs": [
+          "v-konya",
+          "soto",
+          "tsuki-v",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "夫は今夜、十時まで働きます。",
+        "english": "My husband is working until ten tonight.",
+        "vocabulary_slugs": [
+          "otto",
+          "v-konya",
+          "juu-v",
+          "ji-oclock",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "今夜のニュースは大事ですよ。",
+        "english": "Tonight's news is important, you know.",
+        "vocabulary_slugs": [
+          "v-konya",
+          "nyuusu",
+          "v-daiji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jidou-2": {
+    "example_sentences": [
+      {
+        "japanese": "このドアは自動ですから、手で動かしてはいけません。",
+        "english": "This door is automatic, so you mustn't move it by hand.",
+        "vocabulary_slugs": [
+          "kono",
+          "doa",
+          "v-jidou-2",
+          "te-v",
+          "ugokasu"
+        ]
+      },
+      {
+        "japanese": "デパートの電気は八時に自動で切れます。",
+        "english": "The lights in the department store go off automatically at eight o'clock.",
+        "vocabulary_slugs": [
+          "depaato",
+          "denki",
+          "hachi-v",
+          "ji-oclock",
+          "v-jidou-2",
+          "v-kireru"
+        ]
+      },
+      {
+        "japanese": "あのカメラは自動で動いているんですか。",
+        "english": "Is that camera over there running automatically?",
+        "vocabulary_slugs": [
+          "ano",
+          "kamera",
+          "v-jidou-2",
+          "ugoku"
         ]
       }
     ],
