@@ -29217,40 +29217,43 @@
   "shakai": {
     "example_sentences": [
       {
-        "japanese": "息子は春から社会に出ます。",
-        "english": "My son goes out into the working world this spring.",
+        "japanese": "大学と社会は違いますね。",
+        "english": "University and the real world are different, aren't they?",
         "vocabulary_slugs": [
-          "musuko",
-          "haru",
+          "daigaku",
           "shakai",
-          "deru-v"
+          "v-chigau"
         ]
       },
       {
-        "japanese": "社会はだんだん便利になりました。",
-        "english": "Society has gradually become more convenient.",
+        "japanese": "この人物がその国の社会を変えました。",
+        "english": "This person changed that country's society.",
         "vocabulary_slugs": [
+          "kono",
+          "v-jinbutsu",
+          "sono",
+          "v-kuni",
           "shakai",
-          "dandan",
-          "benri",
-          "naru-become"
+          "kaeru-change"
         ]
       },
       {
-        "japanese": "社会のために働く人になりたいです。",
-        "english": "I want to become someone who works for the good of society.",
+        "japanese": "母は毎朝、新聞で社会のニュースを読みます。",
+        "english": "My mother reads the news about society in the paper every morning.",
         "vocabulary_slugs": [
+          "haha",
+          "maiasa",
+          "shinbun",
           "shakai",
-          "hataraku",
-          "hito",
-          "naru-become"
+          "nyuusu",
+          "yomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shashin": {
@@ -51814,6 +51817,326 @@
           "v-ko",
           "kore",
           "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-anoko": {
+    "example_sentences": [
+      {
+        "japanese": "あの子の上着はお母さんの物ですね。",
+        "english": "That child's coat is really their mother's, isn't it?",
+        "vocabulary_slugs": [
+          "v-anoko",
+          "v-uwagi",
+          "okaasan",
+          "mono"
+        ]
+      },
+      {
+        "japanese": "あの子は大人のコーヒーを飲みました！",
+        "english": "That kid drank the grown-ups' coffee!",
+        "vocabulary_slugs": [
+          "v-anoko",
+          "otona",
+          "koohii",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "あの子もこのアパートの子ですか。",
+        "english": "Is that child from this apartment building too?",
+        "vocabulary_slugs": [
+          "v-anoko",
+          "kono",
+          "v-apaato",
+          "v-ko"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okosan": {
+    "example_sentences": [
+      {
+        "japanese": "お子さんは来年、入学しますか。",
+        "english": "Does your child start school next year?",
+        "vocabulary_slugs": [
+          "v-okosan",
+          "rainen",
+          "nyuugaku-suru"
+        ]
+      },
+      {
+        "japanese": "この飲み物はお子さんにどうぞ。",
+        "english": "Please give this drink to your child.",
+        "vocabulary_slugs": [
+          "kono",
+          "nomimono",
+          "v-okosan",
+          "douzo"
+        ]
+      },
+      {
+        "japanese": "先生のお子さんは二十歳の大学生です。",
+        "english": "The teacher's child is a twenty-year-old university student.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-okosan",
+          "v-hatachi",
+          "v-daigakusei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kireru": {
+    "example_sentences": [
+      {
+        "japanese": "もしもし、すみません。電話が切れました。",
+        "english": "Hello? Sorry, the call got cut off.",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "sumimasen",
+          "denwa",
+          "v-kireru"
+        ]
+      },
+      {
+        "japanese": "コーヒーが切れましたから、今すぐコンビニへ行きます。",
+        "english": "We're out of coffee, so I'm going to the convenience store right now.",
+        "vocabulary_slugs": [
+          "koohii",
+          "v-kireru",
+          "v-imasugu",
+          "konbini",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "うちのナイフは切れません。明日、いい物を買いましょう。",
+        "english": "Our knife doesn't cut. Let's buy a good one tomorrow.",
+        "vocabulary_slugs": [
+          "uchi",
+          "naifu",
+          "v-kireru",
+          "ashita",
+          "ii",
+          "mono",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tousan-2": {
+    "example_sentences": [
+      {
+        "japanese": "父さん、今日は何時に帰るの？",
+        "english": "Dad, what time are you coming home today?",
+        "vocabulary_slugs": [
+          "v-tousan-2",
+          "kyou",
+          "nannji",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "父さんのズボンはちょっと変ですね。",
+        "english": "Dad's trousers are a bit odd, aren't they?",
+        "vocabulary_slugs": [
+          "v-tousan-2",
+          "zubon",
+          "chotto",
+          "v-hen-2"
+        ]
+      },
+      {
+        "japanese": "父さんは金曜日の晩にビールを飲みます。",
+        "english": "Dad drinks beer on Friday nights.",
+        "vocabulary_slugs": [
+          "v-tousan-2",
+          "kinyoubi",
+          "ban",
+          "biiru",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hazusu": {
+    "example_sentences": [
+      {
+        "japanese": "誰がトイレのドアを外しましたか。",
+        "english": "Who took the toilet door off?",
+        "vocabulary_slugs": [
+          "dare",
+          "toire",
+          "doa",
+          "v-hazusu"
+        ]
+      },
+      {
+        "japanese": "先に、カメラのテープを外します。",
+        "english": "First, I take the tape off the camera.",
+        "vocabulary_slugs": [
+          "v-sakini",
+          "kamera",
+          "v-teepu",
+          "v-hazusu"
+        ]
+      },
+      {
+        "japanese": "彼は来ませんから、名前を外しましょう。",
+        "english": "He isn't coming, so let's take his name off.",
+        "vocabulary_slugs": [
+          "kare",
+          "kuru-v",
+          "namae",
+          "v-hazusu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaasan": {
+    "example_sentences": [
+      {
+        "japanese": "母さん、僕の下着はどこにあるの？",
+        "english": "Mom, where is my underwear?",
+        "vocabulary_slugs": [
+          "v-kaasan",
+          "boku",
+          "v-shitagi",
+          "doko",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "これは母さんの大切な着物です。",
+        "english": "This is Mom's precious kimono.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-kaasan",
+          "taisetsu",
+          "v-kimono"
+        ]
+      },
+      {
+        "japanese": "今晩、母さんの会社の人が来ます。",
+        "english": "Someone from Mom's office is coming over tonight.",
+        "vocabulary_slugs": [
+          "v-konban",
+          "v-kaasan",
+          "kaisha",
+          "hito",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-igaku": {
+    "example_sentences": [
+      {
+        "japanese": "医学は毎年変わります。",
+        "english": "Medical science changes every year.",
+        "vocabulary_slugs": [
+          "v-igaku",
+          "mainen",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "なぜ医学の本がトイレにあるのですか。",
+        "english": "Why is there a medical book in the toilet?",
+        "vocabulary_slugs": [
+          "naze",
+          "v-igaku",
+          "hon",
+          "toire",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "大学の医学の先生は、タバコをやめません。",
+        "english": "The university's professor of medicine won't quit smoking.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "v-igaku",
+          "sensei",
+          "v-tabako",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kodomotachi": {
+    "example_sentences": [
+      {
+        "japanese": "子供たちがうるさいので、外へ行きましょう。",
+        "english": "The children are noisy, so let's go outside.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "v-urusai",
+          "soto",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "うちの子供たちは何でも食べます。",
+        "english": "Our children eat anything.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-kodomotachi",
+          "nani-demo",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "三時から子供たちとパーティーをします。",
+        "english": "I'm having a party with the children from three o'clock.",
+        "vocabulary_slugs": [
+          "san-v",
+          "ji-oclock",
+          "v-kodomotachi",
+          "v-paatii",
+          "suru"
         ]
       }
     ],
