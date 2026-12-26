@@ -19110,14 +19110,6 @@
           {
             "japanese": "私は窓を開けておく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私が窓を開けておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私が窓を開けてある。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -19160,22 +19152,6 @@
           {
             "japanese": "明日は雨なので、私は傘を出しておく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "明日は雨なので、私の傘を出しておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日は雨が降るので、傘を出しておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日雨が降るので、傘を出しておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日は雨なので、今傘を出しておく。",
-            "kind": "valid"
           }
         ]
       },
@@ -19201,14 +19177,6 @@
           {
             "japanese": "私の友達が来るので、部屋をきれいにしておく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は友達が来るので、部屋をきれいにしておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達が来るので、私が部屋をきれいにしておく。",
-            "kind": "valid"
           }
         ]
       },
@@ -19232,18 +19200,6 @@
           },
           {
             "japanese": "私は会議の前に、椅子を並べておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "会議の前に、私は椅子を並べておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "会議前に、椅子を並べておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "会議の前に、私が椅子を並べておく。",
             "kind": "valid"
           }
         ]
@@ -19269,24 +19225,12 @@
           {
             "japanese": "父がいないので、私が晩ご飯を作っておく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "父が家にいないので、晩ご飯を作っておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の父がいないので、晩ご飯を作っておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "父が家にいないので、私が晩ご飯を作っておく。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "母が言ったので、野菜を洗っておく。",
-        "english": "Mom asked, so I'll wash the vegetables ahead of time.",
+        "japanese": "母に言われたので、野菜を洗っておく。",
+        "english": "My mom told me to, so I'll wash the vegetables ahead of time.",
         "vocabulary_slugs": [
           "haha",
           "iu-v",
@@ -19295,23 +19239,7 @@
         ],
         "alternates": [
           {
-            "japanese": "母が言ったので、野菜を洗っとく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母が言ったので、私は野菜を洗っておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母に言われたので、野菜を洗っておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母が言ったので、私が野菜を洗っておく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の母が言ったので、野菜を洗っておく。",
+            "japanese": "母に言われたので、野菜を洗っとく。",
             "kind": "valid"
           },
           {
@@ -19360,10 +19288,6 @@
           {
             "japanese": "旅行する前に、地図を見ておく？",
             "kind": "valid"
-          },
-          {
-            "japanese": "旅行をする前に、地図を見ておく？",
-            "kind": "valid"
           }
         ]
       }
@@ -19371,11 +19295,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "teshimau": {
@@ -19407,49 +19327,29 @@
           {
             "japanese": "私はお菓子を全部食べてしまう。",
             "kind": "valid"
-          },
-          {
-            "japanese": "お菓子全部を食べてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はお菓子を全部食べちゃう。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "あの話、彼女に言ってしまう？",
-        "english": "Are you going to go and tell her that story?",
+        "japanese": "あの事、彼女に言ってしまう？",
+        "english": "Are you going to go and tell her about that?",
         "vocabulary_slugs": [
           "ano",
-          "hanashi",
+          "koto",
           "kanojo",
           "iu-v"
         ],
         "alternates": [
           {
-            "japanese": "あの話、彼女に言っちゃう？",
+            "japanese": "あの事、彼女に言っちゃう？",
             "kind": "valid"
           },
           {
-            "japanese": "あの話を彼女に言ってしまう？",
+            "japanese": "あの事を彼女に言ってしまう？",
             "kind": "valid"
           },
           {
-            "japanese": "あの話は彼女に言ってしまう？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女にあの話を言ってしまう？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あの話を彼女に言っちゃう？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女にあの話を言っちゃう？",
+            "japanese": "彼女にあの事を言ってしまう？",
             "kind": "valid"
           }
         ]
@@ -19470,23 +19370,11 @@
             "kind": "valid"
           },
           {
-            "japanese": "犬が私が作った料理を食べてしまう。",
-            "kind": "valid"
-          },
-          {
             "japanese": "私の作った料理を、犬が食べてしまう。",
             "kind": "valid"
           },
           {
             "japanese": "犬が私の作った料理を食べてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の作った料理を、犬が食べちゃう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "犬は私が作った料理を食べてしまう。",
             "kind": "valid"
           }
         ]
@@ -19509,18 +19397,6 @@
           },
           {
             "japanese": "電車の中で寝てしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は電車で寝ちゃう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は電車の中で寝てしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "電車の中で寝ちゃう。",
             "kind": "valid"
           }
         ]
@@ -19568,14 +19444,6 @@
           {
             "japanese": "その話を聞いて、私は泣いてしまう。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私はその話を聞いて、泣いちゃう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "その話を聞いて、私は泣いちゃう。",
-            "kind": "valid"
           }
         ]
       },
@@ -19599,30 +19467,6 @@
           {
             "japanese": "私は傘をタクシーに忘れてしまう。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私はタクシーに傘を忘れてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "タクシーに傘を忘れちゃう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の傘をタクシーに忘れてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "タクシーに私の傘を忘れてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "傘をタクシーの中に忘れてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "タクシーの中に傘を忘れてしまう。",
-            "kind": "valid"
           }
         ]
       },
@@ -19645,18 +19489,6 @@
           },
           {
             "japanese": "雨で私の服が汚れてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の服が雨で汚れてしまう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "服が雨で汚れちゃう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の服は雨で汚れてしまう。",
             "kind": "valid"
           }
         ]
@@ -19714,11 +19546,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "teiku-tekuru": {
@@ -19751,22 +19579,6 @@
           {
             "japanese": "友達はこちらに歩いてくる。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私の友達がこちらへ歩いてくる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の友達がこちらに歩いてくる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "こちらへ友達が歩いてくる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "こちらに友達が歩いてくる。",
-            "kind": "valid"
           }
         ]
       },
@@ -19790,14 +19602,6 @@
           {
             "japanese": "私は駅に歩いていく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "駅へ歩いていく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "駅に歩いていく。",
-            "kind": "valid"
           }
         ]
       },
@@ -19819,35 +19623,22 @@
             "kind": "valid"
           },
           {
-            "japanese": "その犬が庭から走ってくる。",
-            "kind": "valid"
-          },
-          {
             "japanese": "その犬は庭から走ってくる。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "天気がだんだん暖かくなってくる。",
-        "english": "The weather is gradually getting warmer.",
+        "japanese": "だんだん暖かくなってくる。",
+        "english": "It's gradually getting warmer.",
         "vocabulary_slugs": [
-          "tenki",
           "dandan",
           "atatakai",
           "naru-become"
         ],
         "alternates": [
           {
-            "japanese": "だんだん天気が暖かくなってくる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "天気はだんだん暖かくなってくる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "天気がだんだんと暖かくなってくる。",
+            "japanese": "だんだんと暖かくなってくる。",
             "kind": "valid"
           }
         ]
@@ -19871,23 +19662,7 @@
             "kind": "valid"
           },
           {
-            "japanese": "その子供はこれから大きくなっていく。",
-            "kind": "valid"
-          },
-          {
             "japanese": "これから子供が大きくなっていく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供はこれからも大きくなっていく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供はこれからもっと大きくなっていく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "これからも子供は大きくなっていく。",
             "kind": "valid"
           }
         ]
@@ -19913,10 +19688,6 @@
           {
             "japanese": "彼は毎晩遅く家に帰ってくる。",
             "kind": "valid"
-          },
-          {
-            "japanese": "彼は毎晩遅く家へ帰ってくる。",
-            "kind": "valid"
           }
         ]
       },
@@ -19941,10 +19712,6 @@
           {
             "japanese": "私の母が作ったおにぎりを持っていく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は母の作ったおにぎりを持っていく。",
-            "kind": "valid"
           }
         ]
       },
@@ -19968,18 +19735,6 @@
           {
             "japanese": "何かをコンビニで買ってくる？",
             "kind": "valid"
-          },
-          {
-            "japanese": "私がコンビニで何か買ってくる？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私がコンビニで何かを買ってくる？",
-            "kind": "valid"
-          },
-          {
-            "japanese": "コンビニに行って何か買ってくる？",
-            "kind": "valid"
           }
         ]
       },
@@ -19995,10 +19750,6 @@
         "alternates": [
           {
             "japanese": "雨が降ってくるので、私は窓を開けない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "これから雨が降ってくるので、窓を開けない。",
             "kind": "valid"
           },
           {
@@ -20028,22 +19779,6 @@
           {
             "japanese": "鳥は山の方に帰っていく。",
             "kind": "valid"
-          },
-          {
-            "japanese": "山の方へ鳥が帰っていく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "その鳥が山の方へ帰っていく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "その鳥は山の方へ帰っていく。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "山の方に鳥が帰っていく。",
-            "kind": "valid"
           }
         ]
       }
@@ -20051,11 +19786,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "temo": {
@@ -20068,17 +19799,13 @@
     "sentences": [
       {
         "japanese": "元気でも、今日は休む。",
-        "english": "Even though I'm fine, I'm resting today.",
+        "english": "Even if I feel fine, I'll rest today.",
         "vocabulary_slugs": [
           "genki",
           "kyou",
           "yasumu"
         ],
         "alternates": [
-          {
-            "japanese": "今日は元気でも、休む。",
-            "kind": "valid"
-          },
           {
             "japanese": "元気でも、今日休む。",
             "kind": "valid"
@@ -20113,18 +19840,6 @@
           },
           {
             "japanese": "あの時計が高くても、買う。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は高くても、あの時計を買う。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あの時計が高くても、私は買う。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はあの時計が高くても、買う。",
             "kind": "valid"
           }
         ]
@@ -20169,14 +19884,6 @@
           {
             "japanese": "私は毎日勉強しても、上手にならない。",
             "kind": "valid"
-          },
-          {
-            "japanese": "毎日勉強をしても、私は上手にならない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は毎日勉強をしても、上手にならない。",
-            "kind": "valid"
           }
         ]
       },
@@ -20200,18 +19907,6 @@
           },
           {
             "japanese": "薬を飲んでも、私の熱が下がらなかった。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "熱は薬を飲んでも下がらなかった。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は薬を飲んでも、熱が下がらなかった。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "熱が薬を飲んでも下がらなかった。",
             "kind": "valid"
           }
         ]
@@ -20255,18 +19950,6 @@
           {
             "japanese": "まずい物は安くても買わない。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は安くても、まずい物は買わない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はまずい物は安くても買わない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "安くても、私はまずい物を買わない。",
-            "kind": "valid"
           }
         ]
       },
@@ -20290,10 +19973,6 @@
           },
           {
             "japanese": "先生が彼を叱っても、彼は泣かない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼は先生が叱っても、泣かない。",
             "kind": "valid"
           }
         ]
@@ -20319,34 +19998,6 @@
           {
             "japanese": "私が電話しても、彼女は出ない。",
             "kind": "valid"
-          },
-          {
-            "japanese": "彼女に電話しても、出ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女に電話しても、彼女は出ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私が電話をしても、彼女は出ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女に電話をしても、出ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女は電話をしても、出ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "電話しても、彼女が出ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女は私が電話しても、出ない。",
-            "kind": "valid"
           }
         ]
       },
@@ -20370,22 +20021,6 @@
           {
             "japanese": "私は暇でも、テレビは見ない。",
             "kind": "valid"
-          },
-          {
-            "japanese": "暇でも、私はテレビを見ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は暇でも、テレビを見ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "テレビは暇でも見ない。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私はテレビは暇でも見ない。",
-            "kind": "valid"
           }
         ]
       }
@@ -20393,11 +20028,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "souni-naru": {
@@ -20587,30 +20218,6 @@
           {
             "japanese": "私は来年、日本に行くつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "来年、私は日本へ行くつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来年は日本へ行くつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来年、私は日本に行くつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "日本へ来年行くつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来年は日本に行くつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "日本に来年行くつもりです。",
-            "kind": "valid"
           }
         ]
       },
@@ -20632,18 +20239,6 @@
           },
           {
             "japanese": "今日勉強をするつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は今日勉強するつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今日、私は勉強するつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は今日勉強をするつもりです。",
             "kind": "valid"
           }
         ]
@@ -20668,34 +20263,6 @@
           {
             "japanese": "夏、海で泳ぐつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "今年の夏は海で泳ぐつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は夏に海で泳ぐつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今年の夏、海で泳ぐつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "この夏は海で泳ぐつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "この夏、海で泳ぐつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今年の夏に海で泳ぐつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は今年の夏、海で泳ぐつもりです。",
-            "kind": "valid"
           }
         ]
       },
@@ -20719,22 +20286,6 @@
           {
             "japanese": "私は土曜日、映画を見るつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は土曜日に映画を見るつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "土曜日、私は映画を見るつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "映画を土曜日に見るつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "土曜日に私は映画を見るつもりです。",
-            "kind": "valid"
           }
         ]
       },
@@ -20757,34 +20308,6 @@
           },
           {
             "japanese": "図書館で明日勉強するつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は明日図書館で勉強するつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日、私は図書館で勉強するつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日は図書館で勉強をするつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は明日図書館で勉強をするつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日、図書館で勉強するつもり。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日は図書館で勉強するつもり。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日、私は図書館で勉強をするつもりだ。",
             "kind": "valid"
           }
         ]
@@ -20810,32 +20333,12 @@
           {
             "japanese": "私はもう甘い物は食べないつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私はもう甘い物を食べないつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "甘い物をもう食べないつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は甘い物はもう食べないつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "もう私は甘い物を食べないつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "もう私は甘い物は食べないつもりです。",
-            "kind": "valid"
           }
         ]
       },
       {
         "japanese": "彼はもう帰るつもりだ。",
-        "english": "He's already planning to go home.",
+        "english": "He intends to go home now.",
         "vocabulary_slugs": [
           "kare",
           "mou",
@@ -20852,10 +20355,6 @@
           },
           {
             "japanese": "彼はもう家に帰るつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼はもう家へ帰るつもりだ。",
             "kind": "valid"
           }
         ]
@@ -20881,14 +20380,6 @@
           {
             "japanese": "来月、私は仕事を辞めるつもりです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は仕事を来月辞めるつもりです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "仕事を来月辞めるつもりです。",
-            "kind": "valid"
           }
         ]
       },
@@ -20911,26 +20402,6 @@
           },
           {
             "japanese": "母へ手紙を書くつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "母に手紙を書くつもり。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の母に手紙を書くつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は母へ手紙を書くつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は手紙を母に書くつもりだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は母に手紙を書くつもり。",
             "kind": "valid"
           }
         ]
@@ -20955,26 +20426,6 @@
           {
             "japanese": "あなたは夏休みは何をするつもりですか。",
             "kind": "valid"
-          },
-          {
-            "japanese": "あなたは夏休みに何をするつもりですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "夏休みには何をするつもりですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "夏休みの間、何をするつもりですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "夏休みにあなたは何をするつもりですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "夏休みの間に何をするつもりですか。",
-            "kind": "valid"
           }
         ]
       }
@@ -20982,11 +20433,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youni-suru": {
@@ -21054,7 +20501,7 @@
       },
       {
         "japanese": "毎晩早く寝るようにする。",
-        "english": "I'm going to make a habit of going to bed early.",
+        "english": "I'm going to make a habit of going to bed early every night.",
         "vocabulary_slugs": [
           "maiban",
           "hayai-early",
@@ -21073,10 +20520,6 @@
         "alternates": [
           {
             "japanese": "夜、コーヒーを飲まないようにしている。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "夜はコーヒーを飲まないようにする。",
             "kind": "valid"
           }
         ]
@@ -21142,13 +20585,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "koto-ni-suru": {
