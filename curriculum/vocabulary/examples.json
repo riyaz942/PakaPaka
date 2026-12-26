@@ -3602,12 +3602,13 @@
   "daigaku": {
     "example_sentences": [
       {
-        "japanese": "私は大学の学生です。",
-        "english": "I'm a university student.",
+        "japanese": "来年、日本の大学に入学します。",
+        "english": "Next year, I'm starting at a university in Japan.",
         "vocabulary_slugs": [
-          "watashi",
+          "rainen",
+          "nihon",
           "daigaku",
-          "gakusei"
+          "nyuugaku-suru"
         ]
       },
       {
@@ -6793,13 +6794,13 @@
         ]
       },
       {
-        "japanese": "私は毎日ご飯を食べます。",
-        "english": "I eat a meal every day.",
+        "japanese": "ご飯の間は、テレビを見ません。",
+        "english": "We don't watch TV during meals.",
         "vocabulary_slugs": [
-          "watashi",
-          "mainichi",
           "gohan",
-          "taberu"
+          "aida",
+          "terebi",
+          "miru-v"
         ]
       },
       {
@@ -9997,13 +9998,14 @@
   "hyaku-v": {
     "example_sentences": [
       {
-        "japanese": "私は本を百買います。",
-        "english": "I buy a hundred books.",
+        "japanese": "ホテルのパーティーに百人来ました。",
+        "english": "A hundred people came to the party at the hotel.",
         "vocabulary_slugs": [
-          "watashi",
-          "hon",
+          "hoteru",
+          "v-paatii",
           "hyaku-v",
-          "kau-v"
+          "hito",
+          "kuru-v"
         ]
       },
       {
@@ -23160,22 +23162,23 @@
         ]
       },
       {
-        "japanese": "彼はなぜ帰りませんか。",
-        "english": "Why isn't he going home?",
+        "japanese": "なぜ明日は着物を着るのですか。",
+        "english": "Why are you wearing a kimono tomorrow?",
         "vocabulary_slugs": [
-          "kare",
           "naze",
-          "kaeru-v"
+          "ashita",
+          "v-kimono",
+          "kiru-wear"
         ]
       },
       {
-        "japanese": "なぜその本を読みますか。",
-        "english": "Why do you read that book?",
+        "japanese": "なぜ日曜日に先生が来るのですか。",
+        "english": "Why is the teacher coming on a Sunday?",
         "vocabulary_slugs": [
           "naze",
-          "sono",
-          "hon",
-          "yomu"
+          "nichiyoubi",
+          "sensei",
+          "kuru-v"
         ]
       }
     ],
@@ -28975,13 +28978,14 @@
         ]
       },
       {
-        "japanese": "私は本を二千買います。",
-        "english": "I'm buying two thousand books.",
+        "japanese": "この間、上着を二千円で買いました。",
+        "english": "The other day, I bought a jacket for two thousand yen.",
         "vocabulary_slugs": [
-          "watashi",
-          "hon",
+          "v-konoaida",
+          "v-uwagi",
           "ni-v",
           "sen-v",
+          "en-money",
           "kau-v"
         ]
       }
@@ -50633,12 +50637,13 @@
         ]
       },
       {
-        "japanese": "ごめん、ラジオがうるさいですか。",
-        "english": "Sorry, is the radio too loud?",
+        "japanese": "ごめん、これ、君のコーヒー？",
+        "english": "Sorry, is this your coffee?",
         "vocabulary_slugs": [
           "v-gomen",
-          "rajio",
-          "v-urusai"
+          "kore",
+          "kimi",
+          "koohii"
         ]
       }
     ],
@@ -51012,40 +51017,33 @@
   "v-bun": {
     "example_sentences": [
       {
-        "japanese": "パンの三分の一は赤ちゃんの物です。",
-        "english": "A third of the bread is the baby's.",
+        "japanese": "兄が私の分も食べました。",
+        "english": "My older brother ate my share too.",
         "vocabulary_slugs": [
-          "pan",
-          "san-v",
+          "ani",
+          "watashi",
           "v-bun",
-          "ichi-v",
-          "akachan",
-          "mono"
+          "taberu"
         ]
       },
       {
-        "japanese": "この本を三分の二まで読みました。",
-        "english": "I've read two-thirds of this book.",
+        "japanese": "この水は明日の分です。",
+        "english": "This water is tomorrow's share.",
         "vocabulary_slugs": [
           "kono",
-          "hon",
-          "san-v",
-          "v-bun",
-          "ni-v",
-          "yomu"
+          "mizu",
+          "ashita",
+          "v-bun"
         ]
       },
       {
-        "japanese": "学生の五分の一は、バスで大学に来ます。",
-        "english": "One fifth of the students come to university by bus.",
+        "japanese": "みんなの分のお茶を買いました。",
+        "english": "I bought enough tea for everyone.",
         "vocabulary_slugs": [
-          "gakusei",
-          "go-v",
+          "minna",
           "v-bun",
-          "ichi-v",
-          "basu",
-          "daigaku",
-          "kuru-v"
+          "ocha",
+          "kau-v"
         ]
       }
     ],
@@ -51083,14 +51081,15 @@
         ]
       },
       {
-        "japanese": "デパートの入口に着物の人々がいます。",
-        "english": "There are people in kimonos at the department store entrance.",
+        "japanese": "日本の人々は、そのニュースをテレビで見ました。",
+        "english": "People across Japan saw that news on TV.",
         "vocabulary_slugs": [
-          "depaato",
-          "iriguchi",
-          "v-kimono",
+          "nihon",
           "v-hitobito",
-          "iru-exist"
+          "sono",
+          "nyuusu",
+          "terebi",
+          "miru-v"
         ]
       }
     ],

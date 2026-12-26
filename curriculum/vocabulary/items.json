@@ -25651,7 +25651,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -25689,44 +25689,14 @@
           "furigana": "なぜドアの後[うし]ろにいるのですか？"
         },
         {
-          "japanese": "彼はなぜ帰りませんか。",
-          "english": "Why isn't he going home?",
+          "japanese": "なぜ明日は着物を着るのですか。",
+          "english": "Why are you wearing a kimono tomorrow?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kare",
             "naze",
-            "kaeru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kare",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "naze",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "kaeru-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "帰りません",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "彼[かれ]はなぜ帰[かえ]りませんか。"
-        },
-        {
-          "japanese": "なぜその本を読みますか。",
-          "english": "Why do you read that book?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "naze",
-            "sono",
-            "hon",
-            "yomu"
+            "ashita",
+            "v-kimono",
+            "kiru-wear"
           ],
           "word_spans": [
             {
@@ -25735,24 +25705,56 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "sono",
+              "vocabulary_slug": "ashita",
               "start": 2,
               "end": 4
             },
             {
-              "vocabulary_slug": "hon",
-              "start": 4,
+              "vocabulary_slug": "v-kimono",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kiru-wear",
+              "start": 8,
+              "end": 10
+            }
+          ],
+          "furigana": "なぜ明日[あした]は着[き]物[もの]を着[き]るのですか。"
+        },
+        {
+          "japanese": "なぜ日曜日に先生が来るのですか。",
+          "english": "Why is the teacher coming on a Sunday?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "naze",
+            "nichiyoubi",
+            "sensei",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "naze",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nichiyoubi",
+              "start": 2,
               "end": 5
             },
             {
-              "vocabulary_slug": "yomu",
+              "vocabulary_slug": "sensei",
               "start": 6,
-              "end": 10,
-              "surface_form": "読みます",
-              "inflection": "masu"
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 9,
+              "end": 11
             }
           ],
-          "furigana": "なぜその本[ほん]を読[よ]みますか。"
+          "furigana": "なぜ日[にち]曜[よう]日[び]に先[せん]生[せい]が来[く]るのですか。"
         }
       ],
       "level": 4
@@ -26536,7 +26538,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -26581,36 +26583,37 @@
           "furigana": "学[がく]生[せい]が千[せん]人[にん]います。"
         },
         {
-          "japanese": "私は本を二千買います。",
-          "english": "I'm buying two thousand books.",
+          "japanese": "この間、上着を二千円で買いました。",
+          "english": "The other day, I bought a jacket for two thousand yen.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "watashi",
-            "hon",
+            "v-konoaida",
+            "v-uwagi",
             "ni-v",
             "sen-v",
+            "en-money",
             "kau-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "v-konoaida",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 2,
               "end": 3
             },
             {
+              "vocabulary_slug": "v-uwagi",
+              "start": 4,
+              "end": 6
+            },
+            {
               "vocabulary_slug": "kau-v",
-              "start": 6,
-              "end": 10,
-              "surface_form": "買います",
+              "start": 11,
+              "end": 16,
+              "surface_form": "買いました",
               "inflection": "masu"
             }
           ],
-          "furigana": "私[わたし]は本[ほん]を二千[にせん]買[か]います。"
+          "furigana": "この間[あいだ]、上[うわ]着[ぎ]を二千[にせん]円[えん]で買[か]いました。"
         }
       ],
       "level": 4
@@ -27523,36 +27526,44 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "私は大学の学生です。",
-          "english": "I'm a university student.",
+          "japanese": "来年、日本の大学に入学します。",
+          "english": "Next year, I'm starting at a university in Japan.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
+            "rainen",
+            "nihon",
             "daigaku",
-            "gakusei"
+            "nyuugaku-suru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "rainen",
               "start": 0,
-              "end": 1
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nihon",
+              "start": 3,
+              "end": 5
             },
             {
               "vocabulary_slug": "daigaku",
-              "start": 2,
-              "end": 4
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "gakusei",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "nyuugaku-suru",
+              "start": 9,
+              "end": 14,
+              "surface_form": "入学します",
+              "inflection": "masu"
             }
           ],
-          "furigana": "私[わたし]は大[だい]学[がく]の学[がく]生[せい]です。"
+          "furigana": "来[らい]年[ねん]、日本[にほん]の大[だい]学[がく]に入[にゅう]学[がく]します。"
         },
         {
           "japanese": "明日、大学に行きます。",
@@ -29183,39 +29194,40 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "私は本を百買います。",
-          "english": "I buy a hundred books.",
+          "japanese": "ホテルのパーティーに百人来ました。",
+          "english": "A hundred people came to the party at the hotel.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
-            "hon",
+            "hoteru",
+            "v-paatii",
             "hyaku-v",
-            "kau-v"
+            "hito",
+            "kuru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "hoteru",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 5,
-              "end": 9,
-              "surface_form": "買います",
+              "vocabulary_slug": "v-paatii",
+              "start": 4,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 12,
+              "end": 16,
+              "surface_form": "来ました",
               "inflection": "masu"
             }
           ],
-          "furigana": "私[わたし]は本[ほん]を百[ひゃく]買[か]います。"
+          "furigana": "ホテルのパーティーに百[ひゃく]人[にん]来[き]ました。"
         },
         {
           "japanese": "このボールペンは百円です。",
@@ -30599,7 +30611,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -30631,40 +30643,40 @@
           "furigana": "ご飯[はん]は半[はん]分[ぶん]でお願[ねが]いします。"
         },
         {
-          "japanese": "私は毎日ご飯を食べます。",
-          "english": "I eat a meal every day.",
+          "japanese": "ご飯の間は、テレビを見ません。",
+          "english": "We don't watch TV during meals.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "watashi",
-            "mainichi",
             "gohan",
-            "taberu"
+            "aida",
+            "terebi",
+            "miru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "gohan",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "mainichi",
-              "start": 2,
+              "vocabulary_slug": "aida",
+              "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "gohan",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "terebi",
+              "start": 6,
+              "end": 9
             },
             {
-              "vocabulary_slug": "taberu",
-              "start": 7,
-              "end": 11,
-              "surface_form": "食べます",
+              "vocabulary_slug": "miru-v",
+              "start": 10,
+              "end": 14,
+              "surface_form": "見ません",
               "inflection": "masu"
             }
           ],
-          "furigana": "私[わたし]は毎[まい]日[にち]ご飯[はん]を食[た]べます。"
+          "furigana": "ご飯[はん]の間[あいだ]は、テレビを見[み]ません。"
         },
         {
           "japanese": "さあ、みんなでご飯を食べましょう。",
@@ -32584,7 +32596,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -32652,13 +32664,14 @@
           "furigana": "ごめん、金[きん]曜[よう]日[び]のパーティーはちょっと…。"
         },
         {
-          "japanese": "ごめん、ラジオがうるさいですか。",
-          "english": "Sorry, is the radio too loud?",
+          "japanese": "ごめん、これ、君のコーヒー？",
+          "english": "Sorry, is this your coffee?",
           "sort_order": 2,
           "vocabulary_slugs": [
             "v-gomen",
-            "rajio",
-            "v-urusai"
+            "kore",
+            "kimi",
+            "koohii"
           ],
           "word_spans": [
             {
@@ -32667,17 +32680,22 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "rajio",
+              "vocabulary_slug": "kore",
               "start": 4,
-              "end": 7
+              "end": 6
             },
             {
-              "vocabulary_slug": "v-urusai",
-              "start": 8,
-              "end": 12
+              "vocabulary_slug": "kimi",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "koohii",
+              "start": 9,
+              "end": 13
             }
           ],
-          "furigana": "ごめん、ラジオがうるさいですか。"
+          "furigana": "ごめん、これ、君[きみ]のコーヒー？"
         }
       ],
       "level": 4
@@ -34336,51 +34354,54 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "パンの三分の一は赤ちゃんの物です。",
-          "english": "A third of the bread is the baby's.",
+          "japanese": "兄が私の分も食べました。",
+          "english": "My older brother ate my share too.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "pan",
-            "san-v",
+            "ani",
+            "watashi",
             "v-bun",
-            "ichi-v",
-            "akachan",
-            "mono"
+            "taberu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "pan",
+              "vocabulary_slug": "ani",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "akachan",
-              "start": 8,
-              "end": 12
+              "vocabulary_slug": "watashi",
+              "start": 2,
+              "end": 3
             },
             {
-              "vocabulary_slug": "mono",
-              "start": 13,
-              "end": 14
+              "vocabulary_slug": "v-bun",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 6,
+              "end": 11,
+              "surface_form": "食べました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "パンの三[さん]分[ぶん]の一[いち]は赤[あか]ちゃんの物[もの]です。"
+          "furigana": "兄[あに]が私[わたし]の分[ふん]も食[た]べました。"
         },
         {
-          "japanese": "この本を三分の二まで読みました。",
-          "english": "I've read two-thirds of this book.",
+          "japanese": "この水は明日の分です。",
+          "english": "This water is tomorrow's share.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "kono",
-            "hon",
-            "san-v",
-            "v-bun",
-            "ni-v",
-            "yomu"
+            "mizu",
+            "ashita",
+            "v-bun"
           ],
           "word_spans": [
             {
@@ -34389,58 +34410,58 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "mizu",
               "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "yomu",
-              "start": 10,
-              "end": 15,
-              "surface_form": "読みました",
-              "inflection": "masu"
+              "vocabulary_slug": "ashita",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-bun",
+              "start": 7,
+              "end": 8
             }
           ],
-          "furigana": "この本[ほん]を三[さん]分[ぶん]の二[に]まで読[よ]みました。"
+          "furigana": "この水[みず]は明日[あした]の分[ふん]です。"
         },
         {
-          "japanese": "学生の五分の一は、バスで大学に来ます。",
-          "english": "One fifth of the students come to university by bus.",
+          "japanese": "みんなの分のお茶を買いました。",
+          "english": "I bought enough tea for everyone.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "gakusei",
-            "go-v",
+            "minna",
             "v-bun",
-            "ichi-v",
-            "basu",
-            "daigaku",
-            "kuru-v"
+            "ocha",
+            "kau-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "gakusei",
+              "vocabulary_slug": "minna",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "basu",
+              "vocabulary_slug": "v-bun",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ocha",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kau-v",
               "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "daigaku",
-              "start": 12,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "kuru-v",
-              "start": 15,
-              "end": 18,
-              "surface_form": "来ます",
+              "end": 14,
+              "surface_form": "買いました",
               "inflection": "masu"
             }
           ],
-          "furigana": "学[がく]生[せい]の五[ご]分[ぶん]の一[いち]は、バスで大[だい]学[がく]に来[き]ます。"
+          "furigana": "みんなの分[ふん]のお茶[ちゃ]を買[か]いました。"
         }
       ],
       "level": 4
@@ -34469,7 +34490,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -34565,46 +34586,52 @@
           "furigana": "その国[くに]の人[ひと]々[びと]は朝[あさ]ご飯[はん]に何[なに]を食[た]べますか。"
         },
         {
-          "japanese": "デパートの入口に着物の人々がいます。",
-          "english": "There are people in kimonos at the department store entrance.",
+          "japanese": "日本の人々は、そのニュースをテレビで見ました。",
+          "english": "People across Japan saw that news on TV.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "depaato",
-            "iriguchi",
-            "v-kimono",
+            "nihon",
             "v-hitobito",
-            "iru-exist"
+            "sono",
+            "nyuusu",
+            "terebi",
+            "miru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "depaato",
+              "vocabulary_slug": "nihon",
               "start": 0,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "iriguchi",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "v-kimono",
-              "start": 8,
-              "end": 10
+              "end": 2
             },
             {
               "vocabulary_slug": "v-hitobito",
-              "start": 11,
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "sono",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "nyuusu",
+              "start": 9,
               "end": 13
             },
             {
-              "vocabulary_slug": "iru-exist",
+              "vocabulary_slug": "terebi",
               "start": 14,
-              "end": 17,
-              "surface_form": "います",
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 18,
+              "end": 22,
+              "surface_form": "見ました",
               "inflection": "masu"
             }
           ],
-          "furigana": "デパートの入[いり]口[ぐち]に着[き]物[もの]の人[ひと]々[びと]がいます。"
+          "furigana": "日本[にほん]の人[ひと]々[びと]は、そのニュースをテレビで見[み]ました。"
         }
       ],
       "level": 4
