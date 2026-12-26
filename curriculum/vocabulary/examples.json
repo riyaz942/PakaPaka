@@ -785,13 +785,13 @@
   "ani": {
     "example_sentences": [
       {
-        "japanese": "兄は毎日学校に行きます。",
-        "english": "My older brother goes to school every day.",
+        "japanese": "今日は兄の上着を着ます。",
+        "english": "I'm wearing my older brother's jacket today.",
         "vocabulary_slugs": [
+          "kyou",
           "ani",
-          "mainichi",
-          "gakkou-v",
-          "iku-v"
+          "v-uwagi",
+          "kiru-wear"
         ]
       },
       {
@@ -805,20 +805,20 @@
         ]
       },
       {
-        "japanese": "兄と一緒に映画を見ます。",
-        "english": "I watch movies with my older brother.",
+        "japanese": "兄が私のコーヒーを飲みました。",
+        "english": "My older brother drank my coffee.",
         "vocabulary_slugs": [
           "ani",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "watashi",
+          "koohii",
+          "nomu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "anna": {
@@ -1988,22 +1988,21 @@
   "basu": {
     "example_sentences": [
       {
-        "japanese": "駅でバスを待ちます。",
-        "english": "I wait for the bus at the station.",
+        "japanese": "バスは何時に来ますか？",
+        "english": "What time does the bus come?",
         "vocabulary_slugs": [
-          "eki",
           "basu",
-          "matsu"
+          "nannji",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "明日バスで海へ行きます。",
-        "english": "Tomorrow I'll go to the sea by bus.",
+        "japanese": "ホテルからバスで帰りましょう。",
+        "english": "Let's take the bus home from the hotel.",
         "vocabulary_slugs": [
-          "ashita",
+          "hoteru",
           "basu",
-          "umi",
-          "iku-v"
+          "kaeru-v"
         ]
       },
       {
@@ -2018,9 +2017,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "beddo": {
@@ -3611,19 +3610,20 @@
         ]
       },
       {
-        "japanese": "友達と大学で会います。",
-        "english": "I'm meeting a friend at the university.",
+        "japanese": "大学までバスで五分です。",
+        "english": "It's five minutes to the university by bus.",
         "vocabulary_slugs": [
-          "tomodachi",
           "daigaku",
-          "au"
+          "basu",
+          "go-v",
+          "fun"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "daijoubu": {
@@ -5167,31 +5167,31 @@
         ]
       },
       {
-        "japanese": "父は千円くれました。",
-        "english": "My father gave me a thousand yen.",
+        "japanese": "パンは四つで千円です。",
+        "english": "The bread is four for a thousand yen.",
         "vocabulary_slugs": [
-          "chichi",
+          "pan",
+          "yottsu",
           "sen-v",
-          "en-money",
-          "kureru"
+          "en-money"
         ]
       },
       {
-        "japanese": "財布に三百円しかありません。",
-        "english": "I only have three hundred yen in my wallet.",
+        "japanese": "八千円のズボンを買いました。",
+        "english": "I bought a pair of 8,000-yen trousers.",
         "vocabulary_slugs": [
-          "saifu",
-          "san-v",
-          "hyaku-v",
+          "hachi-v",
+          "sen-v",
           "en-money",
-          "aru"
+          "zubon",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "enpitsu": {
@@ -25807,12 +25807,11 @@
   "oniisan": {
     "example_sentences": [
       {
-        "japanese": "お兄さんは公園で遊びます。",
-        "english": "Your older brother plays at the park.",
+        "japanese": "お兄さんにも話しましたか？",
+        "english": "Did you tell your older brother, too?",
         "vocabulary_slugs": [
           "oniisan",
-          "kouen",
-          "asobu"
+          "hanasu-v"
         ]
       },
       {
@@ -25835,9 +25834,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "onnanohito": {
@@ -28936,12 +28935,13 @@
   "sen-v": {
     "example_sentences": [
       {
-        "japanese": "部屋に本が千あります。",
-        "english": "There are a thousand books in the room.",
+        "japanese": "この水は千円ですか？",
+        "english": "This water is a thousand yen?",
         "vocabulary_slugs": [
-          "heya",
-          "hon",
-          "sen-v"
+          "kono",
+          "mizu",
+          "sen-v",
+          "en-money"
         ]
       },
       {
@@ -28965,45 +28965,47 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sengetsu": {
     "example_sentences": [
       {
-        "japanese": "先月映画を見ました。",
-        "english": "I watched a movie last month.",
+        "japanese": "彼は先月、タバコをやめました。",
+        "english": "He quit smoking last month.",
         "vocabulary_slugs": [
+          "kare",
           "sengetsu",
-          "eiga",
-          "miru-v"
+          "v-tabako",
+          "v-yameru"
         ]
       },
       {
-        "japanese": "先月は忙しかったです。",
-        "english": "Last month was busy.",
+        "japanese": "先月の二十日にここへ来ました。",
+        "english": "I came here on the 20th of last month.",
         "vocabulary_slugs": [
           "sengetsu",
-          "isogashii"
+          "hatsuka",
+          "koko",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "先月友達と公園に行きました。",
-        "english": "I went to the park with a friend last month.",
+        "japanese": "あの人も先月入学しました。",
+        "english": "That person started school last month, too.",
         "vocabulary_slugs": [
+          "v-anohito",
           "sengetsu",
-          "tomodachi",
-          "kouen",
-          "iku-v"
+          "nyuugaku-suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "senmonka": {
@@ -29081,37 +29083,39 @@
   "senshuu": {
     "example_sentences": [
       {
-        "japanese": "先週猫を見ました。",
-        "english": "I saw a cat last week.",
+        "japanese": "先週のパーティーは変でした。",
+        "english": "Last week's party was strange.",
         "vocabulary_slugs": [
           "senshuu",
-          "neko",
-          "miru-v"
+          "v-paatii",
+          "v-hen-2"
         ]
       },
       {
-        "japanese": "先週家に帰りました。",
-        "english": "I went home last week.",
+        "japanese": "先生は先週、日本へ帰りました。",
+        "english": "The teacher went back to Japan last week.",
         "vocabulary_slugs": [
+          "sensei",
           "senshuu",
-          "ie",
+          "nihon",
           "kaeru-v"
         ]
       },
       {
-        "japanese": "先週友達と話しました。",
-        "english": "I talked with a friend last week.",
+        "japanese": "先週、どのレストランで食べましたか？",
+        "english": "Which restaurant did you eat at last week?",
         "vocabulary_slugs": [
           "senshuu",
-          "tomodachi",
-          "hanasu-v"
+          "dono",
+          "resutoran",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sentaku-suru": {
@@ -32016,37 +32020,39 @@
   "suiyoubi": {
     "example_sentences": [
       {
-        "japanese": "水曜日は忙しいです。",
-        "english": "Wednesday is busy.",
+        "japanese": "じゃあ、水曜日に行きましょう。",
+        "english": "Okay, let's go on Wednesday, then.",
         "vocabulary_slugs": [
+          "v-jaa",
           "suiyoubi",
-          "isogashii"
+          "iku-v"
         ]
       },
       {
-        "japanese": "水曜日に友達と遊びます。",
-        "english": "I hang out with friends on Wednesday.",
+        "japanese": "水曜日の会は何時からですか？",
+        "english": "What time does Wednesday's meeting start?",
         "vocabulary_slugs": [
           "suiyoubi",
-          "tomodachi",
-          "asobu"
+          "v-kai-4",
+          "nannji"
         ]
       },
       {
-        "japanese": "水曜日の午後、家に帰ります。",
-        "english": "I go home on Wednesday afternoon.",
+        "japanese": "毎週水曜日は私が食べ物を買います。",
+        "english": "Every Wednesday, I'm the one who buys the food.",
         "vocabulary_slugs": [
+          "maishuu",
           "suiyoubi",
-          "gogo",
-          "ie",
-          "kaeru-v"
+          "watashi",
+          "tabemono",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sukaato": {
@@ -35863,21 +35869,21 @@
   "uchi": {
     "example_sentences": [
       {
-        "japanese": "今日うちに帰ります。",
-        "english": "I'm going home today.",
+        "japanese": "明日、うちへ来ませんか？",
+        "english": "Would you like to come over to my place tomorrow?",
         "vocabulary_slugs": [
-          "kyou",
+          "ashita",
           "uchi",
-          "kaeru-v"
+          "kuru-v"
         ]
       },
       {
-        "japanese": "友達がうちに来ます。",
-        "english": "A friend is coming over to my place.",
+        "japanese": "うちのドアはうるさいです。",
+        "english": "The door at our place is noisy.",
         "vocabulary_slugs": [
-          "tomodachi",
           "uchi",
-          "kuru-v"
+          "doa",
+          "v-urusai"
         ]
       },
       {
@@ -35891,9 +35897,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "udon": {
