@@ -18129,16 +18129,8 @@
             "kind": "valid"
           },
           {
-            "japanese": "彼が今日休むらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今日彼が休むらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "今日休むらしい。",
-            "kind": "valid"
+            "japanese": "彼は今日休むそうだ。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -18153,39 +18145,11 @@
         ],
         "alternates": [
           {
-            "japanese": "友達が先週旅行に行ったらしい。",
-            "kind": "valid"
-          },
-          {
             "japanese": "先週友達は旅行に行ったらしい。",
             "kind": "valid"
           },
           {
             "japanese": "友達は先週旅行へ行ったらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先週友達が旅行に行ったらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先週友達が旅行へ行ったらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先週友達は旅行へ行ったらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達が先週旅行へ行ったらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の友達は先週旅行に行ったらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の友達が先週旅行に行ったらしい。",
             "kind": "valid"
           }
         ]
@@ -18217,8 +18181,8 @@
         "alternates": []
       },
       {
-        "japanese": "友達が言ってたから、今日の午後は雨が降るらしい。",
-        "english": "My friend told me, so it seems it'll rain this afternoon.",
+        "japanese": "友達が言ってたけど、今日の午後は雨が降るらしい。",
+        "english": "My friend told me it's apparently going to rain this afternoon.",
         "vocabulary_slugs": [
           "tomodachi",
           "iu-v",
@@ -18229,35 +18193,11 @@
         ],
         "alternates": [
           {
-            "japanese": "友達が言っていたから、今日の午後は雨が降るらしい。",
+            "japanese": "友達が言っていたけど、今日の午後は雨が降るらしい。",
             "kind": "valid"
           },
           {
-            "japanese": "友達が言っていたから、今日の午後雨が降るらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達が言ってたから、今日の午後雨が降るらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達が言っていたから、今日は午後雨が降るらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達が言っていたから、今日は午後に雨が降るらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達が言っていたから、今日の午後に雨が降るらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達が言ってたから、今日の午後に雨が降るらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私の友達が言っていたから、今日の午後は雨が降るらしい。",
+            "japanese": "友達が言ってたけど、今日の午後に雨が降るらしい。",
             "kind": "valid"
           }
         ]
@@ -18300,22 +18240,6 @@
           {
             "japanese": "来月彼女は結婚するらしいです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "来月結婚するらしいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女が来月結婚するらしいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "来月彼女が結婚するらしいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "彼女は来月結婚をするらしいです。",
-            "kind": "valid"
           }
         ]
       },
@@ -18336,14 +18260,6 @@
           {
             "japanese": "兄は今年の夏は帰らないらしい。",
             "kind": "valid"
-          },
-          {
-            "japanese": "今年の夏、兄が帰らないらしい。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "兄が今年の夏、帰らないらしい。",
-            "kind": "valid"
           }
         ]
       }
@@ -18351,18 +18267,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "sentence_fixes": [
-        {
-          "old": "友達が言ったから、今日の午後は雨が降るらしい。",
-          "new": "友達が言ってたから、今日の午後は雨が降るらしい。",
-          "reason": "relaying what someone told you takes 言って(い)た; 言ったから reads as if saying it causes the rain"
-        }
-      ],
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "youda": {
@@ -18572,7 +18477,8 @@
         "vocabulary_slugs": [
           "kare",
           "isogashii"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "この料理はお菓子みたいだ。",
@@ -18581,7 +18487,8 @@
           "kono",
           "ryouri",
           "okashi"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "この部屋は静かみたいだ。",
@@ -18590,24 +18497,41 @@
           "kono",
           "heya",
           "shizuka"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "あの料理は辛いみたいだ。",
-        "english": "That dish looks spicy.",
+        "english": "It seems that dish is spicy.",
         "vocabulary_slugs": [
           "ano",
           "ryouri",
           "karai"
+        ],
+        "alternates": [
+          {
+            "japanese": "あの料理は辛いらしい。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
-        "japanese": "兄は晩に出るみたいだ。",
+        "japanese": "兄は晩に出かけるみたいだ。",
         "english": "My older brother seems to be going out in the evening.",
         "vocabulary_slugs": [
           "ani",
           "ban",
-          "deru-v"
+          "dekakeru"
+        ],
+        "alternates": [
+          {
+            "japanese": "晩に兄は出かけるみたいだ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は晩に出かけるらしい。",
+            "kind": "other_grammar"
+          }
         ]
       },
       {
@@ -18615,7 +18539,8 @@
         "english": "Looks like rain, doesn't it.",
         "vocabulary_slugs": [
           "ame-v"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "夜から雨が降るみたいです。",
@@ -18624,6 +18549,12 @@
           "yoru",
           "ame-v",
           "furu-rain"
+        ],
+        "alternates": [
+          {
+            "japanese": "雨が夜から降るみたいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -18649,7 +18580,8 @@
           "mada",
           "okiru",
           "iru-exist"
-        ]
+        ],
+        "alternates": []
       },
       {
         "japanese": "犬が私の靴を食べたみたいです。",
@@ -18669,13 +18601,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "teiru-result": {
