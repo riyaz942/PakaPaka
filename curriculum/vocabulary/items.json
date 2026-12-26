@@ -13194,6 +13194,99 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "このカメラはだめです。",
+          "english": "This camera is no good.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "kamera",
+            "v-dame"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kamera",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-dame",
+              "start": 6,
+              "end": 8
+            }
+          ],
+          "furigana": "このカメラはだめです。"
+        },
+        {
+          "japanese": "今週はだめです。来週行きましょう。",
+          "english": "This week's no good. Let's go next week.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "konshuu",
+            "v-dame",
+            "raishuu",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "konshuu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-dame",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "raishuu",
+              "start": 8,
+              "end": 10
+            }
+          ],
+          "furigana": "今[こん]週[しゅう]はだめです。来[らい]週[しゅう]行[い]きましょう。"
+        },
+        {
+          "japanese": "あ、それはだめ！先生のお茶です。",
+          "english": "Hey, not that one! That's the teacher's tea.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sore",
+            "v-dame",
+            "sensei",
+            "ocha"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sore",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-dame",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "sensei",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "ocha",
+              "start": 11,
+              "end": 13
+            }
+          ],
+          "furigana": "あ、それはだめ！先[せん]生[せい]のお茶[ちゃ]です。"
+        }
+      ],
       "level": 3
     },
     {
@@ -13245,6 +13338,82 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "さあ、食べましょう！いただきます！",
+          "english": "Come on, let's eat! Thanks for the food!",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-saa",
+            "taberu",
+            "itadakimasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-saa",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "itadakimasu",
+              "start": 10,
+              "end": 16
+            }
+          ],
+          "furigana": "さあ、食[た]べましょう！いただきます！"
+        },
+        {
+          "japanese": "さあ、どれがいいですか。",
+          "english": "Well now, which one would you like?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-saa",
+            "dore",
+            "ii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-saa",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "dore",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 6,
+              "end": 8
+            }
+          ],
+          "furigana": "さあ、どれがいいですか。"
+        },
+        {
+          "japanese": "さあ、名前を書きましょう。",
+          "english": "All right, let's write our names.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-saa",
+            "namae",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-saa",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "namae",
+              "start": 3,
+              "end": 5
+            }
+          ],
+          "furigana": "さあ、名[な]前[まえ]を書[か]きましょう。"
+        }
+      ],
       "level": 3
     },
     {
@@ -13290,6 +13459,98 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "今年、コーヒーをやめました。",
+          "english": "I quit coffee this year.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kotoshi",
+            "koohii",
+            "v-yameru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kotoshi",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "koohii",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-yameru",
+              "start": 8,
+              "end": 13,
+              "surface_form": "やめました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "今年[ことし]、コーヒーをやめました。"
+        },
+        {
+          "japanese": "「日本語、やめますか」「いいえ、やめません！」",
+          "english": "\"Are you giving up Japanese?\" \"No, I'm not!\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "nihongo",
+            "v-yameru",
+            "iie"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-yameru",
+              "start": 5,
+              "end": 9,
+              "surface_form": "やめます",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "iie",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "v-yameru",
+              "start": 16,
+              "end": 21,
+              "surface_form": "やめません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "「日本[にほん]語[ご]、やめますか」「いいえ、やめません！」"
+        },
+        {
+          "japanese": "レストランに行くのをやめましょう。",
+          "english": "Let's not go to the restaurant after all.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "resutoran",
+            "iku-v",
+            "v-yameru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "resutoran",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 6,
+              "end": 8
+            }
+          ],
+          "furigana": "レストランに行[い]くのをやめましょう。"
+        }
+      ],
       "level": 3
     },
     {
@@ -13326,6 +13587,110 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "何時ころ来ますか。",
+          "english": "Around what time are you coming?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "nannji",
+            "v-koro",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nannji",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-koro",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 4,
+              "end": 7,
+              "surface_form": "来ます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "何[なん]時[じ]ころ来[き]ますか。"
+        },
+        {
+          "japanese": "学生のころ、このレストランに来ました。",
+          "english": "I came to this restaurant back when I was a student.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "gakusei",
+            "v-koro",
+            "kono",
+            "resutoran",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "gakusei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-koro",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kono",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "resutoran",
+              "start": 8,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 14,
+              "end": 18,
+              "surface_form": "来ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "学[がく]生[せい]のころ、このレストランに来[き]ました。"
+        },
+        {
+          "japanese": "八時です。先生が来るころです。",
+          "english": "It's eight o'clock. The teacher should be here about now.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "hachi-v",
+            "ji-oclock",
+            "sensei",
+            "kuru-v",
+            "v-koro"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sensei",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-koro",
+              "start": 10,
+              "end": 12
+            }
+          ],
+          "furigana": "八[はち]時[じ]です。先[せん]生[せい]が来[く]るころです。"
+        }
+      ],
       "level": 3
     },
     {
@@ -13353,6 +13718,106 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "六時にパーティーに来ませんか。",
+          "english": "Would you like to come to a party at six?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "roku-v",
+            "ji-oclock",
+            "v-paatii",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 3,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 9,
+              "end": 13,
+              "surface_form": "来ません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "六[ろく]時[じ]にパーティーに来[き]ませんか。"
+        },
+        {
+          "japanese": "ごめんなさい、パーティーの時間を間違えました。",
+          "english": "I'm sorry, I got the time of the party wrong.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "gomennasai",
+            "v-paatii",
+            "jikan",
+            "machigaeru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "gomennasai",
+              "start": 0,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 7,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "machigaeru",
+              "start": 16,
+              "end": 22,
+              "surface_form": "間違えました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "ごめんなさい、パーティーの時[じ]間[かん]を間[ま]違[ちが]えました。"
+        },
+        {
+          "japanese": "今日のパーティーに先生が来ました！",
+          "english": "Our teacher showed up at today's party!",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kyou",
+            "v-paatii",
+            "sensei",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kyou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 3,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "sensei",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 12,
+              "end": 16,
+              "surface_form": "来ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "今日[きょう]のパーティーに先[せん]生[せい]が来[き]ました！"
+        }
+      ],
       "level": 3
     },
     {
@@ -13388,6 +13853,94 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "今、ちょうど十時です。",
+          "english": "It's exactly ten o'clock now.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ima",
+            "v-choudo",
+            "juu-v",
+            "ji-oclock"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ima",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-choudo",
+              "start": 2,
+              "end": 6
+            }
+          ],
+          "furigana": "今[いま]、ちょうど十[じゅう]時[じ]です。"
+        },
+        {
+          "japanese": "このかばんはちょうどいいです。",
+          "english": "This bag is just right.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kono",
+            "kaban",
+            "v-choudo",
+            "ii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-choudo",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 10,
+              "end": 12
+            }
+          ],
+          "furigana": "このかばんはちょうどいいです。"
+        },
+        {
+          "japanese": "あ、ちょうど時間です。行ってきます！",
+          "english": "Oh, it's time, right on the dot. I'm off!",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-choudo",
+            "jikan",
+            "ittekimasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-choudo",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "ittekimasu",
+              "start": 11,
+              "end": 17
+            }
+          ],
+          "furigana": "あ、ちょうど時[じ]間[かん]です。行[い]ってきます！"
+        }
+      ],
       "level": 3
     },
     {
@@ -13414,57 +13967,22 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "私はこのホテルに泊まります。",
-          "english": "I'm staying at this hotel.",
+          "japanese": "このホテルにレストランはありますか。",
+          "english": "Is there a restaurant in this hotel?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
             "kono",
             "hoteru",
-            "tomaru-stay"
+            "resutoran",
+            "aru"
           ],
           "word_spans": [
-            {
-              "vocabulary_slug": "watashi",
-              "start": 0,
-              "end": 1
-            },
             {
               "vocabulary_slug": "kono",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "hoteru",
-              "start": 4,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "tomaru-stay",
-              "start": 8,
-              "end": 13,
-              "surface_form": "泊まります",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "私[わたし]はこのホテルに泊[と]まります。"
-        },
-        {
-          "japanese": "そのホテルはきれいですか。",
-          "english": "Is that hotel clean?",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "sono",
-            "hoteru",
-            "kirei"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "sono",
               "start": 0,
               "end": 2
             },
@@ -13474,40 +13992,85 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "kirei",
+              "vocabulary_slug": "resutoran",
               "start": 6,
-              "end": 9
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 12,
+              "end": 16,
+              "surface_form": "あります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "そのホテルはきれいですか。"
+          "furigana": "このホテルにレストランはありますか。"
         },
         {
-          "japanese": "ホテルの部屋は広いです。",
-          "english": "The hotel room is spacious.",
-          "sort_order": 2,
+          "japanese": "すみません、ホテルの名前が分かりません。",
+          "english": "Sorry, I don't know the name of the hotel.",
+          "sort_order": 1,
           "vocabulary_slugs": [
+            "sumimasen",
             "hoteru",
-            "heya",
-            "hiroi"
+            "namae",
+            "wakaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hoteru",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 3
+              "end": 5
             },
             {
-              "vocabulary_slug": "heya",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hiroi",
-              "start": 7,
+              "vocabulary_slug": "hoteru",
+              "start": 6,
               "end": 9
+            },
+            {
+              "vocabulary_slug": "namae",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "wakaru",
+              "start": 13,
+              "end": 19,
+              "surface_form": "分かりません",
+              "inflection": "masu"
             }
           ],
-          "furigana": "ホテルの部屋[へや]は広[ひろ]いです。"
+          "furigana": "すみません、ホテルの名[な]前[まえ]が分[わ]かりません。"
+        },
+        {
+          "japanese": "あ、カメラがホテルにあります！",
+          "english": "Oh no, my camera's at the hotel!",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kamera",
+            "hoteru",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kamera",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 10,
+              "end": 14,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "あ、カメラがホテルにあります！"
         }
       ],
       "level": 3
@@ -13536,127 +14099,17 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "朝のニュースによると、今日は午後から雪が降るそうです。",
-          "english": "According to the morning news, it's going to snow this afternoon.",
+          "japanese": "いいニュースがあります！",
+          "english": "I have good news!",
           "sort_order": 0,
-          "vocabulary_slugs": [
-            "asa",
-            "nyuusu",
-            "kyou",
-            "gogo",
-            "yuki",
-            "furu-rain"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "asa",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "nyuusu",
-              "start": 2,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "kyou",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "gogo",
-              "start": 14,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "yuki",
-              "start": 18,
-              "end": 19
-            },
-            {
-              "vocabulary_slug": "furu-rain",
-              "start": 20,
-              "end": 22
-            }
-          ],
-          "furigana": "朝[あさ]のニュースによると、今日[きょう]は午[ご]後[ご]から雪[ゆき]が降[ふ]るそうです。"
-        },
-        {
-          "japanese": "地震のニュースを見て、日本にいる友人に電話しました。",
-          "english": "I saw the news about the earthquake and called a friend in Japan.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "jishin",
-            "nyuusu",
-            "miru-v",
-            "nihon",
-            "iru-exist",
-            "yuujin",
-            "denwa",
-            "suru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "jishin",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "nyuusu",
-              "start": 3,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 8,
-              "end": 10,
-              "surface_form": "見て",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "nihon",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "iru-exist",
-              "start": 14,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "yuujin",
-              "start": 16,
-              "end": 18
-            },
-            {
-              "vocabulary_slug": "denwa",
-              "start": 19,
-              "end": 21
-            },
-            {
-              "vocabulary_slug": "suru",
-              "start": 21,
-              "end": 25,
-              "surface_form": "しました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "地[じ]震[しん]のニュースを見[み]て、日本[にほん]にいる友[ゆう]人[じん]に電[でん]話[わ]しました。"
-        },
-        {
-          "japanese": "いいニュースと悪いニュース、どちらから聞きたいですか。",
-          "english": "Good news and bad news — which do you want to hear first?",
-          "sort_order": 2,
           "vocabulary_slugs": [
             "ii",
             "nyuusu",
-            "warui",
-            "dochira",
-            "kiku-v"
+            "aru"
           ],
           "word_spans": [
             {
@@ -13670,22 +14123,63 @@
               "end": 6
             },
             {
-              "vocabulary_slug": "warui",
+              "vocabulary_slug": "aru",
               "start": 7,
-              "end": 9
+              "end": 11,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "いいニュースがあります！"
+        },
+        {
+          "japanese": "七時のニュースを見ましょう。",
+          "english": "Let's watch the seven o'clock news.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "nana-v",
+            "ji-oclock",
+            "nyuusu",
+            "miru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nyuusu",
+              "start": 3,
+              "end": 7
+            }
+          ],
+          "furigana": "七[しち]時[じ]のニュースを見[み]ましょう。"
+        },
+        {
+          "japanese": "ラジオのニュース、分かりましたか。",
+          "english": "Did you understand the news on the radio?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "rajio",
+            "nyuusu",
+            "wakaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "rajio",
+              "start": 0,
+              "end": 3
             },
             {
               "vocabulary_slug": "nyuusu",
-              "start": 9,
-              "end": 13
+              "start": 4,
+              "end": 8
             },
             {
-              "vocabulary_slug": "dochira",
-              "start": 14,
-              "end": 17
+              "vocabulary_slug": "wakaru",
+              "start": 9,
+              "end": 15,
+              "surface_form": "分かりました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "いいニュースと悪[わる]いニュース、どちらから聞[き]きたいですか。"
+          "furigana": "ラジオのニュース、分[わ]かりましたか。"
         }
       ],
       "level": 3
@@ -13733,6 +14227,112 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "このホテルはちょっとうるさいです。",
+          "english": "This hotel is a bit noisy.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "hoteru",
+            "chotto",
+            "v-urusai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "chotto",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-urusai",
+              "start": 10,
+              "end": 14
+            }
+          ],
+          "furigana": "このホテルはちょっとうるさいです。"
+        },
+        {
+          "japanese": "うるさいパーティーですか。じゃあ、行きません。",
+          "english": "A noisy party? Then I'm not going.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-urusai",
+            "v-paatii",
+            "v-jaa",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-urusai",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 4,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-jaa",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 17,
+              "end": 22,
+              "surface_form": "行きません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "うるさいパーティーですか。じゃあ、行[い]きません。"
+        },
+        {
+          "japanese": "すみません、トイレのドアがうるさいです。",
+          "english": "Excuse me, the toilet door is noisy.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sumimasen",
+            "toire",
+            "doa",
+            "v-urusai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "toire",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "doa",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-urusai",
+              "start": 13,
+              "end": 17
+            }
+          ],
+          "furigana": "すみません、トイレのドアがうるさいです。"
+        }
+      ],
       "level": 3
     },
     {
@@ -13759,27 +14359,98 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "台所にナイフがあります。",
-          "english": "There's a knife in the kitchen.",
+          "japanese": "すみません、ナイフを二つください。",
+          "english": "Excuse me, two knives, please.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "daidokoro",
+            "sumimasen",
             "naifu",
+            "futatsu",
+            "v-kudasai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "naifu",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "futatsu",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 12,
+              "end": 16
+            }
+          ],
+          "furigana": "すみません、ナイフを二[ふた]つください。"
+        },
+        {
+          "japanese": "そのナイフ、どこにありましたか。",
+          "english": "Where did you find that knife?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "sono",
+            "naifu",
+            "doko",
             "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "daidokoro",
+              "vocabulary_slug": "sono",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "naifu",
-              "start": 3,
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 14,
+              "surface_form": "ありました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "そのナイフ、どこにありましたか。"
+        },
+        {
+          "japanese": "「かばんに何がありますか」「ナイフです」",
+          "english": "\"What's in your bag?\" \"A knife.\"",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kaban",
+            "nani",
+            "aru",
+            "naifu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kaban",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "nani",
+              "start": 5,
               "end": 6
             },
             {
@@ -13788,73 +14459,14 @@
               "end": 11,
               "surface_form": "あります",
               "inflection": "masu"
-            }
-          ],
-          "furigana": "台[だい]所[どころ]にナイフがあります。"
-        },
-        {
-          "japanese": "彼はナイフで肉を切りました。",
-          "english": "He cut the meat with a knife.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "kare",
-            "naifu",
-            "niku",
-            "kiru-cut"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kare",
-              "start": 0,
-              "end": 1
             },
             {
               "vocabulary_slug": "naifu",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "niku",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "kiru-cut",
-              "start": 8,
-              "end": 13,
-              "surface_form": "切りました",
-              "inflection": "masu"
+              "start": 14,
+              "end": 17
             }
           ],
-          "furigana": "彼[かれ]はナイフで肉[にく]を切[き]りました。"
-        },
-        {
-          "japanese": "このナイフは古いです。",
-          "english": "This knife is old.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "kono",
-            "naifu",
-            "furui-adj"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kono",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "naifu",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "furui-adj",
-              "start": 6,
-              "end": 8
-            }
-          ],
-          "furigana": "このナイフは古[ふる]いです。"
+          "furigana": "「かばんに何[なに]がありますか」「ナイフです」"
         }
       ],
       "level": 3

@@ -9849,38 +9849,39 @@
   "hoteru": {
     "example_sentences": [
       {
-        "japanese": "私はこのホテルに泊まります。",
-        "english": "I'm staying at this hotel.",
+        "japanese": "このホテルにレストランはありますか。",
+        "english": "Is there a restaurant in this hotel?",
         "vocabulary_slugs": [
-          "watashi",
           "kono",
           "hoteru",
-          "tomaru-stay"
+          "resutoran",
+          "aru"
         ]
       },
       {
-        "japanese": "そのホテルはきれいですか。",
-        "english": "Is that hotel clean?",
+        "japanese": "すみません、ホテルの名前が分かりません。",
+        "english": "Sorry, I don't know the name of the hotel.",
         "vocabulary_slugs": [
-          "sono",
+          "sumimasen",
           "hoteru",
-          "kirei"
+          "namae",
+          "wakaru"
         ]
       },
       {
-        "japanese": "ホテルの部屋は広いです。",
-        "english": "The hotel room is spacious.",
+        "japanese": "あ、カメラがホテルにあります！",
+        "english": "Oh no, my camera's at the hotel!",
         "vocabulary_slugs": [
+          "kamera",
           "hoteru",
-          "heya",
-          "hiroi"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hou": {
@@ -22116,38 +22117,40 @@
   "naifu": {
     "example_sentences": [
       {
-        "japanese": "台所にナイフがあります。",
-        "english": "There's a knife in the kitchen.",
+        "japanese": "すみません、ナイフを二つください。",
+        "english": "Excuse me, two knives, please.",
         "vocabulary_slugs": [
-          "daidokoro",
+          "sumimasen",
           "naifu",
+          "futatsu",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "そのナイフ、どこにありましたか。",
+        "english": "Where did you find that knife?",
+        "vocabulary_slugs": [
+          "sono",
+          "naifu",
+          "doko",
           "aru"
         ]
       },
       {
-        "japanese": "彼はナイフで肉を切りました。",
-        "english": "He cut the meat with a knife.",
+        "japanese": "「かばんに何がありますか」「ナイフです」",
+        "english": "\"What's in your bag?\" \"A knife.\"",
         "vocabulary_slugs": [
-          "kare",
-          "naifu",
-          "niku",
-          "kiru-cut"
-        ]
-      },
-      {
-        "japanese": "このナイフは古いです。",
-        "english": "This knife is old.",
-        "vocabulary_slugs": [
-          "kono",
-          "naifu",
-          "furui-adj"
+          "kaban",
+          "nani",
+          "aru",
+          "naifu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "naka": {
@@ -41034,47 +41037,38 @@
   "nyuusu": {
     "example_sentences": [
       {
-        "japanese": "朝のニュースによると、今日は午後から雪が降るそうです。",
-        "english": "According to the morning news, it's going to snow this afternoon.",
-        "vocabulary_slugs": [
-          "asa",
-          "nyuusu",
-          "kyou",
-          "gogo",
-          "yuki",
-          "furu-rain"
-        ]
-      },
-      {
-        "japanese": "地震のニュースを見て、日本にいる友人に電話しました。",
-        "english": "I saw the news about the earthquake and called a friend in Japan.",
-        "vocabulary_slugs": [
-          "jishin",
-          "nyuusu",
-          "miru-v",
-          "nihon",
-          "iru-exist",
-          "yuujin",
-          "denwa",
-          "suru"
-        ]
-      },
-      {
-        "japanese": "いいニュースと悪いニュース、どちらから聞きたいですか。",
-        "english": "Good news and bad news — which do you want to hear first?",
+        "japanese": "いいニュースがあります！",
+        "english": "I have good news!",
         "vocabulary_slugs": [
           "ii",
           "nyuusu",
-          "warui",
-          "dochira",
-          "kiku-v"
+          "aru"
+        ]
+      },
+      {
+        "japanese": "七時のニュースを見ましょう。",
+        "english": "Let's watch the seven o'clock news.",
+        "vocabulary_slugs": [
+          "nana-v",
+          "ji-oclock",
+          "nyuusu",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "ラジオのニュース、分かりましたか。",
+        "english": "Did you understand the news on the radio?",
+        "vocabulary_slugs": [
+          "rajio",
+          "nyuusu",
+          "wakaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kiji": {
@@ -48890,6 +48884,272 @@
           "v-dareka",
           "kamera",
           "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dame": {
+    "example_sentences": [
+      {
+        "japanese": "このカメラはだめです。",
+        "english": "This camera is no good.",
+        "vocabulary_slugs": [
+          "kono",
+          "kamera",
+          "v-dame"
+        ]
+      },
+      {
+        "japanese": "今週はだめです。来週行きましょう。",
+        "english": "This week's no good. Let's go next week.",
+        "vocabulary_slugs": [
+          "konshuu",
+          "v-dame",
+          "raishuu",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "あ、それはだめ！先生のお茶です。",
+        "english": "Hey, not that one! That's the teacher's tea.",
+        "vocabulary_slugs": [
+          "sore",
+          "v-dame",
+          "sensei",
+          "ocha"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yameru": {
+    "example_sentences": [
+      {
+        "japanese": "今年、コーヒーをやめました。",
+        "english": "I quit coffee this year.",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "koohii",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "「日本語、やめますか」「いいえ、やめません！」",
+        "english": "\"Are you giving up Japanese?\" \"No, I'm not!\"",
+        "vocabulary_slugs": [
+          "nihongo",
+          "v-yameru",
+          "iie"
+        ]
+      },
+      {
+        "japanese": "レストランに行くのをやめましょう。",
+        "english": "Let's not go to the restaurant after all.",
+        "vocabulary_slugs": [
+          "resutoran",
+          "iku-v",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koro": {
+    "example_sentences": [
+      {
+        "japanese": "何時ころ来ますか。",
+        "english": "Around what time are you coming?",
+        "vocabulary_slugs": [
+          "nannji",
+          "v-koro",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "学生のころ、このレストランに来ました。",
+        "english": "I came to this restaurant back when I was a student.",
+        "vocabulary_slugs": [
+          "gakusei",
+          "v-koro",
+          "kono",
+          "resutoran",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "八時です。先生が来るころです。",
+        "english": "It's eight o'clock. The teacher should be here about now.",
+        "vocabulary_slugs": [
+          "hachi-v",
+          "ji-oclock",
+          "sensei",
+          "kuru-v",
+          "v-koro"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-paatii": {
+    "example_sentences": [
+      {
+        "japanese": "六時にパーティーに来ませんか。",
+        "english": "Would you like to come to a party at six?",
+        "vocabulary_slugs": [
+          "roku-v",
+          "ji-oclock",
+          "v-paatii",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "ごめんなさい、パーティーの時間を間違えました。",
+        "english": "I'm sorry, I got the time of the party wrong.",
+        "vocabulary_slugs": [
+          "gomennasai",
+          "v-paatii",
+          "jikan",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "今日のパーティーに先生が来ました！",
+        "english": "Our teacher showed up at today's party!",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-paatii",
+          "sensei",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-choudo": {
+    "example_sentences": [
+      {
+        "japanese": "今、ちょうど十時です。",
+        "english": "It's exactly ten o'clock now.",
+        "vocabulary_slugs": [
+          "ima",
+          "v-choudo",
+          "juu-v",
+          "ji-oclock"
+        ]
+      },
+      {
+        "japanese": "このかばんはちょうどいいです。",
+        "english": "This bag is just right.",
+        "vocabulary_slugs": [
+          "kono",
+          "kaban",
+          "v-choudo",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "あ、ちょうど時間です。行ってきます！",
+        "english": "Oh, it's time, right on the dot. I'm off!",
+        "vocabulary_slugs": [
+          "v-choudo",
+          "jikan",
+          "ittekimasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-urusai": {
+    "example_sentences": [
+      {
+        "japanese": "このホテルはちょっとうるさいです。",
+        "english": "This hotel is a bit noisy.",
+        "vocabulary_slugs": [
+          "kono",
+          "hoteru",
+          "chotto",
+          "v-urusai"
+        ]
+      },
+      {
+        "japanese": "うるさいパーティーですか。じゃあ、行きません。",
+        "english": "A noisy party? Then I'm not going.",
+        "vocabulary_slugs": [
+          "v-urusai",
+          "v-paatii",
+          "v-jaa",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "すみません、トイレのドアがうるさいです。",
+        "english": "Excuse me, the toilet door is noisy.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "toire",
+          "doa",
+          "v-urusai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saa": {
+    "example_sentences": [
+      {
+        "japanese": "さあ、食べましょう！いただきます！",
+        "english": "Come on, let's eat! Thanks for the food!",
+        "vocabulary_slugs": [
+          "v-saa",
+          "taberu",
+          "itadakimasu"
+        ]
+      },
+      {
+        "japanese": "さあ、どれがいいですか。",
+        "english": "Well now, which one would you like?",
+        "vocabulary_slugs": [
+          "v-saa",
+          "dore",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "さあ、名前を書きましょう。",
+        "english": "All right, let's write our names.",
+        "vocabulary_slugs": [
+          "v-saa",
+          "namae",
+          "kaku"
         ]
       }
     ],
