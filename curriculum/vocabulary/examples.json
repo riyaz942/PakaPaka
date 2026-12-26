@@ -1266,28 +1266,29 @@
         ]
       },
       {
-        "japanese": "今日の朝ご飯はおいしいです。",
-        "english": "Today's breakfast is delicious.",
+        "japanese": "朝ご飯はパンとコーヒーです。",
+        "english": "Breakfast is bread and coffee.",
         "vocabulary_slugs": [
-          "kyou",
           "asagohan",
-          "oishii"
+          "pan",
+          "koohii"
         ]
       },
       {
-        "japanese": "友達と朝ご飯を食べます。",
-        "english": "I eat breakfast with a friend.",
+        "japanese": "ホテルの朝ご飯は七時からです。",
+        "english": "Breakfast at the hotel starts at seven.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "hoteru",
           "asagohan",
-          "taberu"
+          "nana-v",
+          "ji-oclock"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "asai": {
@@ -1820,29 +1821,30 @@
         ]
       },
       {
-        "japanese": "今日の晩は寒いです。",
-        "english": "It's cold this evening.",
+        "japanese": "金曜日の晩にパーティーがあります。",
+        "english": "There's a party on Friday evening.",
         "vocabulary_slugs": [
-          "kyou",
+          "kinyoubi",
           "ban",
-          "samui"
+          "v-paatii",
+          "aru"
         ]
       },
       {
-        "japanese": "明日の晩、映画を見ます。",
-        "english": "I'll watch a movie tomorrow evening.",
+        "japanese": "朝から晩まで外がうるさいです。",
+        "english": "It's noisy outside from morning till night.",
         "vocabulary_slugs": [
-          "ashita",
+          "asa",
           "ban",
-          "eiga",
-          "miru-v"
+          "soto",
+          "v-urusai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ban-order": {
@@ -1882,22 +1884,23 @@
   "bangohan": {
     "example_sentences": [
       {
-        "japanese": "今日の晩ご飯はおいしいです。",
-        "english": "Today's dinner is delicious.",
+        "japanese": "今晩、うちで晩ご飯を食べませんか。",
+        "english": "Would you like to have dinner at my place tonight?",
         "vocabulary_slugs": [
-          "kyou",
+          "v-konban",
+          "uchi",
           "bangohan",
-          "oishii"
+          "taberu"
         ]
       },
       {
-        "japanese": "私は家族と晩ご飯を食べます。",
-        "english": "I eat dinner with my family.",
+        "japanese": "晩ご飯の後、テレビを見ました。",
+        "english": "I watched TV after dinner.",
         "vocabulary_slugs": [
-          "watashi",
-          "kazoku",
           "bangohan",
-          "taberu"
+          "v-ato",
+          "terebi",
+          "miru-v"
         ]
       },
       {
@@ -1910,9 +1913,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "bangou": {
@@ -4210,28 +4213,29 @@
         ]
       },
       {
-        "japanese": "彼の電話を待っています。",
-        "english": "I'm waiting for his call.",
+        "japanese": "今朝、会社から電話がありました。",
+        "english": "I got a call from the office this morning.",
         "vocabulary_slugs": [
-          "kare",
+          "v-konchou",
+          "kaisha",
           "denwa",
-          "matsu"
+          "aru"
         ]
       },
       {
-        "japanese": "この電話は安いです。",
-        "english": "This phone is cheap.",
+        "japanese": "来週、電話で話しましょう。",
+        "english": "Let's talk on the phone next week.",
         "vocabulary_slugs": [
-          "kono",
+          "raishuu",
           "denwa",
-          "yasui-adj"
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "denwa-suru": {
@@ -6776,12 +6780,12 @@
   "gohan": {
     "example_sentences": [
       {
-        "japanese": "このご飯はおいしいです。",
-        "english": "This rice is delicious.",
+        "japanese": "ご飯は半分でお願いします。",
+        "english": "Just half a portion of rice, please.",
         "vocabulary_slugs": [
-          "kono",
           "gohan",
-          "oishii"
+          "hanbun",
+          "onegaishimasu"
         ]
       },
       {
@@ -6795,19 +6799,20 @@
         ]
       },
       {
-        "japanese": "一緒にご飯を食べますか。",
-        "english": "Shall we eat together?",
+        "japanese": "さあ、みんなでご飯を食べましょう。",
+        "english": "Come on, let's all eat together.",
         "vocabulary_slugs": [
-          "v-issho",
+          "v-saa",
+          "minna",
           "gohan",
           "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gomennasai": {
@@ -19267,20 +19272,20 @@
         ]
       },
       {
-        "japanese": "彼女は毎晩映画を見る。",
-        "english": "She watches a movie every night.",
+        "japanese": "兄は毎晩タクシーで帰ります。",
+        "english": "My older brother comes home by taxi every night.",
         "vocabulary_slugs": [
-          "kanojo",
+          "ani",
           "maiban",
-          "eiga",
-          "miru-v"
+          "takushii",
+          "kaeru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mainen": {
@@ -27166,18 +27171,20 @@
         ]
       },
       {
-        "japanese": "お金は零です。",
-        "english": "The money is zero.",
+        "japanese": "零から十まで日本語で書きましょう。",
+        "english": "Let's write the numbers from zero to ten in Japanese.",
         "vocabulary_slugs": [
-          "okane",
-          "rei"
+          "rei",
+          "juu-v",
+          "nihongo",
+          "kaku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "reizouko": {
@@ -27839,33 +27846,30 @@
         ]
       },
       {
-        "japanese": "彼女は来年二十歳になります。",
-        "english": "She'll turn twenty next year.",
+        "japanese": "この赤ちゃんは一歳です。",
+        "english": "This baby is one year old.",
         "vocabulary_slugs": [
-          "kanojo",
-          "rainen",
-          "ni-v",
-          "juu-v",
-          "sai-age",
-          "naru-become"
+          "kono",
+          "akachan",
+          "ichi-v",
+          "sai-age"
         ]
       },
       {
-        "japanese": "祖母は八十歳ですが、元気です。",
-        "english": "My grandmother is eighty, but she's healthy.",
+        "japanese": "僕は六歳で入学しました。",
+        "english": "I started school at six.",
         "vocabulary_slugs": [
-          "sobo",
-          "hachi-v",
-          "juu-v",
+          "boku",
+          "roku-v",
           "sai-age",
-          "genki"
+          "nyuugaku-suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "saifu": {
@@ -29827,29 +29831,30 @@
         ]
       },
       {
-        "japanese": "父は駅で新聞を買いました。",
-        "english": "My father bought a newspaper at the station.",
+        "japanese": "すみません、その新聞はいくらですか。",
+        "english": "Excuse me, how much is that newspaper?",
         "vocabulary_slugs": [
-          "chichi",
-          "eki",
+          "sumimasen",
+          "sono",
           "shinbun",
-          "kau-v"
+          "ikura"
         ]
       },
       {
-        "japanese": "この新聞は安いです。",
-        "english": "This newspaper is cheap.",
+        "japanese": "テーブルに今日の新聞があります。",
+        "english": "Today's newspaper is on the table.",
         "vocabulary_slugs": [
-          "kono",
+          "teeburu",
+          "kyou",
           "shinbun",
-          "yasui-adj"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shinbun-sha": {
@@ -50306,6 +50311,43 @@
         "vocabulary_slugs": [
           "v-konban",
           "v-dareka",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hatachi": {
+    "example_sentences": [
+      {
+        "japanese": "私は二十歳の大学生です。",
+        "english": "I'm a twenty-year-old university student.",
+        "vocabulary_slugs": [
+          "watashi",
+          "v-hatachi",
+          "v-daigakusei"
+        ]
+      },
+      {
+        "japanese": "タバコは二十歳からです。",
+        "english": "You have to be twenty to smoke.",
+        "vocabulary_slugs": [
+          "v-tabako",
+          "v-hatachi"
+        ]
+      },
+      {
+        "japanese": "母は二十歳の時に日本へ来ました。",
+        "english": "My mother came to Japan when she was twenty.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-hatachi",
+          "v-toki",
+          "nihon",
           "kuru-v"
         ]
       }
