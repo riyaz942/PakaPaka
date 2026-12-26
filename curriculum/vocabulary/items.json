@@ -23439,6 +23439,139 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "十時にホテルに着きました。",
+          "english": "We got to the hotel at ten o'clock.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "juu-v",
+            "ji-oclock",
+            "hoteru",
+            "v-tsuku-2"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 7,
+              "end": 12,
+              "surface_form": "着きました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "十[じゅう]時[じ]にホテルに着[つ]きました。"
+        },
+        {
+          "japanese": "「どこにいますか。」「ちょうど今、入口に着きました。」",
+          "english": "\"Where are you?\" \"I just got to the entrance.\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "doko",
+            "iru-exist",
+            "v-choudo",
+            "ima",
+            "iriguchi",
+            "v-tsuku-2"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "doko",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 4,
+              "end": 7,
+              "surface_form": "います",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "v-choudo",
+              "start": 11,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "ima",
+              "start": 15,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "iriguchi",
+              "start": 17,
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 20,
+              "end": 25,
+              "surface_form": "着きました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "「どこにいますか。」「ちょうど今[いま]、入[いり]口[ぐち]に着[つ]きました。」"
+        },
+        {
+          "japanese": "私は今日、日本に着きました。かばんは明日着きます。",
+          "english": "I arrived in Japan today. My bag arrives tomorrow.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "watashi",
+            "kyou",
+            "nihon",
+            "v-tsuku-2",
+            "kaban",
+            "ashita"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "watashi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "kyou",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "nihon",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 8,
+              "end": 13,
+              "surface_form": "着きました",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 14,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "ashita",
+              "start": 18,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 20,
+              "end": 24,
+              "surface_form": "着きます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "私[わたし]は今日[きょう]、日本[にほん]に着[つ]きました。かばんは明日[あした]着[つ]きます。"
+        }
+      ],
       "level": 3
     },
     {
@@ -23466,6 +23599,111 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "「上着はどこですか。」「ドアの後ろです。」",
+          "english": "\"Where's my jacket?\" \"Behind the door.\"",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-uwagi",
+            "doko",
+            "doa",
+            "ushiro"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-uwagi",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "doa",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "ushiro",
+              "start": 15,
+              "end": 17
+            }
+          ],
+          "furigana": "「上[うわ]着[ぎ]はどこですか。」「ドアの後[うし]ろです。」"
+        },
+        {
+          "japanese": "出かけるんですか。じゃあ、上着を着ましょう。",
+          "english": "You're going out? Then let's put your coat on.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "dekakeru",
+            "v-jaa",
+            "v-uwagi",
+            "kiru-wear"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "dekakeru",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-jaa",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-uwagi",
+              "start": 13,
+              "end": 15
+            }
+          ],
+          "furigana": "出[で]かけるんですか。じゃあ、上[うわ]着[ぎ]を着[き]ましょう。"
+        },
+        {
+          "japanese": "その上着は赤ちゃんのです。あなたのはこれです。",
+          "english": "That jacket is the baby's. Yours is this one.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sono",
+            "v-uwagi",
+            "akachan",
+            "anata",
+            "kore"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-uwagi",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "akachan",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "anata",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "kore",
+              "start": 18,
+              "end": 20
+            }
+          ],
+          "furigana": "その上[うわ]着[ぎ]は赤[あか]ちゃんのです。あなたのはこれです。"
+        }
+      ],
       "level": 3
     },
     {
@@ -23497,6 +23735,118 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "あ、これは下着です。ズボンではありません！",
+          "english": "Oh, this is underwear. These aren't trousers!",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kore",
+            "v-shitagi",
+            "zubon"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-shitagi",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "zubon",
+              "start": 10,
+              "end": 13
+            }
+          ],
+          "furigana": "あ、これは下[した]着[ぎ]です。ズボンではありません！"
+        },
+        {
+          "japanese": "おじいさんは下着でテレビを見ます。",
+          "english": "Grandpa watches TV in his underwear.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ojiisan",
+            "v-shitagi",
+            "terebi",
+            "miru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ojiisan",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-shitagi",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "terebi",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 13,
+              "end": 16,
+              "surface_form": "見ます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "おじいさんは下[した]着[ぎ]でテレビを見[み]ます。"
+        },
+        {
+          "japanese": "「そのかばんの物は何ですか。」「本と下着です。」",
+          "english": "\"What's in that bag?\" \"Books and underwear.\"",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sono",
+            "kaban",
+            "mono",
+            "nan",
+            "hon",
+            "v-shitagi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sono",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "mono",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "nan",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 16,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "v-shitagi",
+              "start": 18,
+              "end": 20
+            }
+          ],
+          "furigana": "「そのかばんの物[もの]は何[なん]ですか。」「本[ほん]と下[した]着[ぎ]です。」"
+        }
+      ],
       "level": 3
     },
     {
@@ -23536,6 +23886,107 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "あの着物の人は誰ですか。",
+          "english": "Who is that person in the kimono?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ano",
+            "v-kimono",
+            "hito",
+            "dare"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kimono",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "dare",
+              "start": 7,
+              "end": 8
+            }
+          ],
+          "furigana": "あの着[き]物[もの]の人[ひと]は誰[だれ]ですか。"
+        },
+        {
+          "japanese": "日本でみんなと着物を着ました。",
+          "english": "In Japan, I wore a kimono along with everyone else.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "nihon",
+            "minna",
+            "v-kimono",
+            "kiru-wear"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nihon",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "minna",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-kimono",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "kiru-wear",
+              "start": 10,
+              "end": 14,
+              "surface_form": "着ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "日本[にほん]でみんなと着[き]物[もの]を着[き]ました。"
+        },
+        {
+          "japanese": "来月のパーティーは着物で行きましょうか。",
+          "english": "Shall we go to next month's party in kimonos?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "raigetsu",
+            "v-paatii",
+            "v-kimono",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "raigetsu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 3,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-kimono",
+              "start": 9,
+              "end": 11
+            }
+          ],
+          "furigana": "来[らい]月[げつ]のパーティーは着[き]物[もの]で行[い]きましょうか。"
+        }
+      ],
       "level": 3
     },
     {
@@ -23824,36 +24275,36 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "この飲み物はおいしいです。",
-          "english": "This drink is delicious.",
+          "japanese": "飲み物は何がいいですか。",
+          "english": "What would you like to drink?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kono",
             "nomimono",
-            "oishii"
+            "nani",
+            "ii"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "nomimono",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "nomimono",
-              "start": 2,
+              "vocabulary_slug": "nani",
+              "start": 4,
               "end": 5
             },
             {
-              "vocabulary_slug": "oishii",
+              "vocabulary_slug": "ii",
               "start": 6,
-              "end": 10
+              "end": 8
             }
           ],
-          "furigana": "この飲[の]み物[もの]はおいしいです。"
+          "furigana": "飲[の]み物[もの]は何[なに]がいいですか。"
         },
         {
           "japanese": "飲み物を買います。",
@@ -23880,32 +24331,57 @@
           "furigana": "飲[の]み物[もの]を買[か]います。"
         },
         {
-          "japanese": "水は安い飲み物です。",
-          "english": "Water is a cheap drink.",
+          "japanese": "食べ物はそのテーブルに、飲み物はあのテーブルにあります。",
+          "english": "The food is on that table, and the drinks are on the one over there.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "mizu",
-            "yasui-adj",
-            "nomimono"
+            "tabemono",
+            "sono",
+            "teeburu",
+            "nomimono",
+            "ano",
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "mizu",
+              "vocabulary_slug": "tabemono",
               "start": 0,
-              "end": 1
+              "end": 3
             },
             {
-              "vocabulary_slug": "yasui-adj",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "sono",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "teeburu",
+              "start": 6,
+              "end": 10
             },
             {
               "vocabulary_slug": "nomimono",
-              "start": 4,
-              "end": 7
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "ano",
+              "start": 16,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "teeburu",
+              "start": 18,
+              "end": 22
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 23,
+              "end": 27,
+              "surface_form": "あります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "水[みず]は安[やす]い飲[の]み物[もの]です。"
+          "furigana": "食[た]べ物[もの]はそのテーブルに、飲[の]み物[もの]はあのテーブルにあります。"
         }
       ],
       "level": 3
@@ -23940,7 +24416,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -23966,72 +24442,77 @@
           "furigana": "僕[ぼく]は学[がく]生[せい]です。"
         },
         {
-          "japanese": "僕は今日映画を見る。",
-          "english": "I'm watching a movie today.",
+          "japanese": "「これは誰のコーヒーですか。」「あ、僕のです。」",
+          "english": "\"Whose coffee is this?\" \"Oh, it's mine.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "boku",
-            "kyou",
-            "eiga",
-            "miru-v"
+            "kore",
+            "dare",
+            "koohii",
+            "boku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "boku",
-              "start": 0,
-              "end": 1
+              "vocabulary_slug": "kore",
+              "start": 1,
+              "end": 3
             },
             {
-              "vocabulary_slug": "kyou",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "eiga",
+              "vocabulary_slug": "dare",
               "start": 4,
-              "end": 6
+              "end": 5
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 7,
-              "end": 9
+              "vocabulary_slug": "koohii",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "boku",
+              "start": 18,
+              "end": 19
             }
           ],
-          "furigana": "僕[ぼく]は今日[きょう]映[えい]画[が]を見[み]る。"
+          "furigana": "「これは誰[だれ]のコーヒーですか。」「あ、僕[ぼく]のです。」"
         },
         {
-          "japanese": "僕と一緒に公園に行く？",
-          "english": "Want to go to the park with me?",
+          "japanese": "君が行くの？じゃあ、僕も行く！",
+          "english": "You're going? Then I'm going too!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "boku",
-            "v-issho",
-            "kouen",
-            "iku-v"
+            "kimi",
+            "iku-v",
+            "v-jaa",
+            "boku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "boku",
+              "vocabulary_slug": "kimi",
               "start": 0,
               "end": 1
-            },
-            {
-              "vocabulary_slug": "v-issho",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "kouen",
-              "start": 5,
-              "end": 7
             },
             {
               "vocabulary_slug": "iku-v",
-              "start": 8,
-              "end": 10
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-jaa",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "boku",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 12,
+              "end": 14
             }
           ],
-          "furigana": "僕[ぼく]と一[いっ]緒[しょ]に公[こう]園[えん]に行[い]く？"
+          "furigana": "君[きみ]が行[い]くの？じゃあ、僕[ぼく]も行[い]く！"
         }
       ],
       "level": 3
@@ -24197,13 +24678,15 @@
       },
       "example_sentences": [
         {
-          "japanese": "月曜日に学校に行きます。",
-          "english": "I go to school on Monday.",
+          "japanese": "月曜日の九時に会があります。",
+          "english": "There's a meeting at nine on Monday.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "getsuyoubi",
-            "gakkou-v",
-            "iku-v"
+            "kyuu-v",
+            "ji-oclock",
+            "v-kai-4",
+            "aru"
           ],
           "word_spans": [
             {
@@ -24212,28 +24695,28 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "gakkou-v",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "v-kai-4",
+              "start": 7,
+              "end": 8
             },
             {
-              "vocabulary_slug": "iku-v",
-              "start": 7,
-              "end": 11,
-              "surface_form": "行きます",
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
-          "furigana": "月[げつ]曜[よう]日[び]に学[がっ]校[こう]に行[い]きます。"
+          "furigana": "月[げつ]曜[よう]日[び]の九[く]時[じ]に会[かい]があります。"
         },
         {
-          "japanese": "来週の月曜日は忙しいです。",
-          "english": "Next Monday is busy.",
+          "japanese": "来週の月曜日は二十日ですか。",
+          "english": "Is next Monday the 20th?",
           "sort_order": 1,
           "vocabulary_slugs": [
             "raishuu",
             "getsuyoubi",
-            "isogashii"
+            "hatsuka"
           ],
           "word_spans": [
             {
@@ -24247,48 +24730,40 @@
               "end": 6
             },
             {
-              "vocabulary_slug": "isogashii",
+              "vocabulary_slug": "hatsuka",
               "start": 7,
               "end": 10
             }
           ],
-          "furigana": "来[らい]週[しゅう]の月[げつ]曜[よう]日[び]は忙[いそが]しいです。"
+          "furigana": "来[らい]週[しゅう]の月[げつ]曜[よう]日[び]は二十[はつ]日[か]ですか。"
         },
         {
-          "japanese": "月曜日の朝、コーヒーを飲みます。",
-          "english": "I drink coffee on Monday morning.",
+          "japanese": "今日は日曜日ではありません。月曜日です！",
+          "english": "Today isn't Sunday. It's Monday!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "getsuyoubi",
-            "asa",
-            "koohii",
-            "nomu-v"
+            "kyou",
+            "nichiyoubi",
+            "getsuyoubi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "getsuyoubi",
+              "vocabulary_slug": "kyou",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "asa",
-              "start": 4,
-              "end": 5
+              "vocabulary_slug": "nichiyoubi",
+              "start": 3,
+              "end": 6
             },
             {
-              "vocabulary_slug": "koohii",
-              "start": 6,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "nomu-v",
-              "start": 11,
-              "end": 15,
-              "surface_form": "飲みます",
-              "inflection": "masu"
+              "vocabulary_slug": "getsuyoubi",
+              "start": 14,
+              "end": 17
             }
           ],
-          "furigana": "月[げつ]曜[よう]日[び]の朝[あさ]、コーヒーを飲[の]みます。"
+          "furigana": "今日[きょう]は日[にち]曜[よう]日[び]ではありません。月[げつ]曜[よう]日[び]です！"
         }
       ],
       "level": 3
@@ -24321,13 +24796,15 @@
       },
       "example_sentences": [
         {
-          "japanese": "日曜日に公園で遊びます。",
-          "english": "I play at the park on Sunday.",
+          "japanese": "日曜日は出かけません。ここで本を読みます。",
+          "english": "I don't go out on Sundays. I read books here.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "nichiyoubi",
-            "kouen",
-            "asobu"
+            "dekakeru",
+            "koko",
+            "hon",
+            "yomu"
           ],
           "word_spans": [
             {
@@ -24336,64 +24813,69 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "kouen",
+              "vocabulary_slug": "dekakeru",
               "start": 4,
-              "end": 6
+              "end": 10,
+              "surface_form": "出かけません",
+              "inflection": "masu"
             },
             {
-              "vocabulary_slug": "asobu",
-              "start": 7,
-              "end": 11,
-              "surface_form": "遊びます",
+              "vocabulary_slug": "koko",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 14,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "yomu",
+              "start": 16,
+              "end": 20,
+              "surface_form": "読みます",
               "inflection": "masu"
             }
           ],
-          "furigana": "日[にち]曜[よう]日[び]に公[こう]園[えん]で遊[あそ]びます。"
+          "furigana": "日[にち]曜[よう]日[び]は出[で]かけません。ここで本[ほん]を読[よ]みます。"
         },
         {
-          "japanese": "日曜日の夜に映画を見ます。",
-          "english": "I watch a movie on Sunday night.",
+          "japanese": "うるさい！今日は日曜日です！",
+          "english": "You're too loud! It's Sunday!",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "nichiyoubi",
-            "yoru",
-            "eiga",
-            "miru-v"
+            "v-urusai",
+            "kyou",
+            "nichiyoubi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "nichiyoubi",
+              "vocabulary_slug": "v-urusai",
               "start": 0,
-              "end": 3
+              "end": 4
             },
             {
-              "vocabulary_slug": "yoru",
-              "start": 4,
-              "end": 5
+              "vocabulary_slug": "kyou",
+              "start": 5,
+              "end": 7
             },
             {
-              "vocabulary_slug": "eiga",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 9,
-              "end": 12,
-              "surface_form": "見ます",
-              "inflection": "masu"
+              "vocabulary_slug": "nichiyoubi",
+              "start": 8,
+              "end": 11
             }
           ],
-          "furigana": "日[にち]曜[よう]日[び]の夜[よる]に映[えい]画[が]を見[み]ます。"
+          "furigana": "うるさい！今日[きょう]は日[にち]曜[よう]日[び]です！"
         },
         {
-          "japanese": "日曜日は友達と会います。",
-          "english": "I meet my friends on Sunday.",
+          "japanese": "日曜日にホテルのレストランで食べませんか。",
+          "english": "Would you like to eat at the hotel restaurant on Sunday?",
           "sort_order": 2,
           "vocabulary_slugs": [
             "nichiyoubi",
-            "tomodachi",
-            "au"
+            "hoteru",
+            "resutoran",
+            "taberu"
           ],
           "word_spans": [
             {
@@ -24402,19 +24884,24 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "hoteru",
               "start": 4,
-              "end": 6
+              "end": 7
             },
             {
-              "vocabulary_slug": "au",
-              "start": 7,
-              "end": 11,
-              "surface_form": "会います",
+              "vocabulary_slug": "resutoran",
+              "start": 8,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 14,
+              "end": 19,
+              "surface_form": "食べません",
               "inflection": "masu"
             }
           ],
-          "furigana": "日[にち]曜[よう]日[び]は友[とも]達[だち]と会[あ]います。"
+          "furigana": "日[にち]曜[よう]日[び]にホテルのレストランで食[た]べませんか。"
         }
       ],
       "level": 3
@@ -24469,13 +24956,45 @@
           "furigana": "今日[きょう]は金[きん]曜[よう]日[び]です。"
         },
         {
-          "japanese": "金曜日に友達と会います。",
-          "english": "I'm meeting a friend on Friday.",
+          "japanese": "「パーティーはいつですか。」「金曜日の八時です。」",
+          "english": "\"When's the party?\" \"Friday at eight.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "v-paatii",
+            "itsu",
             "kinyoubi",
-            "tomodachi",
-            "au"
+            "hachi-v",
+            "ji-oclock"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 1,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "itsu",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "kinyoubi",
+              "start": 15,
+              "end": 18
+            }
+          ],
+          "furigana": "「パーティーはいつですか。」「金[きん]曜[よう]日[び]の八[はち]時[じ]です。」"
+        },
+        {
+          "japanese": "金曜日はみんな五時に帰ります。",
+          "english": "On Fridays, everyone goes home at five.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kinyoubi",
+            "minna",
+            "go-v",
+            "ji-oclock",
+            "kaeru-v"
           ],
           "word_spans": [
             {
@@ -24484,55 +25003,19 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "minna",
               "start": 4,
-              "end": 6
+              "end": 7
             },
             {
-              "vocabulary_slug": "au",
-              "start": 7,
-              "end": 11,
-              "surface_form": "会います",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "金[きん]曜[よう]日[び]に友[とも]達[だち]と会[あ]います。"
-        },
-        {
-          "japanese": "来週の金曜日、映画を見ます。",
-          "english": "Next Friday, I'll watch a movie.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "raishuu",
-            "kinyoubi",
-            "eiga",
-            "miru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "raishuu",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kinyoubi",
-              "start": 3,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "eiga",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "kaeru-v",
               "start": 10,
-              "end": 13,
-              "surface_form": "見ます",
+              "end": 14,
+              "surface_form": "帰ります",
               "inflection": "masu"
             }
           ],
-          "furigana": "来[らい]週[しゅう]の金[きん]曜[よう]日[び]、映[えい]画[が]を見[み]ます。"
+          "furigana": "金[きん]曜[よう]日[び]はみんな五[ご]時[じ]に帰[かえ]ります。"
         }
       ],
       "level": 3

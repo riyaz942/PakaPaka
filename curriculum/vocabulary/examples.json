@@ -2365,30 +2365,30 @@
         ]
       },
       {
-        "japanese": "僕は今日映画を見る。",
-        "english": "I'm watching a movie today.",
+        "japanese": "「これは誰のコーヒーですか。」「あ、僕のです。」",
+        "english": "\"Whose coffee is this?\" \"Oh, it's mine.\"",
         "vocabulary_slugs": [
-          "boku",
-          "kyou",
-          "eiga",
-          "miru-v"
+          "kore",
+          "dare",
+          "koohii",
+          "boku"
         ]
       },
       {
-        "japanese": "僕と一緒に公園に行く？",
-        "english": "Want to go to the park with me?",
+        "japanese": "君が行くの？じゃあ、僕も行く！",
+        "english": "You're going? Then I'm going too!",
         "vocabulary_slugs": [
-          "boku",
-          "v-issho",
-          "kouen",
-          "iku-v"
+          "kimi",
+          "iku-v",
+          "v-jaa",
+          "boku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "booru-pen": {
@@ -6503,38 +6503,39 @@
   "getsuyoubi": {
     "example_sentences": [
       {
-        "japanese": "月曜日に学校に行きます。",
-        "english": "I go to school on Monday.",
+        "japanese": "月曜日の九時に会があります。",
+        "english": "There's a meeting at nine on Monday.",
         "vocabulary_slugs": [
           "getsuyoubi",
-          "gakkou-v",
-          "iku-v"
+          "kyuu-v",
+          "ji-oclock",
+          "v-kai-4",
+          "aru"
         ]
       },
       {
-        "japanese": "来週の月曜日は忙しいです。",
-        "english": "Next Monday is busy.",
+        "japanese": "来週の月曜日は二十日ですか。",
+        "english": "Is next Monday the 20th?",
         "vocabulary_slugs": [
           "raishuu",
           "getsuyoubi",
-          "isogashii"
+          "hatsuka"
         ]
       },
       {
-        "japanese": "月曜日の朝、コーヒーを飲みます。",
-        "english": "I drink coffee on Monday morning.",
+        "japanese": "今日は日曜日ではありません。月曜日です！",
+        "english": "Today isn't Sunday. It's Monday!",
         "vocabulary_slugs": [
-          "getsuyoubi",
-          "asa",
-          "koohii",
-          "nomu-v"
+          "kyou",
+          "nichiyoubi",
+          "getsuyoubi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gimu": {
@@ -15690,29 +15691,32 @@
         ]
       },
       {
-        "japanese": "金曜日に友達と会います。",
-        "english": "I'm meeting a friend on Friday.",
+        "japanese": "「パーティーはいつですか。」「金曜日の八時です。」",
+        "english": "\"When's the party?\" \"Friday at eight.\"",
         "vocabulary_slugs": [
+          "v-paatii",
+          "itsu",
           "kinyoubi",
-          "tomodachi",
-          "au"
+          "hachi-v",
+          "ji-oclock"
         ]
       },
       {
-        "japanese": "来週の金曜日、映画を見ます。",
-        "english": "Next Friday, I'll watch a movie.",
+        "japanese": "金曜日はみんな五時に帰ります。",
+        "english": "On Fridays, everyone goes home at five.",
         "vocabulary_slugs": [
-          "raishuu",
           "kinyoubi",
-          "eiga",
-          "miru-v"
+          "minna",
+          "go-v",
+          "ji-oclock",
+          "kaeru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kippu": {
@@ -23588,38 +23592,40 @@
   "nichiyoubi": {
     "example_sentences": [
       {
-        "japanese": "日曜日に公園で遊びます。",
-        "english": "I play at the park on Sunday.",
+        "japanese": "日曜日は出かけません。ここで本を読みます。",
+        "english": "I don't go out on Sundays. I read books here.",
         "vocabulary_slugs": [
           "nichiyoubi",
-          "kouen",
-          "asobu"
+          "dekakeru",
+          "koko",
+          "hon",
+          "yomu"
         ]
       },
       {
-        "japanese": "日曜日の夜に映画を見ます。",
-        "english": "I watch a movie on Sunday night.",
+        "japanese": "うるさい！今日は日曜日です！",
+        "english": "You're too loud! It's Sunday!",
         "vocabulary_slugs": [
-          "nichiyoubi",
-          "yoru",
-          "eiga",
-          "miru-v"
+          "v-urusai",
+          "kyou",
+          "nichiyoubi"
         ]
       },
       {
-        "japanese": "日曜日は友達と会います。",
-        "english": "I meet my friends on Sunday.",
+        "japanese": "日曜日にホテルのレストランで食べませんか。",
+        "english": "Would you like to eat at the hotel restaurant on Sunday?",
         "vocabulary_slugs": [
           "nichiyoubi",
-          "tomodachi",
-          "au"
+          "hoteru",
+          "resutoran",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nigai": {
@@ -24169,12 +24175,12 @@
   "nomimono": {
     "example_sentences": [
       {
-        "japanese": "この飲み物はおいしいです。",
-        "english": "This drink is delicious.",
+        "japanese": "飲み物は何がいいですか。",
+        "english": "What would you like to drink?",
         "vocabulary_slugs": [
-          "kono",
           "nomimono",
-          "oishii"
+          "nani",
+          "ii"
         ]
       },
       {
@@ -24186,19 +24192,22 @@
         ]
       },
       {
-        "japanese": "水は安い飲み物です。",
-        "english": "Water is a cheap drink.",
+        "japanese": "食べ物はそのテーブルに、飲み物はあのテーブルにあります。",
+        "english": "The food is on that table, and the drinks are on the one over there.",
         "vocabulary_slugs": [
-          "mizu",
-          "yasui-adj",
-          "nomimono"
+          "tabemono",
+          "sono",
+          "teeburu",
+          "nomimono",
+          "ano",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nomu-v": {
@@ -49859,6 +49868,168 @@
           "v-ato",
           "nyuusu",
           "jikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuku-2": {
+    "example_sentences": [
+      {
+        "japanese": "十時にホテルに着きました。",
+        "english": "We got to the hotel at ten o'clock.",
+        "vocabulary_slugs": [
+          "juu-v",
+          "ji-oclock",
+          "hoteru",
+          "v-tsuku-2"
+        ]
+      },
+      {
+        "japanese": "「どこにいますか。」「ちょうど今、入口に着きました。」",
+        "english": "\"Where are you?\" \"I just got to the entrance.\"",
+        "vocabulary_slugs": [
+          "doko",
+          "iru-exist",
+          "v-choudo",
+          "ima",
+          "iriguchi",
+          "v-tsuku-2"
+        ]
+      },
+      {
+        "japanese": "私は今日、日本に着きました。かばんは明日着きます。",
+        "english": "I arrived in Japan today. My bag arrives tomorrow.",
+        "vocabulary_slugs": [
+          "watashi",
+          "kyou",
+          "nihon",
+          "v-tsuku-2",
+          "kaban",
+          "ashita"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-uwagi": {
+    "example_sentences": [
+      {
+        "japanese": "「上着はどこですか。」「ドアの後ろです。」",
+        "english": "\"Where's my jacket?\" \"Behind the door.\"",
+        "vocabulary_slugs": [
+          "v-uwagi",
+          "doko",
+          "doa",
+          "ushiro"
+        ]
+      },
+      {
+        "japanese": "出かけるんですか。じゃあ、上着を着ましょう。",
+        "english": "You're going out? Then let's put your coat on.",
+        "vocabulary_slugs": [
+          "dekakeru",
+          "v-jaa",
+          "v-uwagi",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "その上着は赤ちゃんのです。あなたのはこれです。",
+        "english": "That jacket is the baby's. Yours is this one.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-uwagi",
+          "akachan",
+          "anata",
+          "kore"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shitagi": {
+    "example_sentences": [
+      {
+        "japanese": "あ、これは下着です。ズボンではありません！",
+        "english": "Oh, this is underwear. These aren't trousers!",
+        "vocabulary_slugs": [
+          "kore",
+          "v-shitagi",
+          "zubon"
+        ]
+      },
+      {
+        "japanese": "おじいさんは下着でテレビを見ます。",
+        "english": "Grandpa watches TV in his underwear.",
+        "vocabulary_slugs": [
+          "ojiisan",
+          "v-shitagi",
+          "terebi",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "「そのかばんの物は何ですか。」「本と下着です。」",
+        "english": "\"What's in that bag?\" \"Books and underwear.\"",
+        "vocabulary_slugs": [
+          "sono",
+          "kaban",
+          "mono",
+          "nan",
+          "hon",
+          "v-shitagi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kimono": {
+    "example_sentences": [
+      {
+        "japanese": "あの着物の人は誰ですか。",
+        "english": "Who is that person in the kimono?",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kimono",
+          "hito",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "日本でみんなと着物を着ました。",
+        "english": "In Japan, I wore a kimono along with everyone else.",
+        "vocabulary_slugs": [
+          "nihon",
+          "minna",
+          "v-kimono",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "来月のパーティーは着物で行きましょうか。",
+        "english": "Shall we go to next month's party in kimonos?",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "v-paatii",
+          "v-kimono",
+          "iku-v"
         ]
       }
     ],
