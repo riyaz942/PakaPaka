@@ -312021,76 +312021,20 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "私[わたし]は卒[そつ]業[ぎょう]して以[い]来[らい]、先[せん]生[せい]と会[あ]っていません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "卒業して",
-                  "reading": "そつぎょうして",
-                  "role": "word",
-                  "vocabulary_slug": "sotsugyou-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "以来",
-                  "reading": "いらい",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "先生",
-                  "reading": "せんせい",
-                  "role": "word",
-                  "vocabulary_slug": "sensei",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "会って",
-                  "reading": "あって",
-                  "role": "word",
-                  "vocabulary_slug": "au",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いません",
-                  "reading": "いません",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
         {
-          "japanese": "先月以来、病気です。",
-          "english": "I've been sick since last month.",
+          "japanese": "先月以来、兄と話していません。",
+          "english": "I haven't talked with my older brother since last month.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "sengetsu",
-            "byouki"
+            "ani",
+            "hanasu-v",
+            "iru-exist"
           ],
-          "furigana": "先[せん]月[げつ]以[い]来[らい]、病[びょう]気[き]です。",
+          "furigana": "先[せん]月[げつ]以[い]来[らい]、兄[あに]と話[はな]していません。",
           "word_spans": [
             {
               "vocabulary_slug": "sengetsu",
@@ -312098,9 +312042,23 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "byouki",
+              "vocabulary_slug": "ani",
               "start": 5,
-              "end": 7
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 7,
+              "end": 10,
+              "surface_form": "話して",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 10,
+              "end": 14,
+              "surface_form": "いません",
+              "inflection": "masu"
             }
           ],
           "grammar_span": {
@@ -312123,16 +312081,36 @@
               "in_grammar": true
             },
             {
-              "surface": "病気です",
-              "reading": "びょうきです",
+              "surface": "兄",
+              "reading": "あに",
               "role": "word",
-              "vocabulary_slug": "byouki",
+              "vocabulary_slug": "ani",
+              "in_grammar": false
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "話して",
+              "reading": "はなして",
+              "role": "word",
+              "vocabulary_slug": "hanasu-v",
+              "in_grammar": false
+            },
+            {
+              "surface": "いません",
+              "reading": "いません",
+              "role": "word",
+              "vocabulary_slug": "iru-exist",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は先[せん]月[げつ]以[い]来[らい]、病[びょう]気[き]です。",
+              "furigana": "私[わたし]は先[せん]月[げつ]以[い]来[らい]、兄[あに]と話[はな]していません。",
               "kind": "valid",
               "units": [
                 {
@@ -312161,18 +312139,51 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "病気です",
-                  "reading": "びょうきです",
+                  "surface": "兄",
+                  "reading": "あに",
                   "role": "word",
-                  "vocabulary_slug": "byouki",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "と",
+                  "reading": "と",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話して",
+                  "reading": "はなして",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いません",
+                  "reading": "いません",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "先[せん]月[げつ]以[い]来[らい]、私[わたし]は病[びょう]気[き]です。",
+              "furigana": "兄[あに]と先[せん]月[げつ]以[い]来[らい]、話[はな]していません。",
               "kind": "valid",
               "units": [
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "と",
+                  "reading": "と",
+                  "role": "particle",
+                  "in_grammar": false
+                },
                 {
                   "surface": "先月",
                   "reading": "せんげつ",
@@ -312187,25 +312198,24 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "病気です",
-                  "reading": "びょうきです",
+                  "surface": "話して",
+                  "reading": "はなして",
                   "role": "word",
-                  "vocabulary_slug": "byouki",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いません",
+                  "reading": "いません",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "先[せん]月[げつ]から、兄[あに]と話[はな]していません。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -312456,130 +312466,6 @@
                   "surface": "を",
                   "reading": "を",
                   "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "して",
-                  "reading": "して",
-                  "role": "word",
-                  "vocabulary_slug": "suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "います",
-                  "reading": "います",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "結[けっ]婚[こん]して以[い]来[らい]、私[わたし]は毎[まい]日[にち]料[りょう]理[り]をしています。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "結婚して",
-                  "reading": "けっこんして",
-                  "role": "word",
-                  "vocabulary_slug": "kekkon-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "以来",
-                  "reading": "いらい",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "毎日",
-                  "reading": "まいにち",
-                  "role": "word",
-                  "vocabulary_slug": "mainichi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "料理",
-                  "reading": "りょうり",
-                  "role": "word",
-                  "vocabulary_slug": "ryouri",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "して",
-                  "reading": "して",
-                  "role": "word",
-                  "vocabulary_slug": "suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "います",
-                  "reading": "います",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は結[けっ]婚[こん]して以[い]来[らい]、毎[まい]日[にち]料[りょう]理[り]しています。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "結婚して",
-                  "reading": "けっこんして",
-                  "role": "word",
-                  "vocabulary_slug": "kekkon-suru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "以来",
-                  "reading": "いらい",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "毎日",
-                  "reading": "まいにち",
-                  "role": "word",
-                  "vocabulary_slug": "mainichi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "料理",
-                  "reading": "りょうり",
-                  "role": "word",
-                  "vocabulary_slug": "ryouri",
                   "in_grammar": false
                 },
                 {
@@ -313875,206 +313761,82 @@
             {
               "furigana": "兄[あに]は静[しず]かです。一[いっ]方[ぽう]で、弟[おとうと]は賑[にぎ]やかです。",
               "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は静[しず]かです。反[はん]対[たい]に、私[わたし]の弟[おとうと]は賑[にぎ]やかです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "静かです",
-                  "reading": "しずかです",
-                  "role": "word",
-                  "vocabulary_slug": "shizuka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "弟",
-                  "reading": "おとうと",
-                  "role": "word",
-                  "vocabulary_slug": "otouto",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "賑やかです",
-                  "reading": "にぎやかです",
-                  "role": "word",
-                  "vocabulary_slug": "nigiyaka",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は静[しず]かです。一[いっ]方[ぽう]で、私[わたし]の弟[おとうと]は賑[にぎ]やかです。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は静[しず]かです。反[はん]対[たい]に、弟[おとうと]は賑[にぎ]やかです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "静かです",
-                  "reading": "しずかです",
-                  "role": "word",
-                  "vocabulary_slug": "shizuka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "弟",
-                  "reading": "おとうと",
-                  "role": "word",
-                  "vocabulary_slug": "otouto",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "賑やかです",
-                  "reading": "にぎやかです",
-                  "role": "word",
-                  "vocabulary_slug": "nigiyaka",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は静[しず]かです。一[いっ]方[ぽう]で、弟[おとうと]は賑[にぎ]やかです。",
-              "kind": "other_grammar"
             }
           ]
         },
         {
-          "japanese": "今日は暑いと思った。反対に、とても寒かった。",
-          "english": "I thought today would be hot. On the contrary, it was very cold.",
+          "japanese": "昨日は暑かった。反対に、今日はとても寒い。",
+          "english": "Yesterday was hot. Today, on the other hand, is very cold.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kyou",
+            "kinou",
             "atsui-hot",
-            "omou",
+            "kyou",
             "totemo",
             "samui"
           ],
-          "furigana": "今日[きょう]は暑[あつ]いと思[おも]った。反[はん]対[たい]に、とても寒[さむ]かった。",
+          "furigana": "昨日[きのう]は暑[あつ]かった。反[はん]対[たい]に、今日[きょう]はとても寒[さむ]い。",
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "kinou",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "atsui-hot",
               "start": 3,
-              "end": 5
+              "end": 7,
+              "surface_form": "暑かった",
+              "inflection": "ta"
             },
             {
-              "vocabulary_slug": "omou",
-              "start": 6,
-              "end": 9,
-              "surface_form": "思った",
-              "inflection": "ta"
+              "vocabulary_slug": "kyou",
+              "start": 12,
+              "end": 14
             },
             {
               "vocabulary_slug": "totemo",
-              "start": 14,
-              "end": 17
+              "start": 15,
+              "end": 18
             },
             {
               "vocabulary_slug": "samui",
-              "start": 17,
-              "end": 21,
-              "surface_form": "寒かった",
-              "inflection": "ta"
+              "start": 18,
+              "end": 20
             }
           ],
           "grammar_span": {
-            "start": 10,
-            "end": 13
+            "start": 8,
+            "end": 11
           },
           "register": "plain",
           "answer_units": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "role": "word",
+              "vocabulary_slug": "kinou",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "暑かった",
+              "reading": "あつかった",
+              "role": "word",
+              "vocabulary_slug": "atsui-hot",
+              "in_grammar": false
+            },
+            {
+              "surface": "反対に",
+              "reading": "はんたいに",
+              "role": "other",
+              "in_grammar": true
+            },
             {
               "surface": "今日",
               "reading": "きょう",
@@ -314089,32 +313851,6 @@
               "in_grammar": false
             },
             {
-              "surface": "暑い",
-              "reading": "あつい",
-              "role": "word",
-              "vocabulary_slug": "atsui-hot",
-              "in_grammar": false
-            },
-            {
-              "surface": "と",
-              "reading": "と",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "思った",
-              "reading": "おもった",
-              "role": "word",
-              "vocabulary_slug": "omou",
-              "in_grammar": false
-            },
-            {
-              "surface": "反対に",
-              "reading": "はんたいに",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
               "surface": "とても",
               "reading": "とても",
               "role": "word",
@@ -314122,8 +313858,8 @@
               "in_grammar": false
             },
             {
-              "surface": "寒かった",
-              "reading": "さむかった",
+              "surface": "寒い",
+              "reading": "さむい",
               "role": "word",
               "vocabulary_slug": "samui",
               "in_grammar": false
@@ -314131,14 +313867,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "今日[きょう]は暑[あつ]いと思[おも]ったが、反[はん]対[たい]にとても寒[さむ]かった。",
+              "furigana": "昨日[きのう]は暑[あつ]かったが、反[はん]対[たい]に今日[きょう]はとても寒[さむ]い。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "今日",
-                  "reading": "きょう",
+                  "surface": "昨日",
+                  "reading": "きのう",
                   "role": "word",
-                  "vocabulary_slug": "kyou",
+                  "vocabulary_slug": "kinou",
                   "in_grammar": false
                 },
                 {
@@ -314148,23 +313884,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "暑い",
-                  "reading": "あつい",
+                  "surface": "暑かった",
+                  "reading": "あつかった",
                   "role": "word",
                   "vocabulary_slug": "atsui-hot",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思った",
-                  "reading": "おもった",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
                   "in_grammar": false
                 },
                 {
@@ -314180,6 +313903,19 @@
                   "in_grammar": true
                 },
                 {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
                   "surface": "とても",
                   "reading": "とても",
                   "role": "word",
@@ -314187,8 +313923,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "寒かった",
-                  "reading": "さむかった",
+                  "surface": "寒い",
+                  "reading": "さむい",
                   "role": "word",
                   "vocabulary_slug": "samui",
                   "in_grammar": false
@@ -314196,19 +313932,27 @@
               ]
             },
             {
-              "furigana": "私[わたし]は今日[きょう]は暑[あつ]いと思[おも]った。反[はん]対[たい]に、とても寒[さむ]かった。",
+              "furigana": "昨日[きのう]は暑[あつ]かった。今日[きょう]は反[はん]対[たい]に、とても寒[さむ]い。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
+                  "surface": "昨日",
+                  "reading": "きのう",
+                  "role": "word",
+                  "vocabulary_slug": "kinou",
                   "in_grammar": false
                 },
                 {
                   "surface": "は",
                   "reading": "は",
                   "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "暑かった",
+                  "reading": "あつかった",
+                  "role": "word",
+                  "vocabulary_slug": "atsui-hot",
                   "in_grammar": false
                 },
                 {
@@ -314225,26 +313969,6 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "暑い",
-                  "reading": "あつい",
-                  "role": "word",
-                  "vocabulary_slug": "atsui-hot",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思った",
-                  "reading": "おもった",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
                   "surface": "反対に",
                   "reading": "はんたいに",
                   "role": "other",
@@ -314258,8 +313982,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "寒かった",
-                  "reading": "さむかった",
+                  "surface": "寒い",
+                  "reading": "さむい",
                   "role": "word",
                   "vocabulary_slug": "samui",
                   "in_grammar": false
@@ -314267,145 +313991,7 @@
               ]
             },
             {
-              "furigana": "今日[きょう]は暑[あつ]いと思[おも]った。ところが、とても寒[さむ]かった。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "今日[きょう]は暑[あつ]くなると思[おも]った。反[はん]対[たい]に、とても寒[さむ]かった。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "今日",
-                  "reading": "きょう",
-                  "role": "word",
-                  "vocabulary_slug": "kyou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "暑く",
-                  "reading": "あつく",
-                  "role": "word",
-                  "vocabulary_slug": "atsui-hot",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "なる",
-                  "reading": "なる",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思った",
-                  "reading": "おもった",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "とても",
-                  "reading": "とても",
-                  "role": "word",
-                  "vocabulary_slug": "totemo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "寒かった",
-                  "reading": "さむかった",
-                  "role": "word",
-                  "vocabulary_slug": "samui",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "今日[きょう]は暑[あつ]くなると思[おも]った。ところが、とても寒[さむ]かった。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "今日[きょう]は暑[あつ]いと思[おも]っていた。反[はん]対[たい]に、とても寒[さむ]かった。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "今日",
-                  "reading": "きょう",
-                  "role": "word",
-                  "vocabulary_slug": "kyou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "暑い",
-                  "reading": "あつい",
-                  "role": "word",
-                  "vocabulary_slug": "atsui-hot",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思って",
-                  "reading": "おもって",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いた",
-                  "reading": "いた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "とても",
-                  "reading": "とても",
-                  "role": "word",
-                  "vocabulary_slug": "totemo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "寒かった",
-                  "reading": "さむかった",
-                  "role": "word",
-                  "vocabulary_slug": "samui",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "今日[きょう]は暑[あつ]いと思[おも]っていた。ところが、とても寒[さむ]かった。",
+              "furigana": "昨日[きのう]は暑[あつ]かった。一[いっ]方[ぽう]で、今日[きょう]はとても寒[さむ]い。",
               "kind": "other_grammar"
             }
           ]
@@ -314615,68 +314201,6 @@
             },
             {
               "furigana": "私[わたし]は忙[いそが]しいが、一[いっ]方[ぽう]で彼[かれ]は暇[ひま]だ。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]は忙[いそが]しいけど、反[はん]対[たい]に彼[かれ]は暇[ひま]だ。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "word",
-                  "vocabulary_slug": "watashi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "忙しい",
-                  "reading": "いそがしい",
-                  "role": "word",
-                  "vocabulary_slug": "isogashii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "けど",
-                  "reading": "けど",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "彼",
-                  "reading": "かれ",
-                  "role": "word",
-                  "vocabulary_slug": "kare",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "暇だ",
-                  "reading": "ひまだ",
-                  "role": "word",
-                  "vocabulary_slug": "hima",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は忙[いそが]しいけど、一[いっ]方[ぽう]で彼[かれ]は暇[ひま]だ。",
               "kind": "other_grammar"
             }
           ]
@@ -315110,543 +314634,57 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "この町[まち]は夏[なつ]は人[ひと]が多[おお]いが、反[はん]対[たい]に冬[ふゆ]は人[ひと]が少[すく]ない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "夏",
-                  "reading": "なつ",
-                  "role": "word",
-                  "vocabulary_slug": "natsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "多い",
-                  "reading": "おおい",
-                  "role": "word",
-                  "vocabulary_slug": "ooi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "冬",
-                  "reading": "ふゆ",
-                  "role": "word",
-                  "vocabulary_slug": "fuyu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "少ない",
-                  "reading": "すくない",
-                  "role": "word",
-                  "vocabulary_slug": "v-sukunai",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "この町[まち]は夏[なつ]に人[ひと]が多[おお]いが、反[はん]対[たい]に冬[ふゆ]には少[すく]ない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "夏",
-                  "reading": "なつ",
-                  "role": "word",
-                  "vocabulary_slug": "natsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "多い",
-                  "reading": "おおい",
-                  "role": "word",
-                  "vocabulary_slug": "ooi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "冬",
-                  "reading": "ふゆ",
-                  "role": "word",
-                  "vocabulary_slug": "fuyu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "少ない",
-                  "reading": "すくない",
-                  "role": "word",
-                  "vocabulary_slug": "v-sukunai",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "この町[まち]は夏[なつ]に人[ひと]が多[おお]い。反[はん]対[たい]に、冬[ふゆ]は少[すく]ない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "夏",
-                  "reading": "なつ",
-                  "role": "word",
-                  "vocabulary_slug": "natsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "多い",
-                  "reading": "おおい",
-                  "role": "word",
-                  "vocabulary_slug": "ooi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "冬",
-                  "reading": "ふゆ",
-                  "role": "word",
-                  "vocabulary_slug": "fuyu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "少ない",
-                  "reading": "すくない",
-                  "role": "word",
-                  "vocabulary_slug": "v-sukunai",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "この町[まち]は夏[なつ]は人[ひと]が多[おお]い。反[はん]対[たい]に、冬[ふゆ]は人[ひと]が少[すく]ない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "夏",
-                  "reading": "なつ",
-                  "role": "word",
-                  "vocabulary_slug": "natsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "多い",
-                  "reading": "おおい",
-                  "role": "word",
-                  "vocabulary_slug": "ooi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "冬",
-                  "reading": "ふゆ",
-                  "role": "word",
-                  "vocabulary_slug": "fuyu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "少ない",
-                  "reading": "すくない",
-                  "role": "word",
-                  "vocabulary_slug": "v-sukunai",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "この町[まち]は夏[なつ]には人[ひと]が多[おお]いが、反[はん]対[たい]に冬[ふゆ]には少[すく]ない。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "夏",
-                  "reading": "なつ",
-                  "role": "word",
-                  "vocabulary_slug": "natsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人",
-                  "reading": "ひと",
-                  "role": "word",
-                  "vocabulary_slug": "hito",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "多い",
-                  "reading": "おおい",
-                  "role": "word",
-                  "vocabulary_slug": "ooi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "冬",
-                  "reading": "ふゆ",
-                  "role": "word",
-                  "vocabulary_slug": "fuyu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "少ない",
-                  "reading": "すくない",
-                  "role": "word",
-                  "vocabulary_slug": "v-sukunai",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
         {
-          "japanese": "雨が降ると思った。反対に、いい天気になった。",
-          "english": "I thought it would rain. On the contrary, it turned into good weather.",
+          "japanese": "北の町は雨だった。反対に、南の町はいい天気だった。",
+          "english": "It was rainy in the northern town. In the southern town, conversely, the weather was good.",
           "sort_order": 4,
           "vocabulary_slugs": [
+            "kita-v",
+            "machi-v",
             "ame-v",
-            "furu-rain",
-            "omou",
+            "minami-v",
             "ii",
-            "tenki",
-            "naru-become"
+            "tenki"
           ],
-          "furigana": "雨[あめ]が降[ふ]ると思[おも]った。反[はん]対[たい]に、いい天[てん]気[き]になった。",
+          "furigana": "北[きた]の町[まち]は雨[あめ]だった。反[はん]対[たい]に、南[みなみ]の町[まち]はいい天[てん]気[き]だった。",
           "word_spans": [
             {
-              "vocabulary_slug": "ame-v",
+              "vocabulary_slug": "kita-v",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "furu-rain",
+              "vocabulary_slug": "machi-v",
               "start": 2,
-              "end": 4
+              "end": 3
             },
             {
-              "vocabulary_slug": "omou",
-              "start": 5,
-              "end": 8,
-              "surface_form": "思った",
-              "inflection": "ta"
+              "vocabulary_slug": "ame-v",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "minami-v",
+              "start": 13,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "machi-v",
+              "start": 15,
+              "end": 16
             },
             {
               "vocabulary_slug": "ii",
-              "start": 13,
-              "end": 15
+              "start": 17,
+              "end": 19
             },
             {
               "vocabulary_slug": "tenki",
-              "start": 15,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "naru-become",
-              "start": 18,
-              "end": 21,
-              "surface_form": "なった",
-              "inflection": "ta"
+              "start": 19,
+              "end": 21
             }
           ],
           "grammar_span": {
@@ -315656,465 +314694,23 @@
           "register": "plain",
           "answer_units": [
             {
-              "surface": "雨",
-              "reading": "あめ",
+              "surface": "北",
+              "reading": "きた",
               "role": "word",
-              "vocabulary_slug": "ame-v",
+              "vocabulary_slug": "kita-v",
               "in_grammar": false
             },
             {
-              "surface": "が",
-              "reading": "が",
+              "surface": "の",
+              "reading": "の",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "降る",
-              "reading": "ふる",
+              "surface": "町",
+              "reading": "まち",
               "role": "word",
-              "vocabulary_slug": "furu-rain",
-              "in_grammar": false
-            },
-            {
-              "surface": "と",
-              "reading": "と",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "思った",
-              "reading": "おもった",
-              "role": "word",
-              "vocabulary_slug": "omou",
-              "in_grammar": false
-            },
-            {
-              "surface": "反対に",
-              "reading": "はんたいに",
-              "role": "other",
-              "in_grammar": true
-            },
-            {
-              "surface": "いい",
-              "reading": "いい",
-              "role": "word",
-              "vocabulary_slug": "ii",
-              "in_grammar": false
-            },
-            {
-              "surface": "天気",
-              "reading": "てんき",
-              "role": "word",
-              "vocabulary_slug": "tenki",
-              "in_grammar": false
-            },
-            {
-              "surface": "に",
-              "reading": "に",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "なった",
-              "reading": "なった",
-              "role": "word",
-              "vocabulary_slug": "naru-become",
-              "in_grammar": false
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "雨[あめ]が降[ふ]ると思[おも]ったが、反[はん]対[たい]にいい天[てん]気[き]になった。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "雨",
-                  "reading": "あめ",
-                  "role": "word",
-                  "vocabulary_slug": "ame-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "降る",
-                  "reading": "ふる",
-                  "role": "word",
-                  "vocabulary_slug": "furu-rain",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思った",
-                  "reading": "おもった",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いい",
-                  "reading": "いい",
-                  "role": "word",
-                  "vocabulary_slug": "ii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "天気",
-                  "reading": "てんき",
-                  "role": "word",
-                  "vocabulary_slug": "tenki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "なった",
-                  "reading": "なった",
-                  "role": "word",
-                  "vocabulary_slug": "naru-become",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は雨[あめ]が降[ふ]ると思[おも]った。反[はん]対[たい]に、いい天[てん]気[き]になった。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "雨",
-                  "reading": "あめ",
-                  "role": "word",
-                  "vocabulary_slug": "ame-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "降る",
-                  "reading": "ふる",
-                  "role": "word",
-                  "vocabulary_slug": "furu-rain",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思った",
-                  "reading": "おもった",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いい",
-                  "reading": "いい",
-                  "role": "word",
-                  "vocabulary_slug": "ii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "天気",
-                  "reading": "てんき",
-                  "role": "word",
-                  "vocabulary_slug": "tenki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "なった",
-                  "reading": "なった",
-                  "role": "word",
-                  "vocabulary_slug": "naru-become",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "雨[あめ]が降[ふ]ると思[おも]った。ところが、いい天[てん]気[き]になった。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "雨[あめ]が降[ふ]ると思[おも]っていた。反[はん]対[たい]に、いい天[てん]気[き]になった。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "雨",
-                  "reading": "あめ",
-                  "role": "word",
-                  "vocabulary_slug": "ame-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "降る",
-                  "reading": "ふる",
-                  "role": "word",
-                  "vocabulary_slug": "furu-rain",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思って",
-                  "reading": "おもって",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いた",
-                  "reading": "いた",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いい",
-                  "reading": "いい",
-                  "role": "word",
-                  "vocabulary_slug": "ii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "天気",
-                  "reading": "てんき",
-                  "role": "word",
-                  "vocabulary_slug": "tenki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "なった",
-                  "reading": "なった",
-                  "role": "word",
-                  "vocabulary_slug": "naru-become",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "雨[あめ]が降[ふ]ると思[おも]っていた。ところが、いい天[てん]気[き]になった。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "雨[あめ]が降[ふ]ると思[おも]ったのに、反[はん]対[たい]にいい天[てん]気[き]になった。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "雨",
-                  "reading": "あめ",
-                  "role": "word",
-                  "vocabulary_slug": "ame-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "降る",
-                  "reading": "ふる",
-                  "role": "word",
-                  "vocabulary_slug": "furu-rain",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思った",
-                  "reading": "おもった",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "いい",
-                  "reading": "いい",
-                  "role": "word",
-                  "vocabulary_slug": "ii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "天気",
-                  "reading": "てんき",
-                  "role": "word",
-                  "vocabulary_slug": "tenki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "に",
-                  "reading": "に",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "なった",
-                  "reading": "なった",
-                  "role": "word",
-                  "vocabulary_slug": "naru-become",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "雨[あめ]が降[ふ]ると思[おも]ったのに、ところがいい天[てん]気[き]になった。",
-              "kind": "other_grammar"
-            }
-          ]
-        },
-        {
-          "japanese": "彼女は優しいと思った。反対に、とても厳しかった。",
-          "english": "I thought she was kind. On the contrary, she was very strict.",
-          "sort_order": 5,
-          "vocabulary_slugs": [
-            "kanojo",
-            "yasashii-n4",
-            "omou",
-            "totemo",
-            "kibishii"
-          ],
-          "furigana": "彼[かの]女[じょ]は優[やさ]しいと思[おも]った。反[はん]対[たい]に、とても厳[きび]しかった。",
-          "word_spans": [
-            {
-              "vocabulary_slug": "kanojo",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "yasashii-n4",
-              "start": 3,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "omou",
-              "start": 7,
-              "end": 10,
-              "surface_form": "思った",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "totemo",
-              "start": 15,
-              "end": 18
-            },
-            {
-              "vocabulary_slug": "kibishii",
-              "start": 18,
-              "end": 23,
-              "surface_form": "厳しかった",
-              "inflection": "ta"
-            }
-          ],
-          "grammar_span": {
-            "start": 11,
-            "end": 14
-          },
-          "register": "plain",
-          "answer_units": [
-            {
-              "surface": "彼女",
-              "reading": "かのじょ",
-              "role": "word",
-              "vocabulary_slug": "kanojo",
+              "vocabulary_slug": "machi-v",
               "in_grammar": false
             },
             {
@@ -316124,23 +314720,10 @@
               "in_grammar": false
             },
             {
-              "surface": "優しい",
-              "reading": "やさしい",
+              "surface": "雨だった",
+              "reading": "あめだった",
               "role": "word",
-              "vocabulary_slug": "yasashii-n4",
-              "in_grammar": false
-            },
-            {
-              "surface": "と",
-              "reading": "と",
-              "role": "particle",
-              "in_grammar": false
-            },
-            {
-              "surface": "思った",
-              "reading": "おもった",
-              "role": "word",
-              "vocabulary_slug": "omou",
+              "vocabulary_slug": "ame-v",
               "in_grammar": false
             },
             {
@@ -316150,30 +314733,69 @@
               "in_grammar": true
             },
             {
-              "surface": "とても",
-              "reading": "とても",
+              "surface": "南",
+              "reading": "みなみ",
               "role": "word",
-              "vocabulary_slug": "totemo",
+              "vocabulary_slug": "minami-v",
               "in_grammar": false
             },
             {
-              "surface": "厳しかった",
-              "reading": "きびしかった",
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "町",
+              "reading": "まち",
               "role": "word",
-              "vocabulary_slug": "kibishii",
+              "vocabulary_slug": "machi-v",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "role": "word",
+              "vocabulary_slug": "ii",
+              "in_grammar": false
+            },
+            {
+              "surface": "天気だった",
+              "reading": "てんきだった",
+              "role": "word",
+              "vocabulary_slug": "tenki",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "彼[かの]女[じょ]は優[やさ]しいと思[おも]ったが、反[はん]対[たい]にとても厳[きび]しかった。",
+              "furigana": "北[きた]の町[まち]は雨[あめ]だったが、反[はん]対[たい]に南[みなみ]の町[まち]はいい天[てん]気[き]だった。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "彼女",
-                  "reading": "かのじょ",
+                  "surface": "北",
+                  "reading": "きた",
                   "role": "word",
-                  "vocabulary_slug": "kanojo",
+                  "vocabulary_slug": "kita-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "町",
+                  "reading": "まち",
+                  "role": "word",
+                  "vocabulary_slug": "machi-v",
                   "in_grammar": false
                 },
                 {
@@ -316183,23 +314805,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "優しい",
-                  "reading": "やさしい",
+                  "surface": "雨だった",
+                  "reading": "あめだった",
                   "role": "word",
-                  "vocabulary_slug": "yasashii-n4",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "と",
-                  "reading": "と",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思った",
-                  "reading": "おもった",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
+                  "vocabulary_slug": "ame-v",
                   "in_grammar": false
                 },
                 {
@@ -316215,30 +314824,23 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "とても",
-                  "reading": "とても",
+                  "surface": "南",
+                  "reading": "みなみ",
                   "role": "word",
-                  "vocabulary_slug": "totemo",
+                  "vocabulary_slug": "minami-v",
                   "in_grammar": false
                 },
                 {
-                  "surface": "厳しかった",
-                  "reading": "きびしかった",
-                  "role": "word",
-                  "vocabulary_slug": "kibishii",
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
                   "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "彼[かの]女[じょ]は優[やさ]しいと思[おも]った。反[はん]対[たい]に、彼[かの]女[じょ]はとても厳[きび]しかった。",
-              "kind": "valid",
-              "units": [
+                },
                 {
-                  "surface": "彼女",
-                  "reading": "かのじょ",
+                  "surface": "町",
+                  "reading": "まち",
                   "role": "word",
-                  "vocabulary_slug": "kanojo",
+                  "vocabulary_slug": "machi-v",
                   "in_grammar": false
                 },
                 {
@@ -316248,23 +314850,82 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "優しい",
-                  "reading": "やさしい",
+                  "surface": "いい",
+                  "reading": "いい",
                   "role": "word",
-                  "vocabulary_slug": "yasashii-n4",
+                  "vocabulary_slug": "ii",
                   "in_grammar": false
                 },
                 {
-                  "surface": "と",
-                  "reading": "と",
+                  "surface": "天気だった",
+                  "reading": "てんきだった",
+                  "role": "word",
+                  "vocabulary_slug": "tenki",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "北[きた]の町[まち]は雨[あめ]だった。南[みなみ]の町[まち]は反[はん]対[たい]に、いい天[てん]気[き]だった。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "北",
+                  "reading": "きた",
+                  "role": "word",
+                  "vocabulary_slug": "kita-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "思った",
-                  "reading": "おもった",
+                  "surface": "町",
+                  "reading": "まち",
                   "role": "word",
-                  "vocabulary_slug": "omou",
+                  "vocabulary_slug": "machi-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "雨だった",
+                  "reading": "あめだった",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "南",
+                  "reading": "みなみ",
+                  "role": "word",
+                  "vocabulary_slug": "minami-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "町",
+                  "reading": "まち",
+                  "role": "word",
+                  "vocabulary_slug": "machi-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
                   "in_grammar": false
                 },
                 {
@@ -316274,47 +314935,175 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "彼女",
-                  "reading": "かのじょ",
+                  "surface": "いい",
+                  "reading": "いい",
                   "role": "word",
-                  "vocabulary_slug": "kanojo",
+                  "vocabulary_slug": "ii",
                   "in_grammar": false
                 },
                 {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "とても",
-                  "reading": "とても",
+                  "surface": "天気だった",
+                  "reading": "てんきだった",
                   "role": "word",
-                  "vocabulary_slug": "totemo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "厳しかった",
-                  "reading": "きびしかった",
-                  "role": "word",
-                  "vocabulary_slug": "kibishii",
+                  "vocabulary_slug": "tenki",
                   "in_grammar": false
                 }
               ]
             },
             {
-              "furigana": "彼[かの]女[じょ]は優[やさ]しいと思[おも]った。ところが、とても厳[きび]しかった。",
+              "furigana": "北[きた]の町[まち]は雨[あめ]だった。一[いっ]方[ぽう]で、南[みなみ]の町[まち]はいい天[てん]気[き]だった。",
               "kind": "other_grammar"
+            }
+          ]
+        },
+        {
+          "japanese": "前の先生は優しかった。反対に、今の先生は厳しい。",
+          "english": "My last teacher was kind. My current teacher, on the other hand, is strict.",
+          "sort_order": 5,
+          "vocabulary_slugs": [
+            "mae",
+            "sensei",
+            "yasashii-n4",
+            "ima",
+            "kibishii"
+          ],
+          "furigana": "前[まえ]の先[せん]生[せい]は優[やさ]しかった。反[はん]対[たい]に、今[いま]の先[せん]生[せい]は厳[きび]しい。",
+          "word_spans": [
+            {
+              "vocabulary_slug": "mae",
+              "start": 0,
+              "end": 1
             },
             {
-              "furigana": "彼[かの]女[じょ]は優[やさ]しいと思[おも]っていた。反[はん]対[たい]に、とても厳[きび]しかった。",
+              "vocabulary_slug": "sensei",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "yasashii-n4",
+              "start": 5,
+              "end": 10,
+              "surface_form": "優しかった",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "ima",
+              "start": 15,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "sensei",
+              "start": 17,
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "kibishii",
+              "start": 20,
+              "end": 23
+            }
+          ],
+          "grammar_span": {
+            "start": 11,
+            "end": 14
+          },
+          "register": "plain",
+          "answer_units": [
+            {
+              "surface": "前",
+              "reading": "まえ",
+              "role": "word",
+              "vocabulary_slug": "mae",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "role": "word",
+              "vocabulary_slug": "sensei",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "優しかった",
+              "reading": "やさしかった",
+              "role": "word",
+              "vocabulary_slug": "yasashii-n4",
+              "in_grammar": false
+            },
+            {
+              "surface": "反対に",
+              "reading": "はんたいに",
+              "role": "other",
+              "in_grammar": true
+            },
+            {
+              "surface": "今",
+              "reading": "いま",
+              "role": "word",
+              "vocabulary_slug": "ima",
+              "in_grammar": false
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "role": "word",
+              "vocabulary_slug": "sensei",
+              "in_grammar": false
+            },
+            {
+              "surface": "は",
+              "reading": "は",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "厳しい",
+              "reading": "きびしい",
+              "role": "word",
+              "vocabulary_slug": "kibishii",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "前[まえ]の先[せん]生[せい]は優[やさ]しかったが、反[はん]対[たい]に今[いま]の先[せん]生[せい]は厳[きび]しい。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "彼女",
-                  "reading": "かのじょ",
+                  "surface": "前",
+                  "reading": "まえ",
                   "role": "word",
-                  "vocabulary_slug": "kanojo",
+                  "vocabulary_slug": "mae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "先生",
+                  "reading": "せんせい",
+                  "role": "word",
+                  "vocabulary_slug": "sensei",
                   "in_grammar": false
                 },
                 {
@@ -316324,29 +315113,16 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "優しい",
-                  "reading": "やさしい",
+                  "surface": "優しかった",
+                  "reading": "やさしかった",
                   "role": "word",
                   "vocabulary_slug": "yasashii-n4",
                   "in_grammar": false
                 },
                 {
-                  "surface": "と",
-                  "reading": "と",
+                  "surface": "が",
+                  "reading": "が",
                   "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "思って",
-                  "reading": "おもって",
-                  "role": "word",
-                  "vocabulary_slug": "omou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "いた",
-                  "reading": "いた",
-                  "role": "other",
                   "in_grammar": false
                 },
                 {
@@ -316356,15 +315132,34 @@
                   "in_grammar": true
                 },
                 {
-                  "surface": "とても",
-                  "reading": "とても",
+                  "surface": "今",
+                  "reading": "いま",
                   "role": "word",
-                  "vocabulary_slug": "totemo",
+                  "vocabulary_slug": "ima",
                   "in_grammar": false
                 },
                 {
-                  "surface": "厳しかった",
-                  "reading": "きびしかった",
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "先生",
+                  "reading": "せんせい",
+                  "role": "word",
+                  "vocabulary_slug": "sensei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "厳しい",
+                  "reading": "きびしい",
                   "role": "word",
                   "vocabulary_slug": "kibishii",
                   "in_grammar": false
@@ -316372,7 +315167,85 @@
               ]
             },
             {
-              "furigana": "彼[かの]女[じょ]は優[やさ]しいと思[おも]っていた。ところが、とても厳[きび]しかった。",
+              "furigana": "前[まえ]の先[せん]生[せい]は優[やさ]しかった。今[いま]の先[せん]生[せい]は反[はん]対[たい]に厳[きび]しい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "前",
+                  "reading": "まえ",
+                  "role": "word",
+                  "vocabulary_slug": "mae",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "先生",
+                  "reading": "せんせい",
+                  "role": "word",
+                  "vocabulary_slug": "sensei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "優しかった",
+                  "reading": "やさしかった",
+                  "role": "word",
+                  "vocabulary_slug": "yasashii-n4",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今",
+                  "reading": "いま",
+                  "role": "word",
+                  "vocabulary_slug": "ima",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "先生",
+                  "reading": "せんせい",
+                  "role": "word",
+                  "vocabulary_slug": "sensei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "反対に",
+                  "reading": "はんたいに",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "厳しい",
+                  "reading": "きびしい",
+                  "role": "word",
+                  "vocabulary_slug": "kibishii",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "前[まえ]の先[せん]生[せい]は優[やさ]しかった。一[いっ]方[ぽう]で、今[いま]の先[せん]生[せい]は厳[きび]しい。",
               "kind": "other_grammar"
             }
           ]
@@ -316655,288 +315528,6 @@
             {
               "furigana": "父[ちち]は肉[にく]が好[す]きです。一[いっ]方[ぽう]で、母[はは]は肉[にく]を食[た]べません。",
               "kind": "other_grammar"
-            },
-            {
-              "furigana": "父[ちち]は肉[にく]が好[す]きです。母[はは]は反[はん]対[たい]に、肉[にく]を食[た]べません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "父",
-                  "reading": "ちち",
-                  "role": "word",
-                  "vocabulary_slug": "chichi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "肉",
-                  "reading": "にく",
-                  "role": "word",
-                  "vocabulary_slug": "niku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "好きです",
-                  "reading": "すきです",
-                  "role": "word",
-                  "vocabulary_slug": "suki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "母",
-                  "reading": "はは",
-                  "role": "word",
-                  "vocabulary_slug": "haha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "肉",
-                  "reading": "にく",
-                  "role": "word",
-                  "vocabulary_slug": "niku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べません",
-                  "reading": "たべません",
-                  "role": "word",
-                  "vocabulary_slug": "taberu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "父[ちち]は肉[にく]が好[す]きです。母[はは]は一[いっ]方[ぽう]で、肉[にく]を食[た]べません。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]の父[ちち]は肉[にく]が好[す]きです。反[はん]対[たい]に、母[はは]は肉[にく]を食[た]べません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "父",
-                  "reading": "ちち",
-                  "role": "word",
-                  "vocabulary_slug": "chichi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "肉",
-                  "reading": "にく",
-                  "role": "word",
-                  "vocabulary_slug": "niku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "好きです",
-                  "reading": "すきです",
-                  "role": "word",
-                  "vocabulary_slug": "suki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "母",
-                  "reading": "はは",
-                  "role": "word",
-                  "vocabulary_slug": "haha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "肉",
-                  "reading": "にく",
-                  "role": "word",
-                  "vocabulary_slug": "niku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べません",
-                  "reading": "たべません",
-                  "role": "word",
-                  "vocabulary_slug": "taberu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の父[ちち]は肉[にく]が好[す]きです。一[いっ]方[ぽう]で、母[はは]は肉[にく]を食[た]べません。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]の父[ちち]は肉[にく]が好[す]きです。反[はん]対[たい]に、私[わたし]の母[はは]は肉[にく]を食[た]べません。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "父",
-                  "reading": "ちち",
-                  "role": "word",
-                  "vocabulary_slug": "chichi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "肉",
-                  "reading": "にく",
-                  "role": "word",
-                  "vocabulary_slug": "niku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "好きです",
-                  "reading": "すきです",
-                  "role": "word",
-                  "vocabulary_slug": "suki",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "母",
-                  "reading": "はは",
-                  "role": "word",
-                  "vocabulary_slug": "haha",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "肉",
-                  "reading": "にく",
-                  "role": "word",
-                  "vocabulary_slug": "niku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "食べません",
-                  "reading": "たべません",
-                  "role": "word",
-                  "vocabulary_slug": "taberu",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の父[ちち]は肉[にく]が好[す]きです。一[いっ]方[ぽう]で、私[わたし]の母[はは]は肉[にく]を食[た]べません。",
-              "kind": "other_grammar"
             }
           ]
         },
@@ -317215,288 +315806,6 @@
             },
             {
               "furigana": "兄[あに]は野[や]菜[さい]が嫌[きら]いです。一[いっ]方[ぽう]で、姉[あね]は野[や]菜[さい]が好[す]きです。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "兄[あに]は野[や]菜[さい]が嫌[きら]いです。姉[あね]は反[はん]対[たい]に、野[や]菜[さい]が好[す]きです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "野菜",
-                  "reading": "やさい",
-                  "role": "word",
-                  "vocabulary_slug": "yasai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "嫌いです",
-                  "reading": "きらいです",
-                  "role": "word",
-                  "vocabulary_slug": "kirai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "姉",
-                  "reading": "あね",
-                  "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "野菜",
-                  "reading": "やさい",
-                  "role": "word",
-                  "vocabulary_slug": "yasai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "好きです",
-                  "reading": "すきです",
-                  "role": "word",
-                  "vocabulary_slug": "suki",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "兄[あに]は野[や]菜[さい]が嫌[きら]いです。姉[あね]は一[いっ]方[ぽう]で、野[や]菜[さい]が好[す]きです。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は野[や]菜[さい]が嫌[きら]いです。反[はん]対[たい]に、私[わたし]の姉[あね]は野[や]菜[さい]が好[す]きです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "野菜",
-                  "reading": "やさい",
-                  "role": "word",
-                  "vocabulary_slug": "yasai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "嫌いです",
-                  "reading": "きらいです",
-                  "role": "word",
-                  "vocabulary_slug": "kirai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "姉",
-                  "reading": "あね",
-                  "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "野菜",
-                  "reading": "やさい",
-                  "role": "word",
-                  "vocabulary_slug": "yasai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "好きです",
-                  "reading": "すきです",
-                  "role": "word",
-                  "vocabulary_slug": "suki",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は野[や]菜[さい]が嫌[きら]いです。一[いっ]方[ぽう]で、私[わたし]の姉[あね]は野[や]菜[さい]が好[す]きです。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は野[や]菜[さい]が嫌[きら]いです。反[はん]対[たい]に、姉[あね]は野[や]菜[さい]が好[す]きです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "兄",
-                  "reading": "あに",
-                  "role": "word",
-                  "vocabulary_slug": "ani",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "野菜",
-                  "reading": "やさい",
-                  "role": "word",
-                  "vocabulary_slug": "yasai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "嫌いです",
-                  "reading": "きらいです",
-                  "role": "word",
-                  "vocabulary_slug": "kirai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "姉",
-                  "reading": "あね",
-                  "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "野菜",
-                  "reading": "やさい",
-                  "role": "word",
-                  "vocabulary_slug": "yasai",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "好きです",
-                  "reading": "すきです",
-                  "role": "word",
-                  "vocabulary_slug": "suki",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の兄[あに]は野[や]菜[さい]が嫌[きら]いです。一[いっ]方[ぽう]で、姉[あね]は野[や]菜[さい]が好[す]きです。",
               "kind": "other_grammar"
             }
           ]
@@ -317801,64 +316110,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "薬[くすり]を飲[の]んだけど、反[はん]対[たい]に熱[ねつ]が上[あ]がった。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "薬",
-                  "reading": "くすり",
-                  "role": "word",
-                  "vocabulary_slug": "kusuri",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "飲んだ",
-                  "reading": "のんだ",
-                  "role": "word",
-                  "vocabulary_slug": "nomu-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "けど",
-                  "reading": "けど",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "反対に",
-                  "reading": "はんたいに",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "熱",
-                  "reading": "ねつ",
-                  "role": "word",
-                  "vocabulary_slug": "netsu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "上がった",
-                  "reading": "あがった",
-                  "role": "word",
-                  "vocabulary_slug": "agaru",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         }
@@ -318089,61 +316340,6 @@
             },
             {
               "furigana": "今年[ことし]は、タバコをやめます。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "今年[ことし]こそ、私[わたし]はタバコをやめます。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "今年",
-                  "reading": "ことし",
-                  "role": "word",
-                  "vocabulary_slug": "kotoshi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "こそ",
-                  "reading": "こそ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "タバコ",
-                  "reading": "タバコ",
-                  "role": "word",
-                  "vocabulary_slug": "v-tabako",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "やめます",
-                  "reading": "やめます",
-                  "role": "word",
-                  "vocabulary_slug": "v-yameru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "今年[ことし]は、私[わたし]はタバコをやめます。",
               "kind": "other_grammar"
             }
           ]
@@ -318473,14 +316669,16 @@
           ]
         },
         {
-          "japanese": "彼女こそ真面目です。",
-          "english": "She is the one who's genuinely diligent.",
+          "japanese": "彼女こそ本当に真面目な人です。",
+          "english": "She is the one who is a truly diligent person.",
           "sort_order": 4,
           "vocabulary_slugs": [
             "kanojo",
-            "majime"
+            "v-hontou",
+            "majime",
+            "hito"
           ],
-          "furigana": "彼[かの]女[じょ]こそ真面目[まじめ]です。",
+          "furigana": "彼[かの]女[じょ]こそ本[ほん]当[とう]に真面目[まじめ]な人[ひと]です。",
           "word_spans": [
             {
               "vocabulary_slug": "kanojo",
@@ -318488,9 +316686,19 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "majime",
+              "vocabulary_slug": "v-hontou",
               "start": 4,
-              "end": 7
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "majime",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 11,
+              "end": 12
             }
           ],
           "grammar_span": {
@@ -318513,11 +316721,83 @@
               "in_grammar": true
             },
             {
-              "surface": "真面目です",
-              "reading": "まじめです",
+              "surface": "本当",
+              "reading": "ほんとう",
+              "role": "word",
+              "vocabulary_slug": "v-hontou",
+              "in_grammar": false
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "role": "particle",
+              "in_grammar": false
+            },
+            {
+              "surface": "真面目な",
+              "reading": "まじめな",
               "role": "word",
               "vocabulary_slug": "majime",
               "in_grammar": false
+            },
+            {
+              "surface": "人です",
+              "reading": "ひとです",
+              "role": "word",
+              "vocabulary_slug": "hito",
+              "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "彼[かの]女[じょ]こそ、本[ほん]当[とう]に真面目[まじめ]な人[ひと]です。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼女",
+                  "reading": "かのじょ",
+                  "role": "word",
+                  "vocabulary_slug": "kanojo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "こそ",
+                  "reading": "こそ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "本当",
+                  "reading": "ほんとう",
+                  "role": "word",
+                  "vocabulary_slug": "v-hontou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "真面目な",
+                  "reading": "まじめな",
+                  "role": "word",
+                  "vocabulary_slug": "majime",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "人です",
+                  "reading": "ひとです",
+                  "role": "word",
+                  "vocabulary_slug": "hito",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かの]女[じょ]が本[ほん]当[とう]に真面目[まじめ]な人[ひと]です。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -318722,108 +317002,6 @@
                   "reading": "こそ",
                   "role": "other",
                   "in_grammar": true
-                },
-                {
-                  "surface": "掃除します",
-                  "reading": "そうじします",
-                  "role": "word",
-                  "vocabulary_slug": "souji-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "今日[きょう]こそ私[わたし]は部屋[へや]を掃[そう]除[じ]します。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "今日",
-                  "reading": "きょう",
-                  "role": "word",
-                  "vocabulary_slug": "kyou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "こそ",
-                  "reading": "こそ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "部屋",
-                  "reading": "へや",
-                  "role": "word",
-                  "vocabulary_slug": "heya",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "掃除します",
-                  "reading": "そうじします",
-                  "role": "word",
-                  "vocabulary_slug": "souji-suru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "今日[きょう]こそ私[わたし]の部屋[へや]を掃[そう]除[じ]します。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "今日",
-                  "reading": "きょう",
-                  "role": "word",
-                  "vocabulary_slug": "kyou",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "こそ",
-                  "reading": "こそ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "部屋",
-                  "reading": "へや",
-                  "role": "word",
-                  "vocabulary_slug": "heya",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
                 },
                 {
                   "surface": "掃除します",
@@ -319204,45 +317382,6 @@
                   "in_grammar": false
                 }
               ]
-            },
-            {
-              "furigana": "次[つぎ]の試[し]験[けん]こそ合[ごう]格[かく]したい。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "次",
-                  "reading": "つぎ",
-                  "role": "word",
-                  "vocabulary_slug": "tsugi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "試験",
-                  "reading": "しけん",
-                  "role": "word",
-                  "vocabulary_slug": "shiken",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "こそ",
-                  "reading": "こそ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "合格したい",
-                  "reading": "ごうかくしたい",
-                  "role": "word",
-                  "vocabulary_slug": "goukaku-suru",
-                  "in_grammar": false
-                }
-              ]
             }
           ]
         },
@@ -319408,61 +317547,6 @@
             },
             {
               "furigana": "今[こん]度[ど]は約[やく]束[そく]を守[まも]ります。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "今[こん]度[ど]こそ私[わたし]は約[やく]束[そく]を守[まも]ります。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "今度",
-                  "reading": "こんど",
-                  "role": "word",
-                  "vocabulary_slug": "v-kondo",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "こそ",
-                  "reading": "こそ",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "約束",
-                  "reading": "やくそく",
-                  "role": "word",
-                  "vocabulary_slug": "yakusoku",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "を",
-                  "reading": "を",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "守ります",
-                  "reading": "まもります",
-                  "role": "word",
-                  "vocabulary_slug": "v-mamoru",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "今[こん]度[ど]は私[わたし]は約[やく]束[そく]を守[まも]ります。",
               "kind": "other_grammar"
             }
           ]
