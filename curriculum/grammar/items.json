@@ -25909,6 +25909,48 @@
             {
               "furigana": "私[わたし]は明日[あした]から帰[かえ]りません。",
               "kind": "other_grammar"
+            },
+            {
+              "furigana": "明日[あした]まで私[わたし]は帰[かえ]りません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "帰りません",
+                  "reading": "かえりません",
+                  "role": "word",
+                  "vocabulary_slug": "kaeru-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "明日[あした]から私[わたし]は帰[かえ]りません。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -26023,6 +26065,116 @@
             },
             {
               "furigana": "デパートへバスで行[い]きます。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]はデパートまでバスで行[い]きます。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "デパート",
+                  "reading": "デパート",
+                  "role": "word",
+                  "vocabulary_slug": "depaato",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "バス",
+                  "reading": "バス",
+                  "role": "word",
+                  "vocabulary_slug": "basu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行きます",
+                  "reading": "いきます",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]はデパートへバスで行[い]きます。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]はバスでデパートまで行[い]きます。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "バス",
+                  "reading": "バス",
+                  "role": "word",
+                  "vocabulary_slug": "basu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "デパート",
+                  "reading": "デパート",
+                  "role": "word",
+                  "vocabulary_slug": "depaato",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "行きます",
+                  "reading": "いきます",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]はバスでデパートへ行[い]きます。",
               "kind": "other_grammar"
             }
           ]
@@ -26231,6 +26383,134 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "私[わたし]は本[ほん]を朝[あさ]から晩[ばん]まで読[よ]みました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "本",
+                  "reading": "ほん",
+                  "role": "word",
+                  "vocabulary_slug": "hon",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "から",
+                  "reading": "から",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "読みました",
+                  "reading": "よみました",
+                  "role": "word",
+                  "vocabulary_slug": "yomu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "朝[あさ]から晩[ばん]まで私[わたし]は本[ほん]を読[よ]みました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "から",
+                  "reading": "から",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "本",
+                  "reading": "ほん",
+                  "role": "word",
+                  "vocabulary_slug": "hon",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "読みました",
+                  "reading": "よみました",
+                  "role": "word",
+                  "vocabulary_slug": "yomu",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -26415,6 +26695,122 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "あなたは会[かい]社[しゃ]に何[なん]時[じ]までいますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "会社",
+                  "reading": "かいしゃ",
+                  "role": "word",
+                  "vocabulary_slug": "kaisha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "何時",
+                  "reading": "なんじ",
+                  "role": "word",
+                  "vocabulary_slug": "nannji",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "あなたは会[かい]社[しゃ]に何[なん]時[じ]からいますか。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "会[かい]社[しゃ]には何[なん]時[じ]までいますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "会社",
+                  "reading": "かいしゃ",
+                  "role": "word",
+                  "vocabulary_slug": "kaisha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "何時",
+                  "reading": "なんじ",
+                  "role": "word",
+                  "vocabulary_slug": "nannji",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "会[かい]社[しゃ]には何[なん]時[じ]からいますか。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -26610,6 +27006,147 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "私[わたし]は金[きん]曜[よう]日[び]まで大[だい]学[がく]へ行[い]きません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "金曜日",
+                  "reading": "きんようび",
+                  "role": "word",
+                  "vocabulary_slug": "kinyoubi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "大学",
+                  "reading": "だいがく",
+                  "role": "word",
+                  "vocabulary_slug": "daigaku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "へ",
+                  "reading": "へ",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行きません",
+                  "reading": "いきません",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は金[きん]曜[よう]日[び]まで大[だい]学[がく]に行[い]きません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "金曜日",
+                  "reading": "きんようび",
+                  "role": "word",
+                  "vocabulary_slug": "kinyoubi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "大学",
+                  "reading": "だいがく",
+                  "role": "word",
+                  "vocabulary_slug": "daigaku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行きません",
+                  "reading": "いきません",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "大[だい]学[がく]に金[きん]曜[よう]日[び]まで行[い]きません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "大学",
+                  "reading": "だいがく",
+                  "role": "word",
+                  "vocabulary_slug": "daigaku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "金曜日",
+                  "reading": "きんようび",
+                  "role": "word",
+                  "vocabulary_slug": "kinyoubi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "行きません",
+                  "reading": "いきません",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -26757,6 +27294,254 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "兄[あに]が朝[あさ]までビールを飲[の]みました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ビール",
+                  "reading": "ビール",
+                  "role": "word",
+                  "vocabulary_slug": "biiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "飲みました",
+                  "reading": "のみました",
+                  "role": "word",
+                  "vocabulary_slug": "nomu-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "兄[あに]が朝[あさ]からビールを飲[の]みました。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "朝[あさ]まで兄[あに]はビールを飲[の]みました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ビール",
+                  "reading": "ビール",
+                  "role": "word",
+                  "vocabulary_slug": "biiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "飲みました",
+                  "reading": "のみました",
+                  "role": "word",
+                  "vocabulary_slug": "nomu-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "朝[あさ]から兄[あに]はビールを飲[の]みました。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]の兄[あに]は朝[あさ]までビールを飲[の]みました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ビール",
+                  "reading": "ビール",
+                  "role": "word",
+                  "vocabulary_slug": "biiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "飲みました",
+                  "reading": "のみました",
+                  "role": "word",
+                  "vocabulary_slug": "nomu-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]の兄[あに]は朝[あさ]からビールを飲[の]みました。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]の兄[あに]はビールを朝[あさ]まで飲[の]みました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ビール",
+                  "reading": "ビール",
+                  "role": "word",
+                  "vocabulary_slug": "biiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "飲みました",
+                  "reading": "のみました",
+                  "role": "word",
+                  "vocabulary_slug": "nomu-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]の兄[あに]はビールを朝[あさ]から飲[の]みました。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -26941,6 +27726,122 @@
                   "in_grammar": false
                 }
               ]
+            },
+            {
+              "furigana": "あなたはここにいつまでいますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ここ",
+                  "reading": "ここ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いつ",
+                  "reading": "いつ",
+                  "role": "word",
+                  "vocabulary_slug": "itsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "あなたはここにいつからいますか。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "ここにはいつまでいますか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "ここ",
+                  "reading": "ここ",
+                  "role": "word",
+                  "vocabulary_slug": "koko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いつ",
+                  "reading": "いつ",
+                  "role": "word",
+                  "vocabulary_slug": "itsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "います",
+                  "reading": "います",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "ここにはいつからいますか。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -27056,6 +27957,159 @@
             {
               "furigana": "来[らい]月[げつ]から新[しん]聞[ぶん]を読[よ]みません。",
               "kind": "other_grammar"
+            },
+            {
+              "furigana": "新[しん]聞[ぶん]を来[らい]月[げつ]まで読[よ]みません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "新聞",
+                  "reading": "しんぶん",
+                  "role": "word",
+                  "vocabulary_slug": "shinbun",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "読みません",
+                  "reading": "よみません",
+                  "role": "word",
+                  "vocabulary_slug": "yomu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "新[しん]聞[ぶん]を来[らい]月[げつ]から読[よ]みません。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]は来[らい]月[げつ]まで新[しん]聞[ぶん]を読[よ]みません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "新聞",
+                  "reading": "しんぶん",
+                  "role": "word",
+                  "vocabulary_slug": "shinbun",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "読みません",
+                  "reading": "よみません",
+                  "role": "word",
+                  "vocabulary_slug": "yomu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は来[らい]月[げつ]から新[しん]聞[ぶん]を読[よ]みません。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]は新[しん]聞[ぶん]を来[らい]月[げつ]まで読[よ]みません。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "新聞",
+                  "reading": "しんぶん",
+                  "role": "word",
+                  "vocabulary_slug": "shinbun",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "読みません",
+                  "reading": "よみません",
+                  "role": "word",
+                  "vocabulary_slug": "yomu",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は新[しん]聞[ぶん]を来[らい]月[げつ]から読[よ]みません。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -27132,6 +28186,122 @@
               "reading": "か",
               "role": "particle",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "あなたは今[いま]まで何[なに]をしましたか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今",
+                  "reading": "いま",
+                  "role": "word",
+                  "vocabulary_slug": "ima",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "何",
+                  "reading": "なに",
+                  "role": "word",
+                  "vocabulary_slug": "nani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しました",
+                  "reading": "しました",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "今[いま]まであなたは何[なに]をしましたか。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "今",
+                  "reading": "いま",
+                  "role": "word",
+                  "vocabulary_slug": "ima",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "何",
+                  "reading": "なに",
+                  "role": "word",
+                  "vocabulary_slug": "nani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "しました",
+                  "reading": "しました",
+                  "role": "word",
+                  "vocabulary_slug": "suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "か",
+                  "reading": "か",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -27266,6 +28436,162 @@
                   "reading": "まで",
                   "role": "other",
                   "in_grammar": true
+                },
+                {
+                  "surface": "話しました",
+                  "reading": "はなしました",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]生[せい]が晩[ばん]まで学[がく]生[せい]と話[はな]しました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先生",
+                  "reading": "せんせい",
+                  "role": "word",
+                  "vocabulary_slug": "sensei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "学生",
+                  "reading": "がくせい",
+                  "role": "word",
+                  "vocabulary_slug": "gakusei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "と",
+                  "reading": "と",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "話しました",
+                  "reading": "はなしました",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]生[せい]が学[がく]生[せい]と晩[ばん]まで話[はな]しました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先生",
+                  "reading": "せんせい",
+                  "role": "word",
+                  "vocabulary_slug": "sensei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "学生",
+                  "reading": "がくせい",
+                  "role": "word",
+                  "vocabulary_slug": "gakusei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "と",
+                  "reading": "と",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "話しました",
+                  "reading": "はなしました",
+                  "role": "word",
+                  "vocabulary_slug": "hanasu-v",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "晩[ばん]まで先[せん]生[せい]は学[がく]生[せい]と話[はな]しました。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まで",
+                  "reading": "まで",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "先生",
+                  "reading": "せんせい",
+                  "role": "word",
+                  "vocabulary_slug": "sensei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "学生",
+                  "reading": "がくせい",
+                  "role": "word",
+                  "vocabulary_slug": "gakusei",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "と",
+                  "reading": "と",
+                  "role": "particle",
+                  "in_grammar": false
                 },
                 {
                   "surface": "話しました",
