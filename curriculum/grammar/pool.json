@@ -20855,24 +20855,12 @@
           {
             "japanese": "私の姉は外国の大学に入ることになりました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "姉が外国の大学へ入ることになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "外国の大学に姉が入ることになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "姉は外国の大学へ入ることになりました。",
-            "kind": "valid"
           }
         ]
       },
       {
         "japanese": "来月、新しい会社で働くことになりました。",
-        "english": "Next month, it's been decided that I'll work at a new company.",
+        "english": "It's been decided that I'll work at a new company next month.",
         "vocabulary_slugs": [
           "raigetsu",
           "atarashii-adj",
@@ -20890,14 +20878,6 @@
           },
           {
             "japanese": "来月、私は新しい会社で働くことになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は来月から新しい会社で働くことになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "新しい会社で来月から働くことになりました。",
             "kind": "valid"
           }
         ]
@@ -20945,22 +20925,6 @@
           {
             "japanese": "明日、会社へ行かないことになりました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私は明日、会社に行かないことになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は明日、会社へ行かないことになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日、私は会社に行かないことになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明日、私は会社へ行かないことになりました。",
-            "kind": "valid"
           }
         ]
       },
@@ -21007,14 +20971,6 @@
           {
             "japanese": "私たち、結婚をすることになりました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "結婚することになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "結婚をすることになりました。",
-            "kind": "valid"
           }
         ]
       },
@@ -21037,14 +20993,6 @@
           },
           {
             "japanese": "私は日本語を大学で勉強することになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "大学で日本語の勉強をすることになりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は大学で日本語の勉強をすることになりました。",
             "kind": "valid"
           }
         ]
@@ -21069,10 +21017,6 @@
           {
             "japanese": "晩ご飯を作ることになりました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "晩ご飯は私が作ることになりました。",
-            "kind": "valid"
           }
         ]
       },
@@ -21095,11 +21039,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "mono": {
@@ -21315,10 +21255,6 @@
           {
             "japanese": "私はゲームばかりをしている。",
             "kind": "valid"
-          },
-          {
-            "japanese": "私はゲームだけをしている。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -21427,18 +21363,13 @@
         ]
       },
       {
-        "japanese": "昨日は雨ばかりでした。",
-        "english": "Yesterday it did nothing but rain.",
+        "japanese": "今週は雨ばかりでした。",
+        "english": "This week it did nothing but rain.",
         "vocabulary_slugs": [
-          "kinou",
+          "konshuu",
           "ame-v"
         ],
-        "alternates": [
-          {
-            "japanese": "昨日、雨ばかりでした。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       },
       {
         "japanese": "この町に来たばかりなので、道が分かりません。",
@@ -21463,13 +21394,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tokoro": {
@@ -23093,24 +23020,21 @@
         "alternates": []
       },
       {
-        "japanese": "家に帰ると、雨だった。",
-        "english": "I got home, and it was raining.",
+        "japanese": "家に帰ると、誰もいなかった。",
+        "english": "I got home, and nobody was there.",
         "vocabulary_slugs": [
           "ie",
           "kaeru-v",
-          "ame-v"
+          "dare",
+          "iru-exist"
         ],
         "alternates": [
           {
-            "japanese": "家に帰ると、雨が降っていた。",
+            "japanese": "家へ帰ると、誰もいなかった。",
             "kind": "valid"
           },
           {
-            "japanese": "家へ帰ると、雨だった。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "家へ帰ると、雨が降っていた。",
+            "japanese": "私が家に帰ると、誰もいなかった。",
             "kind": "valid"
           }
         ]
@@ -23200,13 +23124,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "node-vs-kara": {
