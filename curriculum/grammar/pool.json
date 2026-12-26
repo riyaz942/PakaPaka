@@ -34297,6 +34297,18 @@
           {
             "japanese": "私は両親に相談した上で、大学を選びました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は両親と相談した上で、大学を選びました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "両親に相談をした上で、大学を選びました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "両親と相談をした上で、大学を選びました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34313,6 +34325,18 @@
           {
             "japanese": "全部の書類を読んだ上で、決めます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "書類を全部読んだ上で、私は決めます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は書類を全部読んだ上で、決めます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は全部の書類を読んだ上で、決めます。",
+            "kind": "valid"
           }
         ]
       },
@@ -34325,6 +34349,16 @@
           "hanashiau",
           "kotae",
           "suru"
+        ],
+        "alternates": [
+          {
+            "japanese": "よく家族と話し合った上で、お答えします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は家族とよく話し合った上で、お答えします。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34335,6 +34369,16 @@
           "kiku-v",
           "kusuri",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は医者に聞いた上で、薬を飲みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "医者に聞いた上で、私は薬を飲みます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34345,6 +34389,28 @@
           "yoku",
           "kangaeru",
           "kau-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は値段をよく考えた上で、買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "よく値段を考えた上で、買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "値段をよく考えた上で、それを買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "値段をよく考えた上で、私は買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "値段についてよく考えた上で、買います。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34361,6 +34427,22 @@
           {
             "japanese": "私は部長の意見を聞いた上で、予定を変えました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "部長の意見を聞いた上で、私は予定を変えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部長に意見を聞いた上で、予定を変えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は部長に意見を聞いた上で、予定を変えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部長から意見を聞いた上で、予定を変えました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34371,6 +34453,16 @@
           "setsumei-suru",
           "yomu",
           "moushikomu"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたは説明を読んだ上で、申し込みますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "説明を読んだ上で、あなたは申し込みますか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34386,6 +34478,18 @@
           {
             "japanese": "私は部屋を見た上で、アパートを借りました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "部屋を見た上で、私はアパートを借りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部屋を見た上で、そのアパートを借りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "アパートの部屋を見た上で、借りました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34397,13 +34501,23 @@
           "yoku",
           "miru-v",
           "dekakeru"
+        ],
+        "alternates": [
+          {
+            "japanese": "よく地図を見た上で、出かけましょう。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "saichuu-ni": {
@@ -34427,6 +34541,10 @@
           {
             "japanese": "電気が会議の最中に消えた。",
             "kind": "valid"
+          },
+          {
+            "japanese": "会議をしている最中に、電気が消えた。",
+            "kind": "valid"
           }
         ]
       },
@@ -34443,6 +34561,14 @@
         "alternates": [
           {
             "japanese": "昼ご飯を食べている間に、部長が来た。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私が昼ご飯を食べている最中に、部長が来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が昼ご飯を食べている間に、部長が来た。",
             "kind": "other_grammar"
           }
         ]
@@ -34461,6 +34587,22 @@
           {
             "japanese": "映画を見ている間に、地震が起きた。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "私が映画を見ている最中に、地震が起きた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が映画を見ている間に、地震が起きた。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私たちが映画を見ている最中に、地震が起きた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私たちが映画を見ている間に、地震が起きた。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -34472,6 +34614,40 @@
           "shachou",
           "denwa",
           "kuru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "社長から食事の最中に電話が来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "食事をしている最中に、社長から電話が来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "食事の最中に、社長からの電話が来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "食事の最中に、電話が社長から来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が食事をしている最中に、社長から電話が来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "社長から食事をしている最中に電話が来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "社長からの電話が食事の最中に来た。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "食事している最中に、社長から電話が来た。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34489,6 +34665,22 @@
           {
             "japanese": "友達と電話をしている最中に、赤ちゃんが泣いた。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私が友達と電話している最中に、赤ちゃんが泣いた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が友達と電話をしている最中に、赤ちゃんが泣いた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達に電話している最中に、赤ちゃんが泣いた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達に電話をしている最中に、赤ちゃんが泣いた。",
+            "kind": "valid"
           }
         ]
       },
@@ -34504,6 +34696,10 @@
           {
             "japanese": "雨が試合の最中に降りました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "試合をしている最中に、雨が降りました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34514,6 +34710,28 @@
           "sensei",
           "hanashi",
           "neru"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたは先生の話の最中に、寝ましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生の話の最中に、あなたは寝ましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生が話をしている最中に、寝ましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは先生が話をしている最中に、寝ましたか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生の話の最中に、寝てしまいましたか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34524,6 +34742,20 @@
           "onaka",
           "itai",
           "naru-become"
+        ],
+        "alternates": [
+          {
+            "japanese": "お腹が試験の最中に痛くなった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は試験の最中に、お腹が痛くなった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "試験の最中に、私はお腹が痛くなった。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34540,6 +34772,26 @@
         "alternates": [
           {
             "japanese": "寝ている最中に、猫が私の顔の上に乗った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が寝ている最中に、猫が顔の上に乗った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が寝ている最中に、猫が私の顔の上に乗った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "寝ている最中に、顔の上に猫が乗った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "寝ている最中に、私の顔の上に猫が乗った。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が寝ている最中に、顔の上に猫が乗った。",
             "kind": "valid"
           }
         ]
@@ -34558,6 +34810,18 @@
           {
             "japanese": "料理している最中に、卵を落とした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は料理をしている最中に、卵を落とした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "料理をしている最中に、私は卵を落とした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は料理している最中に、卵を落とした。",
+            "kind": "valid"
           }
         ]
       }
@@ -34565,7 +34829,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "oyobi": {
@@ -34591,6 +34859,30 @@
           {
             "japanese": "会議の場所および時間が、まだ決まっていません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "会議の時間および場所は、まだ決まっていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議の場所および会議の時間は、まだ決まっていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "まだ会議の場所および時間は決まっていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "まだ会議の場所および時間が決まっていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議は場所および時間がまだ決まっていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議の時間および場所が、まだ決まっていません。",
+            "kind": "valid"
           }
         ]
       },
@@ -34612,6 +34904,18 @@
           {
             "japanese": "試験の結果および説明を、金曜日に伝えます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "試験の結果および説明は、金曜日に伝えられます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "金曜日に試験の結果および説明が伝えられます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "試験の結果および説明が、金曜日に伝えられます。",
+            "kind": "valid"
           }
         ]
       },
@@ -34628,6 +34932,30 @@
           {
             "japanese": "ここに名前および住所を書きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "住所および名前を、ここに書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここに住所および名前を書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたの名前および住所を、ここに書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは名前および住所を、ここに書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ここに、あなたの名前および住所を書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたはここに名前および住所を書きます。",
+            "kind": "valid"
           }
         ]
       },
@@ -34640,6 +34968,28 @@
           "kono",
           "iriguchi",
           "hairu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "先生および学生は、この入口から入ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学生および先生が、この入口から入ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この入口から、学生および先生が入ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生および学生が、この入口から入ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この入口から、先生および学生が入ります。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34659,6 +35009,18 @@
           {
             "japanese": "受付に書類および荷物を出します。",
             "kind": "valid"
+          },
+          {
+            "japanese": "荷物および書類は、受付に出します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "荷物および書類を、受付に出します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "受付に、荷物および書類を出します。",
+            "kind": "valid"
           }
         ]
       },
@@ -34671,6 +35033,32 @@
           "tabemono",
           "uru",
           "iru-exist"
+        ],
+        "alternates": [
+          {
+            "japanese": "図書館では、食べ物および飲み物を売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "図書館は、飲み物および食べ物を売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "図書館では、飲み物および食べ物は売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "図書館は、食べ物および飲み物を売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その図書館では、飲み物および食べ物を売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "図書館では、食べ物および飲み物は売っていません。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34686,6 +35074,26 @@
         "alternates": [
           {
             "japanese": "あなたは日本の文化および音楽に興味がありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本の音楽および文化に興味がありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本の文化および日本の音楽に興味がありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本の文化および音楽に、あなたは興味がありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "日本の文化および音楽に、興味はありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは日本の音楽および文化に興味がありますか。",
             "kind": "valid"
           }
         ]
@@ -34703,6 +35111,22 @@
           {
             "japanese": "輸出および輸入が去年増えました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "去年、輸入および輸出が増えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "輸出および輸入は、去年増えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "輸入および輸出が、去年増えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "輸入および輸出は、去年増えました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34716,6 +35140,24 @@
           "kono",
           "byouin",
           "tsukau"
+        ],
+        "alternates": [
+          {
+            "japanese": "この病院を、社員およびその家族が使います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "社員およびその家族が、この病院を使います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "社員およびその家族は、この病院を使っています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "社員およびその家族が、この病院を使っています。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34736,6 +35178,30 @@
           {
             "japanese": "店員は車の色および値段を説明しました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "車の値段および色を、店員が説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店員が車の値段および色を説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店員は車の値段および色を説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その店員は車の色および値段を説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店員が車の色および値段の説明をしました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店員が車の色および車の値段を説明しました。",
+            "kind": "valid"
           }
         ]
       }
@@ -34743,7 +35209,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ni-taishite": {
@@ -34770,6 +35240,34 @@
           {
             "japanese": "先生は、生徒の質問に対してすぐに答えました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "先生は、すぐに生徒の質問に対して答えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "生徒の質問に対して、先生はすぐに答えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生が生徒の質問に対して、すぐに答えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "生徒の質問に対して、先生がすぐに答えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "生徒の質問に対して、すぐに先生が答えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その先生は生徒の質問に対して、すぐに答えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生はその生徒の質問に対して、すぐに答えました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34781,6 +35279,12 @@
           "doubutsu",
           "totemo",
           "yasashii-n4"
+        ],
+        "alternates": [
+          {
+            "japanese": "動物に対して、彼はとても優しいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34791,6 +35295,28 @@
           "kodomo-v",
           "kotoba",
           "kibishii"
+        ],
+        "alternates": [
+          {
+            "japanese": "子供たちに対する彼の言葉は厳しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼の言葉は子供に対して厳しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼の言葉は子供たちに対して厳しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は子供に対する言葉が厳しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は子供に対して言葉が厳しいです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34806,6 +35332,14 @@
           {
             "japanese": "彼女は私の意見に対して怒りました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼女が私の意見に対して怒りました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の意見に対して、彼女が怒りました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34818,6 +35352,16 @@
           "dono",
           "okyakusan",
           "shinsetsu"
+        ],
+        "alternates": [
+          {
+            "japanese": "どのお客さんに対しても、あの店員は親切です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あの店員さんは、どのお客さんに対しても親切です。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34828,6 +35372,40 @@
           "oya",
           "zenzen",
           "ayamaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "弟は全然親に対して謝りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の弟は、親に対して全然謝りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "親に対して、弟は全然謝りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟が親に対して全然謝りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟は、私たちの親に対して全然謝りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の弟は、私たちの親に対して全然謝りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の弟は全然親に対して謝りません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟は全然、私たちの親に対して謝りません。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34847,6 +35425,30 @@
           {
             "japanese": "みんなは彼の説明に対して質問しました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "みんなが彼の説明に対して質問しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼の説明に対して、みんなは質問をしました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼の説明に対して、みんなが質問をしました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "みんなは彼の説明に対して質問をしました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "みんなが彼の説明に対して質問をしました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "みんな、彼の説明に対して質問しました。",
+            "kind": "valid"
           }
         ]
       },
@@ -34858,6 +35460,24 @@
           "donna",
           "kotoba",
           "tsukau"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたは社長に対して、どんな言葉を使いますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どんな言葉を社長に対して使いますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "社長に対して、あなたはどんな言葉を使いますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "社長に対して、どんな言葉を使っていますか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34869,6 +35489,24 @@
           "yume",
           "nani-mo",
           "iu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私の夢に対して、父は何も言いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の父は私の夢に対して何も言いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父が私の夢に対して何も言いませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の夢に対して、私の父は何も言いませんでした。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -34879,13 +35517,39 @@
           "shitsumon-suru",
           "kotae",
           "wakaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "私はその質問に対する答えが分かりません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その質問に対する答えは分かりません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私にはその質問に対する答えが分かりません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はその質問に対しての答えが分かりません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その質問に対しての答えが分かりません。",
+            "kind": "valid"
+          }
         ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "to-quotation": {
