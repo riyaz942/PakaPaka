@@ -36095,37 +36095,41 @@
   "ugokasu": {
     "example_sentences": [
       {
-        "japanese": "友達がテーブルを動かしました。",
-        "english": "My friend moved the table.",
+        "japanese": "大きいベッドを二人で動かしました。",
+        "english": "The two of us moved the big bed.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "teeburu",
+          "ookii",
+          "beddo",
+          "v-futari",
           "ugokasu"
         ]
       },
       {
-        "japanese": "この椅子を動かしてください。",
-        "english": "Please move this chair.",
+        "japanese": "赤ちゃんが小さな手を動かしています。",
+        "english": "The baby is moving its little hands.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-chiisana",
+          "te-v",
+          "ugokasu"
+        ]
+      },
+      {
+        "japanese": "この国では、バスを電気で動かします。",
+        "english": "In this country, they run the buses on electricity.",
         "vocabulary_slugs": [
           "kono",
-          "isu",
-          "ugokasu"
-        ]
-      },
-      {
-        "japanese": "父が車を動かしました。",
-        "english": "My father moved the car.",
-        "vocabulary_slugs": [
-          "chichi",
-          "kuruma",
+          "v-kuni",
+          "basu",
+          "denki",
           "ugokasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ugoku": {
@@ -47979,42 +47983,40 @@
   "kokka": {
     "example_sentences": [
       {
-        "japanese": "国家の予算はどう決まるのですか。",
-        "english": "How does a national budget get decided?",
+        "japanese": "新しい国家の名前は何ですか。",
+        "english": "What is the new nation called?",
         "vocabulary_slugs": [
+          "atarashii-adj",
           "kokka",
-          "yosan",
-          "dou",
-          "kimaru"
+          "namae",
+          "nan"
         ]
       },
       {
-        "japanese": "公務員は国家のために働く人です。",
-        "english": "Civil servants are people who work for the nation.",
+        "japanese": "国家は人々の物です。",
+        "english": "The state belongs to the people.",
         "vocabulary_slugs": [
-          "koumuin",
           "kokka",
-          "hataraku",
-          "hito"
+          "v-hitobito",
+          "mono"
         ]
       },
       {
-        "japanese": "小さい国家でも、自分の文化と伝統があります。",
-        "english": "Even a small nation has its own culture and traditions.",
+        "japanese": "先生は国家と会社の違いを話しました。",
+        "english": "The teacher talked about how a state differs from a company.",
         "vocabulary_slugs": [
-          "chiisai",
+          "sensei",
           "kokka",
-          "jibun",
-          "bunka",
-          "dentou",
-          "aru"
+          "kaisha",
+          "v-chigai",
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "bunmei": {
@@ -53608,6 +53610,326 @@
           "kaze-wind",
           "taifuu",
           "v-chigainai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sha-4": {
+    "example_sentences": [
+      {
+        "japanese": "昨日、三社から電話がありました。",
+        "english": "I got calls from three companies yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "san-v",
+          "v-sha-4",
+          "denwa",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "この二社の違いは何ですか。",
+        "english": "What's the difference between these two companies?",
+        "vocabulary_slugs": [
+          "kono",
+          "ni-v",
+          "v-sha-4",
+          "v-chigai",
+          "nan"
+        ]
+      },
+      {
+        "japanese": "父は社の人たちと食事に出かけました。",
+        "english": "My father went out for a meal with people from his company.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-sha-4",
+          "hito",
+          "v-tachi-2",
+          "shokuji",
+          "dekakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iiko": {
+    "example_sentences": [
+      {
+        "japanese": "全部食べましたね。いい子ですね。",
+        "english": "You ate it all. Good girl!",
+        "vocabulary_slugs": [
+          "zenbu",
+          "taberu",
+          "v-iiko"
+        ]
+      },
+      {
+        "japanese": "うちの子は、外ではいい子です。",
+        "english": "Our kid is an angel when we're out.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-ko",
+          "soto",
+          "v-iiko"
+        ]
+      },
+      {
+        "japanese": "いい子だから、ちょっとここにいてね。",
+        "english": "Be good and stay here for a minute, okay?",
+        "vocabulary_slugs": [
+          "v-iiko",
+          "chotto",
+          "koko",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seibutsu": {
+    "example_sentences": [
+      {
+        "japanese": "この水にも、小さな生物がいます。",
+        "english": "There are tiny living things even in this water.",
+        "vocabulary_slugs": [
+          "kono",
+          "mizu",
+          "v-chiisana",
+          "v-seibutsu",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "テレビで変な生物を見ました。",
+        "english": "I saw a strange creature on TV.",
+        "vocabulary_slugs": [
+          "terebi",
+          "v-hen-2",
+          "v-seibutsu",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "この生物の口はどこですか。",
+        "english": "Where is this creature's mouth?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-seibutsu",
+          "kuchi-v",
+          "doko"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-migoto": {
+    "example_sentences": [
+      {
+        "japanese": "見事な着物ですね。おばあさんのですか。",
+        "english": "What a magnificent kimono! Is it your grandmother's?",
+        "vocabulary_slugs": [
+          "v-migoto",
+          "v-kimono",
+          "obaasan"
+        ]
+      },
+      {
+        "japanese": "弟は見事に全部間違えました。",
+        "english": "My little brother got every single one wrong. Impressive, really.",
+        "vocabulary_slugs": [
+          "otouto",
+          "v-migoto",
+          "zenbu",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "この切手は、色が見事です。",
+        "english": "The colors on this stamp are splendid.",
+        "vocabulary_slugs": [
+          "kono",
+          "kitte",
+          "iro",
+          "v-migoto"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tegakari": {
+    "example_sentences": [
+      {
+        "japanese": "手がかりは上着の色です。",
+        "english": "The clue is the color of the jacket.",
+        "vocabulary_slugs": [
+          "v-tegakari",
+          "v-uwagi",
+          "iro"
+        ]
+      },
+      {
+        "japanese": "ホテルに何か手がかりがありましたか。",
+        "english": "Were there any clues at the hotel?",
+        "vocabulary_slugs": [
+          "hoteru",
+          "v-nanika",
+          "v-tegakari",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "大事な手がかりですから、ここに書いてください。",
+        "english": "That's an important clue, so please write it down here.",
+        "vocabulary_slugs": [
+          "v-daiji",
+          "v-tegakari",
+          "koko",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dekigoto": {
+    "example_sentences": [
+      {
+        "japanese": "毎晩、一日の出来事を母に電話で話します。",
+        "english": "Every night I call my mother and tell her about my day.",
+        "vocabulary_slugs": [
+          "maiban",
+          "v-ichinichi",
+          "v-dekigoto",
+          "haha",
+          "denwa",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "子供の時の出来事を物語に書きました。",
+        "english": "I wrote a story about something that happened when I was a child.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-toki",
+          "v-dekigoto",
+          "v-monogatari",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "その出来事は、朝のニュースで見ました。",
+        "english": "I saw that incident on the morning news.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-dekigoto",
+          "asa",
+          "nyuusu",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kongo": {
+    "example_sentences": [
+      {
+        "japanese": "今後の事は、明日話しましょう。",
+        "english": "Let's talk tomorrow about what happens next.",
+        "vocabulary_slugs": [
+          "v-kongo",
+          "koto",
+          "ashita",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "今後は、先に電話をしてください。",
+        "english": "From now on, please call ahead.",
+        "vocabulary_slugs": [
+          "v-kongo",
+          "v-sakini",
+          "denwa",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "人々の働く時間は、今後変わります。",
+        "english": "People's working hours are going to change from here on.",
+        "vocabulary_slugs": [
+          "v-hitobito",
+          "hataraku",
+          "jikan",
+          "v-kongo",
+          "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-umu-2": {
+    "example_sentences": [
+      {
+        "japanese": "姉は先月、男の子を生みました。",
+        "english": "My older sister had a baby boy last month.",
+        "vocabulary_slugs": [
+          "ane",
+          "sengetsu",
+          "otokonoko",
+          "v-umu-2"
+        ]
+      },
+      {
+        "japanese": "小さな間違いが、大きい間違いを生みました。",
+        "english": "A small mistake led to a big one.",
+        "vocabulary_slugs": [
+          "v-chiisana",
+          "v-machigai",
+          "ookii",
+          "v-umu-2"
+        ]
+      },
+      {
+        "japanese": "この大学は、すごい人物を生みました。",
+        "english": "This university has produced some amazing people.",
+        "vocabulary_slugs": [
+          "kono",
+          "daigaku",
+          "sugoi",
+          "v-jinbutsu",
+          "v-umu-2"
         ]
       }
     ],

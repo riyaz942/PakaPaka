@@ -50413,6 +50413,113 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "昨日、三社から電話がありました。",
+          "english": "I got calls from three companies yesterday.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kinou",
+            "san-v",
+            "v-sha-4",
+            "denwa",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kinou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "denwa",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 10,
+              "end": 15,
+              "surface_form": "ありました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "昨日[きのう]、三[さん]社[しゃ]から電[でん]話[わ]がありました。"
+        },
+        {
+          "japanese": "この二社の違いは何ですか。",
+          "english": "What's the difference between these two companies?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kono",
+            "ni-v",
+            "v-sha-4",
+            "v-chigai",
+            "nan"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-chigai",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "nan",
+              "start": 8,
+              "end": 9
+            }
+          ],
+          "furigana": "この二[に]社[しゃ]の違[ちが]いは何[なん]ですか。"
+        },
+        {
+          "japanese": "父は社の人たちと食事に出かけました。",
+          "english": "My father went out for a meal with people from his company.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "chichi",
+            "v-sha-4",
+            "hito",
+            "v-tachi-2",
+            "shokuji",
+            "dekakeru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "chichi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-sha-4",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "shokuji",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "dekakeru",
+              "start": 11,
+              "end": 17,
+              "surface_form": "出かけました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "父[ちち]は社[しゃ]の人[ひと]たちと食[しょく]事[じ]に出[で]かけました。"
+        }
+      ],
       "level": 5
     },
     {
@@ -50442,46 +50549,90 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "友達がテーブルを動かしました。",
-          "english": "My friend moved the table.",
+          "japanese": "大きいベッドを二人で動かしました。",
+          "english": "The two of us moved the big bed.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "tomodachi",
-            "teeburu",
+            "ookii",
+            "beddo",
+            "v-futari",
             "ugokasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "ookii",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "teeburu",
+              "vocabulary_slug": "beddo",
               "start": 3,
-              "end": 7
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-futari",
+              "start": 7,
+              "end": 9
             },
             {
               "vocabulary_slug": "ugokasu",
-              "start": 8,
-              "end": 14,
+              "start": 10,
+              "end": 16,
               "surface_form": "動かしました",
               "inflection": "masu"
             }
           ],
-          "furigana": "友[とも]達[だち]がテーブルを動[うご]かしました。"
+          "furigana": "大[おお]きいベッドを二人[ふたり]で動[うご]かしました。"
         },
         {
-          "japanese": "この椅子を動かしてください。",
-          "english": "Please move this chair.",
+          "japanese": "赤ちゃんが小さな手を動かしています。",
+          "english": "The baby is moving its little hands.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "akachan",
+            "v-chiisana",
+            "te-v",
+            "ugokasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "akachan",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-chiisana",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "te-v",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "ugokasu",
+              "start": 10,
+              "end": 14,
+              "surface_form": "動かして",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "赤[あか]ちゃんが小[ちい]さな手[て]を動[うご]かしています。"
+        },
+        {
+          "japanese": "この国では、バスを電気で動かします。",
+          "english": "In this country, they run the buses on electricity.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
             "kono",
-            "isu",
+            "v-kuni",
+            "basu",
+            "denki",
             "ugokasu"
           ],
           "word_spans": [
@@ -50491,49 +50642,29 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "isu",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "ugokasu",
-              "start": 5,
-              "end": 9,
-              "surface_form": "動かして",
-              "inflection": "te"
-            }
-          ],
-          "furigana": "この椅[い]子[す]を動[うご]かしてください。"
-        },
-        {
-          "japanese": "父が車を動かしました。",
-          "english": "My father moved the car.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "chichi",
-            "kuruma",
-            "ugokasu"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "chichi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "kuruma",
+              "vocabulary_slug": "v-kuni",
               "start": 2,
               "end": 3
             },
             {
+              "vocabulary_slug": "basu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "denki",
+              "start": 9,
+              "end": 11
+            },
+            {
               "vocabulary_slug": "ugokasu",
-              "start": 4,
-              "end": 10,
-              "surface_form": "動かしました",
+              "start": 12,
+              "end": 17,
+              "surface_form": "動かします",
               "inflection": "masu"
             }
           ],
-          "furigana": "父[ちち]が車[くるま]を動[うご]かしました。"
+          "furigana": "この国[くに]では、バスを電[でん]気[き]で動[うご]かします。"
         }
       ],
       "level": 5
@@ -50569,6 +50700,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "全部食べましたね。いい子ですね。",
+          "english": "You ate it all. Good girl!",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "zenbu",
+            "taberu",
+            "v-iiko"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "zenbu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 2,
+              "end": 7,
+              "surface_form": "食べました",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "v-iiko",
+              "start": 9,
+              "end": 12
+            }
+          ],
+          "furigana": "全[ぜん]部[ぶ]食[た]べましたね。いい子[こ]ですね。"
+        },
+        {
+          "japanese": "うちの子は、外ではいい子です。",
+          "english": "Our kid is an angel when we're out.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "uchi",
+            "v-ko",
+            "soto",
+            "v-iiko"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "uchi",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-ko",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "soto",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-iiko",
+              "start": 9,
+              "end": 12
+            }
+          ],
+          "furigana": "うちの子[こ]は、外[そと]ではいい子[こ]です。"
+        },
+        {
+          "japanese": "いい子だから、ちょっとここにいてね。",
+          "english": "Be good and stay here for a minute, okay?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-iiko",
+            "chotto",
+            "koko",
+            "iru-exist"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-iiko",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "chotto",
+              "start": 7,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "koko",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 14,
+              "end": 16,
+              "surface_form": "いて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "いい子[こ]だから、ちょっとここにいてね。"
+        }
+      ],
       "level": 5
     },
     {
@@ -50609,6 +50842,120 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この水にも、小さな生物がいます。",
+          "english": "There are tiny living things even in this water.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "mizu",
+            "v-chiisana",
+            "v-seibutsu",
+            "iru-exist"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mizu",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-chiisana",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-seibutsu",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 12,
+              "end": 15,
+              "surface_form": "います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この水[みず]にも、小[ちい]さな生[せい]物[ぶつ]がいます。"
+        },
+        {
+          "japanese": "テレビで変な生物を見ました。",
+          "english": "I saw a strange creature on TV.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "terebi",
+            "v-hen-2",
+            "v-seibutsu",
+            "miru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "terebi",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-hen-2",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-seibutsu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 9,
+              "end": 13,
+              "surface_form": "見ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "テレビで変[へん]な生[せい]物[ぶつ]を見[み]ました。"
+        },
+        {
+          "japanese": "この生物の口はどこですか。",
+          "english": "Where is this creature's mouth?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "v-seibutsu",
+            "kuchi-v",
+            "doko"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-seibutsu",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kuchi-v",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 7,
+              "end": 9
+            }
+          ],
+          "furigana": "この生[せい]物[ぶつ]の口[くち]はどこですか。"
+        }
+      ],
       "level": 5
     },
     {
@@ -50635,18 +50982,51 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "国家の予算はどう決まるのですか。",
-          "english": "How does a national budget get decided?",
+          "japanese": "新しい国家の名前は何ですか。",
+          "english": "What is the new nation called?",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "atarashii-adj",
             "kokka",
-            "yosan",
-            "dou",
-            "kimaru"
+            "namae",
+            "nan"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "atarashii-adj",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "kokka",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "namae",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "nan",
+              "start": 9,
+              "end": 10
+            }
+          ],
+          "furigana": "新[あたら]しい国[こっ]家[か]の名[な]前[まえ]は何[なん]ですか。"
+        },
+        {
+          "japanese": "国家は人々の物です。",
+          "english": "The state belongs to the people.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kokka",
+            "v-hitobito",
+            "mono"
           ],
           "word_spans": [
             {
@@ -50655,104 +51035,59 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "yosan",
+              "vocabulary_slug": "v-hitobito",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "dou",
+              "vocabulary_slug": "mono",
+              "start": 6,
+              "end": 7
+            }
+          ],
+          "furigana": "国[こっ]家[か]は人[ひと]々[びと]の物[もの]です。"
+        },
+        {
+          "japanese": "先生は国家と会社の違いを話しました。",
+          "english": "The teacher talked about how a state differs from a company.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sensei",
+            "kokka",
+            "kaisha",
+            "v-chigai",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sensei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kokka",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kaisha",
               "start": 6,
               "end": 8
             },
             {
-              "vocabulary_slug": "kimaru",
-              "start": 8,
+              "vocabulary_slug": "v-chigai",
+              "start": 9,
               "end": 11
-            }
-          ],
-          "furigana": "国[こっ]家[か]の予[よ]算[さん]はどう決[き]まるのですか。"
-        },
-        {
-          "japanese": "公務員は国家のために働く人です。",
-          "english": "Civil servants are people who work for the nation.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "koumuin",
-            "kokka",
-            "hataraku",
-            "hito"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "koumuin",
-              "start": 0,
-              "end": 3
             },
             {
-              "vocabulary_slug": "kokka",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hataraku",
-              "start": 10,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "hito",
+              "vocabulary_slug": "hanasu-v",
               "start": 12,
-              "end": 13
-            }
-          ],
-          "furigana": "公[こう]務[む]員[いん]は国[こっ]家[か]のために働[はたら]く人[ひと]です。"
-        },
-        {
-          "japanese": "小さい国家でも、自分の文化と伝統があります。",
-          "english": "Even a small nation has its own culture and traditions.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "chiisai",
-            "kokka",
-            "jibun",
-            "bunka",
-            "dentou",
-            "aru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "chiisai",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "kokka",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "jibun",
-              "start": 8,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "bunka",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "dentou",
-              "start": 14,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 17,
-              "end": 21,
-              "surface_form": "あります",
+              "end": 17,
+              "surface_form": "話しました",
               "inflection": "masu"
             }
           ],
-          "furigana": "小[ちい]さい国[こっ]家[か]でも、自[じ]分[ぶん]の文[ぶん]化[か]と伝[でん]統[とう]があります。"
+          "furigana": "先[せん]生[せい]は国[こっ]家[か]と会[かい]社[しゃ]の違[ちが]いを話[はな]しました。"
         }
       ],
       "level": 5
@@ -50791,6 +51126,106 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "見事な着物ですね。おばあさんのですか。",
+          "english": "What a magnificent kimono! Is it your grandmother's?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-migoto",
+            "v-kimono",
+            "obaasan"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-migoto",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kimono",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "obaasan",
+              "start": 9,
+              "end": 14
+            }
+          ],
+          "furigana": "見[み]事[ごと]な着[き]物[もの]ですね。おばあさんのですか。"
+        },
+        {
+          "japanese": "弟は見事に全部間違えました。",
+          "english": "My little brother got every single one wrong. Impressive, really.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "otouto",
+            "v-migoto",
+            "zenbu",
+            "machigaeru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-migoto",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "zenbu",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "machigaeru",
+              "start": 7,
+              "end": 13,
+              "surface_form": "間違えました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "弟[おとうと]は見[み]事[ごと]に全[ぜん]部[ぶ]間[ま]違[ちが]えました。"
+        },
+        {
+          "japanese": "この切手は、色が見事です。",
+          "english": "The colors on this stamp are splendid.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "kitte",
+            "iro",
+            "v-migoto"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kitte",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "iro",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-migoto",
+              "start": 8,
+              "end": 10
+            }
+          ],
+          "furigana": "この切[きっ]手[て]は、色[いろ]が見[み]事[ごと]です。"
+        }
+      ],
       "level": 5
     },
     {
@@ -50827,6 +51262,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "手がかりは上着の色です。",
+          "english": "The clue is the color of the jacket.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-tegakari",
+            "v-uwagi",
+            "iro"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-tegakari",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-uwagi",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "iro",
+              "start": 8,
+              "end": 9
+            }
+          ],
+          "furigana": "手[て]がかりは上[うわ]着[ぎ]の色[いろ]です。"
+        },
+        {
+          "japanese": "ホテルに何か手がかりがありましたか。",
+          "english": "Were there any clues at the hotel?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "hoteru",
+            "v-nanika",
+            "v-tegakari",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-nanika",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-tegakari",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 11,
+              "end": 16,
+              "surface_form": "ありました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "ホテルに何[なに]か手[て]がかりがありましたか。"
+        },
+        {
+          "japanese": "大事な手がかりですから、ここに書いてください。",
+          "english": "That's an important clue, so please write it down here.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-daiji",
+            "v-tegakari",
+            "koko",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-daiji",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-tegakari",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "koko",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 15,
+              "end": 18,
+              "surface_form": "書いて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "大[だい]事[じ]な手[て]がかりですから、ここに書[か]いてください。"
+        }
+      ],
       "level": 5
     },
     {
@@ -50859,6 +51396,140 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "毎晩、一日の出来事を母に電話で話します。",
+          "english": "Every night I call my mother and tell her about my day.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "maiban",
+            "v-ichinichi",
+            "v-dekigoto",
+            "haha",
+            "denwa",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "maiban",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-ichinichi",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-dekigoto",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "haha",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "denwa",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 15,
+              "end": 19,
+              "surface_form": "話します",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "毎[まい]晩[ばん]、一[いち]日[にち]の出[で]来[き]事[ごと]を母[はは]に電[でん]話[わ]で話[はな]します。"
+        },
+        {
+          "japanese": "子供の時の出来事を物語に書きました。",
+          "english": "I wrote a story about something that happened when I was a child.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kodomo-v",
+            "v-toki",
+            "v-dekigoto",
+            "v-monogatari",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kodomo-v",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-toki",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-dekigoto",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-monogatari",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 12,
+              "end": 17,
+              "surface_form": "書きました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "子[こ]供[ども]の時[とき]の出[で]来[き]事[ごと]を物[もの]語[がたり]に書[か]きました。"
+        },
+        {
+          "japanese": "その出来事は、朝のニュースで見ました。",
+          "english": "I saw that incident on the morning news.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sono",
+            "v-dekigoto",
+            "asa",
+            "nyuusu",
+            "miru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-dekigoto",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "asa",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "nyuusu",
+              "start": 9,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 14,
+              "end": 18,
+              "surface_form": "見ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "その出[で]来[き]事[ごと]は、朝[あさ]のニュースで見[み]ました。"
+        }
+      ],
       "level": 5
     },
     {
@@ -50887,6 +51558,115 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "今後の事は、明日話しましょう。",
+          "english": "Let's talk tomorrow about what happens next.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-kongo",
+            "koto",
+            "ashita",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-kongo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "koto",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "ashita",
+              "start": 6,
+              "end": 8
+            }
+          ],
+          "furigana": "今[こん]後[ご]の事[こと]は、明日[あした]話[はな]しましょう。"
+        },
+        {
+          "japanese": "今後は、先に電話をしてください。",
+          "english": "From now on, please call ahead.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kongo",
+            "v-sakini",
+            "denwa",
+            "suru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-kongo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-sakini",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "denwa",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 9,
+              "end": 11,
+              "surface_form": "して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "今[こん]後[ご]は、先[さき]に電[でん]話[わ]をしてください。"
+        },
+        {
+          "japanese": "人々の働く時間は、今後変わります。",
+          "english": "People's working hours are going to change from here on.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-hitobito",
+            "hataraku",
+            "jikan",
+            "v-kongo",
+            "kawaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-hitobito",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hataraku",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-kongo",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "kawaru",
+              "start": 11,
+              "end": 16,
+              "surface_form": "変わります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "人[ひと]々[びと]の働[はたら]く時[じ]間[かん]は、今[こん]後[ご]変[か]わります。"
+        }
+      ],
       "level": 5
     },
     {
@@ -50929,6 +51709,127 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "姉は先月、男の子を生みました。",
+          "english": "My older sister had a baby boy last month.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ane",
+            "sengetsu",
+            "otokonoko",
+            "v-umu-2"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ane",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "sengetsu",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "otokonoko",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-umu-2",
+              "start": 9,
+              "end": 14,
+              "surface_form": "生みました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "姉[あね]は先[せん]月[げつ]、男[おとこ]の子[こ]を生[う]みました。"
+        },
+        {
+          "japanese": "小さな間違いが、大きい間違いを生みました。",
+          "english": "A small mistake led to a big one.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-chiisana",
+            "v-machigai",
+            "ookii",
+            "v-umu-2"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-chiisana",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-machigai",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "ookii",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-machigai",
+              "start": 11,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "v-umu-2",
+              "start": 15,
+              "end": 20,
+              "surface_form": "生みました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "小[ちい]さな間[ま]違[ちが]いが、大[おお]きい間[ま]違[ちが]いを生[う]みました。"
+        },
+        {
+          "japanese": "この大学は、すごい人物を生みました。",
+          "english": "This university has produced some amazing people.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "daigaku",
+            "sugoi",
+            "v-jinbutsu",
+            "v-umu-2"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "sugoi",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-jinbutsu",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-umu-2",
+              "start": 12,
+              "end": 17,
+              "surface_form": "生みました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この大[だい]学[がく]は、すごい人[じん]物[ぶつ]を生[う]みました。"
+        }
+      ],
       "level": 5
     },
     {
