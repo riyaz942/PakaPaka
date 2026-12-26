@@ -161662,6 +161662,41 @@
               "vocabulary_slug": "yasashii",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "次[つぎ]のテスト、易[やさ]しいらしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "次",
+                  "reading": "つぎ",
+                  "role": "word",
+                  "vocabulary_slug": "tsugi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "テスト",
+                  "reading": "テスト",
+                  "role": "word",
+                  "vocabulary_slug": "tesuto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "易しいらしいです",
+                  "reading": "やさしいらしいです",
+                  "role": "word",
+                  "vocabulary_slug": "yasashii",
+                  "in_grammar": true
+                }
+              ]
+            }
           ]
         },
         {
@@ -161761,6 +161796,172 @@
             },
             {
               "furigana": "彼[かれ]は今日[きょう]休[やす]むそうだ。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "彼[かれ]が今日[きょう]休[やす]むらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "休むらしい",
+                  "reading": "やすむらしい",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かれ]が今日[きょう]休[やす]むそうだ。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "今日[きょう]休[やす]むらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "休むらしい",
+                  "reading": "やすむらしい",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "今日[きょう]休[やす]むそうだ。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "今日[きょう]彼[かれ]が休[やす]むらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "休むらしい",
+                  "reading": "やすむらしい",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "今日[きょう]彼[かれ]が休[やす]むそうだ。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "彼[かれ]、今日[きょう]休[やす]むらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "休むらしい",
+                  "reading": "やすむらしい",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かれ]、今日[きょう]休[やす]むそうだ。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "彼[かれ]は今日[きょう]休[やす]みらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "休みらしい",
+                  "reading": "やすみらしい",
+                  "role": "word",
+                  "vocabulary_slug": "yasumu",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かれ]は今日[きょう]休[やす]みそうだ。",
               "kind": "other_grammar"
             }
           ]
@@ -161941,6 +162142,294 @@
                   "in_grammar": true
                 }
               ]
+            },
+            {
+              "furigana": "友[とも]達[だち]が先[せん]週[しゅう]旅[りょ]行[こう]に行[い]ったらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "旅行",
+                  "reading": "りょこう",
+                  "role": "word",
+                  "vocabulary_slug": "ryokou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行ったらしい",
+                  "reading": "いったらしい",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]週[しゅう]友[とも]達[だち]が旅[りょ]行[こう]に行[い]ったらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "旅行",
+                  "reading": "りょこう",
+                  "role": "word",
+                  "vocabulary_slug": "ryokou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行ったらしい",
+                  "reading": "いったらしい",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]週[しゅう]友[とも]達[だち]は旅[りょ]行[こう]へ行[い]ったらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "旅行",
+                  "reading": "りょこう",
+                  "role": "word",
+                  "vocabulary_slug": "ryokou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "へ",
+                  "reading": "へ",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行ったらしい",
+                  "reading": "いったらしい",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "友[とも]達[だち]が先[せん]週[しゅう]旅[りょ]行[こう]へ行[い]ったらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "旅行",
+                  "reading": "りょこう",
+                  "role": "word",
+                  "vocabulary_slug": "ryokou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "へ",
+                  "reading": "へ",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行ったらしい",
+                  "reading": "いったらしい",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "先[せん]週[しゅう]友[とも]達[だち]が旅[りょ]行[こう]へ行[い]ったらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "旅行",
+                  "reading": "りょこう",
+                  "role": "word",
+                  "vocabulary_slug": "ryokou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "へ",
+                  "reading": "へ",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行ったらしい",
+                  "reading": "いったらしい",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]の友[とも]達[だち]は先[せん]週[しゅう]旅[りょ]行[こう]に行[い]ったらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "先週",
+                  "reading": "せんしゅう",
+                  "role": "word",
+                  "vocabulary_slug": "senshuu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "旅行",
+                  "reading": "りょこう",
+                  "role": "word",
+                  "vocabulary_slug": "ryokou-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "行ったらしい",
+                  "reading": "いったらしい",
+                  "role": "word",
+                  "vocabulary_slug": "iku-v",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
@@ -162070,6 +162559,46 @@
                   "in_grammar": true
                 }
               ]
+            },
+            {
+              "furigana": "あの店[みせ]の料[りょう]理[り]、おいしいらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あの",
+                  "reading": "あの",
+                  "role": "word",
+                  "vocabulary_slug": "ano",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "店",
+                  "reading": "みせ",
+                  "role": "word",
+                  "vocabulary_slug": "mise",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "料理",
+                  "reading": "りょうり",
+                  "role": "word",
+                  "vocabulary_slug": "ryouri",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "おいしいらしい",
+                  "reading": "おいしいらしい",
+                  "role": "word",
+                  "vocabulary_slug": "oishii",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
@@ -162132,6 +162661,35 @@
               "role": "word",
               "vocabulary_slug": "yuumei",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "新[あたら]しいレストラン、有[ゆう]名[めい]らしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "新しい",
+                  "reading": "あたらしい",
+                  "role": "word",
+                  "vocabulary_slug": "atarashii-adj",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "レストラン",
+                  "reading": "レストラン",
+                  "role": "word",
+                  "vocabulary_slug": "resutoran",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "有名らしい",
+                  "reading": "ゆうめいらしい",
+                  "role": "word",
+                  "vocabulary_slug": "yuumei",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
@@ -162423,6 +162981,402 @@
                   "in_grammar": true
                 }
               ]
+            },
+            {
+              "furigana": "友[とも]達[だち]が言[い]ってたけど、今日[きょう]の午[ご]後[ご]雨[あめ]が降[ふ]るらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "言ってた",
+                  "reading": "いってた",
+                  "role": "word",
+                  "vocabulary_slug": "iu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "けど",
+                  "reading": "けど",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "午後",
+                  "reading": "ごご",
+                  "role": "word",
+                  "vocabulary_slug": "gogo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "雨",
+                  "reading": "あめ",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "降るらしい",
+                  "reading": "ふるらしい",
+                  "role": "word",
+                  "vocabulary_slug": "furu-rain",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "友[とも]達[だち]が言[い]っていたけど、今日[きょう]の午[ご]後[ご]に雨[あめ]が降[ふ]るらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "言って",
+                  "reading": "いって",
+                  "role": "word",
+                  "vocabulary_slug": "iu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いた",
+                  "reading": "いた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "けど",
+                  "reading": "けど",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "午後",
+                  "reading": "ごご",
+                  "role": "word",
+                  "vocabulary_slug": "gogo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "雨",
+                  "reading": "あめ",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "降るらしい",
+                  "reading": "ふるらしい",
+                  "role": "word",
+                  "vocabulary_slug": "furu-rain",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "友[とも]達[だち]が言[い]っていたけど、今日[きょう]の午[ご]後[ご]雨[あめ]が降[ふ]るらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "言って",
+                  "reading": "いって",
+                  "role": "word",
+                  "vocabulary_slug": "iu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いた",
+                  "reading": "いた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "けど",
+                  "reading": "けど",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "午後",
+                  "reading": "ごご",
+                  "role": "word",
+                  "vocabulary_slug": "gogo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "雨",
+                  "reading": "あめ",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "降るらしい",
+                  "reading": "ふるらしい",
+                  "role": "word",
+                  "vocabulary_slug": "furu-rain",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "友[とも]達[だち]が言[い]ってたけど、今日[きょう]は午[ご]後[ご]に雨[あめ]が降[ふ]るらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "言ってた",
+                  "reading": "いってた",
+                  "role": "word",
+                  "vocabulary_slug": "iu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "けど",
+                  "reading": "けど",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "午後",
+                  "reading": "ごご",
+                  "role": "word",
+                  "vocabulary_slug": "gogo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "雨",
+                  "reading": "あめ",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "降るらしい",
+                  "reading": "ふるらしい",
+                  "role": "word",
+                  "vocabulary_slug": "furu-rain",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "友[とも]達[だち]が言[い]っていたけど、今日[きょう]は午[ご]後[ご]に雨[あめ]が降[ふ]るらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "友達",
+                  "reading": "ともだち",
+                  "role": "word",
+                  "vocabulary_slug": "tomodachi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "言って",
+                  "reading": "いって",
+                  "role": "word",
+                  "vocabulary_slug": "iu-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いた",
+                  "reading": "いた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "けど",
+                  "reading": "けど",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今日",
+                  "reading": "きょう",
+                  "role": "word",
+                  "vocabulary_slug": "kyou",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "午後",
+                  "reading": "ごご",
+                  "role": "word",
+                  "vocabulary_slug": "gogo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "雨",
+                  "reading": "あめ",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "降るらしい",
+                  "reading": "ふるらしい",
+                  "role": "word",
+                  "vocabulary_slug": "furu-rain",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
@@ -162602,6 +163556,134 @@
               "vocabulary_slug": "shinsetsu",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "あの医[い]者[しゃ]、とても親[しん]切[せつ]らしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あの",
+                  "reading": "あの",
+                  "role": "word",
+                  "vocabulary_slug": "ano",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "医者",
+                  "reading": "いしゃ",
+                  "role": "word",
+                  "vocabulary_slug": "isha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "とても",
+                  "reading": "とても",
+                  "role": "word",
+                  "vocabulary_slug": "totemo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "親切らしいです",
+                  "reading": "しんせつらしいです",
+                  "role": "word",
+                  "vocabulary_slug": "shinsetsu",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あの医[い]者[しゃ]はとても親[しん]切[せつ]な人[ひと]らしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あの",
+                  "reading": "あの",
+                  "role": "word",
+                  "vocabulary_slug": "ano",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "医者",
+                  "reading": "いしゃ",
+                  "role": "word",
+                  "vocabulary_slug": "isha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "とても",
+                  "reading": "とても",
+                  "role": "word",
+                  "vocabulary_slug": "totemo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "親切な",
+                  "reading": "しんせつな",
+                  "role": "word",
+                  "vocabulary_slug": "shinsetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "人らしいです",
+                  "reading": "ひとらしいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あのお医[い]者[しゃ]さんはとても親[しん]切[せつ]らしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あの",
+                  "reading": "あの",
+                  "role": "word",
+                  "vocabulary_slug": "ano",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "お",
+                  "reading": "お",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "医者さん",
+                  "reading": "いしゃさん",
+                  "role": "word",
+                  "vocabulary_slug": "isha",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "とても",
+                  "reading": "とても",
+                  "role": "word",
+                  "vocabulary_slug": "totemo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "親切らしいです",
+                  "reading": "しんせつらしいです",
+                  "role": "word",
+                  "vocabulary_slug": "shinsetsu",
+                  "in_grammar": true
+                }
+              ]
+            }
           ]
         },
         {
@@ -162695,6 +163777,137 @@
                   "reading": "けっこんするらしいです",
                   "role": "word",
                   "vocabulary_slug": "kekkon-suru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かの]女[じょ]が来[らい]月[げつ]結[けっ]婚[こん]するらしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼女",
+                  "reading": "かのじょ",
+                  "role": "word",
+                  "vocabulary_slug": "kanojo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "結婚するらしいです",
+                  "reading": "けっこんするらしいです",
+                  "role": "word",
+                  "vocabulary_slug": "kekkon-suru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "来[らい]月[げつ]結[けっ]婚[こん]するらしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "結婚するらしいです",
+                  "reading": "けっこんするらしいです",
+                  "role": "word",
+                  "vocabulary_slug": "kekkon-suru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "来[らい]月[げつ]彼[かの]女[じょ]が結[けっ]婚[こん]するらしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "彼女",
+                  "reading": "かのじょ",
+                  "role": "word",
+                  "vocabulary_slug": "kanojo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "結婚するらしいです",
+                  "reading": "けっこんするらしいです",
+                  "role": "word",
+                  "vocabulary_slug": "kekkon-suru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かの]女[じょ]は来[らい]月[げつ]結[けっ]婚[こん]をするらしいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼女",
+                  "reading": "かのじょ",
+                  "role": "word",
+                  "vocabulary_slug": "kanojo",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "来月",
+                  "reading": "らいげつ",
+                  "role": "word",
+                  "vocabulary_slug": "raigetsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "結婚",
+                  "reading": "けっこん",
+                  "role": "word",
+                  "vocabulary_slug": "kekkon-suru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "するらしいです",
+                  "reading": "するらしいです",
+                  "role": "other",
                   "in_grammar": true
                 }
               ]
@@ -162871,6 +164084,214 @@
                   "surface": "は",
                   "reading": "は",
                   "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "帰らないらしい",
+                  "reading": "かえらないらしい",
+                  "role": "word",
+                  "vocabulary_slug": "kaeru-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "兄[あに]が今年[ことし]の夏[なつ]、帰[かえ]らないらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今年",
+                  "reading": "ことし",
+                  "role": "word",
+                  "vocabulary_slug": "kotoshi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "夏",
+                  "reading": "なつ",
+                  "role": "word",
+                  "vocabulary_slug": "natsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "帰らないらしい",
+                  "reading": "かえらないらしい",
+                  "role": "word",
+                  "vocabulary_slug": "kaeru-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "今年[ことし]の夏[なつ]、兄[あに]が帰[かえ]らないらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "今年",
+                  "reading": "ことし",
+                  "role": "word",
+                  "vocabulary_slug": "kotoshi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "夏",
+                  "reading": "なつ",
+                  "role": "word",
+                  "vocabulary_slug": "natsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "帰らないらしい",
+                  "reading": "かえらないらしい",
+                  "role": "word",
+                  "vocabulary_slug": "kaeru-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "兄[あに]は今年[ことし]の夏[なつ]、家[いえ]に帰[かえ]らないらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今年",
+                  "reading": "ことし",
+                  "role": "word",
+                  "vocabulary_slug": "kotoshi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "夏",
+                  "reading": "なつ",
+                  "role": "word",
+                  "vocabulary_slug": "natsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "家",
+                  "reading": "いえ",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "帰らないらしい",
+                  "reading": "かえらないらしい",
+                  "role": "word",
+                  "vocabulary_slug": "kaeru-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]の兄[あに]は今年[ことし]の夏[なつ]、帰[かえ]らないらしい。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "今年",
+                  "reading": "ことし",
+                  "role": "word",
+                  "vocabulary_slug": "kotoshi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "夏",
+                  "reading": "なつ",
+                  "role": "word",
+                  "vocabulary_slug": "natsu",
                   "in_grammar": false
                 },
                 {
@@ -164660,6 +166081,53 @@
               "role": "other",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "忙[いそが]しいみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "忙しい",
+                  "reading": "いそがしい",
+                  "role": "word",
+                  "vocabulary_slug": "isogashii",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "彼[かれ]、忙[いそが]しいみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "彼",
+                  "reading": "かれ",
+                  "role": "word",
+                  "vocabulary_slug": "kare",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "忙しい",
+                  "reading": "いそがしい",
+                  "role": "word",
+                  "vocabulary_slug": "isogashii",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
           ]
         },
         {
@@ -164728,6 +166196,41 @@
               "role": "other",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "この料[りょう]理[り]、お菓[か]子[し]みたいだ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "料理",
+                  "reading": "りょうり",
+                  "role": "word",
+                  "vocabulary_slug": "ryouri",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "お菓子",
+                  "reading": "おかし",
+                  "role": "word",
+                  "vocabulary_slug": "okashi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
           ]
         },
         {
@@ -164795,6 +166298,41 @@
               "reading": "みたいだ",
               "role": "other",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "この部屋[へや]、静[しず]かみたいだ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "静か",
+                  "reading": "しずか",
+                  "role": "word",
+                  "vocabulary_slug": "shizuka",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
@@ -164868,6 +166406,43 @@
           "build_alternates": [
             {
               "furigana": "あの料[りょう]理[り]は辛[から]いらしい。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "あの料[りょう]理[り]、辛[から]いみたいだ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あの",
+                  "reading": "あの",
+                  "role": "word",
+                  "vocabulary_slug": "ano",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "料理",
+                  "reading": "りょうり",
+                  "role": "word",
+                  "vocabulary_slug": "ryouri",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "辛い",
+                  "reading": "からい",
+                  "role": "word",
+                  "vocabulary_slug": "karai",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あの料[りょう]理[り]、辛[から]いらしい。",
               "kind": "other_grammar"
             }
           ]
@@ -164994,6 +166569,208 @@
             {
               "furigana": "兄[あに]は晩[ばん]に出[で]かけるらしい。",
               "kind": "other_grammar"
+            },
+            {
+              "furigana": "兄[あに]が晩[ばん]に出[で]かけるみたいだ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "出かける",
+                  "reading": "でかける",
+                  "role": "word",
+                  "vocabulary_slug": "dekakeru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "兄[あに]が晩[ばん]に出[で]かけるらしい。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "晩[ばん]に兄[あに]が出[で]かけるみたいだ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "出かける",
+                  "reading": "でかける",
+                  "role": "word",
+                  "vocabulary_slug": "dekakeru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "晩[ばん]に兄[あに]が出[で]かけるらしい。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "兄[あに]、晩[ばん]に出[で]かけるみたいだ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "出かける",
+                  "reading": "でかける",
+                  "role": "word",
+                  "vocabulary_slug": "dekakeru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "兄[あに]、晩[ばん]に出[で]かけるらしい。",
+              "kind": "other_grammar"
+            },
+            {
+              "furigana": "私[わたし]の兄[あに]は晩[ばん]に出[で]かけるみたいだ。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "兄",
+                  "reading": "あに",
+                  "role": "word",
+                  "vocabulary_slug": "ani",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "晩",
+                  "reading": "ばん",
+                  "role": "word",
+                  "vocabulary_slug": "ban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "出かける",
+                  "reading": "でかける",
+                  "role": "word",
+                  "vocabulary_slug": "dekakeru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]の兄[あに]は晩[ばん]に出[で]かけるらしい。",
+              "kind": "other_grammar"
             }
           ]
         },
@@ -165036,6 +166813,45 @@
               "reading": "ね",
               "role": "particle",
               "in_grammar": false
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "雨[あめ]が降[ふ]るみたいだね。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "雨",
+                  "reading": "あめ",
+                  "role": "word",
+                  "vocabulary_slug": "ame-v",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "降る",
+                  "reading": "ふる",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいだ",
+                  "reading": "みたいだ",
+                  "role": "other",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ね",
+                  "reading": "ね",
+                  "role": "particle",
+                  "in_grammar": false
+                }
+              ]
             }
           ]
         },
@@ -165346,6 +167162,244 @@
               "role": "other",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "弟[おとうと]がまだ起[お]きていないみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まだ",
+                  "reading": "まだ",
+                  "role": "word",
+                  "vocabulary_slug": "mada",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きて",
+                  "reading": "おきて",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いない",
+                  "reading": "いない",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "まだ弟[おとうと]は起[お]きていないみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "まだ",
+                  "reading": "まだ",
+                  "role": "word",
+                  "vocabulary_slug": "mada",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きて",
+                  "reading": "おきて",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いない",
+                  "reading": "いない",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "弟[おとうと]、まだ起[お]きていないみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まだ",
+                  "reading": "まだ",
+                  "role": "word",
+                  "vocabulary_slug": "mada",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きて",
+                  "reading": "おきて",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いない",
+                  "reading": "いない",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]の弟[おとうと]はまだ起[お]きていないみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "まだ",
+                  "reading": "まだ",
+                  "role": "word",
+                  "vocabulary_slug": "mada",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きて",
+                  "reading": "おきて",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いない",
+                  "reading": "いない",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "まだ弟[おとうと]が起[お]きていないみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "まだ",
+                  "reading": "まだ",
+                  "role": "word",
+                  "vocabulary_slug": "mada",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "弟",
+                  "reading": "おとうと",
+                  "role": "word",
+                  "vocabulary_slug": "otouto",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きて",
+                  "reading": "おきて",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いない",
+                  "reading": "いない",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            }
           ]
         },
         {
@@ -165483,6 +167537,116 @@
                 {
                   "surface": "が",
                   "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "食べた",
+                  "reading": "たべた",
+                  "role": "word",
+                  "vocabulary_slug": "taberu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "犬[いぬ]は私[わたし]の靴[くつ]を食[た]べたみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "犬",
+                  "reading": "いぬ",
+                  "role": "word",
+                  "vocabulary_slug": "inu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "word",
+                  "vocabulary_slug": "watashi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "靴",
+                  "reading": "くつ",
+                  "role": "word",
+                  "vocabulary_slug": "kutsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "食べた",
+                  "reading": "たべた",
+                  "role": "word",
+                  "vocabulary_slug": "taberu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "みたいです",
+                  "reading": "みたいです",
+                  "role": "other",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "犬[いぬ]、私[わたし]の靴[くつ]を食[た]べたみたいです。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "犬",
+                  "reading": "いぬ",
+                  "role": "word",
+                  "vocabulary_slug": "inu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "word",
+                  "vocabulary_slug": "watashi",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "靴",
+                  "reading": "くつ",
+                  "role": "word",
+                  "vocabulary_slug": "kutsu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "を",
+                  "reading": "を",
                   "role": "particle",
                   "in_grammar": false
                 },
