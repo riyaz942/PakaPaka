@@ -251391,17 +251391,18 @@
       ],
       "example_sentences": [
         {
-          "japanese": "日本に限らず、世界の人もラーメンが好きです。",
-          "english": "Not just in Japan — people all over the world like ramen.",
+          "japanese": "日本人に限らず、世界の人もラーメンが好きです。",
+          "english": "It's not just Japanese people: people all over the world like ramen.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "nihon",
+            "v-jin-4",
             "sekai",
             "hito",
             "raamen",
             "suki"
           ],
-          "furigana": "日本[にほん]に限[かぎ]らず、世[せ]界[かい]の人[ひと]もラーメンが好[す]きです。",
+          "furigana": "日本[にほん]人[じん]に限[かぎ]らず、世[せ]界[かい]の人[ひと]もラーメンが好[す]きです。",
           "word_spans": [
             {
               "vocabulary_slug": "nihon",
@@ -251410,34 +251411,34 @@
             },
             {
               "vocabulary_slug": "sekai",
-              "start": 7,
-              "end": 9
+              "start": 8,
+              "end": 10
             },
             {
-              "vocabulary_slug": "hito",
-              "start": 10,
-              "end": 11
+              "vocabulary_slug": "v-jin-4",
+              "start": 11,
+              "end": 12
             },
             {
               "vocabulary_slug": "raamen",
-              "start": 12,
-              "end": 16
+              "start": 13,
+              "end": 17
             },
             {
               "vocabulary_slug": "suki",
-              "start": 17,
-              "end": 19
+              "start": 18,
+              "end": 20
             }
           ],
           "grammar_span": {
-            "start": 2,
-            "end": 6
+            "start": 3,
+            "end": 7
           },
           "register": "polite",
           "answer_units": [
             {
-              "surface": "日本",
-              "reading": "にほん",
+              "surface": "日本人",
+              "reading": "にほんじん",
               "role": "word",
               "vocabulary_slug": "nihon",
               "in_grammar": false
@@ -251465,7 +251466,7 @@
               "surface": "人",
               "reading": "ひと",
               "role": "word",
-              "vocabulary_slug": "hito",
+              "vocabulary_slug": "v-jin-4",
               "in_grammar": false
             },
             {
@@ -252906,11 +252907,6 @@
           "answer_type": "meaning",
           "answer_text": "not restricted to",
           "is_primary": false
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "including",
-          "is_primary": false
         }
       ],
       "explanation_markdown": "You tell {{kare||彼[かれ]}} that your {{kaisha||会[かい]社[しゃ]}} has a lot of {{zangyou||残[ざん]業[ぎょう]}}, half expecting some solidarity about how uniquely bad this is. He just shrugs — {{ginkou||銀[ぎん]行[こう]}} apparently has exactly the same problem, and probably every {{kaishain||会[かい]社[しゃ]員[いん]}} he knows too. That move he just made — naming the one case everyone would assume is the whole story, then saying the real picture is wider than that — is exactly what に限[かぎ]らず (*not limited to*) does, packed into a single word.\n\n```jp\n{{zangyou||残[ざん]業[ぎょう]}}は{{kaisha||会[かい]社[しゃ]}}に限[かぎ]らず、{{ginkou||銀[ぎん]行[こう]}}{{demo||でも}}{{ooi||多[おお]い}}です。\n```\n\n*Overtime isn't limited to companies — it's common at banks too.*\n\nに限[かぎ]らず sits right after a noun with nothing extra needed — no の, no な, nothing to conjugate first. It flags that noun as the obvious-but-incomplete case, and whatever shows up later in the sentence, usually marked by も or {{demo||でも}}, is the part that widens the picture. You'll run into this shape constantly in writing that's trying to describe a trend rather than one person's afternoon — company notices, articles, that kind of thing.\n\nNotice, too, that に限[かぎ]らず still contains に — the same に you already use to mark a target or a point of comparison in dozens of other sentences. That's not an accident; the whole phrase is built on \"limited to [noun],\" and に marks exactly the noun the limiting would apply to, if the sentence weren't busy denying it. Once you see that, the word stops feeling like a fixed chunk to memorize and starts feeling like something you could have half-guessed.\n\n## How it works\n\nThe whole structure boils down to **Noun + に限[かぎ]らず**. You pick the narrow case first — the one thing people would guess on their own without being told anything else — attach に限[かぎ]らず directly onto it, and then say what else belongs in the same picture. There's no extra step in between; the noun and に限[かぎ]らず sit right next to each other.\n\n```jp\n{{doubutsu||動[どう]物[ぶつ]}}が{{suki||好[す]き}}なのは{{onnanoko||女[おんな]の子[こ]}}に限[かぎ]らず、{{otokonoko||男[おとこ]の子[こ]}}も{{suki||好[す]き}}です。\n```\n\n*Liking animals isn't limited to girls — boys like them too.*\n\nLook at the second half of that sentence: {{otokonoko||男[おとこ]の子[こ]}}も{{suki||好[す]き}}です. The も there is doing the actual work of widening things — it's saying \"boys, too.\" に限[かぎ]らず names the narrow case ({{onnanoko||女[おんな]の子[こ]}}); the second half names the case being added on top of it. Take the も away and the sentence stops making its point, because nothing is left to pick up what に限[かぎ]らず set up in the first place. This is the detail that trips people up the first week — に限[かぎ]らず on its own only sets the stage; something later has to walk through the door it opened.\n\n```jp\n{{amai||甘[あま]い}}{{mono||物[もの]}}が{{suki||好[す]き}}なのは{{gakusei||学[がく]生[せい]}}に限[かぎ]らず、{{sensei||先[せん]生[せい]}}も{{suki||好[す]き}}です。\n```\n\n*Liking sweets isn't limited to students — teachers like them too.*\n\nSame skeleton every single time: narrow case + に限[かぎ]らず, then a broader case marked with も, or {{demo||でも}} when what's being added is a place rather than a person or a thing — that's what {{ginkou||銀[ぎん]行[こう]}}{{demo||でも}} was doing back in the first example. Whichever particle shows up, its job is always identical: confirm that the picture doesn't stop at the noun you just named.\n\nIt's worth pausing on why {{demo||でも}} shows up for {{ginkou||銀[ぎん]行[こう]}} but plain も shows up for {{otokonoko||男[おとこ]の子[こ]}} and {{gakusei||学[がく]生[せい]}} and {{sensei||先[せん]生[せい]}}. {{demo||でも}} is で (the particle marking a place, a means, or a context) plus も — so it's reserved for spots where you'd normally mark that noun with で anyway, like a location where something happens. {{otokonoko||男[おとこ]の子[こ]}} and {{gakusei||学[がく]生[せい]}} aren't places, so they just take a bare も. Once you notice that, you're not really learning a new rule here at all — you're just applying particles you already know on top of a case that's already been set up by に限[かぎ]らず.\n\n## Rules and exceptions\n\nに限[かぎ]らず only ever attaches to a noun. It doesn't bolt onto an adjective or a verb directly, and it isn't built for widening a single action or a one-off event — it's built for widening a category of people, places, or things. If what you actually want to say is closer to \"not only did this happen, that happened too,\" you need a different tool; this one is strictly for \"not only this group, that group as well.\"\n\nThe noun in front of に限[かぎ]らず also tends to name a group or a category rather than one specific individual. {{onnanoko||女[おんな]の子[こ]}}, {{gakusei||学[がく]生[せい]}}, {{kaishain||会[かい]社[しゃ]員[いん]}}, {{otona||大人[おとな]}}, {{nihon||日本[にほん]}} — every noun you've seen so far names a whole class of people or places, never \"that one particular {{sensei||先[せん]生[せい]}} standing by the door.\" That's not a hard grammatical wall so much as a habit that falls out of what the pattern is for: you reach for に限[かぎ]らず when you're making a claim broad enough to need widening in the first place.\n\n> に限[かぎ]らず reads like something pulled from a report or a news article — it's a formal, mostly written pattern. In everyday speech, people reach for だけで{{v-nai-2|stem|なく}} far more often; に限[かぎ]らず tends to show up describing a trend across a whole group, not a friend complaining to you over coffee.\n\n```jp\n{{isogashii||忙[いそが]しい}}のは{{kaishain||会[かい]社[しゃ]員[いん]}}に限[かぎ]らず、{{gakusei||学[がく]生[せい]}}も{{isogashii||忙[いそが]しい}}です。\n```\n\n*Being busy isn't limited to office workers — students are busy too.*\n\n```jp\n{{byouki||病[びょう]気[き]}}に{{naru-become||なる}}のは{{otona||大人[おとな]}}に限[かぎ]らず、{{kodomo-v||子[こ]供[ども]}}も{{naru-become|masu|なります}}。\n```\n\n*Getting sick isn't limited to adults — children get sick too.*\n\nBoth of those read a little like lines from a health pamphlet, and that's the point — に限[かぎ]らず is most comfortable making a general claim about two groups, phrased almost like a small piece of trivia, rather than narrating one specific afternoon in one specific {{ie||家[いえ]}}. That's also why you won't see it much in casual chat: nobody opens a text message to a friend with a sentence that sounds like a public health notice.\n\n## Contrast\n\nYou already know だけで{{v-nai-2|stem|なく}} for \"not only X, but also Y,\" and に限[かぎ]らず is reaching for the exact same target. Swap one for the other and the meaning barely moves:\n\n```jp\n{{doubutsu||動[どう]物[ぶつ]}}が{{suki||好[す]き}}なのは{{onnanoko||女[おんな]の子[こ]}}だけで{{v-nai-2|stem|なく}}、{{otokonoko||男[おとこ]の子[こ]}}も{{suki||好[す]き}}です。\n```\n\n*It's not just girls who like animals — boys like them too.*\n\nThat sentence says almost the same thing as the に限[かぎ]らず version a few paragraphs back, but the register isn't the same at all. だけで{{v-nai-2|stem|なく}} sounds like something a friend would actually say to you across a table; に限[かぎ]らず sounds like a line from a report describing a pattern across an entire population. Neither one is more \"correct\" than the other — they're just dressed for different rooms, and picking the wrong one for the room is the kind of small mismatch that makes otherwise fluent Japanese sound slightly off.\n\nThere's an honest bit of mess here worth naming: plenty of native speakers use に限[かぎ]らず in speech too, especially anyone used to giving presentations or writing reports for work, and plenty of written Japanese leans on だけで{{v-nai-2|stem|なく}} when the writer wants something a little softer. The formal-versus-casual line is real, but it's a leaning, not a locked gate — treat it as your default guess, not a rule you'll never see broken.\n\n```jp\n環[かん]境[きょう]{{mondai||問[もん]題[だい]}}は{{nihon||日本[にほん]}}に限[かぎ]らず、{{sekai||世[せ]界[かい]}}の{{mondai||問[もん]題[だい]}}です。\n```\n\n*Environmental problems aren't limited to Japan — they're a global issue.*\n\nThat's the register に限[かぎ]らず is most at home in: describing something bigger than the one example everybody reaches for first. 環[かん]境[きょう]{{mondai||問[もん]題[だい]}} stops being a story about one country the moment に限[かぎ]らず shows up in front of {{nihon||日本[にほん]}} — the sentence is already pointing you toward {{sekai||世[せ]界[かい]}} before its second half even arrives. だけで{{v-nai-2|stem|なく}} could sit in that same sentence and still be grammatical, but it would read like a casual aside instead of the opening line of a serious piece of writing.\n\nYou've now seen に限[かぎ]らず do the same job seven different ways — companies, animals, sweets, busy schedules, getting sick, and finally a whole country's worth of 環[かん]境[きょう]{{mondai||問[もん]題[だい]}} — and every single time the shape was identical: name the narrow case, attach に限[かぎ]らず, then let も or {{demo||でも}} carry in whatever else belongs. That repetition isn't an accident of this lesson; it's the actual rhythm of how the pattern gets used in real writing, sentence after sentence, report after report.\n\nに限[かぎ]らず tells the listener that the case you just named isn't the whole story — something wider is going on beyond it. Hold onto that same formal, report-like feel: に{{v-kansuru|te|関[かん]して}} leans on the exact same register once you get there.\n",
@@ -253844,15 +253840,15 @@
           ]
         },
         {
-          "japanese": "姉は真面目な一方で、厳しいです。",
-          "english": "My older sister is serious, but on the other hand she's strict.",
+          "japanese": "姉は優しい一方で、厳しいです。",
+          "english": "My older sister is kind, but on the other hand she's strict.",
           "sort_order": 5,
           "vocabulary_slugs": [
             "ane",
-            "majime",
+            "yasashii-n4",
             "kibishii"
           ],
-          "furigana": "姉[あね]は真面目[まじめ]な一[いっ]方[ぽう]で、厳[きび]しいです。",
+          "furigana": "姉[あね]は優[やさ]しい一[いっ]方[ぽう]で、厳[きび]しいです。",
           "word_spans": [
             {
               "vocabulary_slug": "ane",
@@ -253860,19 +253856,19 @@
               "end": 1
             },
             {
-              "vocabulary_slug": "majime",
+              "vocabulary_slug": "yasashii-n4",
               "start": 2,
               "end": 5
             },
             {
               "vocabulary_slug": "kibishii",
-              "start": 10,
-              "end": 13
+              "start": 9,
+              "end": 12
             }
           ],
           "grammar_span": {
-            "start": 6,
-            "end": 9
+            "start": 5,
+            "end": 8
           },
           "register": "polite",
           "answer_units": [
@@ -253890,10 +253886,10 @@
               "in_grammar": false
             },
             {
-              "surface": "真面目な",
-              "reading": "まじめな",
+              "surface": "優しい",
+              "reading": "やさしい",
               "role": "word",
-              "vocabulary_slug": "majime",
+              "vocabulary_slug": "yasashii-n4",
               "in_grammar": false
             },
             {
@@ -253912,52 +253908,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "姉[あね]は真面目[まじめ]である一[いっ]方[ぽう]で、厳[きび]しいです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "姉",
-                  "reading": "あね",
-                  "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "真面目で",
-                  "reading": "まじめで",
-                  "role": "word",
-                  "vocabulary_slug": "majime",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ある",
-                  "reading": "ある",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "厳しいです",
-                  "reading": "きびしいです",
-                  "role": "word",
-                  "vocabulary_slug": "kibishii",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]の姉[あね]は真面目[まじめ]な一[いっ]方[ぽう]で、厳[きび]しいです。",
+              "furigana": "私[わたし]の姉[あね]は優[やさ]しい一[いっ]方[ぽう]で、厳[きび]しいです。",
               "kind": "valid",
               "units": [
                 {
@@ -253986,10 +253937,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "真面目な",
-                  "reading": "まじめな",
+                  "surface": "優しい",
+                  "reading": "やさしい",
                   "role": "word",
-                  "vocabulary_slug": "majime",
+                  "vocabulary_slug": "yasashii-n4",
                   "in_grammar": false
                 },
                 {
@@ -254008,59 +253959,14 @@
               ]
             },
             {
-              "furigana": "姉[あね]は真面目[まじめ]な一[いっ]方[ぽう]で、厳[きび]しい人[ひと]です。",
+              "furigana": "優[やさ]しい一[いっ]方[ぽう]で、姉[あね]は厳[きび]しいです。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "姉",
-                  "reading": "あね",
+                  "surface": "優しい",
+                  "reading": "やさしい",
                   "role": "word",
-                  "vocabulary_slug": "ane",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "真面目な",
-                  "reading": "まじめな",
-                  "role": "word",
-                  "vocabulary_slug": "majime",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "厳しい",
-                  "reading": "きびしい",
-                  "role": "word",
-                  "vocabulary_slug": "kibishii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "人です",
-                  "reading": "ひとです",
-                  "role": "other",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "真面目[まじめ]な一[いっ]方[ぽう]で、姉[あね]は厳[きび]しいです。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "真面目な",
-                  "reading": "まじめな",
-                  "role": "word",
-                  "vocabulary_slug": "majime",
+                  "vocabulary_slug": "yasashii-n4",
                   "in_grammar": false
                 },
                 {
@@ -254240,124 +254146,6 @@
             },
             {
               "furigana": "先[せん]週[しゅう]が忙[いそが]しかったのに、今[こん]週[しゅう]は暇[ひま]です。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "私[わたし]は先[せん]週[しゅう]は忙[いそが]しかった一[いっ]方[ぽう]で、今[こん]週[しゅう]は暇[ひま]です。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "私",
-                  "reading": "わたし",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "先週",
-                  "reading": "せんしゅう",
-                  "role": "word",
-                  "vocabulary_slug": "senshuu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "忙しかった",
-                  "reading": "いそがしかった",
-                  "role": "word",
-                  "vocabulary_slug": "isogashii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "今週",
-                  "reading": "こんしゅう",
-                  "role": "word",
-                  "vocabulary_slug": "konshuu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "暇です",
-                  "reading": "ひまです",
-                  "role": "word",
-                  "vocabulary_slug": "hima",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "私[わたし]は先[せん]週[しゅう]は忙[いそが]しかったのに、今[こん]週[しゅう]は暇[ひま]です。",
-              "kind": "other_grammar"
-            },
-            {
-              "furigana": "先[せん]週[しゅう]忙[いそが]しかった一[いっ]方[ぽう]で、今[こん]週[しゅう]は暇[ひま]です。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "先週",
-                  "reading": "せんしゅう",
-                  "role": "word",
-                  "vocabulary_slug": "senshuu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "忙しかった",
-                  "reading": "いそがしかった",
-                  "role": "word",
-                  "vocabulary_slug": "isogashii",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "今週",
-                  "reading": "こんしゅう",
-                  "role": "word",
-                  "vocabulary_slug": "konshuu",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "暇です",
-                  "reading": "ひまです",
-                  "role": "word",
-                  "vocabulary_slug": "hima",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "先[せん]週[しゅう]忙[いそが]しかったのに、今[こん]週[しゅう]は暇[ひま]です。",
               "kind": "other_grammar"
             }
           ]
@@ -254619,174 +254407,6 @@
                   "surface": "んです",
                   "reading": "んです",
                   "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "この町[まち]は静[しず]かである一[いっ]方[ぽう]で、不[ふ]便[べん]ですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "静かで",
-                  "reading": "しずかで",
-                  "role": "word",
-                  "vocabulary_slug": "shizuka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ある",
-                  "reading": "ある",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "不便です",
-                  "reading": "ふべんです",
-                  "role": "word",
-                  "vocabulary_slug": "fuben",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "静[しず]かな一[いっ]方[ぽう]で、この町[まち]は不[ふ]便[べん]なんですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "静かな",
-                  "reading": "しずかな",
-                  "role": "word",
-                  "vocabulary_slug": "shizuka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "不便な",
-                  "reading": "ふべんな",
-                  "role": "word",
-                  "vocabulary_slug": "fuben",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "んです",
-                  "reading": "んです",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
-                  "in_grammar": false
-                }
-              ]
-            },
-            {
-              "furigana": "静[しず]かな一[いっ]方[ぽう]で、この町[まち]は不[ふ]便[べん]ですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "静かな",
-                  "reading": "しずかな",
-                  "role": "word",
-                  "vocabulary_slug": "shizuka",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "一方で",
-                  "reading": "いっぽうで",
-                  "role": "other",
-                  "in_grammar": true
-                },
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "町",
-                  "reading": "まち",
-                  "role": "word",
-                  "vocabulary_slug": "machi-v",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "不便です",
-                  "reading": "ふべんです",
-                  "role": "word",
-                  "vocabulary_slug": "fuben",
                   "in_grammar": false
                 },
                 {
@@ -255142,16 +254762,16 @@
           ]
         },
         {
-          "japanese": "この映画は君にとって面白い。",
-          "english": "This movie is interesting to you.",
+          "japanese": "この映画は私にとって面白い。",
+          "english": "This movie is interesting to me.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "kono",
             "eiga",
-            "kimi",
+            "watashi",
             "omoshiroi"
           ],
-          "furigana": "この映[えい]画[が]は君[きみ]にとって面[おも]白[しろ]い。",
+          "furigana": "この映[えい]画[が]は私[わたし]にとって面[おも]白[しろ]い。",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -255164,7 +254784,7 @@
               "end": 4
             },
             {
-              "vocabulary_slug": "kimi",
+              "vocabulary_slug": "watashi",
               "start": 5,
               "end": 6
             },
@@ -255201,10 +254821,10 @@
               "in_grammar": false
             },
             {
-              "surface": "君",
-              "reading": "きみ",
+              "surface": "私",
+              "reading": "わたし",
               "role": "word",
-              "vocabulary_slug": "kimi",
+              "vocabulary_slug": "watashi",
               "in_grammar": false
             },
             {
@@ -255223,14 +254843,14 @@
           ],
           "build_alternates": [
             {
-              "furigana": "君[きみ]にとって、この映[えい]画[が]は面[おも]白[しろ]い。",
+              "furigana": "私[わたし]にとって、この映[えい]画[が]は面[おも]白[しろ]い。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "君",
-                  "reading": "きみ",
+                  "surface": "私",
+                  "reading": "わたし",
                   "role": "word",
-                  "vocabulary_slug": "kimi",
+                  "vocabulary_slug": "watashi",
                   "in_grammar": false
                 },
                 {
@@ -265043,16 +264663,17 @@
           ]
         },
         {
-          "japanese": "店に行った。ところが、財布を忘れた。",
-          "english": "I went to the shop. But then I realized I'd forgotten my wallet.",
+          "japanese": "店に行った。ところが、財布を忘れていた。",
+          "english": "I went to the shop. However, I had forgotten my wallet.",
           "sort_order": 6,
           "vocabulary_slugs": [
             "mise",
             "iku-v",
             "saifu",
-            "wasureru"
+            "wasureru",
+            "iru-exist"
           ],
-          "furigana": "店[みせ]に行[い]った。ところが、財[さい]布[ふ]を忘[わす]れた。",
+          "furigana": "店[みせ]に行[い]った。ところが、財[さい]布[ふ]を忘[わす]れていた。",
           "word_spans": [
             {
               "vocabulary_slug": "mise",
@@ -265075,7 +264696,14 @@
               "vocabulary_slug": "wasureru",
               "start": 14,
               "end": 17,
-              "surface_form": "忘れた",
+              "surface_form": "忘れて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 17,
+              "end": 19,
+              "surface_form": "いた",
               "inflection": "ta"
             }
           ],
@@ -265125,16 +264753,23 @@
               "in_grammar": false
             },
             {
-              "surface": "忘れた",
-              "reading": "わすれた",
+              "surface": "忘れて",
+              "reading": "わすれて",
               "role": "word",
               "vocabulary_slug": "wasureru",
+              "in_grammar": false
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "role": "word",
+              "vocabulary_slug": "iru-exist",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "店[みせ]へ行[い]った。ところが、財[さい]布[ふ]を忘[わす]れた。",
+              "furigana": "店[みせ]へ行[い]った。ところが、財[さい]布[ふ]を忘[わす]れていた。",
               "kind": "valid",
               "units": [
                 {
@@ -265177,10 +264812,17 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "忘れた",
-                  "reading": "わすれた",
+                  "surface": "忘れて",
+                  "reading": "わすれて",
                   "role": "word",
                   "vocabulary_slug": "wasureru",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "いた",
+                  "reading": "いた",
+                  "role": "word",
+                  "vocabulary_slug": "iru-exist",
                   "in_grammar": false
                 }
               ]

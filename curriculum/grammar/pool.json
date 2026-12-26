@@ -27110,15 +27110,15 @@
       "not limited to",
       "not only",
       "not just",
-      "not restricted to",
-      "including"
+      "not restricted to"
     ],
     "sentences": [
       {
-        "japanese": "日本に限らず、世界の人もラーメンが好きです。",
-        "english": "Not just in Japan — people all over the world like ramen.",
+        "japanese": "日本人に限らず、世界の人もラーメンが好きです。",
+        "english": "It's not just Japanese people: people all over the world like ramen.",
         "vocabulary_slugs": [
           "nihon",
+          "v-jin-4",
           "sekai",
           "hito",
           "raamen",
@@ -27260,13 +27260,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "ippou-de": {
@@ -27372,28 +27368,20 @@
         ]
       },
       {
-        "japanese": "姉は真面目な一方で、厳しいです。",
-        "english": "My older sister is serious, but on the other hand she's strict.",
+        "japanese": "姉は優しい一方で、厳しいです。",
+        "english": "My older sister is kind, but on the other hand she's strict.",
         "vocabulary_slugs": [
           "ane",
-          "majime",
+          "yasashii-n4",
           "kibishii"
         ],
         "alternates": [
           {
-            "japanese": "姉は真面目である一方で、厳しいです。",
+            "japanese": "私の姉は優しい一方で、厳しいです。",
             "kind": "valid"
           },
           {
-            "japanese": "私の姉は真面目な一方で、厳しいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "姉は真面目な一方で、厳しい人です。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "真面目な一方で、姉は厳しいです。",
+            "japanese": "優しい一方で、姉は厳しいです。",
             "kind": "valid"
           }
         ]
@@ -27419,22 +27407,6 @@
           {
             "japanese": "先週が忙しかったのに、今週は暇です。",
             "kind": "other_grammar"
-          },
-          {
-            "japanese": "私は先週は忙しかった一方で、今週は暇です。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は先週は忙しかったのに、今週は暇です。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "先週忙しかった一方で、今週は暇です。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "先週忙しかったのに、今週は暇です。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -27458,18 +27430,6 @@
           },
           {
             "japanese": "この町は静かである一方で、不便なんですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "この町は静かである一方で、不便ですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "静かな一方で、この町は不便なんですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "静かな一方で、この町は不便ですか。",
             "kind": "valid"
           }
         ]
@@ -27495,11 +27455,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nitotte": {
@@ -27528,17 +27484,17 @@
         ]
       },
       {
-        "japanese": "この映画は君にとって面白い。",
-        "english": "This movie is interesting to you.",
+        "japanese": "この映画は私にとって面白い。",
+        "english": "This movie is interesting to me.",
         "vocabulary_slugs": [
           "kono",
           "eiga",
-          "kimi",
+          "watashi",
           "omoshiroi"
         ],
         "alternates": [
           {
-            "japanese": "君にとって、この映画は面白い。",
+            "japanese": "私にとって、この映画は面白い。",
             "kind": "valid"
           }
         ]
@@ -27665,13 +27621,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nikanshite": {
@@ -29610,17 +29562,18 @@
         "alternates": []
       },
       {
-        "japanese": "店に行った。ところが、財布を忘れた。",
-        "english": "I went to the shop. But then I realized I'd forgotten my wallet.",
+        "japanese": "店に行った。ところが、財布を忘れていた。",
+        "english": "I went to the shop. However, I had forgotten my wallet.",
         "vocabulary_slugs": [
           "mise",
           "iku-v",
           "saifu",
-          "wasureru"
+          "wasureru",
+          "iru-exist"
         ],
         "alternates": [
           {
-            "japanese": "店へ行った。ところが、財布を忘れた。",
+            "japanese": "店へ行った。ところが、財布を忘れていた。",
             "kind": "valid"
           }
         ]
@@ -29663,13 +29616,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "soredemo": {
