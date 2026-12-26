@@ -3797,10 +3797,6 @@
           {
             "japanese": "あなたは何時まで会社にいますか。",
             "kind": "valid"
-          },
-          {
-            "japanese": "あなたは何時から会社にいますか。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -3828,18 +3824,22 @@
         ]
       },
       {
-        "japanese": "先週まで毎晩ビールを飲みました。",
-        "english": "Until last week, I drank beer every night.",
+        "japanese": "兄は朝までビールを飲みました。",
+        "english": "My older brother drank beer until morning.",
         "vocabulary_slugs": [
-          "senshuu",
-          "maiban",
+          "ani",
+          "asa",
           "biiru",
           "nomu-v"
         ],
         "alternates": [
           {
-            "japanese": "先週から毎晩ビールを飲みました。",
+            "japanese": "兄は朝からビールを飲みました。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄はビールを朝まで飲みました。",
+            "kind": "valid"
           }
         ]
       },
@@ -3863,10 +3863,6 @@
           {
             "japanese": "あなたはいつまでここにいますか。",
             "kind": "valid"
-          },
-          {
-            "japanese": "あなたはいつからここにいますか。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -3917,13 +3913,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "kara-because": {
