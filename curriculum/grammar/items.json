@@ -201123,43 +201123,60 @@
                   "in_grammar": true
                 }
               ]
+            },
+            {
+              "furigana": "会[かい]社[しゃ]の仕[し]事[ごと]が増[ふ]えている。",
+              "kind": "other_grammar"
             }
           ]
         },
         {
-          "japanese": "日が沈みつつある。",
-          "english": "The sun is going down.",
+          "japanese": "長い冬が終わりつつある。",
+          "english": "The long winter is coming to an end.",
           "sort_order": 3,
           "vocabulary_slugs": [
-            "hi-sun-v",
-            "shizumu"
+            "nagai-adj",
+            "fuyu",
+            "owaru"
           ],
-          "furigana": "日[ひ]が沈[しず]みつつある。",
+          "furigana": "長[なが]い冬[ふゆ]が終[お]わりつつある。",
           "word_spans": [
             {
-              "vocabulary_slug": "hi-sun-v",
+              "vocabulary_slug": "nagai-adj",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "shizumu",
+              "vocabulary_slug": "fuyu",
               "start": 2,
-              "end": 4,
-              "surface_form": "沈み",
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "owaru",
+              "start": 4,
+              "end": 7,
+              "surface_form": "終わり",
               "inflection": "stem"
             }
           ],
           "grammar_span": {
-            "start": 4,
-            "end": 8
+            "start": 7,
+            "end": 11
           },
           "register": "plain",
           "answer_units": [
             {
-              "surface": "日",
-              "reading": "ひ",
+              "surface": "長い",
+              "reading": "ながい",
               "role": "word",
-              "vocabulary_slug": "hi-sun-v",
+              "vocabulary_slug": "nagai-adj",
+              "in_grammar": false
+            },
+            {
+              "surface": "冬",
+              "reading": "ふゆ",
+              "role": "word",
+              "vocabulary_slug": "fuyu",
               "in_grammar": false
             },
             {
@@ -201169,10 +201186,10 @@
               "in_grammar": false
             },
             {
-              "surface": "沈み",
-              "reading": "しずみ",
+              "surface": "終わり",
+              "reading": "おわり",
               "role": "word",
-              "vocabulary_slug": "shizumu",
+              "vocabulary_slug": "owaru",
               "in_grammar": false
             },
             {
@@ -201184,14 +201201,21 @@
           ],
           "build_alternates": [
             {
-              "furigana": "日[ひ]は沈[しず]みつつある。",
+              "furigana": "長[なが]い冬[ふゆ]は終[お]わりつつある。",
               "kind": "valid",
               "units": [
                 {
-                  "surface": "日",
-                  "reading": "ひ",
+                  "surface": "長い",
+                  "reading": "ながい",
                   "role": "word",
-                  "vocabulary_slug": "hi-sun-v",
+                  "vocabulary_slug": "nagai-adj",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "冬",
+                  "reading": "ふゆ",
+                  "role": "word",
+                  "vocabulary_slug": "fuyu",
                   "in_grammar": false
                 },
                 {
@@ -201201,10 +201225,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "沈み",
-                  "reading": "しずみ",
+                  "surface": "終わり",
+                  "reading": "おわり",
                   "role": "word",
-                  "vocabulary_slug": "shizumu",
+                  "vocabulary_slug": "owaru",
                   "in_grammar": false
                 },
                 {
@@ -201729,26 +201753,26 @@
           ]
         },
         {
-          "japanese": "雪が溶けつつあるのを見ました。",
-          "english": "I watched the snow melting away.",
+          "japanese": "火が消えつつあるのを見ました。",
+          "english": "I saw that the fire was going out.",
           "sort_order": 7,
           "vocabulary_slugs": [
-            "yuki",
-            "tokeru",
+            "v-hi",
+            "v-kieru",
             "miru-v"
           ],
-          "furigana": "雪[ゆき]が溶[と]けつつあるのを見[み]ました。",
+          "furigana": "火[ひ]が消[き]えつつあるのを見[み]ました。",
           "word_spans": [
             {
-              "vocabulary_slug": "yuki",
+              "vocabulary_slug": "v-hi",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "tokeru",
+              "vocabulary_slug": "v-kieru",
               "start": 2,
               "end": 4,
-              "surface_form": "溶け",
+              "surface_form": "消え",
               "inflection": "stem"
             },
             {
@@ -201766,10 +201790,10 @@
           "register": "polite",
           "answer_units": [
             {
-              "surface": "雪",
-              "reading": "ゆき",
+              "surface": "火",
+              "reading": "ひ",
               "role": "word",
-              "vocabulary_slug": "yuki",
+              "vocabulary_slug": "v-hi",
               "in_grammar": false
             },
             {
@@ -201779,10 +201803,10 @@
               "in_grammar": false
             },
             {
-              "surface": "溶け",
-              "reading": "とけ",
+              "surface": "消え",
+              "reading": "きえ",
               "role": "word",
-              "vocabulary_slug": "tokeru",
+              "vocabulary_slug": "v-kieru",
               "in_grammar": false
             },
             {
@@ -201813,7 +201837,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]は雪[ゆき]が溶[と]けつつあるのを見[み]ました。",
+              "furigana": "私[わたし]は火[ひ]が消[き]えつつあるのを見[み]ました。",
               "kind": "valid",
               "units": [
                 {
@@ -201829,10 +201853,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "雪",
-                  "reading": "ゆき",
+                  "surface": "火",
+                  "reading": "ひ",
                   "role": "word",
-                  "vocabulary_slug": "yuki",
+                  "vocabulary_slug": "v-hi",
                   "in_grammar": false
                 },
                 {
@@ -201842,10 +201866,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "溶け",
-                  "reading": "とけ",
+                  "surface": "消え",
+                  "reading": "きえ",
                   "role": "word",
-                  "vocabulary_slug": "tokeru",
+                  "vocabulary_slug": "v-kieru",
                   "in_grammar": false
                 },
                 {
