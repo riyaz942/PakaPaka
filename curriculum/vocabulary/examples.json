@@ -20388,38 +20388,36 @@
   "minna": {
     "example_sentences": [
       {
-        "japanese": "みんなが公園で遊ぶ。",
-        "english": "Everyone plays at the park.",
+        "japanese": "みんな、おはよう！",
+        "english": "Good morning, everyone!",
         "vocabulary_slugs": [
           "minna",
-          "kouen",
-          "asobu"
+          "ohayou"
         ]
       },
       {
-        "japanese": "友達がみんなに話す。",
-        "english": "My friend talks to everyone.",
+        "japanese": "今日はみんなで食べませんか？",
+        "english": "Why don't we all eat together today?",
         "vocabulary_slugs": [
-          "tomodachi",
+          "kyou",
           "minna",
-          "hanasu-v"
+          "taberu"
         ]
       },
       {
-        "japanese": "明日みんなで海に行く。",
-        "english": "Tomorrow everyone is going to the sea together.",
+        "japanese": "みんなタバコをやめました。",
+        "english": "Everyone quit smoking.",
         "vocabulary_slugs": [
-          "ashita",
           "minna",
-          "umi",
-          "iku-v"
+          "v-tabako",
+          "v-yameru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "miokuru": {
@@ -24581,30 +24579,29 @@
         ]
       },
       {
-        "japanese": "週末、おばあさんと映画を見ます。",
-        "english": "On the weekend, I watch a movie with my grandmother.",
+        "japanese": "おばあさんのかばんはこれですか？",
+        "english": "Is this your bag, Grandma?",
         "vocabulary_slugs": [
-          "shuumatsu",
           "obaasan",
-          "eiga",
-          "miru-v"
+          "kaban",
+          "kore"
         ]
       },
       {
-        "japanese": "おばあさんは明日家に来ます。",
-        "english": "Grandmother is coming to our house tomorrow.",
+        "japanese": "来週、おばあさんと日本へ行きます。",
+        "english": "Next week I'm going to Japan with my grandmother.",
         "vocabulary_slugs": [
+          "raishuu",
           "obaasan",
-          "ashita",
-          "ie",
-          "kuru-v"
+          "nihon",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oboeru": {
@@ -24962,20 +24959,20 @@
         ]
       },
       {
-        "japanese": "明日、おじいさんの家に行く。",
-        "english": "Tomorrow I'm going to grandfather's house.",
+        "japanese": "おじいさんのラジオはちょっとうるさいです。",
+        "english": "Grandfather's radio is a bit loud.",
         "vocabulary_slugs": [
-          "ashita",
           "ojiisan",
-          "ie",
-          "iku-v"
+          "rajio",
+          "chotto",
+          "v-urusai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "okaasan": {
@@ -26307,37 +26304,37 @@
   "otona": {
     "example_sentences": [
       {
-        "japanese": "彼女は大人です。",
-        "english": "She is an adult.",
+        "japanese": "こんにちは。大人の人はいますか？",
+        "english": "Hello. Is there an adult here?",
         "vocabulary_slugs": [
-          "kanojo",
-          "otona"
+          "konnichiwa",
+          "otona",
+          "hito",
+          "iru-exist"
         ]
       },
       {
-        "japanese": "大人はお酒を飲みます。",
-        "english": "Adults drink alcohol.",
+        "japanese": "ここは大人のレストランです。",
+        "english": "This is a restaurant for grown-ups.",
         "vocabulary_slugs": [
+          "koko",
           "otona",
-          "osake",
-          "nomu-v"
+          "resutoran"
         ]
       },
       {
-        "japanese": "大人と子供が公園に行きます。",
-        "english": "Adults and children go to the park.",
+        "japanese": "大人も間違えます。",
+        "english": "Adults make mistakes too.",
         "vocabulary_slugs": [
           "otona",
-          "kodomo-v",
-          "kouen",
-          "iku-v"
+          "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otosu": {
@@ -37102,38 +37099,38 @@
   "watashitachi": {
     "example_sentences": [
       {
-        "japanese": "私たちは映画を見ます。",
-        "english": "We watch movies.",
+        "japanese": "私たちのテーブルはどれですか？",
+        "english": "Which table is ours?",
         "vocabulary_slugs": [
           "watashitachi",
-          "eiga",
-          "miru-v"
+          "teeburu",
+          "dore"
         ]
       },
       {
-        "japanese": "私たちは明日学校に行きます。",
-        "english": "We're going to school tomorrow.",
+        "japanese": "私たちは毎週、日本語で話します。",
+        "english": "We talk in Japanese every week.",
         "vocabulary_slugs": [
           "watashitachi",
-          "ashita",
-          "gakkou-v",
-          "iku-v"
+          "maishuu",
+          "nihongo",
+          "hanasu-v"
         ]
       },
       {
-        "japanese": "私たちは一緒に遊びます。",
-        "english": "We play together.",
+        "japanese": "ごめんなさい。私たちが間違えました。",
+        "english": "Sorry. We're the ones who made the mistake.",
         "vocabulary_slugs": [
+          "gomennasai",
           "watashitachi",
-          "v-issho",
-          "asobu"
+          "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "watasu": {
@@ -37746,19 +37743,21 @@
         ]
       },
       {
-        "japanese": "写真を八つ見ました。",
-        "english": "I looked at eight photos.",
+        "japanese": "このレストランはテーブルが八つあります。",
+        "english": "This restaurant has eight tables.",
         "vocabulary_slugs": [
-          "shashin",
+          "kono",
+          "resutoran",
+          "teeburu",
           "yattsu",
-          "miru-v"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yobu": {
@@ -38226,27 +38225,28 @@
         ]
       },
       {
-        "japanese": "八日待ちます。",
-        "english": "I'll wait eight days.",
+        "japanese": "八日の何時に来ますか？",
+        "english": "What time are you coming on the 8th?",
         "vocabulary_slugs": [
           "youka",
-          "matsu"
+          "nannji",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "八日に映画を見ます。",
-        "english": "I'll watch a movie on the 8th.",
+        "japanese": "時間は八日で十分ですか？",
+        "english": "Is eight days enough time?",
         "vocabulary_slugs": [
+          "jikan",
           "youka",
-          "eiga",
-          "miru-v"
+          "juubun"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "youshoku": {
@@ -41310,44 +41310,39 @@
   "nyuugaku-suru": {
     "example_sentences": [
       {
-        "japanese": "妹は春にこの学校に入学する。",
-        "english": "My younger sister starts at this school in spring.",
+        "japanese": "入学する人はこちらへどうぞ。",
+        "english": "If you're starting school here, this way, please.",
         "vocabulary_slugs": [
-          "imouto",
-          "haru",
-          "kono",
-          "gakkou-v",
+          "nyuugaku-suru",
+          "hito",
+          "kochira",
+          "douzo"
+        ]
+      },
+      {
+        "japanese": "あの学生は今年入学しました。",
+        "english": "That student started school this year.",
+        "vocabulary_slugs": [
+          "ano",
+          "gakusei",
+          "kotoshi",
           "nyuugaku-suru"
         ]
       },
       {
-        "japanese": "入学したばかりの学生は、まだ教室の場所が分からない。",
-        "english": "Students who just started don't know where the classrooms are yet.",
+        "japanese": "来年、日本で入学します。",
+        "english": "I'm starting school in Japan next year.",
         "vocabulary_slugs": [
-          "nyuugaku-suru",
-          "gakusei",
-          "mada",
-          "kyoushitsu",
-          "basho",
-          "wakaru"
-        ]
-      },
-      {
-        "japanese": "大学に入学するために、週末も図書館で勉強した。",
-        "english": "I studied at the library even on weekends to get into university.",
-        "vocabulary_slugs": [
-          "daigaku",
-          "nyuugaku-suru",
-          "shuumatsu",
-          "toshokan",
-          "benkyou-suru"
+          "rainen",
+          "nihon",
+          "nyuugaku-suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shiken-o-ukeru": {
@@ -49403,6 +49398,81 @@
           "v-teepu",
           "nihongo",
           "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-anohito": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、あの人の名前が分かりません。",
+        "english": "Sorry, I don't know that person's name.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-anohito",
+          "namae",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "あの人は先生ではありません。学生です。",
+        "english": "That person isn't a teacher. They're a student.",
+        "vocabulary_slugs": [
+          "v-anohito",
+          "sensei",
+          "gakusei"
+        ]
+      },
+      {
+        "japanese": "あの人は毎日このホテルに来ます。",
+        "english": "That person comes to this hotel every day.",
+        "vocabulary_slugs": [
+          "v-anohito",
+          "mainichi",
+          "kono",
+          "hoteru",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-san-4": {
+    "example_sentences": [
+      {
+        "japanese": "もしもし、田中さんですか？",
+        "english": "Hello, is this Mr. Tanaka?",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "v-san-4"
+        ]
+      },
+      {
+        "japanese": "トムさん、お茶をどうぞ。",
+        "english": "Tom, please have some tea.",
+        "vocabulary_slugs": [
+          "v-san-4",
+          "ocha",
+          "douzo"
+        ]
+      },
+      {
+        "japanese": "山田さんは今どこにいますか？",
+        "english": "Where is Ms. Yamada right now?",
+        "vocabulary_slugs": [
+          "v-san-4",
+          "ima",
+          "doko",
+          "iru-exist"
         ]
       }
     ],
