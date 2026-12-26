@@ -4395,36 +4395,38 @@
   "doa": {
     "example_sentences": [
       {
-        "japanese": "ドアを開けます。",
-        "english": "I open the door.",
+        "japanese": "あれはトイレのドアではありません。",
+        "english": "That's not the bathroom door over there.",
         "vocabulary_slugs": [
-          "doa",
-          "akeru"
+          "are",
+          "toire",
+          "doa"
         ]
       },
       {
-        "japanese": "そのドアを閉めます。",
-        "english": "I close that door.",
+        "japanese": "レストランのドアはこれです。",
+        "english": "This is the door to the restaurant.",
         "vocabulary_slugs": [
-          "sono",
+          "resutoran",
           "doa",
-          "shimeru"
+          "kore"
         ]
       },
       {
-        "japanese": "部屋のドアから入ります。",
-        "english": "I go in through the room's door.",
+        "japanese": "「それは何ですか」「ドアのカメラです」",
+        "english": "\"What's that?\" \"It's the door camera.\"",
         "vocabulary_slugs": [
-          "heya",
+          "sore",
+          "nan",
           "doa",
-          "hairu-v"
+          "kamera"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dochira": {
@@ -4763,27 +4765,29 @@
         ]
       },
       {
-        "japanese": "彼はどうも忙しいらしい。",
-        "english": "He seems to be busy somehow.",
+        "japanese": "「かばん、これですか」「あ、どうも」",
+        "english": "\"Is this your bag?\" \"Oh, thanks.\"",
         "vocabulary_slugs": [
-          "kare",
-          "doumo",
-          "isogashii"
+          "kaban",
+          "kore",
+          "doumo"
         ]
       },
       {
-        "japanese": "手紙、どうもありがとう。",
-        "english": "Thanks so much for the letter.",
+        "japanese": "どうもすみません。あなたのパンですか。",
+        "english": "I'm so sorry. Is this your bread?",
         "vocabulary_slugs": [
-          "tegami",
-          "doumo"
+          "doumo",
+          "sumimasen",
+          "anata",
+          "pan"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doushite": {
@@ -13189,28 +13193,29 @@
         ]
       },
       {
-        "japanese": "デパートでカメラを買いました。",
-        "english": "I bought a camera at the department store.",
+        "japanese": "あれはテレビのカメラですか。",
+        "english": "Is that a TV camera over there?",
         "vocabulary_slugs": [
-          "depaato",
-          "kamera",
-          "kau-v"
+          "are",
+          "terebi",
+          "kamera"
         ]
       },
       {
-        "japanese": "今日、カメラを使います。",
-        "english": "I'll use the camera today.",
+        "japanese": "「それはペンですか」「いいえ、カメラです」",
+        "english": "\"Is that a pen?\" \"No, it's a camera.\"",
         "vocabulary_slugs": [
-          "kyou",
-          "kamera",
-          "tsukau"
+          "sore",
+          "pen",
+          "iie",
+          "kamera"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kami-hair": {
@@ -16587,12 +16592,11 @@
   "konbanwa": {
     "example_sentences": [
       {
-        "japanese": "こんばんは。今日は忙しかったです。",
-        "english": "Good evening. Today was busy.",
+        "japanese": "「はい」「こんばんは、田中です」",
+        "english": "\"Yes?\" \"Good evening, it's Tanaka.\"",
         "vocabulary_slugs": [
-          "konbanwa",
-          "kyou",
-          "isogashii"
+          "hai",
+          "konbanwa"
         ]
       },
       {
@@ -16604,19 +16608,19 @@
         ]
       },
       {
-        "japanese": "彼女はこんばんはと言いました。",
-        "english": "She said good evening.",
+        "japanese": "こんばんは。すみません、トイレは？",
+        "english": "Good evening. Sorry, where's the restroom?",
         "vocabulary_slugs": [
           "konbanwa",
-          "kanojo",
-          "iu-v"
+          "sumimasen",
+          "toire"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "konbini": {
@@ -24118,37 +24122,37 @@
   "nooto": {
     "example_sentences": [
       {
-        "japanese": "私はノートを買います。",
-        "english": "I buy a notebook.",
+        "japanese": "「何のノートですか」「日本語のノートです」",
+        "english": "\"What's that notebook for?\" \"It's for Japanese.\"",
         "vocabulary_slugs": [
+          "nan",
+          "nooto",
+          "nihongo"
+        ]
+      },
+      {
+        "japanese": "それは私のノートです。",
+        "english": "That's my notebook.",
+        "vocabulary_slugs": [
+          "sore",
           "watashi",
-          "nooto",
-          "kau-v"
+          "nooto"
         ]
       },
       {
-        "japanese": "彼女はノートに書きます。",
-        "english": "She writes in a notebook.",
+        "japanese": "あれは学生のノートです。",
+        "english": "That notebook over there is a student's.",
         "vocabulary_slugs": [
-          "kanojo",
-          "nooto",
-          "kaku"
-        ]
-      },
-      {
-        "japanese": "このノートは安いです。",
-        "english": "This notebook is cheap.",
-        "vocabulary_slugs": [
-          "kono",
-          "nooto",
-          "yasui-adj"
+          "are",
+          "gakusei",
+          "nooto"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "noreru": {
@@ -24691,37 +24695,37 @@
   "ohayou": {
     "example_sentences": [
       {
-        "japanese": "おはよう、お父さん。",
-        "english": "Good morning, Dad.",
+        "japanese": "おはよう。コーヒーですか。",
+        "english": "Morning. Coffee?",
         "vocabulary_slugs": [
           "ohayou",
-          "otousan"
+          "koohii"
         ]
       },
       {
-        "japanese": "毎朝、母におはようと言います。",
-        "english": "Every morning I say good morning to my mother.",
+        "japanese": "おはよう。これ、あなたのノートですか。",
+        "english": "Good morning. Is this your notebook?",
         "vocabulary_slugs": [
-          "maiasa",
-          "haha",
           "ohayou",
-          "iu-v"
+          "kore",
+          "anata",
+          "nooto"
         ]
       },
       {
-        "japanese": "友達はおはようと言いませんでした。",
-        "english": "My friend didn't say good morning.",
+        "japanese": "おはよう、山田さん。はい、水です。",
+        "english": "Good morning, Yamada. Here's some water.",
         "vocabulary_slugs": [
-          "tomodachi",
           "ohayou",
-          "iu-v"
+          "hai",
+          "mizu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oikakeru": {
@@ -27135,37 +27139,37 @@
   "resutoran": {
     "example_sentences": [
       {
-        "japanese": "明日レストランに行きます。",
-        "english": "I'm going to a restaurant tomorrow.",
+        "japanese": "すみません、レストランはあれですか。",
+        "english": "Excuse me, is that the restaurant over there?",
         "vocabulary_slugs": [
-          "ashita",
+          "sumimasen",
           "resutoran",
-          "iku-v"
+          "are"
         ]
       },
       {
-        "japanese": "このレストランはおいしいです。",
-        "english": "This restaurant is delicious.",
+        "japanese": "レストランの名前は何ですか。",
+        "english": "What's the restaurant called?",
         "vocabulary_slugs": [
-          "kono",
           "resutoran",
-          "oishii"
+          "namae",
+          "nan"
         ]
       },
       {
-        "japanese": "友達とレストランで食べます。",
-        "english": "I eat at a restaurant with a friend.",
+        "japanese": "これはレストランのパンです。",
+        "english": "This bread is from the restaurant.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "kore",
           "resutoran",
-          "taberu"
+          "pan"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "rippa": {
@@ -33473,36 +33477,39 @@
   "teeburu": {
     "example_sentences": [
       {
-        "japanese": "このテーブルは高いです。",
-        "english": "This table is expensive.",
+        "japanese": "すみません、私のテーブルはこれですか。",
+        "english": "Excuse me, is this my table?",
         "vocabulary_slugs": [
-          "kono",
+          "sumimasen",
+          "watashi",
           "teeburu",
-          "takai-adj"
+          "kore"
         ]
       },
       {
-        "japanese": "テーブルで朝ご飯を食べます。",
-        "english": "I eat breakfast at the table.",
+        "japanese": "テーブルの本は日本語ですか。",
+        "english": "Is the book on the table in Japanese?",
         "vocabulary_slugs": [
           "teeburu",
-          "asagohan",
-          "taberu"
+          "hon",
+          "nihongo"
         ]
       },
       {
-        "japanese": "部屋にテーブルがあります。",
-        "english": "There's a table in the room.",
+        "japanese": "それはテーブルではありません。私のかばんです。",
+        "english": "That's not a table. That's my bag.",
         "vocabulary_slugs": [
-          "heya",
-          "teeburu"
+          "sore",
+          "teeburu",
+          "watashi",
+          "kaban"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tegami": {
@@ -44952,41 +44959,37 @@
   "douzo": {
     "example_sentences": [
       {
-        "japanese": "「このペン、借りてもいいですか」「はい、どうぞ」",
-        "english": "\"May I borrow this pen?\" \"Sure, go ahead.\"",
+        "japanese": "トイレですか。どうぞ。",
+        "english": "The bathroom? Go right ahead.",
         "vocabulary_slugs": [
-          "kono",
-          "pen",
-          "kariru",
-          "hai",
+          "toire",
           "douzo"
         ]
       },
       {
-        "japanese": "エレベーターの前で、おばあさんに「どうぞ」と言いました。",
-        "english": "At the elevator, I said \"After you\" to an elderly woman.",
+        "japanese": "これはあなたのテーブルです。どうぞ。",
+        "english": "This is your table. Please, have a seat.",
         "vocabulary_slugs": [
-          "erebeetaa",
-          "mae",
-          "obaasan",
-          "douzo",
-          "iu-v"
+          "kore",
+          "anata",
+          "teeburu",
+          "douzo"
         ]
       },
       {
-        "japanese": "どうぞ、ゆっくり召し上がってください。",
-        "english": "Please, take your time and enjoy your meal.",
+        "japanese": "はじめまして、鈴木です。どうぞよろしく。",
+        "english": "Nice to meet you, I'm Suzuki. I look forward to getting to know you.",
         "vocabulary_slugs": [
+          "hajimemashite",
           "douzo",
-          "yukkuri",
-          "meshiagaru"
+          "yoroshiku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kamaimasen": {
