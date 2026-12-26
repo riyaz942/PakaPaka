@@ -24685,6 +24685,22 @@
           {
             "japanese": "お茶が熱いうちに飲んだ方がいいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "お茶を熱いうちに飲んだ方がいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お茶は熱いうちに飲んだ方がいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "熱いうちにお茶を飲んだ方がいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お茶を熱いうちに飲んだ方がいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -24707,6 +24723,10 @@
           },
           {
             "japanese": "私は名前を忘れないうちに書いた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "忘れないうちに私は名前を書いた。",
             "kind": "valid"
           }
         ]
@@ -24749,6 +24769,10 @@
           },
           {
             "japanese": "公園を暖かいうちに散歩しましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "暖かいうちに公園で散歩をしましょう。",
             "kind": "valid"
           }
         ]
@@ -24817,6 +24841,22 @@
           {
             "japanese": "子供の寝ている間に、ご飯を食べた。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は子供が寝ているうちにご飯を食べた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は子供が寝ている間にご飯を食べた。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "子供が寝ているうちに私はご飯を食べた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "子供が寝ている間に私はご飯を食べた。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -24863,6 +24903,10 @@
           {
             "japanese": "私は祖母が元気なうちに会いに行きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "祖母が元気なうちに私は会いに行きます。",
+            "kind": "valid"
           }
         ]
       },
@@ -24894,7 +24938,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tabi-ni": {
@@ -26650,6 +26698,10 @@
           {
             "japanese": "友達として手伝っています。",
             "kind": "valid"
+          },
+          {
+            "japanese": "友達として私は手伝っています。",
+            "kind": "valid"
           }
         ]
       },
@@ -26671,6 +26723,14 @@
           {
             "japanese": "私は病院で医者として働いています。",
             "kind": "valid"
+          },
+          {
+            "japanese": "病院で医者として働いています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "医者として私は病院で働いています。",
+            "kind": "valid"
           }
         ]
       },
@@ -26690,6 +26750,14 @@
           {
             "japanese": "今日、客として来ました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日私は客として来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は今日は客として来ました。",
+            "kind": "valid"
           }
         ]
       },
@@ -26705,6 +26773,14 @@
           {
             "japanese": "私は箱を椅子として使いました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "椅子として箱を使いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は椅子として箱を使いました。",
+            "kind": "valid"
           }
         ]
       },
@@ -26717,7 +26793,24 @@
           "sumu",
           "iru-exist"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私たちは家族として一緒に住んでいます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一緒に家族として住んでいます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私たちは一緒に家族として住んでいます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家族として私たちは一緒に住んでいます。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "先生として学生に説明しました。",
@@ -26730,6 +26823,30 @@
         "alternates": [
           {
             "japanese": "先生として学生に説明をしました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は先生として学生に説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学生に先生として説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生として私は学生に説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は先生として学生に説明をしました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は学生に先生として説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学生に先生として説明をしました。",
             "kind": "valid"
           }
         ]
@@ -26749,6 +26866,10 @@
           },
           {
             "japanese": "彼を友達として助けたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達として私は彼を助けたいです。",
             "kind": "valid"
           }
         ]
@@ -26777,6 +26898,14 @@
           {
             "japanese": "この部屋を教室として使いません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私たちはこの部屋を教室として使いません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "教室としてこの部屋を使いません。",
+            "kind": "valid"
           }
         ]
       }
@@ -26784,7 +26913,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nitsuite": {
