@@ -28390,6 +28390,10 @@
           {
             "japanese": "便利な一方で、値段は高いです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "便利である一方で、値段が高いです。",
+            "kind": "valid"
           }
         ]
       },
@@ -28440,6 +28444,14 @@
           {
             "japanese": "兄は料理が上手な一方で、妹は料理が下手です。",
             "kind": "valid"
+          },
+          {
+            "japanese": "兄は料理が上手である一方で、妹は下手です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は料理が上手である一方で、妹は料理が下手です。",
+            "kind": "valid"
           }
         ]
       },
@@ -28452,7 +28464,12 @@
           "yasui-adj",
           "kitanai"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "安い一方で、その店は汚いです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "姉は真面目な一方で、厳しいです。",
@@ -28462,7 +28479,24 @@
           "majime",
           "kibishii"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "姉は真面目である一方で、厳しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の姉は真面目な一方で、厳しいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "姉は真面目な一方で、厳しい人です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "真面目な一方で、姉は厳しいです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "先週は忙しかった一方で、今週は暇です。",
@@ -28476,6 +28510,30 @@
         "alternates": [
           {
             "japanese": "先週は忙しかったのに、今週は暇です。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "先週が忙しかった一方で、今週は暇です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先週が忙しかったのに、今週は暇です。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は先週は忙しかった一方で、今週は暇です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は先週は忙しかったのに、今週は暇です。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "先週忙しかった一方で、今週は暇です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先週忙しかったのに、今週は暇です。",
             "kind": "other_grammar"
           }
         ]
@@ -28493,6 +28551,26 @@
           {
             "japanese": "この町は静かな一方で、不便なのですか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この町は静かな一方で、不便ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この町は静かである一方で、不便なんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この町は静かである一方で、不便ですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "静かな一方で、この町は不便なんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "静かな一方で、この町は不便ですか。",
+            "kind": "valid"
           }
         ]
       },
@@ -28506,13 +28584,22 @@
           "totemo",
           "isogashii"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "面白い一方で、この仕事はとても忙しいです。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nitotte": {
@@ -28709,6 +28796,18 @@
           {
             "japanese": "交通について、色々な意見があります。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "交通に関する色々な意見があります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "交通に関して、意見が色々あります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "交通について、意見が色々あります。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -28732,6 +28831,62 @@
           },
           {
             "japanese": "会議で、部長は文化について質問をした。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "部長は会議で文化に関して質問した。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部長は会議で文化について質問した。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "会議で部長が文化に関して質問した。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議で部長が文化について質問した。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "部長は会議で文化に関して質問をした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部長は会議で文化について質問をした。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "会議で、部長が文化に関して質問をした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議で、部長が文化について質問をした。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "会議で、部長は文化に関する質問をした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部長は会議で文化に関する質問をした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議で、文化に関して部長が質問した。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会議で、文化について部長が質問した。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "部長が会議で文化に関して質問した。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部長が会議で文化について質問した。",
             "kind": "other_grammar"
           }
         ]
@@ -28797,6 +28952,30 @@
           {
             "japanese": "旅行について、何か質問がありますか。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "旅行に関する質問は何かありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "旅行に関して、質問は何かありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "旅行について、質問は何かありますか。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "何か旅行に関する質問はありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "何か旅行に関して質問はありますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "何か旅行について質問はありますか。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -28809,7 +28988,12 @@
           "kiji",
           "omoshiroi"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "日本文化に関する記事は面白いです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "天気に関するニュースを見ませんでした。",
@@ -28822,6 +29006,10 @@
         "alternates": [
           {
             "japanese": "私は天気に関するニュースを見ませんでした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "天気に関するニュースを見なかったです。",
             "kind": "valid"
           }
         ]
@@ -28848,6 +29036,30 @@
           {
             "japanese": "店の人に安全について話を聞きました。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は安全に関して店の人に話を聞きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は安全について店の人に話を聞きました。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は店の人に安全に関して話を聞きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は店の人に安全について話を聞きました。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "安全に関して、お店の人に話を聞きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "安全について、お店の人に話を聞きました。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -28866,7 +29078,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tte": {
@@ -29079,6 +29295,18 @@
           {
             "japanese": "弟ったら、傘をまた忘れたの？",
             "kind": "valid"
+          },
+          {
+            "japanese": "弟ってば、傘をまた忘れたの？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟ったら、また傘忘れたの？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "弟ってば、また傘忘れたの？",
+            "kind": "valid"
           }
         ]
       },
@@ -29098,6 +29326,26 @@
           },
           {
             "japanese": "兄ったら、全然話を聞かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄ってば、全然話を聞かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄ったら、人の話を全然聞かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄ったら、全然人の話を聞かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄ったら、全然話聞かない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄ってば、全然話聞かない。",
             "kind": "valid"
           }
         ]
@@ -29119,6 +29367,18 @@
           {
             "japanese": "彼ったら、宿題をいつも忘れる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼ってば、宿題をいつも忘れる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼ったら、いつも宿題忘れる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼ってば、いつも宿題忘れる。",
+            "kind": "valid"
           }
         ]
       },
@@ -29128,7 +29388,12 @@
         "vocabulary_slugs": [
           "wakaru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "分かったったら。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "要らないってば。",
@@ -29136,7 +29401,12 @@
         "vocabulary_slugs": [
           "iru-need"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "要らないったら。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "猫がまた私の魚を食べたってば。",
@@ -29155,6 +29425,34 @@
           },
           {
             "japanese": "猫が私の魚をまた食べたってば。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫がまた私の魚を食べたったら。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫がまた私の魚食べたってば。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "また猫が私の魚を食べたったら。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫が私の魚をまた食べたったら。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫がまた私の魚を食べたんだってば。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "また猫が私の魚を食べたんだってば。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "猫が私の魚をまた食べたんだってば。",
             "kind": "valid"
           }
         ]
@@ -29176,6 +29474,18 @@
           {
             "japanese": "母ってば、鍵をまた無くした。",
             "kind": "valid"
+          },
+          {
+            "japanese": "母ったら、鍵をまた無くした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母ってば、また鍵無くした。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "母ったら、また鍵無くした。",
+            "kind": "valid"
           }
         ]
       },
@@ -29186,7 +29496,16 @@
           "ima",
           "iku-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "今行くったら。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今行くんだってば。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "もう寝るってば。",
@@ -29195,13 +29514,26 @@
           "mou",
           "neru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "もう寝るったら。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "もう寝るんだってば。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ka-douka": {
@@ -30005,7 +30337,20 @@
           "kiken",
           "aru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "便利な反面、危険があります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "便利である反面、危険もあります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "便利である反面、危険があります。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "この部屋は明るい反面、夏は暑い。",
@@ -30020,6 +30365,22 @@
         "alternates": [
           {
             "japanese": "この部屋は明るい一方で、夏は暑い。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "この部屋は明るい反面、夏が暑い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この部屋は明るい一方で、夏が暑い。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "明るい反面、この部屋は夏は暑い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明るい一方で、この部屋は夏は暑い。",
             "kind": "other_grammar"
           }
         ]
@@ -30039,6 +30400,22 @@
           {
             "japanese": "この店の料理はおいしい一方で、値段が高い。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "この店は料理がおいしい反面、値段が高い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この店は料理がおいしい一方で、値段が高い。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "おいしい反面、この店の料理は値段が高い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "おいしい一方で、この店の料理は値段が高い。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -30052,7 +30429,16 @@
           "hito",
           "ooi"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "この町は便利である反面、人が多い。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "便利な反面、この町は人が多い。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "彼は日本語を話すのが上手な反面、書くのが苦手だ。",
@@ -30073,6 +30459,30 @@
           {
             "japanese": "彼は日本語を話すのが上手な反面、書くのは苦手だ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼は日本語を話すのが上手である反面、書くのが苦手だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は日本語を話すのが上手である一方で、書くのが苦手だ。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "彼は日本語を話すことが上手な反面、書くことが苦手だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は日本語を話すことが上手な一方で、書くことが苦手だ。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "彼は日本語を話すのが上手な反面、日本語を書くのが苦手だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼は日本語を話すのが上手な一方で、日本語を書くのが苦手だ。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -30086,7 +30496,12 @@
           "yoku",
           "taberu"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "お酒を飲まない反面、彼女はよく食べる。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "彼の仕事は忙しい反面、楽しい。",
@@ -30097,7 +30512,12 @@
           "isogashii",
           "tanoshii"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "忙しい反面、彼の仕事は楽しい。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "一人で住むのは自由な反面、寂しくないですか。",
@@ -30108,7 +30528,36 @@
           "jiyuu",
           "sabishii"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "一人で住むのは自由である反面、寂しくないですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一人で住むのは自由な反面、寂しくありませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一人で住むことは自由な反面、寂しくないですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一人で住むのは自由である反面、寂しくありませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "一人で住むことは自由な反面、寂しくありませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "自由な反面、一人で住むのは寂しくないですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "自由な反面、一人で住むのは寂しくありませんか。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "その旅行は楽しかった反面、大変だった。",
@@ -30119,7 +30568,16 @@
           "tanoshii",
           "taihen"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "その旅行は楽しかった反面、大変でもあった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "楽しかった反面、その旅行は大変だった。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "子供はかわいい反面、育てるのが難しい。",
@@ -30130,13 +30588,26 @@
           "sodateru",
           "muzukashii"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "子供はかわいい反面、育てることが難しい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "かわいい反面、子供は育てるのが難しい。",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tokoroga": {
