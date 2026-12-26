@@ -11946,6 +11946,14 @@
           {
             "japanese": "早く帰ったほうがいいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは早く帰ったほうがいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは早く帰ったほうがいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -11960,6 +11968,10 @@
           {
             "japanese": "薬を飲んだほうがいいよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは薬を飲んだほうがいい。",
+            "kind": "valid"
           }
         ]
       },
@@ -11972,6 +11984,14 @@
         "alternates": [
           {
             "japanese": "行かないほうがいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは行かないほうがいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは行かないほうがいいですよ。",
             "kind": "valid"
           }
         ]
@@ -11995,6 +12015,18 @@
           {
             "japanese": "病院へ行ったほうがいいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは病院に行ったほうがいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは病院に行ったほうがいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは病院へ行ったほうがいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -12010,6 +12042,18 @@
           {
             "japanese": "そのビールを飲まないほうがいいですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "そのビールは飲まないほうがいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "そのビールは飲まないほうがいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたはそのビールを飲まないほうがいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -12023,6 +12067,22 @@
         "alternates": [
           {
             "japanese": "今日は泳がないほうがいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日泳がないほうがいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日泳がないほうがいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは今日泳がないほうがいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは今日は泳がないほうがいいですよ。",
             "kind": "valid"
           }
         ]
@@ -12039,6 +12099,14 @@
           {
             "japanese": "地図を持って行ったほうがいいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは地図を持って行ったほうがいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは地図を持って行ったほうがいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -12048,6 +12116,12 @@
         "vocabulary_slugs": [
           "sensei",
           "kiku-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は先生に聞いたほうがいいですか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -12063,6 +12137,10 @@
           {
             "japanese": "食べる前に手を洗ったほうがいいですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは食べる前に手を洗ったほうがいいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -12077,6 +12155,10 @@
           {
             "japanese": "会議に遅れないほうがいいですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたは会議に遅れないほうがいいです。",
+            "kind": "valid"
           }
         ]
       }
@@ -12084,7 +12166,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "deshou": {
@@ -12160,6 +12246,12 @@
           "kinou",
           "eiga",
           "omoshiroi"
+        ],
+        "alternates": [
+          {
+            "japanese": "昨日の映画、面白かったでしょう？",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -12170,6 +12262,12 @@
           "hoteru",
           "eki",
           "tooi"
+        ],
+        "alternates": [
+          {
+            "japanese": "駅からあのホテルは遠いでしょうか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -12179,6 +12277,12 @@
           "kono",
           "chizu",
           "benri"
+        ],
+        "alternates": [
+          {
+            "japanese": "この地図、便利でしょう？",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -12213,7 +12317,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "mada-teinai": {
