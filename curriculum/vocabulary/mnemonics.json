@@ -4246,12 +4246,13 @@
     }
   },
   "kimi": {
-    "meaning_mnemonic": "The <kanji>mister</kanji> kanji and the word <vocabulary>you (familiar)</vocabulary> are exactly the same character, so they mean exactly the same thing.",
-    "reading_mnemonic": "The official, mouth still hanging open mid-order, jabs a finger at your chest and barks <reading>きみ</reading>, like <reading>key, me</reading>, demanding the office key from <vocabulary form=\"君\">you</vocabulary>.",
+    "meaning_mnemonic": "The <kanji form=\"君\">you</kanji> kanji and the <vocabulary form=\"君\">you (familiar)</vocabulary> word are exactly the same, so they mean the same thing.",
+    "reading_mnemonic": "The town official is locked out of his office, and he does not know the name of the clerk who has the key. He points at the clerk and shouts <reading>'key, me'</reading>, so <reading>きみ</reading> is how he says <vocabulary form=\"君\">you (familiar)</vocabulary>.",
+    "description": "A casual word for a friend, a partner, or someone younger or lower in rank. It sounds rude to a boss, a teacher or a stranger, so use the person's name instead. It is very common in song lyrics.",
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "6",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "kimochi": {
@@ -10779,6 +10780,41 @@
   "v-kai-4": {
     "meaning_mnemonic": "Nothing is added to the <kanji form=\"会\">meet</kanji> kanji to make this word. When people meet, that event is a <vocabulary form=\"会\">meeting</vocabulary>.",
     "description": "By itself this word usually means an organized gathering, such as a party or a club event. An office meeting normally uses a longer word that starts with this kanji.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kaiwa": {
+    "meaning_mnemonic": "If you <kanji form=\"話\">talk</kanji> in an empty room, nobody answers. <kanji form=\"会\">Meet</kanji> somebody first, and the same words become a <vocabulary form=\"会話\">conversation</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-daiji": {
+    "meaning_mnemonic": "You can let a small matter drop, but you hold on to a <kanji form=\"大\">big</kanji> <kanji form=\"事\">matter</kanji> because it is <vocabulary form=\"大事\">important</vocabulary>. Put な after this word when a noun follows it.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kenbutsu": {
+    "meaning_mnemonic": "You walk right up to famous <kanji form=\"物\">things</kanji>, only to <kanji form=\"見\">see</kanji> them, and then you walk to the next one. A whole day of that is <vocabulary form=\"見物\">sightseeing</vocabulary>.",
+    "description": "Not only for tourists. Watching a festival, a parade or even a street argument from the side also counts, as long as you look on and do not take part.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-karera": {
+    "meaning_mnemonic": "One man on the road with an animal hide is only <kanji form=\"彼\">he</kanji>. Add ら, and his whole group walks beside him, so now you say <vocabulary form=\"彼ら\">they</vocabulary>.",
+    "reading_mnemonic": "The wet hide is too heavy for one man, so the group lifts it and chants <reading>'carry, rah'</reading> at every step. Everyone on the road hears <reading>かれら</reading> and knows that <vocabulary form=\"彼ら\">they</vocabulary> are coming.",
+    "description": "Only for two or more people. English \"they\" can also mean things, or one person, but this word cannot.",
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "6",
