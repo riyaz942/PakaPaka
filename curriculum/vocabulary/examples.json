@@ -2769,12 +2769,13 @@
         ]
       },
       {
-        "japanese": "私の髪は茶色です。",
-        "english": "My hair is brown.",
+        "japanese": "入口は、あの茶色のドアです。",
+        "english": "The entrance is that brown door over there.",
         "vocabulary_slugs": [
-          "watashi",
-          "kami-hair",
-          "chairo"
+          "iriguchi",
+          "ano",
+          "chairo",
+          "doa"
         ]
       },
       {
@@ -2788,9 +2789,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chawan": {
@@ -3574,12 +3575,12 @@
   "daidokoro": {
     "example_sentences": [
       {
-        "japanese": "私は台所に入ります。",
-        "english": "I go into the kitchen.",
+        "japanese": "台所の電気が切れました。",
+        "english": "The kitchen light burned out.",
         "vocabulary_slugs": [
-          "watashi",
           "daidokoro",
-          "hairu-v"
+          "denki",
+          "v-kireru"
         ]
       },
       {
@@ -3592,19 +3593,20 @@
         ]
       },
       {
-        "japanese": "台所の窓を開けます。",
-        "english": "I open the kitchen window.",
+        "japanese": "りんごは台所のテーブルにありますよ。",
+        "english": "The apples are on the kitchen table.",
         "vocabulary_slugs": [
+          "v-ringo",
           "daidokoro",
-          "mado",
-          "akeru"
+          "teeburu",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "daigaku": {
@@ -10884,13 +10886,13 @@
   "iro": {
     "example_sentences": [
       {
-        "japanese": "この服の色はいいです。",
-        "english": "This color of clothes is nice.",
+        "japanese": "すみません、かばんの色が違います。",
+        "english": "Excuse me, the bag is the wrong color.",
         "vocabulary_slugs": [
-          "kono",
-          "fuku",
+          "sumimasen",
+          "kaban",
           "iro",
-          "ii"
+          "v-chigau"
         ]
       },
       {
@@ -10903,19 +10905,19 @@
         ]
       },
       {
-        "japanese": "空の色を見ます。",
-        "english": "I'm looking at the color of the sky.",
+        "japanese": "お茶の色が変わりました。",
+        "english": "The tea has changed color.",
         "vocabulary_slugs": [
-          "sora",
+          "ocha",
           "iro",
-          "miru-v"
+          "kawaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "iroiro": {
@@ -11037,29 +11039,31 @@
         ]
       },
       {
-        "japanese": "医者は今、忙しいです。",
-        "english": "The doctor is busy right now.",
+        "japanese": "医者と話して、タバコをやめました。",
+        "english": "I talked with my doctor and quit smoking.",
         "vocabulary_slugs": [
           "isha",
-          "ima",
-          "isogashii"
+          "hanasu-v",
+          "v-tabako",
+          "v-yameru"
         ]
       },
       {
-        "japanese": "友達と一緒に医者を待ちます。",
-        "english": "I'll wait for the doctor with my friend.",
+        "japanese": "赤ちゃんのことで、医者に電話をしました。",
+        "english": "I called the doctor about the baby.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "v-issho",
+          "akachan",
+          "koto",
           "isha",
-          "matsu"
+          "denwa",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "isogashii": {
@@ -18763,29 +18767,29 @@
         ]
       },
       {
-        "japanese": "兄弟と一緒に映画を見る。",
-        "english": "I watch a movie with my siblings.",
+        "japanese": "兄弟はいますか。",
+        "english": "Do you have any brothers or sisters?",
         "vocabulary_slugs": [
           "kyoudai",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "iru-exist"
         ]
       },
       {
-        "japanese": "週末に兄弟と遊ぶ。",
-        "english": "I hang out with my siblings on the weekend.",
+        "japanese": "兄弟みんなで、父にカメラを買いました。",
+        "english": "All of us siblings got together and bought our father a camera.",
         "vocabulary_slugs": [
-          "shuumatsu",
           "kyoudai",
-          "asobu"
+          "minna",
+          "chichi",
+          "kamera",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kyoukasho": {
@@ -20633,12 +20637,12 @@
   "mise": {
     "example_sentences": [
       {
-        "japanese": "この店は安いです。",
-        "english": "This shop is cheap.",
+        "japanese": "あの店は何時までですか。",
+        "english": "How late is that shop open?",
         "vocabulary_slugs": [
-          "kono",
+          "ano",
           "mise",
-          "yasui-adj"
+          "nannji"
         ]
       },
       {
@@ -20652,21 +20656,22 @@
         ]
       },
       {
-        "japanese": "明日、友達とあの店に行きます。",
-        "english": "Tomorrow I'm going to that shop with a friend.",
+        "japanese": "この店はビールがないので、コンビニに行きましょう。",
+        "english": "This shop doesn't have beer, so let's go to a convenience store.",
         "vocabulary_slugs": [
-          "ashita",
-          "tomodachi",
-          "ano",
+          "kono",
           "mise",
+          "biiru",
+          "v-nai-2",
+          "konbini",
           "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "miseru": {
@@ -26384,12 +26389,12 @@
         ]
       },
       {
-        "japanese": "男の子が公園で遊びます。",
-        "english": "The boy plays in the park.",
+        "japanese": "姉の赤ちゃんは男の子です。",
+        "english": "My older sister's baby is a boy.",
         "vocabulary_slugs": [
-          "otokonoko",
-          "kouen",
-          "asobu"
+          "ane",
+          "akachan",
+          "otokonoko"
         ]
       },
       {
@@ -26403,9 +26408,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otona": {
@@ -26567,12 +26572,14 @@
         ]
       },
       {
-        "japanese": "弟と公園に行きます。",
-        "english": "I go to the park with my younger brother.",
+        "japanese": "弟は朝ご飯にパンを五つ食べました。",
+        "english": "My younger brother ate five pieces of bread for breakfast.",
         "vocabulary_slugs": [
           "otouto",
-          "kouen",
-          "iku-v"
+          "asagohan",
+          "pan",
+          "itsutsu",
+          "taberu"
         ]
       },
       {
@@ -26587,9 +26594,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otsuri": {
@@ -34457,38 +34464,39 @@
   "tokoro": {
     "example_sentences": [
       {
-        "japanese": "ここは静かな所です。",
-        "english": "This is a quiet place.",
+        "japanese": "ここはいい所ですね。",
+        "english": "This is a nice place, isn't it?",
         "vocabulary_slugs": [
           "koko",
-          "shizuka",
+          "ii",
           "tokoro"
         ]
       },
       {
-        "japanese": "私は静かな所が好きです。",
-        "english": "I like quiet places.",
+        "japanese": "あなたの国はどんな所ですか。",
+        "english": "What is your country like?",
         "vocabulary_slugs": [
-          "watashi",
-          "shizuka",
+          "anata",
+          "v-kuni",
+          "donna",
+          "tokoro"
+        ]
+      },
+      {
+        "japanese": "日曜日は、おばあさんの所に行きましょう。",
+        "english": "Let's go to Grandma's place on Sunday.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "obaasan",
           "tokoro",
-          "suki"
-        ]
-      },
-      {
-        "japanese": "あそこは有名な所です。",
-        "english": "That place over there is famous.",
-        "vocabulary_slugs": [
-          "asoko",
-          "yuumei",
-          "tokoro"
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tokui": {
@@ -52690,6 +52698,46 @@
           "pan",
           "hitotsu",
           "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-otoko": {
+    "example_sentences": [
+      {
+        "japanese": "ドアの外に男が一人いました。",
+        "english": "There was a man outside the door.",
+        "vocabulary_slugs": [
+          "doa",
+          "soto",
+          "v-otoko",
+          "v-hitori",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "これは男の名前ですよ。",
+        "english": "This is a man's name, you know.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-otoko",
+          "namae"
+        ]
+      },
+      {
+        "japanese": "男三人でパーティーに行きました。",
+        "english": "The three of us guys went to a party.",
+        "vocabulary_slugs": [
+          "v-otoko",
+          "san-v",
+          "nin-counter",
+          "v-paatii",
+          "iku-v"
         ]
       }
     ],
