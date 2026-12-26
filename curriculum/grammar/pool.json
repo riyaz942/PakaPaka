@@ -24308,10 +24308,6 @@
             "kind": "valid"
           },
           {
-            "japanese": "新聞によると、明日雨です。",
-            "kind": "valid"
-          },
-          {
             "japanese": "明日は、新聞によると、雨です。",
             "kind": "valid"
           }
@@ -24332,10 +24328,6 @@
           },
           {
             "japanese": "ラジオによると、今日は雪だそうです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "ラジオによると、今日雪です。",
             "kind": "valid"
           },
           {
@@ -24361,10 +24353,6 @@
           {
             "japanese": "友達の話によると、テストは来週だそうです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "友達の話によると、来週テストです。",
-            "kind": "valid"
           }
         ]
       },
@@ -24389,44 +24377,41 @@
         ]
       },
       {
-        "japanese": "医者によると、病気はすぐ治ります。",
-        "english": "According to the doctor, the illness will heal soon.",
+        "japanese": "地図によると、ここに橋はありません。",
+        "english": "According to the map, there is no bridge here.",
         "vocabulary_slugs": [
-          "isha",
-          "byouki",
-          "sugu",
-          "naoru"
+          "chizu",
+          "koko",
+          "hashi-bridge",
+          "aru"
         ],
         "alternates": [
           {
-            "japanese": "医者によれば、病気はすぐ治ります。",
+            "japanese": "地図によれば、ここに橋はありません。",
             "kind": "valid"
           },
           {
-            "japanese": "医者によると、病気はすぐ治るそうです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "医者によると、病気はすぐに治ります。",
+            "japanese": "地図によると、ここには橋がありません。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "友達によれば、彼は元気です。",
-        "english": "According to my friend, he's doing well.",
+        "japanese": "メールによれば、会議は午後に始まります。",
+        "english": "According to the email, the meeting starts in the afternoon.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "kare",
-          "genki"
+          "meeru",
+          "kaigi",
+          "gogo",
+          "hajimaru"
         ],
         "alternates": [
           {
-            "japanese": "友達によると、彼は元気です。",
+            "japanese": "メールによると、会議は午後に始まります。",
             "kind": "valid"
           },
           {
-            "japanese": "友達によれば、彼は元気だそうです。",
+            "japanese": "メールによれば、午後に会議が始まります。",
             "kind": "valid"
           }
         ]
@@ -24452,55 +24437,48 @@
         ]
       },
       {
-        "japanese": "母によると、その店はもうありません。",
-        "english": "According to my mother, that shop isn't there anymore.",
+        "japanese": "ニュースによると、昨日の夜、駅で火事がありました。",
+        "english": "According to the news, there was a fire at the station last night.",
         "vocabulary_slugs": [
-          "haha",
-          "sono",
-          "mise",
-          "mou",
+          "nyuusu",
+          "kinou",
+          "yoru",
+          "eki",
+          "v-kaji-2",
           "aru"
         ],
         "alternates": [
           {
-            "japanese": "母によれば、その店はもうありません。",
+            "japanese": "ニュースによれば、昨日の夜、駅で火事がありました。",
             "kind": "valid"
           },
           {
-            "japanese": "母によると、もうその店はありません。",
+            "japanese": "ニュースによると、昨日の夜、駅で火事があったそうです。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "姉によると、あのレストランは高くないです。",
-        "english": "According to my older sister, that restaurant isn't expensive.",
+        "japanese": "カレンダーによると、来週の月曜日は休みです。",
+        "english": "According to the calendar, Monday next week is a day off.",
         "vocabulary_slugs": [
-          "ane",
-          "ano",
-          "resutoran",
-          "takai-adj"
+          "v-karendaa",
+          "raishuu",
+          "getsuyoubi",
+          "v-yasumi"
         ],
         "alternates": [
           {
-            "japanese": "姉によると、あのレストランは高くありません。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "姉によれば、あのレストランは高くないです。",
+            "japanese": "カレンダーによれば、来週の月曜日は休みです。",
             "kind": "valid"
           }
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tame": {
