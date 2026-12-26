@@ -1140,35 +1140,36 @@
   "aru": {
     "example_sentences": [
       {
-        "japanese": "それはどこにありますか。",
-        "english": "Where is that?",
+        "japanese": "すみません、水はありますか。",
+        "english": "Excuse me, do you have any water?",
         "vocabulary_slugs": [
-          "sore",
-          "doko",
+          "sumimasen",
+          "mizu",
           "aru"
         ]
       },
       {
-        "japanese": "ここにはありません。",
-        "english": "It's not here.",
+        "japanese": "「お茶、ある？」「コーヒーはある」",
+        "english": "\"Is there any tea?\" \"There's coffee.\"",
         "vocabulary_slugs": [
-          "koko",
-          "aru"
+          "ocha",
+          "aru",
+          "koohii"
         ]
       },
       {
-        "japanese": "来月の十日に何がありますか。",
-        "english": "What's happening on the 10th next month?",
+        "japanese": "レストランのドアは二つあります。",
+        "english": "The restaurant has two doors.",
         "vocabulary_slugs": [
-          "raigetsu",
-          "tooka",
-          "nani",
+          "resutoran",
+          "doa",
+          "futatsu",
           "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -3295,37 +3296,40 @@
   "chotto": {
     "example_sentences": [
       {
-        "japanese": "ちょっと待って。",
-        "english": "Wait a second.",
+        "japanese": "お茶、ちょっとください。",
+        "english": "Just a little tea, please.",
         "vocabulary_slugs": [
+          "ocha",
           "chotto",
-          "matsu"
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "このコーヒーはちょっと熱いです。",
-        "english": "This coffee is a bit hot.",
+        "japanese": "「コーヒー、どうぞ」「すみません、コーヒーはちょっと…」",
+        "english": "\"Here, have some coffee.\" \"Sorry, coffee's a bit...\" (a soft way to say no)",
         "vocabulary_slugs": [
-          "kono",
           "koohii",
-          "chotto",
-          "atsui-obj"
+          "douzo",
+          "sumimasen",
+          "chotto"
         ]
       },
       {
-        "japanese": "今日はちょっと忙しいです。",
-        "english": "I'm a little busy today.",
+        "japanese": "ちょっとすみません、これはあなたのかばんですか。",
+        "english": "Excuse me a moment, is this your bag?",
         "vocabulary_slugs": [
-          "kyou",
           "chotto",
-          "isogashii"
+          "sumimasen",
+          "kore",
+          "anata",
+          "kaban"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chou": {
@@ -4467,36 +4471,37 @@
   "doko": {
     "example_sentences": [
       {
-        "japanese": "公園はどこですか？",
-        "english": "Where is the park?",
+        "japanese": "すみません、トイレはどこですか。",
+        "english": "Excuse me, where's the restroom?",
         "vocabulary_slugs": [
-          "kouen",
+          "sumimasen",
+          "toire",
           "doko"
         ]
       },
       {
-        "japanese": "どこでご飯を食べますか？",
-        "english": "Where do you eat?",
+        "japanese": "それはどこのパンですか。",
+        "english": "Where's that bread from?",
         "vocabulary_slugs": [
+          "sore",
           "doko",
-          "gohan",
-          "taberu"
+          "pan"
         ]
       },
       {
-        "japanese": "明日どこで会いますか？",
-        "english": "Where should we meet tomorrow?",
+        "japanese": "もしもし、山田さん、今どこ？",
+        "english": "Hello, Yamada? Where are you now?",
         "vocabulary_slugs": [
-          "ashita",
-          "doko",
-          "au"
+          "v-moshimoshi",
+          "ima",
+          "doko"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "donata": {
@@ -4618,11 +4623,13 @@
         ]
       },
       {
-        "japanese": "どれを買いますか。",
-        "english": "Which one will you buy?",
+        "japanese": "「すみません、あれください」「どれですか」",
+        "english": "\"Excuse me, that one, please.\" \"Which one?\"",
         "vocabulary_slugs": [
-          "dore",
-          "kau-v"
+          "sumimasen",
+          "are",
+          "v-kudasai",
+          "dore"
         ]
       },
       {
@@ -4635,9 +4642,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doro": {
@@ -10859,34 +10866,35 @@
   "iru-exist": {
     "example_sentences": [
       {
-        "japanese": "あなたはどこにいますか。",
-        "english": "Where are you?",
+        "japanese": "すみません、日本語の先生はいますか。",
+        "english": "Excuse me, is the Japanese teacher in?",
         "vocabulary_slugs": [
-          "anata",
-          "doko",
+          "sumimasen",
+          "nihongo",
+          "sensei",
           "iru-exist"
         ]
       },
       {
-        "japanese": "田中さんはここにいません。",
-        "english": "Tanaka isn't here.",
+        "japanese": "「ユキさん、いる？」「はい、どうぞ」",
+        "english": "\"Yuki, are you in there?\" \"Yes, come in.\"",
         "vocabulary_slugs": [
-          "koko",
-          "iru-exist"
+          "iru-exist",
+          "hai",
+          "douzo"
         ]
       },
       {
-        "japanese": "あそこに何がいましたか。",
-        "english": "What was that over there?",
+        "japanese": "田中さんはトイレです。鈴木さんはいます。",
+        "english": "Tanaka's in the restroom. Suzuki is here.",
         "vocabulary_slugs": [
-          "asoko",
-          "nani",
+          "toire",
           "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -16748,37 +16756,39 @@
   "kono": {
     "example_sentences": [
       {
-        "japanese": "この本は難しいです。",
-        "english": "This book is difficult.",
+        "japanese": "この人は私の先生です。",
+        "english": "This person is my teacher.",
         "vocabulary_slugs": [
           "kono",
-          "hon",
-          "muzukashii"
+          "hito",
+          "watashi",
+          "sensei"
         ]
       },
       {
-        "japanese": "この映画を見ます。",
-        "english": "I'll watch this movie.",
+        "japanese": "すみません、このかばんはいくらですか。",
+        "english": "Excuse me, how much is this bag?",
         "vocabulary_slugs": [
+          "sumimasen",
           "kono",
-          "eiga",
-          "miru-v"
+          "kaban",
+          "ikura"
         ]
       },
       {
-        "japanese": "このお茶はおいしいです。",
-        "english": "This tea is delicious.",
+        "japanese": "このカメラは日本のカメラではありません。",
+        "english": "This camera isn't a Japanese one.",
         "vocabulary_slugs": [
           "kono",
-          "ocha",
-          "oishii"
+          "kamera",
+          "nihon"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "konshuu": {
@@ -32221,11 +32231,11 @@
         ]
       },
       {
-        "japanese": "あなたはどうしますか。",
-        "english": "What about you? What will you do?",
+        "japanese": "じゃあ、私がする。",
+        "english": "I'll do it, then.",
         "vocabulary_slugs": [
-          "anata",
-          "dou",
+          "v-jaa",
+          "watashi",
           "suru"
         ]
       },
@@ -32239,7 +32249,7 @@
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
       "review_status": "draft"
     }
@@ -48424,6 +48434,117 @@
           "sumimasen",
           "pen",
           "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jaa": {
+    "example_sentences": [
+      {
+        "japanese": "「それは私のペンではありません」「じゃあ、先生のペンですか」",
+        "english": "\"That's not my pen.\" \"Then is it the teacher's?\"",
+        "vocabulary_slugs": [
+          "sore",
+          "watashi",
+          "pen",
+          "v-jaa",
+          "sensei"
+        ]
+      },
+      {
+        "japanese": "じゃあ、このパンください。",
+        "english": "I'll take this bread, then.",
+        "vocabulary_slugs": [
+          "v-jaa",
+          "kono",
+          "pan",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "じゃあ、さようなら。",
+        "english": "Well then, goodbye.",
+        "vocabulary_slugs": [
+          "v-jaa",
+          "sayounara"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-moshimoshi": {
+    "example_sentences": [
+      {
+        "japanese": "もしもし、先生ですか。学生の田中です。",
+        "english": "Hello, is that you, Professor? It's Tanaka, your student.",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "sensei",
+          "gakusei"
+        ]
+      },
+      {
+        "japanese": "もしもし、そこはレストランですか。",
+        "english": "Hello, is this the restaurant?",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "soko",
+          "resutoran"
+        ]
+      },
+      {
+        "japanese": "「もしもし」「山田さん、こんばんは。鈴木です」",
+        "english": "\"Hello?\" \"Good evening, Yamada. It's Suzuki.\"",
+        "vocabulary_slugs": [
+          "v-moshimoshi",
+          "konbanwa"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-daigakusei": {
+    "example_sentences": [
+      {
+        "japanese": "ユキさんは日本の大学生です。",
+        "english": "Yuki is a university student in Japan.",
+        "vocabulary_slugs": [
+          "nihon",
+          "v-daigakusei"
+        ]
+      },
+      {
+        "japanese": "「あの人は大学生ですか」「いいえ、先生です」",
+        "english": "\"Is that person a university student?\" \"No, that's the teacher.\"",
+        "vocabulary_slugs": [
+          "ano",
+          "hito",
+          "v-daigakusei",
+          "iie",
+          "sensei"
+        ]
+      },
+      {
+        "japanese": "これは大学生の日本語の本です。",
+        "english": "This is a Japanese book for university students.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-daigakusei",
+          "nihongo",
+          "hon"
         ]
       }
     ],
