@@ -36884,6 +36884,14 @@
           {
             "japanese": "飛行機が雪によって遅れました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "飛行機は雪によって遅れました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "飛行機は雪で遅れました。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -36899,6 +36907,26 @@
         "alternates": [
           {
             "japanese": "ビールの値段は店によって変わりますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店によって、ビールの値段は変わりますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ビールの値段が店によって変わりますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お店によって、ビールの値段が変わりますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お店によって、ビールの値段は変わりますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ビールの値段はお店によって変わりますか。",
             "kind": "valid"
           }
         ]
@@ -36923,6 +36951,14 @@
           {
             "japanese": "電車が台風によって止まった。",
             "kind": "valid"
+          },
+          {
+            "japanese": "電車は台風によって止まった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "電車は台風で止まった。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -36942,6 +36978,14 @@
           {
             "japanese": "彼女は祖母に育てられた。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "祖母によって彼女は育てられた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "祖母に彼女は育てられた。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -36960,6 +37004,14 @@
           },
           {
             "japanese": "人により意見が変わる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "人によって意見は変わる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "意見が人によって変わる。",
             "kind": "valid"
           }
         ]
@@ -37005,6 +37057,14 @@
           {
             "japanese": "話し合いで、新しい予定が決まった。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "新しい予定は話し合いによって決まった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "新しい予定は話し合いで決まった。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -37039,6 +37099,14 @@
           {
             "japanese": "この小説は若い女性により書かれた。",
             "kind": "valid"
+          },
+          {
+            "japanese": "若い女性によってこの小説は書かれた。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "若い女性によって、この小説が書かれた。",
+            "kind": "valid"
           }
         ]
       }
@@ -37046,7 +37114,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tsuide-ni": {
@@ -37070,6 +37142,38 @@
           {
             "japanese": "買い物のついでに、郵便局に行きました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "買い物するついでに、郵便局へ行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物するついでに、郵便局に行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、郵便局へ行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、郵便局に行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は買い物のついでに、郵便局へ行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は買い物のついでに、郵便局に行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "郵便局へ買い物のついでに行きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "郵便局に買い物のついでに行きました。",
+            "kind": "valid"
           }
         ]
       },
@@ -37085,6 +37189,14 @@
         "alternates": [
           {
             "japanese": "コンビニへ行くついでに、牛乳を買いましょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "牛乳をコンビニに行くついでに買いましょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "牛乳をコンビニへ行くついでに買いましょうか。",
             "kind": "valid"
           }
         ]
@@ -37110,6 +37222,30 @@
           {
             "japanese": "買い物のついでに、本を図書館に返す。",
             "kind": "valid"
+          },
+          {
+            "japanese": "買い物するついでに、図書館で本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、図書館で本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物するついでに、図書館に本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、図書館に本を返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "買い物をするついでに、本を図書館に返す。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "本を買い物のついでに図書館で返す。",
+            "kind": "valid"
           }
         ]
       },
@@ -37125,6 +37261,14 @@
         "alternates": [
           {
             "japanese": "台所の掃除をするついでに、冷蔵庫も洗う。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "台所の掃除のついでに、冷蔵庫も洗う。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は台所を掃除するついでに、冷蔵庫も洗う。",
             "kind": "valid"
           }
         ]
@@ -37147,6 +37291,14 @@
           {
             "japanese": "郵便局に行くついでに、お金を銀行で下ろす。",
             "kind": "valid"
+          },
+          {
+            "japanese": "郵便局へ行くついでに、お金を銀行で下ろす。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "郵便局に行くついでに、銀行からお金を下ろす。",
+            "kind": "valid"
           }
         ]
       },
@@ -37164,6 +37316,14 @@
           {
             "japanese": "会社から帰るついでに、野菜をスーパーで買う。",
             "kind": "valid"
+          },
+          {
+            "japanese": "会社から家に帰るついでに、スーパーで野菜を買う。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会社から家へ帰るついでに、スーパーで野菜を買う。",
+            "kind": "valid"
           }
         ]
       },
@@ -37179,6 +37339,30 @@
         "alternates": [
           {
             "japanese": "父は散歩をするついでに、パンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父は散歩のついでに、パンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "散歩するついでに、父はパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "散歩のついでに、父はパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "散歩をするついでに、父はパンを買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父はパンを散歩のついでに買いました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父はパンを散歩するついでに買いました。",
             "kind": "valid"
           }
         ]
@@ -37197,6 +37381,26 @@
           {
             "japanese": "私は友達に会うついでに、借りた本を返しました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "友達と会うついでに、借りた本を返しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "借りた本を友達に会うついでに返しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "借りた本を友達と会うついでに返しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達に会うついでに、借りていた本を返しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "友達と会うついでに、借りていた本を返しました。",
+            "kind": "valid"
           }
         ]
       },
@@ -37209,13 +37413,26 @@
           "watashi",
           "kureru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "お茶を入れるついでに、私のお茶も入れてくれる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お茶を入れるついでに、私にも入れてくれる？",
+            "kind": "valid"
+          }
+        ]
       }
     ],
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ue-de": {
@@ -37815,6 +38032,14 @@
           {
             "japanese": "会議の場所および会議の時間は、まだ決まっていません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "まだ会議の場所および時間は決まっていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "まだ会議の場所および時間が決まっていません。",
+            "kind": "valid"
           }
         ]
       },
@@ -37864,6 +38089,10 @@
           },
           {
             "japanese": "ここに住所および名前を書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "名前および住所は、ここに書きます。",
             "kind": "valid"
           }
         ]
@@ -37915,6 +38144,10 @@
           {
             "japanese": "ここにコートおよび荷物を置いてください。",
             "kind": "valid"
+          },
+          {
+            "japanese": "荷物およびコートを、ここに置いてください。",
+            "kind": "valid"
           }
         ]
       },
@@ -37939,6 +38172,18 @@
           },
           {
             "japanese": "図書館では、飲み物および食べ物は売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "図書館では、食べ物および飲み物は売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "飲み物および食べ物は、図書館では売っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "図書館は、食べ物および飲み物を売っていません。",
             "kind": "valid"
           }
         ]
@@ -37965,6 +38210,10 @@
           {
             "japanese": "日本の文化および日本の音楽に興味がありますか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "日本の文化および音楽に、興味はありますか。",
+            "kind": "valid"
           }
         ]
       },
@@ -37988,6 +38237,14 @@
           },
           {
             "japanese": "輸出および輸入は、去年増えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "去年は、輸出および輸入が増えました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "去年は、輸入および輸出が増えました。",
             "kind": "valid"
           }
         ]
@@ -38040,6 +38297,14 @@
           {
             "japanese": "車の値段および色を、店員が説明しました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "店員が、車の値段および色を説明しました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店員は、車の値段および色を説明しました。",
+            "kind": "valid"
           }
         ]
       }
@@ -38047,7 +38312,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ni-taishite": {
