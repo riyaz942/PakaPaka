@@ -10592,5 +10592,50 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-arigatougozaimasu": {
+    "meaning_mnemonic": "The <reading>alligator</reading> with your warm towel wants to <reading>go</reading>, but it lets out a <reading>sigh</reading>, because there is something it <reading>must</reading> say first. It bows low and says <reading>ありがとうございます</reading>, a very polite <vocabulary form=\"ありがとうございます\">thank you</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-sageru": {
+    "meaning_mnemonic": "The <kanji form=\"下\">down</kanji> kanji and the <vocabulary form=\"下げる\">to lower</vocabulary> word share one meaning. The げる at the end shows that a person does it: you take something and move it down.",
+    "reading_mnemonic": "You already know 下 is 「さ」 from 下がる, where a thing goes down by itself, so when you do it to the thing, <vocabulary form=\"下げる\">to lower</vocabulary> is <reading>さげる</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-toki": {
+    "meaning_mnemonic": "The <kanji form=\"時\">time</kanji> kanji and the <vocabulary form=\"時\">time</vocabulary> word are exactly the same, so they mean the same thing.",
+    "reading_mnemonic": "On the temple roof, a monk holds up one big toe, and the sun moves its shadow across the tiles. That toe is the <reading>toe key</reading>, <reading>とき</reading>, that tells the whole village the <vocabulary form=\"時\">time</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-chigau": {
+    "meaning_mnemonic": "The <kanji form=\"違\">differ</kanji> kanji and the <vocabulary form=\"違う\">to be different</vocabulary> word mean the same thing. An answer that is different from the right one is wrong, so the word covers that too.",
+    "reading_mnemonic": "A monkey walks past the leather strips on the riverbank and cries <reading>chee</reading> at the first, <reading>gah</reading> at the second and <reading>ooh</reading> at the third. No two strips match, so no two cries match, and <reading>ちがう</reading> means <vocabulary form=\"違う\">to be different</vocabulary>.",
+    "description": "Said on its own, it often corrects a wrong guess, like “no, that is not it”. It can sound blunt, so take care with people you do not know well.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-dareka": {
+    "meaning_mnemonic": "The <kanji form=\"誰\">who</kanji> kanji and the <vocabulary form=\"誰か\">someone</vocabulary> word point at the same person, the one you cannot name. The か at the end stops the question: a person is there, but you do not know which one.",
+    "reading_mnemonic": "The old bird is tired of asking who you mean, so it guesses a name: “<reading>Derek, ah</reading>?” Nobody here is called Derek, but from now on the bird says <reading>だれか</reading> for any <vocabulary form=\"誰か\">someone</vocabulary> it cannot name.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
