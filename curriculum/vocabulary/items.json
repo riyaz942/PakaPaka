@@ -54136,7 +54136,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -54212,43 +54212,40 @@
           "furigana": "出[で]口[ぐち]はこちらです。ここを上[のぼ]ってください。"
         },
         {
-          "japanese": "この大学の学生は二万人に上ります。",
-          "english": "This university has as many as twenty thousand students.",
+          "japanese": "お母さん、赤ちゃんがテーブルに上っていますよ。",
+          "english": "Mom, the baby has climbed up on the table!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kono",
-            "daigaku",
-            "gakusei",
-            "ni-v",
-            "man-v",
-            "nin-counter",
+            "okaasan",
+            "akachan",
+            "teeburu",
             "v-noboru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "okaasan",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "daigaku",
-              "start": 2,
               "end": 4
             },
             {
-              "vocabulary_slug": "gakusei",
+              "vocabulary_slug": "akachan",
               "start": 5,
-              "end": 7
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "teeburu",
+              "start": 10,
+              "end": 14
             },
             {
               "vocabulary_slug": "v-noboru",
-              "start": 12,
-              "end": 16,
-              "surface_form": "上ります",
-              "inflection": "masu"
+              "start": 15,
+              "end": 18,
+              "surface_form": "上って",
+              "inflection": "te"
             }
           ],
-          "furigana": "この大[だい]学[がく]の学[がく]生[せい]は二[に]万[まん]人[にん]に上[のぼ]ります。"
+          "furigana": "お母[かあ]さん、赤[あか]ちゃんがテーブルに上[のぼ]っていますよ。"
         }
       ],
       "level": 5
