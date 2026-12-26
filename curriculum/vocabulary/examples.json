@@ -45,26 +45,29 @@
         ]
       },
       {
-        "japanese": "あちらで待ちます。",
-        "english": "I'll wait over there.",
+        "japanese": "レストランはあちらです。どうぞ。",
+        "english": "The restaurant is over there. Please, go ahead.",
         "vocabulary_slugs": [
+          "resutoran",
           "achira",
-          "matsu"
+          "douzo"
         ]
       },
       {
-        "japanese": "あちらは海です。",
-        "english": "Over there is the sea.",
+        "japanese": "あちらのうるさい人は誰ですか。",
+        "english": "Who is that noisy person over there?",
         "vocabulary_slugs": [
           "achira",
-          "umi"
+          "v-urusai",
+          "hito",
+          "dare"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "aeru-potential": {
@@ -8234,12 +8237,13 @@
         ]
       },
       {
-        "japanese": "二十日に海へ行きます。",
-        "english": "I'm going to the sea on the 20th.",
+        "japanese": "今年は日本に二十日いました。",
+        "english": "I was in Japan for twenty days this year.",
         "vocabulary_slugs": [
+          "kotoshi",
+          "nihon",
           "hatsuka",
-          "umi",
-          "iku-v"
+          "iru-exist"
         ]
       },
       {
@@ -8253,9 +8257,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hayai-early": {
@@ -11347,27 +11351,30 @@
         ]
       },
       {
-        "japanese": "五日待ちます。",
-        "english": "I'll wait five days.",
+        "japanese": "四日ではありません。五日に行きます。",
+        "english": "It's not the 4th. I'm going on the 5th.",
         "vocabulary_slugs": [
+          "yokka",
           "itsuka",
-          "matsu"
+          "iku-v"
         ]
       },
       {
-        "japanese": "五日に友達と会います。",
-        "english": "I'll meet a friend on the 5th.",
+        "japanese": "毎日ノートを書きました。五日でやめました。",
+        "english": "I wrote in my notebook every day. I quit after five days.",
         "vocabulary_slugs": [
+          "mainichi",
+          "nooto",
+          "kaku",
           "itsuka",
-          "tomodachi",
-          "au"
+          "v-yameru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "itsumo": {
@@ -16186,12 +16193,13 @@
   "kochira": {
     "example_sentences": [
       {
-        "japanese": "こちらは私の友達です。",
-        "english": "This is my friend.",
+        "japanese": "こちらは私の日本語の先生です。",
+        "english": "This is my Japanese teacher.",
         "vocabulary_slugs": [
           "kochira",
           "watashi",
-          "tomodachi"
+          "nihongo",
+          "sensei"
         ]
       },
       {
@@ -16213,9 +16221,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kodomo-v": {
@@ -16418,20 +16426,22 @@
   "kokonoka": {
     "example_sentences": [
       {
-        "japanese": "九日に友達と会います。",
-        "english": "I'm meeting a friend on the 9th.",
+        "japanese": "九日のパーティーに来ませんか。",
+        "english": "Won't you come to the party on the 9th?",
         "vocabulary_slugs": [
           "kokonoka",
-          "tomodachi",
-          "au"
+          "v-paatii",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "九日待ちます。",
-        "english": "I'll wait nine days.",
+        "japanese": "この本を九日で書きました。",
+        "english": "I wrote this book in nine days.",
         "vocabulary_slugs": [
+          "kono",
+          "hon",
           "kokonoka",
-          "matsu"
+          "kaku"
         ]
       },
       {
@@ -16444,9 +16454,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kokonotsu": {
@@ -19351,30 +19361,31 @@
         ]
       },
       {
-        "japanese": "毎週友達と公園に行く。",
-        "english": "I go to the park with friends every week.",
+        "japanese": "そのレストランに毎週行きますか。",
+        "english": "Do you go to that restaurant every week?",
         "vocabulary_slugs": [
+          "sono",
+          "resutoran",
           "maishuu",
-          "tomodachi",
-          "kouen",
           "iku-v"
         ]
       },
       {
-        "japanese": "彼女は毎週お茶を飲む。",
-        "english": "She drinks tea every week.",
+        "japanese": "毎週、誰かが私の名前を間違えます。",
+        "english": "Every week, someone gets my name wrong.",
         "vocabulary_slugs": [
-          "kanojo",
           "maishuu",
-          "ocha",
-          "nomu-v"
+          "v-dareka",
+          "watashi",
+          "namae",
+          "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "maitsuki": {
@@ -20234,27 +20245,29 @@
         ]
       },
       {
-        "japanese": "三日待ちます。",
-        "english": "I'll wait three days.",
+        "japanese": "ホテルに三日いました。",
+        "english": "I was at the hotel for three days.",
         "vocabulary_slugs": [
+          "hoteru",
           "mikka",
-          "matsu"
+          "iru-exist"
         ]
       },
       {
-        "japanese": "三日、友達と遊びました。",
-        "english": "I played with a friend for three days.",
+        "japanese": "テレビは来月の三日に来ます。",
+        "english": "The TV is coming on the 3rd of next month.",
         "vocabulary_slugs": [
+          "terebi",
+          "raigetsu",
           "mikka",
-          "tomodachi",
-          "asobu"
+          "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mimawasu": {
@@ -21613,27 +21626,30 @@
         ]
       },
       {
-        "japanese": "六日に海に行きます。",
-        "english": "I'm going to the sea on the 6th.",
+        "japanese": "六日の何時に来ますか。",
+        "english": "What time are you coming on the 6th?",
         "vocabulary_slugs": [
           "muika",
-          "umi",
-          "iku-v"
+          "nannji",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "六日待ちました。",
-        "english": "I waited for six days.",
+        "japanese": "このパンは六日ここにありました。",
+        "english": "This bread was here for six days.",
         "vocabulary_slugs": [
+          "kono",
+          "pan",
           "muika",
-          "matsu"
+          "koko",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mukaeru": {
@@ -22657,28 +22673,30 @@
         ]
       },
       {
-        "japanese": "七日に友達と会います。",
-        "english": "I'm meeting a friend on the 7th.",
+        "japanese": "七日はだめです。十日に行きましょう。",
+        "english": "The 7th is no good. Let's go on the 10th.",
         "vocabulary_slugs": [
           "nanoka",
-          "tomodachi",
-          "au"
+          "v-dame",
+          "tooka",
+          "iku-v"
         ]
       },
       {
-        "japanese": "七日海へ行きました。",
-        "english": "I went to the sea for seven days.",
+        "japanese": "このホテルは七日でいくらですか。",
+        "english": "How much is this hotel for seven days?",
         "vocabulary_slugs": [
+          "kono",
+          "hoteru",
           "nanoka",
-          "umi",
-          "iku-v"
+          "ikura"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "naoru": {
@@ -31208,26 +31226,29 @@
         ]
       },
       {
-        "japanese": "そちらを見てください。",
-        "english": "Please look that way.",
+        "japanese": "もしもし、先生はそちらにいますか。",
+        "english": "Hello, is the teacher there?",
         "vocabulary_slugs": [
+          "v-moshimoshi",
+          "sensei",
           "sochira",
-          "miru-v"
+          "iru-exist"
         ]
       },
       {
-        "japanese": "そちらは寒いですか。",
-        "english": "Is it cold over there?",
+        "japanese": "そちらのカメラはいくらですか。",
+        "english": "How much is that camera there by you?",
         "vocabulary_slugs": [
           "sochira",
-          "samui"
+          "kamera",
+          "ikura"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sodateru": {
