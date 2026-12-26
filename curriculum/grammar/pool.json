@@ -29468,29 +29468,16 @@
         ]
       },
       {
-        "japanese": "地図を見ながら歩いたあげく、道が分からなくなりました。",
-        "english": "After walking while looking at the map, in the end I lost my way.",
+        "japanese": "地図を見ながらずっと歩いたあげく、道が分からなくなりました。",
+        "english": "After walking for ages while checking the map, I ended up losing my way.",
         "vocabulary_slugs": [
           "chizu",
           "miru-v",
+          "v-zutto",
           "aruku",
           "michi-v",
           "wakaru",
           "naru-become"
-        ],
-        "alternates": [
-          {
-            "japanese": "地図を見ながら歩いたあげくに、道が分からなくなりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は地図を見ながら歩いたあげく、道が分からなくなりました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "地図を見ながら歩いたあげく、私は道が分からなくなりました。",
-            "kind": "valid"
-          }
         ]
       },
       {
@@ -29519,13 +29506,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-6",
+      "generator_model": "codex",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wake": {
@@ -35194,35 +35177,14 @@
         ]
       },
       {
-        "japanese": "引っ越して以来、友達に会っていますか。",
-        "english": "Have you been seeing your friends since you moved?",
+        "japanese": "引っ越して以来、毎週友達に会っています。",
+        "english": "I've been seeing my friends every week since I moved.",
         "vocabulary_slugs": [
           "hikkosu",
+          "maishuu",
           "tomodachi",
           "au",
           "iru-exist"
-        ],
-        "alternates": [
-          {
-            "japanese": "引っ越して以来、友達と会っていますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは引っ越して以来、友達に会っていますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは引っ越して以来、友達と会っていますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "友達には引っ越して以来会っていますか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "引っ越して以来、あなたは友達に会っていますか。",
-            "kind": "valid"
-          }
         ]
       },
       {
@@ -35271,13 +35233,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-6",
+      "generator_model": "codex",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "hantai-ni": {

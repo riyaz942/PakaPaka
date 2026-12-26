@@ -1,12 +1,12 @@
 ---
-generator_model: sonnet-5
+generator_model: codex
 prompt_version: 2
 review_status: draft
 caution_notes:
-  - "In a retelling without brackets, keep the quoted words in plain form even in a polite sentence; politeness goes only on the final verb such as 言いました."
+  - "When you report a statement in your own words, use the plain form before と. The reporting verb can be polite, as in 言いました."
   - "In a retelling, a noun keeps its だ right before と, as in 先生だと言った."
   - "The person you speak to takes に, while the words themselves take と."
-  - "聞く with に means ask the person, while 聞く with から means hear it from the person."
+  - "With 聞く, に can mark the person you asked or the person you heard something from. Use から to make the source clear."
 related_grammar_slugs:
   - "ni-indirect"
   - "kara-from"
@@ -14,22 +14,22 @@ related_grammar_slugs:
   - "comparative-yori"
 ---
 
-Your phone buzzes. It's your mom, and she's talking fast. You hang up, and your roommate asks what she wanted. You don't need to act out the whole call. You just need to hand over her words, and Japanese has one small particle for that: と.
+You're writing a short account of a call with your mom. She had one piece of news for you. You can tell the story in two ways.
 
-Here is the call, repeated word for word:
+First, you write down her exact words.
 
 ```jp
-母は「明日帰るよ」と言った。
+母は「明日帰るよ」と言いました。
 ```
 
-*Mom said, "I'll be home tomorrow, you know."*
+*Mom said, "I'll be home tomorrow."*
 
-The brackets 「 」 hold her exact words, よ included. と closes the bracket and tells the listener "that was the thing she said". Then the verb 言う (to say) tells them what she did with those words.
+The brackets 「 」 hold her exact words, including the little よ she used to draw your attention to the news. The と just after the closing bracket marks what she said. The verb at the end tells you what she did. Here 言いました is the polite past form of 言う, *to say*. The plain past form is 言った.
 
-You can also retell it in your own sentence, with no brackets at all:
+Now you put the news in your own words.
 
 ```jp
-母は、明日帰ると言った。
+母は明日帰ると言いました。
 ```
 
 *Mom said she'd be home tomorrow.*
@@ -77,15 +77,23 @@ This one trips everyone up the first week, and it's normal: your English brain w
 
 ### Asking and writing
 
-言う is only one of the three verbs. 聞く works the same way, and in this slot it means *ask*:
+Earlier in the call, you asked your mom a question. To quote what you asked, put と after your words and finish with 聞いた, *I asked*.
 
 ```jp
-母に「晩ご飯は何」と聞いた。
+母に「明日帰る？」と聞いた。
 ```
 
-*I asked Mom, "What's for dinner?"*
+*I asked Mom, "Are you coming home tomorrow?"*
 
-There is no か and no question mark. The word 何 makes it a question, and the quote simply ends with と like any other. Be aware that 聞く also means *listen* or *hear*, so the surrounding words decide which one you get. A question word inside the quote is a strong hint that you are asking. In fast conversation you will also see the quote end in か, such as when you pass along a yes-or-no question, but for now the bare version above is the one to learn.
+You can also tell a friend what you asked in your own words. In this version, listen for か just before と.
+
+```jp
+母に明日帰るかと聞いた。
+```
+
+*I asked Mom if she'd be home tomorrow.*
+
+Read the ending in three pieces. The か in 明日帰るか gives you *whether she'll be home tomorrow*. Then と marks the question you're reporting, and 聞いた tells us you asked it.
 
 For written words, such as letters, notes and signs, use 書く:
 
@@ -137,21 +145,15 @@ You already know に for the person on the receiving end. Verbs of speaking have
 
 に points at Mom, the one who hears it. と points at what was said. Keep the two roles apart and you will never confuse them.
 
-The tricky case is 聞く. Its meaning changes with the particle you put on the person:
+With 聞く, the conversation matters. The short sentence 母に聞いた can mean *I asked Mom* or *I heard it from Mom*. If you're describing the question you put to her, に points to the person you asked. If you're passing along news, に can point to the person who gave you the news.
 
-```jp
-母に聞いた。
-```
-
-*I asked Mom.*
+To make the source clear, use から.
 
 ```jp
 母から聞いた。
 ```
 
 *I heard it from Mom.*
-
-に marks the one you asked. から (from) marks where the information came from, so this time you are the one receiving it. Same verb, opposite direction of travel. When a sentence is ambiguous at first glance, look at the particle on the person: に means you went to them, から means the information came to you from them.
 
 One more neighbour is よ, the tag for emphasis. In the very first example, よ lives inside the brackets, so it is part of what Mom said. Move it outside, as in 母は明日帰ると言ったよ, and now it is you adding the emphasis: "Mom did say she'd be home tomorrow, I'm telling you."
 

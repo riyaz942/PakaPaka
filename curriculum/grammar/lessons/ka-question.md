@@ -1,128 +1,107 @@
 ---
-generator_model: sonnet-5
+generator_model: codex
 prompt_version: 2
 review_status: draft
 caution_notes:
-  - "Put か only at the very end of the sentence, never in the middle."
-  - "Do not move the question word to the front the way English does; it stays where the answer would go."
-  - "Dropping か and ですか is casual speech, so keep ですか with strangers, shopkeepers and anyone senior."
-  - "A か right after 何 inside a sentence, as in 何か, usually means something, not a question."
+  - "For a polite question with です, add か right after です."
+  - "Put 何 where the answer would go. In 何ですか, read 何 as なん."
+  - "With someone you have just met, keep the full ending ですか."
 related_grammar_slugs:
   - "wa-topic"
   - "no-possessive"
   - "wo"
-  - "ni-direction"
 ---
 
-You're at a market stall. A small wooden object sits on the counter, you have no idea what it is, and the owner is already smiling at you. You point, and you need one sentence that gets you a price.
-
-Here it is.
+You're at a café. The server brings two cups and sets one in front of you. You ordered tea. Before you take a sip, you point to your cup and ask a very short question.
 
 ```jp
-これはいくらですか。
+お茶ですか。
 ```
 
-*How much is this?*
+*Is it tea?*
 
-Look at the very end. That small か is the whole trick. Everything before it is a plain statement: これはいくらです would mean 'This is how much.' Add か and the sentence turns into something you hand over for the other person to answer.
+The server smiles and answers.
 
-Out loud, your voice also lifts a little on か. But the か itself does the work, so you never have to rely on tone alone. That is a relief when you are nervous and your pitch is all over the place.
+```jp
+はい、お茶です。
+```
+
+*Yes, it's tea.*
+
+Listen for the last sound of your question. That little か is the only thing you need to add to お茶です to ask if you got the right drink.
 
 ## How it works
 
-The rule has one step: take a finished sentence and put か at the end. Nothing moves and nothing changes shape. English flips the order ('this is' becomes 'is this'). Japanese keeps the order exactly as it was.
-
-There is a reason for this. A Japanese sentence keeps its verdict for the last moment, so the listener holds everything in their head until the final word tells them what kind of sentence it was. か is that final word. It says: this was a thing to answer, not a thing to nod at.
-
-Quick gloss before we go on. です is the copula (the word that works like *is/am/are*), and in polite speech it sits at the end of the sentence. Because か comes after it, the polite question ending you will hear all day long is ですか. Watch the change as one single step.
+You already know how to say what something is with です. To turn that kind of statement into a polite question, leave the words in place and put か after です. Try it with the other cup.
 
 ```jp
-これは十です → これは十ですか。
+コーヒーです。
+コーヒーですか。
 ```
 
-*This is ten → Is this ten?*
+*It's coffee.*
+*Is it coffee?*
 
-That means every statement you can already build is also a question you can already build. Same words, same order, one extra syllable.
+In English, *it is* becomes *is it*. In Japanese you can say the whole statement, get to the end and decide to ask. Say the pair out loud. Let your voice rise a little on か the second time.
 
-Now the question words: 何, どこ, いつ, どれ, どなた, いくら and the rest of that family. They do not jump to the front the way *what* and *where* do in English. They stand exactly where the answer would stand, and か still closes the sentence.
+Now imagine you have no idea what's in the cup. A yes or a no won't help. You need the name of the drink.
 
 ```jp
-ここはどこですか。
+これは何ですか。
 ```
 
-*Where is this place?*
+*What is this?*
 
-The answer would simply take the spot of どこ. Nothing else in the sentence has to change.
+For now, take これは as a little unit meaning *as for this*. The last sound is *wa*, so the whole phrase sounds like *kore wa*. You'll get a closer look at は in the next lesson. The word for *what* is 何. In 何ですか, read it as なん.
 
-That gives you two kinds of question from one tool. Without a question word, you get a yes-or-no question: これは十ですか expects a yes or a no. With a question word, the listener fills in the missing piece instead.
-
-Sentences can also shrink to almost nothing. If the situation already tells everyone what you are talking about, Japanese happily drops the topic.
+Watch what happens when the server answers.
 
 ```jp
-どちらですか。
+これはお茶です。
 ```
 
-*Which way is it?*
+*This is tea.*
 
-Picture yourself standing in a hallway with a map in your hand. That one short sentence is complete, polite, and perfectly normal.
-
-One handy trick: when someone answers a どれですか by pointing, you can repeat the pointed-at word with か to check. これですか means 'This one?' It is the quickest way to confirm you understood.
-
-A note on punctuation. In careful written Japanese, a か sentence ends with 。 and not with ？. The question mark shows up mostly in casual writing, which is why you will only meet it in the casual section below.
+The answer お茶 goes right where 何 stood. That's a useful trick when you want to ask a question. Imagine the answer first. Which part do you need the other person to fill in?
 
 ## Rules and exceptions
 
-1. **か goes at the very end.** Putting it in the middle, as in `これか十です`, does not build a question. It breaks the sentence. (A か between two words can mean *or*, which is a story for a later lesson.)
-2. **One か per question.** The sentence is finished once, so it is marked once. Piling up extra か marks, as in `これは十ですかか`, only makes the sentence wrong.
-3. **ですか is the safe polite ending.** With a stranger, a shopkeeper, or anyone senior, keep ですか. A か stuck straight onto a blunt, plain ending can sound like a challenge, as if you were picking a fight.
-4. **The word order never flips.** Do not move the question word to the front to copy English. `何これは` is not how Japanese asks it; the question word stays in its slot.
+1. **Keep ですか together.** For the polite questions in this lesson, put か right after です. With a server or someone you've just met, this is a good ending to use.
+2. **Leave the question word in place.** In これは何ですか, the cup comes first. The word for *what* goes where the name of the drink would go.
+3. **Let the situation do some work.** When you're both looking at the same cup, you can leave out これは. You did that with your first question.
 
-> A か that sits right after 何 inside a sentence, as in 何か, usually means *something*, not a question. Sentence-final か asks. A か glued to a question word in the middle makes a vague 'some-thing' out of it. You will meet that properly later, so do not be surprised when you see it.
+You may see か between two choices. There it can mean *or*. Here we're listening for か at the end of a polite question.
 
-Here is the honest mess: the か you hear at the end of a sentence is not always a request for information. Sometimes it is a reaction, like 'Oh, is that so?' Context and tone decide, and that part you pick up from listening, not from rules.
+A small detail about writing can catch you out. Japanese questions with か often end in 。. You can tell it's a question even without a question mark.
 
 ## Casual speech
 
-With friends, Japanese drops both the polite です and the か. The voice rises at the end instead, and in writing that rise becomes ？. This is casual, so do not use it with someone you have just met.
+Your friend comes back to the table and points at the other cup. Listen to the difference between the way you asked the server and the way your friend might ask you.
 
 ```jp
-これは何？
-それはいくら？
+コーヒーですか。
+コーヒー？
 ```
 
-*What's this?*
-*How much is that?*
+*Is it coffee?*
+*Coffee?*
 
-Notice that the rising voice is now the whole signal. That is why a friend can ask with a single raised syllable, while a stranger would expect the full ですか.
-
-With a shopkeeper, dropping か and ですか makes you sound abrupt, even if you only meant to be quick. Save the short forms for people who already like you.
+With a close friend, you can drop the whole ending ですか and let your voice rise on the last word. In a message, a question mark helps your friend hear that rise.
 
 ## Contrast
 
-か and は meet in the same sentence all the time, and they never compete. は opens the sentence by saying what it is about. か closes it by saying it needs an answer. Take a statement and a question built from the same pieces.
+Try these two questions with the same cup in front of you.
 
 ```jp
-これは二つです。
-これは二つですか。
+これはお茶ですか。
+これは何ですか。
 ```
 
-*This is two.*
-*Is this two?*
+*Is this tea?*
+*What is this?*
 
-The only difference is the final か. Add it and the sentence flips from reporting to asking.
-
-の is the other sibling you know, and it does a different job entirely. の ties an owner to a thing, and when the thing is clear it can stand alone: あなたの means *yours*. か cannot link anything. It only closes. You can see all three in one sentence.
-
-```jp
-これはあなたのですか。
-```
-
-*Is this yours?*
-
-Here は sets the topic これ, の turns あなた into *yours*, and か closes the whole sentence. Each small word has its own place and its own job.
-
-One warning about あなた. Textbooks love it, but in real life people usually use the other person's name, and a bare あなた can sound pointed. It is fine for practice, and you will learn the more natural habits as you go.
+In the first, you have a guess. The server can answer はい or いいえ. In the second, you're asking the server to name the drink. Both questions end in ですか. The word just before that ending tells the server what kind of answer you need.
 
 ## Closing thought
 
-Add か to the end of any sentence, keep the order, and let the question word sit where the answer will go. That already lets you ask what, where, when, which, how many and how much. Hold onto this: soon you will learn を and に, and then you will be able to ask what someone does to what, and where they go, with か waiting at the end of those sentences too.
+Pick up something on your desk. If it's a pen, try ペンですか. Then imagine you've never seen one before. Point to it and ask これは何ですか. You've just asked two different questions with the same little ending.
