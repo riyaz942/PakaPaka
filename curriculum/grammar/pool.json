@@ -26929,6 +26929,14 @@
           {
             "japanese": "会社の仕事が増えている。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "会社では仕事が増えつつある。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "会社では仕事が増えている。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -26983,6 +26991,10 @@
           {
             "japanese": "私は日本語が上手になりつつあると思います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の日本語は上手になりつつあると思います。",
+            "kind": "valid"
           }
         ]
       },
@@ -26997,6 +27009,10 @@
         "alternates": [
           {
             "japanese": "森は無くなりつつあると聞きました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は森が無くなりつつあると聞きました。",
             "kind": "valid"
           }
         ]
@@ -27028,6 +27044,10 @@
           {
             "japanese": "母の病気が治りつつあるでしょうか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私の母の病気は治りつつあるでしょうか。",
+            "kind": "valid"
           }
         ]
       },
@@ -27045,6 +27065,14 @@
           {
             "japanese": "店が減りつつあるので、人が町に来ない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "店が減りつつあるので、町へ人が来ない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "店が減りつつあるので、人が町へ来ない。",
+            "kind": "valid"
           }
         ]
       }
@@ -27052,7 +27080,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ageku": {
