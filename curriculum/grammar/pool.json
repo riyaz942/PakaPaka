@@ -29006,14 +29006,6 @@
           {
             "japanese": "長い時間鍵を探したあげくに、見つかりませんでした。",
             "kind": "valid"
-          },
-          {
-            "japanese": "長い時間探したあげく、鍵は見つかりませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "長い時間探したあげく、鍵が見つかりませんでした。",
-            "kind": "valid"
           }
         ]
       },
@@ -29037,10 +29029,6 @@
           },
           {
             "japanese": "傘を探したあげく、私はバスに遅れました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は傘を探したあげくに、バスに遅れました。",
             "kind": "valid"
           }
         ]
@@ -29087,10 +29075,6 @@
           {
             "japanese": "雨の中待ったあげく、バスは来ませんでした。",
             "kind": "valid"
-          },
-          {
-            "japanese": "雨の中で待ったあげくに、バスが来ませんでした。",
-            "kind": "valid"
           }
         ]
       },
@@ -29114,26 +29098,6 @@
           },
           {
             "japanese": "何を買うかを長く悩んだあげく、何も買いませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "何を買うか長く悩んだあげく、私は何も買いませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は何を買うか長く悩んだあげく、何も買いませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "何を買うか長い間悩んだあげく、何も買いませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "長い間何を買うか悩んだあげく、何も買いませんでした。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "何を買うか長い時間悩んだあげく、何も買いませんでした。",
             "kind": "valid"
           }
         ]
@@ -29160,45 +29124,29 @@
           {
             "japanese": "色々な店を回ったあげく、私は最初の店で買いました。",
             "kind": "valid"
-          },
-          {
-            "japanese": "色々店を回ったあげく、最初の店で買いました。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "毎日練習したあげく、試験に落ちました。",
-        "english": "After practicing every day, in the end I failed the exam.",
+        "japanese": "けんかを繰り返したあげく、彼女と別れました。",
+        "english": "After fighting again and again, in the end I broke up with my girlfriend.",
         "vocabulary_slugs": [
-          "mainichi",
-          "renshuu-suru",
-          "shiken",
-          "ochiru"
+          "v-kenka-2",
+          "kurikaesu",
+          "kanojo",
+          "v-wakareru-2"
         ],
         "alternates": [
           {
-            "japanese": "毎日練習したあげくに、試験に落ちました。",
+            "japanese": "けんかを繰り返したあげくに、彼女と別れました。",
             "kind": "valid"
           },
           {
-            "japanese": "毎日練習をしたあげく、試験に落ちました。",
+            "japanese": "彼女とけんかを繰り返したあげく、別れました。",
             "kind": "valid"
           },
           {
-            "japanese": "私は毎日練習したあげく、試験に落ちました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "毎日練習したあげく、私は試験に落ちました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "毎日練習したあげく、試験に落ちてしまいました。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "毎日練習をしたあげくに、試験に落ちました。",
+            "japanese": "私はけんかを繰り返したあげく、彼女と別れました。",
             "kind": "valid"
           }
         ]
@@ -29250,10 +29198,6 @@
           {
             "japanese": "長い間考えたあげく、私は行きませんでした。",
             "kind": "valid"
-          },
-          {
-            "japanese": "長い間考えたあげくに、私は行きませんでした。",
-            "kind": "valid"
           }
         ]
       }
@@ -29261,11 +29205,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wake": {
@@ -29297,7 +29237,7 @@
       },
       {
         "japanese": "電車が遅れたわけだ。",
-        "english": "So the train was late — that's what happened.",
+        "english": "So that's why the train was late.",
         "vocabulary_slugs": [
           "densha",
           "okureru"
@@ -29387,18 +29327,6 @@
           {
             "japanese": "彼が日本に住んでいたから、日本語が上手なわけです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "彼は日本に住んでいましたから、日本語が上手なわけです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "日本に住んでいましたから、彼は日本語が上手なわけです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "日本に住んでいたから、彼の日本語は上手なわけです。",
-            "kind": "valid"
           }
         ]
       },
@@ -29422,14 +29350,6 @@
           },
           {
             "japanese": "毎日練習したから、あなたは上手になったわけだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "あなたは毎日練習をしたから、上手になったわけだ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "毎日練習していたから、上手になったわけだ。",
             "kind": "valid"
           }
         ]
@@ -29475,10 +29395,6 @@
           {
             "japanese": "窓を開けてあるから、部屋が寒いわけです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "窓を開けてありますから、部屋が寒いわけです。",
-            "kind": "valid"
           }
         ]
       }
@@ -29486,11 +29402,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "wakeganai": {
