@@ -836,14 +836,14 @@
           ]
         },
         {
-          "japanese": "すみません、トイレですか。",
-          "english": "Excuse me, is this the toilet?",
+          "japanese": "すみません、先生ですか。",
+          "english": "Excuse me, are you the teacher?",
           "sort_order": 3,
           "vocabulary_slugs": [
             "sumimasen",
-            "toire"
+            "sensei"
           ],
-          "furigana": "すみません、トイレですか。",
+          "furigana": "すみません、先[せん]生[せい]ですか。",
           "word_spans": [
             {
               "vocabulary_slug": "sumimasen",
@@ -851,14 +851,14 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "toire",
+              "vocabulary_slug": "sensei",
               "start": 6,
-              "end": 9
+              "end": 8
             }
           ],
           "grammar_span": {
-            "start": 11,
-            "end": 12
+            "start": 10,
+            "end": 11
           },
           "register": "polite",
           "answer_units": [
@@ -870,10 +870,10 @@
               "in_grammar": false
             },
             {
-              "surface": "トイレです",
-              "reading": "トイレです",
+              "surface": "先生です",
+              "reading": "せんせいです",
               "role": "word",
-              "vocabulary_slug": "toire",
+              "vocabulary_slug": "sensei",
               "in_grammar": false
             },
             {
@@ -881,84 +881,6 @@
               "reading": "か",
               "role": "other",
               "in_grammar": true
-            }
-          ],
-          "build_alternates": [
-            {
-              "furigana": "すみません、これはトイレですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "すみません",
-                  "reading": "すみません",
-                  "role": "word",
-                  "vocabulary_slug": "sumimasen",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "これ",
-                  "reading": "これ",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "トイレです",
-                  "reading": "トイレです",
-                  "role": "word",
-                  "vocabulary_slug": "toire",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "すみません、ここはトイレですか。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "すみません",
-                  "reading": "すみません",
-                  "role": "word",
-                  "vocabulary_slug": "sumimasen",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ここ",
-                  "reading": "ここ",
-                  "role": "other",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "は",
-                  "reading": "は",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "トイレです",
-                  "reading": "トイレです",
-                  "role": "word",
-                  "vocabulary_slug": "toire",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "other",
-                  "in_grammar": true
-                }
-              ]
             }
           ]
         },

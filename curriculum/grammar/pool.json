@@ -5317,22 +5317,13 @@
         ]
       },
       {
-        "japanese": "すみません、トイレですか。",
-        "english": "Excuse me, is this the toilet?",
+        "japanese": "すみません、先生ですか。",
+        "english": "Excuse me, are you the teacher?",
         "vocabulary_slugs": [
           "sumimasen",
-          "toire"
+          "sensei"
         ],
-        "alternates": [
-          {
-            "japanese": "すみません、これはトイレですか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "すみません、ここはトイレですか。",
-            "kind": "valid"
-          }
-        ]
+        "alternates": []
       },
       {
         "japanese": "日本語ですか。",
@@ -5417,11 +5408,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "te-kudasai": {
