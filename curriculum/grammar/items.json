@@ -220284,17 +220284,16 @@
           ]
         },
         {
-          "japanese": "雪が降っています。そのため、バスは遅れますか。",
-          "english": "It's snowing. Will the bus be late because of that?",
+          "japanese": "雪が降りました。そのため、バスが来ませんでした。",
+          "english": "It snowed. Because of that, the bus didn't come.",
           "sort_order": 6,
           "vocabulary_slugs": [
             "yuki",
             "furu-rain",
-            "iru-exist",
             "basu",
-            "okureru"
+            "kuru-v"
           ],
-          "furigana": "雪[ゆき]が降[ふ]っています。そのため、バスは遅[おく]れますか。",
+          "furigana": "雪[ゆき]が降[ふ]りました。そのため、バスが来[き]ませんでした。",
           "word_spans": [
             {
               "vocabulary_slug": "yuki",
@@ -220304,33 +220303,26 @@
             {
               "vocabulary_slug": "furu-rain",
               "start": 2,
-              "end": 5,
-              "surface_form": "降って",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "iru-exist",
-              "start": 5,
-              "end": 8,
-              "surface_form": "います",
+              "end": 7,
+              "surface_form": "降りました",
               "inflection": "masu"
             },
             {
               "vocabulary_slug": "basu",
-              "start": 14,
-              "end": 16
+              "start": 13,
+              "end": 15
             },
             {
-              "vocabulary_slug": "okureru",
-              "start": 17,
-              "end": 21,
-              "surface_form": "遅れます",
+              "vocabulary_slug": "kuru-v",
+              "start": 16,
+              "end": 23,
+              "surface_form": "来ませんでした",
               "inflection": "masu"
             }
           ],
           "grammar_span": {
-            "start": 9,
-            "end": 13
+            "start": 8,
+            "end": 12
           },
           "register": "polite",
           "answer_units": [
@@ -220348,17 +220340,10 @@
               "in_grammar": false
             },
             {
-              "surface": "降って",
-              "reading": "ふって",
+              "surface": "降りました",
+              "reading": "ふりました",
               "role": "word",
               "vocabulary_slug": "furu-rain",
-              "in_grammar": false
-            },
-            {
-              "surface": "います",
-              "reading": "います",
-              "role": "word",
-              "vocabulary_slug": "iru-exist",
               "in_grammar": false
             },
             {
@@ -220375,28 +220360,22 @@
               "in_grammar": false
             },
             {
-              "surface": "は",
-              "reading": "は",
+              "surface": "が",
+              "reading": "が",
               "role": "particle",
               "in_grammar": false
             },
             {
-              "surface": "遅れます",
-              "reading": "おくれます",
+              "surface": "来ませんでした",
+              "reading": "きませんでした",
               "role": "word",
-              "vocabulary_slug": "okureru",
-              "in_grammar": false
-            },
-            {
-              "surface": "か",
-              "reading": "か",
-              "role": "particle",
+              "vocabulary_slug": "kuru-v",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "雪[ゆき]が降[ふ]っています。そのため、バスが遅[おく]れますか。",
+              "furigana": "雪[ゆき]が降[ふ]りました。そのため、バスは来[き]ませんでした。",
               "kind": "valid",
               "units": [
                 {
@@ -220413,17 +220392,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "降って",
-                  "reading": "ふって",
+                  "surface": "降りました",
+                  "reading": "ふりました",
                   "role": "word",
                   "vocabulary_slug": "furu-rain",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "います",
-                  "reading": "います",
-                  "role": "word",
-                  "vocabulary_slug": "iru-exist",
                   "in_grammar": false
                 },
                 {
@@ -220440,22 +220412,16 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "が",
-                  "reading": "が",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
                 {
-                  "surface": "遅れます",
-                  "reading": "おくれます",
+                  "surface": "来ませんでした",
+                  "reading": "きませんでした",
                   "role": "word",
-                  "vocabulary_slug": "okureru",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "か",
-                  "reading": "か",
-                  "role": "particle",
+                  "vocabulary_slug": "kuru-v",
                   "in_grammar": false
                 }
               ]
@@ -221794,16 +221760,16 @@
           ]
         },
         {
-          "japanese": "ドアを開けました。すると、犬が入りました。",
-          "english": "I opened the door. Then a dog came in.",
+          "japanese": "ドアを開けました。すると、犬がいました。",
+          "english": "I opened the door. Then I saw a dog there.",
           "sort_order": 4,
           "vocabulary_slugs": [
             "doa",
             "akeru",
             "inu",
-            "hairu-v"
+            "iru-exist"
           ],
-          "furigana": "ドアを開[あ]けました。すると、犬[いぬ]が入[はい]りました。",
+          "furigana": "ドアを開[あ]けました。すると、犬[いぬ]がいました。",
           "word_spans": [
             {
               "vocabulary_slug": "doa",
@@ -221823,10 +221789,10 @@
               "end": 14
             },
             {
-              "vocabulary_slug": "hairu-v",
+              "vocabulary_slug": "iru-exist",
               "start": 15,
-              "end": 20,
-              "surface_form": "入りました",
+              "end": 19,
+              "surface_form": "いました",
               "inflection": "masu"
             }
           ],
@@ -221876,16 +221842,16 @@
               "in_grammar": false
             },
             {
-              "surface": "入りました",
-              "reading": "はいりました",
+              "surface": "いました",
+              "reading": "いました",
               "role": "word",
-              "vocabulary_slug": "hairu-v",
+              "vocabulary_slug": "iru-exist",
               "in_grammar": false
             }
           ],
           "build_alternates": [
             {
-              "furigana": "私[わたし]はドアを開[あ]けました。すると、犬[いぬ]が入[はい]りました。",
+              "furigana": "私[わたし]はドアを開[あ]けました。すると、犬[いぬ]がいました。",
               "kind": "valid",
               "units": [
                 {
@@ -221940,10 +221906,10 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "入りました",
-                  "reading": "はいりました",
+                  "surface": "いました",
+                  "reading": "いました",
                   "role": "word",
-                  "vocabulary_slug": "hairu-v",
+                  "vocabulary_slug": "iru-exist",
                   "in_grammar": false
                 }
               ]

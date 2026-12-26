@@ -30457,18 +30457,17 @@
         ]
       },
       {
-        "japanese": "雪が降っています。そのため、バスは遅れますか。",
-        "english": "It's snowing. Will the bus be late because of that?",
+        "japanese": "雪が降りました。そのため、バスが来ませんでした。",
+        "english": "It snowed. Because of that, the bus didn't come.",
         "vocabulary_slugs": [
           "yuki",
           "furu-rain",
-          "iru-exist",
           "basu",
-          "okureru"
+          "kuru-v"
         ],
         "alternates": [
           {
-            "japanese": "雪が降っています。そのため、バスが遅れますか。",
+            "japanese": "雪が降りました。そのため、バスは来ませんでした。",
             "kind": "valid"
           }
         ]
@@ -30520,13 +30519,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "suruto": {
@@ -30612,17 +30607,17 @@
         ]
       },
       {
-        "japanese": "ドアを開けました。すると、犬が入りました。",
-        "english": "I opened the door. Then a dog came in.",
+        "japanese": "ドアを開けました。すると、犬がいました。",
+        "english": "I opened the door. Then I saw a dog there.",
         "vocabulary_slugs": [
           "doa",
           "akeru",
           "inu",
-          "hairu-v"
+          "iru-exist"
         ],
         "alternates": [
           {
-            "japanese": "私はドアを開けました。すると、犬が入りました。",
+            "japanese": "私はドアを開けました。すると、犬がいました。",
             "kind": "valid"
           }
         ]
@@ -30708,13 +30703,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "igai": {
