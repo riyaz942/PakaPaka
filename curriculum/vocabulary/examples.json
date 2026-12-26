@@ -824,39 +824,41 @@
   "anna": {
     "example_sentences": [
       {
-        "japanese": "あんな映画は楽しいです。",
-        "english": "That kind of movie is fun.",
+        "japanese": "私の国に、あんなホテルはありません。",
+        "english": "There are no hotels like that in my country.",
         "vocabulary_slugs": [
+          "watashi",
+          "v-kuni",
           "anna",
-          "eiga",
-          "tanoshii"
+          "hoteru",
+          "aru"
         ]
       },
       {
-        "japanese": "あんな本を昨日読みました。",
-        "english": "I read that kind of book yesterday.",
+        "japanese": "なぜあんなズボンを買いましたか。",
+        "english": "Why did you buy trousers like that?",
         "vocabulary_slugs": [
+          "naze",
           "anna",
-          "hon",
-          "kinou",
-          "yomu"
-        ]
-      },
-      {
-        "japanese": "あんなに高いお茶は買わない。",
-        "english": "I don't buy tea that expensive.",
-        "vocabulary_slugs": [
-          "anna",
-          "takai-adj",
-          "ocha",
+          "zubon",
           "kau-v"
+        ]
+      },
+      {
+        "japanese": "来年は、あんなパーティーをやめましょう。",
+        "english": "Next year, let's not have a party like that.",
+        "vocabulary_slugs": [
+          "rainen",
+          "anna",
+          "v-paatii",
+          "v-yameru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ano": {
@@ -2258,28 +2260,30 @@
         ]
       },
       {
-        "japanese": "このビールはおいしいです。",
-        "english": "This beer is delicious.",
+        "japanese": "すみません、ビールを二つお願いします。",
+        "english": "Excuse me, two beers, please.",
         "vocabulary_slugs": [
-          "kono",
+          "sumimasen",
           "biiru",
-          "oishii"
+          "futatsu",
+          "onegaishimasu"
         ]
       },
       {
-        "japanese": "友達とビールを買いました。",
-        "english": "I bought beer with a friend.",
+        "japanese": "ホテルのビールは千円です。",
+        "english": "A beer at the hotel is 1,000 yen.",
         "vocabulary_slugs": [
-          "tomodachi",
+          "hoteru",
           "biiru",
-          "kau-v"
+          "sen-v",
+          "en-money"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "bijutsu": {
@@ -16757,19 +16761,20 @@
         ]
       },
       {
-        "japanese": "このコンビニは安いです。",
-        "english": "This convenience store is cheap.",
+        "japanese": "アパートのそばにコンビニがあります。",
+        "english": "There's a convenience store near my apartment.",
         "vocabulary_slugs": [
-          "kono",
+          "v-apaato",
+          "v-soba",
           "konbini",
-          "yasui-adj"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kongetsu": {
@@ -30560,38 +30565,39 @@
   "shokuji": {
     "example_sentences": [
       {
-        "japanese": "友達と一緒に食事をします。",
-        "english": "I'll have a meal together with a friend.",
+        "japanese": "食事は何時からですか。",
+        "english": "What time does the meal start?",
         "vocabulary_slugs": [
-          "tomodachi",
-          "v-issho",
-          "shokuji"
+          "shokuji",
+          "nannji"
         ]
       },
       {
-        "japanese": "この食事はおいしいです。",
-        "english": "This meal is delicious.",
+        "japanese": "会社の人たちと食事をしました。",
+        "english": "I had a meal with some people from work.",
         "vocabulary_slugs": [
-          "kono",
+          "kaisha",
+          "hito",
+          "v-tachi-2",
           "shokuji",
-          "oishii"
+          "suru"
         ]
       },
       {
-        "japanese": "明日、彼と食事に行きます。",
-        "english": "Tomorrow I'll go out for a meal with him.",
+        "japanese": "食事の後、お茶を飲みませんか。",
+        "english": "Would you like to have some tea after the meal?",
         "vocabulary_slugs": [
-          "ashita",
-          "kare",
           "shokuji",
-          "iku-v"
+          "v-ato",
+          "ocha",
+          "nomu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shokuji-suru": {
@@ -31492,37 +31498,40 @@
   "sonna": {
     "example_sentences": [
       {
-        "japanese": "そんな本は高いです。",
-        "english": "That kind of book is expensive.",
+        "japanese": "そんな物は食べません。",
+        "english": "I don't eat that kind of thing.",
         "vocabulary_slugs": [
           "sonna",
-          "hon",
-          "takai-adj"
+          "mono",
+          "taberu"
         ]
       },
       {
-        "japanese": "私はそんな映画を見ません。",
-        "english": "I don't watch that kind of movie.",
+        "japanese": "誰がそんな事を話しましたか。",
+        "english": "Who said something like that?",
         "vocabulary_slugs": [
-          "watashi",
+          "dare",
           "sonna",
-          "eiga",
-          "miru-v"
+          "koto",
+          "hanasu-v"
         ]
       },
       {
-        "japanese": "そんなに忙しくないです。",
-        "english": "I'm not that busy.",
+        "japanese": "そんな時は、先生に電話をします。",
+        "english": "At times like that, I call my teacher.",
         "vocabulary_slugs": [
           "sonna",
-          "isogashii"
+          "v-toki",
+          "sensei",
+          "denwa",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sono": {
@@ -32551,39 +32560,41 @@
   "suupaa": {
     "example_sentences": [
       {
-        "japanese": "私はスーパーで魚を買います。",
-        "english": "I buy fish at the supermarket.",
+        "japanese": "スーパーの出口はどちらですか。",
+        "english": "Which way is the supermarket exit?",
         "vocabulary_slugs": [
-          "watashi",
           "suupaa",
-          "sakana",
+          "deguchi",
+          "dochira"
+        ]
+      },
+      {
+        "japanese": "兄が今スーパーから帰りました。",
+        "english": "My older brother just got home from the supermarket.",
+        "vocabulary_slugs": [
+          "ani",
+          "ima",
+          "suupaa",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "スーパーで五百円のかばんを買いました。",
+        "english": "I bought a 500-yen bag at the supermarket.",
+        "vocabulary_slugs": [
+          "suupaa",
+          "go-v",
+          "hyaku-v",
+          "en-money",
+          "kaban",
           "kau-v"
-        ]
-      },
-      {
-        "japanese": "週末にスーパーへ行きませんか。",
-        "english": "Shall we go to the supermarket this weekend?",
-        "vocabulary_slugs": [
-          "shuumatsu",
-          "suupaa",
-          "iku-v"
-        ]
-      },
-      {
-        "japanese": "あのスーパーのお菓子はおいしい。",
-        "english": "The snacks at that supermarket are delicious.",
-        "vocabulary_slugs": [
-          "ano",
-          "suupaa",
-          "okashi",
-          "oishii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "suwaru": {
@@ -51690,6 +51701,119 @@
           "v-sonoato",
           "nani",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ringo": {
+    "example_sentences": [
+      {
+        "japanese": "りんごを四つください。",
+        "english": "Four apples, please.",
+        "vocabulary_slugs": [
+          "v-ringo",
+          "yottsu",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "朝ご飯はパンとりんごです。",
+        "english": "Breakfast is bread and an apple.",
+        "vocabulary_slugs": [
+          "asagohan",
+          "pan",
+          "v-ringo"
+        ]
+      },
+      {
+        "japanese": "テーブルのりんごは誰のですか。",
+        "english": "Whose is the apple on the table?",
+        "vocabulary_slugs": [
+          "teeburu",
+          "v-ringo",
+          "dare"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mina": {
+    "example_sentences": [
+      {
+        "japanese": "人はみな間違えます。",
+        "english": "Everyone makes mistakes.",
+        "vocabulary_slugs": [
+          "hito",
+          "v-mina",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "彼らはみな大学の先生です。",
+        "english": "They are all university teachers.",
+        "vocabulary_slugs": [
+          "v-karera",
+          "v-mina",
+          "daigaku",
+          "sensei"
+        ]
+      },
+      {
+        "japanese": "今朝はみなバスで来ました。",
+        "english": "This morning everyone came by bus.",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "v-mina",
+          "basu",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ko": {
+    "example_sentences": [
+      {
+        "japanese": "うちの子は五歳です。",
+        "english": "Our kid is five years old.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-ko",
+          "go-v",
+          "sai-age"
+        ]
+      },
+      {
+        "japanese": "その子の名前は何ですか。",
+        "english": "What is that child's name?",
+        "vocabulary_slugs": [
+          "sono",
+          "v-ko",
+          "namae",
+          "nan"
+        ]
+      },
+      {
+        "japanese": "どの子がこれを書きましたか。",
+        "english": "Which child wrote this?",
+        "vocabulary_slugs": [
+          "dono",
+          "v-ko",
+          "kore",
+          "kaku"
         ]
       }
     ],
