@@ -25,110 +25,24 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "先生はこんにちはと言いました。",
-          "english": "The teacher said hello.",
+          "japanese": "こんにちは。",
+          "english": "Hello.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "konnichiwa",
-            "sensei",
-            "iu-v"
+            "konnichiwa"
           ],
           "word_spans": [
-            {
-              "vocabulary_slug": "sensei",
-              "start": 0,
-              "end": 2
-            },
             {
               "vocabulary_slug": "konnichiwa",
-              "start": 3,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 9,
-              "end": 14,
-              "surface_form": "言いました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "先[せん]生[せい]はこんにちはと言[い]いました。"
-        },
-        {
-          "japanese": "私はあなたにこんにちはと言います。",
-          "english": "I say hello to you.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "konnichiwa",
-            "watashi",
-            "anata",
-            "iu-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "watashi",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "anata",
-              "start": 2,
               "end": 5
-            },
-            {
-              "vocabulary_slug": "konnichiwa",
-              "start": 6,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 12,
-              "end": 16,
-              "surface_form": "言います",
-              "inflection": "masu"
             }
           ],
-          "furigana": "私[わたし]はあなたにこんにちはと言[い]います。"
-        },
-        {
-          "japanese": "駅で友達にこんにちはと言いました。",
-          "english": "I said hello to my friend at the station.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "konnichiwa",
-            "eki",
-            "tomodachi",
-            "iu-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "eki",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "tomodachi",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "konnichiwa",
-              "start": 5,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 11,
-              "end": 16,
-              "surface_form": "言いました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "駅[えき]で友[とも]達[だち]にこんにちはと言[い]いました。"
+          "furigana": "こんにちは。"
         }
       ],
       "level": 1
@@ -159,91 +73,30 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "はじめまして。私は学生です。",
-          "english": "Nice to meet you. I'm a student.",
+          "japanese": "こんにちは。はじめまして。",
+          "english": "Hello. Nice to meet you.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hajimemashite",
-            "watashi",
-            "gakusei"
+            "konnichiwa",
+            "hajimemashite"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hajimemashite",
+              "vocabulary_slug": "konnichiwa",
               "start": 0,
-              "end": 6
+              "end": 5
             },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "gakusei",
-              "start": 9,
-              "end": 11
-            }
-          ],
-          "furigana": "はじめまして。私[わたし]は学[がく]生[せい]です。"
-        },
-        {
-          "japanese": "「はじめまして」「こちらこそ、はじめまして」",
-          "english": "\"Nice to meet you.\" \"Nice to meet you too.\"",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "hajimemashite",
-            "kochira"
-          ],
-          "word_spans": [
             {
               "vocabulary_slug": "hajimemashite",
-              "start": 1,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "kochira",
-              "start": 9,
+              "start": 6,
               "end": 12
-            },
-            {
-              "vocabulary_slug": "hajimemashite",
-              "start": 15,
-              "end": 21
             }
           ],
-          "furigana": "「はじめまして」「こちらこそ、はじめまして」"
-        },
-        {
-          "japanese": "はじめまして、田中さん。お名前は何ですか。",
-          "english": "Nice to meet you, Mr. Tanaka. What's your name?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "hajimemashite",
-            "namae",
-            "nani"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "hajimemashite",
-              "start": 0,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "namae",
-              "start": 13,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "nani",
-              "start": 16,
-              "end": 17
-            }
-          ],
-          "furigana": "はじめまして、田中[たなか]さん。お名[な]前[まえ]は何[なん]ですか。"
+          "furigana": "こんにちは。はじめまして。"
         }
       ],
       "level": 1
@@ -273,139 +126,30 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "今日からこの会社で働く田中です。よろしくお願いします。",
-          "english": "I'm Tanaka, and I start working at this company today. I look forward to working with you.",
+          "japanese": "はじめまして。よろしく。",
+          "english": "Nice to meet you. I look forward to getting along.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kyou",
-            "kono",
-            "kaisha",
-            "hataraku",
-            "yoroshiku",
-            "onegaishimasu"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kyou",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kono",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "kaisha",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "hataraku",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "yoroshiku",
-              "start": 16,
-              "end": 20
-            },
-            {
-              "vocabulary_slug": "onegaishimasu",
-              "start": 20,
-              "end": 26
-            }
-          ],
-          "furigana": "今日[きょう]からこの会[かい]社[しゃ]で働[はたら]く田中[たなか]です。よろしくお願[ねが]いします。"
-        },
-        {
-          "japanese": "今年はありがとう。来年もよろしくね。",
-          "english": "Thanks for this year. Let's keep it up next year too.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "kotoshi",
-            "arigatou",
-            "rainen",
+            "hajimemashite",
             "yoroshiku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kotoshi",
+              "vocabulary_slug": "hajimemashite",
               "start": 0,
-              "end": 2
+              "end": 6
             },
             {
-              "vocabulary_slug": "arigatou",
-              "start": 3,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "rainen",
-              "start": 9,
+              "vocabulary_slug": "yoroshiku",
+              "start": 7,
               "end": 11
-            },
-            {
-              "vocabulary_slug": "yoroshiku",
-              "start": 12,
-              "end": 16
             }
           ],
-          "furigana": "今年[ことし]はありがとう。来[らい]年[ねん]もよろしくね。"
-        },
-        {
-          "japanese": "隣に引っ越してきた人が、「よろしく」とお菓子をくれました。",
-          "english": "The person who moved in next door gave me some sweets and said, \"Nice to meet you.\"",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "tonari",
-            "hikkosu",
-            "kuru-v",
-            "hito",
-            "yoroshiku",
-            "okashi",
-            "kureru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tonari",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "hikkosu",
-              "start": 2,
-              "end": 7,
-              "surface_form": "引っ越して",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "hito",
-              "start": 9,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "yoroshiku",
-              "start": 13,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "okashi",
-              "start": 19,
-              "end": 22
-            },
-            {
-              "vocabulary_slug": "kureru",
-              "start": 23,
-              "end": 28,
-              "surface_form": "くれました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "隣[となり]に引[ひ]っ越[こ]してきた人[ひと]が、「よろしく」とお菓[か]子[し]をくれました。"
+          "furigana": "はじめまして。よろしく。"
         }
       ],
       "level": 1
@@ -439,76 +183,24 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "手伝ってくれてありがとう。",
-          "english": "Thanks for helping me.",
+          "japanese": "ありがとう。",
+          "english": "Thank you.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "tetsudau",
             "arigatou"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tetsudau",
-              "start": 0,
-              "end": 4,
-              "surface_form": "手伝って",
-              "inflection": "te"
-            },
-            {
               "vocabulary_slug": "arigatou",
-              "start": 7,
-              "end": 12
+              "start": 0,
+              "end": 5
             }
           ],
-          "furigana": "手伝[てつだ]ってくれてありがとう。"
-        },
-        {
-          "japanese": "手紙をありがとう。",
-          "english": "Thank you for the letter.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "tegami",
-            "arigatou"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tegami",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "arigatou",
-              "start": 3,
-              "end": 8
-            }
-          ],
-          "furigana": "手[て]紙[がみ]をありがとう。"
-        },
-        {
-          "japanese": "本当にありがとう。",
-          "english": "Thank you so much.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "hontou-ni",
-            "arigatou"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "hontou-ni",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "arigatou",
-              "start": 3,
-              "end": 8
-            }
-          ],
-          "furigana": "本[ほん]当[とう]にありがとう。"
+          "furigana": "ありがとう。"
         }
       ],
       "level": 1
@@ -543,88 +235,24 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "すみません、今何時ですか。",
-          "english": "Excuse me, what time is it now?",
+          "japanese": "すみません。",
+          "english": "Excuse me. / I'm sorry.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "sumimasen",
-            "ima",
-            "nannji"
+            "sumimasen"
           ],
           "word_spans": [
             {
               "vocabulary_slug": "sumimasen",
               "start": 0,
               "end": 5
-            },
-            {
-              "vocabulary_slug": "ima",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "nannji",
-              "start": 7,
-              "end": 9
             }
           ],
-          "furigana": "すみません、今[いま]何[なん]時[じ]ですか。"
-        },
-        {
-          "japanese": "すみません、駅はどこですか。",
-          "english": "Excuse me, where is the station?",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "sumimasen",
-            "eki",
-            "doko"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "sumimasen",
-              "start": 0,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "eki",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "doko",
-              "start": 8,
-              "end": 10
-            }
-          ],
-          "furigana": "すみません、駅[えき]はどこですか。"
-        },
-        {
-          "japanese": "遅れてすみません。",
-          "english": "Sorry for being late.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "sumimasen",
-            "okureru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "okureru",
-              "start": 0,
-              "end": 3,
-              "surface_form": "遅れて",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "sumimasen",
-              "start": 3,
-              "end": 8
-            }
-          ],
-          "furigana": "遅[おく]れてすみません。"
+          "furigana": "すみません。"
         }
       ],
       "level": 1
@@ -655,17 +283,16 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "はい、水が欲しいです。",
-          "english": "Yes, I want water.",
+          "japanese": "はい、ありがとう。",
+          "english": "Yes, thank you.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "hai",
-            "mizu",
-            "hoshii"
+            "arigatou"
           ],
           "word_spans": [
             {
@@ -674,77 +301,12 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "mizu",
+              "vocabulary_slug": "arigatou",
               "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "hoshii",
-              "start": 5,
               "end": 8
             }
           ],
-          "furigana": "はい、水[みず]が欲[ほ]しいです。"
-        },
-        {
-          "japanese": "はい、分かりました。",
-          "english": "Yes, I understand.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "hai",
-            "wakaru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "hai",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "wakaru",
-              "start": 3,
-              "end": 9,
-              "surface_form": "分かりました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "はい、分[わ]かりました。"
-        },
-        {
-          "japanese": "彼女はいつも「はい」と答えます。",
-          "english": "She always answers \"yes\".",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "hai",
-            "kanojo",
-            "itsumo",
-            "kotaeru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kanojo",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "itsumo",
-              "start": 3,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hai",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "kotaeru",
-              "start": 11,
-              "end": 15,
-              "surface_form": "答えます",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "彼[かの]女[じょ]はいつも「はい」と答[こた]えます。"
+          "furigana": "はい、ありがとう。"
         }
       ],
       "level": 1
@@ -774,123 +336,24 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "「肉を食べますか」「いいえ、食べません」",
-          "english": "\"Do you eat meat?\" \"No, I don't.\"",
+          "japanese": "いいえ。",
+          "english": "No.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "niku",
-            "taberu",
             "iie"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "niku",
-              "start": 1,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 3,
-              "end": 7,
-              "surface_form": "食べます",
-              "inflection": "masu"
-            },
-            {
-              "vocabulary_slug": "iie",
-              "start": 10,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 14,
-              "end": 19,
-              "surface_form": "食べません",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "「肉[にく]を食[た]べますか」「いいえ、食[た]べません」"
-        },
-        {
-          "japanese": "「これは先生の傘ですか」「いいえ、私のです」",
-          "english": "\"Is this the teacher's umbrella?\" \"No, it's mine.\"",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "kore",
-            "sensei",
-            "kasa",
-            "watashi",
-            "iie"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kore",
-              "start": 1,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "sensei",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "kasa",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "iie",
-              "start": 13,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 17,
-              "end": 18
-            }
-          ],
-          "furigana": "「これは先[せん]生[せい]の傘[かさ]ですか」「いいえ、私[わたし]のです」"
-        },
-        {
-          "japanese": "いいえ、忙しくないです。時間がありますよ。",
-          "english": "No, I'm not busy. I have time.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "iie",
-            "isogashii",
-            "jikan",
-            "aru"
           ],
           "word_spans": [
             {
               "vocabulary_slug": "iie",
               "start": 0,
               "end": 3
-            },
-            {
-              "vocabulary_slug": "isogashii",
-              "start": 4,
-              "end": 9,
-              "surface_form": "忙しくない",
-              "inflection": "nai"
-            },
-            {
-              "vocabulary_slug": "jikan",
-              "start": 12,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 15,
-              "end": 19,
-              "surface_form": "あります",
-              "inflection": "masu"
             }
           ],
-          "furigana": "いいえ、忙[いそが]しくないです。時[じ]間[かん]がありますよ。"
+          "furigana": "いいえ。"
         }
       ],
       "level": 1
@@ -934,6 +397,30 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "はい、そうです。",
+          "english": "Yes, that's right.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "hai",
+            "v-soudesu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hai",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-soudesu",
+              "start": 3,
+              "end": 7
+            }
+          ],
+          "furigana": "はい、そうです。"
+        }
+      ],
       "level": 1
     },
     {
@@ -970,110 +457,30 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "彼女はさようならと言いました。",
-          "english": "She said goodbye.",
+          "japanese": "ありがとう。さようなら。",
+          "english": "Thank you. Goodbye.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kanojo",
-            "sayounara",
-            "iu-v"
+            "arigatou",
+            "sayounara"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kanojo",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "sayounara",
-              "start": 3,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 9,
-              "end": 14,
-              "surface_form": "言いました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "彼[かの]女[じょ]はさようならと言[い]いました。"
-        },
-        {
-          "japanese": "友達に「さようなら」と言って、駅を出ました。",
-          "english": "I said goodbye to my friend and left the station.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "tomodachi",
-            "sayounara",
-            "iu-v",
-            "eki",
-            "deru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tomodachi",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "sayounara",
-              "start": 4,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 11,
-              "end": 14,
-              "surface_form": "言って",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "eki",
-              "start": 15,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "deru-v",
-              "start": 17,
-              "end": 21,
-              "surface_form": "出ました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "友[とも]達[だち]に「さようなら」と言[い]って、駅[えき]を出[で]ました。"
-        },
-        {
-          "japanese": "さようなら、また来週。",
-          "english": "Goodbye, see you next week.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "sayounara",
-            "mata",
-            "raishuu"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "sayounara",
+              "vocabulary_slug": "arigatou",
               "start": 0,
               "end": 5
             },
             {
-              "vocabulary_slug": "mata",
+              "vocabulary_slug": "sayounara",
               "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "raishuu",
-              "start": 8,
-              "end": 10
+              "end": 11
             }
           ],
-          "furigana": "さようなら、また来[らい]週[しゅう]。"
+          "furigana": "ありがとう。さようなら。"
         }
       ],
       "level": 1
@@ -1107,17 +514,16 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "これは私の本です。",
-          "english": "This is my book.",
+          "japanese": "これ、ありがとう。",
+          "english": "Thank you for this.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "kore",
-            "watashi",
-            "hon"
+            "arigatou"
           ],
           "word_spans": [
             {
@@ -1126,63 +532,12 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "arigatou",
               "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 5,
-              "end": 6
+              "end": 8
             }
           ],
-          "furigana": "これは私[わたし]の本[ほん]です。"
-        },
-        {
-          "japanese": "これを買います。",
-          "english": "I'll buy this one.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "kore",
-            "kau-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kore",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 3,
-              "end": 7,
-              "surface_form": "買います",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "これを買[か]います。"
-        },
-        {
-          "japanese": "これはおいしいです。",
-          "english": "This is delicious.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "kore",
-            "oishii"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kore",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "oishii",
-              "start": 3,
-              "end": 7
-            }
-          ],
-          "furigana": "これはおいしいです。"
+          "furigana": "これ、ありがとう。"
         }
       ],
       "level": 1

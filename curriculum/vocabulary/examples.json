@@ -1123,34 +1123,17 @@
   "arigatou": {
     "example_sentences": [
       {
-        "japanese": "手伝ってくれてありがとう。",
-        "english": "Thanks for helping me.",
+        "japanese": "ありがとう。",
+        "english": "Thank you.",
         "vocabulary_slugs": [
-          "tetsudau",
-          "arigatou"
-        ]
-      },
-      {
-        "japanese": "手紙をありがとう。",
-        "english": "Thank you for the letter.",
-        "vocabulary_slugs": [
-          "tegami",
-          "arigatou"
-        ]
-      },
-      {
-        "japanese": "本当にありがとう。",
-        "english": "Thank you so much.",
-        "vocabulary_slugs": [
-          "hontou-ni",
           "arigatou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "aru": {
@@ -7236,37 +7219,18 @@
   "hai": {
     "example_sentences": [
       {
-        "japanese": "はい、水が欲しいです。",
-        "english": "Yes, I want water.",
+        "japanese": "はい、ありがとう。",
+        "english": "Yes, thank you.",
         "vocabulary_slugs": [
           "hai",
-          "mizu",
-          "hoshii"
-        ]
-      },
-      {
-        "japanese": "はい、分かりました。",
-        "english": "Yes, I understand.",
-        "vocabulary_slugs": [
-          "hai",
-          "wakaru"
-        ]
-      },
-      {
-        "japanese": "彼女はいつも「はい」と答えます。",
-        "english": "She always answers \"yes\".",
-        "vocabulary_slugs": [
-          "hai",
-          "kanojo",
-          "itsumo",
-          "kotaeru"
+          "arigatou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hai-counter": {
@@ -7460,36 +7424,18 @@
   "hajimemashite": {
     "example_sentences": [
       {
-        "japanese": "はじめまして。私は学生です。",
-        "english": "Nice to meet you. I'm a student.",
+        "japanese": "こんにちは。はじめまして。",
+        "english": "Hello. Nice to meet you.",
         "vocabulary_slugs": [
-          "hajimemashite",
-          "watashi",
-          "gakusei"
-        ]
-      },
-      {
-        "japanese": "「はじめまして」「こちらこそ、はじめまして」",
-        "english": "\"Nice to meet you.\" \"Nice to meet you too.\"",
-        "vocabulary_slugs": [
-          "hajimemashite",
-          "kochira"
-        ]
-      },
-      {
-        "japanese": "はじめまして、田中さん。お名前は何ですか。",
-        "english": "Nice to meet you, Mr. Tanaka. What's your name?",
-        "vocabulary_slugs": [
-          "hajimemashite",
-          "namae",
-          "nani"
+          "konnichiwa",
+          "hajimemashite"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hajimeru": {
@@ -10175,40 +10121,17 @@
   "iie": {
     "example_sentences": [
       {
-        "japanese": "「肉を食べますか」「いいえ、食べません」",
-        "english": "\"Do you eat meat?\" \"No, I don't.\"",
+        "japanese": "いいえ。",
+        "english": "No.",
         "vocabulary_slugs": [
-          "niku",
-          "taberu",
           "iie"
-        ]
-      },
-      {
-        "japanese": "「これは先生の傘ですか」「いいえ、私のです」",
-        "english": "\"Is this the teacher's umbrella?\" \"No, it's mine.\"",
-        "vocabulary_slugs": [
-          "kore",
-          "sensei",
-          "kasa",
-          "watashi",
-          "iie"
-        ]
-      },
-      {
-        "japanese": "いいえ、忙しくないです。時間がありますよ。",
-        "english": "No, I'm not busy. I have time.",
-        "vocabulary_slugs": [
-          "iie",
-          "isogashii",
-          "jikan",
-          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "iin": {
@@ -16808,39 +16731,17 @@
   "konnichiwa": {
     "example_sentences": [
       {
-        "japanese": "先生はこんにちはと言いました。",
-        "english": "The teacher said hello.",
+        "japanese": "こんにちは。",
+        "english": "Hello.",
         "vocabulary_slugs": [
-          "konnichiwa",
-          "sensei",
-          "iu-v"
-        ]
-      },
-      {
-        "japanese": "私はあなたにこんにちはと言います。",
-        "english": "I say hello to you.",
-        "vocabulary_slugs": [
-          "konnichiwa",
-          "watashi",
-          "anata",
-          "iu-v"
-        ]
-      },
-      {
-        "japanese": "駅で友達にこんにちはと言いました。",
-        "english": "I said hello to my friend at the station.",
-        "vocabulary_slugs": [
-          "konnichiwa",
-          "eki",
-          "tomodachi",
-          "iu-v"
+          "konnichiwa"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kono": {
@@ -17110,35 +17011,18 @@
   "kore": {
     "example_sentences": [
       {
-        "japanese": "これは私の本です。",
-        "english": "This is my book.",
+        "japanese": "これ、ありがとう。",
+        "english": "Thank you for this.",
         "vocabulary_slugs": [
           "kore",
-          "watashi",
-          "hon"
-        ]
-      },
-      {
-        "japanese": "これを買います。",
-        "english": "I'll buy this one.",
-        "vocabulary_slugs": [
-          "kore",
-          "kau-v"
-        ]
-      },
-      {
-        "japanese": "これはおいしいです。",
-        "english": "This is delicious.",
-        "vocabulary_slugs": [
-          "kore",
-          "oishii"
+          "arigatou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koreru": {
@@ -28400,39 +28284,18 @@
   "sayounara": {
     "example_sentences": [
       {
-        "japanese": "彼女はさようならと言いました。",
-        "english": "She said goodbye.",
+        "japanese": "ありがとう。さようなら。",
+        "english": "Thank you. Goodbye.",
         "vocabulary_slugs": [
-          "kanojo",
-          "sayounara",
-          "iu-v"
-        ]
-      },
-      {
-        "japanese": "友達に「さようなら」と言って、駅を出ました。",
-        "english": "I said goodbye to my friend and left the station.",
-        "vocabulary_slugs": [
-          "tomodachi",
-          "sayounara",
-          "iu-v",
-          "eki",
-          "deru-v"
-        ]
-      },
-      {
-        "japanese": "さようなら、また来週。",
-        "english": "Goodbye, see you next week.",
-        "vocabulary_slugs": [
-          "sayounara",
-          "mata",
-          "raishuu"
+          "arigatou",
+          "sayounara"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "seetaa": {
@@ -32146,36 +32009,17 @@
   "sumimasen": {
     "example_sentences": [
       {
-        "japanese": "すみません、今何時ですか。",
-        "english": "Excuse me, what time is it now?",
+        "japanese": "すみません。",
+        "english": "Excuse me. / I'm sorry.",
         "vocabulary_slugs": [
-          "sumimasen",
-          "ima",
-          "nannji"
-        ]
-      },
-      {
-        "japanese": "すみません、駅はどこですか。",
-        "english": "Excuse me, where is the station?",
-        "vocabulary_slugs": [
-          "sumimasen",
-          "eki",
-          "doko"
-        ]
-      },
-      {
-        "japanese": "遅れてすみません。",
-        "english": "Sorry for being late.",
-        "vocabulary_slugs": [
-          "sumimasen",
-          "okureru"
+          "sumimasen"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sumu": {
@@ -45105,45 +44949,18 @@
   "yoroshiku": {
     "example_sentences": [
       {
-        "japanese": "今日からこの会社で働く田中です。よろしくお願いします。",
-        "english": "I'm Tanaka, and I start working at this company today. I look forward to working with you.",
+        "japanese": "はじめまして。よろしく。",
+        "english": "Nice to meet you. I look forward to getting along.",
         "vocabulary_slugs": [
-          "kyou",
-          "kono",
-          "kaisha",
-          "hataraku",
-          "yoroshiku",
-          "onegaishimasu"
-        ]
-      },
-      {
-        "japanese": "今年はありがとう。来年もよろしくね。",
-        "english": "Thanks for this year. Let's keep it up next year too.",
-        "vocabulary_slugs": [
-          "kotoshi",
-          "arigatou",
-          "rainen",
+          "hajimemashite",
           "yoroshiku"
-        ]
-      },
-      {
-        "japanese": "隣に引っ越してきた人が、「よろしく」とお菓子をくれました。",
-        "english": "The person who moved in next door gave me some sweets and said, \"Nice to meet you.\"",
-        "vocabulary_slugs": [
-          "tonari",
-          "hikkosu",
-          "kuru-v",
-          "hito",
-          "yoroshiku",
-          "okashi",
-          "kureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "douzo": {
@@ -48572,6 +48389,23 @@
     ],
     "_meta": {
       "generator_model": "claude-opus-5-5",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-soudesu": {
+    "example_sentences": [
+      {
+        "japanese": "はい、そうです。",
+        "english": "Yes, that's right.",
+        "vocabulary_slugs": [
+          "hai",
+          "v-soudesu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "codex (content plan, Task 4)",
       "prompt_version": "1",
       "review_status": "draft"
     }
