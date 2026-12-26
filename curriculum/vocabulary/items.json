@@ -18086,38 +18086,42 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "本を九つ買いました。",
-          "english": "I bought nine books.",
+          "japanese": "すみません、コーヒーを九つください。",
+          "english": "Excuse me, nine coffees, please.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hon",
+            "sumimasen",
+            "koohii",
             "kokonotsu",
-            "kau-v"
+            "v-kudasai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 1
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "koohii",
+              "start": 6,
+              "end": 10
             },
             {
               "vocabulary_slug": "kokonotsu",
-              "start": 2,
-              "end": 4
+              "start": 11,
+              "end": 13
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "買いました",
-              "inflection": "masu"
+              "vocabulary_slug": "v-kudasai",
+              "start": 13,
+              "end": 17
             }
           ],
-          "furigana": "本[ほん]を九[ここの]つ買[か]いました。"
+          "furigana": "すみません、コーヒーを九[ここの]つください。"
         },
         {
           "japanese": "パンを九つ食べます。",
@@ -18321,38 +18325,50 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "本を八つ買いました。",
-          "english": "I bought eight books.",
+          "japanese": "ここにかばんが八つあります。誰のですか？",
+          "english": "There are eight bags here. Whose are they?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hon",
+            "koko",
+            "kaban",
             "yattsu",
-            "kau-v"
+            "aru",
+            "dare"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "koko",
               "start": 0,
-              "end": 1
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 3,
+              "end": 6
             },
             {
               "vocabulary_slug": "yattsu",
-              "start": 2,
-              "end": 4
+              "start": 7,
+              "end": 9
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "買いました",
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "あります",
               "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "dare",
+              "start": 14,
+              "end": 15
             }
           ],
-          "furigana": "本[ほん]を八[やっ]つ買[か]いました。"
+          "furigana": "ここにかばんが八[やっ]つあります。誰[だれ]のですか？"
         },
         {
           "japanese": "パンを八つ食べます。",
@@ -19648,50 +19664,45 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "ここが私のアパートです。ちょっと上がりませんか。",
-          "english": "This is my apartment. Won't you come up for a bit?",
+          "japanese": "みんなであそこに上がりましょう！カメラはありますか？",
+          "english": "Let's all go up there! Do you have a camera?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "koko",
-            "watashi",
-            "v-apaato",
-            "chotto",
-            "agaru"
+            "minna",
+            "asoko",
+            "agaru",
+            "kamera",
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "koko",
+              "vocabulary_slug": "minna",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "watashi",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "asoko",
+              "start": 4,
+              "end": 7
             },
             {
-              "vocabulary_slug": "v-apaato",
-              "start": 5,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "chotto",
-              "start": 12,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "agaru",
+              "vocabulary_slug": "kamera",
               "start": 16,
-              "end": 22,
-              "surface_form": "上がりません",
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 20,
+              "end": 24,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
-          "furigana": "ここが私[わたし]のアパートです。ちょっと上[あ]がりませんか。"
+          "furigana": "みんなであそこに上[あ]がりましょう！カメラはありますか？"
         },
         {
           "japanese": "テーブルに上がるのはだめです！",
@@ -20338,7 +20349,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -20416,40 +20427,42 @@
           "furigana": "ちょっとお茶[ちゃ]に出[で]かけませんか。"
         },
         {
-          "japanese": "おじいさんは毎日、ラジオと出かけます。",
-          "english": "Grandpa heads out with his radio every day.",
+          "japanese": "今日は十時に出かけます。今、何時ですか？",
+          "english": "I'm heading out at ten today. What time is it now?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "ojiisan",
-            "mainichi",
-            "rajio",
-            "dekakeru"
+            "kyou",
+            "juu-v",
+            "ji-oclock",
+            "dekakeru",
+            "ima",
+            "nannji"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ojiisan",
+              "vocabulary_slug": "kyou",
               "start": 0,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "mainichi",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "rajio",
-              "start": 9,
-              "end": 12
+              "end": 2
             },
             {
               "vocabulary_slug": "dekakeru",
-              "start": 13,
-              "end": 18,
+              "start": 6,
+              "end": 11,
               "surface_form": "出かけます",
               "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "ima",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "nannji",
+              "start": 14,
+              "end": 16
             }
           ],
-          "furigana": "おじいさんは毎[まい]日[にち]、ラジオと出[で]かけます。"
+          "furigana": "今日[きょう]は十[じゅう]時[じ]に出[で]かけます。今[いま]、何[なん]時[じ]ですか？"
         }
       ],
       "level": 3
@@ -21287,7 +21300,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -21361,26 +21374,46 @@
           "furigana": "テレビと私[わたし]、どちらが大[だい]事[じ]ですか？"
         },
         {
-          "japanese": "じゃあ、お大事に。",
-          "english": "Well then, take care of yourself.",
+          "japanese": "来週の会は大事です。先生が来ます。",
+          "english": "Next week's meeting is important. The teacher is coming.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-jaa",
-            "v-daiji"
+            "raishuu",
+            "v-kai-4",
+            "v-daiji",
+            "sensei",
+            "kuru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-jaa",
+              "vocabulary_slug": "raishuu",
               "start": 0,
-              "end": 3
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kai-4",
+              "start": 3,
+              "end": 4
             },
             {
               "vocabulary_slug": "v-daiji",
               "start": 5,
               "end": 7
+            },
+            {
+              "vocabulary_slug": "sensei",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 13,
+              "end": 16,
+              "surface_form": "来ます",
+              "inflection": "masu"
             }
           ],
-          "furigana": "じゃあ、お大[だい]事[じ]に。"
+          "furigana": "来[らい]週[しゅう]の会[かい]は大[だい]事[じ]です。先[せん]生[せい]が来[き]ます。"
         }
       ],
       "level": 3
@@ -21410,36 +21443,50 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "これは私の物です。",
-          "english": "This is my thing.",
+          "japanese": "赤ちゃんにいい物があります。どうぞ！",
+          "english": "I have something nice for the baby. Here you go!",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kore",
-            "watashi",
-            "mono"
+            "akachan",
+            "ii",
+            "mono",
+            "aru",
+            "douzo"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kore",
+              "vocabulary_slug": "akachan",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "mono",
+              "vocabulary_slug": "ii",
               "start": 5,
-              "end": 6
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "mono",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "あります",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "douzo",
+              "start": 14,
+              "end": 17
             }
           ],
-          "furigana": "これは私[わたし]の物[もの]です。"
+          "furigana": "赤[あか]ちゃんにいい物[もの]があります。どうぞ！"
         },
         {
           "japanese": "だめです！それはホテルの物です。",
@@ -22175,7 +22222,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -22263,38 +22310,44 @@
           "furigana": "見[けん]物[ぶつ]の後[あと]、みんなでお茶[ちゃ]に行[い]きました。"
         },
         {
-          "japanese": "会話は後です。ニュースの時間です！",
-          "english": "We can chat later. It's time for the news!",
+          "japanese": "テレビは後です。今は日本語の時間です！",
+          "english": "TV can wait. Right now it's time for Japanese!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-kaiwa",
+            "terebi",
             "v-ato",
-            "nyuusu",
+            "ima",
+            "nihongo",
             "jikan"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-kaiwa",
+              "vocabulary_slug": "terebi",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "v-ato",
-              "start": 3,
-              "end": 4
+              "start": 4,
+              "end": 5
             },
             {
-              "vocabulary_slug": "nyuusu",
-              "start": 7,
-              "end": 11
+              "vocabulary_slug": "ima",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 10,
+              "end": 13
             },
             {
               "vocabulary_slug": "jikan",
-              "start": 12,
-              "end": 14
+              "start": 14,
+              "end": 16
             }
           ],
-          "furigana": "会[かい]話[わ]は後[あと]です。ニュースの時[じ]間[かん]です！"
+          "furigana": "テレビは後[あと]です。今[いま]は日本[にほん]語[ご]の時[じ]間[かん]です！"
         }
       ],
       "level": 3
@@ -22733,7 +22786,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -22802,14 +22855,16 @@
           "furigana": "あの人[ひと]は毎[まい]年[ねん]名[な]前[まえ]を変[か]えます。"
         },
         {
-          "japanese": "すみません、コーヒーをお茶に変えます。",
-          "english": "Excuse me, I'll change my coffee to tea.",
+          "japanese": "すみません、パーティーの時間を変えました。六時です。",
+          "english": "Sorry, I changed the time of the party. It's at six.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "sumimasen",
-            "koohii",
-            "ocha",
-            "kaeru-change"
+            "v-paatii",
+            "jikan",
+            "kaeru-change",
+            "roku-v",
+            "ji-oclock"
           ],
           "word_spans": [
             {
@@ -22818,24 +22873,24 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "koohii",
+              "vocabulary_slug": "v-paatii",
               "start": 6,
-              "end": 10
+              "end": 11
             },
             {
-              "vocabulary_slug": "ocha",
-              "start": 11,
-              "end": 13
+              "vocabulary_slug": "jikan",
+              "start": 12,
+              "end": 14
             },
             {
               "vocabulary_slug": "kaeru-change",
-              "start": 14,
-              "end": 18,
-              "surface_form": "変えます",
+              "start": 15,
+              "end": 20,
+              "surface_form": "変えました",
               "inflection": "masu"
             }
           ],
-          "furigana": "すみません、コーヒーをお茶[ちゃ]に変[か]えます。"
+          "furigana": "すみません、パーティーの時[じ]間[かん]を変[か]えました。六[ろく]時[じ]です。"
         }
       ],
       "level": 3
@@ -23734,7 +23789,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -23802,50 +23857,48 @@
           "furigana": "おじいさんは下[した]着[ぎ]でテレビを見[み]ます。"
         },
         {
-          "japanese": "「そのかばんの物は何ですか。」「本と下着です。」",
-          "english": "\"What's in that bag?\" \"Books and underwear.\"",
+          "japanese": "ホテルに着きました。かばんに下着がありません！",
+          "english": "I've arrived at the hotel. There's no underwear in my bag!",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "sono",
+            "hoteru",
+            "v-tsuku-2",
             "kaban",
-            "mono",
-            "nan",
-            "hon",
-            "v-shitagi"
+            "v-shitagi",
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sono",
-              "start": 1,
+              "vocabulary_slug": "hoteru",
+              "start": 0,
               "end": 3
             },
             {
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 4,
+              "end": 9,
+              "surface_form": "着きました",
+              "inflection": "masu"
+            },
+            {
               "vocabulary_slug": "kaban",
-              "start": 3,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "mono",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "nan",
-              "start": 9,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "hon",
-              "start": 16,
-              "end": 17
+              "start": 10,
+              "end": 13
             },
             {
               "vocabulary_slug": "v-shitagi",
-              "start": 18,
-              "end": 20
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 17,
+              "end": 22,
+              "surface_form": "ありません",
+              "inflection": "masu"
             }
           ],
-          "furigana": "「そのかばんの物[もの]は何[なん]ですか。」「本[ほん]と下[した]着[ぎ]です。」"
+          "furigana": "ホテルに着[つ]きました。かばんに下[した]着[ぎ]がありません！"
         }
       ],
       "level": 3
