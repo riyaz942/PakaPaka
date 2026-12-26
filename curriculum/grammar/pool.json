@@ -35047,6 +35047,14 @@
           {
             "japanese": "卒業して以来、私は先生に会っていません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "先生には卒業して以来会っていません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生とは卒業して以来会っていません。",
+            "kind": "valid"
           }
         ]
       },
@@ -35070,6 +35078,30 @@
           },
           {
             "japanese": "先月から、兄と話していません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄とは先月以来話していません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄とは先月から話していません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "先月以来、私は兄と話していません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先月から、私は兄と話していません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は兄と先月以来話していません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は兄と先月から話していません。",
             "kind": "other_grammar"
           }
         ]
@@ -35095,6 +35127,18 @@
           },
           {
             "japanese": "私は結婚して以来、毎日料理をしています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "結婚して以来、私は毎日料理をしています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は結婚して以来、毎日料理しています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "結婚して以来、私は毎日料理しています。",
             "kind": "valid"
           }
         ]
@@ -35138,6 +35182,14 @@
           {
             "japanese": "去年以来、彼女からの手紙が来ていない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "彼女からは去年以来手紙が来ていない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼女からの手紙は去年以来来ていない。",
+            "kind": "valid"
           }
         ]
       },
@@ -35162,6 +35214,14 @@
           {
             "japanese": "あなたは引っ越して以来、友達と会っていますか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "友達には引っ越して以来会っていますか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "引っ越して以来、あなたは友達に会っていますか。",
+            "kind": "valid"
           }
         ]
       },
@@ -35177,6 +35237,14 @@
         "alternates": [
           {
             "japanese": "雨が春以来降っていない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "春以来、雨は降っていない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "雨は春以来降っていない。",
             "kind": "valid"
           }
         ]
@@ -35194,6 +35262,10 @@
           {
             "japanese": "私は眼鏡を変えて以来、よく見えます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "眼鏡を変えて以来、よく見えています。",
+            "kind": "valid"
           }
         ]
       }
@@ -35201,7 +35273,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "hantai-ni": {
@@ -35234,6 +35310,30 @@
           {
             "japanese": "兄は静かです。一方で、弟は賑やかです。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄は静かですが、弟は反対に賑やかです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は静かですが、弟は一方で賑やかです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私の兄は静かです。反対に、私の弟は賑やかです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の兄は静かです。一方で、私の弟は賑やかです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私の兄は静かです。反対に、弟は賑やかです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の兄は静かです。一方で、弟は賑やかです。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -35259,6 +35359,10 @@
           {
             "japanese": "昨日は暑かった。一方で、今日はとても寒い。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "昨日は暑かったが、今日は反対にとても寒い。",
+            "kind": "valid"
           }
         ]
       },
@@ -35282,6 +35386,14 @@
           },
           {
             "japanese": "私は忙しいが、一方で彼は暇だ。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私は忙しい。彼は反対に暇だ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は忙しい。彼は一方で暇だ。",
             "kind": "other_grammar"
           }
         ]
@@ -35310,6 +35422,26 @@
           {
             "japanese": "この町は夏に人が多いが、冬は反対に少ない。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この町は夏は人が多いが、冬は反対に少ない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この町は夏は人が多いが、反対に冬は人が少ない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この町は夏に人が多い。反対に、冬は少ない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この町は夏は人が多い。反対に、冬は少ない。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この町は夏に人が多いが、反対に冬には少ない。",
+            "kind": "valid"
           }
         ]
       },
@@ -35336,6 +35468,14 @@
           {
             "japanese": "北の町は雨だった。一方で、南の町はいい天気だった。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "北の町は雨だったが、南の町は反対にいい天気だった。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "北の町は雨だったが、南の町は一方でいい天気だった。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -35360,6 +35500,22 @@
           },
           {
             "japanese": "前の先生は優しかった。一方で、今の先生は厳しい。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "前の先生は優しかったが、今の先生は反対に厳しい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "前の先生は優しかったが、今の先生は一方で厳しい。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私の前の先生は優しかった。反対に、今の先生は厳しい。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の前の先生は優しかった。一方で、今の先生は厳しい。",
             "kind": "other_grammar"
           }
         ]
@@ -35386,6 +35542,38 @@
           {
             "japanese": "父は肉が好きです。一方で、母は肉を食べません。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "父は肉が好きです。母は反対に肉を食べません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父は肉が好きです。母は一方で肉を食べません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "父は肉が好きですが、母は反対に肉を食べません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父は肉が好きですが、母は一方で肉を食べません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "父は肉が好きですが、反対に母は食べません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "父は肉が好きですが、一方で母は食べません。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私の父は肉が好きです。反対に、母は肉を食べません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の父は肉が好きです。一方で、母は肉を食べません。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -35410,6 +35598,54 @@
           },
           {
             "japanese": "兄は野菜が嫌いです。一方で、姉は野菜が好きです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄は野菜が嫌いです。姉は反対に野菜が好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は野菜が嫌いです。姉は一方で野菜が好きです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄は野菜が嫌いですが、姉は反対に野菜が好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は野菜が嫌いですが、姉は一方で野菜が好きです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄は野菜が嫌いですが、反対に姉は好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は野菜が嫌いですが、一方で姉は好きです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄は野菜が嫌いですが、姉は反対に好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は野菜が嫌いですが、姉は一方で好きです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "兄は野菜が嫌いです。姉は反対に好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "兄は野菜が嫌いです。姉は一方で好きです。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "私の兄は野菜が嫌いです。反対に、姉は野菜が好きです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私の兄は野菜が嫌いです。一方で、姉は野菜が好きです。",
             "kind": "other_grammar"
           }
         ]
@@ -35442,7 +35678,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "koso": {
@@ -35473,6 +35713,22 @@
           },
           {
             "japanese": "今年は、タバコをやめます。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "今年こそ、私はタバコをやめます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今年は、私はタバコをやめます。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "タバコは今年こそやめます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "タバコは今年はやめます。",
             "kind": "other_grammar"
           }
         ]
@@ -35560,6 +35816,22 @@
           {
             "japanese": "部屋を今日こそ掃除します。",
             "kind": "valid"
+          },
+          {
+            "japanese": "今日こそ私は部屋を掃除します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "部屋は今日こそ掃除します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日こそ自分の部屋を掃除します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日こそ私の部屋を掃除します。",
+            "kind": "valid"
           }
         ]
       },
@@ -35625,6 +35897,22 @@
           {
             "japanese": "今度は約束を守ります。",
             "kind": "other_grammar"
+          },
+          {
+            "japanese": "今度こそ私は約束を守ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今度は私は約束を守ります。",
+            "kind": "other_grammar"
+          },
+          {
+            "japanese": "約束は今度こそ守ります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "約束は今度は守ります。",
+            "kind": "other_grammar"
           }
         ]
       },
@@ -35641,7 +35929,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "sae": {
