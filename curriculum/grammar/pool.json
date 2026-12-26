@@ -21977,26 +21977,6 @@
           {
             "japanese": "お茶が熱いうちに飲んだ方がいいです。",
             "kind": "valid"
-          },
-          {
-            "japanese": "お茶を熱いうちに飲んだ方がいいですよ。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "お茶は熱いうちに飲んだ方がいいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "熱いうちにお茶を飲んだ方がいいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "お茶を熱いうちに飲んだ方がいいです。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "お茶がまだ熱いうちに飲んだ方がいいですよ。",
-            "kind": "valid"
           }
         ]
       },
@@ -22019,10 +21999,6 @@
           },
           {
             "japanese": "私は名前を忘れないうちに書いた。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "忘れないうちに私は名前を書いた。",
             "kind": "valid"
           }
         ]
@@ -22047,31 +22023,24 @@
           {
             "japanese": "夏のうちに私は海で泳ぎたい。",
             "kind": "valid"
-          },
-          {
-            "japanese": "まだ夏のうちに海で泳ぎたい。",
-            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "暖かいうちに食べましょう。",
-        "english": "Let's eat it while it's warm.",
+        "japanese": "暖かいうちに公園を散歩しましょう。",
+        "english": "Let's take a walk in the park while it's warm.",
         "vocabulary_slugs": [
           "atatakai",
-          "taberu"
+          "kouen",
+          "sanpo-suru"
         ],
         "alternates": [
           {
-            "japanese": "それを暖かいうちに食べましょう。",
+            "japanese": "暖かいうちに公園で散歩しましょう。",
             "kind": "valid"
           },
           {
-            "japanese": "暖かいうちにそれを食べましょう。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ暖かいうちに食べましょう。",
+            "japanese": "公園を暖かいうちに散歩しましょう。",
             "kind": "valid"
           }
         ]
@@ -22115,10 +22084,6 @@
           {
             "japanese": "雨が降らないうちにうちに帰りましょう。",
             "kind": "valid"
-          },
-          {
-            "japanese": "雨の降らないうちに家に帰りましょう。",
-            "kind": "valid"
           }
         ]
       },
@@ -22144,38 +22109,6 @@
           {
             "japanese": "子供の寝ている間に、ご飯を食べた。",
             "kind": "other_grammar"
-          },
-          {
-            "japanese": "私は子供が寝ているうちにご飯を食べた。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "私は子供が寝ている間にご飯を食べた。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "子供が寝ているうちに私はご飯を食べた。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供が寝ている間に私はご飯を食べた。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "子供たちが寝ているうちにご飯を食べた。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供たちが寝ている間にご飯を食べた。",
-            "kind": "other_grammar"
-          },
-          {
-            "japanese": "子供たちの寝ているうちにご飯を食べた。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "子供たちの寝ている間にご飯を食べた。",
-            "kind": "other_grammar"
           }
         ]
       },
@@ -22197,14 +22130,6 @@
           },
           {
             "japanese": "明るいうちに家に帰りませんか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "まだ明るいうちに帰りましょうか。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "明るいうちに家に帰りましょうか。",
             "kind": "valid"
           }
         ]
@@ -22229,10 +22154,6 @@
           },
           {
             "japanese": "私は祖母が元気なうちに会いに行きます。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "祖母がまだ元気なうちに会いに行きます。",
             "kind": "valid"
           }
         ]
@@ -22265,11 +22186,7 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "tabi-ni": {
@@ -24006,7 +23923,16 @@
           "kyaku",
           "kuru-v"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私は今日、客として来ました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "今日、客として来ました。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "箱を椅子として使いました。",
@@ -24016,7 +23942,12 @@
           "isu",
           "tsukau"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私は箱を椅子として使いました。",
+            "kind": "valid"
+          }
+        ]
       },
       {
         "japanese": "家族として一緒に住んでいます。",
@@ -24052,14 +23983,23 @@
           "kare",
           "tasukeru"
         ],
-        "alternates": []
+        "alternates": [
+          {
+            "japanese": "私は友達として彼を助けたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "彼を友達として助けたいです。",
+            "kind": "valid"
+          }
+        ]
       },
       {
-        "japanese": "彼女は何として働いていますか。",
-        "english": "What does she work as?",
+        "japanese": "彼女は店員として働いていますか。",
+        "english": "Does she work as a shop clerk?",
         "vocabulary_slugs": [
           "kanojo",
-          "nani",
+          "ten-in",
           "hataraku",
           "iru-exist"
         ],
@@ -24083,13 +24023,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft",
-      "answers_check": {
-        "version": "1",
-        "model": "claude-code"
-      }
+      "review_status": "draft"
     }
   },
   "nitsuite": {
