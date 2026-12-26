@@ -15205,6 +15205,12 @@
           "kono",
           "ryouri",
           "oishii"
+        ],
+        "alternates": [
+          {
+            "japanese": "この料理、おいしそうです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15214,6 +15220,12 @@
           "sono",
           "michi-v",
           "abunai"
+        ],
+        "alternates": [
+          {
+            "japanese": "その道、危なそうですね。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15223,6 +15235,12 @@
           "dono",
           "mise",
           "yasui-adj"
+        ],
+        "alternates": [
+          {
+            "japanese": "安そうなのはどの店ですか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15237,6 +15255,10 @@
           {
             "japanese": "私はおいしそうなパンを買いました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "僕はおいしそうなパンを買いました。",
+            "kind": "valid"
           }
         ]
       },
@@ -15247,6 +15269,12 @@
           "ano",
           "ten-in",
           "shinsetsu"
+        ],
+        "alternates": [
+          {
+            "japanese": "あの店員、親切そうです。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15258,6 +15286,24 @@
           "atsui-obj",
           "mada",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "このコーヒーは熱そうなので、私はまだ飲みません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "このコーヒーが熱そうなので、まだ飲みません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "熱そうなので、このコーヒーはまだ飲みません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "このコーヒー、熱そうなので、まだ飲みません。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15267,6 +15313,12 @@
           "sono",
           "eiga",
           "omoshiroi"
+        ],
+        "alternates": [
+          {
+            "japanese": "その映画、面白そうですね。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15293,6 +15345,16 @@
           "kao",
           "suru",
           "iru-exist"
+        ],
+        "alternates": [
+          {
+            "japanese": "あの子が泣きそうな顔をしています。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あの子、泣きそうな顔をしています。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15309,6 +15371,14 @@
           {
             "japanese": "先生は忙しそうだったので、明日聞きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "先生が忙しそうだったので、私は明日聞きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "先生が忙しそうだったので、明日先生に聞きます。",
+            "kind": "valid"
           }
         ]
       }
@@ -15316,7 +15386,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "tara": {
@@ -15334,6 +15408,12 @@
           "sensei",
           "kiku-v",
           "wakaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は先生に聞いたら、分かりました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15349,6 +15429,10 @@
           {
             "japanese": "明日、暇だったら、映画を見ませんか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "明日あなたが暇だったら、映画を見ませんか。",
+            "kind": "valid"
           }
         ]
       },
@@ -15360,6 +15444,16 @@
           "hon",
           "yasui-adj",
           "kau-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "この本が安かったら、私は買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "安かったら、この本を買います。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15388,6 +15482,34 @@
           {
             "japanese": "家へ帰ったら、すぐ電話をします。",
             "kind": "valid"
+          },
+          {
+            "japanese": "家に帰ったら、すぐに電話をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家へ帰ったら、すぐに電話します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家へ帰ったら、すぐに電話をします。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は家に帰ったら、すぐ電話します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家に帰ったら、私はすぐ電話します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家に帰ったら、すぐあなたに電話します。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家に帰ったら、あなたにすぐ電話します。",
+            "kind": "valid"
           }
         ]
       },
@@ -15399,6 +15521,16 @@
           "aru",
           "tegami",
           "kaku"
+        ],
+        "alternates": [
+          {
+            "japanese": "私は時間があったら、手紙を書きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "時間があったら、私は手紙を書きます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15414,6 +15546,18 @@
           {
             "japanese": "風が強かったら、外へ出ません。",
             "kind": "valid"
+          },
+          {
+            "japanese": "風が強かったら、私は外に出ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "風が強かったら、私は外へ出ません。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は風が強かったら、外に出ません。",
+            "kind": "valid"
           }
         ]
       },
@@ -15425,6 +15569,12 @@
           "miru-v",
           "okane",
           "aru"
+        ],
+        "alternates": [
+          {
+            "japanese": "私が引き出しを見たら、お金がありました。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15435,6 +15585,16 @@
           "owaru",
           "biiru",
           "nomu-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "仕事が終わったら、私はビールを飲みます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は仕事が終わったら、ビールを飲みます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15445,6 +15605,16 @@
           "oriru",
           "sukoshi",
           "aruku"
+        ],
+        "alternates": [
+          {
+            "japanese": "バスを降りたら、少し歩きますよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "バスから降りたら、少し歩きます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15460,6 +15630,18 @@
           {
             "japanese": "私は薬を飲んだら、元気になりました。",
             "kind": "valid"
+          },
+          {
+            "japanese": "薬を飲んだら、私は元気になりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その薬を飲んだら、元気になりました。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "その薬を飲んだら、私は元気になりました。",
+            "kind": "valid"
           }
         ]
       }
@@ -15467,7 +15649,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "ba": {
@@ -15489,6 +15675,22 @@
           {
             "japanese": "学生なら、安いです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "学生であれば安いですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが学生であれば、安いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "学生ならば、安いです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが学生なら、安いです。",
+            "kind": "valid"
           }
         ]
       },
@@ -15500,6 +15702,20 @@
           "kasa",
           "yasui-adj",
           "kau-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "この傘が安ければ、私は買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "安ければ、この傘を買います。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はこの傘が安ければ、買います。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15509,6 +15725,24 @@
           "yukkuri",
           "hanasu-v",
           "wakaru"
+        ],
+        "alternates": [
+          {
+            "japanese": "ゆっくり話せば、私は分かります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたがゆっくり話せば、分かります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたがゆっくり話せば、私は分かります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "ゆっくりと話せば、分かります。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15518,6 +15752,24 @@
           "dou",
           "suru",
           "ii"
+        ],
+        "alternates": [
+          {
+            "japanese": "私はどうすれば、いいですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どうすれば、いいでしょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どうすれば、いいんですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "どうすれば、いいのですか。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15533,6 +15785,22 @@
           {
             "japanese": "時間があれば、図書館へ行きます。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は時間があれば、図書館に行きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "時間があれば、私は図書館に行きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "時間があれば、私は図書館へ行きます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私は時間があれば、図書館へ行きます。",
+            "kind": "valid"
           }
         ]
       },
@@ -15544,6 +15812,24 @@
           "benkyou-suru",
           "jouzu",
           "naru-become"
+        ],
+        "alternates": [
+          {
+            "japanese": "毎日勉強をすれば、上手になります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日勉強すれば、上手になりますよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "毎日勉強をすれば、上手になりますよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは毎日勉強すれば、上手になります。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15554,6 +15840,12 @@
           "deru-v",
           "kaigi",
           "okureru"
+        ],
+        "alternates": [
+          {
+            "japanese": "早く出れば、会議に遅れませんよ。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15565,6 +15857,24 @@
           "omoi",
           "watashi",
           "motsu"
+        ],
+        "alternates": [
+          {
+            "japanese": "そのかばんが重ければ、私が持ちますよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "そのかばんが重ければ、持ちます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "そのかばんが重ければ、僕が持ちます。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "重ければ、私がそのかばんを持ちます。",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -15579,6 +15889,22 @@
         "alternates": [
           {
             "japanese": "家が駅から近ければ、便利です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたの家が駅に近ければ、便利です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたの家が駅から近ければ、便利です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家が駅に近ければ、便利ですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "家が駅から近ければ、便利ですよ。",
             "kind": "valid"
           }
         ]
@@ -15598,6 +15924,22 @@
           {
             "japanese": "この道をまっすぐ行けば、駅があります。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この道をまっすぐに行けば、駅がありますよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "まっすぐこの道を行けば、駅がありますよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この道をまっすぐに行けば、駅があります。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "まっすぐこの道を行けば、駅があります。",
+            "kind": "valid"
           }
         ]
       }
@@ -15605,7 +15947,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "nara": {
@@ -15644,6 +15990,22 @@
           {
             "japanese": "あなたが行くなら、僕も行きたいです。",
             "kind": "valid"
+          },
+          {
+            "japanese": "行くなら、私も行きたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが行くなら、私も行きたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "行くのなら、僕も行きたいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが行くのなら、僕も行きたいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -15659,6 +16021,26 @@
         "alternates": [
           {
             "japanese": "暇なら、私の家へ来ませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "暇なら、僕の家に来ませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "暇なら、僕の家へ来ませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "暇なら、家に来ませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが暇なら、私の家に来ませんか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが暇なら、私の家へ来ませんか。",
             "kind": "valid"
           }
         ]
@@ -15676,6 +16058,10 @@
           {
             "japanese": "コーヒーなら、あの喫茶店がおいしいですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "コーヒーなら、あの喫茶店のがおいしいです。",
+            "kind": "valid"
           }
         ]
       },
@@ -15691,6 +16077,14 @@
         "alternates": [
           {
             "japanese": "お腹が痛いなら、今日休みましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お腹が痛いのなら、今日は休みましょう。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お腹が痛いのなら、今日休みましょう。",
             "kind": "valid"
           }
         ]
@@ -15714,6 +16108,18 @@
           },
           {
             "japanese": "勉強をするなら、図書館がいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "勉強するのなら、図書館がいいですよ。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "勉強するのなら、図書館がいいです。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたが勉強するなら、図書館がいいですよ。",
             "kind": "valid"
           }
         ]
@@ -15747,6 +16153,18 @@
           {
             "japanese": "お茶を買うなら、あそこの店ですよ。",
             "kind": "valid"
+          },
+          {
+            "japanese": "あなたがお茶を買うなら、あそこの店です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お茶を買うのなら、あそこの店です。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "お茶を買うのなら、あそこの店ですよ。",
+            "kind": "valid"
           }
         ]
       },
@@ -15761,6 +16179,26 @@
         "alternates": [
           {
             "japanese": "旅行をするなら、どこがいいですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が旅行するなら、どこがいいですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私が旅行をするなら、どこがいいですか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "旅行するなら、どこがいいでしょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "旅行をするなら、どこがいいでしょうか。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "旅行するのなら、どこがいいですか。",
             "kind": "valid"
           }
         ]
@@ -15778,6 +16216,10 @@
           {
             "japanese": "魚が嫌いなら、肉はどうでしょうか。",
             "kind": "valid"
+          },
+          {
+            "japanese": "魚が嫌いなら、お肉はどうですか。",
+            "kind": "valid"
           }
         ]
       }
@@ -15785,7 +16227,11 @@
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "potential": {
@@ -15845,11 +16291,12 @@
         ]
       },
       {
-        "japanese": "ここから海が見られる？",
-        "english": "Can you see the sea from here?",
+        "japanese": "この映画はどこで見られる？",
+        "english": "Where can I watch this movie?",
         "vocabulary_slugs": [
-          "koko",
-          "umi",
+          "kono",
+          "eiga",
+          "doko",
           "miru-v"
         ]
       },
@@ -15958,7 +16405,7 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-6",
+      "generator_model": "codex",
       "prompt_version": "1",
       "review_status": "draft"
     }
