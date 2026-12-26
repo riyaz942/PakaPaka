@@ -17106,7 +17106,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -17134,16 +17134,45 @@
           "furigana": "どちらに行[い]きますか？"
         },
         {
-          "japanese": "公園はどちらですか？",
-          "english": "Which way is the park?",
+          "japanese": "すみません、トイレはどちらですか？",
+          "english": "Excuse me, which way is the restroom?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kouen",
+            "sumimasen",
+            "toire",
             "dochira"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kouen",
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "toire",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "dochira",
+              "start": 10,
+              "end": 13
+            }
+          ],
+          "furigana": "すみません、トイレはどちらですか？"
+        },
+        {
+          "japanese": "先生はどちらへ行きましたか？",
+          "english": "Which way did the teacher go?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sensei",
+            "dochira",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sensei",
               "start": 0,
               "end": 2
             },
@@ -17151,33 +17180,16 @@
               "vocabulary_slug": "dochira",
               "start": 3,
               "end": 6
-            }
-          ],
-          "furigana": "公[こう]園[えん]はどちらですか？"
-        },
-        {
-          "japanese": "どちらから来ましたか？",
-          "english": "Which way did you come from?",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "dochira",
-            "kuru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "dochira",
-              "start": 0,
-              "end": 3
             },
             {
-              "vocabulary_slug": "kuru-v",
-              "start": 5,
-              "end": 9,
-              "surface_form": "来ました",
+              "vocabulary_slug": "iku-v",
+              "start": 7,
+              "end": 12,
+              "surface_form": "行きました",
               "inflection": "masu"
             }
           ],
-          "furigana": "どちらから来[き]ましたか？"
+          "furigana": "先[せん]生[せい]はどちらへ行[い]きましたか？"
         }
       ],
       "level": 3
@@ -17206,38 +17218,30 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "いつ学校に行きますか？",
-          "english": "When do you go to school?",
+          "japanese": "パーティーはいつですか？",
+          "english": "When is the party?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "itsu",
-            "gakkou-v",
-            "iku-v"
+            "v-paatii",
+            "itsu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "itsu",
+              "vocabulary_slug": "v-paatii",
               "start": 0,
-              "end": 2
+              "end": 5
             },
             {
-              "vocabulary_slug": "gakkou-v",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 5,
-              "end": 9,
-              "surface_form": "行きます",
-              "inflection": "masu"
+              "vocabulary_slug": "itsu",
+              "start": 6,
+              "end": 8
             }
           ],
-          "furigana": "いつ学[がっ]校[こう]に行[い]きますか？"
+          "furigana": "パーティーはいつですか？"
         },
         {
           "japanese": "彼はいつ来ますか？",
@@ -17270,13 +17274,13 @@
           "furigana": "彼[かれ]はいつ来[き]ますか？"
         },
         {
-          "japanese": "いつ晩ご飯を食べますか？",
-          "english": "When do you eat dinner?",
+          "japanese": "いつニュースを見ますか？",
+          "english": "When do you watch the news?",
           "sort_order": 2,
           "vocabulary_slugs": [
             "itsu",
-            "bangohan",
-            "taberu"
+            "nyuusu",
+            "miru-v"
           ],
           "word_spans": [
             {
@@ -17285,19 +17289,19 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "bangohan",
+              "vocabulary_slug": "nyuusu",
               "start": 2,
-              "end": 5
+              "end": 6
             },
             {
-              "vocabulary_slug": "taberu",
-              "start": 6,
+              "vocabulary_slug": "miru-v",
+              "start": 7,
               "end": 10,
-              "surface_form": "食べます",
+              "surface_form": "見ます",
               "inflection": "masu"
             }
           ],
-          "furigana": "いつ晩[ばん]ご飯[はん]を食[た]べますか？"
+          "furigana": "いつニュースを見[み]ますか？"
         }
       ],
       "level": 3
@@ -17327,7 +17331,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -17383,34 +17387,34 @@
           "furigana": "パンをいくつ食[た]べますか？"
         },
         {
-          "japanese": "友達はいくつ来ますか？",
-          "english": "How many friends are coming?",
+          "japanese": "かばんはいくつありますか？",
+          "english": "How many bags do you have?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "tomodachi",
+            "kaban",
             "ikutsu",
-            "kuru-v"
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "kaban",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "ikutsu",
-              "start": 3,
-              "end": 6
+              "start": 4,
+              "end": 7
             },
             {
-              "vocabulary_slug": "kuru-v",
-              "start": 6,
-              "end": 9,
-              "surface_form": "来ます",
+              "vocabulary_slug": "aru",
+              "start": 7,
+              "end": 11,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
-          "furigana": "友[とも]達[だち]はいくつ来[き]ますか？"
+          "furigana": "かばんはいくつありますか？"
         }
       ],
       "level": 3
@@ -17444,7 +17448,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -17478,32 +17482,46 @@
           "furigana": "本[ほん]を四[よっ]つ買[か]いました。"
         },
         {
-          "japanese": "部屋に窓が四つあります。",
-          "english": "There are four windows in the room.",
+          "japanese": "このホテルにレストランが四つあります。",
+          "english": "There are four restaurants in this hotel.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "heya",
-            "mado",
-            "yottsu"
+            "kono",
+            "hoteru",
+            "resutoran",
+            "yottsu",
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "heya",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "mado",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "hoteru",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "resutoran",
+              "start": 6,
+              "end": 11
             },
             {
               "vocabulary_slug": "yottsu",
-              "start": 5,
-              "end": 7
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 14,
+              "end": 18,
+              "surface_form": "あります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "部屋[へや]に窓[まど]が四[よっ]つあります。"
+          "furigana": "このホテルにレストランが四[よっ]つあります。"
         },
         {
           "japanese": "パンを四つ食べます。",
@@ -17567,7 +17585,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -17631,17 +17649,17 @@
           "furigana": "パンを三[みっ]つ食[た]べました。"
         },
         {
-          "japanese": "写真を三つ見ました。",
-          "english": "I looked at three photos.",
+          "japanese": "今日は三つ間違えました。",
+          "english": "I got three wrong today.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "shashin",
+            "kyou",
             "mittsu",
-            "miru-v"
+            "machigaeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shashin",
+              "vocabulary_slug": "kyou",
               "start": 0,
               "end": 2
             },
@@ -17651,14 +17669,14 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "machigaeru",
               "start": 5,
-              "end": 9,
-              "surface_form": "見ました",
+              "end": 11,
+              "surface_form": "間違えました",
               "inflection": "masu"
             }
           ],
-          "furigana": "写[しゃ]真[しん]を三[みっ]つ見[み]ました。"
+          "furigana": "今日[きょう]は三[みっ]つ間[ま]違[ちが]えました。"
         }
       ],
       "level": 3
@@ -17692,7 +17710,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -17726,34 +17744,32 @@
           "furigana": "本[ほん]を五[いつ]つ買[か]いました。"
         },
         {
-          "japanese": "写真を五つ見ました。",
-          "english": "I looked at five photos.",
+          "japanese": "この五つをください。",
+          "english": "I'll take these five, please.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "shashin",
+            "kono",
             "itsutsu",
-            "miru-v"
+            "v-kudasai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shashin",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "itsutsu",
-              "start": 3,
-              "end": 5
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "v-kudasai",
               "start": 5,
-              "end": 9,
-              "surface_form": "見ました",
-              "inflection": "masu"
+              "end": 9
             }
           ],
-          "furigana": "写[しゃ]真[しん]を五[いつ]つ見[み]ました。"
+          "furigana": "この五[いつ]つをください。"
         },
         {
           "japanese": "パンを五つ食べます。",
@@ -17817,7 +17833,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -17851,47 +17867,17 @@
           "furigana": "パンを六[むっ]つ買[か]います。"
         },
         {
-          "japanese": "魚を六つ食べました。",
-          "english": "I ate six pieces of fish.",
+          "japanese": "名前を六つ書きました。",
+          "english": "I wrote down six names.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "sakana",
+            "namae",
             "muttsu",
-            "taberu"
+            "kaku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sakana",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "muttsu",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 4,
-              "end": 9,
-              "surface_form": "食べました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "魚[さかな]を六[むっ]つ食[た]べました。"
-        },
-        {
-          "japanese": "写真を六つ見ます。",
-          "english": "I'll look at six photos.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "shashin",
-            "muttsu",
-            "miru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "shashin",
+              "vocabulary_slug": "namae",
               "start": 0,
               "end": 2
             },
@@ -17901,14 +17887,42 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "kaku",
               "start": 5,
-              "end": 8,
-              "surface_form": "見ます",
+              "end": 10,
+              "surface_form": "書きました",
               "inflection": "masu"
             }
           ],
-          "furigana": "写[しゃ]真[しん]を六[むっ]つ見[み]ます。"
+          "furigana": "名[な]前[まえ]を六[むっ]つ書[か]きました。"
+        },
+        {
+          "japanese": "テーブルは六つで十分です。",
+          "english": "Six tables is enough.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "teeburu",
+            "muttsu",
+            "juubun"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "teeburu",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "muttsu",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "juubun",
+              "start": 8,
+              "end": 10
+            }
+          ],
+          "furigana": "テーブルは六[むっ]つで十[じゅう]分[ぶん]です。"
         }
       ],
       "level": 3
@@ -17942,7 +17956,7 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -17976,26 +17990,38 @@
           "furigana": "本[ほん]を七[なな]つ買[か]いました。"
         },
         {
-          "japanese": "写真が七つあります。",
-          "english": "There are seven photos.",
+          "japanese": "私のかばんはあの七つです。",
+          "english": "My bags are those seven over there.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "shashin",
+            "watashi",
+            "kaban",
+            "ano",
             "nanatsu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shashin",
+              "vocabulary_slug": "watashi",
               "start": 0,
-              "end": 2
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ano",
+              "start": 6,
+              "end": 8
             },
             {
               "vocabulary_slug": "nanatsu",
-              "start": 3,
-              "end": 5
+              "start": 8,
+              "end": 10
             }
           ],
-          "furigana": "写[しゃ]真[しん]が七[なな]つあります。"
+          "furigana": "私[わたし]のかばんはあの七[なな]つです。"
         },
         {
           "japanese": "パンを七つ食べました。",
@@ -18059,7 +18085,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -18123,34 +18149,45 @@
           "furigana": "パンを九[ここの]つ食[た]べます。"
         },
         {
-          "japanese": "写真を九つ見ました。",
-          "english": "I looked at nine photos.",
+          "japanese": "どのドアですか？ドアは九つあります。",
+          "english": "Which door? There are nine of them.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "shashin",
+            "dono",
+            "doa",
             "kokonotsu",
-            "miru-v"
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shashin",
+              "vocabulary_slug": "dono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "kokonotsu",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "doa",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 5,
-              "end": 9,
-              "surface_form": "見ました",
+              "vocabulary_slug": "doa",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kokonotsu",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 13,
+              "end": 17,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
-          "furigana": "写[しゃ]真[しん]を九[ここの]つ見[み]ました。"
+          "furigana": "どのドアですか？ドアは九[ここの]つあります。"
         }
       ],
       "level": 3
@@ -18188,7 +18225,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -18217,58 +18254,39 @@
           "furigana": "パンを十[じゅう]買[か]います。"
         },
         {
-          "japanese": "部屋に写真が十あります。",
-          "english": "There are ten photos in the room.",
+          "japanese": "九つではありません。十です。",
+          "english": "There aren't nine. There are ten.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "heya",
-            "shashin",
+            "kokonotsu",
             "too"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "heya",
+              "vocabulary_slug": "kokonotsu",
               "start": 0,
               "end": 2
-            },
-            {
-              "vocabulary_slug": "shashin",
-              "start": 3,
-              "end": 5
             }
           ],
-          "furigana": "部屋[へや]に写[しゃ]真[しん]が十[じゅう]あります。"
+          "furigana": "九[ここの]つではありません。十[じゅう]です。"
         },
         {
-          "japanese": "昨日、魚を十食べました。",
-          "english": "Yesterday I ate ten fish.",
+          "japanese": "コーヒーを十お願いします。",
+          "english": "Ten coffees, please.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kinou",
-            "sakana",
+            "koohii",
             "too",
-            "taberu"
+            "onegaishimasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kinou",
+              "vocabulary_slug": "koohii",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "sakana",
-              "start": 3,
               "end": 4
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 6,
-              "end": 11,
-              "surface_form": "食べました",
-              "inflection": "masu"
             }
           ],
-          "furigana": "昨日[きのう]、魚[さかな]を十[じゅう]食[た]べました。"
+          "furigana": "コーヒーを十[じゅう]お願[ねが]いします。"
         }
       ],
       "level": 3

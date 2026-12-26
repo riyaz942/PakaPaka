@@ -4452,26 +4452,28 @@
         ]
       },
       {
-        "japanese": "公園はどちらですか？",
-        "english": "Which way is the park?",
+        "japanese": "すみません、トイレはどちらですか？",
+        "english": "Excuse me, which way is the restroom?",
         "vocabulary_slugs": [
-          "kouen",
+          "sumimasen",
+          "toire",
           "dochira"
         ]
       },
       {
-        "japanese": "どちらから来ましたか？",
-        "english": "Which way did you come from?",
+        "japanese": "先生はどちらへ行きましたか？",
+        "english": "Which way did the teacher go?",
         "vocabulary_slugs": [
+          "sensei",
           "dochira",
-          "kuru-v"
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doko": {
@@ -10504,19 +10506,19 @@
         ]
       },
       {
-        "japanese": "友達はいくつ来ますか？",
-        "english": "How many friends are coming?",
+        "japanese": "かばんはいくつありますか？",
+        "english": "How many bags do you have?",
         "vocabulary_slugs": [
-          "tomodachi",
+          "kaban",
           "ikutsu",
-          "kuru-v"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ima": {
@@ -11307,12 +11309,11 @@
   "itsu": {
     "example_sentences": [
       {
-        "japanese": "いつ学校に行きますか？",
-        "english": "When do you go to school?",
+        "japanese": "パーティーはいつですか？",
+        "english": "When is the party?",
         "vocabulary_slugs": [
-          "itsu",
-          "gakkou-v",
-          "iku-v"
+          "v-paatii",
+          "itsu"
         ]
       },
       {
@@ -11325,19 +11326,19 @@
         ]
       },
       {
-        "japanese": "いつ晩ご飯を食べますか？",
-        "english": "When do you eat dinner?",
+        "japanese": "いつニュースを見ますか？",
+        "english": "When do you watch the news?",
         "vocabulary_slugs": [
           "itsu",
-          "bangohan",
-          "taberu"
+          "nyuusu",
+          "miru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "itsuka": {
@@ -11428,12 +11429,12 @@
         ]
       },
       {
-        "japanese": "写真を五つ見ました。",
-        "english": "I looked at five photos.",
+        "japanese": "この五つをください。",
+        "english": "I'll take these five, please.",
         "vocabulary_slugs": [
-          "shashin",
+          "kono",
           "itsutsu",
-          "miru-v"
+          "v-kudasai"
         ]
       },
       {
@@ -11447,9 +11448,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ittekimasu": {
@@ -16480,19 +16481,20 @@
         ]
       },
       {
-        "japanese": "写真を九つ見ました。",
-        "english": "I looked at nine photos.",
+        "japanese": "どのドアですか？ドアは九つあります。",
+        "english": "Which door? There are nine of them.",
         "vocabulary_slugs": [
-          "shashin",
+          "dono",
+          "doa",
           "kokonotsu",
-          "miru-v"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kokuban": {
@@ -20842,19 +20844,19 @@
         ]
       },
       {
-        "japanese": "写真を三つ見ました。",
-        "english": "I looked at three photos.",
+        "japanese": "今日は三つ間違えました。",
+        "english": "I got three wrong today.",
         "vocabulary_slugs": [
-          "shashin",
+          "kyou",
           "mittsu",
-          "miru-v"
+          "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mizu": {
@@ -21870,28 +21872,28 @@
         ]
       },
       {
-        "japanese": "魚を六つ食べました。",
-        "english": "I ate six pieces of fish.",
+        "japanese": "名前を六つ書きました。",
+        "english": "I wrote down six names.",
         "vocabulary_slugs": [
-          "sakana",
+          "namae",
           "muttsu",
-          "taberu"
+          "kaku"
         ]
       },
       {
-        "japanese": "写真を六つ見ます。",
-        "english": "I'll look at six photos.",
+        "japanese": "テーブルは六つで十分です。",
+        "english": "Six tables is enough.",
         "vocabulary_slugs": [
-          "shashin",
+          "teeburu",
           "muttsu",
-          "miru-v"
+          "juubun"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "muzukashii": {
@@ -22570,10 +22572,12 @@
         ]
       },
       {
-        "japanese": "写真が七つあります。",
-        "english": "There are seven photos.",
+        "japanese": "私のかばんはあの七つです。",
+        "english": "My bags are those seven over there.",
         "vocabulary_slugs": [
-          "shashin",
+          "watashi",
+          "kaban",
+          "ano",
           "nanatsu"
         ]
       },
@@ -22588,9 +22592,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nani": {
@@ -34585,29 +34589,27 @@
         ]
       },
       {
-        "japanese": "部屋に写真が十あります。",
-        "english": "There are ten photos in the room.",
+        "japanese": "九つではありません。十です。",
+        "english": "There aren't nine. There are ten.",
         "vocabulary_slugs": [
-          "heya",
-          "shashin",
+          "kokonotsu",
           "too"
         ]
       },
       {
-        "japanese": "昨日、魚を十食べました。",
-        "english": "Yesterday I ate ten fish.",
+        "japanese": "コーヒーを十お願いします。",
+        "english": "Ten coffees, please.",
         "vocabulary_slugs": [
-          "kinou",
-          "sakana",
+          "koohii",
           "too",
-          "taberu"
+          "onegaishimasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tooi": {
@@ -38150,12 +38152,14 @@
         ]
       },
       {
-        "japanese": "部屋に窓が四つあります。",
-        "english": "There are four windows in the room.",
+        "japanese": "このホテルにレストランが四つあります。",
+        "english": "There are four restaurants in this hotel.",
         "vocabulary_slugs": [
-          "heya",
-          "mado",
-          "yottsu"
+          "kono",
+          "hoteru",
+          "resutoran",
+          "yottsu",
+          "aru"
         ]
       },
       {
@@ -38169,9 +38173,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "youji": {
