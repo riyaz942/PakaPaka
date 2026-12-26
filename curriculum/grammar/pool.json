@@ -16288,6 +16288,12 @@
           "kono",
           "niku",
           "taberu"
+        ],
+        "alternates": [
+          {
+            "japanese": "あなたはこの肉も食べられる？",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16298,6 +16304,16 @@
           "eiga",
           "doko",
           "miru-v"
+        ],
+        "alternates": [
+          {
+            "japanese": "どこでこの映画が見られる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "この映画、どこで見られる？",
+            "kind": "valid"
+          }
         ]
       },
       {
@@ -16312,6 +16328,10 @@
         "alternates": [
           {
             "japanese": "全部このかばんに入れられる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "このかばんの中に全部入れられる？",
             "kind": "valid"
           }
         ]
@@ -16329,6 +16349,10 @@
           {
             "japanese": "明日早く出られるので、手伝います。",
             "kind": "valid"
+          },
+          {
+            "japanese": "私は明日早く出られるので、手伝います。",
+            "kind": "valid"
           }
         ]
       },
@@ -16344,6 +16368,18 @@
         "alternates": [
           {
             "japanese": "明日の朝は早く起きられる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日は朝早く起きられる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "明日、朝早く起きられる？",
+            "kind": "valid"
+          },
+          {
+            "japanese": "あなたは明日の朝早く起きられる？",
             "kind": "valid"
           }
         ]
@@ -16362,11 +16398,19 @@
           {
             "japanese": "この部屋は静かだから、よく寝られる。",
             "kind": "valid"
+          },
+          {
+            "japanese": "この部屋が静かなので、よく寝られる。",
+            "kind": "valid"
+          },
+          {
+            "japanese": "私はこの部屋が静かなので、よく寝られる。",
+            "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "先生は学生の名前を全部覚えられる。",
+        "japanese": "先生は学生の名前が全部覚えられる。",
         "english": "The teacher can remember all the students' names.",
         "vocabulary_slugs": [
           "sensei",
@@ -16377,13 +16421,13 @@
         ],
         "alternates": [
           {
-            "japanese": "先生は学生の名前が全部覚えられる。",
+            "japanese": "先生は全部の学生の名前が覚えられる。",
             "kind": "valid"
           }
         ]
       },
       {
-        "japanese": "この鍵で部屋のドアを開けられる。",
+        "japanese": "この鍵で部屋のドアが開けられる。",
         "english": "You can open the door of the room with this key.",
         "vocabulary_slugs": [
           "kono",
@@ -16394,11 +16438,7 @@
         ],
         "alternates": [
           {
-            "japanese": "この鍵で部屋のドアが開けられる。",
-            "kind": "valid"
-          },
-          {
-            "japanese": "部屋のドアをこの鍵で開けられる。",
+            "japanese": "部屋のドアはこの鍵で開けられる。",
             "kind": "valid"
           }
         ]
@@ -16407,7 +16447,23 @@
     "_meta": {
       "generator_model": "codex",
       "prompt_version": "1",
-      "review_status": "draft"
+      "review_status": "draft",
+      "sentence_fixes": [
+        {
+          "old": "先生は学生の名前を全部覚えられる。",
+          "new": "先生は学生の名前が全部覚えられる。",
+          "reason": "The lesson teaches が, not を, as the default for the thing you can do."
+        },
+        {
+          "old": "この鍵で部屋のドアを開けられる。",
+          "new": "この鍵で部屋のドアが開けられる。",
+          "reason": "The lesson teaches が, not を, as the default for the thing you can do."
+        }
+      ],
+      "answers_check": {
+        "version": "1",
+        "model": "claude-code"
+      }
     }
   },
   "passive": {

@@ -127713,6 +127713,53 @@
               "vocabulary_slug": "taberu",
               "in_grammar": true
             }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "あなたはこの肉[にく]も食[た]べられる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "肉",
+                  "reading": "にく",
+                  "role": "word",
+                  "vocabulary_slug": "niku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "も",
+                  "reading": "も",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "食べられる",
+                  "reading": "たべられる",
+                  "role": "word",
+                  "vocabulary_slug": "taberu",
+                  "in_grammar": true
+                }
+              ]
+            }
           ]
         },
         {
@@ -127795,6 +127842,94 @@
               "role": "word",
               "vocabulary_slug": "miru-v",
               "in_grammar": true
+            }
+          ],
+          "build_alternates": [
+            {
+              "furigana": "どこでこの映[えい]画[が]が見[み]られる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "どこ",
+                  "reading": "どこ",
+                  "role": "word",
+                  "vocabulary_slug": "doko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "映画",
+                  "reading": "えいが",
+                  "role": "word",
+                  "vocabulary_slug": "eiga",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "見られる",
+                  "reading": "みられる",
+                  "role": "word",
+                  "vocabulary_slug": "miru-v",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "この映[えい]画[が]、どこで見[み]られる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "映画",
+                  "reading": "えいが",
+                  "role": "word",
+                  "vocabulary_slug": "eiga",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "どこ",
+                  "reading": "どこ",
+                  "role": "word",
+                  "vocabulary_slug": "doko",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "で",
+                  "reading": "で",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "見られる",
+                  "reading": "みられる",
+                  "role": "word",
+                  "vocabulary_slug": "miru-v",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
@@ -127914,6 +128049,58 @@
                   "in_grammar": true
                 }
               ]
+            },
+            {
+              "furigana": "このかばんの中[なか]に全[ぜん]部[ぶ]入[い]れられる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "かばん",
+                  "reading": "かばん",
+                  "role": "word",
+                  "vocabulary_slug": "kaban",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "中",
+                  "reading": "なか",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "に",
+                  "reading": "に",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "全部",
+                  "reading": "ぜんぶ",
+                  "role": "word",
+                  "vocabulary_slug": "zenbu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "入れられる",
+                  "reading": "いれられる",
+                  "role": "word",
+                  "vocabulary_slug": "ireru-v",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
@@ -128008,6 +128195,58 @@
               "furigana": "明日[あした]早[はや]く出[で]られるので、手伝[てつだ]います。",
               "kind": "valid",
               "units": [
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "早く",
+                  "reading": "はやく",
+                  "role": "word",
+                  "vocabulary_slug": "hayai-early",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "出られる",
+                  "reading": "でられる",
+                  "role": "word",
+                  "vocabulary_slug": "deru-v",
+                  "in_grammar": true
+                },
+                {
+                  "surface": "ので",
+                  "reading": "ので",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "手伝います",
+                  "reading": "てつだいます",
+                  "role": "word",
+                  "vocabulary_slug": "tetsudau",
+                  "in_grammar": false
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]は明日[あした]早[はや]く出[で]られるので、手伝[てつだ]います。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
                 {
                   "surface": "明日",
                   "reading": "あした",
@@ -128153,6 +128392,132 @@
                   "surface": "は",
                   "reading": "は",
                   "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "早く",
+                  "reading": "はやく",
+                  "role": "word",
+                  "vocabulary_slug": "hayai-early",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きられる",
+                  "reading": "おきられる",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "明日[あした]は朝[あさ]早[はや]く起[お]きられる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "早く",
+                  "reading": "はやく",
+                  "role": "word",
+                  "vocabulary_slug": "hayai-early",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きられる",
+                  "reading": "おきられる",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "明日[あした]、朝[あさ]早[はや]く起[お]きられる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "早く",
+                  "reading": "はやく",
+                  "role": "word",
+                  "vocabulary_slug": "hayai-early",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "起きられる",
+                  "reading": "おきられる",
+                  "role": "word",
+                  "vocabulary_slug": "okiru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "あなたは明日[あした]の朝[あさ]早[はや]く起[お]きられる？",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "あなた",
+                  "reading": "あなた",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "明日",
+                  "reading": "あした",
+                  "role": "word",
+                  "vocabulary_slug": "ashita",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "朝",
+                  "reading": "あさ",
+                  "role": "word",
+                  "vocabulary_slug": "asa",
                   "in_grammar": false
                 },
                 {
@@ -128321,11 +128686,129 @@
                   "in_grammar": true
                 }
               ]
+            },
+            {
+              "furigana": "この部屋[へや]が静[しず]かなので、よく寝[ね]られる。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "静かな",
+                  "reading": "しずかな",
+                  "role": "word",
+                  "vocabulary_slug": "shizuka",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ので",
+                  "reading": "ので",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "よく",
+                  "reading": "よく",
+                  "role": "word",
+                  "vocabulary_slug": "yoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "寝られる",
+                  "reading": "ねられる",
+                  "role": "word",
+                  "vocabulary_slug": "neru",
+                  "in_grammar": true
+                }
+              ]
+            },
+            {
+              "furigana": "私[わたし]はこの部屋[へや]が静[しず]かなので、よく寝[ね]られる。",
+              "kind": "valid",
+              "units": [
+                {
+                  "surface": "私",
+                  "reading": "わたし",
+                  "role": "other",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "は",
+                  "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "この",
+                  "reading": "この",
+                  "role": "word",
+                  "vocabulary_slug": "kono",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "部屋",
+                  "reading": "へや",
+                  "role": "word",
+                  "vocabulary_slug": "heya",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "が",
+                  "reading": "が",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "静かな",
+                  "reading": "しずかな",
+                  "role": "word",
+                  "vocabulary_slug": "shizuka",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "ので",
+                  "reading": "ので",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "よく",
+                  "reading": "よく",
+                  "role": "word",
+                  "vocabulary_slug": "yoku",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "寝られる",
+                  "reading": "ねられる",
+                  "role": "word",
+                  "vocabulary_slug": "neru",
+                  "in_grammar": true
+                }
+              ]
             }
           ]
         },
         {
-          "japanese": "先生は学生の名前を全部覚えられる。",
+          "japanese": "先生は学生の名前が全部覚えられる。",
           "english": "The teacher can remember all the students' names.",
           "sort_order": 8,
           "vocabulary_slugs": [
@@ -128335,7 +128818,7 @@
             "zenbu",
             "oboeru"
           ],
-          "furigana": "先[せん]生[せい]は学[がく]生[せい]の名[な]前[まえ]を全[ぜん]部[ぶ]覚[おぼ]えられる。",
+          "furigana": "先[せん]生[せい]は学[がく]生[せい]の名[な]前[まえ]が全[ぜん]部[ぶ]覚[おぼ]えられる。",
           "word_spans": [
             {
               "vocabulary_slug": "sensei",
@@ -128405,8 +128888,8 @@
               "in_grammar": false
             },
             {
-              "surface": "を",
-              "reading": "を",
+              "surface": "が",
+              "reading": "が",
               "role": "particle",
               "in_grammar": false
             },
@@ -128427,7 +128910,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "先[せん]生[せい]は学[がく]生[せい]の名[な]前[まえ]が全[ぜん]部[ぶ]覚[おぼ]えられる。",
+              "furigana": "先[せん]生[せい]は全[ぜん]部[ぶ]の学[がく]生[せい]の名[な]前[まえ]が覚[おぼ]えられる。",
               "kind": "valid",
               "units": [
                 {
@@ -128440,6 +128923,19 @@
                 {
                   "surface": "は",
                   "reading": "は",
+                  "role": "particle",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "全部",
+                  "reading": "ぜんぶ",
+                  "role": "word",
+                  "vocabulary_slug": "zenbu",
+                  "in_grammar": false
+                },
+                {
+                  "surface": "の",
+                  "reading": "の",
                   "role": "particle",
                   "in_grammar": false
                 },
@@ -128470,13 +128966,6 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "全部",
-                  "reading": "ぜんぶ",
-                  "role": "word",
-                  "vocabulary_slug": "zenbu",
-                  "in_grammar": false
-                },
-                {
                   "surface": "覚えられる",
                   "reading": "おぼえられる",
                   "role": "word",
@@ -128488,7 +128977,7 @@
           ]
         },
         {
-          "japanese": "この鍵で部屋のドアを開けられる。",
+          "japanese": "この鍵で部屋のドアが開けられる。",
           "english": "You can open the door of the room with this key.",
           "sort_order": 9,
           "vocabulary_slugs": [
@@ -128498,7 +128987,7 @@
             "doa",
             "akeru"
           ],
-          "furigana": "この鍵[かぎ]で部屋[へや]のドアを開[あ]けられる。",
+          "furigana": "この鍵[かぎ]で部屋[へや]のドアが開[あ]けられる。",
           "word_spans": [
             {
               "vocabulary_slug": "kono",
@@ -128575,8 +129064,8 @@
               "in_grammar": false
             },
             {
-              "surface": "を",
-              "reading": "を",
+              "surface": "が",
+              "reading": "が",
               "role": "particle",
               "in_grammar": false
             },
@@ -128590,66 +129079,7 @@
           ],
           "build_alternates": [
             {
-              "furigana": "この鍵[かぎ]で部屋[へや]のドアが開[あ]けられる。",
-              "kind": "valid",
-              "units": [
-                {
-                  "surface": "この",
-                  "reading": "この",
-                  "role": "word",
-                  "vocabulary_slug": "kono",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "鍵",
-                  "reading": "かぎ",
-                  "role": "word",
-                  "vocabulary_slug": "kagi",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "で",
-                  "reading": "で",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "部屋",
-                  "reading": "へや",
-                  "role": "word",
-                  "vocabulary_slug": "heya",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "の",
-                  "reading": "の",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "ドア",
-                  "reading": "ドア",
-                  "role": "word",
-                  "vocabulary_slug": "doa",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "が",
-                  "reading": "が",
-                  "role": "particle",
-                  "in_grammar": false
-                },
-                {
-                  "surface": "開けられる",
-                  "reading": "あけられる",
-                  "role": "word",
-                  "vocabulary_slug": "akeru",
-                  "in_grammar": true
-                }
-              ]
-            },
-            {
-              "furigana": "部屋[へや]のドアをこの鍵[かぎ]で開[あ]けられる。",
+              "furigana": "部屋[へや]のドアはこの鍵[かぎ]で開[あ]けられる。",
               "kind": "valid",
               "units": [
                 {
@@ -128673,8 +129103,8 @@
                   "in_grammar": false
                 },
                 {
-                  "surface": "を",
-                  "reading": "を",
+                  "surface": "は",
+                  "reading": "は",
                   "role": "particle",
                   "in_grammar": false
                 },
