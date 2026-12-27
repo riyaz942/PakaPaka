@@ -10696,12 +10696,14 @@
   "imi": {
     "example_sentences": [
       {
-        "japanese": "この問題の意味が分かりません。",
-        "english": "I don't understand what this question means.",
+        "japanese": "祖母のあの一言の意味が、今は分かります。",
+        "english": "Now I understand what my grandmother meant by that one remark.",
         "vocabulary_slugs": [
-          "kono",
-          "mondai",
+          "sobo",
+          "ano",
+          "v-hitokoto",
           "imi",
+          "ima",
           "wakaru"
         ]
       },
@@ -10724,9 +10726,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "imouto": {
@@ -17470,12 +17472,14 @@
         ]
       },
       {
-        "japanese": "彼女は丁寧に答えました。",
-        "english": "She answered politely.",
+        "japanese": "大事な事ですから、今すぐ答えなくてもいいですよ。",
+        "english": "It's an important matter, so you don't have to answer right now.",
         "vocabulary_slugs": [
-          "kanojo",
-          "teinei",
-          "kotaeru"
+          "v-daiji",
+          "koto",
+          "v-imasugu",
+          "kotaeru",
+          "ii"
         ]
       },
       {
@@ -17488,9 +17492,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koto": {
@@ -22179,12 +22183,15 @@
         ]
       },
       {
-        "japanese": "難しい映画を見ます。",
-        "english": "I'm watching a difficult movie.",
+        "japanese": "難しいテストが終わったので、みんなでカレーを食べました。",
+        "english": "The difficult test was over, so we all ate curry together.",
         "vocabulary_slugs": [
           "muzukashii",
-          "eiga",
-          "miru-v"
+          "tesuto",
+          "owaru",
+          "minna",
+          "karee",
+          "taberu"
         ]
       },
       {
@@ -22198,9 +22205,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nabe": {
@@ -23465,34 +23472,33 @@
         ]
       },
       {
-        "japanese": "母は毎朝、子供の病気が早く治るように願っています。",
-        "english": "Every morning, my mother prays that her child gets better soon.",
+        "japanese": "台風の夜、家族みんなで兄の無事を願った。",
+        "english": "On the night of the typhoon, the whole family prayed for my brother's safety.",
         "vocabulary_slugs": [
-          "haha",
-          "maiasa",
-          "kodomo-v",
-          "byouki",
-          "hayai-early",
-          "naoru",
+          "taifuu",
+          "yoru",
+          "kazoku",
+          "minna",
+          "ani",
+          "v-buji",
           "negau"
         ]
       },
       {
-        "japanese": "明日は天気がいいことを願うよ。",
-        "english": "I hope the weather is nice tomorrow.",
+        "japanese": "月を見て、何を願いましたか。",
+        "english": "What did you wish for when you looked at the moon?",
         "vocabulary_slugs": [
-          "ashita",
-          "tenki",
-          "ii",
-          "koto",
+          "tsuki-v",
+          "miru-v",
+          "nani",
           "negau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nekkuresu": {
@@ -30784,28 +30790,32 @@
         ]
       },
       {
-        "japanese": "赤ちゃんが静かに寝ます。",
-        "english": "The baby sleeps quietly.",
+        "japanese": "夜の病院では、静かに話してください。",
+        "english": "Please speak quietly in the hospital at night.",
         "vocabulary_slugs": [
-          "akachan",
+          "yoru",
+          "byouin",
           "shizuka",
-          "neru"
+          "hanasu-v",
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "静かな喫茶店が好きです。",
-        "english": "I like quiet coffee shops.",
+        "japanese": "子供たちが静かな時は、気をつけてください。",
+        "english": "When the kids are quiet, watch out.",
         "vocabulary_slugs": [
+          "v-kodomotachi",
           "shizuka",
-          "kissaten",
-          "suki"
+          "v-toki",
+          "v-kiwotsukeru",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shizumu": {
@@ -61920,6 +61930,383 @@
           "v-sukunai",
           "jikan",
           "kaimono-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jinsei": {
+    "example_sentences": [
+      {
+        "japanese": "祖父は自分の人生を本に書きました。",
+        "english": "My grandfather wrote a book about his life.",
+        "vocabulary_slugs": [
+          "sofu",
+          "jibun",
+          "v-jinsei",
+          "hon",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "あの日の出会いで、私の人生が変わりました。",
+        "english": "The person I met that day changed my life.",
+        "vocabulary_slugs": [
+          "ano",
+          "hi-sun-v",
+          "v-deai",
+          "watashi",
+          "v-jinsei",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "人生は長いですよ。仕事は明日やりましょう。",
+        "english": "Life is long. Let's do the work tomorrow.",
+        "vocabulary_slugs": [
+          "v-jinsei",
+          "nagai-adj",
+          "shigoto",
+          "ashita",
+          "v-yaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chiimu": {
+    "example_sentences": [
+      {
+        "japanese": "来週、町の水泳チームに入ります。",
+        "english": "I'm joining the town swim team next week.",
+        "vocabulary_slugs": [
+          "raishuu",
+          "machi-v",
+          "suiei",
+          "v-chiimu",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "新しいチームの名前は、誰が考えたのですか。",
+        "english": "Who came up with the new team's name?",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "v-chiimu",
+          "namae",
+          "dare",
+          "kangaeru"
+        ]
+      },
+      {
+        "japanese": "弟のチームのシャツは、赤と白です。",
+        "english": "My little brother's team shirts are red and white.",
+        "vocabulary_slugs": [
+          "otouto",
+          "v-chiimu",
+          "shatsu",
+          "aka-color",
+          "shiro-color"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-a": {
+    "example_sentences": [
+      {
+        "japanese": "あっ、ごめんなさい。部屋を間違えました。",
+        "english": "Oh, I'm sorry. I got the wrong room.",
+        "vocabulary_slugs": [
+          "v-a",
+          "gomennasai",
+          "heya",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "あっ、右と左の靴下が違う。",
+        "english": "Ah, my left and right socks don't match.",
+        "vocabulary_slugs": [
+          "v-a",
+          "migi-v",
+          "hidari-v",
+          "kutsushita",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "あっ、それは私のコーヒーですよ。",
+        "english": "Ah, that's my coffee.",
+        "vocabulary_slugs": [
+          "v-a",
+          "sore",
+          "watashi",
+          "koohii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okashii": {
+    "example_sentences": [
+      {
+        "japanese": "朝からパソコンの動きがおかしいです。",
+        "english": "My computer has been acting strange since this morning.",
+        "vocabulary_slugs": [
+          "asa",
+          "pasokon",
+          "v-ugoki",
+          "v-okashii"
+        ]
+      },
+      {
+        "japanese": "みんな、何がおかしいのですか。",
+        "english": "What's so funny, everyone?",
+        "vocabulary_slugs": [
+          "minna",
+          "nani",
+          "v-okashii"
+        ]
+      },
+      {
+        "japanese": "朝ご飯にカレーを食べるのは、おかしいですか。",
+        "english": "Is it strange to eat curry for breakfast?",
+        "vocabulary_slugs": [
+          "asagohan",
+          "karee",
+          "taberu",
+          "v-okashii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-negai": {
+    "example_sentences": [
+      {
+        "japanese": "三つの願いを、この紙に書いてください。",
+        "english": "Please write your three wishes on this paper.",
+        "vocabulary_slugs": [
+          "mittsu",
+          "v-negai",
+          "kono",
+          "kami-paper",
+          "kaku",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "弟の願いは、犬と話すことです。",
+        "english": "My little brother's wish is to talk with dogs.",
+        "vocabulary_slugs": [
+          "otouto",
+          "v-negai",
+          "inu",
+          "hanasu-v",
+          "koto"
+        ]
+      },
+      {
+        "japanese": "子供の時の願いを、今も思い出します。",
+        "english": "I still think back on the wish I had as a child.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-toki",
+          "v-negai",
+          "ima",
+          "v-omoidasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bokura": {
+    "example_sentences": [
+      {
+        "japanese": "僕らは兄弟ではありません。親友です。",
+        "english": "We're not brothers. We're best friends.",
+        "vocabulary_slugs": [
+          "v-bokura",
+          "kyoudai",
+          "v-shinyuu"
+        ]
+      },
+      {
+        "japanese": "昼ご飯の後で、僕らとプールに行きませんか。",
+        "english": "Do you want to go to the pool with us after lunch?",
+        "vocabulary_slugs": [
+          "hirugohan",
+          "v-ato",
+          "v-bokura",
+          "v-puuru",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "部長が見ているので、僕らは帰ることができない。",
+        "english": "The boss is watching, so we can't go home.",
+        "vocabulary_slugs": [
+          "buchou",
+          "miru-v",
+          "v-bokura",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ka-6": {
+    "example_sentences": [
+      {
+        "japanese": "この作家の本は、全部読みました。",
+        "english": "I've read all of this author's books.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-sakka",
+          "v-ka-6",
+          "hon",
+          "zenbu",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "銀行家の叔母は、毎朝六時に出かけます。",
+        "english": "My aunt, a banker, leaves the house at six every morning.",
+        "vocabulary_slugs": [
+          "ginkou",
+          "v-ka-6",
+          "oba",
+          "maiasa",
+          "roku-v",
+          "ji-oclock",
+          "dekakeru"
+        ]
+      },
+      {
+        "japanese": "あの旅行家は、小さなかばん一つで来ました。",
+        "english": "That seasoned traveler came with just one small bag.",
+        "vocabulary_slugs": [
+          "ano",
+          "ryokou-suru",
+          "v-ka-6",
+          "v-chiisana",
+          "kaban",
+          "hitotsu",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ka-8": {
+    "example_sentences": [
+      {
+        "japanese": "社長は、部下の名前を全部知っています。",
+        "english": "The company president knows the name of everyone who works under them.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-buka",
+          "v-ka-8",
+          "namae",
+          "zenbu",
+          "shiru"
+        ]
+      },
+      {
+        "japanese": "今日から、新しい部下が二人来ます。",
+        "english": "Starting today, two new people will be working under me.",
+        "vocabulary_slugs": [
+          "kyou",
+          "atarashii-adj",
+          "v-buka",
+          "v-ka-8",
+          "v-futari",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "部下の仕事を手伝ってから、帰りました。",
+        "english": "I helped someone who works under me, and then I went home.",
+        "vocabulary_slugs": [
+          "v-buka",
+          "v-ka-8",
+          "shigoto",
+          "tetsudau",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jou-3": {
+    "example_sentences": [
+      {
+        "japanese": "安全上、ここで泳いではいけません。",
+        "english": "For safety reasons, you must not swim here.",
+        "vocabulary_slugs": [
+          "anzen",
+          "v-jou-3",
+          "koko",
+          "oyogu"
+        ]
+      },
+      {
+        "japanese": "姉は仕事上、毎月アメリカに行かなければなりません。",
+        "english": "My older sister has to go to America every month for work.",
+        "vocabulary_slugs": [
+          "ane",
+          "shigoto",
+          "v-jou-3",
+          "maitsuki",
+          "v-amerika",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "医学上、これは病気ではありません。",
+        "english": "Medically speaking, this is not an illness.",
+        "vocabulary_slugs": [
+          "v-igaku",
+          "v-jou-3",
+          "kore",
+          "byouki"
         ]
       }
     ],
