@@ -80704,7 +80704,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -80788,40 +80788,34 @@
           "furigana": "彼[かれ]は駅[えき]で新[しん]聞[ぶん]を売[う]ります。"
         },
         {
-          "japanese": "この店はパンを売りません。",
-          "english": "This shop does not sell bread.",
+          "japanese": "切手はどこで売っていますか。",
+          "english": "Where do they sell stamps?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kono",
-            "mise",
-            "pan",
+            "kitte",
+            "doko",
             "uru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "kitte",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "mise",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "pan",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "doko",
+              "start": 3,
+              "end": 5
             },
             {
               "vocabulary_slug": "uru",
-              "start": 7,
-              "end": 12,
-              "surface_form": "売りません",
-              "inflection": "masu"
+              "start": 6,
+              "end": 9,
+              "surface_form": "売って",
+              "inflection": "te"
             }
           ],
-          "furigana": "この店[みせ]はパンを売[う]りません。"
+          "furigana": "切[きっ]手[て]はどこで売[う]っていますか。"
         }
       ],
       "level": 7
@@ -81715,7 +81709,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -81747,28 +81741,46 @@
           "furigana": "箱[はこ]に本[ほん]を入[い]れる。"
         },
         {
-          "japanese": "お茶を入れます。",
-          "english": "I'll make some tea.",
+          "japanese": "大きいかばんに、靴と上着を入れました。",
+          "english": "I put my shoes and jacket in a big bag.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "ocha",
+            "ookii",
+            "kaban",
+            "kutsu",
+            "v-uwagi",
             "ireru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ocha",
+              "vocabulary_slug": "ookii",
               "start": 0,
-              "end": 2
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kutsu",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-uwagi",
+              "start": 10,
+              "end": 12
             },
             {
               "vocabulary_slug": "ireru-v",
-              "start": 3,
-              "end": 7,
-              "surface_form": "入れます",
+              "start": 13,
+              "end": 18,
+              "surface_form": "入れました",
               "inflection": "masu"
             }
           ],
-          "furigana": "お茶[ちゃ]を入[い]れます。"
+          "furigana": "大[おお]きいかばんに、靴[くつ]と上[うわ]着[ぎ]を入[い]れました。"
         },
         {
           "japanese": "祖父はコーヒーにバターを入れます。",
@@ -82518,7 +82530,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -82546,32 +82558,44 @@
           "furigana": "家[いえ]に帰[かえ]ります。"
         },
         {
-          "japanese": "この家はいいです。",
-          "english": "This house is nice.",
+          "japanese": "大きい窓がある、明るい家ですね。",
+          "english": "What a bright house, with such big windows.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kono",
-            "ie",
-            "ii"
+            "mado",
+            "aru",
+            "ookii",
+            "akarui",
+            "ie"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "ookii",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "ie",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "ii",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "mado",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "akarui",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "ie",
+              "start": 11,
+              "end": 12
             }
           ],
-          "furigana": "この家[いえ]はいいです。"
+          "furigana": "大[おお]きい窓[まど]がある、明[あか]るい家[いえ]ですね。"
         },
         {
           "japanese": "祖母の家には、大きい木があります。",
@@ -86789,7 +86813,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -86879,40 +86903,40 @@
           "furigana": "先[せん]生[せい]に電[でん]話[わ]をかけて、本[ほん]人[にん]から聞[き]きました。"
         },
         {
-          "japanese": "パーティーの事を本人に言わないでください。",
-          "english": "Please don't tell the guest of honor about the party.",
+          "japanese": "大事な物ですから、本人に渡してください。",
+          "english": "It's something important, so please hand it to the person themselves.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-paatii",
-            "koto",
+            "v-daiji",
+            "mono",
             "v-honnin",
-            "iu-v"
+            "watasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-paatii",
+              "vocabulary_slug": "v-daiji",
               "start": 0,
-              "end": 5
+              "end": 2
             },
             {
-              "vocabulary_slug": "koto",
-              "start": 6,
-              "end": 7
+              "vocabulary_slug": "mono",
+              "start": 3,
+              "end": 4
             },
             {
               "vocabulary_slug": "v-honnin",
-              "start": 8,
-              "end": 10
+              "start": 9,
+              "end": 11
             },
             {
-              "vocabulary_slug": "iu-v",
-              "start": 11,
-              "end": 16,
-              "surface_form": "言わないで",
-              "inflection": "nai"
+              "vocabulary_slug": "watasu",
+              "start": 12,
+              "end": 15,
+              "surface_form": "渡して",
+              "inflection": "te"
             }
           ],
-          "furigana": "パーティーの事[こと]を本[ほん]人[にん]に言[い]わないでください。"
+          "furigana": "大[だい]事[じ]な物[もの]ですから、本[ほん]人[にん]に渡[わた]してください。"
         }
       ],
       "level": 7
@@ -90330,7 +90354,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -90400,50 +90424,46 @@
           "furigana": "大[たい]気[き]の動[うご]きで風[かぜ]が生[う]まれます。"
         },
         {
-          "japanese": "ここは大気がきれいだから、夜は月が明るいです。",
-          "english": "The air is clear here, so the moon is bright at night.",
+          "japanese": "兄は大学で、大気の事を学んでいます。",
+          "english": "My older brother is studying the atmosphere at university.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "ani",
+            "daigaku",
             "v-taiki",
-            "koko",
-            "kirei",
-            "yoru",
-            "tsuki-v",
-            "akarui"
+            "koto",
+            "v-manabu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "koko",
+              "vocabulary_slug": "ani",
               "start": 0,
-              "end": 2
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 2,
+              "end": 4
             },
             {
               "vocabulary_slug": "v-taiki",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "kirei",
               "start": 6,
-              "end": 9
+              "end": 8
             },
             {
-              "vocabulary_slug": "yoru",
-              "start": 13,
-              "end": 14
+              "vocabulary_slug": "koto",
+              "start": 9,
+              "end": 10
             },
             {
-              "vocabulary_slug": "tsuki-v",
-              "start": 15,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "akarui",
-              "start": 17,
-              "end": 20
+              "vocabulary_slug": "v-manabu",
+              "start": 11,
+              "end": 14,
+              "surface_form": "学んで",
+              "inflection": "te"
             }
           ],
-          "furigana": "ここは大[たい]気[き]がきれいだから、夜[よる]は月[つき]が明[あか]るいです。"
+          "furigana": "兄[あに]は大[だい]学[がく]で、大[たい]気[き]の事[こと]を学[まな]んでいます。"
         }
       ],
       "level": 7
@@ -90754,7 +90774,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -90833,33 +90853,52 @@
           "furigana": "毎[まい]月[つき]、子[こ]供[ども]の口[こう]座[ざ]に五千[ごせん]円[えん]を入[い]れています。"
         },
         {
-          "japanese": "銀行の口座は、本人が作らなければなりません。",
-          "english": "You have to open a bank account in person.",
+          "japanese": "この口座は、父と母が二人で使っています。",
+          "english": "My father and mother share this bank account.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "kono",
             "kouza",
-            "ginkou",
-            "v-honnin",
-            "tsukuru"
+            "chichi",
+            "haha",
+            "v-futari",
+            "tsukau"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ginkou",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "kouza",
-              "start": 3,
-              "end": 5
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "v-honnin",
-              "start": 7,
+              "vocabulary_slug": "chichi",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "haha",
+              "start": 8,
               "end": 9
+            },
+            {
+              "vocabulary_slug": "v-futari",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "tsukau",
+              "start": 13,
+              "end": 16,
+              "surface_form": "使って",
+              "inflection": "te"
             }
           ],
-          "furigana": "銀[ぎん]行[こう]の口[こう]座[ざ]は、本[ほん]人[にん]が作[つく]らなければなりません。"
+          "furigana": "この口[こう]座[ざ]は、父[ちち]と母[はは]が二人[ふたり]で使[つか]っています。"
         }
       ],
       "level": 7
@@ -91937,7 +91976,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -92015,34 +92054,50 @@
           "furigana": "台[だい]所[どころ]のカップは、全[ぜん]部[ぶ]叔父[おじ]の作[さく]です。"
         },
         {
-          "japanese": "先生の作を見たことがありますか。",
-          "english": "Have you ever seen any of our teacher's work?",
+          "japanese": "この着物は、祖母が二十歳の時の作です。",
+          "english": "This kimono is a piece my grandmother made when she was twenty.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "sensei",
-            "v-saku",
-            "miru-v"
+            "kono",
+            "v-kimono",
+            "sobo",
+            "v-hatachi",
+            "v-toki",
+            "v-saku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sensei",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-saku",
-              "start": 3,
+              "vocabulary_slug": "v-kimono",
+              "start": 2,
               "end": 4
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 5,
-              "end": 7,
-              "surface_form": "見た",
-              "inflection": "ta"
+              "vocabulary_slug": "sobo",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-hatachi",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-toki",
+              "start": 13,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "v-saku",
+              "start": 15,
+              "end": 16
             }
           ],
-          "furigana": "先[せん]生[せい]の作[さく]を見[み]たことがありますか。"
+          "furigana": "この着[き]物[もの]は、祖[そ]母[ぼ]が二十歳[はたち]の時[とき]の作[さく]です。"
         }
       ],
       "level": 7
@@ -92727,7 +92782,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -92821,33 +92876,46 @@
           "furigana": "明日[あした]、姉[あね]がギターの全[ぜん]国[こく]大[たい]会[かい]に出[で]ます。"
         },
         {
-          "japanese": "電車で全国を見物したいです。",
-          "english": "I want to go sightseeing all over the country by train.",
+          "japanese": "彼の会社は、全国に店があります。",
+          "english": "His company has shops all over the country.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "densha",
+            "kare",
+            "kaisha",
             "v-zenkoku",
-            "v-kenbutsu",
-            "suru"
+            "mise",
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "densha",
+              "vocabulary_slug": "kare",
               "start": 0,
-              "end": 2
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "kaisha",
+              "start": 2,
+              "end": 4
             },
             {
               "vocabulary_slug": "v-zenkoku",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "v-kenbutsu",
               "start": 6,
               "end": 8
+            },
+            {
+              "vocabulary_slug": "mise",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 11,
+              "end": 15,
+              "surface_form": "あります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "電[でん]車[しゃ]で全[ぜん]国[こく]を見[けん]物[ぶつ]したいです。"
+          "furigana": "彼[かれ]の会[かい]社[しゃ]は、全[ぜん]国[こく]に店[みせ]があります。"
         }
       ],
       "level": 7
@@ -97561,7 +97629,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -97645,40 +97713,48 @@
           "furigana": "近[きん]所[じょ]の八百屋[やおや]が、先[せん]月[げつ]無[な]くなりました。"
         },
         {
-          "japanese": "シャワーの後で、靴下が無くなっていた。",
-          "english": "After my shower, my socks were gone.",
+          "japanese": "子供たちが来て、りんごが全部無くなった。",
+          "english": "The children came, and all the apples disappeared.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-shawaa",
-            "v-ato",
-            "kutsushita",
+            "v-kodomotachi",
+            "kuru-v",
+            "v-ringo",
+            "zenbu",
             "nakunaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-shawaa",
+              "vocabulary_slug": "v-kodomotachi",
               "start": 0,
               "end": 4
             },
             {
-              "vocabulary_slug": "v-ato",
+              "vocabulary_slug": "kuru-v",
               "start": 5,
-              "end": 6
+              "end": 7,
+              "surface_form": "来て",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "kutsushita",
+              "vocabulary_slug": "v-ringo",
               "start": 8,
-              "end": 10
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "zenbu",
+              "start": 12,
+              "end": 14
             },
             {
               "vocabulary_slug": "nakunaru",
-              "start": 11,
-              "end": 16,
-              "surface_form": "無くなって",
-              "inflection": "te"
+              "start": 14,
+              "end": 19,
+              "surface_form": "無くなった",
+              "inflection": "ta"
             }
           ],
-          "furigana": "シャワーの後[あと]で、靴[くつ]下[した]が無[な]くなっていた。"
+          "furigana": "子[こ]供[ども]たちが来[き]て、りんごが全[ぜん]部[ぶ]無[な]くなった。"
         }
       ],
       "level": 7
