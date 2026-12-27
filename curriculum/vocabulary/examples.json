@@ -197,28 +197,30 @@
         ]
       },
       {
-        "japanese": "彼は顔を上げました。",
-        "english": "He looked up.",
+        "japanese": "ズボンが下がっていますから、上げてください。",
+        "english": "Your pants are sagging, so please pull them up.",
         "vocabulary_slugs": [
-          "kare",
-          "kao",
+          "zubon",
+          "sagaru",
           "ageru-raise"
         ]
       },
       {
-        "japanese": "彼女は声を上げました。",
-        "english": "She raised her voice.",
+        "japanese": "この重い箱をテーブルに上げましょう。",
+        "english": "Let's lift this heavy box onto the table.",
         "vocabulary_slugs": [
-          "kanojo",
-          "koe",
+          "kono",
+          "omoi",
+          "hako",
+          "teeburu",
           "ageru-raise"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "aida": {
@@ -15540,11 +15542,12 @@
   "kikoeru": {
     "example_sentences": [
       {
-        "japanese": "窓から声が聞こえます。",
-        "english": "I can hear a voice from the window.",
+        "japanese": "風がうるさいから、電話が聞こえません。",
+        "english": "The wind is so noisy that I can't hear the phone.",
         "vocabulary_slugs": [
-          "mado",
-          "koe",
+          "kaze-wind",
+          "v-urusai",
+          "denwa",
           "kikoeru"
         ]
       },
@@ -15557,19 +15560,21 @@
         ]
       },
       {
-        "japanese": "彼の声が聞こえません。",
-        "english": "I can't hear his voice.",
+        "japanese": "台所から、父と母の会話が聞こえる。",
+        "english": "I can hear my father and mother talking in the kitchen.",
         "vocabulary_slugs": [
-          "kare",
-          "koe",
+          "daidokoro",
+          "chichi",
+          "haha",
+          "v-kaiwa",
           "kikoeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kiku-v": {
@@ -18308,11 +18313,12 @@
         ]
       },
       {
-        "japanese": "母がお菓子をくれました。",
-        "english": "Mom gave me some sweets.",
+        "japanese": "叔母が新しいコートをくれました。",
+        "english": "My aunt gave me a new coat.",
         "vocabulary_slugs": [
-          "haha",
-          "okashi",
+          "oba",
+          "atarashii-adj",
+          "kooto",
           "kureru"
         ]
       },
@@ -18327,9 +18333,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kurikaesu": {
@@ -20320,36 +20326,39 @@
   "mieru": {
     "example_sentences": [
       {
-        "japanese": "山が見えます。",
-        "english": "I can see the mountain.",
+        "japanese": "ホテルの窓から大学が見えます。",
+        "english": "You can see the university from the hotel window.",
         "vocabulary_slugs": [
-          "yama-v",
+          "hoteru",
+          "mado",
+          "daigaku",
           "mieru"
         ]
       },
       {
-        "japanese": "夜、星が見える。",
-        "english": "At night, the stars are visible.",
+        "japanese": "あそこに赤いドアが見えますか。",
+        "english": "Can you see a red door over there?",
         "vocabulary_slugs": [
-          "yoru",
-          "hoshi",
+          "asoko",
+          "akai",
+          "doa",
           "mieru"
         ]
       },
       {
-        "japanese": "暗くて何も見えない。",
-        "english": "It's so dark nothing is visible.",
+        "japanese": "今夜は月が見えないね。",
+        "english": "You can't see the moon tonight, can you?",
         "vocabulary_slugs": [
-          "kurai",
-          "nani",
+          "v-konya",
+          "tsuki-v",
           "mieru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "migi-v": {
@@ -20981,10 +20990,13 @@
   "mitsukeru": {
     "example_sentences": [
       {
-        "japanese": "鍵を見つけました。",
-        "english": "I found the key.",
+        "japanese": "姉は手紙の間違いをすぐに見つけました。",
+        "english": "My older sister found the mistake in the letter right away.",
         "vocabulary_slugs": [
-          "kagi",
+          "ane",
+          "tegami",
+          "v-machigai",
+          "v-suguni",
           "mitsukeru"
         ]
       },
@@ -21009,9 +21021,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mittsu": {
@@ -21404,11 +21416,12 @@
         ]
       },
       {
-        "japanese": "母からお菓子をもらった。",
-        "english": "I got some sweets from my mom.",
+        "japanese": "すみません、この紙をもらってもいいですか。",
+        "english": "Excuse me, may I have this piece of paper?",
         "vocabulary_slugs": [
-          "haha",
-          "okashi",
+          "sumimasen",
+          "kono",
+          "kami-paper",
           "morau"
         ]
       },
@@ -21423,9 +21436,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mori": {
@@ -56570,6 +56583,162 @@
           "nihon",
           "v-fuu-2",
           "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikimono": {
+    "example_sentences": [
+      {
+        "japanese": "この箱に、小さい生き物がいます。",
+        "english": "There's a small creature in this box.",
+        "vocabulary_slugs": [
+          "kono",
+          "hako",
+          "chiisai",
+          "v-ikimono",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "木も生き物ですから、切らないでください。",
+        "english": "Trees are living things too, so please don't cut them.",
+        "vocabulary_slugs": [
+          "ki-tree-v",
+          "v-ikimono",
+          "kiru-cut"
+        ]
+      },
+      {
+        "japanese": "弟は毎晩、生き物の本を読んでいる。",
+        "english": "My younger brother reads a book about animals every night.",
+        "vocabulary_slugs": [
+          "otouto",
+          "maiban",
+          "v-ikimono",
+          "hon",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gaishutsu": {
+    "example_sentences": [
+      {
+        "japanese": "台風が来るので、今日は外出しないでください。",
+        "english": "A typhoon is coming, so please don't go out today.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "kuru-v",
+          "kyou",
+          "v-gaishutsu"
+        ]
+      },
+      {
+        "japanese": "午後から外出してもいいですよ。",
+        "english": "You can go out from this afternoon.",
+        "vocabulary_slugs": [
+          "gogo",
+          "v-gaishutsu"
+        ]
+      },
+      {
+        "japanese": "外出から帰って、すぐに手を洗いました。",
+        "english": "I got back from being out and washed my hands right away.",
+        "vocabulary_slugs": [
+          "v-gaishutsu",
+          "kaeru-v",
+          "v-suguni",
+          "te-v",
+          "arau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kinjo": {
+    "example_sentences": [
+      {
+        "japanese": "この近所に歯医者はありますか。",
+        "english": "Is there a dentist in this neighborhood?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kinjo",
+          "v-haisha-2",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "今朝、近所で火事がありました。",
+        "english": "There was a fire in my neighborhood this morning.",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "v-kinjo",
+          "v-kaji-2",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "近所の人からりんごを八つもらいました。",
+        "english": "I got eight apples from a neighbor.",
+        "vocabulary_slugs": [
+          "v-kinjo",
+          "hito",
+          "v-ringo",
+          "yattsu",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chikazuku": {
+    "example_sentences": [
+      {
+        "japanese": "電車が駅に近づいています。",
+        "english": "The train is approaching the station.",
+        "vocabulary_slugs": [
+          "densha",
+          "eki",
+          "v-chikazuku"
+        ]
+      },
+      {
+        "japanese": "この動物には近づかないでください。",
+        "english": "Please don't go near this animal.",
+        "vocabulary_slugs": [
+          "kono",
+          "doubutsu",
+          "v-chikazuku"
+        ]
+      },
+      {
+        "japanese": "女の子は先生に近づいて、ノートを見せました。",
+        "english": "The girl went up to the teacher and showed her notebook.",
+        "vocabulary_slugs": [
+          "onnanoko",
+          "sensei",
+          "v-chikazuku",
+          "nooto",
+          "miseru"
         ]
       }
     ],

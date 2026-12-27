@@ -71075,6 +71075,122 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この箱に、小さい生き物がいます。",
+          "english": "There's a small creature in this box.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "hako",
+            "chiisai",
+            "v-ikimono",
+            "iru-exist"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hako",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "chiisai",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-ikimono",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 12,
+              "end": 15,
+              "surface_form": "います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この箱[はこ]に、小[ちい]さい生[い]き物[もの]がいます。"
+        },
+        {
+          "japanese": "木も生き物ですから、切らないでください。",
+          "english": "Trees are living things too, so please don't cut them.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ki-tree-v",
+            "v-ikimono",
+            "kiru-cut"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ki-tree-v",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-ikimono",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kiru-cut",
+              "start": 10,
+              "end": 15,
+              "surface_form": "切らないで",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "木[き]も生[い]き物[もの]ですから、切[き]らないでください。"
+        },
+        {
+          "japanese": "弟は毎晩、生き物の本を読んでいる。",
+          "english": "My younger brother reads a book about animals every night.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "otouto",
+            "maiban",
+            "v-ikimono",
+            "hon",
+            "yomu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "maiban",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-ikimono",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "yomu",
+              "start": 11,
+              "end": 14,
+              "surface_form": "読んで",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "弟[おとうと]は毎[まい]晩[ばん]、生[い]き物[もの]の本[ほん]を読[よ]んでいる。"
+        }
+      ],
       "level": 6
     },
     {
@@ -71115,6 +71231,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "台風が来るので、今日は外出しないでください。",
+          "english": "A typhoon is coming, so please don't go out today.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "taifuu",
+            "kuru-v",
+            "kyou",
+            "v-gaishutsu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "taifuu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kyou",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-gaishutsu",
+              "start": 11,
+              "end": 13
+            }
+          ],
+          "furigana": "台[たい]風[ふう]が来[く]るので、今日[きょう]は外[がい]出[しゅつ]しないでください。"
+        },
+        {
+          "japanese": "午後から外出してもいいですよ。",
+          "english": "You can go out from this afternoon.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "gogo",
+            "v-gaishutsu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "gogo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-gaishutsu",
+              "start": 4,
+              "end": 6
+            }
+          ],
+          "furigana": "午[ご]後[ご]から外[がい]出[しゅつ]してもいいですよ。"
+        },
+        {
+          "japanese": "外出から帰って、すぐに手を洗いました。",
+          "english": "I got back from being out and washed my hands right away.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-gaishutsu",
+            "kaeru-v",
+            "v-suguni",
+            "te-v",
+            "arau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-gaishutsu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kaeru-v",
+              "start": 4,
+              "end": 7,
+              "surface_form": "帰って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-suguni",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "te-v",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "arau",
+              "start": 13,
+              "end": 18,
+              "surface_form": "洗いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "外[がい]出[しゅつ]から帰[かえ]って、すぐに手[て]を洗[あら]いました。"
+        }
+      ],
       "level": 6
     },
     {
@@ -71298,80 +71516,98 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "山が見えます。",
-          "english": "I can see the mountain.",
+          "japanese": "ホテルの窓から大学が見えます。",
+          "english": "You can see the university from the hotel window.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "yama-v",
+            "hoteru",
+            "mado",
+            "daigaku",
             "mieru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "yama-v",
+              "vocabulary_slug": "hoteru",
               "start": 0,
-              "end": 1
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "mado",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 7,
+              "end": 9
             },
             {
               "vocabulary_slug": "mieru",
-              "start": 2,
-              "end": 6,
+              "start": 10,
+              "end": 14,
               "surface_form": "見えます",
               "inflection": "masu"
             }
           ],
-          "furigana": "山[やま]が見[み]えます。"
+          "furigana": "ホテルの窓[まど]から大[だい]学[がく]が見[み]えます。"
         },
         {
-          "japanese": "夜、星が見える。",
-          "english": "At night, the stars are visible.",
+          "japanese": "あそこに赤いドアが見えますか。",
+          "english": "Can you see a red door over there?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "yoru",
-            "hoshi",
+            "asoko",
+            "akai",
+            "doa",
             "mieru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "yoru",
+              "vocabulary_slug": "asoko",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "hoshi",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "mieru",
+              "vocabulary_slug": "akai",
               "start": 4,
-              "end": 7
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "doa",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "mieru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "見えます",
+              "inflection": "masu"
             }
           ],
-          "furigana": "夜[よる]、星[ほし]が見[み]える。"
+          "furigana": "あそこに赤[あか]いドアが見[み]えますか。"
         },
         {
-          "japanese": "暗くて何も見えない。",
-          "english": "It's so dark nothing is visible.",
+          "japanese": "今夜は月が見えないね。",
+          "english": "You can't see the moon tonight, can you?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kurai",
-            "nani",
+            "v-konya",
+            "tsuki-v",
             "mieru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kurai",
+              "vocabulary_slug": "v-konya",
               "start": 0,
-              "end": 3,
-              "surface_form": "暗くて",
-              "inflection": "te"
+              "end": 2
             },
             {
-              "vocabulary_slug": "nani",
+              "vocabulary_slug": "tsuki-v",
               "start": 3,
               "end": 4
             },
@@ -71383,7 +71619,7 @@
               "inflection": "nai"
             }
           ],
-          "furigana": "暗[くら]くて何[なに]も見[み]えない。"
+          "furigana": "今[こん]夜[や]は月[つき]が見[み]えないね。"
         }
       ],
       "level": 6
@@ -71426,38 +71662,44 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "窓から声が聞こえます。",
-          "english": "I can hear a voice from the window.",
+          "japanese": "風がうるさいから、電話が聞こえません。",
+          "english": "The wind is so noisy that I can't hear the phone.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "mado",
-            "koe",
+            "kaze-wind",
+            "v-urusai",
+            "denwa",
             "kikoeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "mado",
+              "vocabulary_slug": "kaze-wind",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "koe",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "v-urusai",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "denwa",
+              "start": 9,
+              "end": 11
             },
             {
               "vocabulary_slug": "kikoeru",
-              "start": 5,
-              "end": 10,
-              "surface_form": "聞こえます",
+              "start": 12,
+              "end": 18,
+              "surface_form": "聞こえません",
               "inflection": "masu"
             }
           ],
-          "furigana": "窓[まど]から声[こえ]が聞[き]こえます。"
+          "furigana": "風[かぜ]がうるさいから、電[でん]話[わ]が聞[き]こえません。"
         },
         {
           "japanese": "ラジオが聞こえますか。",
@@ -71484,34 +71726,44 @@
           "furigana": "ラジオが聞[き]こえますか。"
         },
         {
-          "japanese": "彼の声が聞こえません。",
-          "english": "I can't hear his voice.",
+          "japanese": "台所から、父と母の会話が聞こえる。",
+          "english": "I can hear my father and mother talking in the kitchen.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kare",
-            "koe",
+            "daidokoro",
+            "chichi",
+            "haha",
+            "v-kaiwa",
             "kikoeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "daidokoro",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "koe",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "chichi",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "haha",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-kaiwa",
+              "start": 9,
+              "end": 11
             },
             {
               "vocabulary_slug": "kikoeru",
-              "start": 4,
-              "end": 10,
-              "surface_form": "聞こえません",
-              "inflection": "masu"
+              "start": 12,
+              "end": 16
             }
           ],
-          "furigana": "彼[かれ]の声[こえ]が聞[き]こえません。"
+          "furigana": "台[だい]所[どころ]から、父[ちち]と母[はは]の会[かい]話[わ]が聞[き]こえる。"
         }
       ],
       "level": 6
@@ -71542,7 +71794,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -71574,34 +71826,40 @@
           "furigana": "友[とも]達[だち]が本[ほん]をくれる。"
         },
         {
-          "japanese": "母がお菓子をくれました。",
-          "english": "Mom gave me some sweets.",
+          "japanese": "叔母が新しいコートをくれました。",
+          "english": "My aunt gave me a new coat.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "haha",
-            "okashi",
+            "oba",
+            "atarashii-adj",
+            "kooto",
             "kureru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "haha",
+              "vocabulary_slug": "oba",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "okashi",
-              "start": 2,
-              "end": 5
+              "vocabulary_slug": "atarashii-adj",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kooto",
+              "start": 6,
+              "end": 9
             },
             {
               "vocabulary_slug": "kureru",
-              "start": 6,
-              "end": 11,
+              "start": 10,
+              "end": 15,
               "surface_form": "くれました",
               "inflection": "masu"
             }
           ],
-          "furigana": "母[はは]がお菓[か]子[し]をくれました。"
+          "furigana": "叔母[おば]が新[あたら]しいコートをくれました。"
         },
         {
           "japanese": "誰がこれをくれる？",
@@ -71663,7 +71921,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -71695,34 +71953,40 @@
           "furigana": "友[とも]達[だち]から本[ほん]をもらう。"
         },
         {
-          "japanese": "母からお菓子をもらった。",
-          "english": "I got some sweets from my mom.",
+          "japanese": "すみません、この紙をもらってもいいですか。",
+          "english": "Excuse me, may I have this piece of paper?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "haha",
-            "okashi",
+            "sumimasen",
+            "kono",
+            "kami-paper",
             "morau"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "haha",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 1
+              "end": 5
             },
             {
-              "vocabulary_slug": "okashi",
-              "start": 3,
-              "end": 6
+              "vocabulary_slug": "kono",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kami-paper",
+              "start": 8,
+              "end": 9
             },
             {
               "vocabulary_slug": "morau",
-              "start": 7,
-              "end": 11,
-              "surface_form": "もらった",
-              "inflection": "ta"
+              "start": 10,
+              "end": 14,
+              "surface_form": "もらって",
+              "inflection": "te"
             }
           ],
-          "furigana": "母[はは]からお菓[か]子[し]をもらった。"
+          "furigana": "すみません、この紙[かみ]をもらってもいいですか。"
         },
         {
           "japanese": "先生にペンをもらいました。",
@@ -71784,32 +72048,50 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "鍵を見つけました。",
-          "english": "I found the key.",
+          "japanese": "姉は手紙の間違いをすぐに見つけました。",
+          "english": "My older sister found the mistake in the letter right away.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kagi",
+            "ane",
+            "tegami",
+            "v-machigai",
+            "v-suguni",
             "mitsukeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kagi",
+              "vocabulary_slug": "ane",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "mitsukeru",
+              "vocabulary_slug": "tegami",
               "start": 2,
-              "end": 8,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-machigai",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-suguni",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "mitsukeru",
+              "start": 12,
+              "end": 18,
               "surface_form": "見つけました",
               "inflection": "masu"
             }
           ],
-          "furigana": "鍵[かぎ]を見[み]つけました。"
+          "furigana": "姉[あね]は手[て]紙[がみ]の間[ま]違[ちが]いをすぐに見[み]つけました。"
         },
         {
           "japanese": "どこでそれを見つけたの？",
@@ -71908,7 +72190,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -71942,64 +72224,71 @@
           "furigana": "私[わたし]は手[て]を上[あ]げました。"
         },
         {
-          "japanese": "彼は顔を上げました。",
-          "english": "He looked up.",
+          "japanese": "ズボンが下がっていますから、上げてください。",
+          "english": "Your pants are sagging, so please pull them up.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kare",
-            "kao",
+            "zubon",
+            "sagaru",
             "ageru-raise"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "zubon",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "kao",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "ageru-raise",
+              "vocabulary_slug": "sagaru",
               "start": 4,
-              "end": 9,
-              "surface_form": "上げました",
-              "inflection": "masu"
+              "end": 8,
+              "surface_form": "下がって",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "ageru-raise",
+              "start": 14,
+              "end": 17,
+              "surface_form": "上げて",
+              "inflection": "te"
             }
           ],
-          "furigana": "彼[かれ]は顔[かお]を上[あ]げました。"
+          "furigana": "ズボンが下[さ]がっていますから、上[あ]げてください。"
         },
         {
-          "japanese": "彼女は声を上げました。",
-          "english": "She raised her voice.",
+          "japanese": "この重い箱をテーブルに上げましょう。",
+          "english": "Let's lift this heavy box onto the table.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kanojo",
-            "koe",
+            "kono",
+            "omoi",
+            "hako",
+            "teeburu",
             "ageru-raise"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kanojo",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "koe",
-              "start": 3,
+              "vocabulary_slug": "omoi",
+              "start": 2,
               "end": 4
             },
             {
-              "vocabulary_slug": "ageru-raise",
-              "start": 5,
-              "end": 10,
-              "surface_form": "上げました",
-              "inflection": "masu"
+              "vocabulary_slug": "hako",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "teeburu",
+              "start": 6,
+              "end": 10
             }
           ],
-          "furigana": "彼[かの]女[じょ]は声[こえ]を上[あ]げました。"
+          "furigana": "この重[おも]い箱[はこ]をテーブルに上[あ]げましょう。"
         }
       ],
       "level": 6
@@ -72033,6 +72322,122 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この近所に歯医者はありますか。",
+          "english": "Is there a dentist in this neighborhood?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "v-kinjo",
+            "v-haisha-2",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kinjo",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-haisha-2",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この近[きん]所[じょ]に歯[は]医[い]者[しゃ]はありますか。"
+        },
+        {
+          "japanese": "今朝、近所で火事がありました。",
+          "english": "There was a fire in my neighborhood this morning.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-konchou",
+            "v-kinjo",
+            "v-kaji-2",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-konchou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kinjo",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-kaji-2",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 14,
+              "surface_form": "ありました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "今朝[けさ]、近[きん]所[じょ]で火[か]事[じ]がありました。"
+        },
+        {
+          "japanese": "近所の人からりんごを八つもらいました。",
+          "english": "I got eight apples from a neighbor.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-kinjo",
+            "hito",
+            "v-ringo",
+            "yattsu",
+            "morau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-kinjo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-ringo",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "yattsu",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "morau",
+              "start": 12,
+              "end": 18,
+              "surface_form": "もらいました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "近[きん]所[じょ]の人[ひと]からりんごを八[やっ]つもらいました。"
+        }
+      ],
       "level": 6
     },
     {
@@ -72071,6 +72476,112 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "電車が駅に近づいています。",
+          "english": "The train is approaching the station.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "densha",
+            "eki",
+            "v-chikazuku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "densha",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "eki",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-chikazuku",
+              "start": 5,
+              "end": 9,
+              "surface_form": "近づいて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "電[でん]車[しゃ]が駅[えき]に近[ちか]づいています。"
+        },
+        {
+          "japanese": "この動物には近づかないでください。",
+          "english": "Please don't go near this animal.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kono",
+            "doubutsu",
+            "v-chikazuku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "doubutsu",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-chikazuku",
+              "start": 6,
+              "end": 12,
+              "surface_form": "近づかないで",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "この動[どう]物[ぶつ]には近[ちか]づかないでください。"
+        },
+        {
+          "japanese": "女の子は先生に近づいて、ノートを見せました。",
+          "english": "The girl went up to the teacher and showed her notebook.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "onnanoko",
+            "sensei",
+            "v-chikazuku",
+            "nooto",
+            "miseru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "onnanoko",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "sensei",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-chikazuku",
+              "start": 7,
+              "end": 11,
+              "surface_form": "近づいて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "nooto",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "miseru",
+              "start": 16,
+              "end": 21,
+              "surface_form": "見せました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "女[おんな]の子[こ]は先[せん]生[せい]に近[ちか]づいて、ノートを見[み]せました。"
+        }
+      ],
       "level": 6
     },
     {
