@@ -14365,38 +14365,41 @@
   "kasu": {
     "example_sentences": [
       {
-        "japanese": "私は妹にペンを貸す。",
-        "english": "I lend my younger sister a pen.",
+        "japanese": "すみません、ボールペンを貸してください。",
+        "english": "Excuse me, could you lend me a ballpoint pen?",
         "vocabulary_slugs": [
-          "watashi",
-          "imouto",
-          "pen",
+          "sumimasen",
+          "booru-pen",
           "kasu"
         ]
       },
       {
-        "japanese": "先生が辞書を貸した。",
-        "english": "The teacher lent a dictionary.",
+        "japanese": "先月、親友に三万円貸しました。",
+        "english": "Last month I lent my best friend thirty thousand yen.",
         "vocabulary_slugs": [
-          "sensei",
-          "jisho",
+          "sengetsu",
+          "v-shinyuu",
+          "san-v",
+          "man-v",
+          "en-money",
           "kasu"
         ]
       },
       {
-        "japanese": "友達にお金を貸しますか。",
-        "english": "Will you lend money to a friend?",
+        "japanese": "大切なギターだから、誰にも貸したくない。",
+        "english": "This guitar is precious to me, so I don't want to lend it to anyone.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "okane",
+          "taisetsu",
+          "gitaa",
+          "dare",
           "kasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kata-person": {
@@ -26899,36 +26902,40 @@
   "owaru": {
     "example_sentences": [
       {
-        "japanese": "学校は三時に終わる。",
-        "english": "School finishes at three.",
+        "japanese": "日本語のクラスは何時に終わりますか。",
+        "english": "What time does Japanese class finish?",
         "vocabulary_slugs": [
-          "gakkou-v",
-          "san-v",
+          "nihongo",
+          "v-kurasu",
+          "nannji",
           "owaru"
         ]
       },
       {
-        "japanese": "映画が終わった。",
-        "english": "The movie finished.",
+        "japanese": "電話が終わってから、お茶を飲みましょう。",
+        "english": "Let's have some tea after the phone call is over.",
         "vocabulary_slugs": [
-          "eiga",
-          "owaru"
-        ]
-      },
-      {
-        "japanese": "終わったら家に帰る。",
-        "english": "When it finishes, I'll go home.",
-        "vocabulary_slugs": [
+          "denwa",
           "owaru",
-          "ie",
-          "kaeru-v"
+          "ocha",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "子供たちの楽しい一日が終わった。",
+        "english": "The children's fun day came to an end.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "tanoshii",
+          "v-ichinichi",
+          "owaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oya": {
@@ -27046,39 +27053,42 @@
   "oyogu": {
     "example_sentences": [
       {
-        "japanese": "私は毎朝川で泳ぎます。",
-        "english": "I swim in the river every morning.",
+        "japanese": "弟は一人で二十五メートル泳ぎました。",
+        "english": "My little brother swam twenty-five meters all by himself.",
         "vocabulary_slugs": [
-          "watashi",
-          "maiasa",
-          "kawa-v",
+          "otouto",
+          "v-hitori",
+          "ni-v",
+          "juu-v",
+          "go-v",
+          "v-meetoru",
           "oyogu"
         ]
       },
       {
-        "japanese": "今日、友達と海で泳ぎます。",
-        "english": "Today I swim in the sea with a friend.",
+        "japanese": "ご飯を食べてから、すぐに泳いではいけません。",
+        "english": "You mustn't swim right after eating.",
         "vocabulary_slugs": [
-          "kyou",
-          "tomodachi",
-          "umi",
+          "gohan",
+          "taberu",
+          "v-suguni",
           "oyogu"
         ]
       },
       {
-        "japanese": "冬は海で泳ぎません。",
-        "english": "I don't swim in the sea in winter.",
+        "japanese": "夜のプールで泳いだことがありますか。",
+        "english": "Have you ever swum in a pool at night?",
         "vocabulary_slugs": [
-          "fuyu",
-          "umi",
+          "yoru",
+          "v-puuru",
           "oyogu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "gpt-5.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "pan": {
@@ -37401,36 +37411,38 @@
   "watar": {
     "example_sentences": [
       {
-        "japanese": "道を渡ります。",
-        "english": "I cross the street.",
+        "japanese": "今は赤ですから、渡らないでください。",
+        "english": "The light is red now, so please don't cross.",
         "vocabulary_slugs": [
-          "michi-v",
+          "ima",
+          "aka-color",
           "watar"
         ]
       },
       {
-        "japanese": "あの橋を渡りました。",
-        "english": "I crossed that bridge.",
+        "japanese": "自動車が止まってから渡りましょう。",
+        "english": "Let's cross after the cars stop.",
         "vocabulary_slugs": [
-          "ano",
-          "hashi-bridge",
+          "v-jidousha",
+          "tomaru",
           "watar"
         ]
       },
       {
-        "japanese": "子供が川を渡る。",
-        "english": "A child crosses the river.",
+        "japanese": "祖父は二十歳でアメリカに渡った。",
+        "english": "My grandfather crossed over to America at the age of twenty.",
         "vocabulary_slugs": [
-          "kodomo-v",
-          "kawa-v",
+          "sofu",
+          "v-hatachi",
+          "v-amerika",
           "watar"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "watashi": {
@@ -37519,31 +37531,29 @@
         ]
       },
       {
-        "japanese": "母は毎朝私に弁当を渡します。",
-        "english": "My mother hands me a boxed lunch every morning.",
+        "japanese": "この手紙を部長に渡してください。",
+        "english": "Please hand this letter to the department manager.",
         "vocabulary_slugs": [
-          "haha",
-          "maiasa",
-          "watashi",
-          "bentou",
+          "kono",
+          "tegami",
+          "buchou",
           "watasu"
         ]
       },
       {
-        "japanese": "彼女は駅員に切符を渡した。",
-        "english": "She handed her ticket to the station staff.",
+        "japanese": "赤ちゃんにナイフを渡してはいけない！",
+        "english": "You must not hand a knife to a baby!",
         "vocabulary_slugs": [
-          "kanojo",
-          "ekiin",
-          "kippu",
+          "akachan",
+          "naifu",
           "watasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yakkyoku": {
@@ -44109,46 +44119,46 @@
   "tsumari": {
     "example_sentences": [
       {
-        "japanese": "明日は日曜日、つまり仕事はありません。",
-        "english": "Tomorrow is Sunday, which means there's no work.",
+        "japanese": "彼は父の弟、つまり私の叔父です。",
+        "english": "He's my father's younger brother — in other words, my uncle.",
         "vocabulary_slugs": [
-          "ashita",
-          "nichiyoubi",
-          "tsumari",
-          "shigoto",
-          "aru"
-        ]
-      },
-      {
-        "japanese": "彼女は母の妹、つまり私の叔母です。",
-        "english": "She's my mother's younger sister — in other words, my aunt.",
-        "vocabulary_slugs": [
-          "kanojo",
-          "haha",
-          "imouto",
+          "kare",
+          "chichi",
+          "otouto",
           "tsumari",
           "watashi",
-          "oba"
+          "oji"
         ]
       },
       {
-        "japanese": "財布も携帯も家に忘れました。つまり、お金がありません。",
-        "english": "I left my wallet and my phone at home. In other words, I have no money.",
+        "japanese": "パンもご飯もない。つまり、朝ご飯はなしだ。",
+        "english": "There's no bread and no rice. In other words, no breakfast.",
         "vocabulary_slugs": [
-          "saifu",
-          "keitai",
-          "ie",
-          "wasureru",
+          "pan",
+          "gohan",
+          "v-nai-2",
           "tsumari",
-          "okane",
-          "aru"
+          "asagohan",
+          "v-nashi-2"
+        ]
+      },
+      {
+        "japanese": "バスも電車も止まった。つまり、帰りはタクシーだ。",
+        "english": "The buses and the trains have both stopped. In other words, I'm taking a taxi home.",
+        "vocabulary_slugs": [
+          "basu",
+          "densha",
+          "tomaru",
+          "tsumari",
+          "v-kaeri",
+          "takushii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sara-ni": {
@@ -44281,42 +44291,45 @@
   "kitto": {
     "example_sentences": [
       {
-        "japanese": "毎日練習したから、きっと合格するよ。",
-        "english": "You practiced every day, so you'll definitely pass.",
+        "japanese": "この箱は重いですね。きっと全部本ですよ。",
+        "english": "This box is heavy, isn't it? It's surely all books.",
         "vocabulary_slugs": [
-          "mainichi",
-          "renshuu-suru",
-          "kitto",
-          "goukaku-suru"
-        ]
-      },
-      {
-        "japanese": "雲が多い。午後はきっと雨だ。",
-        "english": "It's very cloudy. It's sure to rain this afternoon.",
-        "vocabulary_slugs": [
-          "kumo",
-          "ooi",
-          "gogo",
-          "kitto",
-          "ame-v"
-        ]
-      },
-      {
-        "japanese": "子供たちはこのお菓子をきっと喜ぶでしょう。",
-        "english": "The kids will surely love these sweets.",
-        "vocabulary_slugs": [
-          "kodomo-v",
           "kono",
-          "okashi",
+          "hako",
+          "omoi",
           "kitto",
-          "yorokobu"
+          "zenbu",
+          "hon"
+        ]
+      },
+      {
+        "japanese": "窓が明るいから、きっと誰かいるよ。",
+        "english": "The window is lit up, so someone is surely there.",
+        "vocabulary_slugs": [
+          "mado",
+          "akarui",
+          "kitto",
+          "v-dareka",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "祖母は、この着物をきっと大切にします。",
+        "english": "My grandmother will surely treasure this kimono.",
+        "vocabulary_slugs": [
+          "sobo",
+          "kono",
+          "v-kimono",
+          "kitto",
+          "taisetsu",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "masaka": {
@@ -58208,6 +58221,128 @@
           "oji",
           "v-daisuki",
           "v-rekoodo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ya-2": {
+    "example_sentences": [
+      {
+        "japanese": "駅の近くに新しいパン屋ができました。",
+        "english": "A new bakery has opened near the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "chikaku",
+          "atarashii-adj",
+          "pan",
+          "v-ya-2",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "カレー屋の前で、みんなが待っています。",
+        "english": "Everyone is waiting in front of the curry shop.",
+        "vocabulary_slugs": [
+          "karee",
+          "v-ya-2",
+          "mae",
+          "minna",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "叔父はタバコ屋をやっている。",
+        "english": "My uncle runs a tobacco shop.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-tabako",
+          "v-ya-2",
+          "v-yaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yaoya": {
+    "example_sentences": [
+      {
+        "japanese": "カレーを作りたいから、八百屋に行きましょう。",
+        "english": "I want to make curry, so let's go to the greengrocer's.",
+        "vocabulary_slugs": [
+          "karee",
+          "tsukuru",
+          "v-yaoya",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "八百屋のおじさんが、りんごを一つくれました。",
+        "english": "The man at the vegetable store gave me an apple.",
+        "vocabulary_slugs": [
+          "v-yaoya",
+          "v-ojisan",
+          "v-ringo",
+          "hitotsu",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "姉は月曜日から木曜日まで八百屋で働いている。",
+        "english": "My older sister works at a greengrocer's from Monday to Thursday.",
+        "vocabulary_slugs": [
+          "ane",
+          "getsuyoubi",
+          "mokuyoubi",
+          "v-yaoya",
+          "hataraku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-monogoto": {
+    "example_sentences": [
+      {
+        "japanese": "物事は、すぐには変わりませんよ。",
+        "english": "Things don't change right away, you know.",
+        "vocabulary_slugs": [
+          "v-monogoto",
+          "v-suguni",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "子供は親を見て、物事を学ぶ。",
+        "english": "Children learn about things by watching their parents.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "oya",
+          "miru-v",
+          "v-monogoto",
+          "v-manabu"
+        ]
+      },
+      {
+        "japanese": "彼女は物事を楽しむのが上手です。",
+        "english": "She is good at enjoying things.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-monogoto",
+          "v-tanoshimu",
+          "jouzu"
         ]
       }
     ],
