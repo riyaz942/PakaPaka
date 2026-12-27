@@ -19784,14 +19784,15 @@
   "majime": {
     "example_sentences": [
       {
-        "japanese": "息子は真面目な学生で、毎晩勉強しています。",
-        "english": "My son is a diligent student who studies every night.",
+        "japanese": "真面目に働いて、五年で借金を全部返しました。",
+        "english": "I worked diligently and paid back all my debt in five years.",
         "vocabulary_slugs": [
-          "musuko",
           "majime",
-          "gakusei",
-          "maiban",
-          "benkyou-suru"
+          "hataraku",
+          "nen-year",
+          "shakkin",
+          "zenbu",
+          "kaesu"
         ]
       },
       {
@@ -19806,20 +19807,23 @@
         ]
       },
       {
-        "japanese": "真面目に練習すれば、上手になりますよ。",
-        "english": "If you practice seriously, you'll get good at it.",
+        "japanese": "妹は真面目すぎて、夏休みの最初の日に宿題を終えた。",
+        "english": "My younger sister is so serious that she finished her homework on the first day of summer vacation.",
         "vocabulary_slugs": [
+          "imouto",
           "majime",
-          "renshuu-suru",
-          "jouzu",
-          "naru-become"
+          "v-natsuyasumi",
+          "saisho",
+          "hi-sun-v",
+          "shukudai",
+          "v-oeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "man-v": {
@@ -80441,6 +80445,593 @@
           "kaku",
           "hito",
           "v-sukunai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hiromeru": {
+    "example_sentences": [
+      {
+        "japanese": "兄は日本のお茶を海外に広めるために働いている。",
+        "english": "My older brother works to make Japanese tea popular overseas.",
+        "vocabulary_slugs": [
+          "ani",
+          "nihon",
+          "ocha",
+          "v-kaigai",
+          "v-hiromeru",
+          "v-tame",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "変な話を学校で広めないでください。",
+        "english": "Please don't spread strange stories at school.",
+        "vocabulary_slugs": [
+          "v-hen-2",
+          "hanashi",
+          "gakkou-v",
+          "v-hiromeru"
+        ]
+      },
+      {
+        "japanese": "有名な歌手が、この古い歌を全国に広めました。",
+        "english": "A famous singer made this old song popular all over the country.",
+        "vocabulary_slugs": [
+          "yuumei",
+          "v-kashu",
+          "kono",
+          "furui-adj",
+          "uta",
+          "v-zenkoku",
+          "v-hiromeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-douji": {
+    "example_sentences": [
+      {
+        "japanese": "二つの仕事を同時にするのは無理です。",
+        "english": "It's impossible to do two jobs at the same time.",
+        "vocabulary_slugs": [
+          "futatsu",
+          "shigoto",
+          "v-douji",
+          "suru",
+          "muri"
+        ]
+      },
+      {
+        "japanese": "ベルと同時に、子供たちが校庭に飛び出した。",
+        "english": "The moment the bell rang, the children ran out into the schoolyard.",
+        "vocabulary_slugs": [
+          "v-beru",
+          "v-douji",
+          "v-kodomotachi",
+          "koutei",
+          "v-tobidasu"
+        ]
+      },
+      {
+        "japanese": "姉と妹は、同時に「いや」と言った。",
+        "english": "My older sister and my younger sister said \"no\" at the same time.",
+        "vocabulary_slugs": [
+          "ane",
+          "imouto",
+          "v-douji",
+          "v-iya-2",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-doui": {
+    "example_sentences": [
+      {
+        "japanese": "会議で、全員が新しい計画に同意しました。",
+        "english": "At the meeting, everyone agreed to the new plan.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "v-zenin",
+          "atarashii-adj",
+          "keikaku",
+          "v-doui",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "夫は私の同意なしに、中古の車を買った。",
+        "english": "My husband bought a used car without my consent.",
+        "vocabulary_slugs": [
+          "otto",
+          "watashi",
+          "v-doui",
+          "v-nashi-2",
+          "v-chuuko",
+          "kuruma",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "部屋の色を変える前に、大家さんの同意をもらってください。",
+        "english": "Please get the landlord's approval before you change the color of the room.",
+        "vocabulary_slugs": [
+          "heya",
+          "iro",
+          "kaeru-change",
+          "mae",
+          "v-ooya",
+          "v-san-4",
+          "v-doui",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-douitsu": {
+    "example_sentences": [
+      {
+        "japanese": "手紙の人と電話の人は、同一人物かもしれません。",
+        "english": "The person in the letter and the person on the phone might be one and the same.",
+        "vocabulary_slugs": [
+          "tegami",
+          "hito",
+          "denwa",
+          "v-douitsu",
+          "v-jinbutsu"
+        ]
+      },
+      {
+        "japanese": "二つの作文は、題名も間違いも同一でした。",
+        "english": "The two essays were identical, right down to the title and the mistakes.",
+        "vocabulary_slugs": [
+          "futatsu",
+          "v-sakubun",
+          "v-daimei",
+          "v-machigai",
+          "v-douitsu"
+        ]
+      },
+      {
+        "japanese": "この三つの会社は、住所が同一です。",
+        "english": "These three companies have the same address.",
+        "vocabulary_slugs": [
+          "kono",
+          "mittsu",
+          "kaisha",
+          "juusho",
+          "v-douitsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoyuu": {
+    "example_sentences": [
+      {
+        "japanese": "あの山は、一人のお金持ちが所有している。",
+        "english": "That mountain is owned by a single rich person.",
+        "vocabulary_slugs": [
+          "ano",
+          "yama-v",
+          "v-hitori",
+          "v-okanemochi",
+          "v-shoyuu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "すみません、この自転車の所有者は誰ですか。",
+        "english": "Excuse me, who is the owner of this bicycle?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "jitensha",
+          "v-shoyuu",
+          "v-sha-2",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "このピアノは学校の所有物だから、売ることはできません。",
+        "english": "This piano is school property, so we can't sell it.",
+        "vocabulary_slugs": [
+          "kono",
+          "piano",
+          "gakkou-v",
+          "v-shoyuu",
+          "mono",
+          "uru",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuuri": {
+    "example_sentences": [
+      {
+        "japanese": "このゲームは、最初の人が有利です。",
+        "english": "In this game, the person who goes first has the advantage.",
+        "vocabulary_slugs": [
+          "kono",
+          "geemu",
+          "saisho",
+          "hito",
+          "v-yuuri"
+        ]
+      },
+      {
+        "japanese": "有利な取引だと思った。でも、大金を無くした。",
+        "english": "I thought it was a favorable deal. But I lost a lot of money.",
+        "vocabulary_slugs": [
+          "v-yuuri",
+          "torihiki",
+          "omou",
+          "demo",
+          "v-taikin",
+          "nakusu"
+        ]
+      },
+      {
+        "japanese": "話が自分に有利になるまで、社長は会議を終わりにしない。",
+        "english": "The president won't end a meeting until the talk turns in his own favor.",
+        "vocabulary_slugs": [
+          "hanashi",
+          "jibun",
+          "v-yuuri",
+          "naru-become",
+          "shachou",
+          "kaigi",
+          "owari",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuuki-2": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、有機野菜のサラダはありますか。",
+        "english": "Excuse me, do you have a salad with organic vegetables?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-yuuki-2",
+          "yasai",
+          "sarada",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "有機の牛乳は少し高い。でも、味が全然違う。",
+        "english": "Organic milk is a little expensive. But the taste is completely different.",
+        "vocabulary_slugs": [
+          "v-yuuki-2",
+          "gyuunyuu",
+          "sukoshi",
+          "takai-adj",
+          "demo",
+          "v-aji",
+          "zenzen",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "叔父は土を大切にして、有機のお茶を作っています。",
+        "english": "My uncle takes good care of the soil and grows organic tea.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-tsuchi",
+          "taisetsu",
+          "suru",
+          "v-yuuki-2",
+          "ocha",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-umu": {
+    "example_sentences": [
+      {
+        "japanese": "病院の入口で、熱の有無をチェックします。",
+        "english": "At the hospital entrance, they check whether you have a fever.",
+        "vocabulary_slugs": [
+          "byouin",
+          "iriguchi",
+          "netsu",
+          "v-umu",
+          "v-chekku",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "旅館に電話をかけて、夕食の有無を聞いた。",
+        "english": "I called the inn and asked whether dinner was included.",
+        "vocabulary_slugs": [
+          "ryokan",
+          "denwa",
+          "kakeru-call",
+          "v-yuushoku",
+          "v-umu",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "夏に部屋を借りるときは、エアコンの有無が大事です。",
+        "english": "When you rent a room in summer, it matters whether there is an air conditioner.",
+        "vocabulary_slugs": [
+          "natsu",
+          "heya",
+          "kariru",
+          "v-toki",
+          "v-eakon",
+          "v-umu",
+          "v-daiji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-wasuremono": {
+    "example_sentences": [
+      {
+        "japanese": "忘れ物を取りに帰って、会議に遅れました。",
+        "english": "I went home to get something I had left behind, and I was late for the meeting.",
+        "vocabulary_slugs": [
+          "v-wasuremono",
+          "toru",
+          "kaeru-v",
+          "kaigi",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "駅の忘れ物の中に、ギターが三本もあった。",
+        "english": "Among the lost items at the station, there were three guitars.",
+        "vocabulary_slugs": [
+          "eki",
+          "v-wasuremono",
+          "naka",
+          "gitaa",
+          "hon-counter",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "先生、教室に赤い帽子の忘れ物がありました。",
+        "english": "Teacher, someone left a red hat in the classroom.",
+        "vocabulary_slugs": [
+          "sensei",
+          "kyoushitsu",
+          "akai",
+          "boushi",
+          "v-wasuremono",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saitei": {
+    "example_sentences": [
+      {
+        "japanese": "ここから空港まで、最低一時間はかかります。",
+        "english": "From here to the airport, it takes at least one hour.",
+        "vocabulary_slugs": [
+          "koko",
+          "kuukou",
+          "v-saitei",
+          "jikan",
+          "kakaru-v"
+        ]
+      },
+      {
+        "japanese": "人の手紙を読むなんて、最低だ。",
+        "english": "Reading other people's letters? That's the lowest.",
+        "vocabulary_slugs": [
+          "hito",
+          "tegami",
+          "yomu",
+          "v-nante",
+          "v-saitei"
+        ]
+      },
+      {
+        "japanese": "地理のテストは、私がクラスで最低でした。",
+        "english": "On the geography test, I got the lowest score in the class.",
+        "vocabulary_slugs": [
+          "chiri",
+          "tesuto",
+          "watashi",
+          "v-kurasu",
+          "v-saitei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-baishun": {
+    "example_sentences": [
+      {
+        "japanese": "日本では、売春をしてはいけません。",
+        "english": "In Japan, prostitution is not allowed.",
+        "vocabulary_slugs": [
+          "nihon",
+          "v-baishun",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "この映画は、売春で生きる女の人の物語だ。",
+        "english": "This movie is the story of a woman who lives by prostitution.",
+        "vocabulary_slugs": [
+          "kono",
+          "eiga",
+          "v-baishun",
+          "v-ikiru",
+          "onnanohito",
+          "v-monogatari"
+        ]
+      },
+      {
+        "japanese": "議会で、売春を無くす計画が話題になった。",
+        "english": "A plan to end prostitution became a topic in parliament.",
+        "vocabulary_slugs": [
+          "v-gikai",
+          "v-baishun",
+          "nakusu",
+          "keikaku",
+          "v-wadai",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-onajiyou": {
+    "example_sentences": [
+      {
+        "japanese": "母と同じような味になるまで、三回作りました。",
+        "english": "I made it three times, until it tasted like my mother's.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-onajiyou",
+          "v-aji",
+          "naru-become",
+          "san-v",
+          "kai-times",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "この町には、同じような家がたくさんある。",
+        "english": "There are a lot of similar houses in this town.",
+        "vocabulary_slugs": [
+          "kono",
+          "machi-v",
+          "v-onajiyou",
+          "ie",
+          "takusan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "姉が私と同じような靴を買って、毎朝間違えます。",
+        "english": "My older sister bought shoes similar to mine, and every morning she takes the wrong pair.",
+        "vocabulary_slugs": [
+          "ane",
+          "watashi",
+          "v-onajiyou",
+          "kutsu",
+          "kau-v",
+          "maiasa",
+          "machigaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dou-6": {
+    "example_sentences": [
+      {
+        "japanese": "昨日、空港の地下で火事があった。同空港では、今日も飛行機が飛んでいない。",
+        "english": "There was a fire in the airport basement yesterday. No planes are flying at that airport today either.",
+        "vocabulary_slugs": [
+          "kinou",
+          "kuukou",
+          "chika",
+          "v-kaji-2",
+          "aru",
+          "v-dou-6",
+          "kyou",
+          "hikouki",
+          "tobu"
+        ]
+      },
+      {
+        "japanese": "この作家は、大学で文学を学んだ。今は同大学で教えている。",
+        "english": "This author studied literature at university, and now teaches at the same university.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-sakka",
+          "daigaku",
+          "bungaku",
+          "v-manabu",
+          "ima",
+          "v-dou-6",
+          "oshieru"
+        ]
+      },
+      {
+        "japanese": "議員が会議室で寝ていた。同議員は「考えていた」と話している。",
+        "english": "A lawmaker was asleep in the meeting room. The same lawmaker says, \"I was thinking.\"",
+        "vocabulary_slugs": [
+          "v-giin",
+          "kaigi-shitsu",
+          "neru",
+          "v-dou-6",
+          "kangaeru",
+          "hanasu-v"
         ]
       }
     ],
