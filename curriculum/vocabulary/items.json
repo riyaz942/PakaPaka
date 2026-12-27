@@ -146828,7 +146828,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -146856,40 +146856,49 @@
           "furigana": "ええ、分[わ]かりました。"
         },
         {
-          "japanese": "ええ、傘はそこにあります。",
-          "english": "Yeah, the umbrella is over there.",
+          "japanese": "「ここは静かですね。」「ええ、夜はもっと静かですよ。」",
+          "english": "\"It's quiet here, isn't it?\" \"Yes, and it's even quieter at night.\"",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "koko",
+            "shizuka",
             "ee",
-            "kasa",
-            "soko",
-            "aru"
+            "yoru",
+            "motto"
           ],
           "word_spans": [
             {
+              "vocabulary_slug": "koko",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "shizuka",
+              "start": 4,
+              "end": 6
+            },
+            {
               "vocabulary_slug": "ee",
-              "start": 0,
-              "end": 2
+              "start": 12,
+              "end": 14
             },
             {
-              "vocabulary_slug": "kasa",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "yoru",
+              "start": 15,
+              "end": 16
             },
             {
-              "vocabulary_slug": "soko",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "motto",
+              "start": 17,
+              "end": 20
             },
             {
-              "vocabulary_slug": "aru",
-              "start": 8,
-              "end": 12,
-              "surface_form": "あります",
-              "inflection": "masu"
+              "vocabulary_slug": "shizuka",
+              "start": 20,
+              "end": 22
             }
           ],
-          "furigana": "ええ、傘[かさ]はそこにあります。"
+          "furigana": "「ここは静[しず]かですね。」「ええ、夜[よる]はもっと静[しず]かですよ。」"
         },
         {
           "japanese": "ええ、このラーメンはとてもおいしいですよ。",
@@ -148949,7 +148958,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -149025,34 +149034,46 @@
           "furigana": "飛[ひ]行[こう]機[き]が海[うみ]の上[うえ]を飛[と]んでいます。"
         },
         {
-          "japanese": "子供がベッドで飛びます。",
-          "english": "The child jumps on the bed.",
+          "japanese": "台風が来るから、明日は飛行機が飛ばないだろう。",
+          "english": "A typhoon is coming, so the planes probably won't fly tomorrow.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kodomo-v",
-            "beddo",
+            "taifuu",
+            "kuru-v",
+            "ashita",
+            "hikouki",
             "tobu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "taifuu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "beddo",
+              "vocabulary_slug": "kuru-v",
               "start": 3,
-              "end": 6
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ashita",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hikouki",
+              "start": 11,
+              "end": 14
             },
             {
               "vocabulary_slug": "tobu",
-              "start": 7,
-              "end": 11,
-              "surface_form": "飛びます",
-              "inflection": "masu"
+              "start": 15,
+              "end": 19,
+              "surface_form": "飛ばない",
+              "inflection": "nai"
             }
           ],
-          "furigana": "子[こ]供[ども]がベッドで飛[と]びます。"
+          "furigana": "台[たい]風[ふう]が来[く]るから、明日[あした]は飛[ひ]行[こう]機[き]が飛[と]ばないだろう。"
         }
       ],
       "level": 10
@@ -150273,7 +150294,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -150344,34 +150365,54 @@
           "furigana": "鍵[かぎ]はかばんにあります。"
         },
         {
-          "japanese": "家の鍵を買いました。",
-          "english": "I bought a house key.",
+          "japanese": "「この小さい鍵は、どこの鍵ですか。」「自転車の鍵ですよ。」",
+          "english": "\"What's this little key for?\" \"It's the key to the bicycle.\"",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "ie",
+            "kono",
+            "chiisai",
             "kagi",
-            "kau-v"
+            "doko",
+            "jitensha"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ie",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "kagi",
-              "start": 2,
+              "vocabulary_slug": "kono",
+              "start": 1,
               "end": 3
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 9,
-              "surface_form": "買いました",
-              "inflection": "masu"
+              "vocabulary_slug": "chiisai",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kagi",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "kagi",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "jitensha",
+              "start": 19,
+              "end": 22
+            },
+            {
+              "vocabulary_slug": "kagi",
+              "start": 23,
+              "end": 24
             }
           ],
-          "furigana": "家[いえ]の鍵[かぎ]を買[か]いました。"
+          "furigana": "「この小[ちい]さい鍵[かぎ]は、どこの鍵[かぎ]ですか。」「自[じ]転[てん]車[しゃ]の鍵[かぎ]ですよ。」"
         }
       ],
       "level": 10
@@ -151485,7 +151526,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -151567,14 +151608,15 @@
           "furigana": "先[せん]生[せい]の図[ず]を見[み]て、なるほどと思[おも]った。"
         },
         {
-          "japanese": "「今日は大会があります。」「なるほど、人が多いですね。」",
-          "english": "\"There's a tournament today.\" \"Ah, no wonder it's so crowded.\"",
+          "japanese": "「今日は大会があります。」「なるほど、だから人が多いんですね。」",
+          "english": "\"There's a tournament today.\" \"I see, so that's why there are so many people.\"",
           "sort_order": 2,
           "vocabulary_slugs": [
             "kyou",
             "v-taikai",
             "aru",
             "naruhodo",
+            "dakara",
             "hito",
             "ooi"
           ],
@@ -151602,17 +151644,22 @@
               "end": 18
             },
             {
-              "vocabulary_slug": "hito",
+              "vocabulary_slug": "dakara",
               "start": 19,
-              "end": 20
+              "end": 22
+            },
+            {
+              "vocabulary_slug": "hito",
+              "start": 22,
+              "end": 23
             },
             {
               "vocabulary_slug": "ooi",
-              "start": 21,
-              "end": 23
+              "start": 24,
+              "end": 26
             }
           ],
-          "furigana": "「今日[きょう]は大[たい]会[かい]があります。」「なるほど、人[ひと]が多[おお]いですね。」"
+          "furigana": "「今日[きょう]は大[たい]会[かい]があります。」「なるほど、だから人[ひと]が多[おお]いんですね。」"
         }
       ],
       "level": 10
@@ -153177,62 +153224,48 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "うちの主は犬です。一番いいベッドで寝ます。",
-          "english": "The head of our house is the dog. It sleeps in the best bed.",
+          "japanese": "この大きな靴の主は誰ですか。",
+          "english": "Who is the owner of these big shoes?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "uchi",
+            "kono",
+            "v-ookina",
+            "kutsu",
             "v-nushi",
-            "inu",
-            "ichiban",
-            "ii",
-            "beddo",
-            "neru"
+            "dare"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "uchi",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-nushi",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "v-ookina",
+              "start": 2,
+              "end": 5
             },
             {
-              "vocabulary_slug": "inu",
+              "vocabulary_slug": "kutsu",
               "start": 5,
               "end": 6
             },
             {
-              "vocabulary_slug": "ichiban",
+              "vocabulary_slug": "v-nushi",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "dare",
               "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "ii",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "beddo",
-              "start": 13,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "neru",
-              "start": 17,
-              "end": 20,
-              "surface_form": "寝ます",
-              "inflection": "masu"
+              "end": 10
             }
           ],
-          "furigana": "うちの主[しゅ]は犬[いぬ]です。一[いち]番[ばん]いいベッドで寝[ね]ます。"
+          "furigana": "この大[おお]きな靴[くつ]の主[しゅ]は誰[だれ]ですか。"
         },
         {
           "japanese": "昨日の変な電話の主は、叔母でした。",
@@ -153371,7 +153404,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -153457,46 +153490,40 @@
           "furigana": "引[ひ]き出[だ]しは空[そら]だった。鍵[かぎ]はどこだろう。"
         },
         {
-          "japanese": "店員が空のコップを台所へ運びました。",
-          "english": "The waiter carried the empty glasses to the kitchen.",
+          "japanese": "空のコップは、ここに返してください。",
+          "english": "Please return your empty glasses here.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "ten-in",
             "v-kara-2",
             "koppu",
-            "daidokoro",
-            "hakobu"
+            "koko",
+            "kaesu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ten-in",
-              "start": 0,
-              "end": 2
-            },
-            {
               "vocabulary_slug": "v-kara-2",
-              "start": 3,
-              "end": 4
+              "start": 0,
+              "end": 1
             },
             {
               "vocabulary_slug": "koppu",
-              "start": 5,
-              "end": 8
+              "start": 2,
+              "end": 5
             },
             {
-              "vocabulary_slug": "daidokoro",
-              "start": 9,
-              "end": 11
+              "vocabulary_slug": "koko",
+              "start": 7,
+              "end": 9
             },
             {
-              "vocabulary_slug": "hakobu",
-              "start": 12,
-              "end": 17,
-              "surface_form": "運びました",
-              "inflection": "masu"
+              "vocabulary_slug": "kaesu",
+              "start": 10,
+              "end": 13,
+              "surface_form": "返して",
+              "inflection": "te"
             }
           ],
-          "furigana": "店[てん]員[いん]が空[そら]のコップを台[だい]所[どころ]へ運[はこ]びました。"
+          "furigana": "空[そら]のコップは、ここに返[かえ]してください。"
         }
       ],
       "level": 10
@@ -154269,7 +154296,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -154321,32 +154348,46 @@
           "furigana": "地[ち]理[り]のテストで、国[くに]の名[な]前[まえ]を三[みっ]つ間[ま]違[ちが]えました。"
         },
         {
-          "japanese": "私は地理が下手です。",
-          "english": "I'm bad at geography.",
+          "japanese": "地理の宿題で、町の地図を作りました。",
+          "english": "For my geography homework, I made a map of the town.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "watashi",
             "chiri",
-            "heta"
+            "shukudai",
+            "machi-v",
+            "chizu",
+            "tsukuru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
-              "start": 0,
-              "end": 1
-            },
-            {
               "vocabulary_slug": "chiri",
-              "start": 2,
-              "end": 4
+              "start": 0,
+              "end": 2
             },
             {
-              "vocabulary_slug": "heta",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "shukudai",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "machi-v",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "chizu",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 12,
+              "end": 17,
+              "surface_form": "作りました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "私[わたし]は地[ち]理[り]が下手[へた]です。"
+          "furigana": "地[ち]理[り]の宿[しゅく]題[だい]で、町[まち]の地[ち]図[ず]を作[つく]りました。"
         },
         {
           "japanese": "彼女は地理の本を読みました。",
@@ -154978,7 +155019,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -155006,28 +155047,42 @@
           "furigana": "すぐに行[い]きます。"
         },
         {
-          "japanese": "すぐに帰ってください。",
-          "english": "Please come home immediately.",
+          "japanese": "薬を飲んで、すぐ寝ました。",
+          "english": "I took some medicine and went straight to bed.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "kusuri",
+            "nomu-v",
             "sugu",
-            "kaeru-v"
+            "neru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sugu",
+              "vocabulary_slug": "kusuri",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "kaeru-v",
-              "start": 3,
-              "end": 6,
-              "surface_form": "帰って",
+              "vocabulary_slug": "nomu-v",
+              "start": 2,
+              "end": 5,
+              "surface_form": "飲んで",
               "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "sugu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "neru",
+              "start": 8,
+              "end": 12,
+              "surface_form": "寝ました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "すぐに帰[かえ]ってください。"
+          "furigana": "薬[くすり]を飲[の]んで、すぐ寝[ね]ました。"
         },
         {
           "japanese": "すぐ終わるから、車の中で待ってください。",
@@ -156133,7 +156188,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -156201,28 +156256,40 @@
           "furigana": "もちろん犬[いぬ]が好[す]きです。"
         },
         {
-          "japanese": "手伝いますか。もちろんです。",
-          "english": "Will you help? Of course.",
+          "japanese": "もちろん、お金は来月返します。",
+          "english": "Of course I'll pay the money back next month.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "tetsudau",
-            "mochiron"
+            "mochiron",
+            "okane",
+            "raigetsu",
+            "kaesu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tetsudau",
+              "vocabulary_slug": "mochiron",
               "start": 0,
-              "end": 5,
-              "surface_form": "手伝います",
-              "inflection": "masu"
+              "end": 4
             },
             {
-              "vocabulary_slug": "mochiron",
-              "start": 7,
-              "end": 11
+              "vocabulary_slug": "okane",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "raigetsu",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kaesu",
+              "start": 10,
+              "end": 14,
+              "surface_form": "返します",
+              "inflection": "masu"
             }
           ],
-          "furigana": "手伝[てつだ]いますか。もちろんです。"
+          "furigana": "もちろん、お金[かね]は来[らい]月[げつ]返[かえ]します。"
         }
       ],
       "level": 10
@@ -158033,7 +158100,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -158129,47 +158196,52 @@
           "furigana": "大[たい]使[し]は大[だい]事[じ]な仕[し]事[ごと]を無[ぶ]事[じ]に果[は]たしました。"
         },
         {
-          "japanese": "彼は言ったことをいつも果たす人です。",
-          "english": "He's someone who always follows through on what he says.",
+          "japanese": "姉は三年間勉強して、大学入学を果たしました。",
+          "english": "After studying for three years, my older sister achieved her goal of getting into university.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kare",
-            "iu-v",
-            "koto",
-            "itsumo",
-            "v-hatasu",
-            "hito"
+            "ane",
+            "san-v",
+            "v-nenkan",
+            "benkyou-suru",
+            "daigaku",
+            "nyuugaku-suru",
+            "v-hatasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "ane",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "iu-v",
-              "start": 2,
-              "end": 5,
-              "surface_form": "言った",
-              "inflection": "ta"
+              "vocabulary_slug": "benkyou-suru",
+              "start": 5,
+              "end": 9,
+              "surface_form": "勉強して",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "itsumo",
-              "start": 8,
-              "end": 11
+              "vocabulary_slug": "daigaku",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "nyuugaku-suru",
+              "start": 12,
+              "end": 14,
+              "surface_form": "入学",
+              "inflection": "stem"
             },
             {
               "vocabulary_slug": "v-hatasu",
-              "start": 11,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "hito",
-              "start": 14,
-              "end": 15
+              "start": 15,
+              "end": 21,
+              "surface_form": "果たしました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "彼[かれ]は言[い]ったことをいつも果[は]たす人[ひと]です。"
+          "furigana": "姉[あね]は三[さん]年[ねん]間[かん]勉[べん]強[きょう]して、大[だい]学[がく]入[にゅう]学[がく]を果[は]たしました。"
         }
       ],
       "level": 10
