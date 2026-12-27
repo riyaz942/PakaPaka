@@ -3126,12 +3126,15 @@
   "chiri": {
     "example_sentences": [
       {
-        "japanese": "地理の授業は面白いです。",
-        "english": "Geography class is interesting.",
+        "japanese": "地理のテストで、国の名前を三つ間違えました。",
+        "english": "I got three country names wrong on the geography test.",
         "vocabulary_slugs": [
           "chiri",
-          "jugyou",
-          "omoshiroi"
+          "tesuto",
+          "v-kuni",
+          "namae",
+          "mittsu",
+          "machigaeru"
         ]
       },
       {
@@ -3155,9 +3158,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chiryou": {
@@ -6714,12 +6717,13 @@
   "go-shujin": {
     "example_sentences": [
       {
-        "japanese": "ご主人は今日、忙しいですか。",
-        "english": "Is your husband busy today?",
+        "japanese": "ご主人は、もう会社に出かけましたか。",
+        "english": "Has your husband already left for the office?",
         "vocabulary_slugs": [
           "go-shujin",
-          "kyou",
-          "isogashii"
+          "mou",
+          "kaisha",
+          "dekakeru"
         ]
       },
       {
@@ -6732,20 +6736,21 @@
         ]
       },
       {
-        "japanese": "ご主人と一緒にご飯を食べます。",
-        "english": "We're having a meal with your husband.",
+        "japanese": "先生のご主人は、料理がとても上手です。",
+        "english": "Our teacher's husband is very good at cooking.",
         "vocabulary_slugs": [
+          "sensei",
           "go-shujin",
-          "v-issho",
-          "gohan",
-          "taberu"
+          "ryouri",
+          "totemo",
+          "jouzu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "go-v": {
@@ -9476,13 +9481,14 @@
         ]
       },
       {
-        "japanese": "妹は一人で公園を歩きました。",
-        "english": "My younger sister walked through the park alone.",
+        "japanese": "この重い机を、一人で運んだんですか。",
+        "english": "Did you carry this heavy desk by yourself?",
         "vocabulary_slugs": [
-          "imouto",
+          "kono",
+          "omoi",
+          "tsukue",
           "hitori-de",
-          "kouen",
-          "aruku"
+          "hakobu"
         ]
       },
       {
@@ -9497,9 +9503,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hitotsu": {
@@ -9818,12 +9824,13 @@
   "hontou-ni": {
     "example_sentences": [
       {
-        "japanese": "今日は本当に忙しいです。",
-        "english": "Today is really busy.",
+        "japanese": "昨夜の台風は、本当にひどかった。",
+        "english": "Last night's typhoon was really terrible.",
         "vocabulary_slugs": [
-          "kyou",
+          "v-yuube",
+          "taifuu",
           "hontou-ni",
-          "isogashii"
+          "v-hidoi"
         ]
       },
       {
@@ -9836,20 +9843,21 @@
         ]
       },
       {
-        "japanese": "この魚は本当においしいです。",
-        "english": "This fish is really delicious.",
+        "japanese": "このかわいいノート、本当に無料ですか。",
+        "english": "Is this cute notebook really free?",
         "vocabulary_slugs": [
           "kono",
-          "sakana",
+          "kawaii",
+          "nooto",
           "hontou-ni",
-          "oishii"
+          "v-muryou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hoshi": {
@@ -32415,20 +32423,21 @@
         ]
       },
       {
-        "japanese": "薬を飲んだらすぐに寝ます。",
-        "english": "I'll go to sleep right after taking the medicine.",
+        "japanese": "すぐ終わるから、車の中で待ってください。",
+        "english": "I'll be done in a moment, so please wait in the car.",
         "vocabulary_slugs": [
           "sugu",
-          "kusuri",
-          "nomu-v",
-          "neru"
+          "owaru",
+          "kuruma",
+          "naka",
+          "matsu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "suiyoubi": {
@@ -32831,14 +32840,13 @@
   "sushi": {
     "example_sentences": [
       {
-        "japanese": "祖父が来るから、寿司の店を予約しました。",
-        "english": "My grandfather is coming, so I booked a sushi restaurant.",
+        "japanese": "スーパーのすしは、夜のほうが安いですよ。",
+        "english": "Supermarket sushi is cheaper at night, you know.",
         "vocabulary_slugs": [
-          "sofu",
-          "kuru-v",
+          "suupaa",
           "sushi",
-          "mise",
-          "yoyaku-suru"
+          "yoru",
+          "yasui-adj"
         ]
       },
       {
@@ -32852,20 +32860,21 @@
         ]
       },
       {
-        "japanese": "寿司は箸で食べても、手で食べてもいいですよ。",
-        "english": "You can eat sushi with chopsticks or with your hands.",
+        "japanese": "先週、社長とすしを食べに行きました。",
+        "english": "Last week I went out for sushi with the company president.",
         "vocabulary_slugs": [
+          "senshuu",
+          "shachou",
           "sushi",
-          "hashi-chopsticks",
           "taberu",
-          "te-v"
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "suteki": {
@@ -33649,13 +33658,14 @@
         ]
       },
       {
-        "japanese": "弟はたまに公園で走ります。",
-        "english": "My younger brother occasionally runs in the park.",
+        "japanese": "このエレベーターはたまに止まるので、気をつけてください。",
+        "english": "This elevator occasionally stops, so please be careful.",
         "vocabulary_slugs": [
-          "otouto",
+          "kono",
+          "erebeetaa",
           "tama-ni",
-          "kouen",
-          "hashiru"
+          "tomaru",
+          "v-kiwotsukeru"
         ]
       },
       {
@@ -33670,9 +33680,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tamago": {
@@ -69778,6 +69788,360 @@
           "nin-counter",
           "v-dai-3",
           "kazoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-purezento": {
+    "example_sentences": [
+      {
+        "japanese": "祖母へのプレゼントは、赤いセーターです。",
+        "english": "The present for my grandmother is a red sweater.",
+        "vocabulary_slugs": [
+          "sobo",
+          "v-purezento",
+          "akai",
+          "seetaa"
+        ]
+      },
+      {
+        "japanese": "プレゼントの箱が大きくて、車に入らなかった。",
+        "english": "The present's box was so big that it didn't fit in the car.",
+        "vocabulary_slugs": [
+          "v-purezento",
+          "hako",
+          "ookii",
+          "kuruma",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "子供たちが帰る前に、プレゼントをしまってください。",
+        "english": "Please put the presents away before the children come home.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "kaeru-v",
+          "v-purezento",
+          "v-shimau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bosu": {
+    "example_sentences": [
+      {
+        "japanese": "うちのボスは、いつも一番早く会社に来ます。",
+        "english": "Our boss always gets to the office first.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-bosu",
+          "itsumo",
+          "ichiban",
+          "hayai-early",
+          "kaisha",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "このゲームは、三番目のボスがとても強い。",
+        "english": "In this game, the third boss is really strong.",
+        "vocabulary_slugs": [
+          "kono",
+          "geemu",
+          "san-v",
+          "v-banme",
+          "v-bosu",
+          "totemo",
+          "tsuyoi"
+        ]
+      },
+      {
+        "japanese": "あの黒い犬が、近所の犬たちのボスだ。",
+        "english": "That black dog is the boss of the neighborhood dogs.",
+        "vocabulary_slugs": [
+          "ano",
+          "kuroi",
+          "inu",
+          "v-kinjo",
+          "v-tachi-2",
+          "v-bosu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kin-2": {
+    "example_sentences": [
+      {
+        "japanese": "祖父の金時計は、とても重いです。",
+        "english": "My grandfather's gold watch is very heavy.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-kin-2",
+          "tokei",
+          "totemo",
+          "omoi"
+        ]
+      },
+      {
+        "japanese": "叔母は、十八金のペンを使っています。",
+        "english": "My aunt uses an 18-karat gold pen.",
+        "vocabulary_slugs": [
+          "oba",
+          "juu-v",
+          "hachi-v",
+          "v-kin-2",
+          "pen",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "これは二十四金だから、ずっと色が変わりません。",
+        "english": "This is 24-karat gold, so its color never changes.",
+        "vocabulary_slugs": [
+          "kore",
+          "ni-v",
+          "juu-v",
+          "yon-v",
+          "v-kin-2",
+          "v-zutto",
+          "iro",
+          "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nushi": {
+    "example_sentences": [
+      {
+        "japanese": "うちの主は犬です。一番いいベッドで寝ます。",
+        "english": "The head of our house is the dog. It sleeps in the best bed.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-nushi",
+          "inu",
+          "ichiban",
+          "ii",
+          "beddo",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "昨日の変な電話の主は、叔母でした。",
+        "english": "The person behind yesterday's strange phone call was my aunt.",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-hen-2",
+          "denwa",
+          "v-nushi",
+          "oba"
+        ]
+      },
+      {
+        "japanese": "「この山の主は大きな白い動物だ」と祖父が言った。",
+        "english": "\"The master of this mountain is a big white animal,\" my grandfather said.",
+        "vocabulary_slugs": [
+          "kono",
+          "yama-v",
+          "v-nushi",
+          "v-ookina",
+          "shiroi",
+          "doubutsu",
+          "sofu",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kara-2": {
+    "example_sentences": [
+      {
+        "japanese": "ビールの箱がもう空だ。誰が飲んだの。",
+        "english": "The beer case is already empty. Who drank it all?",
+        "vocabulary_slugs": [
+          "biiru",
+          "hako",
+          "mou",
+          "v-kara-2",
+          "dare",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "引き出しは空だった。鍵はどこだろう。",
+        "english": "The drawer was empty. I wonder where the key is.",
+        "vocabulary_slugs": [
+          "hikidashi",
+          "v-kara-2",
+          "kagi",
+          "doko"
+        ]
+      },
+      {
+        "japanese": "店員が空のコップを台所へ運びました。",
+        "english": "The waiter carried the empty glasses to the kitchen.",
+        "vocabulary_slugs": [
+          "ten-in",
+          "v-kara-2",
+          "koppu",
+          "daidokoro",
+          "hakobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-banana": {
+    "example_sentences": [
+      {
+        "japanese": "毎朝、バナナを一本食べてから電車に乗ります。",
+        "english": "Every morning I eat a banana and then get on the train.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "v-banana",
+          "v-ippon",
+          "taberu",
+          "densha",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "黒いバナナは甘いので、よくケーキに使います。",
+        "english": "Black bananas are sweet, so I often use them in cakes.",
+        "vocabulary_slugs": [
+          "kuroi",
+          "v-banana",
+          "amai",
+          "yoku",
+          "keeki",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "部長の机の引き出しに、バナナが三本あります。",
+        "english": "There are three bananas in the department manager's desk drawer.",
+        "vocabulary_slugs": [
+          "buchou",
+          "tsukue",
+          "hikidashi",
+          "v-banana",
+          "san-v",
+          "hon-counter",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-onigiri": {
+    "example_sentences": [
+      {
+        "japanese": "おにぎりを作るから、手を洗ってください。",
+        "english": "We're making rice balls, so please wash your hands.",
+        "vocabulary_slugs": [
+          "v-onigiri",
+          "tsukuru",
+          "te-v",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "山で食べるおにぎりは、とてもおいしい。",
+        "english": "Rice balls taste great when you eat them in the mountains.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "taberu",
+          "v-onigiri",
+          "totemo",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "おにぎり二つとお茶で、四百円です。",
+        "english": "Two rice balls and a tea come to 400 yen.",
+        "vocabulary_slugs": [
+          "v-onigiri",
+          "futatsu",
+          "ocha",
+          "yon-v",
+          "hyaku-v",
+          "en-money"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tomato": {
+    "example_sentences": [
+      {
+        "japanese": "庭のトマトはまだ青いから、取らないでください。",
+        "english": "The tomatoes in the garden are still green, so please don't pick them.",
+        "vocabulary_slugs": [
+          "niwa",
+          "v-tomato",
+          "mada",
+          "aoi",
+          "toru"
+        ]
+      },
+      {
+        "japanese": "八百屋でトマトを五つ買って、カレーに入れた。",
+        "english": "I bought five tomatoes at the greengrocer's and put them in the curry.",
+        "vocabulary_slugs": [
+          "v-yaoya",
+          "v-tomato",
+          "itsutsu",
+          "kau-v",
+          "karee",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "トマトを切るときは、このナイフを使ってください。",
+        "english": "Please use this knife when you cut tomatoes.",
+        "vocabulary_slugs": [
+          "v-tomato",
+          "kiru-cut",
+          "v-toki",
+          "kono",
+          "naifu",
+          "tsukau"
         ]
       }
     ],
