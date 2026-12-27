@@ -9700,23 +9700,25 @@
   "hon-counter": {
     "example_sentences": [
       {
-        "japanese": "傘を二本買いました。",
-        "english": "I bought two umbrellas.",
+        "japanese": "テーブルに、フォークを四本出してください。",
+        "english": "Please put four forks out on the table.",
         "vocabulary_slugs": [
-          "kasa",
-          "ni-v",
-          "kau-v",
-          "hon-counter"
+          "teeburu",
+          "fooku",
+          "yon-v",
+          "hon-counter",
+          "dasu"
         ]
       },
       {
-        "japanese": "公園に木が三本あります。",
-        "english": "There are three trees in the park.",
+        "japanese": "この駅の電車は、一日に三本です。",
+        "english": "There are three trains a day at this station.",
         "vocabulary_slugs": [
-          "kouen",
-          "ki-tree-v",
+          "kono",
+          "eki",
+          "densha",
+          "v-ichinichi",
           "san-v",
-          "aru",
           "hon-counter"
         ]
       },
@@ -9732,9 +9734,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "honoo": {
@@ -21006,46 +21008,43 @@
   "mitsukedasu": {
     "example_sentences": [
       {
-        "japanese": "警官は、無くなった自転車を二日で見つけ出しました。",
-        "english": "The police officer tracked down the missing bicycle in two days.",
+        "japanese": "犬が、ベッドの下から靴下を見つけ出した。",
+        "english": "The dog tracked down a sock under the bed.",
         "vocabulary_slugs": [
-          "keikan",
-          "nakunaru",
-          "jitensha",
-          "futsuka",
+          "inu",
+          "beddo",
+          "shita-v",
+          "kutsushita",
           "mitsukedasu"
         ]
       },
       {
-        "japanese": "古い地図で、叔母が生まれた場所を見つけ出した。",
-        "english": "I found the place where my aunt was born on an old map.",
+        "japanese": "手紙の中の間違いを、全部見つけ出してください。",
+        "english": "Please find every mistake in the letter.",
         "vocabulary_slugs": [
-          "furui-adj",
-          "chizu",
-          "oba",
-          "umareru",
-          "basho",
-          "mitsukedasu"
-        ]
-      },
-      {
-        "japanese": "妹は、たくさんの写真の中から自分の顔を見つけ出した。",
-        "english": "My little sister picked out her own face from among lots of photos.",
-        "vocabulary_slugs": [
-          "imouto",
-          "takusan",
-          "shashin",
+          "tegami",
           "naka",
-          "jibun",
-          "kao",
+          "v-machigai",
+          "zenbu",
           "mitsukedasu"
+        ]
+      },
+      {
+        "japanese": "叔母は、安い店を見つけ出すのが上手です。",
+        "english": "My aunt is good at hunting down cheap shops.",
+        "vocabulary_slugs": [
+          "oba",
+          "yasui-adj",
+          "mise",
+          "mitsukedasu",
+          "jouzu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mitsukeru": {
@@ -25343,21 +25342,20 @@
         ]
       },
       {
-        "japanese": "彼女はうちに帰って、お帰りなさいと言いました。",
-        "english": "She came home, and I said welcome back to her.",
+        "japanese": "お帰りなさい。会社から電話がありましたよ。",
+        "english": "Welcome home. There was a call from your office.",
         "vocabulary_slugs": [
-          "kanojo",
-          "uchi",
-          "kaeru-v",
           "okaerinasai",
-          "iu-v"
+          "kaisha",
+          "denwa",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "okane": {
@@ -62778,6 +62776,459 @@
           "gakusei",
           "karee",
           "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-itameru": {
+    "example_sentences": [
+      {
+        "japanese": "重い箱を持ち上げて、手を痛めました。",
+        "english": "I lifted a heavy box and hurt my hand.",
+        "vocabulary_slugs": [
+          "omoi",
+          "hako",
+          "v-mochiageru",
+          "te-v",
+          "v-itameru"
+        ]
+      },
+      {
+        "japanese": "首を痛めたので、今週はプールに行きません。",
+        "english": "I hurt my neck, so I'm not going to the pool this week.",
+        "vocabulary_slugs": [
+          "kubi",
+          "v-itameru",
+          "konshuu",
+          "v-puuru",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "体を痛めるから、無理をしてはいけないよ。",
+        "english": "You'll hurt yourself, so don't overdo it.",
+        "vocabulary_slugs": [
+          "karada",
+          "v-itameru",
+          "muri",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shokumotsu": {
+    "example_sentences": [
+      {
+        "japanese": "この動物は、夜に出かけて食物を見つけます。",
+        "english": "This animal goes out at night to find its food.",
+        "vocabulary_slugs": [
+          "kono",
+          "doubutsu",
+          "yoru",
+          "dekakeru",
+          "v-shokumotsu",
+          "mitsukeru"
+        ]
+      },
+      {
+        "japanese": "医者が、体にいい食物を紙に書きました。",
+        "english": "The doctor wrote down some foods that are good for the body.",
+        "vocabulary_slugs": [
+          "isha",
+          "karada",
+          "ii",
+          "v-shokumotsu",
+          "kami-paper",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "大学で、食物と病気の本を読んだ。",
+        "english": "At university, I read a book about food and illness.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "v-shokumotsu",
+          "byouki",
+          "hon",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oshie": {
+    "example_sentences": [
+      {
+        "japanese": "「お金を借りてはいけない」が、祖父の教えです。",
+        "english": "\"Never borrow money\" is what my grandfather taught us.",
+        "vocabulary_slugs": [
+          "okane",
+          "kariru",
+          "sofu",
+          "v-oshie"
+        ]
+      },
+      {
+        "japanese": "日曜日に教会へ行って、教えを聞きます。",
+        "english": "On Sundays I go to church and listen to the teachings.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "v-kyoukai-2",
+          "iku-v",
+          "v-oshie",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "先生の教えの意味が、今は分かる。",
+        "english": "Now I understand what my teacher's lessons meant.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-oshie",
+          "imi",
+          "ima",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsukaeru": {
+    "example_sentences": [
+      {
+        "japanese": "長い間社長に仕えた部下が、会社をやめました。",
+        "english": "An employee who had served the president for many years left the company.",
+        "vocabulary_slugs": [
+          "v-nagaiaida",
+          "shachou",
+          "v-tsukaeru",
+          "v-buka",
+          "kaisha",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "この物語では、動物たちが女の子に仕えています。",
+        "english": "In this story, the animals serve a girl.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "doubutsu",
+          "v-tachi-2",
+          "onnanoko",
+          "v-tsukaeru"
+        ]
+      },
+      {
+        "japanese": "毎朝ペットにご飯を出して、仕えている気分です。",
+        "english": "I put out my pet's breakfast every morning, and I feel like its servant.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "v-petto",
+          "gohan",
+          "dasu",
+          "v-tsukaeru",
+          "kibun"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ippon": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんの歯が一本生えました。",
+        "english": "The baby has grown a tooth.",
+        "vocabulary_slugs": [
+          "akachan",
+          "ha-tooth",
+          "v-ippon",
+          "v-haeru"
+        ]
+      },
+      {
+        "japanese": "ビールは、一晩に一本までです。",
+        "english": "One bottle of beer a night is the limit.",
+        "vocabulary_slugs": [
+          "biiru",
+          "v-hitoban",
+          "v-ippon"
+        ]
+      },
+      {
+        "japanese": "叔父にネクタイを一本もらった。",
+        "english": "I got a necktie from my uncle.",
+        "vocabulary_slugs": [
+          "oji",
+          "nekutai",
+          "v-ippon",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikkagetsu": {
+    "example_sentences": [
+      {
+        "japanese": "この部屋は、一ヶ月いくらですか。",
+        "english": "How much is this room per month?",
+        "vocabulary_slugs": [
+          "kono",
+          "heya",
+          "v-ikkagetsu",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "一ヶ月前に、タバコをやめました。",
+        "english": "I quit smoking a month ago.",
+        "vocabulary_slugs": [
+          "v-ikkagetsu",
+          "mae",
+          "v-tabako",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "姉は一ヶ月、アメリカを旅行している。",
+        "english": "My older sister is traveling around America for a month.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-ikkagetsu",
+          "v-amerika",
+          "ryokou-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ippiki": {
+    "example_sentences": [
+      {
+        "japanese": "犬が一匹、電車に乗っていました。",
+        "english": "There was a dog riding the train.",
+        "vocabulary_slugs": [
+          "inu",
+          "v-ippiki",
+          "densha",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "弟のポケットの中に、小さな生き物が一匹いた。",
+        "english": "There was a tiny creature in my little brother's pocket.",
+        "vocabulary_slugs": [
+          "otouto",
+          "v-poketto",
+          "naka",
+          "v-chiisana",
+          "v-ikimono",
+          "v-ippiki",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "犬が四匹いて、一匹は色が違います。",
+        "english": "There are four dogs, and one of them is a different color.",
+        "vocabulary_slugs": [
+          "inu",
+          "yon-v",
+          "hiki",
+          "iru-exist",
+          "v-ippiki",
+          "iro",
+          "v-chigau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yonen": {
+    "example_sentences": [
+      {
+        "japanese": "兄は、病院で四年働いています。",
+        "english": "My older brother has worked at a hospital for four years.",
+        "vocabulary_slugs": [
+          "ani",
+          "byouin",
+          "v-yonen",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "この大会は、四年に一回あります。",
+        "english": "This tournament is held once every four years.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-taikai",
+          "v-yonen",
+          "v-ikkai",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "四年前に買ったパソコンを、今も使っている。",
+        "english": "I'm still using the computer I bought four years ago.",
+        "vocabulary_slugs": [
+          "v-yonen",
+          "mae",
+          "kau-v",
+          "pasokon",
+          "ima",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-obaachan": {
+    "example_sentences": [
+      {
+        "japanese": "おばあちゃん、セーターをありがとう。",
+        "english": "Thank you for the sweater, Grandma.",
+        "vocabulary_slugs": [
+          "v-obaachan",
+          "seetaa",
+          "arigatou"
+        ]
+      },
+      {
+        "japanese": "おばあちゃんが作ったカレーを、全部食べました。",
+        "english": "I ate up all the curry Grandma made.",
+        "vocabulary_slugs": [
+          "v-obaachan",
+          "tsukuru",
+          "karee",
+          "zenbu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "八百屋のおばあちゃんは、毎朝五時に起きます。",
+        "english": "The old lady at the vegetable shop gets up at five every morning.",
+        "vocabulary_slugs": [
+          "v-yaoya",
+          "v-obaachan",
+          "maiasa",
+          "go-v",
+          "ji-oclock",
+          "okiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-irasshaimase": {
+    "example_sentences": [
+      {
+        "japanese": "いらっしゃいませ。こちらへどうぞ。",
+        "english": "Welcome! Right this way, please.",
+        "vocabulary_slugs": [
+          "v-irasshaimase",
+          "kochira",
+          "douzo"
+        ]
+      },
+      {
+        "japanese": "いらっしゃいませ。今日はりんごが安いですよ。",
+        "english": "Welcome! Apples are cheap today.",
+        "vocabulary_slugs": [
+          "v-irasshaimase",
+          "kyou",
+          "v-ringo",
+          "yasui-adj"
+        ]
+      },
+      {
+        "japanese": "コンビニの仕事で、毎日「いらっしゃいませ」と言います。",
+        "english": "At my convenience store job, I say \"Welcome!\" every day.",
+        "vocabulary_slugs": [
+          "konbini",
+          "shigoto",
+          "mainichi",
+          "v-irasshaimase",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ojiichan": {
+    "example_sentences": [
+      {
+        "japanese": "おじいちゃん、それは私の靴ですよ。",
+        "english": "Grandpa, those are my shoes.",
+        "vocabulary_slugs": [
+          "v-ojiichan",
+          "sore",
+          "watashi",
+          "kutsu"
+        ]
+      },
+      {
+        "japanese": "おじいちゃんにギターを教わりました。",
+        "english": "I learned to play the guitar from my grandpa.",
+        "vocabulary_slugs": [
+          "v-ojiichan",
+          "gitaa",
+          "v-osowaru"
+        ]
+      },
+      {
+        "japanese": "うちのおじいちゃんは、駅まで走ることができる。",
+        "english": "My grandpa can run all the way to the station.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-ojiichan",
+          "eki",
+          "hashiru"
         ]
       }
     ],
