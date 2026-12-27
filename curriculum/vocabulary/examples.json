@@ -1405,12 +1405,14 @@
   "ashi-v": {
     "example_sentences": [
       {
-        "japanese": "足で学校に行きます。",
-        "english": "I go to school on foot.",
+        "japanese": "プールに入る前に、足を洗ってください。",
+        "english": "Please wash your feet before you get in the pool.",
         "vocabulary_slugs": [
+          "v-puuru",
+          "hairu-v",
+          "mae",
           "ashi-v",
-          "gakkou-v",
-          "iku-v"
+          "arau"
         ]
       },
       {
@@ -12570,13 +12572,14 @@
   "kado": {
     "example_sentences": [
       {
-        "japanese": "駅の角で友達を待ちます。",
-        "english": "I wait for my friend at the station corner.",
+        "japanese": "タクシーは、銀行の角をゆっくり曲がりました。",
+        "english": "The taxi slowly turned the corner at the bank.",
         "vocabulary_slugs": [
-          "eki",
+          "takushii",
+          "ginkou",
           "kado",
-          "tomodachi",
-          "matsu"
+          "yukkuri",
+          "magaru"
         ]
       },
       {
@@ -14056,12 +14059,13 @@
         ]
       },
       {
-        "japanese": "赤ちゃんの顔はいいです。",
-        "english": "The baby's face is lovely.",
+        "japanese": "熱があるんですか。顔が赤いですよ。",
+        "english": "Do you have a fever? Your face is red.",
         "vocabulary_slugs": [
-          "akachan",
+          "netsu",
+          "aru",
           "kao",
-          "ii"
+          "akai"
         ]
       }
     ],
@@ -16567,12 +16571,15 @@
         ]
       },
       {
-        "japanese": "先生の声がいいです。",
-        "english": "The teacher's voice is nice.",
+        "japanese": "夜中に、外から男の人の大きな声が聞こえました。",
+        "english": "In the middle of the night, I heard a man's loud voice outside.",
         "vocabulary_slugs": [
-          "sensei",
+          "v-yonaka",
+          "soto",
+          "otokonohito",
+          "v-ookina",
           "koe",
-          "ii"
+          "kikoeru"
         ]
       },
       {
@@ -26006,12 +26013,14 @@
   "onaka": {
     "example_sentences": [
       {
-        "japanese": "ここが私のお腹です。",
-        "english": "This is my stomach.",
+        "japanese": "お腹が痛いので、今日は学校を休みます。",
+        "english": "My stomach hurts, so I'm staying home from school today.",
         "vocabulary_slugs": [
-          "koko",
-          "watashi",
-          "onaka"
+          "onaka",
+          "itai",
+          "kyou",
+          "gakkou-v",
+          "yasumu"
         ]
       },
       {
@@ -32704,15 +32713,14 @@
         ]
       },
       {
-        "japanese": "靴の中に砂が入って、歩くのが痛いです。",
-        "english": "Sand got into my shoes, and it hurts to walk.",
+        "japanese": "子供たちが、砂で小さな山を作っています。",
+        "english": "The children are making a little mountain out of sand.",
         "vocabulary_slugs": [
-          "kutsu",
-          "naka",
+          "v-kodomotachi",
           "suna",
-          "hairu-v",
-          "aruku",
-          "itai"
+          "v-chiisana",
+          "yama-v",
+          "tsukuru"
         ]
       },
       {
@@ -72625,14 +72633,15 @@
   "v-hige": {
     "example_sentences": [
       {
-        "japanese": "赤ちゃんは、おじいちゃんのひげを引くのが大好きです。",
-        "english": "The baby loves pulling Grandpa's beard.",
+        "japanese": "ひげのない父を見て、赤ちゃんが泣きました。",
+        "english": "The baby cried at the sight of Dad without his beard.",
         "vocabulary_slugs": [
-          "akachan",
-          "v-ojiichan",
           "v-hige",
-          "v-hiku-3",
-          "v-daisuki"
+          "v-nai-2",
+          "chichi",
+          "miru-v",
+          "akachan",
+          "naku"
         ]
       },
       {
@@ -73745,13 +73754,15 @@
         ]
       },
       {
-        "japanese": "「ごめんなさい」より親しい言い方を教えてください。",
-        "english": "Please teach me a more casual way to say \"gomen nasai.\"",
+        "japanese": "難しくて分かりません。もっと易しい言い方はありますか。",
+        "english": "That's too hard for me to understand. Is there a simpler way to say it?",
         "vocabulary_slugs": [
-          "gomennasai",
-          "v-shitashii",
+          "muzukashii",
+          "wakaru",
+          "motto",
+          "yasashii",
           "v-iikata",
-          "oshieru"
+          "aru"
         ]
       },
       {
@@ -74473,16 +74484,16 @@
         ]
       },
       {
-        "japanese": "計画を二つ見せました。社長は「後者がいい」と言いました。",
-        "english": "I showed them two plans. The president said, \"The second one is better.\"",
+        "japanese": "駅まではバスとタクシーがあります。後者は少し高いです。",
+        "english": "You can take a bus or a taxi to the station. The latter is a little more expensive.",
         "vocabulary_slugs": [
-          "keikaku",
-          "futatsu",
-          "miseru",
-          "shachou",
+          "eki",
+          "basu",
+          "takushii",
+          "aru",
           "v-kousha-3",
-          "ii",
-          "iu-v"
+          "sukoshi",
+          "takai-adj"
         ]
       },
       {
@@ -75014,37 +75025,39 @@
   "v-ne-3": {
     "example_sentences": [
       {
-        "japanese": "赤ちゃんに「天音」という名前をつけました。空の音楽という意味です。",
-        "english": "We named the baby Amane. It means \"music of the sky.\"",
+        "japanese": "遠くの家から、静かなピアノの音が聞こえます。",
+        "english": "I can hear the soft sound of a piano from a house far away.",
         "vocabulary_slugs": [
-          "akachan",
+          "v-tooku",
+          "ie",
+          "shizuka",
+          "piano",
           "v-ne-3",
-          "namae",
-          "tsukeru",
-          "sora",
-          "ongaku",
-          "imi"
+          "kikoeru"
         ]
       },
       {
-        "japanese": "琴音さんは、家族の中で一番歌が上手です。",
-        "english": "Kotone is the best singer in the family.",
+        "japanese": "教会のベルの音で、日曜日の朝が始まります。",
+        "english": "Sunday morning begins with the sound of the church bell.",
         "vocabulary_slugs": [
+          "v-kyoukai-2",
+          "v-beru",
           "v-ne-3",
-          "v-san-4",
-          "kazoku",
-          "naka",
-          "ichiban",
-          "uta",
-          "jouzu"
+          "nichiyoubi",
+          "asa",
+          "hajimaru"
         ]
       },
       {
-        "japanese": "「彩音」の読みは、「あやね」ですか。",
-        "english": "Is this name, 彩音, read \"Ayane\"?",
+        "japanese": "歌手の声とギターの音が、とてもきれいでした。",
+        "english": "The singer's voice and the sound of the guitar were really beautiful.",
         "vocabulary_slugs": [
+          "v-kashu",
+          "koe",
+          "gitaa",
           "v-ne-3",
-          "v-yomi"
+          "totemo",
+          "kirei"
         ]
       }
     ],
@@ -75233,26 +75246,28 @@
   "v-juu-2": {
     "example_sentences": [
       {
-        "japanese": "はがきに、新しい住所を書いてください。",
-        "english": "Please write your new address on the postcard.",
+        "japanese": "服と食べ物と住は、どの国の人にも大切です。",
+        "english": "Clothing, food, and housing matter to people in every country.",
         "vocabulary_slugs": [
-          "v-hagaki",
-          "atarashii-adj",
-          "juusho",
+          "fuku",
+          "tabemono",
           "v-juu-2",
-          "kaku"
+          "dono",
+          "v-kuni",
+          "hito",
+          "taisetsu"
         ]
       },
       {
-        "japanese": "タクシーに乗って、ホテルの住所を見せました。",
-        "english": "I got in the taxi and showed the driver the address of the hotel.",
+        "japanese": "会社のアパートがあるので、住にお金は要りません。",
+        "english": "My company has an apartment for me, so I don't need money for housing.",
         "vocabulary_slugs": [
-          "takushii",
-          "noru",
-          "hoteru",
-          "juusho",
+          "kaisha",
+          "v-apaato",
+          "aru",
           "v-juu-2",
-          "miseru"
+          "okane",
+          "iru-need"
         ]
       },
       {
@@ -75561,15 +75576,14 @@
         ]
       },
       {
-        "japanese": "一昨年の夏は、雨がほとんど降りませんでした。",
-        "english": "The summer before last, it hardly rained at all.",
+        "japanese": "昨大会から、チームの半分が変わりました。",
+        "english": "Half the team has changed since last year's tournament.",
         "vocabulary_slugs": [
-          "v-ototoshi",
           "v-saku-6",
-          "natsu",
-          "ame-v",
-          "hotondo",
-          "furu-rain"
+          "v-taikai",
+          "v-chiimu",
+          "hanbun",
+          "kawaru"
         ]
       }
     ],
@@ -76068,16 +76082,16 @@
         ]
       },
       {
-        "japanese": "このカレーには、塩を少し足したほうがいいです。",
-        "english": "You'd better add a little salt to this curry.",
+        "japanese": "パンは百円、コーヒーは三百円です。足して四百円ですね。",
+        "english": "The bread is 100 yen and the coffee is 300 yen. Add them up and that's 400 yen, right?",
         "vocabulary_slugs": [
+          "pan",
+          "hyaku-v",
+          "en-money",
+          "koohii",
+          "san-v",
           "v-tasu",
-          "kono",
-          "karee",
-          "shio",
-          "sukoshi",
-          "hou",
-          "ii"
+          "yon-v"
         ]
       }
     ],
@@ -76200,16 +76214,14 @@
         ]
       },
       {
-        "japanese": "時間が不足して、最後の答えを書くことができませんでした。",
-        "english": "I ran short of time and couldn't write the last answer.",
+        "japanese": "運動不足なので、毎朝駅まで歩いています。",
+        "english": "I don't get enough exercise, so I walk to the station every morning.",
         "vocabulary_slugs": [
-          "jikan",
-          "saigo",
-          "kotae",
-          "kaku",
-          "koto",
-          "dekiru",
-          "v-fusoku"
+          "undou-suru",
+          "v-fusoku",
+          "maiasa",
+          "eki",
+          "aruku"
         ]
       }
     ],
