@@ -3202,12 +3202,12 @@
         ]
       },
       {
-        "japanese": "この地図は古いです。",
-        "english": "This map is old.",
+        "japanese": "ホテルで地図をもらいましょう。",
+        "english": "Let's get a map at the hotel.",
         "vocabulary_slugs": [
-          "kono",
+          "hoteru",
           "chizu",
-          "furui-adj"
+          "morau"
         ]
       },
       {
@@ -3221,9 +3221,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chizuchou": {
@@ -10812,40 +10812,41 @@
   "inu": {
     "example_sentences": [
       {
-        "japanese": "私の犬は公園で遊びます。",
-        "english": "My dog plays in the park.",
+        "japanese": "うちの犬は父の靴下が大好きです。",
+        "english": "Our dog loves my father's socks.",
         "vocabulary_slugs": [
-          "watashi",
+          "uchi",
           "inu",
-          "kouen",
-          "asobu"
+          "chichi",
+          "kutsushita",
+          "v-daisuki"
         ]
       },
       {
-        "japanese": "彼女は犬の写真を見ます。",
-        "english": "She looks at a photo of a dog.",
+        "japanese": "駅の前で犬が待っています。",
+        "english": "A dog is waiting in front of the station.",
         "vocabulary_slugs": [
-          "kanojo",
+          "eki",
+          "mae",
           "inu",
-          "shashin",
-          "miru-v"
+          "matsu"
         ]
       },
       {
-        "japanese": "兄の犬は肉を食べます。",
-        "english": "My older brother's dog eats meat.",
+        "japanese": "犬を洗うので、手伝ってください。",
+        "english": "I'm going to wash the dog, so please help me.",
         "vocabulary_slugs": [
-          "ani",
           "inu",
-          "niku",
-          "taberu"
+          "arau",
+          "tetsudau",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "irassharu": {
@@ -12729,25 +12730,24 @@
   "kagetsu": {
     "example_sentences": [
       {
-        "japanese": "私は三ヶ月、日本語を勉強しました。",
-        "english": "I studied Japanese for three months.",
+        "japanese": "赤ちゃんは今、六ヶ月です。",
+        "english": "The baby is six months old now.",
         "vocabulary_slugs": [
-          "watashi",
-          "san-v",
-          "kagetsu",
-          "nihongo",
-          "benkyou-suru"
+          "akachan",
+          "ima",
+          "roku-v",
+          "kagetsu"
         ]
       },
       {
-        "japanese": "彼は一ヶ月、病気で休んでいます。",
-        "english": "He has been on sick leave for a month.",
+        "japanese": "兄は八ヶ月で仕事をやめました。",
+        "english": "My older brother quit his job after eight months.",
         "vocabulary_slugs": [
-          "kare",
-          "ichi-v",
+          "ani",
+          "hachi-v",
           "kagetsu",
-          "byouki",
-          "yasumu"
+          "shigoto",
+          "v-yameru"
         ]
       },
       {
@@ -12765,9 +12765,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kagi": {
@@ -14476,19 +14476,20 @@
         ]
       },
       {
-        "japanese": "ひらがなとカタカナを覚えます。",
-        "english": "I memorize hiragana and katakana.",
+        "japanese": "レストランの名前はカタカナですから、読むことができます。",
+        "english": "The restaurant's name is in katakana, so I can read it.",
         "vocabulary_slugs": [
-          "hiragana",
+          "resutoran",
+          "namae",
           "katakana",
-          "oboeru"
+          "yomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kau-v": {
@@ -19049,12 +19050,13 @@
   "machi-v": {
     "example_sentences": [
       {
-        "japanese": "週末に町へ行きます。",
-        "english": "I'm going to town this weekend.",
+        "japanese": "母はこの町で生まれました。",
+        "english": "My mother was born in this town.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "haha",
+          "kono",
           "machi-v",
-          "iku-v"
+          "umareru"
         ]
       },
       {
@@ -19067,20 +19069,20 @@
         ]
       },
       {
-        "japanese": "この町の公園は楽しいです。",
-        "english": "The park in this town is fun.",
+        "japanese": "その町には駅がありません。",
+        "english": "That town doesn't have a station.",
         "vocabulary_slugs": [
-          "kono",
+          "sono",
           "machi-v",
-          "kouen",
-          "tanoshii"
+          "eki",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "machigaeru": {
@@ -20129,19 +20131,20 @@
         ]
       },
       {
-        "japanese": "朝、目を開けます。",
-        "english": "In the morning, I open my eyes.",
+        "japanese": "今朝から右の目が痛いです。",
+        "english": "My right eye has been hurting since this morning.",
         "vocabulary_slugs": [
-          "asa",
+          "v-konchou",
+          "migi-v",
           "me-v",
-          "akeru"
+          "itai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "megane": {
@@ -22450,39 +22453,40 @@
   "naka": {
     "example_sentences": [
       {
-        "japanese": "箱の中に猫がいます。",
-        "english": "There's a cat inside the box.",
-        "vocabulary_slugs": [
-          "hako",
-          "naka",
-          "neko",
-          "iru-exist"
-        ]
-      },
-      {
-        "japanese": "部屋の中は暗かったです。",
-        "english": "The inside of the room was dark.",
-        "vocabulary_slugs": [
-          "heya",
-          "naka",
-          "kurai"
-        ]
-      },
-      {
-        "japanese": "かばんの中に財布がありました。",
-        "english": "There was a wallet inside the bag.",
+        "japanese": "かばんの中を見てもいいですか。",
+        "english": "May I look inside your bag?",
         "vocabulary_slugs": [
           "kaban",
           "naka",
-          "saifu",
-          "aru"
+          "miru-v",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "家の中で走らないでください。",
+        "english": "Please don't run inside the house.",
+        "vocabulary_slugs": [
+          "ie",
+          "naka",
+          "hashiru",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "靴の中に何かいます。",
+        "english": "There's something alive in my shoe.",
+        "vocabulary_slugs": [
+          "kutsu",
+          "naka",
+          "v-nanika",
+          "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nakama": {
@@ -23609,14 +23613,15 @@
   "nen-year": {
     "example_sentences": [
       {
-        "japanese": "私は日本語を三年勉強しました。",
-        "english": "I studied Japanese for three years.",
+        "japanese": "弟はアメリカの大学に三年いました。",
+        "english": "My younger brother was at a university in America for three years.",
         "vocabulary_slugs": [
-          "watashi",
-          "nihongo",
+          "otouto",
+          "v-amerika",
+          "daigaku",
           "san-v",
-          "benkyou-suru",
-          "nen-year"
+          "nen-year",
+          "iru-exist"
         ]
       },
       {
@@ -23643,9 +23648,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "neru": {
@@ -25354,12 +25359,16 @@
   "okane": {
     "example_sentences": [
       {
-        "japanese": "財布にお金がありません。",
-        "english": "There's no money in my wallet.",
+        "japanese": "新しい車を買いたいので、毎月お金を銀行に入れます。",
+        "english": "I want to buy a new car, so I put money in the bank every month.",
         "vocabulary_slugs": [
-          "saifu",
+          "atarashii-adj",
+          "kuruma",
+          "kau-v",
+          "maitsuki",
           "okane",
-          "aru"
+          "ginkou",
+          "ireru-v"
         ]
       },
       {
@@ -25372,19 +25381,20 @@
         ]
       },
       {
-        "japanese": "銀行でお金を払います。",
-        "english": "I'll pay the money at the bank.",
+        "japanese": "ズボンのポケットにお金がありました。",
+        "english": "There was some money in my trouser pocket.",
         "vocabulary_slugs": [
-          "ginkou",
+          "zubon",
+          "v-poketto",
           "okane",
-          "harau"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "okashi": {
@@ -25775,12 +25785,14 @@
         ]
       },
       {
-        "japanese": "昨日の映画は面白かった。",
-        "english": "Yesterday's movie was interesting.",
+        "japanese": "昨日、テレビで面白いニュースを見ました。",
+        "english": "I saw an interesting news story on TV yesterday.",
         "vocabulary_slugs": [
           "kinou",
-          "eiga",
-          "omoshiroi"
+          "terebi",
+          "omoshiroi",
+          "nyuusu",
+          "miru-v"
         ]
       },
       {
@@ -25794,9 +25806,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "omou": {
@@ -31374,14 +31386,13 @@
   "shuukan": {
     "example_sentences": [
       {
-        "japanese": "彼は一週間会社を休みました。",
-        "english": "He took a week off from work.",
+        "japanese": "テストまで三週間あります。",
+        "english": "There are three weeks until the test.",
         "vocabulary_slugs": [
-          "kare",
-          "ichi-v",
+          "tesuto",
+          "san-v",
           "shuukan",
-          "kaisha",
-          "yasumu"
+          "aru"
         ]
       },
       {
@@ -31395,21 +31406,21 @@
         ]
       },
       {
-        "japanese": "彼女は三週間で日本語が分かるようになりました。",
-        "english": "She came to understand Japanese in three weeks.",
+        "japanese": "六週間、毎日プールで泳ぎました。",
+        "english": "I swam at the pool every day for six weeks.",
         "vocabulary_slugs": [
-          "kanojo",
-          "san-v",
+          "roku-v",
           "shuukan",
-          "nihongo",
-          "wakaru"
+          "mainichi",
+          "v-puuru",
+          "oyogu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shuumatsu": {
@@ -32469,18 +32480,19 @@
         ]
       },
       {
-        "japanese": "少し休みます。",
-        "english": "I'll rest a little.",
+        "japanese": "電車が少し遅れています。",
+        "english": "The train is running a little late.",
         "vocabulary_slugs": [
+          "densha",
           "sukoshi",
-          "yasumu"
+          "okureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sumimasen": {
@@ -33422,21 +33434,23 @@
   "takai-adj": {
     "example_sentences": [
       {
-        "japanese": "あの山は高いです。",
-        "english": "That mountain is tall.",
+        "japanese": "空港のコーヒーは高いです。",
+        "english": "Coffee at the airport is expensive.",
         "vocabulary_slugs": [
-          "ano",
-          "yama-v",
+          "kuukou",
+          "koohii",
           "takai-adj"
         ]
       },
       {
-        "japanese": "この時計は高いです。",
-        "english": "This watch is expensive.",
+        "japanese": "あの高い木の下に座りましょう。",
+        "english": "Let's sit under that tall tree.",
         "vocabulary_slugs": [
-          "kono",
-          "tokei",
-          "takai-adj"
+          "ano",
+          "takai-adj",
+          "ki-tree-v",
+          "shita-v",
+          "suwaru"
         ]
       },
       {
@@ -33450,9 +33464,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "takusan": {
@@ -61867,6 +61881,45 @@
           "v-poketto",
           "miru-v",
           "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sukunai": {
+    "example_sentences": [
+      {
+        "japanese": "夜はバスが少ないから、タクシーで帰りましょう。",
+        "english": "There aren't many buses at night, so let's take a taxi home.",
+        "vocabulary_slugs": [
+          "yoru",
+          "basu",
+          "v-sukunai",
+          "takushii",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "今月は仕事が少ないですね。",
+        "english": "There isn't much work this month, is there?",
+        "vocabulary_slugs": [
+          "kongetsu",
+          "shigoto",
+          "v-sukunai"
+        ]
+      },
+      {
+        "japanese": "人が少ない時間に買い物をします。",
+        "english": "I do my shopping at a time when there are few people.",
+        "vocabulary_slugs": [
+          "hito",
+          "v-sukunai",
+          "jikan",
+          "kaimono-suru"
         ]
       }
     ],
