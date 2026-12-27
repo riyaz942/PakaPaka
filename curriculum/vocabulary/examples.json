@@ -19265,21 +19265,21 @@
         ]
       },
       {
-        "japanese": "三日前、私はこの町に来ました。",
-        "english": "Three days ago, I came to this town.",
+        "japanese": "クラスは五分前に始まりましたよ。",
+        "english": "Class started five minutes ago, you know.",
         "vocabulary_slugs": [
+          "v-kurasu",
+          "go-v",
+          "fun",
           "mae",
-          "mikka",
-          "watashi",
-          "machi-v",
-          "kuru-v"
+          "hajimaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "magaru": {
@@ -20390,29 +20390,32 @@
         ]
       },
       {
-        "japanese": "右の目が痛いです。",
-        "english": "My right eye hurts.",
+        "japanese": "右の歯が痛いので、歯医者へ行きます。",
+        "english": "A tooth on the right side hurts, so I'm going to the dentist.",
         "vocabulary_slugs": [
           "migi-v",
-          "me-v",
-          "itai"
+          "ha-tooth",
+          "itai",
+          "v-haisha-2",
+          "iku-v"
         ]
       },
       {
-        "japanese": "あの角を右に曲がってください。",
-        "english": "Please turn right at that corner.",
+        "japanese": "この大きい箱を右へ動かしてください。",
+        "english": "Please move this big box to the right.",
         "vocabulary_slugs": [
-          "ano",
-          "kado",
+          "kono",
+          "ookii",
+          "hako",
           "migi-v",
-          "magaru"
+          "ugokasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mijikai": {
@@ -28683,46 +28686,40 @@
   "seetaa": {
     "example_sentences": [
       {
-        "japanese": "祖父は冬になると、同じ茶色のセーターを毎日着ている。",
-        "english": "Every winter, my grandfather wears the same brown sweater every day.",
-        "vocabulary_slugs": [
-          "sofu",
-          "fuyu",
-          "naru-become",
-          "onaji",
-          "chairo",
-          "seetaa",
-          "mainichi",
-          "kiru-wear"
-        ]
-      },
-      {
-        "japanese": "夜は寒いかもしれないから、セーターを持って行って。",
-        "english": "It might get cold at night, so take a sweater.",
-        "vocabulary_slugs": [
-          "yoru",
-          "samui",
-          "seetaa",
-          "motteiku"
-        ]
-      },
-      {
-        "japanese": "このセーターを着ると、首が痒くなる。",
-        "english": "When I wear this sweater, my neck gets itchy.",
+        "japanese": "この黒いセーターはいくらですか。",
+        "english": "How much is this black sweater?",
         "vocabulary_slugs": [
           "kono",
+          "kuroi",
+          "seetaa",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "セーターを着てから、外へ出かけましょう。",
+        "english": "Let's put on our sweaters and then head out.",
+        "vocabulary_slugs": [
           "seetaa",
           "kiru-wear",
-          "kubi",
-          "kayui",
-          "naru-become"
+          "soto",
+          "dekakeru"
+        ]
+      },
+      {
+        "japanese": "その茶色のセーターは、パパのですよ。",
+        "english": "That brown sweater is Dad's, you know.",
+        "vocabulary_slugs": [
+          "sono",
+          "chairo",
+          "seetaa",
+          "v-papa"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "seifu": {
@@ -30514,40 +30511,42 @@
   "shita-v": {
     "example_sentences": [
       {
-        "japanese": "猫はテーブルの下で寝ています。",
-        "english": "The cat is sleeping under the table.",
+        "japanese": "木の下で昼ご飯を食べましょう。",
+        "english": "Let's eat lunch under the tree.",
         "vocabulary_slugs": [
-          "neko",
-          "teeburu",
+          "ki-tree-v",
           "shita-v",
-          "neru"
+          "hirugohan",
+          "taberu"
         ]
       },
       {
-        "japanese": "財布を椅子の下で見つけました。",
-        "english": "I found my wallet under the chair.",
+        "japanese": "彼女はコートの下に着物を着ています。",
+        "english": "She's wearing a kimono under her coat.",
         "vocabulary_slugs": [
-          "saifu",
-          "isu",
+          "kanojo",
+          "kooto",
           "shita-v",
-          "mitsukeru"
+          "v-kimono",
+          "kiru-wear"
         ]
       },
       {
-        "japanese": "山の下に川があります。",
-        "english": "There is a river below the mountain.",
+        "japanese": "アパートの下にコンビニがあるので、楽です。",
+        "english": "There's a convenience store below my apartment, so life is easy.",
         "vocabulary_slugs": [
-          "yama-v",
+          "v-apaato",
           "shita-v",
-          "kawa-v",
-          "aru"
+          "konbini",
+          "aru",
+          "v-raku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shitsumon": {
@@ -32315,44 +32314,42 @@
   "sukaato": {
     "example_sentences": [
       {
-        "japanese": "風が強いので、今日はスカートじゃなくてズボンにします。",
-        "english": "It's windy, so today I'll wear trousers instead of a skirt.",
+        "japanese": "デパートで青いスカートを見つけました。",
+        "english": "I found a blue skirt at the department store.",
         "vocabulary_slugs": [
-          "kaze-wind",
-          "tsuyoi",
-          "kyou",
+          "depaato",
+          "aoi",
           "sukaato",
-          "zubon",
-          "suru"
+          "mitsukeru"
         ]
       },
       {
-        "japanese": "このスカートは少しきついので、取り替えたいです。",
-        "english": "This skirt is a little tight, so I'd like to exchange it.",
+        "japanese": "このスカートはポケットがないので、買いません。",
+        "english": "This skirt has no pockets, so I'm not buying it.",
         "vocabulary_slugs": [
           "kono",
           "sukaato",
-          "sukoshi",
-          "kitsui",
-          "torikaeru"
+          "v-poketto",
+          "v-nai-2",
+          "kau-v"
         ]
       },
       {
-        "japanese": "娘のスカートを洗濯したら、小さくなった。",
-        "english": "I washed my daughter's skirt and it shrank.",
+        "japanese": "姉のスカートは、私にはちょっと長いです。",
+        "english": "My older sister's skirt is a little long for me.",
         "vocabulary_slugs": [
-          "musume",
+          "ane",
           "sukaato",
-          "sentaku-suru",
-          "chiisai",
-          "naru-become"
+          "watashi",
+          "chotto",
+          "nagai-adj"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "suki": {
@@ -36213,39 +36210,40 @@
   "ue": {
     "example_sentences": [
       {
-        "japanese": "本は机の上にあります。",
-        "english": "The book is on the desk.",
+        "japanese": "テーブルの上に晩ご飯がありますよ。",
+        "english": "Dinner is on the table.",
         "vocabulary_slugs": [
-          "hon",
-          "tsukue",
+          "teeburu",
           "ue",
+          "bangohan",
           "aru"
         ]
       },
       {
-        "japanese": "猫は木の上にいます。",
-        "english": "The cat is up in the tree.",
+        "japanese": "上を見てください。月がきれいですよ。",
+        "english": "Look up. The moon is beautiful.",
         "vocabulary_slugs": [
-          "neko",
-          "ki-tree-v",
           "ue",
-          "iru-exist"
+          "miru-v",
+          "tsuki-v",
+          "kirei"
         ]
       },
       {
-        "japanese": "山の上は寒いです。",
-        "english": "It's cold at the top of the mountain.",
+        "japanese": "このエレベーターは上に行きますか。",
+        "english": "Is this elevator going up?",
         "vocabulary_slugs": [
-          "yama-v",
+          "kono",
+          "erebeetaa",
           "ue",
-          "samui"
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ugokasu": {
@@ -57899,6 +57897,167 @@
           "soto",
           "v-posuto",
           "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omawarisan": {
+    "example_sentences": [
+      {
+        "japanese": "おまわりさん、このかばんが駅にありました。",
+        "english": "Officer, this bag was at the station.",
+        "vocabulary_slugs": [
+          "v-omawarisan",
+          "kono",
+          "kaban",
+          "eki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "近所のおまわりさんは、毎朝子供たちと話しています。",
+        "english": "Our neighborhood police officer chats with the children every morning.",
+        "vocabulary_slugs": [
+          "v-kinjo",
+          "v-omawarisan",
+          "maiasa",
+          "v-kodomotachi",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "あの人はおまわりさんではありません。駅員ですよ。",
+        "english": "That's not a police officer. That's one of the station staff.",
+        "vocabulary_slugs": [
+          "v-anohito",
+          "v-omawarisan",
+          "ekiin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-karendaa": {
+    "example_sentences": [
+      {
+        "japanese": "パーティーの日をカレンダーに書いてください。",
+        "english": "Please write the day of the party on the calendar.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "hi-sun-v",
+          "v-karendaa",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "台所のカレンダーは、先月のままですよ。",
+        "english": "The calendar in the kitchen is still on last month.",
+        "vocabulary_slugs": [
+          "daidokoro",
+          "v-karendaa",
+          "sengetsu",
+          "v-mama-2"
+        ]
+      },
+      {
+        "japanese": "毎年、新聞社からカレンダーをもらいます。",
+        "english": "Every year, we get a calendar from the newspaper company.",
+        "vocabulary_slugs": [
+          "mainen",
+          "shinbun-sha",
+          "v-karendaa",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-guramu": {
+    "example_sentences": [
+      {
+        "japanese": "バターは五十グラムで十分です。",
+        "english": "Fifty grams of butter is enough.",
+        "vocabulary_slugs": [
+          "v-bataa",
+          "go-v",
+          "juu-v",
+          "v-guramu",
+          "juubun"
+        ]
+      },
+      {
+        "japanese": "すみません、この手紙は何グラムですか。",
+        "english": "Excuse me, how many grams is this letter?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "tegami",
+          "nan",
+          "v-guramu"
+        ]
+      },
+      {
+        "japanese": "コーヒーを二百グラムください。",
+        "english": "Two hundred grams of coffee, please.",
+        "vocabulary_slugs": [
+          "koohii",
+          "ni-v",
+          "hyaku-v",
+          "v-guramu",
+          "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hagaki": {
+    "example_sentences": [
+      {
+        "japanese": "アメリカの親友からはがきが来ました。",
+        "english": "A postcard came from my best friend in America.",
+        "vocabulary_slugs": [
+          "v-amerika",
+          "v-shinyuu",
+          "v-hagaki",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "帰りに、このはがきをポストに入れてください。",
+        "english": "On your way home, please drop this postcard in the mailbox.",
+        "vocabulary_slugs": [
+          "v-kaeri",
+          "kono",
+          "v-hagaki",
+          "v-posuto",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "はがきは小さいので、手紙を書きます。",
+        "english": "A postcard is too small, so I'll write a letter.",
+        "vocabulary_slugs": [
+          "v-hagaki",
+          "chiisai",
+          "tegami",
+          "kaku"
         ]
       }
     ],
