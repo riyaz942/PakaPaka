@@ -7571,29 +7571,33 @@
         ]
       },
       {
-        "japanese": "今日から勉強を始めます。",
-        "english": "I'll start studying from today.",
+        "japanese": "手を洗ってから、料理を始めてください。",
+        "english": "Please wash your hands before you start cooking.",
         "vocabulary_slugs": [
-          "kyou",
-          "benkyou-suru",
+          "te-v",
+          "arau",
+          "ryouri",
           "hajimeru"
         ]
       },
       {
-        "japanese": "彼女は映画を見始めた。",
-        "english": "She started watching a movie.",
+        "japanese": "叔父は先月、駅の近くで小さい店を始めました。",
+        "english": "Last month my uncle started a small shop near the station.",
         "vocabulary_slugs": [
-          "kanojo",
-          "eiga",
-          "miru-v",
+          "oji",
+          "sengetsu",
+          "eki",
+          "chikaku",
+          "chiisai",
+          "mise",
           "hajimeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hako": {
@@ -15756,21 +15760,20 @@
         ]
       },
       {
-        "japanese": "暖かいお茶を飲むと気持ちがいい。",
-        "english": "Drinking warm tea feels nice.",
+        "japanese": "ありがとうの気持ちを、手紙に書きました。",
+        "english": "I wrote a letter to say how thankful I am.",
         "vocabulary_slugs": [
-          "atatakai",
-          "ocha",
-          "nomu-v",
+          "arigatou",
           "kimochi",
-          "ii"
+          "tegami",
+          "kaku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kinou": {
@@ -42054,84 +42057,85 @@
   "buchou": {
     "example_sentences": [
       {
-        "japanese": "部長は厳しいけど、優しいところもある。",
-        "english": "The department head is strict, but has a gentle side too.",
+        "japanese": "この紙を部長に見せてもいいですか。",
+        "english": "Is it okay if I show this paper to the department manager?",
         "vocabulary_slugs": [
+          "kono",
+          "kami-paper",
           "buchou",
-          "kibishii",
-          "yasashii-n4",
-          "tokoro",
-          "aru"
+          "miseru"
         ]
       },
       {
-        "japanese": "部長に書類を出すのを忘れていた。",
-        "english": "I forgot to hand the documents in to the department head.",
+        "japanese": "部長は歯が痛いから、今日は何も食べません。",
+        "english": "The department manager has a toothache, so there's no eating today.",
         "vocabulary_slugs": [
           "buchou",
-          "shorui",
-          "dasu",
-          "wasureru"
+          "ha-tooth",
+          "itai",
+          "kyou",
+          "nani-mo",
+          "taberu"
         ]
       },
       {
-        "japanese": "会議の間、部長は一回も話さなかった。",
-        "english": "The department head didn't say a single word during the meeting.",
+        "japanese": "部長が帰ってから、みんなでビールを飲みました。",
+        "english": "After the department manager went home, we all had a beer together.",
         "vocabulary_slugs": [
-          "kaigi",
-          "aida",
           "buchou",
-          "ichi-v",
-          "kai-times",
-          "hanasu-v"
+          "kaeru-v",
+          "minna",
+          "biiru",
+          "nomu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shachou": {
     "example_sentences": [
       {
-        "japanese": "社長の車は、驚くほど古い。",
-        "english": "The company president's car is surprisingly old.",
+        "japanese": "社長から電話です。すぐに来てください。",
+        "english": "The president is on the phone. Please come right away.",
         "vocabulary_slugs": [
           "shachou",
-          "kuruma",
-          "odoroku",
-          "furui-adj"
-        ]
-      },
-      {
-        "japanese": "来月、社長が工場に来るそうです。",
-        "english": "I hear the president is coming to the factory next month.",
-        "vocabulary_slugs": [
-          "raigetsu",
-          "shachou",
-          "koujou",
+          "denwa",
+          "v-suguni",
           "kuru-v"
         ]
       },
       {
-        "japanese": "祖父は三十歳で小さい会社の社長になった。",
-        "english": "My grandfather became president of a small company at thirty.",
+        "japanese": "うちの社長は、コピーも自分でします。",
+        "english": "The president of our company even makes copies without any help.",
         "vocabulary_slugs": [
-          "sofu",
-          "sai-age",
-          "chiisai",
-          "kaisha",
+          "uchi",
           "shachou",
-          "naru-become"
+          "v-kopii",
+          "jibun",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "新しい社長は、毎朝バスで会社に行きます。",
+        "english": "The new president takes the bus to the office every morning.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "shachou",
+          "maiasa",
+          "basu",
+          "kaisha",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doryoku-suru": {
@@ -56739,6 +56743,256 @@
           "v-chikazuku",
           "nooto",
           "miseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ureru": {
+    "example_sentences": [
+      {
+        "japanese": "台風の日は、水とパンが売れます。",
+        "english": "On typhoon days, water and bread sell well.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "hi-sun-v",
+          "mizu",
+          "pan",
+          "v-ureru"
+        ]
+      },
+      {
+        "japanese": "姉の本は、今アメリカで売れています。",
+        "english": "My older sister's book is selling well in America right now.",
+        "vocabulary_slugs": [
+          "ane",
+          "hon",
+          "ima",
+          "v-amerika",
+          "v-ureru"
+        ]
+      },
+      {
+        "japanese": "すみません、その青いコートは昨日売れました。",
+        "english": "I'm sorry, that blue coat was sold yesterday.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "sono",
+          "aoi",
+          "kooto",
+          "kinou",
+          "v-ureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hajimari": {
+    "example_sentences": [
+      {
+        "japanese": "一日の始まりは、熱いコーヒーです。",
+        "english": "The day starts with a hot coffee.",
+        "vocabulary_slugs": [
+          "v-ichinichi",
+          "v-hajimari",
+          "atsui-obj",
+          "koohii"
+        ]
+      },
+      {
+        "japanese": "この物語は、始まりがちょっと長いですね。",
+        "english": "The beginning of this story is a bit long, isn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "v-hajimari",
+          "chotto",
+          "nagai-adj"
+        ]
+      },
+      {
+        "japanese": "あの電話が、すべての始まりでした。",
+        "english": "That phone call was the start of everything.",
+        "vocabulary_slugs": [
+          "ano",
+          "denwa",
+          "v-subete",
+          "v-hajimari"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hajime": {
+    "example_sentences": [
+      {
+        "japanese": "ごめんなさい、始めから話してください。",
+        "english": "I'm sorry, please tell me from the beginning.",
+        "vocabulary_slugs": [
+          "gomennasai",
+          "v-hajime",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "来週の始めに、新しいパソコンが来ます。",
+        "english": "My new computer is coming at the start of next week.",
+        "vocabulary_slugs": [
+          "raishuu",
+          "v-hajime",
+          "atarashii-adj",
+          "pasokon",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "このノートの始めに、誰かの名前があります。",
+        "english": "There's someone's name at the beginning of this notebook.",
+        "vocabulary_slugs": [
+          "kono",
+          "nooto",
+          "v-hajime",
+          "v-dareka",
+          "namae",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taishi": {
+    "example_sentences": [
+      {
+        "japanese": "大使は午後三時に、この大学へ来ます。",
+        "english": "The ambassador is coming to this university at three in the afternoon.",
+        "vocabulary_slugs": [
+          "v-taishi",
+          "gogo",
+          "san-v",
+          "ji-oclock",
+          "kono",
+          "daigaku",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "あの黒い着物の女の人が、日本の大使です。",
+        "english": "That woman in the black kimono is the Japanese ambassador.",
+        "vocabulary_slugs": [
+          "ano",
+          "kuroi",
+          "v-kimono",
+          "onnanohito",
+          "nihon",
+          "v-taishi"
+        ]
+      },
+      {
+        "japanese": "昨夜、ホテルの入口で大使に会いました。",
+        "english": "Last night I met the ambassador at the hotel entrance.",
+        "vocabulary_slugs": [
+          "v-yuube",
+          "hoteru",
+          "iriguchi",
+          "v-taishi",
+          "au"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toreru": {
+    "example_sentences": [
+      {
+        "japanese": "上着のボタンが一つ取れていますよ。",
+        "english": "One of the buttons has come off your jacket.",
+        "vocabulary_slugs": [
+          "v-uwagi",
+          "v-botan",
+          "hitotsu",
+          "v-toreru"
+        ]
+      },
+      {
+        "japanese": "箱のテープが取れないから、ナイフで切りましょう。",
+        "english": "The tape on the box won't come off, so let's cut it with a knife.",
+        "vocabulary_slugs": [
+          "hako",
+          "v-teepu",
+          "v-toreru",
+          "naifu",
+          "kiru-cut"
+        ]
+      },
+      {
+        "japanese": "水曜日の晩、一時間取れますか。",
+        "english": "Can you free up an hour on Wednesday evening?",
+        "vocabulary_slugs": [
+          "suiyoubi",
+          "ban",
+          "ichi-v",
+          "jikan",
+          "v-toreru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chou-2": {
+    "example_sentences": [
+      {
+        "japanese": "この学部の長は、どなたですか。",
+        "english": "Who is the head of this faculty?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-gakubu",
+          "v-chou-2",
+          "donata"
+        ]
+      },
+      {
+        "japanese": "彼女は来年、市の長をやめます。",
+        "english": "She is stepping down as head of the city next year.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "rainen",
+          "shi-city",
+          "v-chou-2",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "家族の長は、祖父ではありません。祖母です。",
+        "english": "The head of the family isn't my grandfather. It's my grandmother.",
+        "vocabulary_slugs": [
+          "kazoku",
+          "v-chou-2",
+          "sofu",
+          "sobo"
         ]
       }
     ],
