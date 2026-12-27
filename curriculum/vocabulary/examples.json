@@ -43946,15 +43946,15 @@
         ]
       },
       {
-        "japanese": "手紙が届いて、早速お母さんに電話しました。",
-        "english": "The letter arrived, and I called my mother right away.",
+        "japanese": "おばあちゃんにりんごをもらったので、早速ケーキを作りました。",
+        "english": "I got some apples from Grandma, so I made a cake right away.",
         "vocabulary_slugs": [
-          "tegami",
-          "todoku-v",
           "sassoku",
-          "okaasan",
-          "denwa",
-          "suru"
+          "v-obaachan",
+          "v-ringo",
+          "morau",
+          "keeki",
+          "tsukuru"
         ]
       },
       {
@@ -43967,9 +43967,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tokuni": {
@@ -44923,23 +44923,25 @@
   "dare-demo": {
     "example_sentences": [
       {
-        "japanese": "このアプリは誰でも簡単に使えます。",
-        "english": "Anyone can use this app easily.",
+        "japanese": "この歌は、日本では誰でも知っています。",
+        "english": "In Japan, everyone knows this song.",
         "vocabulary_slugs": [
-          "kono",
-          "apuri",
           "dare-demo",
-          "kantan-n4",
-          "tsukaeru"
+          "kono",
+          "uta",
+          "nihon",
+          "shiru"
         ]
       },
       {
-        "japanese": "誰でも失敗することはあります。",
-        "english": "Everyone makes mistakes sometimes.",
+        "japanese": "市の図書館には、誰でも無料で入ることができます。",
+        "english": "Anyone can enter the city library for free.",
         "vocabulary_slugs": [
           "dare-demo",
-          "shippai-suru",
-          "aru"
+          "shi-city",
+          "toshokan",
+          "v-muryou",
+          "hairu-v"
         ]
       },
       {
@@ -44953,9 +44955,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nani-demo": {
@@ -45000,12 +45002,14 @@
   "doko-demo": {
     "example_sentences": [
       {
-        "japanese": "席はどこでもいいですよ。",
-        "english": "Any seat is fine.",
+        "japanese": "うちの犬は、どこでもすぐに寝ます。",
+        "english": "Our dog falls asleep right away anywhere.",
         "vocabulary_slugs": [
-          "seki-seat",
           "doko-demo",
-          "ii"
+          "uchi",
+          "inu",
+          "v-suguni",
+          "neru"
         ]
       },
       {
@@ -45031,9 +45035,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "itsu-demo": {
@@ -84434,6 +84438,699 @@
           "ongaku",
           "kiku-v",
           "benkyou-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ayaui": {
+    "example_sentences": [
+      {
+        "japanese": "雨が全然止まないので、明日の花火は危ういかもしれない。",
+        "english": "The rain isn't stopping at all, so tomorrow's fireworks might be in danger.",
+        "vocabulary_slugs": [
+          "v-ayaui",
+          "ame-v",
+          "zenzen",
+          "v-yamu",
+          "ashita",
+          "hanabi"
+        ]
+      },
+      {
+        "japanese": "今年も車が売れなければ、あの会社は危ういだろう。",
+        "english": "If their cars don't sell this year either, that company will probably be in danger.",
+        "vocabulary_slugs": [
+          "v-ayaui",
+          "kotoshi",
+          "kuruma",
+          "v-ureru",
+          "ano",
+          "kaisha"
+        ]
+      },
+      {
+        "japanese": "雪の道を歩く祖父は、足元がとても危うい。",
+        "english": "My grandfather is very unsteady on his feet when he walks on snowy roads.",
+        "vocabulary_slugs": [
+          "v-ayaui",
+          "yuki",
+          "michi-v",
+          "aruku",
+          "sofu",
+          "v-ashimoto",
+          "totemo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-batsu-2": {
+    "example_sentences": [
+      {
+        "japanese": "先生は私の答えに、大きなばつをつけた。",
+        "english": "The teacher put a big X on my answer.",
+        "vocabulary_slugs": [
+          "v-batsu-2",
+          "sensei",
+          "watashi",
+          "kotae",
+          "v-ookina",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "次の問題に、丸かばつで答えてください。",
+        "english": "Please answer the next question with a circle or an X.",
+        "vocabulary_slugs": [
+          "v-batsu-2",
+          "tsugi",
+          "mondai",
+          "v-maru",
+          "kotaeru"
+        ]
+      },
+      {
+        "japanese": "店が休みの日は、カレンダーにばつを書きます。",
+        "english": "I put an X on the calendar for the days the shop is closed.",
+        "vocabulary_slugs": [
+          "v-batsu-2",
+          "mise",
+          "v-yasumi",
+          "hi-sun-v",
+          "v-karendaa",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-denshirenji": {
+    "example_sentences": [
+      {
+        "japanese": "電子レンジに卵を入れてはいけません。",
+        "english": "You mustn't put eggs in the microwave.",
+        "vocabulary_slugs": [
+          "v-denshirenji",
+          "tamago",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "このケーキは、電子レンジだけで作りました。",
+        "english": "I made this cake using only a microwave.",
+        "vocabulary_slugs": [
+          "v-denshirenji",
+          "kono",
+          "keeki",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "兄の部屋は狭いのに、大きな電子レンジがある。",
+        "english": "My brother's room is tiny, but it has a big microwave in it.",
+        "vocabulary_slugs": [
+          "v-denshirenji",
+          "ani",
+          "heya",
+          "semai",
+          "v-ookina",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gesui": {
+    "example_sentences": [
+      {
+        "japanese": "今日は下水を直しているので、トイレを使わないでください。",
+        "english": "They're fixing the drains today, so please don't use the toilet.",
+        "vocabulary_slugs": [
+          "v-gesui",
+          "kyou",
+          "naosu",
+          "toire",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "雨がたくさん降って、下水の水が道に出ていました。",
+        "english": "It rained so much that water from the sewer had come out onto the road.",
+        "vocabulary_slugs": [
+          "v-gesui",
+          "ame-v",
+          "takusan",
+          "furu-rain",
+          "mizu",
+          "michi-v",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "祖母の家の近くには、まだ下水がない。",
+        "english": "There's still no sewer system near my grandmother's house.",
+        "vocabulary_slugs": [
+          "v-gesui",
+          "sobo",
+          "ie",
+          "chikaku",
+          "mada",
+          "v-nai-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hanbaagaa": {
+    "example_sentences": [
+      {
+        "japanese": "海で泳いだ後で、みんなでハンバーガーを食べた。",
+        "english": "After swimming in the sea, we all ate hamburgers.",
+        "vocabulary_slugs": [
+          "v-hanbaagaa",
+          "umi",
+          "oyogu",
+          "minna",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "このハンバーガーは大きすぎて、口に入りません。",
+        "english": "This burger is so big it won't fit in my mouth.",
+        "vocabulary_slugs": [
+          "v-hanbaagaa",
+          "kono",
+          "ookii",
+          "kuchi-v",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "ハンバーガーを食べながら運転しないでください。",
+        "english": "Please don't eat a hamburger while you're driving.",
+        "vocabulary_slugs": [
+          "v-hanbaagaa",
+          "taberu",
+          "unten-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jo": {
+    "example_sentences": [
+      {
+        "japanese": "公園で、一人の少女が小鳥の声を聞いていました。",
+        "english": "In the park, a girl was listening to the little birds singing.",
+        "vocabulary_slugs": [
+          "v-jo",
+          "kouen",
+          "v-hitori",
+          "shoujo",
+          "v-kotori",
+          "koe",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "姉の高校には、女子しかいません。",
+        "english": "There are only girls at my older sister's high school.",
+        "vocabulary_slugs": [
+          "v-jo",
+          "ane",
+          "v-koukou",
+          "v-joshi",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "彼女は小学校の先生で、歌がとても上手です。",
+        "english": "She's an elementary school teacher, and she's a very good singer.",
+        "vocabulary_slugs": [
+          "v-jo",
+          "kanojo",
+          "v-shougakkou",
+          "sensei",
+          "uta",
+          "totemo",
+          "jouzu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kakudo": {
+    "example_sentences": [
+      {
+        "japanese": "角度を少し変えたら、テレビがよく見えた。",
+        "english": "When I changed the angle a little, I could see the TV well.",
+        "vocabulary_slugs": [
+          "v-kakudo",
+          "sukoshi",
+          "kaeru-change",
+          "terebi",
+          "yoku",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "この角度からなら、写真に山も海も入りますよ。",
+        "english": "From this angle, you'll get both the mountains and the sea in the photo.",
+        "vocabulary_slugs": [
+          "v-kakudo",
+          "kono",
+          "shashin",
+          "yama-v",
+          "umi",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "この図の角度は何度ですか。",
+        "english": "How many degrees is the angle in this diagram?",
+        "vocabulary_slugs": [
+          "v-kakudo",
+          "kono",
+          "v-zu",
+          "do-degree"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kou-5": {
+    "example_sentences": [
+      {
+        "japanese": "雨の日は、校庭で遊んではいけません。",
+        "english": "You mustn't play in the schoolyard on rainy days.",
+        "vocabulary_slugs": [
+          "v-kou-5",
+          "ame-v",
+          "hi-sun-v",
+          "koutei",
+          "asobu"
+        ]
+      },
+      {
+        "japanese": "家から高校まで、自転車で二十分ぐらいです。",
+        "english": "It's about twenty minutes by bike from home to my high school.",
+        "vocabulary_slugs": [
+          "v-kou-5",
+          "ie",
+          "v-koukou",
+          "jitensha",
+          "fun"
+        ]
+      },
+      {
+        "japanese": "昨日、学校に傘を忘れました。",
+        "english": "I left my umbrella at school yesterday.",
+        "vocabulary_slugs": [
+          "v-kou-5",
+          "kinou",
+          "gakkou-v",
+          "kasa",
+          "wasureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kurejittokaado": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、この店はクレジットカードだけですか。",
+        "english": "Excuse me, does this shop only take credit cards?",
+        "vocabulary_slugs": [
+          "v-kurejittokaado",
+          "sumimasen",
+          "kono",
+          "mise"
+        ]
+      },
+      {
+        "japanese": "クレジットカードを無くしたので、すぐ銀行に電話した。",
+        "english": "I lost my credit card, so I called the bank right away.",
+        "vocabulary_slugs": [
+          "v-kurejittokaado",
+          "nakusu",
+          "sugu",
+          "ginkou",
+          "denwa"
+        ]
+      },
+      {
+        "japanese": "メールにクレジットカードの番号を書いてはいけない。",
+        "english": "You mustn't write your credit card number in an email.",
+        "vocabulary_slugs": [
+          "v-kurejittokaado",
+          "meeru",
+          "bangou",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-minaosu": {
+    "example_sentences": [
+      {
+        "japanese": "テストを出す前に、答えをもう一度見直しましょう。",
+        "english": "Let's look over your answers once more before you hand in the test.",
+        "vocabulary_slugs": [
+          "v-minaosu",
+          "tesuto",
+          "dasu",
+          "kotae",
+          "v-mouichido"
+        ]
+      },
+      {
+        "japanese": "メールを見直したら、先生の名前が間違っていました。",
+        "english": "When I looked over my email again, I had the teacher's name wrong.",
+        "vocabulary_slugs": [
+          "v-minaosu",
+          "meeru",
+          "sensei",
+          "namae",
+          "machigau"
+        ]
+      },
+      {
+        "japanese": "お金が足りないから、旅行の計画を見直したほうがいいよ。",
+        "english": "We don't have enough money, so we'd better rethink our travel plans.",
+        "vocabulary_slugs": [
+          "v-minaosu",
+          "okane",
+          "v-tariru",
+          "ryokou-suru",
+          "keikaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-namaiki": {
+    "example_sentences": [
+      {
+        "japanese": "弟はまだ五歳なのに、生意気なことを言います。",
+        "english": "My little brother is only five, but he says cheeky things.",
+        "vocabulary_slugs": [
+          "v-namaiki",
+          "otouto",
+          "mada",
+          "go-v",
+          "sai-age",
+          "koto",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "うちの猫は、生意気な顔で私の椅子に座っている。",
+        "english": "Our cat is sitting in my chair with a cheeky look on its face.",
+        "vocabulary_slugs": [
+          "v-namaiki",
+          "uchi",
+          "neko",
+          "kao",
+          "watashi",
+          "isu",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "子供のとき、私はとても生意気だったそうです。",
+        "english": "Apparently I was a very cheeky child.",
+        "vocabulary_slugs": [
+          "v-namaiki",
+          "kodomo-v",
+          "watashi",
+          "totemo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nihonshu": {
+    "example_sentences": [
+      {
+        "japanese": "アメリカの友達に、この町で一番有名な日本酒をあげた。",
+        "english": "I gave my American friend the most famous sake in this town.",
+        "vocabulary_slugs": [
+          "v-nihonshu",
+          "v-amerika",
+          "tomodachi",
+          "kono",
+          "machi-v",
+          "ichiban",
+          "yuumei",
+          "ageru"
+        ]
+      },
+      {
+        "japanese": "旅館で飲んだ日本酒は、少し甘くておいしかった。",
+        "english": "The sake I drank at the inn was a little sweet and delicious.",
+        "vocabulary_slugs": [
+          "v-nihonshu",
+          "ryokan",
+          "nomu-v",
+          "sukoshi",
+          "amai",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "日本酒はビールより強いから、ゆっくり飲んでね。",
+        "english": "Sake is stronger than beer, so drink it slowly, okay?",
+        "vocabulary_slugs": [
+          "v-nihonshu",
+          "biiru",
+          "tsuyoi",
+          "yukkuri",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sentou-2": {
+    "example_sentences": [
+      {
+        "japanese": "先頭の車が止まったので、後ろの車も全部止まりました。",
+        "english": "The car in front stopped, so all the cars behind it stopped too.",
+        "vocabulary_slugs": [
+          "v-sentou-2",
+          "kuruma",
+          "tomaru",
+          "ushiro",
+          "zenbu"
+        ]
+      },
+      {
+        "japanese": "兄は新しいスマホを買うために、朝から先頭に並んでいた。",
+        "english": "My brother had been at the front of the line since morning to buy the new smartphone.",
+        "vocabulary_slugs": [
+          "v-sentou-2",
+          "ani",
+          "atarashii-adj",
+          "v-sumaho",
+          "kau-v",
+          "asa",
+          "v-narabu"
+        ]
+      },
+      {
+        "japanese": "先頭を走っている赤い帽子の子は、私の妹です。",
+        "english": "The kid in the red hat running in the lead is my little sister.",
+        "vocabulary_slugs": [
+          "v-sentou-2",
+          "hashiru",
+          "akai",
+          "boushi",
+          "v-ko",
+          "watashi",
+          "imouto"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shouganai": {
+    "example_sentences": [
+      {
+        "japanese": "雨ならしょうがないですね。家で映画を見ましょう。",
+        "english": "If it's raining, it can't be helped. Let's watch a movie at home.",
+        "vocabulary_slugs": [
+          "v-shouganai",
+          "ame-v",
+          "ie",
+          "eiga",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "お金がないからしょうがない。今日の昼ご飯はおにぎりだけだ。",
+        "english": "I have no money, so there's no other way. Lunch today is just a rice ball.",
+        "vocabulary_slugs": [
+          "v-shouganai",
+          "okane",
+          "v-nai-2",
+          "kyou",
+          "hirugohan",
+          "v-onigiri"
+        ]
+      },
+      {
+        "japanese": "夜、赤ちゃんが泣くのはしょうがないよ。",
+        "english": "Babies cry at night. It can't be helped.",
+        "vocabulary_slugs": [
+          "v-shouganai",
+          "yoru",
+          "akachan",
+          "naku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sonohoka": {
+    "example_sentences": [
+      {
+        "japanese": "子供は無料で、その他の人は千円です。",
+        "english": "Children are free, and everyone else is a thousand yen.",
+        "vocabulary_slugs": [
+          "v-sonohoka",
+          "kodomo-v",
+          "v-muryou",
+          "hito",
+          "sen-v",
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "机は叔父にもらって、その他の物は店で買いました。",
+        "english": "I got the desk from my uncle and bought everything else at a store.",
+        "vocabulary_slugs": [
+          "v-sonohoka",
+          "tsukue",
+          "oji",
+          "morau",
+          "mono",
+          "mise",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "この紙に、名前、住所、その他を書いてください。",
+        "english": "Please write your name, address and other details on this paper.",
+        "vocabulary_slugs": [
+          "v-sonohoka",
+          "kono",
+          "kami-paper",
+          "namae",
+          "juusho",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tanin": {
+    "example_sentences": [
+      {
+        "japanese": "他人の手紙を読んではいけません。",
+        "english": "You mustn't read other people's letters.",
+        "vocabulary_slugs": [
+          "v-tanin",
+          "tegami",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "あの二人は名前が同じなのに、他人だそうです。",
+        "english": "Those two have the same name, but apparently they're not related.",
+        "vocabulary_slugs": [
+          "v-tanin",
+          "ano",
+          "v-futari",
+          "namae",
+          "onaji"
+        ]
+      },
+      {
+        "japanese": "他人から借りたお金は、早く返したほうがいい。",
+        "english": "You should quickly pay back money you've borrowed from other people.",
+        "vocabulary_slugs": [
+          "v-tanin",
+          "kariru",
+          "okane",
+          "hayai-early",
+          "kaesu"
         ]
       }
     ],
