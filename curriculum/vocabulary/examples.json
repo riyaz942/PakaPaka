@@ -161,12 +161,11 @@
         ]
       },
       {
-        "japanese": "母は私にお菓子をあげた。",
-        "english": "My mom gave me some sweets.",
+        "japanese": "動物に食べ物をあげないでください。",
+        "english": "Please don't feed the animals.",
         "vocabulary_slugs": [
-          "haha",
-          "watashi",
-          "okashi",
+          "doubutsu",
+          "tabemono",
           "ageru"
         ]
       },
@@ -181,9 +180,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ageru-raise": {
@@ -572,21 +571,24 @@
   "amai": {
     "example_sentences": [
       {
-        "japanese": "このお菓子は甘いです。",
-        "english": "This snack is sweet.",
+        "japanese": "どのりんごが甘いですか。",
+        "english": "Which apple is sweet?",
         "vocabulary_slugs": [
-          "kono",
-          "okashi",
+          "dono",
+          "v-ringo",
           "amai"
         ]
       },
       {
-        "japanese": "甘い果物を食べます。",
-        "english": "I eat sweet fruit.",
+        "japanese": "今日は歯医者に行くから、甘い飲み物はだめですよ。",
+        "english": "You're going to the dentist today, so no sweet drinks.",
         "vocabulary_slugs": [
+          "kyou",
+          "v-haisha-2",
+          "iku-v",
           "amai",
-          "kudamono",
-          "taberu"
+          "nomimono",
+          "v-dame"
         ]
       },
       {
@@ -600,9 +602,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "amami": {
@@ -1086,29 +1088,29 @@
         ]
       },
       {
-        "japanese": "妹は毎日髪を洗う。",
-        "english": "My younger sister washes her hair every day.",
+        "japanese": "このシャツは洗ってから着てください。",
+        "english": "Please wash this shirt before you wear it.",
         "vocabulary_slugs": [
-          "imouto",
-          "mainichi",
-          "kami-hair",
-          "arau"
+          "kono",
+          "shatsu",
+          "arau",
+          "kiru-wear"
         ]
       },
       {
-        "japanese": "母は服を洗いました。",
-        "english": "My mother washed the clothes.",
+        "japanese": "ペットを洗うのは大変ですよ。",
+        "english": "Washing a pet is hard work, you know.",
         "vocabulary_slugs": [
-          "haha",
-          "fuku",
-          "arau"
+          "v-petto",
+          "arau",
+          "taihen"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "are": {
@@ -12956,28 +12958,29 @@
         ]
       },
       {
-        "japanese": "母と一緒に買い物する。",
-        "english": "I shop with my mother.",
+        "japanese": "叔母は駅の店で買い物しています。",
+        "english": "My aunt is shopping at a store in the station.",
         "vocabulary_slugs": [
-          "haha",
-          "v-issho",
+          "oba",
+          "eki",
+          "mise",
           "kaimono-suru"
         ]
       },
       {
-        "japanese": "週末デパートで買い物する。",
-        "english": "I shop at the department store on weekends.",
+        "japanese": "買い物してから、晩ご飯を食べましょう。",
+        "english": "Let's do some shopping and then have dinner.",
         "vocabulary_slugs": [
-          "shuumatsu",
-          "depaato",
-          "kaimono-suru"
+          "kaimono-suru",
+          "bangohan",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaisha": {
@@ -15282,37 +15285,43 @@
   "ki-tree-v": {
     "example_sentences": [
       {
-        "japanese": "公園に高い木があります。",
-        "english": "There's a tall tree in the park.",
+        "japanese": "あの大きい木の後ろに誰かいますよ。",
+        "english": "There's someone behind that big tree.",
         "vocabulary_slugs": [
-          "kouen",
-          "takai-adj",
-          "ki-tree-v"
+          "ano",
+          "ookii",
+          "ki-tree-v",
+          "ushiro",
+          "v-dareka",
+          "iru-exist"
         ]
       },
       {
-        "japanese": "子供が木で遊びます。",
-        "english": "The child is playing by the tree.",
+        "japanese": "この木は何歳ですか。",
+        "english": "How old is this tree?",
         "vocabulary_slugs": [
-          "kodomo-v",
+          "kono",
           "ki-tree-v",
-          "asobu"
+          "v-nansai"
         ]
       },
       {
-        "japanese": "庭の木を見ます。",
-        "english": "I look at the tree in the garden.",
+        "japanese": "うちの木のりんごはまずいから、スーパーで買います。",
+        "english": "The apples from our tree taste awful, so I buy them at the supermarket.",
         "vocabulary_slugs": [
-          "niwa",
+          "uchi",
           "ki-tree-v",
-          "miru-v"
+          "v-ringo",
+          "mazui",
+          "suupaa",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kibishii": {
@@ -15557,28 +15566,29 @@
         ]
       },
       {
-        "japanese": "友達に道を聞きます。",
-        "english": "I ask a friend for directions.",
+        "japanese": "分からないから、先生に聞きましょう。",
+        "english": "We don't get it, so let's ask the teacher.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "michi-v",
+          "wakaru",
+          "sensei",
           "kiku-v"
         ]
       },
       {
-        "japanese": "母の声を聞きました。",
-        "english": "I heard my mother's voice.",
+        "japanese": "子供たちは祖母の物語を聞いています。",
+        "english": "The children are listening to my grandmother's story.",
         "vocabulary_slugs": [
-          "haha",
-          "koe",
+          "v-kodomotachi",
+          "sobo",
+          "v-monogatari",
           "kiku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kimaru": {
@@ -15934,11 +15944,12 @@
   "kiru-cut": {
     "example_sentences": [
       {
-        "japanese": "母が野菜を切ります。",
-        "english": "Mom cuts the vegetables.",
+        "japanese": "新しいナイフで手を切りました。",
+        "english": "I cut my hand with my new knife.",
         "vocabulary_slugs": [
-          "haha",
-          "yasai",
+          "atarashii-adj",
+          "naifu",
+          "te-v",
           "kiru-cut"
         ]
       },
@@ -15962,9 +15973,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kiru-wear": {
@@ -20733,10 +20744,13 @@
   "miseru": {
     "example_sentences": [
       {
-        "japanese": "写真を見せてください。",
-        "english": "Please show me the photo.",
+        "japanese": "すみません、あの赤いかばんを見せてください。",
+        "english": "Excuse me, could you show me that red bag?",
         "vocabulary_slugs": [
-          "shashin",
+          "sumimasen",
+          "ano",
+          "akai",
+          "kaban",
           "miseru"
         ]
       },
@@ -20761,9 +20775,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "misete-kureru": {
@@ -23057,37 +23071,43 @@
   "naru-become": {
     "example_sentences": [
       {
-        "japanese": "来年、先生になります。",
-        "english": "Next year I'll become a teacher.",
+        "japanese": "あの会社は今後どうなりますか。",
+        "english": "What will become of that company?",
         "vocabulary_slugs": [
-          "rainen",
-          "sensei",
+          "ano",
+          "kaisha",
+          "v-kongo",
+          "dou",
           "naru-become"
         ]
       },
       {
-        "japanese": "猫が大きくなりました。",
-        "english": "The cat got big.",
+        "japanese": "なんで台所がこうなったの？",
+        "english": "How did the kitchen end up like this?",
         "vocabulary_slugs": [
-          "neko",
-          "ookii",
+          "v-nande",
+          "daidokoro",
+          "v-kou-3",
           "naru-become"
         ]
       },
       {
-        "japanese": "彼は会社員になった。",
-        "english": "He became a company employee.",
+        "japanese": "昨日のパンがこうなりました。食べてもいいですか。",
+        "english": "This is what became of yesterday's bread. Is it okay to eat?",
         "vocabulary_slugs": [
-          "kare",
-          "kaishain",
-          "naru-become"
+          "kinou",
+          "pan",
+          "v-kou-3",
+          "naru-become",
+          "taberu",
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "naru-ring": {
@@ -36372,28 +36392,29 @@
         ]
       },
       {
-        "japanese": "弟は去年生まれました。",
-        "english": "My younger brother was born last year.",
+        "japanese": "弟は台風の日に生まれました。",
+        "english": "My little brother was born on the day of a typhoon.",
         "vocabulary_slugs": [
           "otouto",
-          "kyonen",
+          "taifuu",
+          "hi-sun-v",
           "umareru"
         ]
       },
       {
-        "japanese": "猫に子供が生まれた。",
-        "english": "The cat had kittens.",
+        "japanese": "おばあさんはどこで生まれましたか。",
+        "english": "Where was your grandmother born?",
         "vocabulary_slugs": [
-          "neko",
-          "kodomo-v",
+          "obaasan",
+          "doko",
           "umareru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "umi": {
