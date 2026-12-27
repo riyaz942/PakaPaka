@@ -70636,7 +70636,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -70706,46 +70706,46 @@
           "furigana": "台[だい]所[どころ]の窓[まど]が風[かぜ]で外[はず]れました。"
         },
         {
-          "japanese": "祖父の歯は、食事の時に外れます。",
-          "english": "My grandfather's false teeth come out when he eats.",
+          "japanese": "このカメラの黒い部分は、外れますか。",
+          "english": "Does the black part of this camera come off?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "sofu",
-            "ha-tooth",
-            "shokuji",
-            "v-toki",
+            "kono",
+            "kamera",
+            "kuroi",
+            "v-bubun",
             "v-hazureru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sofu",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "ha-tooth",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "kamera",
+              "start": 2,
+              "end": 5
             },
             {
-              "vocabulary_slug": "shokuji",
+              "vocabulary_slug": "kuroi",
               "start": 6,
               "end": 8
             },
             {
-              "vocabulary_slug": "v-toki",
-              "start": 9,
+              "vocabulary_slug": "v-bubun",
+              "start": 8,
               "end": 10
             },
             {
               "vocabulary_slug": "v-hazureru",
-              "start": 11,
-              "end": 15,
+              "start": 12,
+              "end": 16,
               "surface_form": "外れます",
               "inflection": "masu"
             }
           ],
-          "furigana": "祖[そ]父[ふ]の歯[は]は、食[しょく]事[じ]の時[とき]に外[はず]れます。"
+          "furigana": "このカメラの黒[くろ]い部[ぶ]分[ぶん]は、外[はず]れますか。"
         }
       ],
       "level": 6
@@ -71180,35 +71180,35 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "この箱に、小さい生き物がいます。",
-          "english": "There's a small creature in this box.",
+          "japanese": "プールに何か変な生き物がいますよ。",
+          "english": "Hey, there's some kind of strange creature in the pool.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kono",
-            "hako",
-            "chiisai",
+            "v-puuru",
+            "v-nanika",
+            "v-hen-2",
             "v-ikimono",
             "iru-exist"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "v-puuru",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "hako",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "chiisai",
-              "start": 5,
-              "end": 8
+              "vocabulary_slug": "v-nanika",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-hen-2",
+              "start": 6,
+              "end": 7
             },
             {
               "vocabulary_slug": "v-ikimono",
@@ -71223,7 +71223,7 @@
               "inflection": "masu"
             }
           ],
-          "furigana": "この箱[はこ]に、小[ちい]さい生[い]き物[もの]がいます。"
+          "furigana": "プールに何[なに]か変[へん]な生[い]き物[もの]がいますよ。"
         },
         {
           "japanese": "木も生き物ですから、切らないでください。",
@@ -71901,7 +71901,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -71969,32 +71969,46 @@
           "furigana": "叔母[おば]が新[あたら]しいコートをくれました。"
         },
         {
-          "japanese": "誰がこれをくれる？",
-          "english": "Who's going to give me this?",
+          "japanese": "そのかばん、かわいいね。誰がくれたの？",
+          "english": "That bag is cute. Who gave it to you?",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "sono",
+            "kaban",
+            "kawaii",
             "dare",
-            "kore",
             "kureru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "dare",
+              "vocabulary_slug": "sono",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "kore",
+              "vocabulary_slug": "kaban",
               "start": 2,
-              "end": 4
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kawaii",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "dare",
+              "start": 12,
+              "end": 13
             },
             {
               "vocabulary_slug": "kureru",
-              "start": 5,
-              "end": 8
+              "start": 14,
+              "end": 17,
+              "surface_form": "くれた",
+              "inflection": "ta"
             }
           ],
-          "furigana": "誰[だれ]がこれをくれる？"
+          "furigana": "そのかばん、かわいいね。誰[だれ]がくれたの？"
         }
       ],
       "level": 6
@@ -72891,39 +72905,38 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "私は本を読み始めます。",
-          "english": "I begin reading a book.",
+          "japanese": "どうして日本語を始めたんですか。",
+          "english": "Why did you start learning Japanese?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
-            "hon",
-            "yomu",
+            "doushite",
+            "nihongo",
             "hajimeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "doushite",
               "start": 0,
-              "end": 1
+              "end": 4
             },
             {
-              "vocabulary_slug": "hon",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "nihongo",
+              "start": 4,
+              "end": 7
             },
             {
               "vocabulary_slug": "hajimeru",
-              "start": 6,
-              "end": 10,
-              "surface_form": "始めます",
-              "inflection": "masu"
+              "start": 8,
+              "end": 11,
+              "surface_form": "始めた",
+              "inflection": "ta"
             }
           ],
-          "furigana": "私[わたし]は本[ほん]を読[よ]み始[はじ]めます。"
+          "furigana": "どうして日本[にほん]語[ご]を始[はじ]めたんですか。"
         },
         {
           "japanese": "手を洗ってから、料理を始めてください。",
@@ -73815,7 +73828,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -73855,16 +73868,15 @@
           "furigana": "この紙[かみ]を部[ぶ]長[ちょう]に見[み]せてもいいですか。"
         },
         {
-          "japanese": "部長は歯が痛いから、今日は何も食べません。",
-          "english": "The department manager has a toothache, so there's no eating today.",
+          "japanese": "部長は今、お母さんと電話で話しています。",
+          "english": "The department manager is on the phone with their mother right now.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "buchou",
-            "ha-tooth",
-            "itai",
-            "kyou",
-            "nani-mo",
-            "taberu"
+            "ima",
+            "okaasan",
+            "denwa",
+            "hanasu-v"
           ],
           "word_spans": [
             {
@@ -73873,34 +73885,29 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "ha-tooth",
+              "vocabulary_slug": "ima",
               "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "itai",
+              "vocabulary_slug": "okaasan",
               "start": 5,
-              "end": 7
+              "end": 9
             },
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "denwa",
               "start": 10,
               "end": 12
             },
             {
-              "vocabulary_slug": "nani-mo",
+              "vocabulary_slug": "hanasu-v",
               "start": 13,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 15,
-              "end": 20,
-              "surface_form": "食べません",
-              "inflection": "masu"
+              "end": 16,
+              "surface_form": "話して",
+              "inflection": "te"
             }
           ],
-          "furigana": "部[ぶ]長[ちょう]は歯[は]が痛[いた]いから、今日[きょう]は何[なに]も食[た]べません。"
+          "furigana": "部[ぶ]長[ちょう]は今[いま]、お母[かあ]さんと電[でん]話[わ]で話[はな]しています。"
         },
         {
           "japanese": "部長が帰ってから、みんなでビールを飲みました。",
@@ -73978,7 +73985,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -74016,46 +74023,52 @@
           "furigana": "この学[がく]部[ぶ]の長[ちょう]は、どなたですか。"
         },
         {
-          "japanese": "彼女は来年、市の長をやめます。",
-          "english": "She is stepping down as head of the city next year.",
+          "japanese": "今晩のパーティーに、会社や大学の長が来ます。",
+          "english": "Heads of companies and universities are coming to tonight's party.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kanojo",
-            "rainen",
-            "shi-city",
+            "v-konban",
+            "v-paatii",
+            "kaisha",
+            "daigaku",
             "v-chou-2",
-            "v-yameru"
+            "kuru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kanojo",
+              "vocabulary_slug": "v-konban",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "rainen",
+              "vocabulary_slug": "v-paatii",
               "start": 3,
-              "end": 5
+              "end": 8
             },
             {
-              "vocabulary_slug": "shi-city",
-              "start": 6,
-              "end": 7
+              "vocabulary_slug": "kaisha",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 13,
+              "end": 15
             },
             {
               "vocabulary_slug": "v-chou-2",
-              "start": 8,
-              "end": 9
+              "start": 16,
+              "end": 17
             },
             {
-              "vocabulary_slug": "v-yameru",
-              "start": 10,
-              "end": 14,
-              "surface_form": "やめます",
+              "vocabulary_slug": "kuru-v",
+              "start": 18,
+              "end": 21,
+              "surface_form": "来ます",
               "inflection": "masu"
             }
           ],
-          "furigana": "彼[かの]女[じょ]は来[らい]年[ねん]、市[し]の長[ちょう]をやめます。"
+          "furigana": "今[こん]晩[ばん]のパーティーに、会[かい]社[しゃ]や大[だい]学[がく]の長[ちょう]が来[き]ます。"
         },
         {
           "japanese": "家族の長は、祖父ではありません。祖母です。",
@@ -75532,7 +75545,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -75592,40 +75605,46 @@
           "furigana": "うるさいですよ。赤[あか]ちゃんを起[お]こさないでください。"
         },
         {
-          "japanese": "タバコの火が火事を起こしました。",
-          "english": "A lit cigarette caused the fire.",
+          "japanese": "大学生がアパートの台所で火事を起こしました。",
+          "english": "A university student caused a fire in an apartment kitchen.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-tabako",
-            "v-hi",
+            "v-daigakusei",
+            "v-apaato",
+            "daidokoro",
             "v-kaji-2",
             "v-okosu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-tabako",
+              "vocabulary_slug": "v-daigakusei",
               "start": 0,
               "end": 3
             },
             {
-              "vocabulary_slug": "v-hi",
+              "vocabulary_slug": "v-apaato",
               "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "v-kaji-2",
-              "start": 6,
               "end": 8
             },
             {
-              "vocabulary_slug": "v-okosu",
+              "vocabulary_slug": "daidokoro",
               "start": 9,
-              "end": 15,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-kaji-2",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "v-okosu",
+              "start": 15,
+              "end": 21,
               "surface_form": "起こしました",
               "inflection": "masu"
             }
           ],
-          "furigana": "タバコの火[ひ]が火[か]事[じ]を起[お]こしました。"
+          "furigana": "大[だい]学[がく]生[せい]がアパートの台[だい]所[どころ]で火[か]事[じ]を起[お]こしました。"
         }
       ],
       "level": 6
@@ -75982,7 +76001,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -76054,39 +76073,56 @@
           "furigana": "君[きみ]に一[ひと]つ借[か]りができたね。"
         },
         {
-          "japanese": "昼ご飯、ありがとう。これで借りはなしですね。",
-          "english": "Thanks for lunch. That makes us even.",
+          "japanese": "昨日の借りがあるから、今日のコーヒーは僕が買うよ。",
+          "english": "I owe you for yesterday, so today's coffee is on me.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "hirugohan",
-            "arigatou",
-            "kore",
+            "kinou",
             "v-kari-2",
-            "v-nashi-2"
+            "aru",
+            "kyou",
+            "koohii",
+            "boku",
+            "kau-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hirugohan",
+              "vocabulary_slug": "kinou",
               "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "arigatou",
-              "start": 4,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "kore",
-              "start": 10,
-              "end": 12
+              "end": 2
             },
             {
               "vocabulary_slug": "v-kari-2",
-              "start": 13,
-              "end": 15
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kyou",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "koohii",
+              "start": 14,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "boku",
+              "start": 19,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 21,
+              "end": 23
             }
           ],
-          "furigana": "昼[ひる]ご飯[はん]、ありがとう。これで借[か]りはなしですね。"
+          "furigana": "昨日[きのう]の借[か]りがあるから、今日[きょう]のコーヒーは僕[ぼく]が買[か]うよ。"
         }
       ],
       "level": 6
