@@ -5343,39 +5343,40 @@
   "erebeetaa": {
     "example_sentences": [
       {
-        "japanese": "エレベーターは五階で止まりました。",
-        "english": "The elevator stopped on the fifth floor.",
+        "japanese": "朝からエレベーターが動きません。",
+        "english": "The elevator hasn't been working since this morning.",
         "vocabulary_slugs": [
           "erebeetaa",
-          "go-v",
-          "kai-floor",
-          "tomaru"
+          "asa",
+          "ugoku"
         ]
       },
       {
-        "japanese": "私はエレベーターに乗ります。",
-        "english": "I'm taking the elevator.",
+        "japanese": "デパートのエレベーターで先生に出会いました。",
+        "english": "I ran into my teacher in the department store elevator.",
         "vocabulary_slugs": [
-          "watashi",
+          "depaato",
           "erebeetaa",
-          "noru"
+          "sensei",
+          "v-deau"
         ]
       },
       {
-        "japanese": "エレベーターの中に猫がいました。",
-        "english": "There was a cat inside the elevator.",
+        "japanese": "昨日、エレベーターに三時間いました。",
+        "english": "I was in the elevator for three hours yesterday.",
         "vocabulary_slugs": [
+          "kinou",
           "erebeetaa",
-          "naka",
-          "neko",
+          "san-v",
+          "jikan",
           "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "esukareetaa": {
@@ -55072,6 +55073,408 @@
           "denwa",
           "v-hiruma",
           "onegaishimasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yaru": {
+    "example_sentences": [
+      {
+        "japanese": "祖父は小さな店をやっています。",
+        "english": "My grandfather runs a small shop.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-chiisana",
+          "mise",
+          "v-yaru"
+        ]
+      },
+      {
+        "japanese": "一人で全部やるんですか。",
+        "english": "Are you going to do it all by yourself?",
+        "vocabulary_slugs": [
+          "v-hitori",
+          "zenbu",
+          "v-yaru"
+        ]
+      },
+      {
+        "japanese": "それは明日やります。今はテレビの時間です。",
+        "english": "I'll do that tomorrow. Right now it's TV time.",
+        "vocabulary_slugs": [
+          "sore",
+          "ashita",
+          "v-yaru",
+          "ima",
+          "terebi",
+          "jikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kurasu": {
+    "example_sentences": [
+      {
+        "japanese": "クラスの全員が先生の間違いに気づきました。",
+        "english": "The whole class noticed the teacher's mistake.",
+        "vocabulary_slugs": [
+          "v-kurasu",
+          "v-zenin",
+          "sensei",
+          "v-machigai",
+          "v-kizuku"
+        ]
+      },
+      {
+        "japanese": "このクラスには外国人が四人います。",
+        "english": "There are four foreigners in this class.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kurasu",
+          "gaikokujin",
+          "v-yonin",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "火曜日は八時から日本語のクラスがあります。",
+        "english": "I have Japanese class from eight on Tuesdays.",
+        "vocabulary_slugs": [
+          "kayoubi",
+          "hachi-v",
+          "ji-oclock",
+          "nihongo",
+          "v-kurasu",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-puuru": {
+    "example_sentences": [
+      {
+        "japanese": "プールの水を飲んではいけません。",
+        "english": "You mustn't drink the pool water.",
+        "vocabulary_slugs": [
+          "v-puuru",
+          "mizu",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "あのホテルには大きいプールがあります。",
+        "english": "That hotel has a big pool.",
+        "vocabulary_slugs": [
+          "ano",
+          "hoteru",
+          "ookii",
+          "v-puuru",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "日曜日は家族でプールへ行きましょう。",
+        "english": "Let's go to the pool as a family on Sunday.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "kazoku",
+          "v-puuru",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-poketto": {
+    "example_sentences": [
+      {
+        "japanese": "ズボンのポケットにパンがありました。",
+        "english": "There was some bread in my trouser pocket.",
+        "vocabulary_slugs": [
+          "zubon",
+          "v-poketto",
+          "pan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "切手はかばんの外のポケットですよ。",
+        "english": "The stamps are in the outside pocket of the bag.",
+        "vocabulary_slugs": [
+          "kitte",
+          "kaban",
+          "soto",
+          "v-poketto"
+        ]
+      },
+      {
+        "japanese": "ポケットの物を全部見せてください。",
+        "english": "Please show me everything in your pockets.",
+        "vocabulary_slugs": [
+          "v-poketto",
+          "mono",
+          "zenbu",
+          "miseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shawaa": {
+    "example_sentences": [
+      {
+        "japanese": "父はシャワーの後のビールを楽しみにしています。",
+        "english": "My father is looking forward to his beer after a shower.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-shawaa",
+          "v-ato",
+          "biiru",
+          "v-tanoshimi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "シャワーは一人五分までですよ。",
+        "english": "Showers are five minutes max per person, okay?",
+        "vocabulary_slugs": [
+          "v-shawaa",
+          "v-hitori",
+          "go-v",
+          "fun"
+        ]
+      },
+      {
+        "japanese": "シャワーの水が茶色に変わりました。",
+        "english": "The shower water turned brown.",
+        "vocabulary_slugs": [
+          "v-shawaa",
+          "mizu",
+          "chairo",
+          "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kopii": {
+    "example_sentences": [
+      {
+        "japanese": "これは本物ではありません。コピーです。",
+        "english": "This isn't the real one. It's a copy.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-honmono",
+          "v-kopii"
+        ]
+      },
+      {
+        "japanese": "コンビニで新聞をコピーしました。",
+        "english": "I made a copy of the newspaper at the convenience store.",
+        "vocabulary_slugs": [
+          "konbini",
+          "shinbun",
+          "v-kopii",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "君のノートをコピーしてもいいですか。",
+        "english": "Is it okay if I copy your notes?",
+        "vocabulary_slugs": [
+          "kimi",
+          "nooto",
+          "v-kopii",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suguni": {
+    "example_sentences": [
+      {
+        "japanese": "火事です。すぐに来てください。",
+        "english": "There's a fire. Please come right away.",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "v-suguni",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "パーティーがうるさいので、すぐに帰りました。",
+        "english": "The party was noisy, so I went home right away.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "v-urusai",
+          "v-suguni",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "姉はすぐに気が変わります。",
+        "english": "My older sister changes her mind quickly.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-suguni",
+          "v-ki",
+          "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-botan": {
+    "example_sentences": [
+      {
+        "japanese": "このボタンでドアが動きます。",
+        "english": "This button makes the door move.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-botan",
+          "doa",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "シャツのボタンが一つありません。",
+        "english": "One of the buttons on my shirt is missing.",
+        "vocabulary_slugs": [
+          "shatsu",
+          "v-botan",
+          "hitotsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "黒のコートに茶色のボタンは変ですか。",
+        "english": "Do brown buttons look strange on a black coat?",
+        "vocabulary_slugs": [
+          "kuro-color",
+          "kooto",
+          "chairo",
+          "v-botan",
+          "v-hen-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ojisan": {
+    "example_sentences": [
+      {
+        "japanese": "台所に変なおじさんがいます。",
+        "english": "There's a strange middle-aged man in the kitchen.",
+        "vocabulary_slugs": [
+          "daidokoro",
+          "v-hen-2",
+          "v-ojisan",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "おじさん、このりんごはいくらですか。",
+        "english": "Excuse me, mister, how much is this apple?",
+        "vocabulary_slugs": [
+          "v-ojisan",
+          "kono",
+          "v-ringo",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "彼のおじさんは新聞社で働いています。",
+        "english": "His uncle works at a newspaper company.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-ojisan",
+          "shinbun-sha",
+          "hataraku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-meetoru": {
+    "example_sentences": [
+      {
+        "japanese": "入口はここから五百メートル先です。",
+        "english": "The entrance is five hundred meters ahead.",
+        "vocabulary_slugs": [
+          "iriguchi",
+          "koko",
+          "go-v",
+          "hyaku-v",
+          "v-meetoru",
+          "v-saki-2"
+        ]
+      },
+      {
+        "japanese": "風で、店のテーブルが三メートル動きました。",
+        "english": "The wind moved the shop's table three meters.",
+        "vocabulary_slugs": [
+          "kaze-wind",
+          "mise",
+          "teeburu",
+          "san-v",
+          "v-meetoru",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "このテープは十メートルで百円です。",
+        "english": "This tape is a hundred yen for ten meters.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-teepu",
+          "juu-v",
+          "v-meetoru",
+          "hyaku-v",
+          "en-money"
         ]
       }
     ],
