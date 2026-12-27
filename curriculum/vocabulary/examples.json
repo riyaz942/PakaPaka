@@ -698,28 +698,30 @@
         ]
       },
       {
-        "japanese": "雨で傘を買います。",
-        "english": "I'll buy an umbrella because of the rain.",
+        "japanese": "雨が降っているから、タクシーで帰りましょう。",
+        "english": "It's raining, so let's take a taxi home.",
         "vocabulary_slugs": [
           "ame-v",
-          "kasa",
-          "kau-v"
+          "furu-rain",
+          "takushii",
+          "kaeru-v"
         ]
       },
       {
-        "japanese": "夕方から雨が来ます。",
-        "english": "It'll start raining in the evening.",
+        "japanese": "雨の日はバスが遅れます。",
+        "english": "The bus runs late on rainy days.",
         "vocabulary_slugs": [
-          "yuugata",
           "ame-v",
-          "kuru-v"
+          "hi-sun-v",
+          "basu",
+          "okureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "anata": {
@@ -1542,12 +1544,12 @@
   "atama": {
     "example_sentences": [
       {
-        "japanese": "猫の頭を見た。",
-        "english": "I looked at the cat's head.",
+        "japanese": "あの子は頭がいいですね。",
+        "english": "That kid is smart, right?",
         "vocabulary_slugs": [
-          "neko",
+          "v-anoko",
           "atama",
-          "miru-v"
+          "ii"
         ]
       },
       {
@@ -1571,9 +1573,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "atarashii-adj": {
@@ -1956,12 +1958,13 @@
         ]
       },
       {
-        "japanese": "彼の番号を忘れました。",
-        "english": "I forgot his number.",
+        "japanese": "ホテルで部屋の番号を間違えました。",
+        "english": "I got the room number wrong at the hotel.",
         "vocabulary_slugs": [
-          "kare",
+          "hoteru",
+          "heya",
           "bangou",
-          "wasureru"
+          "machigaeru"
         ]
       },
       {
@@ -1974,9 +1977,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "basho": {
@@ -5069,12 +5072,13 @@
   "eigakan": {
     "example_sentences": [
       {
-        "japanese": "週末、映画館に行きます。",
-        "english": "This weekend I'm going to the cinema.",
+        "japanese": "映画館の入口で友達を待っています。",
+        "english": "I'm waiting for my friend at the entrance of the cinema.",
         "vocabulary_slugs": [
-          "shuumatsu",
           "eigakan",
-          "iku-v"
+          "iriguchi",
+          "tomodachi",
+          "matsu"
         ]
       },
       {
@@ -5097,9 +5101,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "eigo": {
@@ -7774,12 +7778,13 @@
   "hana-v": {
     "example_sentences": [
       {
-        "japanese": "公園で花を見ます。",
-        "english": "I look at the flowers in the park.",
+        "japanese": "テーブルの上の花がきれいですね。",
+        "english": "The flowers on the table are pretty, aren't they?",
         "vocabulary_slugs": [
-          "kouen",
+          "teeburu",
+          "ue",
           "hana-v",
-          "miru-v"
+          "kirei"
         ]
       },
       {
@@ -7802,9 +7807,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hanaseru": {
@@ -12047,41 +12052,41 @@
   "jitensha": {
     "example_sentences": [
       {
-        "japanese": "私は毎日自転車で学校に行きます。",
-        "english": "I go to school by bicycle every day.",
+        "japanese": "駅まで自転車で五分です。",
+        "english": "It's five minutes to the station by bike.",
         "vocabulary_slugs": [
+          "eki",
+          "jitensha",
+          "go-v",
+          "fun"
+        ]
+      },
+      {
+        "japanese": "誰かが私の自転車に乗って帰りました。",
+        "english": "Someone rode home on my bicycle.",
+        "vocabulary_slugs": [
+          "v-dareka",
           "watashi",
-          "mainichi",
           "jitensha",
-          "gakkou-v",
-          "iku-v"
+          "noru",
+          "kaeru-v"
         ]
       },
       {
-        "japanese": "弟は新しい自転車が欲しいです。",
-        "english": "My younger brother wants a new bicycle.",
+        "japanese": "店の前に自転車を止めないでください。",
+        "english": "Please don't park your bicycle in front of the shop.",
         "vocabulary_slugs": [
-          "otouto",
-          "atarashii-adj",
+          "mise",
+          "mae",
           "jitensha",
-          "hoshii"
-        ]
-      },
-      {
-        "japanese": "公園に自転車がたくさんあります。",
-        "english": "There are a lot of bicycles at the park.",
-        "vocabulary_slugs": [
-          "kouen",
-          "jitensha",
-          "takusan",
-          "aru"
+          "tomeru-stop"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "jiyuu": {
@@ -14869,13 +14874,15 @@
   "kaze-cold": {
     "example_sentences": [
       {
-        "japanese": "彼女は風邪で学校を休みました。",
-        "english": "She was absent from school because of a cold.",
+        "japanese": "風邪を引いたときは、熱いお茶を飲みます。",
+        "english": "When I catch a cold, I drink hot tea.",
         "vocabulary_slugs": [
-          "kanojo",
           "kaze-cold",
-          "gakkou-v",
-          "yasumu"
+          "v-hiku-3",
+          "v-toki",
+          "atsui-obj",
+          "ocha",
+          "nomu-v"
         ]
       },
       {
@@ -14897,9 +14904,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaze-illness": {
@@ -20592,12 +20599,13 @@
   "mimi-v": {
     "example_sentences": [
       {
-        "japanese": "猫の耳を見る。",
-        "english": "I look at the cat's ears.",
+        "japanese": "寒い朝は耳が痛いです。",
+        "english": "My ears hurt on cold mornings.",
         "vocabulary_slugs": [
-          "neko",
+          "samui",
+          "asa",
           "mimi-v",
-          "miru-v"
+          "itai"
         ]
       },
       {
@@ -20620,9 +20628,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "minami-v": {
@@ -24313,12 +24321,13 @@
   "niwa": {
     "example_sentences": [
       {
-        "japanese": "子供は庭で遊びます。",
-        "english": "The kids play in the yard.",
+        "japanese": "夏は庭で晩ご飯を食べます。",
+        "english": "In summer we eat dinner in the garden.",
         "vocabulary_slugs": [
-          "kodomo-v",
+          "natsu",
           "niwa",
-          "asobu"
+          "bangohan",
+          "taberu"
         ]
       },
       {
@@ -24343,9 +24352,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "noboru": {
@@ -65040,6 +65049,247 @@
           "v-kuni",
           "v-juu-3",
           "tsutawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sakubun": {
+    "example_sentences": [
+      {
+        "japanese": "作文は金曜日に出してください。",
+        "english": "Please hand in your essay on Friday.",
+        "vocabulary_slugs": [
+          "v-sakubun",
+          "kinyoubi",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "家族の作文を書いて、みんなの前で読みました。",
+        "english": "I wrote an essay about my family and read it in front of everyone.",
+        "vocabulary_slugs": [
+          "v-sakubun",
+          "kazoku",
+          "kaku",
+          "minna",
+          "mae",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "作文を書く前に、先生と少し話したいです。",
+        "english": "I'd like to talk with the teacher a little before I write my essay.",
+        "vocabulary_slugs": [
+          "v-sakubun",
+          "kaku",
+          "mae",
+          "sensei",
+          "sukoshi",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hontou": {
+    "example_sentences": [
+      {
+        "japanese": "その話は本当ですか。",
+        "english": "Is that story true?",
+        "vocabulary_slugs": [
+          "sono",
+          "hanashi",
+          "v-hontou"
+        ]
+      },
+      {
+        "japanese": "彼の本当の名前は誰も知りません。",
+        "english": "Nobody knows his real name.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-hontou",
+          "namae",
+          "dare",
+          "shiru"
+        ]
+      },
+      {
+        "japanese": "この部屋は本当に寒いですね。",
+        "english": "This room is really cold, isn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "heya",
+          "v-hontou",
+          "samui"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hajimete": {
+    "example_sentences": [
+      {
+        "japanese": "昨日、初めて着物を着ました。",
+        "english": "I wore a kimono for the first time yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-hajimete",
+          "v-kimono",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "日本は初めてですか。",
+        "english": "Is this your first time in Japan?",
+        "vocabulary_slugs": [
+          "nihon",
+          "v-hajimete"
+        ]
+      },
+      {
+        "japanese": "初めて一人で電車に乗ったとき、少し不安でした。",
+        "english": "The first time I took the train alone, I was a little nervous.",
+        "vocabulary_slugs": [
+          "v-hajimete",
+          "v-hitori",
+          "densha",
+          "noru",
+          "v-toki",
+          "sukoshi",
+          "fuan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-katei": {
+    "example_sentences": [
+      {
+        "japanese": "兄は来年、家庭を持ちます。",
+        "english": "My older brother is going to start a family next year.",
+        "vocabulary_slugs": [
+          "ani",
+          "rainen",
+          "v-katei",
+          "motsu"
+        ]
+      },
+      {
+        "japanese": "このカレーは日本の家庭の味です。",
+        "english": "This curry tastes like Japanese home cooking.",
+        "vocabulary_slugs": [
+          "kono",
+          "karee",
+          "nihon",
+          "v-katei",
+          "v-aji"
+        ]
+      },
+      {
+        "japanese": "アメリカの家庭に一ヶ月住んだことがあります。",
+        "english": "I once lived with an American family for a month.",
+        "vocabulary_slugs": [
+          "v-amerika",
+          "v-katei",
+          "v-ikkagetsu",
+          "sumu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taishikan": {
+    "example_sentences": [
+      {
+        "japanese": "姉はアメリカの大使館で働いています。",
+        "english": "My older sister works at the American embassy.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-amerika",
+          "v-taishikan",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "大使館は月曜日から金曜日までです。",
+        "english": "The embassy is open Monday to Friday.",
+        "vocabulary_slugs": [
+          "v-taishikan",
+          "getsuyoubi",
+          "kinyoubi"
+        ]
+      },
+      {
+        "japanese": "カメラを持って大使館に入ってはいけません。",
+        "english": "You must not enter the embassy with a camera.",
+        "vocabulary_slugs": [
+          "kamera",
+          "motsu",
+          "v-taishikan",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kane-2": {
+    "example_sentences": [
+      {
+        "japanese": "金がないから、今日は何も買わない。",
+        "english": "I've got no money, so I'm not buying anything today.",
+        "vocabulary_slugs": [
+          "v-kane-2",
+          "v-nai-2",
+          "kyou",
+          "nani-mo",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "父は金の話が好きではありません。",
+        "english": "My father doesn't like talking about money.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-kane-2",
+          "hanashi",
+          "suki"
+        ]
+      },
+      {
+        "japanese": "兄は金を借りて、新しい車を買った。",
+        "english": "My older brother borrowed money and bought a new car.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-kane-2",
+          "kariru",
+          "atarashii-adj",
+          "kuruma",
+          "kau-v"
         ]
       }
     ],
