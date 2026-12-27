@@ -1342,11 +1342,12 @@
     }
   },
   "ee": {
-    "meaning_mnemonic": "A friend keeps talking and every few seconds you feed back a low <reading>eh</reading> without really opening your mouth. That bare-minimum <reading>ええ</reading> is a soft, agreeable <vocabulary>yeah</vocabulary>.",
+    "meaning_mnemonic": "You ask your brother if he took the last dumpling, and his full mouth can only say <reading>ehh</reading>. With half the dumpling still sticking out, that <reading>ええ</reading> can only be a <vocabulary form=\"ええ\">yes</vocabulary>.",
+    "description": "A calm, polite way to agree in conversation. In a formal answer, or when someone calls your name, use the standard word for yes instead.",
     "_meta": {
-      "generator_model": "claude-sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "6",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "eiga": {
@@ -14932,6 +14933,59 @@
   },
   "v-zutsuu": {
     "meaning_mnemonic": "Your <kanji form=\"頭\">head</kanji> is a jar of beans, and today you read one page too many. The jar is full, every new bean presses on the sides, and that <kanji form=\"痛\">pain</kanji> is a <vocabulary form=\"頭痛\">headache</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-go-2": {
+    "meaning_mnemonic": "The <kanji form=\"語\">language</kanji> kanji can stand alone as a word, and it still means <vocabulary form=\"語\">language</vocabulary>. Nothing is added and nothing changes.",
+    "description": "On its own, this usually means a single word or term. It means a language mostly when it is joined to the end of a country's name.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-ame": {
+    "meaning_mnemonic": "A lamb normally says 'meh', but a big <vocabulary form=\"あめ\">candy</vocabulary> on its tongue holds its mouth open first. Now every call comes out as <reading>ah, meh</reading>, so the whole farm knows which lamb stole the <reading>あめ</reading>.",
+    "description": "This is the hard kind you suck slowly, not chocolate or sweets in general. The word for rain has the same sounds, but the voice goes up on this one and down on rain.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-yasumi": {
+    "meaning_mnemonic": "The <kanji form=\"休\">rest</kanji> kanji and the word <vocabulary form=\"休み\">rest</vocabulary> share one meaning. When the rest lasts a whole day or more, the same word covers a day off or a holiday.",
+    "reading_mnemonic": "You already know 休 is やす from 休む, so the <vocabulary form=\"休み\">rest</vocabulary> you take is <reading>やすみ</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-natsuyasumi": {
+    "meaning_mnemonic": "In <kanji form=\"夏\">summer</kanji> the ground is too hot to walk to school on. So the whole class stays under a tree to <kanji form=\"休\">rest</kanji> until it cools, and that is <vocabulary form=\"夏休み\">summer vacation</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kieru": {
+    "meaning_mnemonic": "The <kanji form=\"消\">extinguish</kanji> kanji and the word <vocabulary form=\"消える\">to disappear</vocabulary> share one idea, a fire that is gone. Here nobody puts it out, because the light or the fire goes out by itself.",
+    "reading_mnemonic": "The campfire gives one last puff of smoke, and the key in Kiki the tree spirit's hand is gone with it. <reading>Key, air, ooh</reading>, she giggles, because <reading>きえる</reading> means <vocabulary form=\"消える\">to disappear</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-ittai": {
+    "meaning_mnemonic": "You lift the blanket and count nine legs, but only <kanji form=\"一\">one</kanji> <kanji form=\"体\">body</kanji>. All you can shout is what <vocabulary form=\"一体\">on earth</vocabulary> is this.",
+    "description": "It goes with a question word such as what, who or why, and makes the question stronger. It does not contain the word what by itself. Said to a person, it can sound annoyed.",
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "6",
