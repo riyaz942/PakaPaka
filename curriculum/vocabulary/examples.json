@@ -31730,12 +31730,12 @@
   "sodateru": {
     "example_sentences": [
       {
-        "japanese": "叔母は庭で野菜を育てています。",
-        "english": "My aunt grows vegetables in her garden.",
+        "japanese": "祖母は屋上でトマトを育てています。",
+        "english": "My grandmother grows tomatoes on the rooftop.",
         "vocabulary_slugs": [
-          "oba",
-          "niwa",
-          "yasai",
+          "sobo",
+          "v-okujou",
+          "v-tomato",
           "sodateru"
         ]
       },
@@ -31752,21 +31752,22 @@
         ]
       },
       {
-        "japanese": "この猫は赤ちゃんのときから私たちが育てました。",
-        "english": "We've raised this cat since it was a baby.",
+        "japanese": "彼女の仕事は、新しい歌手を育てることです。",
+        "english": "Her job is to develop new singers.",
         "vocabulary_slugs": [
-          "kono",
-          "neko",
-          "akachan",
-          "watashitachi",
-          "sodateru"
+          "kanojo",
+          "shigoto",
+          "atarashii-adj",
+          "v-kashu",
+          "sodateru",
+          "koto"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sodatsu": {
@@ -31796,21 +31797,21 @@
         ]
       },
       {
-        "japanese": "息子はよく食べて、大きく育ちました。",
-        "english": "My son ate well and grew up big.",
+        "japanese": "私はおじいちゃんの歌を聞いて育ちました。",
+        "english": "I grew up listening to my grandpa's songs.",
         "vocabulary_slugs": [
-          "musuko",
-          "yoku",
-          "taberu",
-          "ookii",
+          "watashi",
+          "v-ojiichan",
+          "uta",
+          "kiku-v",
           "sodatsu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sofu": {
@@ -70507,6 +70508,541 @@
           "machi-v",
           "v-akari",
           "v-kieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hiyasu": {
+    "example_sentences": [
+      {
+        "japanese": "ビールはもう冷やしましたか。",
+        "english": "Have you chilled the beer yet?",
+        "vocabulary_slugs": [
+          "biiru",
+          "mou",
+          "v-hiyasu"
+        ]
+      },
+      {
+        "japanese": "熱があるので、頭を冷やして寝ました。",
+        "english": "I had a fever, so I cooled my head and went to sleep.",
+        "vocabulary_slugs": [
+          "netsu",
+          "aru",
+          "atama",
+          "v-hiyasu",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "バナナは冷やさないでください。",
+        "english": "Please don't put the bananas in the fridge.",
+        "vocabulary_slugs": [
+          "v-banana",
+          "v-hiyasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hatasu": {
+    "example_sentences": [
+      {
+        "japanese": "父は長い間の願いを果たして、本を出しました。",
+        "english": "My father fulfilled his long-held wish and published a book.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-nagaiaida",
+          "v-negai",
+          "v-hatasu",
+          "hon",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "大使は大事な仕事を無事に果たしました。",
+        "english": "The ambassador safely accomplished an important job.",
+        "vocabulary_slugs": [
+          "v-taishi",
+          "v-daiji",
+          "shigoto",
+          "v-buji",
+          "v-hatasu"
+        ]
+      },
+      {
+        "japanese": "彼は言ったことをいつも果たす人です。",
+        "english": "He's someone who always follows through on what he says.",
+        "vocabulary_slugs": [
+          "kare",
+          "iu-v",
+          "koto",
+          "itsumo",
+          "v-hatasu",
+          "hito"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyouiku": {
+    "example_sentences": [
+      {
+        "japanese": "子供の教育に、いくら使いましたか。",
+        "english": "How much did you spend on your children's education?",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-kyouiku",
+          "ikura",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "この国では、教育は無料です。",
+        "english": "In this country, education is free.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kuni",
+          "v-kyouiku",
+          "v-muryou"
+        ]
+      },
+      {
+        "japanese": "新しい店員の教育は、明日から始まります。",
+        "english": "Training for the new shop clerks starts tomorrow.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "ten-in",
+          "v-kyouiku",
+          "ashita",
+          "hajimaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ichido": {
+    "example_sentences": [
+      {
+        "japanese": "一度だけ、歌手に会ったことがあります。",
+        "english": "I've met a singer, just once.",
+        "vocabulary_slugs": [
+          "v-ichido",
+          "v-kashu",
+          "au",
+          "koto",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "この薬は週に一度飲んでください。",
+        "english": "Please take this medicine once a week.",
+        "vocabulary_slugs": [
+          "kono",
+          "kusuri",
+          "v-shuu-2",
+          "v-ichido",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "大切な手紙なので、出す前に一度見てください。",
+        "english": "It's an important letter, so please look it over once before I send it.",
+        "vocabulary_slugs": [
+          "taisetsu",
+          "tegami",
+          "dasu",
+          "mae",
+          "v-ichido",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kondo": {
+    "example_sentences": [
+      {
+        "japanese": "今度の休みに、山へ行きませんか。",
+        "english": "Would you like to go to the mountains on our next day off?",
+        "vocabulary_slugs": [
+          "v-kondo",
+          "v-yasumi",
+          "yama-v",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "今度は番号を間違えないでくださいね。",
+        "english": "Don't get the number wrong this time, okay?",
+        "vocabulary_slugs": [
+          "v-kondo",
+          "bangou",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "今度のアパートは駅から近いです。",
+        "english": "This time, my apartment is close to the station.",
+        "vocabulary_slugs": [
+          "v-kondo",
+          "v-apaato",
+          "eki",
+          "chikai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mouichido": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、もう一度ゆっくり言ってください。",
+        "english": "Sorry, could you say that slowly once more?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-mouichido",
+          "yukkuri",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "鍵がない。かばんの中をもう一度見ましょう。",
+        "english": "The key's not here. Let's look in the bag once more.",
+        "vocabulary_slugs": [
+          "kagi",
+          "v-nai-2",
+          "kaban",
+          "naka",
+          "v-mouichido",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "この旅館には、もう一度来たいね。",
+        "english": "I'd love to come back to this inn once more.",
+        "vocabulary_slugs": [
+          "kono",
+          "ryokan",
+          "v-mouichido",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sokudo": {
+    "example_sentences": [
+      {
+        "japanese": "町の中では、車の速度を下げてください。",
+        "english": "Please lower your car's speed in town.",
+        "vocabulary_slugs": [
+          "machi-v",
+          "naka",
+          "kuruma",
+          "v-sokudo",
+          "v-sageru"
+        ]
+      },
+      {
+        "japanese": "台風の速度が遅いので、明日も雨でしょう。",
+        "english": "The typhoon is moving slowly, so it will probably rain tomorrow too.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-sokudo",
+          "osoi",
+          "ashita",
+          "ame-v"
+        ]
+      },
+      {
+        "japanese": "スマホで自転車の速度を計りました。",
+        "english": "I measured my bicycle's speed with my smartphone.",
+        "vocabulary_slugs": [
+          "v-sumaho",
+          "jitensha",
+          "v-sokudo",
+          "v-hakaru-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ichidoni": {
+    "example_sentences": [
+      {
+        "japanese": "バスに五十人が一度に乗りました。",
+        "english": "Fifty people got on the bus all at once.",
+        "vocabulary_slugs": [
+          "basu",
+          "go-v",
+          "juu-v",
+          "nin-counter",
+          "v-ichidoni",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "ケーキを一度に全部食べないでください。",
+        "english": "Please don't eat the whole cake at once.",
+        "vocabulary_slugs": [
+          "keeki",
+          "v-ichidoni",
+          "zenbu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "夜、町の電気が一度に消えました。",
+        "english": "At night, the lights in the town went out all at once.",
+        "vocabulary_slugs": [
+          "yoru",
+          "machi-v",
+          "denki",
+          "v-ichidoni",
+          "v-kieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaigai": {
+    "example_sentences": [
+      {
+        "japanese": "姉は海外の大学で医学を勉強しています。",
+        "english": "My older sister is studying medicine at a university abroad.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-kaigai",
+          "daigaku",
+          "v-igaku",
+          "benkyou-suru"
+        ]
+      },
+      {
+        "japanese": "彼の歌は海外でも人気がある。",
+        "english": "His songs are popular overseas too.",
+        "vocabulary_slugs": [
+          "kare",
+          "uta",
+          "v-kaigai",
+          "v-ninki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "海外に住んだことがありますか。",
+        "english": "Have you ever lived abroad?",
+        "vocabulary_slugs": [
+          "v-kaigai",
+          "sumu",
+          "koto",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hikou": {
+    "example_sentences": [
+      {
+        "japanese": "夜の飛行は初めてだから、少し不安です。",
+        "english": "It's my first night flight, so I'm a little nervous.",
+        "vocabulary_slugs": [
+          "yoru",
+          "v-hikou",
+          "v-hajimete",
+          "sukoshi",
+          "fuan"
+        ]
+      },
+      {
+        "japanese": "アメリカまでの飛行時間は十時間です。",
+        "english": "The flight time to America is ten hours.",
+        "vocabulary_slugs": [
+          "v-amerika",
+          "v-hikou",
+          "jikan",
+          "juu-v"
+        ]
+      },
+      {
+        "japanese": "この飛行機は、今日が最後の飛行です。",
+        "english": "Today is this airplane's last flight.",
+        "vocabulary_slugs": [
+          "kono",
+          "hikouki",
+          "kyou",
+          "saigo",
+          "v-hikou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tobasu": {
+    "example_sentences": [
+      {
+        "japanese": "難しいページは飛ばして読みました。",
+        "english": "I skipped the difficult pages as I read.",
+        "vocabulary_slugs": [
+          "muzukashii",
+          "v-peeji",
+          "v-tobasu",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "男の子が窓から紙の飛行機を飛ばしました。",
+        "english": "A boy flew a paper airplane out of the window.",
+        "vocabulary_slugs": [
+          "otokonoko",
+          "mado",
+          "kami-paper",
+          "hikouki",
+          "v-tobasu"
+        ]
+      },
+      {
+        "japanese": "強い風が、お父さんの傘を飛ばした。",
+        "english": "A strong wind sent Dad's umbrella flying.",
+        "vocabulary_slugs": [
+          "tsuyoi",
+          "kaze-wind",
+          "otousan",
+          "kasa",
+          "v-tobasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tobidasu": {
+    "example_sentences": [
+      {
+        "japanese": "箱の中から小さい犬が飛び出しました。",
+        "english": "A little dog jumped out of the box.",
+        "vocabulary_slugs": [
+          "hako",
+          "naka",
+          "chiisai",
+          "inu",
+          "v-tobidasu"
+        ]
+      },
+      {
+        "japanese": "危ないから、車の前に飛び出してはいけません。",
+        "english": "It's dangerous, so you mustn't run out in front of cars.",
+        "vocabulary_slugs": [
+          "abunai",
+          "kuruma",
+          "mae",
+          "v-tobidasu"
+        ]
+      },
+      {
+        "japanese": "彼は親とけんかをして、家を飛び出した。",
+        "english": "He had a fight with his parents and stormed out of the house.",
+        "vocabulary_slugs": [
+          "kare",
+          "oya",
+          "v-kenka-2",
+          "suru",
+          "ie",
+          "v-tobidasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ho-2": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんは四歩歩いて、座りました。",
+        "english": "The baby walked four steps and sat down.",
+        "vocabulary_slugs": [
+          "akachan",
+          "yon-v",
+          "v-ho-2",
+          "aruku",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "カメラの前の人は、五歩下がってください。",
+        "english": "Would the person in front of the camera please take five steps back?",
+        "vocabulary_slugs": [
+          "kamera",
+          "mae",
+          "hito",
+          "go-v",
+          "v-ho-2",
+          "sagaru"
+        ]
+      },
+      {
+        "japanese": "雨の日は、家から一歩も出たくないです。",
+        "english": "On rainy days, I don't want to take a single step out of the house.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "hi-sun-v",
+          "ie",
+          "ichi-v",
+          "v-ho-2",
+          "deru-v"
         ]
       }
     ],
