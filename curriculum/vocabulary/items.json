@@ -198396,13 +198396,141 @@
       "level": 12
     },
     {
+      "slug": "taoru",
+      "primary_form": "タオル",
+      "meaning": "towel",
+      "word_type": "noun",
+      "reading_composition": "Kana only — the word is written exactly as it is read.",
+      "mnemonic_text": "Borrowed word: taoru.",
+      "sort_order": 1392,
+      "accepted_answers": [
+        {
+          "answer_type": "meaning",
+          "answer_text": "towel",
+          "is_primary": true
+        },
+        {
+          "answer_type": "reading",
+          "answer_text": "タオル"
+        }
+      ],
+      "furigana": "タオル",
+      "meaning_mnemonic": "Stack every dry one from the riverbank into a swaying <reading>tower</reading>, and each 「<reading>タオル</reading>」 you peel off the top is one <vocabulary>towel</vocabulary>.",
+      "_meta": {
+        "generator_model": "claude-sonnet-5",
+        "prompt_version": "6",
+        "review_status": "reviewed"
+      },
+      "example_sentences": [
+        {
+          "japanese": "私はタオルを使いました。",
+          "english": "I used a towel.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "watashi",
+            "taoru",
+            "tsukau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "watashi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "taoru",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "tsukau",
+              "start": 6,
+              "end": 11,
+              "surface_form": "使いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "私[わたし]はタオルを使[つか]いました。"
+        },
+        {
+          "japanese": "母はタオルを二枚買いました。",
+          "english": "My mother bought two towels.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "haha",
+            "taoru",
+            "ni-v",
+            "mai-counter",
+            "kau-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "haha",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "taoru",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 8,
+              "end": 13,
+              "surface_form": "買いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "母[はは]はタオルを二[に]枚[まい]買[か]いました。"
+        },
+        {
+          "japanese": "かばんの中にタオルがあります。",
+          "english": "There is a towel in the bag.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kaban",
+            "naka",
+            "taoru",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kaban",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "naka",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "taoru",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 10,
+              "end": 14,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "かばんの中[なか]にタオルがあります。"
+        }
+      ],
+      "level": 12
+    },
+    {
       "slug": "v-kaku-4",
       "primary_form": "角",
       "meaning": "angle",
       "prompt_group": "角",
       "word_type": "noun",
       "reading_composition": "On'yomi — 角（かく）.",
-      "sort_order": 1392,
+      "sort_order": 1393,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -198536,7 +198664,7 @@
       "meaning": "growth (of a plant)",
       "word_type": "noun",
       "reading_composition": "Jukugo — 生（せい）＋長（ちょう）, each kanji read with its on'yomi.",
-      "sort_order": 1393,
+      "sort_order": 1394,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -198681,193 +198809,6 @@
             }
           ],
           "furigana": "土[つち]が良[よ]いので、トマトの生[せい]長[ちょう]がとても速[はや]いです。"
-        }
-      ],
-      "level": 12
-    },
-    {
-      "slug": "v-kudasu",
-      "primary_form": "下す",
-      "meaning": "to hand down (a ruling) / to give (an order)",
-      "word_type": "godan verb, transitive verb",
-      "conjugation_class": "godan",
-      "transitivity_partner": "v-kudaru",
-      "reading_composition": "Kun'yomi — 下（くだ）＋す.",
-      "sort_order": 1394,
-      "accepted_answers": [
-        {
-          "answer_type": "meaning",
-          "answer_text": "to hand down (a ruling) / to give (an order)",
-          "is_primary": true
-        },
-        {
-          "answer_type": "reading",
-          "answer_text": "くだす"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "to make a decision"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "to issue"
-        },
-        {
-          "answer_type": "meaning",
-          "answer_text": "to draw a conclusion"
-        }
-      ],
-      "furigana": "下[くだ]す",
-      "meaning_mnemonic": "The <kanji form=\"下\">down</kanji> kanji and the word <vocabulary form=\"下す\">to hand down (a ruling)</vocabulary> share one meaning. The す at the end shows that a person does it: a judge in a high seat sends a decision down to you.",
-      "reading_mnemonic": "You already know 下 is 「くだ」 from 下る, where you go down yourself, so when a judge sends a decision down, <vocabulary form=\"下す\">to hand down (a ruling)</vocabulary> is <reading>くだす</reading>.",
-      "description": "The thing you hand down is a decision, such as a ruling, an order or a conclusion. This word is formal, and it does not work for handing someone a book.",
-      "_meta": {
-        "generator_model": "claude-opus-5-6",
-        "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
-      },
-      "example_sentences": [
-        {
-          "japanese": "長い会議の後、部長が下した答えは「計画中止」でした。",
-          "english": "After a long meeting, the department head handed down the final answer: the plan was canceled.",
-          "sort_order": 0,
-          "vocabulary_slugs": [
-            "nagai-adj",
-            "kaigi",
-            "v-ato",
-            "buchou",
-            "v-kudasu",
-            "kotae",
-            "keikaku",
-            "v-chuushi"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "nagai-adj",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kaigi",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "v-ato",
-              "start": 5,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "buchou",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "v-kudasu",
-              "start": 10,
-              "end": 13,
-              "surface_form": "下した",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "kotae",
-              "start": 13,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "keikaku",
-              "start": 17,
-              "end": 19
-            },
-            {
-              "vocabulary_slug": "v-chuushi",
-              "start": 19,
-              "end": 21
-            }
-          ],
-          "furigana": "長[なが]い会[かい]議[ぎ]の後[あと]、部[ぶ]長[ちょう]が下[くだ]した答[こた]えは「計[けい]画[かく]中[ちゅう]止[し]」でした。"
-        },
-        {
-          "japanese": "市長は、まだ最終的な答えを下していません。",
-          "english": "The mayor has not given a final decision yet.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "v-shichou",
-            "mada",
-            "v-saishuu",
-            "kotae",
-            "v-kudasu"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "v-shichou",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "mada",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "v-saishuu",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "kotae",
-              "start": 10,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "v-kudasu",
-              "start": 13,
-              "end": 16,
-              "surface_form": "下して",
-              "inflection": "te"
-            }
-          ],
-          "furigana": "市[し]長[ちょう]は、まだ最[さい]終[しゅう]的[てき]な答[こた]えを下[くだ]していません。"
-        },
-        {
-          "japanese": "最後に答えを下すのは、医者ではなく本人です。",
-          "english": "In the end, it is the patient, not the doctor, who makes the decision.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "saigo",
-            "kotae",
-            "v-kudasu",
-            "isha",
-            "v-honnin"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "saigo",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kotae",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "v-kudasu",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "isha",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "v-honnin",
-              "start": 17,
-              "end": 19
-            }
-          ],
-          "furigana": "最[さい]後[ご]に答[こた]えを下[くだ]すのは、医[い]者[しゃ]ではなく本[ほん]人[にん]です。"
         }
       ],
       "level": 12
@@ -270464,141 +270405,13 @@
       "level": 20
     },
     {
-      "slug": "taoru",
-      "primary_form": "タオル",
-      "meaning": "towel",
-      "word_type": "noun",
-      "reading_composition": "Kana only — the word is written exactly as it is read.",
-      "mnemonic_text": "Borrowed word: taoru.",
-      "sort_order": 2556,
-      "accepted_answers": [
-        {
-          "answer_type": "meaning",
-          "answer_text": "towel",
-          "is_primary": true
-        },
-        {
-          "answer_type": "reading",
-          "answer_text": "タオル"
-        }
-      ],
-      "furigana": "タオル",
-      "meaning_mnemonic": "Stack every dry one from the riverbank into a swaying <reading>tower</reading>, and each 「<reading>タオル</reading>」 you peel off the top is one <vocabulary>towel</vocabulary>.",
-      "_meta": {
-        "generator_model": "claude-sonnet-5",
-        "prompt_version": "6",
-        "review_status": "reviewed"
-      },
-      "example_sentences": [
-        {
-          "japanese": "私はタオルを使いました。",
-          "english": "I used a towel.",
-          "sort_order": 0,
-          "vocabulary_slugs": [
-            "watashi",
-            "taoru",
-            "tsukau"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "watashi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "taoru",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "tsukau",
-              "start": 6,
-              "end": 11,
-              "surface_form": "使いました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "私[わたし]はタオルを使[つか]いました。"
-        },
-        {
-          "japanese": "母はタオルを二枚買いました。",
-          "english": "My mother bought two towels.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "haha",
-            "taoru",
-            "ni-v",
-            "mai-counter",
-            "kau-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "haha",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "taoru",
-              "start": 2,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 8,
-              "end": 13,
-              "surface_form": "買いました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "母[はは]はタオルを二[に]枚[まい]買[か]いました。"
-        },
-        {
-          "japanese": "かばんの中にタオルがあります。",
-          "english": "There is a towel in the bag.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "kaban",
-            "naka",
-            "taoru",
-            "aru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kaban",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "naka",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "taoru",
-              "start": 6,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 10,
-              "end": 14,
-              "surface_form": "あります",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "かばんの中[なか]にタオルがあります。"
-        }
-      ],
-      "level": 20
-    },
-    {
       "slug": "yagate",
       "primary_form": "やがて",
       "meaning": "soon / before long",
       "word_type": "adverb",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Before long it will happen: yagate.",
-      "sort_order": 2557,
+      "sort_order": 2556,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -270750,7 +270563,7 @@
       "meaning": "institution / graduate school",
       "word_type": "suffix",
       "reading_composition": "On'yomi — 院（いん）.",
-      "sort_order": 2558,
+      "sort_order": 2557,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -270776,7 +270589,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Borrowed word: toranpu.",
-      "sort_order": 2559,
+      "sort_order": 2558,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -270957,7 +270770,7 @@
       "conjugation_class": "adj-na",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "'My own way' repeated: selfish.",
-      "sort_order": 2560,
+      "sort_order": 2559,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -271123,7 +270936,7 @@
       "word_type": "adverb",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Whenever it may be: itsu demo.",
-      "sort_order": 2561,
+      "sort_order": 2560,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -271268,7 +271081,7 @@
       "word_type": "adjectival",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "こう (like this) + いう (say): this kind.",
-      "sort_order": 2562,
+      "sort_order": 2561,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -271450,7 +271263,7 @@
       "word_type": "noun",
       "reading_composition": "Kana only — the word is written exactly as it is read.",
       "mnemonic_text": "Buckwheat noodles: soba.",
-      "sort_order": 2563,
+      "sort_order": 2562,
       "accepted_answers": [
         {
           "answer_type": "meaning",
@@ -271599,6 +271412,193 @@
             }
           ],
           "furigana": "姉[あね]の趣[しゅ]味[み]は、そばを自[じ]分[ぶん]で作[つく]ることです。"
+        }
+      ],
+      "level": 20
+    },
+    {
+      "slug": "v-kudasu",
+      "primary_form": "下す",
+      "meaning": "to hand down (a ruling) / to give (an order)",
+      "word_type": "godan verb, transitive verb",
+      "conjugation_class": "godan",
+      "transitivity_partner": "v-kudaru",
+      "reading_composition": "Kun'yomi — 下（くだ）＋す.",
+      "sort_order": 2563,
+      "accepted_answers": [
+        {
+          "answer_type": "meaning",
+          "answer_text": "to hand down (a ruling) / to give (an order)",
+          "is_primary": true
+        },
+        {
+          "answer_type": "reading",
+          "answer_text": "くだす"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "to make a decision"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "to issue"
+        },
+        {
+          "answer_type": "meaning",
+          "answer_text": "to draw a conclusion"
+        }
+      ],
+      "furigana": "下[くだ]す",
+      "meaning_mnemonic": "The <kanji form=\"下\">down</kanji> kanji and the word <vocabulary form=\"下す\">to hand down (a ruling)</vocabulary> share one meaning. The す at the end shows that a person does it: a judge in a high seat sends a decision down to you.",
+      "reading_mnemonic": "You already know 下 is 「くだ」 from 下る, where you go down yourself, so when a judge sends a decision down, <vocabulary form=\"下す\">to hand down (a ruling)</vocabulary> is <reading>くだす</reading>.",
+      "description": "The thing you hand down is a decision, such as a ruling, an order or a conclusion. This word is formal, and it does not work for handing someone a book.",
+      "_meta": {
+        "generator_model": "claude-opus-5-6",
+        "prompt_version": "6",
+        "review_status": "draft"
+      },
+      "example_sentences": [
+        {
+          "japanese": "長い会議の後、部長は計画中止の決断を下しました。",
+          "english": "After a long meeting, the department head decided to cancel the project.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "nagai-adj",
+            "kaigi",
+            "v-ato",
+            "buchou",
+            "keikaku",
+            "v-chuushi",
+            "v-ketsudan",
+            "v-kudasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nagai-adj",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kaigi",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-ato",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "buchou",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "keikaku",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-chuushi",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "v-ketsudan",
+              "start": 15,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "v-kudasu",
+              "start": 18,
+              "end": 23,
+              "surface_form": "下しました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "長[なが]い会[かい]議[ぎ]の後[あと]、部[ぶ]長[ちょう]は計[けい]画[かく]中[ちゅう]止[し]の決[けつ]断[だん]を下[くだ]しました。"
+        },
+        {
+          "japanese": "市長はまだ最終的な決断を下していません。",
+          "english": "The mayor hasn't made a final decision yet.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-shichou",
+            "mada",
+            "v-saishuu",
+            "v-ketsudan",
+            "v-kudasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-shichou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mada",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-saishuu",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-ketsudan",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-kudasu",
+              "start": 12,
+              "end": 15,
+              "surface_form": "下して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "市[し]長[ちょう]はまだ最[さい]終[しゅう]的[てき]な決[けつ]断[だん]を下[くだ]していません。"
+        },
+        {
+          "japanese": "最後に決断を下すのは、医者ですか、本人ですか。",
+          "english": "Who makes the final decision, the doctor or the patient?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "saigo",
+            "v-ketsudan",
+            "v-kudasu",
+            "isha",
+            "v-honnin"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "saigo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-ketsudan",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-kudasu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "isha",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-honnin",
+              "start": 17,
+              "end": 19
+            }
+          ],
+          "furigana": "最[さい]後[ご]に決[けつ]断[だん]を下[くだ]すのは、医[い]者[しゃ]ですか、本[ほん]人[にん]ですか。"
         }
       ],
       "level": 20

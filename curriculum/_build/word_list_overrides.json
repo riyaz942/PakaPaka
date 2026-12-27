@@ -32,6 +32,8 @@
   "ちょうだい(ちょうだい)": 1430230
 },
 "places": {
+  "タオル(タオル)": {"level": 12, "why": "The reviewed examples use only words and grammar taught by level 12. This keeps the level full when 下す waits for 決断."},
+  "下す(くだす)": {"level": 20, "why": "Keep 下す in the first 20 levels, where 決断を下す can be taught."},
   "小学生(しょうがくせい)": {"level": 16, "why": "an everyday word: the place that it had before was only a free slot, and the longer list filled that slot"},
   "毎(まい)": {"level": 19, "why": "an everyday word: the place that it had before was only a free slot, and the longer list filled that slot"},
   "祝日(しゅくじつ)": {"level": 21, "why": "an everyday word: the place that it had before was only a free slot, and the longer list filled that slot"},
@@ -184,6 +186,7 @@
   "二階": "a meaning of its own: upstairs"
 },
 "wait": {
+  "下す(くだす)": {"level": 20, "why": "Teach 決断 (level 18) before 決断を下す. At level 12 the generator repeatedly paired 下す with 答え instead."},
   "やる(やる)": {"level": 6, "why": "casual \"to do\": する comes first (level 2)"},
   "たち(たち)": {"level": 4, "why": "suffix: 私たち (level 3) teaches it"},
   "ああ(ああ)": {"level": 4, "why": "comes with こう / そう / ああ and こんな (level 4)"},

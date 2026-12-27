@@ -78263,36 +78263,36 @@
   "v-kudasu": {
     "example_sentences": [
       {
-        "japanese": "長い会議の後、部長が下した答えは「計画中止」でした。",
-        "english": "After a long meeting, the department head handed down the final answer: the plan was canceled.",
+        "japanese": "長い会議の後、部長は計画中止の決断を下しました。",
+        "english": "After a long meeting, the department head decided to cancel the project.",
         "vocabulary_slugs": [
           "nagai-adj",
           "kaigi",
           "v-ato",
           "buchou",
-          "v-kudasu",
-          "kotae",
           "keikaku",
-          "v-chuushi"
-        ]
-      },
-      {
-        "japanese": "市長は、まだ最終的な答えを下していません。",
-        "english": "The mayor has not given a final decision yet.",
-        "vocabulary_slugs": [
-          "v-shichou",
-          "mada",
-          "v-saishuu",
-          "kotae",
+          "v-chuushi",
+          "v-ketsudan",
           "v-kudasu"
         ]
       },
       {
-        "japanese": "最後に答えを下すのは、医者ではなく本人です。",
-        "english": "In the end, it is the patient, not the doctor, who makes the decision.",
+        "japanese": "市長はまだ最終的な決断を下していません。",
+        "english": "The mayor hasn't made a final decision yet.",
+        "vocabulary_slugs": [
+          "v-shichou",
+          "mada",
+          "v-saishuu",
+          "v-ketsudan",
+          "v-kudasu"
+        ]
+      },
+      {
+        "japanese": "最後に決断を下すのは、医者ですか、本人ですか。",
+        "english": "Who makes the final decision, the doctor or the patient?",
         "vocabulary_slugs": [
           "saigo",
-          "kotae",
+          "v-ketsudan",
           "v-kudasu",
           "isha",
           "v-honnin"
@@ -78300,7 +78300,7 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-6",
+      "generator_model": "gpt-6 (Codex)",
       "prompt_version": "1",
       "review_status": "draft"
     }
