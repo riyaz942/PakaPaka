@@ -6331,38 +6331,40 @@
   "gakusha": {
     "example_sentences": [
       {
-        "japanese": "彼は有名な学者です。",
-        "english": "He is a famous scholar.",
+        "japanese": "学者も間違えますよ。",
+        "english": "Scholars make mistakes too, you know.",
         "vocabulary_slugs": [
-          "kare",
-          "yuumei",
-          "gakusha"
+          "gakusha",
+          "machigaeru"
         ]
       },
       {
-        "japanese": "その学者は歴史を教えています。",
-        "english": "That scholar teaches history.",
+        "japanese": "あの学者は、動物の本を書いています。",
+        "english": "That scholar writes books about animals.",
         "vocabulary_slugs": [
-          "sono",
+          "ano",
           "gakusha",
-          "rekishi",
-          "oshieru"
+          "doubutsu",
+          "hon",
+          "kaku"
         ]
       },
       {
-        "japanese": "学者になるのは難しいです。",
-        "english": "Becoming a scholar is difficult.",
+        "japanese": "昨日、大学で日本の学者と話しました。",
+        "english": "Yesterday I spoke with a Japanese scholar at the university.",
         "vocabulary_slugs": [
+          "kinou",
+          "daigaku",
+          "nihon",
           "gakusha",
-          "naru-become",
-          "muzukashii"
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ganbaru": {
@@ -43386,41 +43388,41 @@
   "ichiji": {
     "example_sentences": [
       {
-        "japanese": "台風で電車が一時止まりました。",
-        "english": "The trains stopped for a time because of the typhoon.",
+        "japanese": "父は一時、アメリカで働いていました。",
+        "english": "My father worked in America for a time.",
         "vocabulary_slugs": [
-          "taifuu",
-          "densha",
+          "chichi",
           "ichiji",
-          "tomaru"
+          "v-amerika",
+          "hataraku"
         ]
       },
       {
-        "japanese": "熱は一時下がりましたが、また上がりました。",
-        "english": "The fever went down for a while, but then it went up again.",
+        "japanese": "一時の気分で会社をやめてはいけません。",
+        "english": "You mustn't quit your job over a passing mood.",
         "vocabulary_slugs": [
-          "netsu",
           "ichiji",
-          "sagaru",
-          "mata",
-          "agaru"
+          "kibun",
+          "kaisha",
+          "v-yameru"
         ]
       },
       {
-        "japanese": "荷物を一時ここに置いてもいいですか。",
-        "english": "May I leave my bags here for a little while?",
+        "japanese": "赤ちゃんが生まれてから、うちは一時大変でした。",
+        "english": "Things were hectic at our house for a while after the baby was born.",
         "vocabulary_slugs": [
-          "nimotsu",
+          "akachan",
+          "umareru",
+          "uchi",
           "ichiji",
-          "koko",
-          "oku"
+          "taihen"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "touzen": {
@@ -56251,6 +56253,323 @@
           "ni-v",
           "v-amerika",
           "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitotachi": {
+    "example_sentences": [
+      {
+        "japanese": "会社の人たちと昼ご飯を食べました。",
+        "english": "I had lunch with the people from work.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "v-hitotachi",
+          "hirugohan",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "店の外の人たちは、何をしているんですか。",
+        "english": "What are those people outside the shop doing?",
+        "vocabulary_slugs": [
+          "mise",
+          "soto",
+          "v-hitotachi",
+          "nani",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "あの赤い上着の人たちは駅員ですか。",
+        "english": "Are those people in the red jackets station staff?",
+        "vocabulary_slugs": [
+          "ano",
+          "akai",
+          "v-uwagi",
+          "v-hitotachi",
+          "ekiin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sei-9": {
+    "example_sentences": [
+      {
+        "japanese": "この物語は、一人の女の生を語っています。",
+        "english": "This story tells of one woman's life.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "v-hitori",
+          "v-onna",
+          "v-sei-9",
+          "v-kataru"
+        ]
+      },
+      {
+        "japanese": "人間の生は、いつ始まるのですか。",
+        "english": "When does a human life begin?",
+        "vocabulary_slugs": [
+          "v-ningen",
+          "v-sei-9",
+          "itsu",
+          "hajimaru"
+        ]
+      },
+      {
+        "japanese": "小さな動物の生も大切です。",
+        "english": "The life of a small animal matters too.",
+        "vocabulary_slugs": [
+          "v-chiisana",
+          "doubutsu",
+          "v-sei-9",
+          "taisetsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shuu-2": {
+    "example_sentences": [
+      {
+        "japanese": "週に二日、プールへ行きます。",
+        "english": "I go to the pool two days a week.",
+        "vocabulary_slugs": [
+          "v-shuu-2",
+          "futsuka",
+          "v-puuru",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "ごめんなさい、その週はだめです。",
+        "english": "Sorry, that week's no good for me.",
+        "vocabulary_slugs": [
+          "gomennasai",
+          "sono",
+          "v-shuu-2",
+          "v-dame"
+        ]
+      },
+      {
+        "japanese": "週の半分は、外で晩ご飯を食べます。",
+        "english": "I eat dinner out half the week.",
+        "vocabulary_slugs": [
+          "v-shuu-2",
+          "hanbun",
+          "soto",
+          "bangohan",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hazureru": {
+    "example_sentences": [
+      {
+        "japanese": "シャツのボタンが外れていますよ。",
+        "english": "Your shirt button has come undone.",
+        "vocabulary_slugs": [
+          "shatsu",
+          "v-botan",
+          "v-hazureru"
+        ]
+      },
+      {
+        "japanese": "台所の窓が風で外れました。",
+        "english": "The kitchen window came off in the wind.",
+        "vocabulary_slugs": [
+          "daidokoro",
+          "mado",
+          "kaze-wind",
+          "v-hazureru"
+        ]
+      },
+      {
+        "japanese": "祖父の歯は、食事の時に外れます。",
+        "english": "My grandfather's false teeth come out when he eats.",
+        "vocabulary_slugs": [
+          "sofu",
+          "ha-tooth",
+          "shokuji",
+          "v-toki",
+          "v-hazureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-akari": {
+    "example_sentences": [
+      {
+        "japanese": "トイレの明かりが切れています。",
+        "english": "The light in the restroom has burned out.",
+        "vocabulary_slugs": [
+          "toire",
+          "v-akari",
+          "v-kireru"
+        ]
+      },
+      {
+        "japanese": "外の明かりで手紙を読みました。",
+        "english": "I read the letter by the light from outside.",
+        "vocabulary_slugs": [
+          "soto",
+          "v-akari",
+          "tegami",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "ベッドの明かりをつけてもいいですか。",
+        "english": "May I turn on the bedside light?",
+        "vocabulary_slugs": [
+          "beddo",
+          "v-akari",
+          "tsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ugoki": {
+    "example_sentences": [
+      {
+        "japanese": "先生の手の動きを見てください。",
+        "english": "Please watch the teacher's hand movements.",
+        "vocabulary_slugs": [
+          "sensei",
+          "te-v",
+          "v-ugoki",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "今朝は体の動きが重いです。",
+        "english": "My body feels sluggish this morning.",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "karada",
+          "v-ugoki",
+          "omoi"
+        ]
+      },
+      {
+        "japanese": "台風の動きが変わりましたよ。",
+        "english": "The typhoon has changed course.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-ugoki",
+          "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ninki": {
+    "example_sentences": [
+      {
+        "japanese": "このりんごは甘いので、人気があります。",
+        "english": "These apples are popular because they're sweet.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ringo",
+          "amai",
+          "v-ninki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "人気の店ですから、先に電話しましょう。",
+        "english": "It's a popular place, so let's call ahead.",
+        "vocabulary_slugs": [
+          "v-ninki",
+          "mise",
+          "v-sakini",
+          "denwa",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "今年はどんな靴が人気ですか。",
+        "english": "What kind of shoes are popular this year?",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "donna",
+          "kutsu",
+          "v-ninki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fuu-2": {
+    "example_sentences": [
+      {
+        "japanese": "今日の出来事を物語風に書いてください。",
+        "english": "Please write about what happened today in the manner of a story.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-dekigoto",
+          "v-monogatari",
+          "v-fuu-2",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "おばあさん、今風の上着ですね。",
+        "english": "Grandma, what a modern-looking jacket!",
+        "vocabulary_slugs": [
+          "obaasan",
+          "ima",
+          "v-fuu-2",
+          "v-uwagi"
+        ]
+      },
+      {
+        "japanese": "お茶を日本風に飲みましょう。",
+        "english": "Let's drink our tea the Japanese way.",
+        "vocabulary_slugs": [
+          "ocha",
+          "nihon",
+          "v-fuu-2",
+          "nomu-v"
         ]
       }
     ],
