@@ -917,43 +917,43 @@
   "anzen": {
     "example_sentences": [
       {
-        "japanese": "この橋は古いですが、まだ安全です。",
-        "english": "This bridge is old, but it's still safe.",
+        "japanese": "ここの水は安全ですから、飲んでもいいですよ。",
+        "english": "The water here is safe, so you can drink it.",
         "vocabulary_slugs": [
-          "kono",
-          "hashi-bridge",
-          "furui-adj",
-          "mada",
-          "anzen"
-        ]
-      },
-      {
-        "japanese": "子供が公園の安全な場所で遊んでいます。",
-        "english": "The kids are playing in a safe spot in the park.",
-        "vocabulary_slugs": [
-          "kodomo-v",
-          "kouen",
+          "koko",
+          "mizu",
           "anzen",
-          "basho",
-          "asobu"
+          "nomu-v",
+          "ii"
         ]
       },
       {
-        "japanese": "雪の日は、ゆっくり運転したほうが安全ですよ。",
-        "english": "On snowy days, it's safer to drive slowly.",
+        "japanese": "台風が近づいているので、安全な所にいてください。",
+        "english": "A typhoon is coming, so please stay somewhere safe.",
         "vocabulary_slugs": [
-          "yuki",
-          "hi-sun-v",
-          "yukkuri",
-          "unten-suru",
-          "anzen"
+          "taifuu",
+          "v-chikazuku",
+          "anzen",
+          "tokoro",
+          "iru-exist",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "プールでは、子供たちの安全が大事です。",
+        "english": "At the pool, the children's safety is important.",
+        "vocabulary_slugs": [
+          "v-puuru",
+          "v-kodomotachi",
+          "anzen",
+          "v-daiji"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ao-color": {
@@ -25777,38 +25777,40 @@
   "omou": {
     "example_sentences": [
       {
-        "japanese": "明日行くと思う。",
-        "english": "I think I'll go tomorrow.",
-        "vocabulary_slugs": [
-          "ashita",
-          "iku-v",
-          "omou"
-        ]
-      },
-      {
-        "japanese": "この料理はおいしいと思う。",
-        "english": "I think this dish is delicious.",
+        "japanese": "このネクタイをどう思いますか。",
+        "english": "What do you think of this tie?",
         "vocabulary_slugs": [
           "kono",
-          "ryouri",
-          "oishii",
+          "nekutai",
+          "dou",
           "omou"
         ]
       },
       {
-        "japanese": "彼女は来ないと思う。",
-        "english": "I don't think she'll come.",
+        "japanese": "うん、私もそう思う。",
+        "english": "Yeah, I think so too.",
         "vocabulary_slugs": [
-          "kanojo",
-          "kuru-v",
+          "v-un-2",
+          "watashi",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "店に誰もいないので、変に思いました。",
+        "english": "There was nobody in the shop, so I thought it was strange.",
+        "vocabulary_slugs": [
+          "mise",
+          "dare",
+          "iru-exist",
+          "v-hen-2",
           "omou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "onaji": {
@@ -34314,40 +34316,43 @@
   "tetsudau": {
     "example_sentences": [
       {
-        "japanese": "母は忙しいので、私は料理を手伝いました。",
-        "english": "My mother was busy, so I helped with the cooking.",
+        "japanese": "このテーブルは重いので、ちょっと手伝ってください。",
+        "english": "This table is heavy, so please give me a hand.",
         "vocabulary_slugs": [
-          "haha",
-          "isogashii",
-          "watashi",
-          "ryouri",
-          "tetsudau"
-        ]
-      },
-      {
-        "japanese": "弟の宿題を手伝ってください。",
-        "english": "Please help my younger brother with his homework.",
-        "vocabulary_slugs": [
-          "otouto",
-          "shukudai",
-          "tetsudau"
-        ]
-      },
-      {
-        "japanese": "友達が掃除を手伝ってくれました。",
-        "english": "My friend helped me clean.",
-        "vocabulary_slugs": [
-          "tomodachi",
-          "souji-suru",
+          "kono",
+          "teeburu",
+          "omoi",
+          "chotto",
           "tetsudau",
-          "kureru"
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "ママ、私もカレーを作るのを手伝いたい。",
+        "english": "Mom, I want to help make the curry too.",
+        "vocabulary_slugs": [
+          "v-mama",
+          "watashi",
+          "karee",
+          "tsukuru",
+          "tetsudau"
+        ]
+      },
+      {
+        "japanese": "日曜日は、叔父の店を手伝っています。",
+        "english": "On Sundays, I help out at my uncle's shop.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "oji",
+          "mise",
+          "tetsudau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tobu": {
@@ -34832,28 +34837,30 @@
         ]
       },
       {
-        "japanese": "ここに車を止めてください。",
-        "english": "Please stop the car here.",
+        "japanese": "駅員がボタンで電車を止めました。",
+        "english": "The station attendant stopped the train with a button.",
         "vocabulary_slugs": [
-          "koko",
-          "kuruma",
+          "ekiin",
+          "v-botan",
+          "densha",
           "tomeru-stop"
         ]
       },
       {
-        "japanese": "父はお酒を止めるつもりだ。",
-        "english": "My father intends to quit drinking.",
+        "japanese": "シャワーの水を止めてください。",
+        "english": "Please turn off the shower.",
         "vocabulary_slugs": [
-          "chichi",
-          "osake",
-          "tomeru-stop"
+          "v-shawaa",
+          "mizu",
+          "tomeru-stop",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tomodachi": {
@@ -35972,44 +35979,42 @@
   "tsutawaru": {
     "example_sentences": [
       {
-        "japanese": "私の気持ちは彼女に伝わったと思います。",
-        "english": "I think my feelings got through to her.",
+        "japanese": "日本語が下手なので、気持ちが伝わりません。",
+        "english": "My Japanese is bad, so I can't get my feelings across.",
         "vocabulary_slugs": [
-          "watashi",
+          "nihongo",
+          "heta",
           "kimochi",
-          "kanojo",
-          "tsutawaru",
-          "omou"
-        ]
-      },
-      {
-        "japanese": "英語で話したのに、意味が全然伝わらなかった。",
-        "english": "I spoke in English, but the meaning didn't come across at all.",
-        "vocabulary_slugs": [
-          "eigo",
-          "hanasu-v",
-          "imi",
-          "zenzen",
           "tsutawaru"
         ]
       },
       {
-        "japanese": "この町の伝統は親から子供に伝わります。",
-        "english": "In this town, traditions are passed down from parents to children.",
+        "japanese": "そのニュースは、一晩で全国に伝わった。",
+        "english": "The news spread across the whole country in one night.",
+        "vocabulary_slugs": [
+          "sono",
+          "nyuusu",
+          "v-hitoban",
+          "v-zenkoku",
+          "tsutawaru"
+        ]
+      },
+      {
+        "japanese": "この国には、色々な物語が伝わっている。",
+        "english": "Many different stories have been passed down in this country.",
         "vocabulary_slugs": [
           "kono",
-          "machi-v",
-          "dentou",
-          "oya",
-          "kodomo-v",
+          "v-kuni",
+          "iroiro",
+          "v-monogatari",
           "tsutawaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsuyoi": {
@@ -60220,6 +60225,173 @@
           "oba",
           "kodomo-v",
           "umareru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yamu": {
+    "example_sentences": [
+      {
+        "japanese": "風が止んだから、プールに行きませんか。",
+        "english": "The wind has died down, so do you want to go to the pool?",
+        "vocabulary_slugs": [
+          "kaze-wind",
+          "v-yamu",
+          "v-puuru",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "歯の痛みが止まないので、歯医者に行きます。",
+        "english": "My toothache won't stop, so I'm going to the dentist.",
+        "vocabulary_slugs": [
+          "ha-tooth",
+          "v-itami",
+          "v-yamu",
+          "v-haisha-2",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "台風の風は、夜明けの前に止んだ。",
+        "english": "The typhoon winds stopped before dawn.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "kaze-wind",
+          "v-yoake",
+          "mae",
+          "v-yamu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konomi": {
+    "example_sentences": [
+      {
+        "japanese": "好みの色はどれですか。",
+        "english": "Which color do you like best?",
+        "vocabulary_slugs": [
+          "v-konomi",
+          "iro",
+          "dore"
+        ]
+      },
+      {
+        "japanese": "兄と私は、カレーの好みが違います。",
+        "english": "My older brother and I like different kinds of curry.",
+        "vocabulary_slugs": [
+          "ani",
+          "watashi",
+          "karee",
+          "v-konomi",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "叔母の好みを聞いてから、セーターを買いに行く。",
+        "english": "I'll ask my aunt what she likes, then go and buy the sweater.",
+        "vocabulary_slugs": [
+          "oba",
+          "v-konomi",
+          "kiku-v",
+          "seetaa",
+          "kau-v",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konomu": {
+    "example_sentences": [
+      {
+        "japanese": "この生き物は、明るい所を好まない。",
+        "english": "This creature doesn't like bright places.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ikimono",
+          "akarui",
+          "tokoro",
+          "v-konomu"
+        ]
+      },
+      {
+        "japanese": "祖父は甘い物を好んで食べます。",
+        "english": "My grandfather loves eating sweet things.",
+        "vocabulary_slugs": [
+          "sofu",
+          "amai",
+          "mono",
+          "v-konomu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "あの作家は、夜に書くのを好みました。",
+        "english": "That author preferred to write at night.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-sakka",
+          "yoru",
+          "kaku",
+          "v-konomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tetsudai": {
+    "example_sentences": [
+      {
+        "japanese": "弟は台所の手伝いをしてから、テレビを見ます。",
+        "english": "My younger brother helps in the kitchen, and then he watches TV.",
+        "vocabulary_slugs": [
+          "otouto",
+          "daidokoro",
+          "v-tetsudai",
+          "suru",
+          "terebi",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "パーティーの手伝いがほしいので、友達に電話をかけた。",
+        "english": "I wanted some help with the party, so I called a friend.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "v-tetsudai",
+          "tomodachi",
+          "denwa",
+          "kakeru-call"
+        ]
+      },
+      {
+        "japanese": "昨日は朝から、祖父の手伝いで大変でした。",
+        "english": "Yesterday was tough: I was helping my grandfather from the morning on.",
+        "vocabulary_slugs": [
+          "kinou",
+          "asa",
+          "sofu",
+          "v-tetsudai",
+          "taihen"
         ]
       }
     ],
