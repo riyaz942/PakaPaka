@@ -5446,28 +5446,30 @@
         ]
       },
       {
-        "japanese": "フォークをテーブルに置きました。",
-        "english": "I put the fork on the table.",
+        "japanese": "りんごを切ってから、フォークで食べました。",
+        "english": "I cut up the apple, then ate it with a fork.",
         "vocabulary_slugs": [
+          "v-ringo",
+          "kiru-cut",
           "fooku",
-          "teeburu",
-          "oku"
+          "taberu"
         ]
       },
       {
-        "japanese": "そのフォークは古いです。",
-        "english": "That fork is old.",
+        "japanese": "赤ちゃんの小さいフォークはどこですか。",
+        "english": "Where's the baby's little fork?",
         "vocabulary_slugs": [
+          "akachan",
+          "chiisai",
           "fooku",
-          "sono",
-          "furui-adj"
+          "doko"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "fuan": {
@@ -14079,25 +14081,23 @@
   "karee": {
     "example_sentences": [
       {
-        "japanese": "母のカレーは、あまり辛くないです。",
-        "english": "My mom's curry isn't very spicy.",
+        "japanese": "みんな、カレーができましたよ。",
+        "english": "Everyone, the curry's ready!",
         "vocabulary_slugs": [
-          "haha",
+          "minna",
           "karee",
-          "amari",
-          "karai"
+          "dekiru"
         ]
       },
       {
-        "japanese": "カレーは次の日のほうがおいしいと思う。",
-        "english": "I think curry tastes better the next day.",
+        "japanese": "兄は毎週、金曜日にカレーを食べます。",
+        "english": "My older brother has curry every Friday.",
         "vocabulary_slugs": [
+          "ani",
+          "maishuu",
+          "kinyoubi",
           "karee",
-          "tsugi",
-          "hi-sun-v",
-          "hou",
-          "oishii",
-          "omou"
+          "taberu"
         ]
       },
       {
@@ -14112,9 +14112,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kariru": {
@@ -23533,29 +23533,31 @@
         ]
       },
       {
-        "japanese": "暑いので、ネクタイを取ってもいいですよ。",
-        "english": "It's hot, so feel free to take off your tie.",
+        "japanese": "明日は会社でネクタイをしなければならない。",
+        "english": "I have to wear a tie at work tomorrow.",
         "vocabulary_slugs": [
-          "atsui-hot",
+          "ashita",
+          "kaisha",
           "nekutai",
-          "toru"
+          "suru"
         ]
       },
       {
-        "japanese": "息子のネクタイが曲がっていたので、直してあげた。",
-        "english": "My son's tie was crooked, so I straightened it for him.",
+        "japanese": "部長、今日のネクタイはすごい色ですね。",
+        "english": "That's quite a color for a tie today, boss.",
         "vocabulary_slugs": [
-          "musuko",
+          "buchou",
+          "kyou",
           "nekutai",
-          "magaru",
-          "naosu"
+          "sugoi",
+          "iro"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nen-year": {
@@ -40504,44 +40506,40 @@
   "gitaa": {
     "example_sentences": [
       {
-        "japanese": "ギターを持って、公園で歌っている青年がいました。",
-        "english": "There was a young man in the park, singing with a guitar.",
+        "japanese": "姉は大学でギターを始めました。",
+        "english": "My older sister took up the guitar at university.",
         "vocabulary_slugs": [
+          "ane",
+          "daigaku",
           "gitaa",
-          "motsu",
-          "kouen",
-          "utau",
-          "seinen",
-          "iru-exist"
+          "hajimeru"
         ]
       },
       {
-        "japanese": "夜は静かにしなければならないので、ギターは昼だけにしてください。",
-        "english": "We have to keep quiet at night, so please only play the guitar during the day.",
+        "japanese": "タクシーにギターを乗せてもいいですか。",
+        "english": "Is it okay to put my guitar in the taxi?",
         "vocabulary_slugs": [
-          "yoru",
-          "shizuka",
+          "takushii",
           "gitaa",
-          "hiru",
-          "suru"
+          "v-noseru",
+          "ii"
         ]
       },
       {
-        "japanese": "このギターは軽いので、子供にも使いやすいです。",
-        "english": "This guitar is light, so it's easy even for kids to use.",
+        "japanese": "うるさいから、ギターをやめてください。",
+        "english": "It's noisy, so please stop playing the guitar.",
         "vocabulary_slugs": [
-          "kono",
+          "v-urusai",
           "gitaa",
-          "karui",
-          "kodomo-v",
-          "tsukau"
+          "v-yameru",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shourai-no-yume": {
@@ -57660,6 +57658,247 @@
           "chikaku",
           "mise",
           "v-yaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bataa": {
+    "example_sentences": [
+      {
+        "japanese": "バターがないので、スーパーへ行きます。",
+        "english": "We're out of butter, so I'm going to the supermarket.",
+        "vocabulary_slugs": [
+          "v-bataa",
+          "v-nai-2",
+          "suupaa",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "ナイフでバターを半分に切りました。",
+        "english": "I cut the butter in half with a knife.",
+        "vocabulary_slugs": [
+          "naifu",
+          "v-bataa",
+          "hanbun",
+          "kiru-cut"
+        ]
+      },
+      {
+        "japanese": "この料理は、バターを使わなくてもいいです。",
+        "english": "You don't have to use butter in this dish.",
+        "vocabulary_slugs": [
+          "kono",
+          "ryouri",
+          "v-bataa",
+          "tsukau",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-obasan": {
+    "example_sentences": [
+      {
+        "japanese": "日曜日に、おばさんのうちへ行きます。",
+        "english": "I'm going to my aunt's place on Sunday.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "v-obasan",
+          "uchi",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "このかばんは、アメリカのおばさんからもらいました。",
+        "english": "I got this bag from my aunt in America.",
+        "vocabulary_slugs": [
+          "kono",
+          "kaban",
+          "v-amerika",
+          "v-obasan",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "あの店のおばさんは、みんなに親切です。",
+        "english": "The lady at that shop is kind to everyone.",
+        "vocabulary_slugs": [
+          "ano",
+          "mise",
+          "v-obasan",
+          "minna",
+          "shinsetsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-firumu": {
+    "example_sentences": [
+      {
+        "japanese": "友達のカメラはフィルムカメラです。",
+        "english": "My friend's camera is a film camera.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "kamera",
+          "v-firumu"
+        ]
+      },
+      {
+        "japanese": "明るい所でフィルムを出さないでください。",
+        "english": "Please don't take the film out in a bright place.",
+        "vocabulary_slugs": [
+          "akarui",
+          "tokoro",
+          "v-firumu",
+          "dasu",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "カメラのフィルムは、どの店にありますか。",
+        "english": "Which shop has camera film?",
+        "vocabulary_slugs": [
+          "kamera",
+          "v-firumu",
+          "dono",
+          "mise",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-rekoodo": {
+    "example_sentences": [
+      {
+        "japanese": "祖父の大切なレコードを聞きました。",
+        "english": "I listened to my grandfather's treasured record.",
+        "vocabulary_slugs": [
+          "sofu",
+          "taisetsu",
+          "v-rekoodo",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "赤いレコードを見たことがありますか。",
+        "english": "Have you ever seen a red record?",
+        "vocabulary_slugs": [
+          "akai",
+          "v-rekoodo",
+          "miru-v",
+          "koto",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "このレコードは一万円ですよ。",
+        "english": "This record is ten thousand yen, you know.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-rekoodo",
+          "ichi-v",
+          "man-v",
+          "en-money"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-macchi": {
+    "example_sentences": [
+      {
+        "japanese": "子供はマッチをつけてはいけませんよ。",
+        "english": "Children mustn't light matches.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-macchi",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "電気がないので、マッチで火をつけました。",
+        "english": "There was no electricity, so I lit a fire with a match.",
+        "vocabulary_slugs": [
+          "denki",
+          "v-nai-2",
+          "v-macchi",
+          "v-hi",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "このホテルのマッチは、箱がかわいいですね。",
+        "english": "This hotel's matches come in such a cute box.",
+        "vocabulary_slugs": [
+          "kono",
+          "hoteru",
+          "v-macchi",
+          "hako",
+          "kawaii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-posuto": {
+    "example_sentences": [
+      {
+        "japanese": "あの赤いポストの近くで会いましょう。",
+        "english": "Let's meet near that red mailbox.",
+        "vocabulary_slugs": [
+          "ano",
+          "akai",
+          "v-posuto",
+          "chikaku",
+          "au"
+        ]
+      },
+      {
+        "japanese": "その箱はポストではありませんよ。",
+        "english": "That box isn't a mailbox, you know.",
+        "vocabulary_slugs": [
+          "sono",
+          "hako",
+          "v-posuto"
+        ]
+      },
+      {
+        "japanese": "コンビニの外にポストがあります。",
+        "english": "There's a mailbox outside the convenience store.",
+        "vocabulary_slugs": [
+          "konbini",
+          "soto",
+          "v-posuto",
+          "aru"
         ]
       }
     ],
