@@ -672,19 +672,21 @@
         ]
       },
       {
-        "japanese": "今日はあまり忙しくないです。",
-        "english": "I'm not very busy today.",
+        "japanese": "僕は甘い物をあまり食べません。",
+        "english": "I don't eat sweet things much.",
         "vocabulary_slugs": [
+          "boku",
+          "amai",
+          "mono",
           "amari",
-          "kyou",
-          "isogashii"
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ame-v": {
@@ -3754,37 +3756,44 @@
   "dandan": {
     "example_sentences": [
       {
-        "japanese": "だんだん寒くなってきました。",
-        "english": "It's been getting colder and colder.",
+        "japanese": "台風がだんだん日本に近づいています。",
+        "english": "The typhoon is gradually getting closer to Japan.",
         "vocabulary_slugs": [
+          "taifuu",
           "dandan",
-          "samui"
+          "nihon",
+          "v-chikazuku"
         ]
       },
       {
-        "japanese": "彼女はだんだん日本語が上手になった。",
-        "english": "She gradually got good at Japanese.",
+        "japanese": "薬を飲んでから、熱がだんだん下がりました。",
+        "english": "After I took the medicine, my fever gradually went down.",
         "vocabulary_slugs": [
+          "kusuri",
+          "nomu-v",
+          "netsu",
           "dandan",
-          "kanojo",
-          "nihongo",
-          "jouzu"
+          "sagaru"
         ]
       },
       {
-        "japanese": "空がだんだん暗くなりました。",
-        "english": "The sky gradually grew dark.",
+        "japanese": "朝の五時です。空の色がだんだん変わります。",
+        "english": "It's five in the morning. The color of the sky is gradually changing.",
         "vocabulary_slugs": [
-          "dandan",
+          "asa",
+          "go-v",
+          "ji-oclock",
           "sora",
-          "kurai"
+          "iro",
+          "dandan",
+          "kawaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dansei": {
@@ -4095,12 +4104,15 @@
   "demo": {
     "example_sentences": [
       {
-        "japanese": "忙しいです。でも、行きます。",
-        "english": "I'm busy. But I'll go.",
+        "japanese": "店に電話をかけました。でも、誰も出ませんでした。",
+        "english": "I called the shop. But nobody answered.",
         "vocabulary_slugs": [
-          "isogashii",
-          "iku-v",
-          "demo"
+          "mise",
+          "denwa",
+          "kakeru-call",
+          "demo",
+          "dare",
+          "deru-v"
         ]
       },
       {
@@ -4123,9 +4135,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "denki": {
@@ -10201,14 +10213,14 @@
         ]
       },
       {
-        "japanese": "妹は家族で一番早く起きます。",
-        "english": "My younger sister wakes up earliest in the family.",
+        "japanese": "スポーツの中で、水泳が一番好きです。",
+        "english": "Of all sports, I like swimming the most.",
         "vocabulary_slugs": [
-          "imouto",
-          "kazoku",
+          "supootsu",
+          "naka",
+          "suiei",
           "ichiban",
-          "hayai-early",
-          "okiru"
+          "suki"
         ]
       },
       {
@@ -10223,9 +10235,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ie": {
@@ -11574,20 +11586,21 @@
         ]
       },
       {
-        "japanese": "私たちはいつも公園を歩きます。",
-        "english": "We always walk through the park.",
+        "japanese": "祖父はいつも窓のそばに座ります。",
+        "english": "My grandfather always sits by the window.",
         "vocabulary_slugs": [
+          "sofu",
           "itsumo",
-          "watashitachi",
-          "kouen",
-          "aruku"
+          "mado",
+          "v-soba",
+          "suwaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "itsutsu": {
@@ -18999,12 +19012,14 @@
   "kyoushitsu": {
     "example_sentences": [
       {
-        "japanese": "生徒たちは教室を掃除します。",
-        "english": "The students clean the classroom.",
+        "japanese": "教室の窓から小さい庭が見えます。",
+        "english": "You can see a small garden from the classroom window.",
         "vocabulary_slugs": [
-          "seito",
           "kyoushitsu",
-          "souji-suru"
+          "mado",
+          "chiisai",
+          "niwa",
+          "mieru"
         ]
       },
       {
@@ -19017,19 +19032,21 @@
         ]
       },
       {
-        "japanese": "この教室は広いです。",
-        "english": "This classroom is spacious.",
+        "japanese": "教室に入る前に、スマホをしまってください。",
+        "english": "Please put your phone away before you come into the classroom.",
         "vocabulary_slugs": [
-          "kono",
           "kyoushitsu",
-          "hiroi"
+          "hairu-v",
+          "mae",
+          "v-sumaho",
+          "v-shimau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kyuu-v": {
@@ -21710,20 +21727,20 @@
         ]
       },
       {
-        "japanese": "もっと大きい声で話してください。",
-        "english": "Please speak in a louder voice.",
+        "japanese": "もっと安い部屋はありませんか。",
+        "english": "Do you have a cheaper room?",
         "vocabulary_slugs": [
           "motto",
-          "ookii",
-          "koe",
-          "hanasu-v"
+          "yasui-adj",
+          "heya",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mou": {
@@ -23710,19 +23727,21 @@
         ]
       },
       {
-        "japanese": "猫はベッドで寝る。",
-        "english": "The cat sleeps on the bed.",
+        "japanese": "電車の中で寝ている人が多いです。",
+        "english": "A lot of people are asleep on the train.",
         "vocabulary_slugs": [
-          "neko",
-          "beddo",
-          "neru"
+          "densha",
+          "naka",
+          "neru",
+          "hito",
+          "ooi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nesshin": {
@@ -32102,22 +32121,21 @@
         ]
       },
       {
-        "japanese": "私たちは公園を歩きました。そして家に帰りました。",
-        "english": "We walked through the park, and then went home.",
+        "japanese": "弟は自転車で転びました。そして泣きました。",
+        "english": "My little brother fell off his bike, and then he cried.",
         "vocabulary_slugs": [
-          "watashitachi",
-          "kouen",
-          "aruku",
+          "otouto",
+          "jitensha",
+          "v-korobu",
           "soshite",
-          "ie",
-          "kaeru-v"
+          "naku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "soto": {
@@ -33181,14 +33199,13 @@
   "tabun": {
     "example_sentences": [
       {
-        "japanese": "財布は多分かばんの中にあります。",
-        "english": "My wallet is probably in my bag.",
+        "japanese": "この時計は多分本物ではありません。",
+        "english": "This watch probably isn't the real thing.",
         "vocabulary_slugs": [
-          "saifu",
+          "kono",
+          "tokei",
           "tabun",
-          "kaban",
-          "naka",
-          "aru"
+          "v-honmono"
         ]
       },
       {
@@ -33214,9 +33231,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "opus-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tadaima": {
@@ -34742,13 +34759,13 @@
   "tokidoki": {
     "example_sentences": [
       {
-        "japanese": "私は時々公園を歩きます。",
-        "english": "I sometimes walk in the park.",
+        "japanese": "叔父から時々はがきが来ます。",
+        "english": "I sometimes get a postcard from my uncle.",
         "vocabulary_slugs": [
-          "watashi",
+          "oji",
           "tokidoki",
-          "kouen",
-          "aruku"
+          "v-hagaki",
+          "kuru-v"
         ]
       },
       {
@@ -34762,21 +34779,20 @@
         ]
       },
       {
-        "japanese": "私たちは時々一緒に映画を見ます。",
-        "english": "We sometimes watch movies together.",
+        "japanese": "このパソコンは時々止まります。",
+        "english": "This computer freezes sometimes.",
         "vocabulary_slugs": [
-          "watashitachi",
+          "kono",
+          "pasokon",
           "tokidoki",
-          "v-issho",
-          "eiga",
-          "miru-v"
+          "tomaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tokoro": {
@@ -35442,13 +35458,15 @@
   "totemo": {
     "example_sentences": [
       {
-        "japanese": "この魚はとてもおいしいです。",
-        "english": "This fish is very delicious.",
+        "japanese": "この箱は本が入っているので、とても重いです。",
+        "english": "This box has books in it, so it's very heavy.",
         "vocabulary_slugs": [
           "kono",
-          "sakana",
+          "hako",
+          "hon",
+          "hairu-v",
           "totemo",
-          "oishii"
+          "omoi"
         ]
       },
       {
@@ -35472,9 +35490,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsugi": {
@@ -38369,13 +38387,14 @@
   "yoku": {
     "example_sentences": [
       {
-        "japanese": "私はよく公園を歩きます。",
-        "english": "I often walk in the park.",
+        "japanese": "雨の日はバスがよく遅れます。",
+        "english": "The bus is often late on rainy days.",
         "vocabulary_slugs": [
-          "watashi",
+          "ame-v",
+          "hi-sun-v",
+          "basu",
           "yoku",
-          "kouen",
-          "aruku"
+          "okureru"
         ]
       },
       {
@@ -38388,20 +38407,23 @@
         ]
       },
       {
-        "japanese": "この問題はよくわかりません。",
-        "english": "I don't really understand this problem.",
+        "japanese": "薬を飲む前に、この紙をよく読んでください。",
+        "english": "Please read this sheet carefully before you take the medicine.",
         "vocabulary_slugs": [
+          "kusuri",
+          "nomu-v",
+          "mae",
           "kono",
-          "mondai",
+          "kami-paper",
           "yoku",
-          "wakaru"
+          "yomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yomeru": {
@@ -69131,6 +69153,87 @@
           "v-hidoi",
           "v-zutsuu",
           "bangohan",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-go-2": {
+    "example_sentences": [
+      {
+        "japanese": "先生、この語の意味は何ですか。",
+        "english": "Excuse me, what does this word mean?",
+        "vocabulary_slugs": [
+          "sensei",
+          "kono",
+          "v-go-2",
+          "imi",
+          "nan"
+        ]
+      },
+      {
+        "japanese": "母は外国語を二つ話すことができます。",
+        "english": "My mother can speak two foreign languages.",
+        "vocabulary_slugs": [
+          "haha",
+          "gaikoku",
+          "v-go-2",
+          "futatsu",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "ノートに新しい語を五つ書きました。",
+        "english": "I wrote five new words in my notebook.",
+        "vocabulary_slugs": [
+          "nooto",
+          "atarashii-adj",
+          "v-go-2",
+          "itsutsu",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ame": {
+    "example_sentences": [
+      {
+        "japanese": "おばあちゃんはポケットからあめを出しました。",
+        "english": "Grandma took a piece of candy out of her pocket.",
+        "vocabulary_slugs": [
+          "v-obaachan",
+          "v-poketto",
+          "v-ame",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "赤いあめと青いあめ、どちらがほしいですか。",
+        "english": "Which do you want, the red candy or the blue one?",
+        "vocabulary_slugs": [
+          "akai",
+          "v-ame",
+          "aoi",
+          "dochira"
+        ]
+      },
+      {
+        "japanese": "歯が痛いから、あめは食べません。",
+        "english": "My tooth hurts, so I'm not having any candy.",
+        "vocabulary_slugs": [
+          "ha-tooth",
+          "itai",
+          "v-ame",
           "taberu"
         ]
       }
