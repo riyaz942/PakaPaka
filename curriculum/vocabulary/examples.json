@@ -10041,12 +10041,14 @@
         ]
       },
       {
-        "japanese": "こちらの方が近いです。",
-        "english": "This way is closer.",
+        "japanese": "左の方に、大きな銀行が見えます。",
+        "english": "You can see a big bank over to the left.",
         "vocabulary_slugs": [
-          "kochira",
-          "chikai",
-          "hou"
+          "hidari-v",
+          "hou",
+          "v-ookina",
+          "ginkou",
+          "mieru"
         ]
       }
     ],
@@ -10725,10 +10727,11 @@
         ]
       },
       {
-        "japanese": "何の意味ですか。",
-        "english": "What does that mean?",
+        "japanese": "「夜明け」は、どういう意味ですか。",
+        "english": "What does \"yoake\" mean?",
         "vocabulary_slugs": [
-          "nani",
+          "v-yoake",
+          "dou",
           "imi"
         ]
       }
@@ -20121,12 +20124,14 @@
   "me-v": {
     "example_sentences": [
       {
-        "japanese": "私の目はいいです。",
-        "english": "My eyes are good.",
+        "japanese": "あの白い犬は、目が青いです。",
+        "english": "That white dog has blue eyes.",
         "vocabulary_slugs": [
-          "watashi",
+          "ano",
+          "shiroi",
+          "inu",
           "me-v",
-          "ii"
+          "aoi"
         ]
       },
       {
@@ -23462,17 +23467,14 @@
   "negau": {
     "example_sentences": [
       {
-        "japanese": "父は私たちの旅行の安全を願って、駅まで送ってくれました。",
-        "english": "Wishing us a safe trip, my dad saw us off at the station.",
+        "japanese": "駅員は「旅の安全を願っています」と言いました。",
+        "english": "The station attendant said, \"We wish you a safe trip.\"",
         "vocabulary_slugs": [
-          "chichi",
-          "watashitachi",
-          "ryokou-suru",
+          "ekiin",
+          "v-tabi",
           "anzen",
           "negau",
-          "eki",
-          "okuru",
-          "kureru"
+          "iu-v"
         ]
       },
       {
@@ -23646,14 +23648,17 @@
         ]
       },
       {
-        "japanese": "彼は一年会社で働きました。",
-        "english": "He worked at the company for one year.",
+        "japanese": "このギターは、二十年前に父からもらいました。",
+        "english": "I got this guitar from my father twenty years ago.",
         "vocabulary_slugs": [
-          "kare",
-          "ichi-v",
-          "kaisha",
-          "hataraku",
-          "nen-year"
+          "kono",
+          "gitaa",
+          "ni-v",
+          "juu-v",
+          "nen-year",
+          "mae",
+          "chichi",
+          "morau"
         ]
       }
     ],
@@ -25604,11 +25609,12 @@
         ]
       },
       {
-        "japanese": "空港まで友達を送る。",
-        "english": "I see my friend off to the airport.",
+        "japanese": "遅い時間なので、駅まで送りますよ。",
+        "english": "It's late, so I'll take you to the station.",
         "vocabulary_slugs": [
-          "kuukou",
-          "tomodachi",
+          "osoi",
+          "jikan",
+          "eki",
           "okuru"
         ]
       },
@@ -61635,15 +61641,16 @@
         ]
       },
       {
-        "japanese": "彼女と昼ご飯の料金を半分ずつ出した。",
-        "english": "My girlfriend and I each paid half for lunch.",
+        "japanese": "祖父は、兄と僕に千円ずつくれました。",
+        "english": "My grandfather gave my older brother and me a thousand yen each.",
         "vocabulary_slugs": [
-          "kanojo",
-          "hirugohan",
-          "v-ryoukin",
-          "hanbun",
+          "sofu",
+          "ani",
+          "boku",
+          "sen-v",
+          "en-money",
           "v-zutsu",
-          "dasu"
+          "kureru"
         ]
       }
     ],
@@ -61720,15 +61727,17 @@
         ]
       },
       {
-        "japanese": "赤、白、そうして青のネクタイを買った。",
-        "english": "I bought a red tie, a white one, and a blue one.",
+        "japanese": "彼女は駅で一時間待ちました。そうして、一人で帰りました。",
+        "english": "She waited at the station for an hour. And then she went home alone.",
         "vocabulary_slugs": [
-          "aka-color",
-          "shiro-color",
+          "kanojo",
+          "eki",
+          "ichi-v",
+          "jikan",
+          "matsu",
           "v-soushite",
-          "ao-color",
-          "nekutai",
-          "kau-v"
+          "v-hitori",
+          "kaeru-v"
         ]
       }
     ],
@@ -62235,38 +62244,34 @@
   "v-ka-8": {
     "example_sentences": [
       {
-        "japanese": "社長は、部下の名前を全部知っています。",
-        "english": "The company president knows the name of everyone who works under them.",
+        "japanese": "台風下では、外出しないでください。",
+        "english": "Please do not go out in typhoon conditions.",
         "vocabulary_slugs": [
-          "shachou",
-          "v-buka",
+          "taifuu",
           "v-ka-8",
-          "namae",
-          "zenbu",
-          "shiru"
+          "v-gaishutsu"
         ]
       },
       {
-        "japanese": "今日から、新しい部下が二人来ます。",
-        "english": "Starting today, two new people will be working under me.",
+        "japanese": "台風下の空港で、一晩待ちました。",
+        "english": "I waited all night at the airport under typhoon conditions.",
         "vocabulary_slugs": [
-          "kyou",
-          "atarashii-adj",
-          "v-buka",
+          "taifuu",
           "v-ka-8",
-          "v-futari",
-          "kuru-v"
+          "kuukou",
+          "v-hitoban",
+          "matsu"
         ]
       },
       {
-        "japanese": "部下の仕事を手伝ってから、帰りました。",
-        "english": "I helped someone who works under me, and then I went home.",
+        "japanese": "銀は、大気下で色が変わります。",
+        "english": "Silver changes color when it is exposed to the air.",
         "vocabulary_slugs": [
-          "v-buka",
+          "v-gin",
+          "v-taiki",
           "v-ka-8",
-          "shigoto",
-          "tetsudau",
-          "kaeru-v"
+          "iro",
+          "kawaru"
         ]
       }
     ],
@@ -62533,37 +62538,38 @@
   "v-byou": {
     "example_sentences": [
       {
-        "japanese": "犬が何も食べません。病気ですか。",
-        "english": "My dog won't eat anything. Is it sick?",
+        "japanese": "五月病で、今日は何もしたくないです。",
+        "english": "I've come down with the May blues, and I don't want to do anything today.",
         "vocabulary_slugs": [
-          "inu",
+          "go-v",
+          "gatsu-month",
+          "v-byou",
+          "kyou",
           "nani-mo",
-          "taberu",
-          "byouki",
-          "v-byou"
+          "suru"
         ]
       },
       {
-        "japanese": "歯の病気なので、甘い物を食べてはいけません。",
-        "english": "I have a tooth disease, so I'm not allowed to eat sweets.",
+        "japanese": "祖母はアルツハイマー病で、私の名前を思い出すことができません。",
+        "english": "My grandmother has Alzheimer's disease and can't remember my name.",
         "vocabulary_slugs": [
-          "ha-tooth",
-          "byouki",
+          "sobo",
           "v-byou",
-          "amai",
-          "mono",
-          "taberu"
+          "watashi",
+          "namae",
+          "v-omoidasu"
         ]
       },
       {
-        "japanese": "病院の屋上から、港が見えます。",
-        "english": "You can see the harbor from the hospital roof.",
+        "japanese": "医学部の先生が、パーキンソン病の本を書きました。",
+        "english": "A professor at the medical school wrote a book about Parkinson's disease.",
         "vocabulary_slugs": [
-          "byouin",
+          "v-igaku",
+          "v-bu",
+          "sensei",
           "v-byou",
-          "v-okujou",
-          "v-minato",
-          "mieru"
+          "hon",
+          "kaku"
         ]
       }
     ],
@@ -62757,16 +62763,17 @@
         ]
       },
       {
-        "japanese": "二つの市には、五十年の友好があります。",
-        "english": "The two cities share fifty years of friendship.",
+        "japanese": "二つの国の友好を願って、学生たちが曲を作りました。",
+        "english": "Hoping for friendly relations between the two countries, the students wrote a piece of music.",
         "vocabulary_slugs": [
           "futatsu",
-          "shi-city",
+          "v-kuni",
           "v-yuukou-2",
-          "go-v",
-          "juu-v",
-          "nen-year",
-          "aru"
+          "negau",
+          "gakusei",
+          "v-tachi-2",
+          "v-kyoku",
+          "tsukuru"
         ]
       },
       {
@@ -63020,13 +63027,13 @@
         ]
       },
       {
-        "japanese": "姉は一ヶ月、アメリカを旅行している。",
-        "english": "My older sister is traveling around America for a month.",
+        "japanese": "この本は、一ヶ月借りることができます。",
+        "english": "You can borrow this book for one month.",
         "vocabulary_slugs": [
-          "ane",
+          "kono",
+          "hon",
           "v-ikkagetsu",
-          "v-amerika",
-          "ryokou-suru"
+          "kariru"
         ]
       }
     ],
@@ -63949,12 +63956,13 @@
         ]
       },
       {
-        "japanese": "僕の靴下が、一つ行方不明だ。",
-        "english": "One of my socks has gone missing.",
+        "japanese": "台所のスプーンが三本、行方不明だ。",
+        "english": "Three of the kitchen spoons have gone missing.",
         "vocabulary_slugs": [
-          "boku",
-          "kutsushita",
-          "hitotsu",
+          "daidokoro",
+          "supuun",
+          "san-v",
+          "hon-counter",
           "v-yukuefumei"
         ]
       }
@@ -64033,16 +64041,17 @@
         ]
       },
       {
-        "japanese": "地が大きく動いて、犬たちは外へ走った。",
-        "english": "The ground shook hard, and the dogs ran outside.",
+        "japanese": "その作家は、生まれた地に帰って、長い物語を書いた。",
+        "english": "The writer went back to the land where they were born and wrote a long story.",
         "vocabulary_slugs": [
+          "sono",
+          "v-sakka",
+          "umareru",
           "v-chi-2",
-          "ookii",
-          "ugoku",
-          "inu",
-          "v-tachi-2",
-          "soto",
-          "hashiru"
+          "kaeru-v",
+          "nagai-adj",
+          "v-monogatari",
+          "kaku"
         ]
       }
     ],
@@ -64891,14 +64900,14 @@
         ]
       },
       {
-        "japanese": "子供のとき、弟に意地悪をしたことがあります。",
-        "english": "When I was a kid, I was sometimes mean to my little brother.",
+        "japanese": "母に、姉の意地悪を全部話しました。",
+        "english": "I told my mother about all the mean things my older sister did.",
         "vocabulary_slugs": [
-          "kodomo-v",
-          "v-toki",
-          "otouto",
+          "haha",
+          "ane",
           "v-ijiwaru",
-          "suru"
+          "zenbu",
+          "hanasu-v"
         ]
       }
     ],
