@@ -13370,23 +13370,22 @@
   "kakeru-hang": {
     "example_sentences": [
       {
-        "japanese": "帰ったら、コートはここに掛けてください。",
-        "english": "When you get home, hang your coat here.",
+        "japanese": "窓に白いカーテンを掛けました。",
+        "english": "I hung white curtains in the window.",
         "vocabulary_slugs": [
-          "kaeru-v",
-          "kooto",
-          "koko",
+          "mado",
+          "shiroi",
+          "v-kaaten",
           "kakeru-hang"
         ]
       },
       {
-        "japanese": "弟はいつも椅子に服を掛けておきます。",
-        "english": "My younger brother always leaves his clothes hanging over the chair.",
+        "japanese": "帽子はドアの後ろに掛けてください。",
+        "english": "Please hang your hat behind the door.",
         "vocabulary_slugs": [
-          "otouto",
-          "itsumo",
-          "isu",
-          "fuku",
+          "boushi",
+          "doa",
+          "ushiro",
           "kakeru-hang"
         ]
       },
@@ -13402,9 +13401,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kakeru-write-potential": {
@@ -19873,23 +19872,24 @@
   "mannaka": {
     "example_sentences": [
       {
-        "japanese": "公園の真ん中に犬がいます。",
-        "english": "There's a dog in the middle of the park.",
+        "japanese": "写真の真ん中の人が私の祖母です。",
+        "english": "The person in the center of the photo is my grandmother.",
         "vocabulary_slugs": [
-          "kouen",
+          "shashin",
           "mannaka",
-          "inu",
-          "iru-exist"
+          "hito",
+          "watashi",
+          "sobo"
         ]
       },
       {
-        "japanese": "部屋の真ん中にテーブルを置きました。",
-        "english": "I put the table in the middle of the room.",
+        "japanese": "危ないから、道の真ん中を歩かないでください。",
+        "english": "It's dangerous, so please don't walk in the middle of the road.",
         "vocabulary_slugs": [
-          "heya",
+          "abunai",
+          "michi-v",
           "mannaka",
-          "teeburu",
-          "oku"
+          "aruku"
         ]
       },
       {
@@ -19905,9 +19905,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "marui": {
@@ -81032,6 +81032,504 @@
           "v-dou-6",
           "kangaeru",
           "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shin-3": {
+    "example_sentences": [
+      {
+        "japanese": "大変なときに来る人が、真の友です。",
+        "english": "A true friend is the one who shows up when things are hard.",
+        "vocabulary_slugs": [
+          "taihen",
+          "v-toki",
+          "kuru-v",
+          "hito",
+          "v-shin-3",
+          "v-tomo"
+        ]
+      },
+      {
+        "japanese": "この物語の真の意味は、最後に分かります。",
+        "english": "You find out the true meaning of this story at the end.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "v-shin-3",
+          "imi",
+          "saigo",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "この店の主人は、すしの真の名人です。",
+        "english": "The owner of this place is a true master of sushi.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "v-shujin",
+          "sushi",
+          "v-shin-3",
+          "v-meijin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-makka": {
+    "example_sentences": [
+      {
+        "japanese": "外は寒くて、子供たちの耳が真っ赤です。",
+        "english": "It's cold outside, and the children's ears are bright red.",
+        "vocabulary_slugs": [
+          "soto",
+          "samui",
+          "v-kodomotachi",
+          "mimi-v",
+          "v-makka"
+        ]
+      },
+      {
+        "japanese": "秋になって、庭の木が真っ赤になりました。",
+        "english": "Autumn came, and the tree in the garden turned bright red.",
+        "vocabulary_slugs": [
+          "aki",
+          "naru-become",
+          "niwa",
+          "ki-tree-v",
+          "v-makka"
+        ]
+      },
+      {
+        "japanese": "真っ赤な車が銀行の前に止まっています。",
+        "english": "A bright red car is parked in front of the bank.",
+        "vocabulary_slugs": [
+          "v-makka",
+          "kuruma",
+          "ginkou",
+          "mae",
+          "tomaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shinri-3": {
+    "example_sentences": [
+      {
+        "japanese": "真理は一つだけだと思いますか。",
+        "english": "Do you think there is only one truth?",
+        "vocabulary_slugs": [
+          "v-shinri-3",
+          "hitotsu",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "科学者たちは真理を見つけるために働いています。",
+        "english": "Scientists work to find the truth.",
+        "vocabulary_slugs": [
+          "kagakusha",
+          "v-tachi-2",
+          "v-shinri-3",
+          "mitsukeru",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "この古い物語は、人生の真理を語っています。",
+        "english": "This old tale speaks of the truth about life.",
+        "vocabulary_slugs": [
+          "kono",
+          "furui-adj",
+          "v-monogatari",
+          "v-jinsei",
+          "v-shinri-3",
+          "v-kataru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yowamaru": {
+    "example_sentences": [
+      {
+        "japanese": "台風は明日の朝に弱まるでしょう。",
+        "english": "The typhoon will probably weaken tomorrow morning.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "ashita",
+          "asa",
+          "v-yowamaru"
+        ]
+      },
+      {
+        "japanese": "雨が弱まってから、店を出ましょう。",
+        "english": "Let's leave the shop after the rain dies down.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "v-yowamaru",
+          "mise",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "ストーブの火が弱まって、部屋が寒くなりました。",
+        "english": "The fire in the heater died down, and the room got cold.",
+        "vocabulary_slugs": [
+          "v-sutoobu",
+          "v-hi",
+          "v-yowamaru",
+          "heya",
+          "samui",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yowameru": {
+    "example_sentences": [
+      {
+        "japanese": "肉が黒くなるから、火を弱めてください。",
+        "english": "The meat is going to turn black, so please turn down the flame.",
+        "vocabulary_slugs": [
+          "niku",
+          "kuroi",
+          "naru-become",
+          "v-hi",
+          "v-yowameru"
+        ]
+      },
+      {
+        "japanese": "この薬は歯の痛みを弱めます。",
+        "english": "This medicine eases tooth pain.",
+        "vocabulary_slugs": [
+          "kono",
+          "kusuri",
+          "ha-tooth",
+          "v-itami",
+          "v-yowameru"
+        ]
+      },
+      {
+        "japanese": "エアコンの風を弱めてもいいですか。",
+        "english": "Is it okay if I turn down the air conditioner's fan?",
+        "vocabulary_slugs": [
+          "v-eakon",
+          "kaze-wind",
+          "v-yowameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shokuyoku": {
+    "example_sentences": [
+      {
+        "japanese": "弟は熱があるのに、食欲があります。",
+        "english": "My younger brother has a fever, but he still has an appetite.",
+        "vocabulary_slugs": [
+          "otouto",
+          "netsu",
+          "aru",
+          "v-shokuyoku"
+        ]
+      },
+      {
+        "japanese": "夏は食欲がなくて、冷たい物しか食べません。",
+        "english": "In summer I have no appetite, and I eat only cold things.",
+        "vocabulary_slugs": [
+          "natsu",
+          "v-shokuyoku",
+          "v-nai-2",
+          "tsumetai",
+          "mono",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "友達のカレーを見て、食欲が出ました。",
+        "english": "I saw my friend's curry and got my appetite back.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "karee",
+          "miru-v",
+          "v-shokuyoku",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hoshigaru": {
+    "example_sentences": [
+      {
+        "japanese": "妹は私の物を何でも欲しがります。",
+        "english": "My little sister wants everything I have.",
+        "vocabulary_slugs": [
+          "imouto",
+          "watashi",
+          "mono",
+          "nani-demo",
+          "v-hoshigaru"
+        ]
+      },
+      {
+        "japanese": "男の子がおもちゃを欲しがって泣いています。",
+        "english": "A boy is crying because he wants a toy.",
+        "vocabulary_slugs": [
+          "otokonoko",
+          "v-omocha",
+          "v-hoshigaru",
+          "naku"
+        ]
+      },
+      {
+        "japanese": "犬が昼ご飯のサンドイッチを欲しがっています。",
+        "english": "The dog wants my lunch sandwich.",
+        "vocabulary_slugs": [
+          "inu",
+          "hirugohan",
+          "sandoicchi",
+          "v-hoshigaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shikakeru": {
+    "example_sentences": [
+      {
+        "japanese": "小さい犬が大きい犬にけんかを仕掛けました。",
+        "english": "A small dog picked a fight with a big dog.",
+        "vocabulary_slugs": [
+          "chiisai",
+          "inu",
+          "ookii",
+          "v-kenka-2",
+          "v-shikakeru"
+        ]
+      },
+      {
+        "japanese": "先にけんかを仕掛けたのは兄です。",
+        "english": "My older brother is the one who started the fight.",
+        "vocabulary_slugs": [
+          "v-sakini",
+          "v-kenka-2",
+          "v-shikakeru",
+          "ani"
+        ]
+      },
+      {
+        "japanese": "動物を見るために、山にカメラを仕掛けました。",
+        "english": "I set up a hidden camera on the mountain to watch the animals.",
+        "vocabulary_slugs": [
+          "doubutsu",
+          "miru-v",
+          "yama-v",
+          "kamera",
+          "v-shikakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kotori": {
+    "example_sentences": [
+      {
+        "japanese": "毎朝、小鳥の声で起きます。",
+        "english": "I wake up to the sound of little birds every morning.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "v-kotori",
+          "koe",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "おじいさんが小鳥にパンをあげています。",
+        "english": "An old man is giving bread to the little birds.",
+        "vocabulary_slugs": [
+          "ojiisan",
+          "v-kotori",
+          "pan",
+          "ageru"
+        ]
+      },
+      {
+        "japanese": "猫が木の上の小鳥を見つめています。",
+        "english": "The cat is staring at a little bird up in the tree.",
+        "vocabulary_slugs": [
+          "neko",
+          "ki-tree-v",
+          "ue",
+          "v-kotori",
+          "v-mitsumeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kirau": {
+    "example_sentences": [
+      {
+        "japanese": "うちの猫は水を嫌います。",
+        "english": "Our cat hates water.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "mizu",
+          "v-kirau"
+        ]
+      },
+      {
+        "japanese": "部長は会議に遅れる人を嫌います。",
+        "english": "The department manager can't stand people who are late to meetings.",
+        "vocabulary_slugs": [
+          "buchou",
+          "kaigi",
+          "okureru",
+          "hito",
+          "v-kirau"
+        ]
+      },
+      {
+        "japanese": "祖母は写真を嫌って、いつも後ろに立ちます。",
+        "english": "My grandmother hates photos and always stands at the back.",
+        "vocabulary_slugs": [
+          "sobo",
+          "shashin",
+          "v-kirau",
+          "itsumo",
+          "ushiro",
+          "tatsu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kigen-3": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんはよく寝たので、機嫌がいいです。",
+        "english": "The baby slept well, so she's in a good mood.",
+        "vocabulary_slugs": [
+          "akachan",
+          "yoku",
+          "neru",
+          "v-kigen-3",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "社長の機嫌が悪いから、明日話しましょう。",
+        "english": "The president is in a bad mood, so let's talk to him tomorrow.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-kigen-3",
+          "warui",
+          "ashita",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "母の機嫌を直すために、ケーキを買いました。",
+        "english": "I bought a cake to get my mother back in a good mood.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-kigen-3",
+          "naosu",
+          "keeki",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-angou": {
+    "example_sentences": [
+      {
+        "japanese": "二人はいつも暗号で手紙を書きます。",
+        "english": "The two of them always write their letters in code.",
+        "vocabulary_slugs": [
+          "v-futari",
+          "itsumo",
+          "v-angou",
+          "tegami",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "この番号は何かの暗号かもしれません。",
+        "english": "This number might be some kind of code.",
+        "vocabulary_slugs": [
+          "kono",
+          "bangou",
+          "v-nanika",
+          "v-angou"
+        ]
+      },
+      {
+        "japanese": "暗号の答えは、古い地図の中にありました。",
+        "english": "The answer to the code was in an old map.",
+        "vocabulary_slugs": [
+          "v-angou",
+          "kotae",
+          "furui-adj",
+          "chizu",
+          "naka",
+          "aru"
         ]
       }
     ],
