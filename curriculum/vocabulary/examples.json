@@ -24768,16 +24768,14 @@
   "nurui": {
     "example_sentences": [
       {
-        "japanese": "お茶がぬるくなったので、もう一度入れました。",
-        "english": "My tea had gone lukewarm, so I made a fresh cup.",
+        "japanese": "このホテルのシャワーは、ちょっとぬるいですね。",
+        "english": "The shower at this hotel is a bit lukewarm, isn't it?",
         "vocabulary_slugs": [
-          "ocha",
-          "nurui",
-          "naru-become",
-          "mou",
-          "ichi-v",
-          "do-degree",
-          "ireru-v"
+          "kono",
+          "hoteru",
+          "v-shawaa",
+          "chotto",
+          "nurui"
         ]
       },
       {
@@ -24791,19 +24789,21 @@
         ]
       },
       {
-        "japanese": "ぬるい牛乳は飲みたくない。",
-        "english": "I don't want to drink lukewarm milk.",
+        "japanese": "歯が痛いので、ぬるい水を飲んでいます。",
+        "english": "My tooth hurts, so I'm drinking lukewarm water.",
         "vocabulary_slugs": [
+          "ha-tooth",
+          "itai",
           "nurui",
-          "gyuunyuu",
+          "mizu",
           "nomu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oba": {
@@ -61227,6 +61227,580 @@
           "shokuji",
           "v-dainashi",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ookina": {
+    "example_sentences": [
+      {
+        "japanese": "台所の窓から、大きな月が見えます。",
+        "english": "You can see a huge moon from the kitchen window.",
+        "vocabulary_slugs": [
+          "daidokoro",
+          "mado",
+          "v-ookina",
+          "tsuki-v",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "駅の前に大きなデパートができました。",
+        "english": "A big department store has opened in front of the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "mae",
+          "v-ookina",
+          "depaato",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "大きな箱ですね。何が入っていますか。",
+        "english": "That's a big box. What's in it?",
+        "vocabulary_slugs": [
+          "v-ookina",
+          "hako",
+          "nani",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toshi": {
+    "example_sentences": [
+      {
+        "japanese": "祖母は誰にも年を言いません。",
+        "english": "My grandmother doesn't tell anyone her age.",
+        "vocabulary_slugs": [
+          "sobo",
+          "dare",
+          "v-toshi",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "ペットも人も年を取ります。",
+        "english": "Pets grow old, and so do people.",
+        "vocabulary_slugs": [
+          "v-petto",
+          "hito",
+          "v-toshi",
+          "toru"
+        ]
+      },
+      {
+        "japanese": "新しい年が始まりました。家族で着物を着ましょう。",
+        "english": "The new year has begun. Let's all put on kimono as a family.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "v-toshi",
+          "hajimaru",
+          "kazoku",
+          "v-kimono",
+          "kiru-wear"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hankachi": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、これはあなたのハンカチですか。",
+        "english": "Excuse me, is this your handkerchief?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kore",
+          "anata",
+          "v-hankachi"
+        ]
+      },
+      {
+        "japanese": "ポケットに知らない人のハンカチが入っていた。",
+        "english": "There was a stranger's handkerchief in my pocket.",
+        "vocabulary_slugs": [
+          "v-poketto",
+          "shiru",
+          "hito",
+          "v-hankachi",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "毎朝、白いハンカチをかばんに入れます。",
+        "english": "Every morning I put a white handkerchief in my bag.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "shiroi",
+          "v-hankachi",
+          "kaban",
+          "ireru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sutoobu": {
+    "example_sentences": [
+      {
+        "japanese": "起きてから、すぐにストーブをつけます。",
+        "english": "I turn on the heater as soon as I get up.",
+        "vocabulary_slugs": [
+          "okiru",
+          "v-suguni",
+          "v-sutoobu",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "祖父はストーブの前から動きません。",
+        "english": "My grandfather won't budge from in front of the heater.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-sutoobu",
+          "mae",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "そのストーブは熱いので、気をつけてください。",
+        "english": "That heater is hot, so please be careful.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-sutoobu",
+          "atsui-obj",
+          "v-kiwotsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kiromeetoru": {
+    "example_sentences": [
+      {
+        "japanese": "空港まで、あと八キロメートルです。",
+        "english": "It's eight more kilometers to the airport.",
+        "vocabulary_slugs": [
+          "kuukou",
+          "v-ato",
+          "hachi-v",
+          "v-kiromeetoru"
+        ]
+      },
+      {
+        "japanese": "兄は毎日、五キロメートル走っています。",
+        "english": "My older brother runs five kilometers every day.",
+        "vocabulary_slugs": [
+          "ani",
+          "mainichi",
+          "go-v",
+          "v-kiromeetoru",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "台風は一時間に十五キロメートル動いています。",
+        "english": "The typhoon is moving at fifteen kilometers an hour.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "ichi-v",
+          "jikan",
+          "juu-v",
+          "go-v",
+          "v-kiromeetoru",
+          "ugoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shouyu": {
+    "example_sentences": [
+      {
+        "japanese": "ちょっと、そこのしょうゆを取ってください。",
+        "english": "Hey, could you pass me the soy sauce there?",
+        "vocabulary_slugs": [
+          "chotto",
+          "soko",
+          "v-shouyu",
+          "toru"
+        ]
+      },
+      {
+        "japanese": "しょうゆが無くなったから、スーパーに行きます。",
+        "english": "We're out of soy sauce, so I'm going to the supermarket.",
+        "vocabulary_slugs": [
+          "v-shouyu",
+          "nakunaru",
+          "suupaa",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "叔父はカレーにもしょうゆを入れます。",
+        "english": "My uncle even puts soy sauce in his curry.",
+        "vocabulary_slugs": [
+          "oji",
+          "karee",
+          "v-shouyu",
+          "ireru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kiroguramu": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんは三キログラムで生まれました。",
+        "english": "The baby weighed three kilograms at birth.",
+        "vocabulary_slugs": [
+          "akachan",
+          "san-v",
+          "v-kiroguramu",
+          "umareru"
+        ]
+      },
+      {
+        "japanese": "八百屋でりんごを一キログラム買いました。",
+        "english": "I bought a kilogram of apples at the greengrocer's.",
+        "vocabulary_slugs": [
+          "v-yaoya",
+          "v-ringo",
+          "ichi-v",
+          "v-kiroguramu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "すみません、かばんは二十三キログラムまでです。",
+        "english": "I'm sorry, bags can only be up to twenty-three kilograms.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kaban",
+          "ni-v",
+          "juu-v",
+          "san-v",
+          "v-kiroguramu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kooto": {
+    "example_sentences": [
+      {
+        "japanese": "コートは一時間いくらですか。",
+        "english": "How much is the court for an hour?",
+        "vocabulary_slugs": [
+          "v-kooto",
+          "ichi-v",
+          "jikan",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "その靴でコートに入ってはいけません。",
+        "english": "You can't go on the court in those shoes.",
+        "vocabulary_slugs": [
+          "sono",
+          "kutsu",
+          "v-kooto",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "大会は三つのコートで始まりました。",
+        "english": "The tournament got under way on three courts.",
+        "vocabulary_slugs": [
+          "v-taikai",
+          "mittsu",
+          "v-kooto",
+          "hajimaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zutsu": {
+    "example_sentences": [
+      {
+        "japanese": "一人ずつ入ってください。",
+        "english": "Please come in one at a time.",
+        "vocabulary_slugs": [
+          "v-hitori",
+          "v-zutsu",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "毎晩、三ページずつ日本語の本を読んでいます。",
+        "english": "I read three pages of a Japanese book every night.",
+        "vocabulary_slugs": [
+          "maiban",
+          "san-v",
+          "v-peeji",
+          "v-zutsu",
+          "nihongo",
+          "hon",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "彼女と昼ご飯の料金を半分ずつ出した。",
+        "english": "My girlfriend and I each paid half for lunch.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "hirugohan",
+          "v-ryoukin",
+          "hanbun",
+          "v-zutsu",
+          "dasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sou-3": {
+    "example_sentences": [
+      {
+        "japanese": "部長もそう思いますか。",
+        "english": "Do you think so too, boss?",
+        "vocabulary_slugs": [
+          "buchou",
+          "v-sou-3",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "医者がそう言ったので、タバコをやめました。",
+        "english": "The doctor told me to, so I quit smoking.",
+        "vocabulary_slugs": [
+          "isha",
+          "v-sou-3",
+          "iu-v",
+          "v-tabako",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "ナイフをそう持ってはいけませんよ。",
+        "english": "You mustn't hold a knife like that.",
+        "vocabulary_slugs": [
+          "naifu",
+          "v-sou-3",
+          "motsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-soushite": {
+    "example_sentences": [
+      {
+        "japanese": "姉は大学を出ました。そうして、今は病院で働いています。",
+        "english": "My older sister finished university. And now she works at a hospital.",
+        "vocabulary_slugs": [
+          "ane",
+          "daigaku",
+          "deru-v",
+          "v-soushite",
+          "ima",
+          "byouin",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "彼は手紙を全部読みました。そうして、火をつけました。",
+        "english": "He read the whole letter. And then he set it on fire.",
+        "vocabulary_slugs": [
+          "kare",
+          "tegami",
+          "zenbu",
+          "yomu",
+          "v-soushite",
+          "v-hi",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "赤、白、そうして青のネクタイを買った。",
+        "english": "I bought a red tie, a white one, and a blue one.",
+        "vocabulary_slugs": [
+          "aka-color",
+          "shiro-color",
+          "v-soushite",
+          "ao-color",
+          "nekutai",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-soredeha": {
+    "example_sentences": [
+      {
+        "japanese": "それでは、五ページを見てください。",
+        "english": "All right then, please look at page five.",
+        "vocabulary_slugs": [
+          "v-soredeha",
+          "go-v",
+          "v-peeji",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "それでは、来週の月曜日に会いましょう。",
+        "english": "Well then, let's meet next Monday.",
+        "vocabulary_slugs": [
+          "v-soredeha",
+          "raishuu",
+          "getsuyoubi",
+          "au"
+        ]
+      },
+      {
+        "japanese": "「電車が止まりました。」「それでは、タクシーで行きましょう。」",
+        "english": "\"The trains have stopped.\" \"In that case, let's take a taxi.\"",
+        "vocabulary_slugs": [
+          "densha",
+          "tomaru",
+          "v-soredeha",
+          "takushii",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-teepurekoodaa": {
+    "example_sentences": [
+      {
+        "japanese": "叔母のテープレコーダーは今も動いています。",
+        "english": "My aunt's tape recorder still works even now.",
+        "vocabulary_slugs": [
+          "oba",
+          "v-teepurekoodaa",
+          "ima",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "テープレコーダーで自分の日本語を聞いた。変だった。",
+        "english": "I listened to my own Japanese on a tape recorder. It was weird.",
+        "vocabulary_slugs": [
+          "v-teepurekoodaa",
+          "jibun",
+          "nihongo",
+          "kiku-v",
+          "v-hen-2"
+        ]
+      },
+      {
+        "japanese": "先生はテープレコーダーを使って会話を教えます。",
+        "english": "The teacher uses a tape recorder to teach conversation.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-teepurekoodaa",
+          "tsukau",
+          "v-kaiwa",
+          "oshieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-deha": {
+    "example_sentences": [
+      {
+        "japanese": "では、私はここで降りますね。",
+        "english": "Well then, this is where I get off.",
+        "vocabulary_slugs": [
+          "v-deha",
+          "watashi",
+          "koko",
+          "oriru"
+        ]
+      },
+      {
+        "japanese": "コーヒーはないんですか。では、お茶をください。",
+        "english": "You don't have coffee? Then I'll have tea, please.",
+        "vocabulary_slugs": [
+          "koohii",
+          "v-nai-2",
+          "v-deha",
+          "ocha",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "みんな来ましたね。では、出かけましょう。",
+        "english": "Everyone's here. Let's head out, then.",
+        "vocabulary_slugs": [
+          "minna",
+          "kuru-v",
+          "v-deha",
+          "dekakeru"
         ]
       }
     ],
