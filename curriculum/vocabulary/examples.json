@@ -26869,37 +26869,40 @@
   "owari": {
     "example_sentences": [
       {
-        "japanese": "授業は三時に終わります。",
-        "english": "Class ends at three o'clock.",
+        "japanese": "今年も今日で終わりですね。",
+        "english": "So today's the last day of the year, isn't it?",
         "vocabulary_slugs": [
-          "jugyou",
-          "san-v",
-          "ji-oclock",
+          "kotoshi",
+          "kyou",
           "owari"
         ]
       },
       {
-        "japanese": "映画の終わりに泣きました。",
-        "english": "I cried at the end of the movie.",
+        "japanese": "この物語は、終わりがつまらないよ。",
+        "english": "This story has a boring ending.",
         "vocabulary_slugs": [
-          "eiga",
+          "kono",
+          "v-monogatari",
           "owari",
-          "naku"
+          "tsumaranai"
         ]
       },
       {
-        "japanese": "宿題は終わりました。",
-        "english": "The homework is finished.",
+        "japanese": "パーティーの終わりに、社長が一言話した。",
+        "english": "At the end of the party, the company president said a few words.",
         "vocabulary_slugs": [
-          "shukudai",
-          "owari"
+          "v-paatii",
+          "owari",
+          "shachou",
+          "v-hitokoto",
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "owaru": {
@@ -40317,48 +40320,40 @@
   "suiei": {
     "example_sentences": [
       {
-        "japanese": "水泳は体にとてもいいと、医者に言われました。",
-        "english": "The doctor told me swimming is really good for my body.",
+        "japanese": "祖母の楽しみは水泳です。",
+        "english": "Swimming is what my grandmother looks forward to.",
         "vocabulary_slugs": [
-          "suiei",
-          "karada",
-          "totemo",
-          "ii",
-          "isha",
-          "iu-v"
+          "sobo",
+          "v-tanoshimi",
+          "suiei"
         ]
       },
       {
-        "japanese": "息子は顔を水に入れるのが怖くて、水泳の授業が嫌いです。",
-        "english": "My son is scared to put his face in the water, so he hates swimming class.",
+        "japanese": "水泳の後で食べるカレーはおいしい。",
+        "english": "Curry tastes great after a swim.",
         "vocabulary_slugs": [
-          "musuko",
-          "kao",
-          "mizu",
-          "ireru-v",
-          "kowai",
           "suiei",
-          "jugyou",
-          "kirai"
+          "v-ato",
+          "taberu",
+          "karee",
+          "oishii"
         ]
       },
       {
-        "japanese": "水泳を始めてから、だんだん体が強くなってきました。",
-        "english": "Since I took up swimming, my body has been getting stronger little by little.",
+        "japanese": "兄は水泳の大会に出たことがある。",
+        "english": "My older brother has competed in a swim meet.",
         "vocabulary_slugs": [
+          "ani",
           "suiei",
-          "hajimeru",
-          "dandan",
-          "karada",
-          "tsuyoi",
-          "naru-become"
+          "v-taikai",
+          "deru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sukii": {
@@ -60641,6 +60636,293 @@
           "kuru-v",
           "v-kuuki",
           "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suku": {
+    "example_sentences": [
+      {
+        "japanese": "この電車は大学の駅で空くよ。",
+        "english": "This train empties out at the university station.",
+        "vocabulary_slugs": [
+          "kono",
+          "densha",
+          "daigaku",
+          "eki",
+          "v-suku"
+        ]
+      },
+      {
+        "japanese": "この店が空く時間を教えてください。",
+        "english": "Could you tell me what time this place quiets down?",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "v-suku",
+          "jikan",
+          "oshieru"
+        ]
+      },
+      {
+        "japanese": "午後は歯医者が空くから、三時に行きます。",
+        "english": "The dentist's office is less busy in the afternoon, so I'm going at three.",
+        "vocabulary_slugs": [
+          "gogo",
+          "v-haisha-2",
+          "v-suku",
+          "san-v",
+          "ji-oclock",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okujou": {
+    "example_sentences": [
+      {
+        "japanese": "デパートの屋上でビールを飲みませんか。",
+        "english": "How about a beer on the department store rooftop?",
+        "vocabulary_slugs": [
+          "depaato",
+          "v-okujou",
+          "biiru",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "屋上は風がすごいから、上着を着てください。",
+        "english": "It's really windy on the roof, so put a jacket on.",
+        "vocabulary_slugs": [
+          "v-okujou",
+          "kaze-wind",
+          "sugoi",
+          "v-uwagi",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "屋上から友達の家が見えるよ。",
+        "english": "You can see my friend's house from the rooftop.",
+        "vocabulary_slugs": [
+          "v-okujou",
+          "tomodachi",
+          "ie",
+          "mieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koya": {
+    "example_sentences": [
+      {
+        "japanese": "叔父は一人で木の小屋を作った。",
+        "english": "My uncle built a wooden cabin all by himself.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-hitori",
+          "ki-tree-v",
+          "v-koya",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "この小屋には電気も水もありません。",
+        "english": "This hut has no electricity or running water.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-koya",
+          "denki",
+          "mizu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "台風で小屋のドアが外れた。",
+        "english": "The typhoon knocked the shed door off.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-koya",
+          "doa",
+          "v-hazureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tabi": {
+    "example_sentences": [
+      {
+        "japanese": "一人で旅に出たことがありますか。",
+        "english": "Have you ever gone off on a trip alone?",
+        "vocabulary_slugs": [
+          "v-hitori",
+          "v-tabi",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "旅の前に、新しい靴を買いたい。",
+        "english": "I want to buy new shoes before the trip.",
+        "vocabulary_slugs": [
+          "v-tabi",
+          "mae",
+          "atarashii-adj",
+          "kutsu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "旅で出会った人から、手紙をもらった。",
+        "english": "I got a letter from someone I met on my travels.",
+        "vocabulary_slugs": [
+          "v-tabi",
+          "v-deau",
+          "hito",
+          "tegami",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oeru": {
+    "example_sentences": [
+      {
+        "japanese": "姉は食事を終えて、すぐに出かけた。",
+        "english": "My older sister finished her meal and headed straight out.",
+        "vocabulary_slugs": [
+          "ane",
+          "shokuji",
+          "v-oeru",
+          "v-suguni",
+          "dekakeru"
+        ]
+      },
+      {
+        "japanese": "手伝いを終えた子供たちに、りんごをあげた。",
+        "english": "I gave apples to the children who had finished helping out.",
+        "vocabulary_slugs": [
+          "v-tetsudai",
+          "v-oeru",
+          "v-kodomotachi",
+          "v-ringo",
+          "ageru"
+        ]
+      },
+      {
+        "japanese": "一日を終える前に、熱いお茶を飲みたい。",
+        "english": "Before I call it a day, I want a hot cup of tea.",
+        "vocabulary_slugs": [
+          "v-ichinichi",
+          "v-oeru",
+          "mae",
+          "atsui-obj",
+          "ocha",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyoukai-2": {
+    "example_sentences": [
+      {
+        "japanese": "あの白い教会を右に曲がってください。",
+        "english": "Please turn right at that white church.",
+        "vocabulary_slugs": [
+          "ano",
+          "shiroi",
+          "v-kyoukai-2",
+          "migi-v",
+          "magaru"
+        ]
+      },
+      {
+        "japanese": "教会では電話を使ってはいけません。",
+        "english": "You mustn't use your phone in the church.",
+        "vocabulary_slugs": [
+          "v-kyoukai-2",
+          "denwa",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "教会の窓は色がきれいですね。",
+        "english": "The colors in the church windows are beautiful, aren't they?",
+        "vocabulary_slugs": [
+          "v-kyoukai-2",
+          "mado",
+          "iro",
+          "kirei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-osowaru": {
+    "example_sentences": [
+      {
+        "japanese": "この料理は、夫の母親から教わりました。",
+        "english": "I learned this dish from my husband's mother.",
+        "vocabulary_slugs": [
+          "kono",
+          "ryouri",
+          "otto",
+          "v-hahaoya",
+          "v-osowaru"
+        ]
+      },
+      {
+        "japanese": "誰に日本語を教わっていますか。",
+        "english": "Who is teaching you Japanese?",
+        "vocabulary_slugs": [
+          "dare",
+          "nihongo",
+          "v-osowaru"
+        ]
+      },
+      {
+        "japanese": "大学で物理を教わった先生に、手紙を書く。",
+        "english": "I'm going to write to the teacher who taught me physics at university.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "v-butsuri",
+          "v-osowaru",
+          "sensei",
+          "tegami",
+          "kaku"
         ]
       }
     ],
