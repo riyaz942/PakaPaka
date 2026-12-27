@@ -3730,14 +3730,14 @@
         ]
       },
       {
-        "japanese": "今日は忙しいです。だから晩ご飯を作りません。",
-        "english": "I'm busy today. So I'm not making dinner.",
+        "japanese": "明日はテストです。だから今夜は勉強します。",
+        "english": "I have a test tomorrow. So I'm going to study tonight.",
         "vocabulary_slugs": [
-          "kyou",
-          "isogashii",
           "dakara",
-          "bangohan",
-          "tsukuru"
+          "ashita",
+          "tesuto",
+          "v-konya",
+          "benkyou-suru"
         ]
       },
       {
@@ -3753,9 +3753,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dandan": {
@@ -20109,14 +20109,14 @@
         ]
       },
       {
-        "japanese": "まず宿題をして、それから遊びます。",
-        "english": "First I'll do my homework, then I'll play.",
+        "japanese": "部屋に入って、まず電気をつけました。",
+        "english": "I went into the room and turned on the light first.",
         "vocabulary_slugs": [
           "mazu",
-          "shukudai",
-          "suru",
-          "sore",
-          "asobu"
+          "heya",
+          "hairu-v",
+          "denki",
+          "tsukeru"
         ]
       },
       {
@@ -20130,9 +20130,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mazui": {
@@ -21299,12 +21299,13 @@
   "mochiron": {
     "example_sentences": [
       {
-        "japanese": "もちろん一緒に行きます。",
-        "english": "Of course I'll go with you.",
+        "japanese": "「ここに座ってもいいですか。」「もちろん、どうぞ。」",
+        "english": "\"May I sit here?\" \"Of course, go ahead.\"",
         "vocabulary_slugs": [
           "mochiron",
-          "v-issho",
-          "iku-v"
+          "koko",
+          "suwaru",
+          "douzo"
         ]
       },
       {
@@ -21326,9 +21327,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "moeru": {
@@ -28280,12 +28281,13 @@
   "saigo": {
     "example_sentences": [
       {
-        "japanese": "これが最後の卵です。",
-        "english": "This is the last egg.",
+        "japanese": "このバナナが最後の一本です。",
+        "english": "This banana is the last one.",
         "vocabulary_slugs": [
-          "kore",
           "saigo",
-          "tamago"
+          "kono",
+          "v-banana",
+          "v-ippon"
         ]
       },
       {
@@ -28298,19 +28300,20 @@
         ]
       },
       {
-        "japanese": "最後の問題が難しかったです。",
-        "english": "The last question was difficult.",
+        "japanese": "その本を最後まで読みましたか。",
+        "english": "Did you read that book to the end?",
         "vocabulary_slugs": [
           "saigo",
-          "mondai",
-          "muzukashii"
+          "sono",
+          "hon",
+          "yomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "saisho": {
@@ -32059,21 +32062,21 @@
         ]
       },
       {
-        "japanese": "お腹が痛かったです。それで、病院に行きました。",
-        "english": "My stomach hurt. So I went to the hospital.",
+        "japanese": "ケーキが安かったです。それで、三つ買いました。",
+        "english": "The cakes were cheap. So I bought three.",
         "vocabulary_slugs": [
-          "onaka",
-          "itai",
           "sorede",
-          "byouin",
-          "iku-v"
+          "keeki",
+          "yasui-adj",
+          "mittsu",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sorekara": {
@@ -33468,20 +33471,21 @@
         ]
       },
       {
-        "japanese": "週末はたいてい家にいます。",
-        "english": "On weekends I'm usually at home.",
+        "japanese": "兄はたいてい自転車で大学に行きます。",
+        "english": "My older brother usually goes to university by bicycle.",
         "vocabulary_slugs": [
-          "shuumatsu",
           "taitei",
-          "ie",
-          "iru-exist"
+          "ani",
+          "jitensha",
+          "daigaku",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taiyou": {
@@ -70142,6 +70146,367 @@
           "kono",
           "naifu",
           "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tateru": {
+    "example_sentences": [
+      {
+        "japanese": "傘はドアのそばに立ててください。",
+        "english": "Please stand your umbrella up by the door.",
+        "vocabulary_slugs": [
+          "v-tateru",
+          "kasa",
+          "doa",
+          "v-soba"
+        ]
+      },
+      {
+        "japanese": "本を立てて、箱に入れました。",
+        "english": "I stood the books upright and put them in the box.",
+        "vocabulary_slugs": [
+          "v-tateru",
+          "hon",
+          "hako",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "祖父は庭に大きな板を立てました。",
+        "english": "My grandfather put up a big board in the garden.",
+        "vocabulary_slugs": [
+          "v-tateru",
+          "sofu",
+          "niwa",
+          "v-ookina",
+          "v-ita"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tachiagaru": {
+    "example_sentences": [
+      {
+        "japanese": "おばあさんがバスに乗ったので、少年は立ち上がりました。",
+        "english": "An elderly woman got on the bus, so the boy stood up.",
+        "vocabulary_slugs": [
+          "v-tachiagaru",
+          "obaasan",
+          "basu",
+          "noru",
+          "shounen"
+        ]
+      },
+      {
+        "japanese": "頭が痛いときは、ゆっくり立ち上がってください。",
+        "english": "When your head hurts, please stand up slowly.",
+        "vocabulary_slugs": [
+          "v-tachiagaru",
+          "atama",
+          "itai",
+          "v-toki",
+          "yukkuri"
+        ]
+      },
+      {
+        "japanese": "自分の名前を聞いて、女の子はすぐに立ち上がった。",
+        "english": "The girl heard her own name and stood up right away.",
+        "vocabulary_slugs": [
+          "v-tachiagaru",
+          "jibun",
+          "namae",
+          "kiku-v",
+          "onnanoko",
+          "v-suguni"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hiruyasumi": {
+    "example_sentences": [
+      {
+        "japanese": "この会社の昼休みは何時からですか。",
+        "english": "What time does the lunch break start at this company?",
+        "vocabulary_slugs": [
+          "v-hiruyasumi",
+          "kono",
+          "kaisha",
+          "nannji"
+        ]
+      },
+      {
+        "japanese": "昼休みに銀行へ行かなければなりません。",
+        "english": "I have to go to the bank during my lunch break.",
+        "vocabulary_slugs": [
+          "v-hiruyasumi",
+          "ginkou",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "みんなは昼休みにラーメンを食べに行きました。",
+        "english": "Everyone went out to eat ramen on their lunch break.",
+        "vocabulary_slugs": [
+          "v-hiruyasumi",
+          "minna",
+          "raamen",
+          "taberu",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gaikou": {
+    "example_sentences": [
+      {
+        "japanese": "彼女は大学で外交を学んでいます。",
+        "english": "She is studying diplomacy at university.",
+        "vocabulary_slugs": [
+          "v-gaikou",
+          "kanojo",
+          "daigaku",
+          "v-manabu"
+        ]
+      },
+      {
+        "japanese": "姉は外交の仕事をしたいと言っています。",
+        "english": "My older sister says she wants to work in diplomacy.",
+        "vocabulary_slugs": [
+          "v-gaikou",
+          "ane",
+          "shigoto",
+          "suru",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "外交では、一言がとても大切です。",
+        "english": "In diplomacy, a single word matters a great deal.",
+        "vocabulary_slugs": [
+          "v-gaikou",
+          "v-hitokoto",
+          "totemo",
+          "taisetsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-henji": {
+    "example_sentences": [
+      {
+        "japanese": "友達からまだ返事が来ていません。",
+        "english": "I still haven't had a reply from my friend.",
+        "vocabulary_slugs": [
+          "v-henji",
+          "tomodachi",
+          "mada",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "おじいさんの手紙に長い返事を書きました。",
+        "english": "I wrote a long reply to my grandfather's letter.",
+        "vocabulary_slugs": [
+          "v-henji",
+          "ojiisan",
+          "tegami",
+          "nagai-adj",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "すぐに返事をしなくてもいいですよ。",
+        "english": "You don't have to answer right away.",
+        "vocabulary_slugs": [
+          "v-henji",
+          "v-suguni",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hieru": {
+    "example_sentences": [
+      {
+        "japanese": "今夜は冷えるので、上着を持って行ってください。",
+        "english": "It'll get cold tonight, so please take a jacket.",
+        "vocabulary_slugs": [
+          "v-hieru",
+          "v-konya",
+          "v-uwagi",
+          "motsu",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "ビールはもう冷えましたか。",
+        "english": "Is the beer cold yet?",
+        "vocabulary_slugs": [
+          "v-hieru",
+          "biiru",
+          "mou"
+        ]
+      },
+      {
+        "japanese": "外で長い時間待って、体が冷えました。",
+        "english": "I waited outside for a long time and got chilled.",
+        "vocabulary_slugs": [
+          "v-hieru",
+          "soto",
+          "nagai-adj",
+          "jikan",
+          "matsu",
+          "karada"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-reisei": {
+    "example_sentences": [
+      {
+        "japanese": "火事のとき、母はとても冷静でした。",
+        "english": "My mother was very calm during the fire.",
+        "vocabulary_slugs": [
+          "v-reisei",
+          "v-kaji-2",
+          "v-toki",
+          "haha",
+          "totemo"
+        ]
+      },
+      {
+        "japanese": "もう少し冷静に話してください。",
+        "english": "Please speak a little more calmly.",
+        "vocabulary_slugs": [
+          "v-reisei",
+          "v-mousukoshi",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "運転手は冷静に車を止めました。",
+        "english": "The driver calmly stopped the car.",
+        "vocabulary_slugs": [
+          "v-reisei",
+          "v-untenshu",
+          "kuruma",
+          "tomeru-stop"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sameru-2": {
+    "example_sentences": [
+      {
+        "japanese": "電話が長くて、コーヒーが冷めました。",
+        "english": "The phone call was long, and my coffee got cold.",
+        "vocabulary_slugs": [
+          "v-sameru-2",
+          "denwa",
+          "nagai-adj",
+          "koohii"
+        ]
+      },
+      {
+        "japanese": "熱いですから、少し冷めてから食べてください。",
+        "english": "It's hot, so please eat it after it cools down a little.",
+        "vocabulary_slugs": [
+          "v-sameru-2",
+          "atsui-obj",
+          "sukoshi",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "二人の気持ちはだんだん冷めました。",
+        "english": "The couple's feelings gradually cooled.",
+        "vocabulary_slugs": [
+          "v-sameru-2",
+          "v-futari",
+          "kimochi",
+          "dandan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsugitsugi": {
+    "example_sentences": [
+      {
+        "japanese": "子供たちが次々にプールに入りました。",
+        "english": "The children got into the pool one after another.",
+        "vocabulary_slugs": [
+          "v-tsugitsugi",
+          "v-kodomotachi",
+          "v-puuru",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "店員が重い箱を次々に運んでいます。",
+        "english": "The shop clerk is carrying heavy boxes one after another.",
+        "vocabulary_slugs": [
+          "v-tsugitsugi",
+          "ten-in",
+          "omoi",
+          "hako",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "朝、町の明かりが次々に消えました。",
+        "english": "In the morning, the lights of the town went out one by one.",
+        "vocabulary_slugs": [
+          "v-tsugitsugi",
+          "asa",
+          "machi-v",
+          "v-akari",
+          "v-kieru"
         ]
       }
     ],
