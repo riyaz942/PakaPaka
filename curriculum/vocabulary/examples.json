@@ -21954,43 +21954,42 @@
   "muri": {
     "example_sentences": [
       {
-        "japanese": "一週間で漢字を三百覚えるのは無理だよ。",
-        "english": "Memorizing three hundred kanji in one week is impossible.",
+        "japanese": "五分で駅まで走るのは無理です。",
+        "english": "Running to the station in five minutes is impossible.",
         "vocabulary_slugs": [
-          "ichi-v",
-          "shuukan",
-          "kanji-word",
-          "san-v",
-          "hyaku-v",
-          "oboeru",
+          "go-v",
+          "fun",
+          "eki",
+          "hashiru",
           "muri"
         ]
       },
       {
-        "japanese": "風邪のときは無理して働かないほうがいい。",
-        "english": "When you have a cold, you shouldn't push yourself to work.",
+        "japanese": "歯が痛い時は、無理に食べなくてもいいですよ。",
+        "english": "When your tooth hurts, you don't have to force yourself to eat.",
         "vocabulary_slugs": [
-          "kaze-cold",
+          "ha-tooth",
+          "itai",
+          "v-toki",
           "muri",
-          "hataraku"
+          "taberu"
         ]
       },
       {
-        "japanese": "車が欲しいと言ったら、父に「無理だ」と言われた。",
-        "english": "When I said I wanted a car, my dad told me, \"No way.\"",
+        "japanese": "昨日は無理を言って、すみませんでした。",
+        "english": "I'm sorry for asking too much of you yesterday.",
         "vocabulary_slugs": [
-          "kuruma",
-          "hoshii",
+          "kinou",
+          "muri",
           "iu-v",
-          "chichi",
-          "muri"
+          "sumimasen"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mushi": {
@@ -22593,39 +22592,41 @@
   "nakunaru": {
     "example_sentences": [
       {
-        "japanese": "財布の中のお金が無くなりました。",
-        "english": "The money in my wallet ran out.",
+        "japanese": "バターが無くなったから、スーパーで買ってください。",
+        "english": "We've run out of butter, so please buy some at the supermarket.",
         "vocabulary_slugs": [
-          "saifu",
-          "naka",
-          "okane",
+          "v-bataa",
+          "nakunaru",
+          "suupaa",
+          "kau-v",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "近所の八百屋が、先月無くなりました。",
+        "english": "The greengrocer in our neighborhood closed down last month.",
+        "vocabulary_slugs": [
+          "v-kinjo",
+          "v-yaoya",
+          "sengetsu",
           "nakunaru"
         ]
       },
       {
-        "japanese": "家の卵が無くなりました。",
-        "english": "The eggs at home ran out.",
+        "japanese": "シャワーの後で、靴下が無くなっていた。",
+        "english": "After my shower, my socks were gone.",
         "vocabulary_slugs": [
-          "ie",
-          "tamago",
-          "nakunaru"
-        ]
-      },
-      {
-        "japanese": "机の上の鉛筆が無くなりました。",
-        "english": "The pencil on the desk disappeared.",
-        "vocabulary_slugs": [
-          "tsukue",
-          "ue",
-          "enpitsu",
+          "v-shawaa",
+          "v-ato",
+          "kutsushita",
           "nakunaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nakusu": {
@@ -60923,6 +60924,299 @@
           "sensei",
           "tegami",
           "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aku": {
+    "example_sentences": [
+      {
+        "japanese": "あの作家は、ずっと人間の悪を書いています。",
+        "english": "That author has always written about the evil in human beings.",
+        "vocabulary_slugs": [
+          "v-sakka",
+          "v-zutto",
+          "v-ningen",
+          "v-aku",
+          "kaku",
+          "ano"
+        ]
+      },
+      {
+        "japanese": "悪はどこから生まれますか。",
+        "english": "Where does evil come from?",
+        "vocabulary_slugs": [
+          "v-aku",
+          "doko",
+          "umareru"
+        ]
+      },
+      {
+        "japanese": "借金は悪ではありませんよ。",
+        "english": "Debt isn't evil, you know.",
+        "vocabulary_slugs": [
+          "shakkin",
+          "v-aku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-buji": {
+    "example_sentences": [
+      {
+        "japanese": "叔母の子供が、今朝無事に生まれました。",
+        "english": "My aunt's baby was born safely this morning.",
+        "vocabulary_slugs": [
+          "oba",
+          "kodomo-v",
+          "v-konchou",
+          "v-buji",
+          "umareru"
+        ]
+      },
+      {
+        "japanese": "火事のニュースを見ました。みんな無事ですか。",
+        "english": "I saw the news about the fire. Is everyone safe?",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "nyuusu",
+          "miru-v",
+          "minna",
+          "v-buji"
+        ]
+      },
+      {
+        "japanese": "パーティーが無事に終わって、全員でコップを洗った。",
+        "english": "The party ended without a hitch, and we all washed the glasses together.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "v-buji",
+          "owaru",
+          "v-zenin",
+          "koppu",
+          "arau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-muryou": {
+    "example_sentences": [
+      {
+        "japanese": "六歳までの子供は、バスが無料です。",
+        "english": "The bus is free for children up to six years old.",
+        "vocabulary_slugs": [
+          "roku-v",
+          "sai-age",
+          "kodomo-v",
+          "basu",
+          "v-muryou"
+        ]
+      },
+      {
+        "japanese": "日曜日は、市のプールを無料で使ってもいいですよ。",
+        "english": "On Sundays, you can use the city pool for free.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "shi-city",
+          "v-puuru",
+          "v-muryou",
+          "tsukau",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "駅で無料の新聞を取ってから、電車に乗ります。",
+        "english": "I pick up a free newspaper at the station, then get on the train.",
+        "vocabulary_slugs": [
+          "eki",
+          "v-muryou",
+          "shinbun",
+          "toru",
+          "densha",
+          "noru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-minato": {
+    "example_sentences": [
+      {
+        "japanese": "ホテルの窓から、港の明かりが見えた。",
+        "english": "I could see the lights of the harbor from the hotel window.",
+        "vocabulary_slugs": [
+          "hoteru",
+          "mado",
+          "v-minato",
+          "v-akari",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "タクシーで港に行って、夜明けを見ませんか。",
+        "english": "Why don't we take a taxi to the harbor and watch the sunrise?",
+        "vocabulary_slugs": [
+          "takushii",
+          "v-minato",
+          "iku-v",
+          "v-yoake",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "祖母は、この港で祖父と出会いました。",
+        "english": "My grandmother met my grandfather at this port.",
+        "vocabulary_slugs": [
+          "sobo",
+          "kono",
+          "v-minato",
+          "sofu",
+          "v-deau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gin": {
+    "example_sentences": [
+      {
+        "japanese": "これは本物の銀ですか。",
+        "english": "Is this real silver?",
+        "vocabulary_slugs": [
+          "kore",
+          "v-honmono",
+          "v-gin"
+        ]
+      },
+      {
+        "japanese": "姉は水泳の大会で銀を取った。",
+        "english": "My older sister won silver at a swimming competition.",
+        "vocabulary_slugs": [
+          "ane",
+          "suiei",
+          "v-taikai",
+          "v-gin",
+          "toru"
+        ]
+      },
+      {
+        "japanese": "叔父は銀のスプーンを箱にしまいました。",
+        "english": "My uncle put the silver spoon away in a box.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-gin",
+          "supuun",
+          "hako",
+          "v-shimau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mu": {
+    "example_sentences": [
+      {
+        "japanese": "作家は、無から物語を作ります。",
+        "english": "Writers make stories out of nothing.",
+        "vocabulary_slugs": [
+          "v-sakka",
+          "v-mu",
+          "v-monogatari",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "先生は白い紙に「無」と書いた。",
+        "english": "The teacher wrote \"nothingness\" on a sheet of white paper.",
+        "vocabulary_slugs": [
+          "sensei",
+          "shiroi",
+          "kami-paper",
+          "v-mu",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "お茶を飲む五分は、私の大切な無の時間です。",
+        "english": "The five minutes I spend drinking tea are my precious time to think about nothing.",
+        "vocabulary_slugs": [
+          "ocha",
+          "nomu-v",
+          "go-v",
+          "fun",
+          "watashi",
+          "taisetsu",
+          "v-mu",
+          "jikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dainashi": {
+    "example_sentences": [
+      {
+        "japanese": "大切なネクタイが、カレーで台無しです。",
+        "english": "My precious necktie is ruined, thanks to the curry.",
+        "vocabulary_slugs": [
+          "taisetsu",
+          "nekutai",
+          "karee",
+          "v-dainashi"
+        ]
+      },
+      {
+        "japanese": "台風が来て、一週間の旅が台無しでした。",
+        "english": "A typhoon came, and our week-long trip was ruined.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "kuru-v",
+          "v-isshuukan",
+          "v-tabi",
+          "v-dainashi"
+        ]
+      },
+      {
+        "japanese": "夫の一言が、楽しい食事を台無しにした。",
+        "english": "One comment from my husband spoiled a fun meal.",
+        "vocabulary_slugs": [
+          "otto",
+          "v-hitokoto",
+          "tanoshii",
+          "shokuji",
+          "v-dainashi",
+          "suru"
         ]
       }
     ],

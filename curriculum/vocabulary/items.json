@@ -97275,6 +97275,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "あの作家は、ずっと人間の悪を書いています。",
+          "english": "That author has always written about the evil in human beings.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-sakka",
+            "v-zutto",
+            "v-ningen",
+            "v-aku",
+            "kaku",
+            "ano"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-sakka",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-zutto",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-ningen",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-aku",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 14,
+              "end": 17,
+              "surface_form": "書いて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "あの作[さっ]家[か]は、ずっと人[にん]間[げん]の悪[あく]を書[か]いています。"
+        },
+        {
+          "japanese": "悪はどこから生まれますか。",
+          "english": "Where does evil come from?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-aku",
+            "doko",
+            "umareru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-aku",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "umareru",
+              "start": 6,
+              "end": 11,
+              "surface_form": "生まれます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "悪[あく]はどこから生[う]まれますか。"
+        },
+        {
+          "japanese": "借金は悪ではありませんよ。",
+          "english": "Debt isn't evil, you know.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "shakkin",
+            "v-aku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "shakkin",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-aku",
+              "start": 3,
+              "end": 4
+            }
+          ],
+          "furigana": "借[しゃっ]金[きん]は悪[あく]ではありませんよ。"
+        }
+      ],
       "level": 7
     },
     {
@@ -97302,100 +97404,116 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "一週間で漢字を三百覚えるのは無理だよ。",
-          "english": "Memorizing three hundred kanji in one week is impossible.",
+          "japanese": "五分で駅まで走るのは無理です。",
+          "english": "Running to the station in five minutes is impossible.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "ichi-v",
-            "shuukan",
-            "kanji-word",
-            "san-v",
-            "hyaku-v",
-            "oboeru",
+            "go-v",
+            "fun",
+            "eki",
+            "hashiru",
             "muri"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kanji-word",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "eki",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hashiru",
+              "start": 6,
+              "end": 8
             },
             {
               "vocabulary_slug": "muri",
-              "start": 14,
-              "end": 16
+              "start": 10,
+              "end": 12
             }
           ],
-          "furigana": "一[いっ]週[しゅう]間[かん]で漢[かん]字[じ]を三[さん]百[びゃく]覚[おぼ]えるのは無[む]理[り]だよ。"
+          "furigana": "五[ご]分[ふん]で駅[えき]まで走[はし]るのは無[む]理[り]です。"
         },
         {
-          "japanese": "風邪のときは無理して働かないほうがいい。",
-          "english": "When you have a cold, you shouldn't push yourself to work.",
+          "japanese": "歯が痛い時は、無理に食べなくてもいいですよ。",
+          "english": "When your tooth hurts, you don't have to force yourself to eat.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kaze-cold",
+            "ha-tooth",
+            "itai",
+            "v-toki",
             "muri",
-            "hataraku"
+            "taberu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kaze-cold",
+              "vocabulary_slug": "ha-tooth",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "itai",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-toki",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "muri",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 10,
+              "end": 15,
+              "surface_form": "食べなくて",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "歯[は]が痛[いた]い時[とき]は、無[む]理[り]に食[た]べなくてもいいですよ。"
+        },
+        {
+          "japanese": "昨日は無理を言って、すみませんでした。",
+          "english": "I'm sorry for asking too much of you yesterday.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kinou",
+            "muri",
+            "iu-v",
+            "sumimasen"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kinou",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "muri",
-              "start": 6,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "hataraku",
-              "start": 10,
-              "end": 14,
-              "surface_form": "働かない",
-              "inflection": "nai"
-            }
-          ],
-          "furigana": "風邪[かぜ]のときは無[む]理[り]して働[はたら]かないほうがいい。"
-        },
-        {
-          "japanese": "車が欲しいと言ったら、父に「無理だ」と言われた。",
-          "english": "When I said I wanted a car, my dad told me, \"No way.\"",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "kuruma",
-            "hoshii",
-            "iu-v",
-            "chichi",
-            "muri"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kuruma",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "hoshii",
-              "start": 2,
+              "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "chichi",
-              "start": 11,
-              "end": 12
+              "vocabulary_slug": "iu-v",
+              "start": 6,
+              "end": 9,
+              "surface_form": "言って",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "muri",
-              "start": 14,
-              "end": 16
+              "vocabulary_slug": "sumimasen",
+              "start": 10,
+              "end": 15
             }
           ],
-          "furigana": "車[くるま]が欲[ほ]しいと言[い]ったら、父[ちち]に「無[む]理[り]だ」と言[い]われた。"
+          "furigana": "昨日[きのう]は無[む]理[り]を言[い]って、すみませんでした。"
         }
       ],
       "level": 7
@@ -97443,110 +97561,124 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "財布の中のお金が無くなりました。",
-          "english": "The money in my wallet ran out.",
+          "japanese": "バターが無くなったから、スーパーで買ってください。",
+          "english": "We've run out of butter, so please buy some at the supermarket.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "saifu",
-            "naka",
-            "okane",
+            "v-bataa",
+            "nakunaru",
+            "suupaa",
+            "kau-v",
+            "v-kudasai"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-bataa",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "nakunaru",
+              "start": 4,
+              "end": 9,
+              "surface_form": "無くなった",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "suupaa",
+              "start": 12,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 17,
+              "end": 20,
+              "surface_form": "買って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-kudasai",
+              "start": 20,
+              "end": 24
+            }
+          ],
+          "furigana": "バターが無[な]くなったから、スーパーで買[か]ってください。"
+        },
+        {
+          "japanese": "近所の八百屋が、先月無くなりました。",
+          "english": "The greengrocer in our neighborhood closed down last month.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kinjo",
+            "v-yaoya",
+            "sengetsu",
             "nakunaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "saifu",
+              "vocabulary_slug": "v-kinjo",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "naka",
+              "vocabulary_slug": "v-yaoya",
               "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "okane",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "nakunaru",
-              "start": 8,
-              "end": 15,
-              "surface_form": "無くなりました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "財[さい]布[ふ]の中[なか]のお金[かね]が無[な]くなりました。"
-        },
-        {
-          "japanese": "家の卵が無くなりました。",
-          "english": "The eggs at home ran out.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "ie",
-            "tamago",
-            "nakunaru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "ie",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "tamago",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "nakunaru",
-              "start": 4,
-              "end": 11,
-              "surface_form": "無くなりました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "家[いえ]の卵[たまご]が無[な]くなりました。"
-        },
-        {
-          "japanese": "机の上の鉛筆が無くなりました。",
-          "english": "The pencil on the desk disappeared.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "tsukue",
-            "ue",
-            "enpitsu",
-            "nakunaru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tsukue",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "ue",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "enpitsu",
-              "start": 4,
               "end": 6
             },
             {
+              "vocabulary_slug": "sengetsu",
+              "start": 8,
+              "end": 10
+            },
+            {
               "vocabulary_slug": "nakunaru",
-              "start": 7,
-              "end": 14,
+              "start": 10,
+              "end": 17,
               "surface_form": "無くなりました",
               "inflection": "masu"
             }
           ],
-          "furigana": "机[つくえ]の上[うえ]の鉛[えん]筆[ぴつ]が無[な]くなりました。"
+          "furigana": "近[きん]所[じょ]の八百屋[やおや]が、先[せん]月[げつ]無[な]くなりました。"
+        },
+        {
+          "japanese": "シャワーの後で、靴下が無くなっていた。",
+          "english": "After my shower, my socks were gone.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-shawaa",
+            "v-ato",
+            "kutsushita",
+            "nakunaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-shawaa",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-ato",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kutsushita",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "nakunaru",
+              "start": 11,
+              "end": 16,
+              "surface_form": "無くなって",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "シャワーの後[あと]で、靴[くつ]下[した]が無[な]くなっていた。"
         }
       ],
       "level": 7
@@ -97586,6 +97718,134 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "作家は、無から物語を作ります。",
+          "english": "Writers make stories out of nothing.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-sakka",
+            "v-mu",
+            "v-monogatari",
+            "tsukuru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-sakka",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-mu",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-monogatari",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 10,
+              "end": 14,
+              "surface_form": "作ります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "作[さっ]家[か]は、無[む]から物[もの]語[がたり]を作[つく]ります。"
+        },
+        {
+          "japanese": "先生は白い紙に「無」と書いた。",
+          "english": "The teacher wrote \"nothingness\" on a sheet of white paper.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "sensei",
+            "shiroi",
+            "kami-paper",
+            "v-mu",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sensei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "shiroi",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kami-paper",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-mu",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 11,
+              "end": 14,
+              "surface_form": "書いた",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "先[せん]生[せい]は白[しろ]い紙[かみ]に「無[む]」と書[か]いた。"
+        },
+        {
+          "japanese": "お茶を飲む五分は、私の大切な無の時間です。",
+          "english": "The five minutes I spend drinking tea are my precious time to think about nothing.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ocha",
+            "nomu-v",
+            "go-v",
+            "fun",
+            "watashi",
+            "taisetsu",
+            "v-mu",
+            "jikan"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ocha",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nomu-v",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "watashi",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "taisetsu",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-mu",
+              "start": 14,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 16,
+              "end": 18
+            }
+          ],
+          "furigana": "お茶[ちゃ]を飲[の]む五[ご]分[ふん]は、私[わたし]の大[たい]切[せつ]な無[む]の時[じ]間[かん]です。"
+        }
+      ],
       "level": 7
     },
     {
@@ -97631,6 +97891,142 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "叔母の子供が、今朝無事に生まれました。",
+          "english": "My aunt's baby was born safely this morning.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "oba",
+            "kodomo-v",
+            "v-konchou",
+            "v-buji",
+            "umareru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "oba",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kodomo-v",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-konchou",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-buji",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "umareru",
+              "start": 12,
+              "end": 18,
+              "surface_form": "生まれました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "叔母[おば]の子[こ]供[ども]が、今朝[けさ]無[ぶ]事[じ]に生[う]まれました。"
+        },
+        {
+          "japanese": "火事のニュースを見ました。みんな無事ですか。",
+          "english": "I saw the news about the fire. Is everyone safe?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kaji-2",
+            "nyuusu",
+            "miru-v",
+            "minna",
+            "v-buji"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-kaji-2",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nyuusu",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 8,
+              "end": 12,
+              "surface_form": "見ました",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "minna",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "v-buji",
+              "start": 16,
+              "end": 18
+            }
+          ],
+          "furigana": "火[か]事[じ]のニュースを見[み]ました。みんな無[ぶ]事[じ]ですか。"
+        },
+        {
+          "japanese": "パーティーが無事に終わって、全員でコップを洗った。",
+          "english": "The party ended without a hitch, and we all washed the glasses together.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-paatii",
+            "v-buji",
+            "owaru",
+            "v-zenin",
+            "koppu",
+            "arau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-buji",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "owaru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "終わって",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-zenin",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "koppu",
+              "start": 17,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "arau",
+              "start": 21,
+              "end": 24,
+              "surface_form": "洗った",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "パーティーが無[ぶ]事[じ]に終[お]わって、全[ぜん]員[いん]でコップを洗[あら]った。"
+        }
+      ],
       "level": 7
     },
     {
@@ -97668,6 +98064,132 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "大切なネクタイが、カレーで台無しです。",
+          "english": "My precious necktie is ruined, thanks to the curry.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "taisetsu",
+            "nekutai",
+            "karee",
+            "v-dainashi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "taisetsu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nekutai",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "karee",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-dainashi",
+              "start": 13,
+              "end": 16
+            }
+          ],
+          "furigana": "大[たい]切[せつ]なネクタイが、カレーで台[だい]無[な]しです。"
+        },
+        {
+          "japanese": "台風が来て、一週間の旅が台無しでした。",
+          "english": "A typhoon came, and our week-long trip was ruined.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "taifuu",
+            "kuru-v",
+            "v-isshuukan",
+            "v-tabi",
+            "v-dainashi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "taifuu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 3,
+              "end": 5,
+              "surface_form": "来て",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-isshuukan",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-tabi",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-dainashi",
+              "start": 12,
+              "end": 15
+            }
+          ],
+          "furigana": "台[たい]風[ふう]が来[き]て、一[いっ]週[しゅう]間[かん]の旅[たび]が台[だい]無[な]しでした。"
+        },
+        {
+          "japanese": "夫の一言が、楽しい食事を台無しにした。",
+          "english": "One comment from my husband spoiled a fun meal.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "otto",
+            "v-hitokoto",
+            "tanoshii",
+            "shokuji",
+            "v-dainashi",
+            "suru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-hitokoto",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "tanoshii",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "shokuji",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-dainashi",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 16,
+              "end": 18,
+              "surface_form": "した",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "夫[おっと]の一[ひと]言[こと]が、楽[たの]しい食[しょく]事[じ]を台[だい]無[な]しにした。"
+        }
+      ],
       "level": 7
     },
     {
@@ -97708,6 +98230,136 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "六歳までの子供は、バスが無料です。",
+          "english": "The bus is free for children up to six years old.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "roku-v",
+            "sai-age",
+            "kodomo-v",
+            "basu",
+            "v-muryou"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kodomo-v",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "basu",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-muryou",
+              "start": 12,
+              "end": 14
+            }
+          ],
+          "furigana": "六[ろく]歳[さい]までの子[こ]供[ども]は、バスが無[む]料[りょう]です。"
+        },
+        {
+          "japanese": "日曜日は、市のプールを無料で使ってもいいですよ。",
+          "english": "On Sundays, you can use the city pool for free.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "nichiyoubi",
+            "shi-city",
+            "v-puuru",
+            "v-muryou",
+            "tsukau",
+            "ii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nichiyoubi",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "shi-city",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-puuru",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-muryou",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "tsukau",
+              "start": 14,
+              "end": 17,
+              "surface_form": "使って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 18,
+              "end": 20
+            }
+          ],
+          "furigana": "日[にち]曜[よう]日[び]は、市[し]のプールを無[む]料[りょう]で使[つか]ってもいいですよ。"
+        },
+        {
+          "japanese": "駅で無料の新聞を取ってから、電車に乗ります。",
+          "english": "I pick up a free newspaper at the station, then get on the train.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "eki",
+            "v-muryou",
+            "shinbun",
+            "toru",
+            "densha",
+            "noru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "eki",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-muryou",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "shinbun",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "toru",
+              "start": 8,
+              "end": 11,
+              "surface_form": "取って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "densha",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "noru",
+              "start": 17,
+              "end": 21,
+              "surface_form": "乗ります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "駅[えき]で無[む]料[りょう]の新[しん]聞[ぶん]を取[と]ってから、電[でん]車[しゃ]に乗[の]ります。"
+        }
+      ],
       "level": 7
     },
     {
@@ -97741,6 +98393,136 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "ホテルの窓から、港の明かりが見えた。",
+          "english": "I could see the lights of the harbor from the hotel window.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "hoteru",
+            "mado",
+            "v-minato",
+            "v-akari",
+            "mieru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "mado",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-minato",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-akari",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "mieru",
+              "start": 14,
+              "end": 17,
+              "surface_form": "見えた",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "ホテルの窓[まど]から、港[みなと]の明[あ]かりが見[み]えた。"
+        },
+        {
+          "japanese": "タクシーで港に行って、夜明けを見ませんか。",
+          "english": "Why don't we take a taxi to the harbor and watch the sunrise?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "takushii",
+            "v-minato",
+            "iku-v",
+            "v-yoake",
+            "miru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "takushii",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-minato",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 7,
+              "end": 10,
+              "surface_form": "行って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-yoake",
+              "start": 11,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 15,
+              "end": 19,
+              "surface_form": "見ません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "タクシーで港[みなと]に行[い]って、夜[よ]明[あ]けを見[み]ませんか。"
+        },
+        {
+          "japanese": "祖母は、この港で祖父と出会いました。",
+          "english": "My grandmother met my grandfather at this port.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sobo",
+            "kono",
+            "v-minato",
+            "sofu",
+            "v-deau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sobo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kono",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-minato",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "sofu",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-deau",
+              "start": 11,
+              "end": 17,
+              "surface_form": "出会いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "祖[そ]母[ぼ]は、この港[みなと]で祖[そ]父[ふ]と出[で]会[あ]いました。"
+        }
+      ],
       "level": 7
     },
     {
@@ -97880,6 +98662,120 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "これは本物の銀ですか。",
+          "english": "Is this real silver?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kore",
+            "v-honmono",
+            "v-gin"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kore",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-honmono",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-gin",
+              "start": 6,
+              "end": 7
+            }
+          ],
+          "furigana": "これは本[ほん]物[もの]の銀[ぎん]ですか。"
+        },
+        {
+          "japanese": "姉は水泳の大会で銀を取った。",
+          "english": "My older sister won silver at a swimming competition.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ane",
+            "suiei",
+            "v-taikai",
+            "v-gin",
+            "toru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ane",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "suiei",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-taikai",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-gin",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "toru",
+              "start": 10,
+              "end": 13,
+              "surface_form": "取った",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "姉[あね]は水[すい]泳[えい]の大[たい]会[かい]で銀[ぎん]を取[と]った。"
+        },
+        {
+          "japanese": "叔父は銀のスプーンを箱にしまいました。",
+          "english": "My uncle put the silver spoon away in a box.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "oji",
+            "v-gin",
+            "supuun",
+            "hako",
+            "v-shimau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "oji",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-gin",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "supuun",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "hako",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-shimau",
+              "start": 12,
+              "end": 18,
+              "surface_form": "しまいました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "叔父[おじ]は銀[ぎん]のスプーンを箱[はこ]にしまいました。"
+        }
+      ],
       "level": 7
     },
     {
