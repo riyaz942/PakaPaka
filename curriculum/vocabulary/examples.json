@@ -2745,13 +2745,12 @@
         ]
       },
       {
-        "japanese": "彼は病気で仕事を休みました。",
-        "english": "He was sick, so he took the day off work.",
+        "japanese": "これは大した病気ではありませんよ。",
+        "english": "This isn't a serious illness, you know.",
         "vocabulary_slugs": [
-          "kare",
-          "byouki",
-          "shigoto",
-          "yasumu"
+          "kore",
+          "v-taishita",
+          "byouki"
         ]
       },
       {
@@ -2766,9 +2765,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chairo": {
@@ -2969,13 +2968,13 @@
         ]
       },
       {
-        "japanese": "あの銀行は駅に近い。",
-        "english": "That bank over there is near the station.",
+        "japanese": "駅から近いホテルはどれですか。",
+        "english": "Which hotel is close to the station?",
         "vocabulary_slugs": [
-          "ano",
-          "ginkou",
           "eki",
-          "chikai"
+          "chikai",
+          "hoteru",
+          "dore"
         ]
       },
       {
@@ -2991,48 +2990,51 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chikaku": {
     "example_sentences": [
       {
-        "japanese": "駅の近くに図書館があります。",
-        "english": "There's a library near the station.",
+        "japanese": "すみません、この近くにコンビニはありますか。",
+        "english": "Excuse me, is there a convenience store near here?",
         "vocabulary_slugs": [
-          "eki",
+          "sumimasen",
+          "kono",
           "chikaku",
-          "toshokan",
+          "konbini",
           "aru"
         ]
       },
       {
-        "japanese": "私の家はこの近くです。",
-        "english": "My house is near here.",
+        "japanese": "近くの店でりんごを三つ買いました。",
+        "english": "I bought three apples at a shop nearby.",
         "vocabulary_slugs": [
-          "watashi",
-          "ie",
-          "kono",
-          "chikaku"
+          "chikaku",
+          "mise",
+          "v-ringo",
+          "mittsu",
+          "kau-v"
         ]
       },
       {
-        "japanese": "彼は公園の近くに住んでいます。",
-        "english": "He lives near the park.",
+        "japanese": "台風が近くまで来ているので、今夜は出かけません。",
+        "english": "There's a typhoon close by, so I'm not going out tonight.",
         "vocabulary_slugs": [
-          "kare",
-          "kouen",
+          "taifuu",
           "chikaku",
-          "sumu"
+          "kuru-v",
+          "v-konya",
+          "dekakeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chikara-v": {
@@ -4153,39 +4155,41 @@
   "densha": {
     "example_sentences": [
       {
-        "japanese": "私は毎朝電車で学校へ行きます。",
-        "english": "I go to school by train every morning.",
+        "japanese": "今夜は電車がないので、タクシーで帰ります。",
+        "english": "There are no trains tonight, so I'm taking a taxi home.",
         "vocabulary_slugs": [
-          "watashi",
-          "maiasa",
+          "v-konya",
           "densha",
-          "gakkou-v",
-          "iku-v"
+          "v-nai-2",
+          "takushii",
+          "kaeru-v"
         ]
       },
       {
-        "japanese": "駅で電車を待ちました。",
-        "english": "I waited for the train at the station.",
+        "japanese": "弟は駅でずっと電車を見ています。",
+        "english": "My little brother has been at the station watching the trains the whole time.",
         "vocabulary_slugs": [
+          "otouto",
           "eki",
+          "v-zutto",
           "densha",
-          "matsu"
+          "miru-v"
         ]
       },
       {
-        "japanese": "その電車はとても速いです。",
-        "english": "That train is very fast.",
+        "japanese": "電車で電話をかけないでください。",
+        "english": "Please don't make phone calls on the train.",
         "vocabulary_slugs": [
-          "sono",
           "densha",
-          "hayai-fast"
+          "denwa",
+          "kakeru-call"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dentou": {
@@ -7460,36 +7464,41 @@
   "hajimaru": {
     "example_sentences": [
       {
-        "japanese": "学校が八時に始まります。",
-        "english": "School begins at eight.",
+        "japanese": "七時のニュースが始まりますよ。",
+        "english": "The seven o'clock news is about to start.",
         "vocabulary_slugs": [
-          "gakkou-v",
-          "hachi-v",
+          "nana-v",
+          "ji-oclock",
+          "nyuusu",
           "hajimaru"
         ]
       },
       {
-        "japanese": "映画が今始まります。",
-        "english": "The movie is starting now.",
+        "japanese": "大学は来週の月曜日から始まります。",
+        "english": "University starts next Monday.",
         "vocabulary_slugs": [
-          "eiga",
-          "ima",
+          "daigaku",
+          "raishuu",
+          "getsuyoubi",
           "hajimaru"
         ]
       },
       {
-        "japanese": "雨が始まりました。",
-        "english": "It started raining.",
+        "japanese": "食事が始まってから、父はずっと話しています。",
+        "english": "Dad has been talking nonstop since the meal started.",
         "vocabulary_slugs": [
-          "ame-v",
-          "hajimaru"
+          "shokuji",
+          "hajimaru",
+          "chichi",
+          "v-zutto",
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hajime": {
@@ -13429,12 +13438,14 @@
         ]
       },
       {
-        "japanese": "この紙は安いです。",
-        "english": "This paper is cheap.",
+        "japanese": "その白い紙を二つに切ってください。",
+        "english": "Please cut that white paper in two.",
         "vocabulary_slugs": [
-          "kono",
+          "sono",
+          "shiroi",
           "kami-paper",
-          "yasui-adj"
+          "futatsu",
+          "kiru-cut"
         ]
       },
       {
@@ -13448,9 +13459,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kanashii": {
@@ -22150,37 +22161,43 @@
   "nagai-adj": {
     "example_sentences": [
       {
-        "japanese": "この道は長いです。",
-        "english": "This road is long.",
+        "japanese": "このコートは私にはちょっと長いです。",
+        "english": "This coat is a bit long on me.",
         "vocabulary_slugs": [
           "kono",
-          "michi-v",
+          "kooto",
+          "watashi",
+          "chotto",
           "nagai-adj"
         ]
       },
       {
-        "japanese": "長い映画を見ました。",
-        "english": "I watched a long movie.",
+        "japanese": "姉の電話は長いので、先に晩ご飯を食べましょう。",
+        "english": "My sister's phone calls are long, so let's go ahead and eat dinner.",
+        "vocabulary_slugs": [
+          "ane",
+          "denwa",
+          "nagai-adj",
+          "v-sakini",
+          "bangohan",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "長い時間テレビを見てはいけませんよ。",
+        "english": "You mustn't watch TV for a long time, okay?",
         "vocabulary_slugs": [
           "nagai-adj",
-          "eiga",
+          "jikan",
+          "terebi",
           "miru-v"
-        ]
-      },
-      {
-        "japanese": "冬の夜は長いです。",
-        "english": "Winter nights are long.",
-        "vocabulary_slugs": [
-          "fuyu",
-          "yoru",
-          "nagai-adj"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nagareru": {
@@ -25322,27 +25339,28 @@
         ]
       },
       {
-        "japanese": "弟はまだ起きません。",
-        "english": "My younger brother isn't up yet.",
+        "japanese": "朝ご飯ですよ。起きてください。",
+        "english": "Breakfast! Please get up.",
         "vocabulary_slugs": [
-          "otouto",
+          "asagohan",
           "okiru"
         ]
       },
       {
-        "japanese": "今日は早く起きた。",
-        "english": "I got up early today.",
+        "japanese": "日曜日、兄は昼まで起きません。",
+        "english": "On Sundays, my older brother doesn't get up until noon.",
         "vocabulary_slugs": [
-          "kyou",
-          "hayai-early",
+          "nichiyoubi",
+          "ani",
+          "hiru",
           "okiru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "okoru-angry": {
@@ -33894,19 +33912,20 @@
         ]
       },
       {
-        "japanese": "この手紙は難しい。",
-        "english": "This letter is difficult.",
+        "japanese": "アメリカの叔母から手紙が来ました。",
+        "english": "A letter came from my aunt in America.",
         "vocabulary_slugs": [
-          "kono",
+          "v-amerika",
+          "oba",
           "tegami",
-          "muzukashii"
+          "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "teinei": {
@@ -55688,6 +55707,44 @@
           "tabemono",
           "suupaa",
           "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jidousha": {
+    "example_sentences": [
+      {
+        "japanese": "叔父は自動車の会社で働いています。",
+        "english": "My uncle works for a car company.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-jidousha",
+          "kaisha",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "あの青い自動車は誰のですか。",
+        "english": "Whose is that blue car over there?",
+        "vocabulary_slugs": [
+          "ano",
+          "aoi",
+          "v-jidousha",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "自動車が来るから、気をつけてください。",
+        "english": "There's a car coming, so please be careful.",
+        "vocabulary_slugs": [
+          "v-jidousha",
+          "kuru-v",
+          "v-kiwotsukeru"
         ]
       }
     ],
