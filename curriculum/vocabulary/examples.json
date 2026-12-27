@@ -2,12 +2,12 @@
   "abunai": {
     "example_sentences": [
       {
-        "japanese": "この道は危ないです。",
-        "english": "This road is dangerous.",
+        "japanese": "危ない！車が来ますよ。",
+        "english": "Watch out! A car's coming.",
         "vocabulary_slugs": [
-          "kono",
-          "michi-v",
-          "abunai"
+          "abunai",
+          "kuruma",
+          "kuru-v"
         ]
       },
       {
@@ -19,19 +19,21 @@
         ]
       },
       {
-        "japanese": "あの橋は危ないよ。",
-        "english": "That bridge over there is dangerous.",
+        "japanese": "熱いコーヒーを持って走るのは危ないです。",
+        "english": "It's dangerous to run with hot coffee in your hand.",
         "vocabulary_slugs": [
-          "ano",
-          "hashi-bridge",
+          "atsui-obj",
+          "koohii",
+          "motsu",
+          "hashiru",
           "abunai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "achira": {
@@ -1219,11 +1221,11 @@
         ]
       },
       {
-        "japanese": "友達と公園を歩きました。",
-        "english": "I walked through the park with a friend.",
+        "japanese": "雨が降っているので、歩きたくないです。",
+        "english": "It's raining, so I don't want to walk.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "kouen",
+          "ame-v",
+          "furu-rain",
           "aruku"
         ]
       },
@@ -1239,9 +1241,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "gpt-5.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "asa": {
@@ -4470,20 +4472,23 @@
         ]
       },
       {
-        "japanese": "弟は何度も笑いました。",
-        "english": "My younger brother laughed many times.",
+        "japanese": "今朝は熱が三十九度ありました。",
+        "english": "I had a fever of 39 degrees this morning.",
         "vocabulary_slugs": [
-          "otouto",
-          "nani",
+          "v-konchou",
+          "netsu",
+          "san-v",
+          "juu-v",
+          "kyuu-v",
           "do-degree",
-          "warau"
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "doa": {
@@ -5030,19 +5035,21 @@
         ]
       },
       {
-        "japanese": "ええ、明日は忙しいです。",
-        "english": "Yeah, tomorrow is busy.",
+        "japanese": "ええ、このラーメンはとてもおいしいですよ。",
+        "english": "Yeah, this ramen is really good.",
         "vocabulary_slugs": [
           "ee",
-          "ashita",
-          "isogashii"
+          "kono",
+          "raamen",
+          "totemo",
+          "oishii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "eiga": {
@@ -9167,15 +9174,13 @@
         ]
       },
       {
-        "japanese": "あの飛行機は空を大変低く飛んでいます。",
-        "english": "That airplane over there is flying very low across the sky.",
+        "japanese": "この飛行機は何時に着きますか。",
+        "english": "What time does this plane arrive?",
         "vocabulary_slugs": [
-          "ano",
+          "kono",
           "hikouki",
-          "sora",
-          "taihen",
-          "hikui",
-          "tobu"
+          "nannji",
+          "v-tsuku-2"
         ]
       },
       {
@@ -9189,9 +9194,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hikui": {
@@ -9249,19 +9254,21 @@
         ]
       },
       {
-        "japanese": "暇なら一緒に遊びましょう。",
-        "english": "If you're free, let's hang out together.",
+        "japanese": "暇なとき、図書館で新聞を読みます。",
+        "english": "When I'm free, I read the newspaper at the library.",
         "vocabulary_slugs": [
           "hima",
-          "v-issho",
-          "asobu"
+          "v-toki",
+          "toshokan",
+          "shinbun",
+          "yomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hiragana": {
@@ -12810,13 +12817,15 @@
   "kagi": {
     "example_sentences": [
       {
-        "japanese": "この鍵でドアを開けます。",
-        "english": "I open the door with this key.",
+        "japanese": "鍵を無くしたので、家に入ることができません。",
+        "english": "I lost my key, so I can't get into the house.",
         "vocabulary_slugs": [
-          "kono",
           "kagi",
-          "doa",
-          "akeru"
+          "nakusu",
+          "ie",
+          "hairu-v",
+          "koto",
+          "dekiru"
         ]
       },
       {
@@ -12838,9 +12847,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kai-floor": {
@@ -17707,19 +17716,20 @@
         ]
       },
       {
-        "japanese": "交番で道を聞きました。",
-        "english": "I asked for directions at the police box.",
+        "japanese": "交番のおまわりさんはとても親切でした。",
+        "english": "The officer at the police box was very kind.",
         "vocabulary_slugs": [
           "kouban",
-          "michi-v",
-          "kiku-v"
+          "v-omawarisan",
+          "totemo",
+          "shinsetsu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kouen": {
@@ -23210,11 +23220,12 @@
         ]
       },
       {
-        "japanese": "妹はお茶を習う。",
-        "english": "My younger sister is learning tea ceremony.",
+        "japanese": "姉は友達にギターを習っています。",
+        "english": "My older sister is learning guitar from a friend.",
         "vocabulary_slugs": [
-          "imouto",
-          "ocha",
+          "ane",
+          "tomodachi",
+          "gitaa",
           "naru"
         ]
       },
@@ -23229,9 +23240,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "naru-become": {
@@ -34482,22 +34493,22 @@
   "tobu": {
     "example_sentences": [
       {
-        "japanese": "私の帽子が風で飛びます。",
-        "english": "My hat blows away in the wind.",
+        "japanese": "強い風で紙が飛びました。",
+        "english": "The strong wind sent the paper flying.",
         "vocabulary_slugs": [
-          "watashi",
-          "boushi",
+          "tsuyoi",
           "kaze-wind",
+          "kami-paper",
           "tobu"
         ]
       },
       {
-        "japanese": "大きい鳥が空を飛びます。",
-        "english": "A big bird flies through the sky.",
+        "japanese": "飛行機が海の上を飛んでいます。",
+        "english": "A plane is flying over the sea.",
         "vocabulary_slugs": [
-          "ookii",
-          "tori",
-          "sora",
+          "hikouki",
+          "umi",
+          "ue",
           "tobu"
         ]
       },
@@ -34512,9 +34523,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "gpt-5.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "todokederu": {
@@ -36671,28 +36682,30 @@
         ]
       },
       {
-        "japanese": "海で魚を見ました。",
-        "english": "I saw a fish at the sea.",
+        "japanese": "海の近くに住みたいです。",
+        "english": "I want to live near the sea.",
         "vocabulary_slugs": [
           "umi",
-          "sakana",
-          "miru-v"
+          "chikaku",
+          "sumu"
         ]
       },
       {
-        "japanese": "私たちは海で遊びます。",
-        "english": "We play at the sea.",
+        "japanese": "弟は海の水を飲んで、泣きました。",
+        "english": "My little brother swallowed some seawater and cried.",
         "vocabulary_slugs": [
-          "watashitachi",
+          "otouto",
           "umi",
-          "asobu"
+          "mizu",
+          "nomu-v",
+          "naku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "unten-suru": {
@@ -37782,19 +37795,20 @@
         ]
       },
       {
-        "japanese": "山の写真を見ます。",
-        "english": "I'm looking at a photo of a mountain.",
+        "japanese": "山の上から町が見えました。",
+        "english": "We could see the town from the top of the mountain.",
         "vocabulary_slugs": [
           "yama-v",
-          "shashin",
-          "miru-v"
+          "ue",
+          "machi-v",
+          "mieru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yaraseru": {
@@ -69235,6 +69249,128 @@
           "itai",
           "v-ame",
           "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yasumi": {
+    "example_sentences": [
+      {
+        "japanese": "銀行は日曜日が休みです。",
+        "english": "The bank is closed on Sundays.",
+        "vocabulary_slugs": [
+          "ginkou",
+          "nichiyoubi",
+          "v-yasumi"
+        ]
+      },
+      {
+        "japanese": "父は休みの日によく料理をします。",
+        "english": "My father often cooks on his days off.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-yasumi",
+          "hi-sun-v",
+          "yoku",
+          "ryouri",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "来月、一週間の休みを取りたいです。",
+        "english": "I'd like to take a week off next month.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "v-isshuukan",
+          "v-yasumi",
+          "toru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-natsuyasumi": {
+    "example_sentences": [
+      {
+        "japanese": "明日から夏休みが始まります。",
+        "english": "Summer vacation starts tomorrow.",
+        "vocabulary_slugs": [
+          "ashita",
+          "v-natsuyasumi",
+          "hajimaru"
+        ]
+      },
+      {
+        "japanese": "夏休みは祖母の家で本をたくさん読みました。",
+        "english": "I read lots of books at my grandmother's house over summer vacation.",
+        "vocabulary_slugs": [
+          "v-natsuyasumi",
+          "sobo",
+          "ie",
+          "hon",
+          "takusan",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "夏休みが終わる前に、旅行したいです。",
+        "english": "I want to take a trip before summer vacation ends.",
+        "vocabulary_slugs": [
+          "v-natsuyasumi",
+          "owaru",
+          "mae",
+          "ryokou-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kieru": {
+    "example_sentences": [
+      {
+        "japanese": "台風のとき、町の電気が全部消えた。",
+        "english": "During the typhoon, all the lights in town went out.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-toki",
+          "machi-v",
+          "denki",
+          "zenbu",
+          "v-kieru"
+        ]
+      },
+      {
+        "japanese": "ストーブの火が消えたので、部屋が寒いです。",
+        "english": "The heater went out, so the room is cold.",
+        "vocabulary_slugs": [
+          "v-sutoobu",
+          "v-hi",
+          "v-kieru",
+          "heya",
+          "samui"
+        ]
+      },
+      {
+        "japanese": "私の作文がパソコンから消えました。",
+        "english": "My essay vanished from the computer.",
+        "vocabulary_slugs": [
+          "watashi",
+          "v-sakubun",
+          "pasokon",
+          "v-kieru"
         ]
       }
     ],
