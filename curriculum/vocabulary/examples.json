@@ -7595,12 +7595,14 @@
   "hako": {
     "example_sentences": [
       {
-        "japanese": "この箱を開けてください。",
-        "english": "Please open this box.",
+        "japanese": "この箱は重いので、二人で動かしましょう。",
+        "english": "This box is heavy, so let's move it together.",
         "vocabulary_slugs": [
           "kono",
           "hako",
-          "akeru"
+          "omoi",
+          "v-futari",
+          "ugokasu"
         ]
       },
       {
@@ -7623,9 +7625,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hakobu": {
@@ -11337,10 +11339,11 @@
   "itai": {
     "example_sentences": [
       {
-        "japanese": "足が痛いです。",
-        "english": "My foot hurts.",
+        "japanese": "先生、ここが痛いです。",
+        "english": "Doctor, it hurts here.",
         "vocabulary_slugs": [
-          "ashi-v",
+          "sensei",
+          "koko",
           "itai"
         ]
       },
@@ -11353,19 +11356,21 @@
         ]
       },
       {
-        "japanese": "昨日からお腹が痛いです。",
-        "english": "My stomach has been hurting since yesterday.",
+        "japanese": "手が痛いので、今日は料理をしません。",
+        "english": "My hand hurts, so I'm not cooking today.",
         "vocabulary_slugs": [
-          "kinou",
-          "onaka",
-          "itai"
+          "te-v",
+          "itai",
+          "kyou",
+          "ryouri",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "itasu": {
@@ -18607,12 +18612,14 @@
   "kutsu": {
     "example_sentences": [
       {
-        "japanese": "この靴は高いです。",
-        "english": "These shoes are expensive.",
+        "japanese": "入口に大きい靴がありますね。誰のですか。",
+        "english": "There's a big pair of shoes by the entrance. Whose are they?",
         "vocabulary_slugs": [
-          "kono",
+          "iriguchi",
+          "ookii",
           "kutsu",
-          "takai-adj"
+          "aru",
+          "dare"
         ]
       },
       {
@@ -18634,48 +18641,50 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kutsushita": {
     "example_sentences": [
       {
-        "japanese": "雨で靴下が濡れてしまいました。",
-        "english": "My socks got soaked in the rain.",
-        "vocabulary_slugs": [
-          "ame-v",
-          "kutsushita",
-          "nureru"
-        ]
-      },
-      {
-        "japanese": "洗濯した後で、白い靴下が見つかりません。",
-        "english": "After doing the laundry, I can't find my white socks.",
-        "vocabulary_slugs": [
-          "sentaku-suru",
-          "shiroi",
-          "kutsushita",
-          "mitsukaru"
-        ]
-      },
-      {
-        "japanese": "弟は赤い靴下が一番好きです。",
-        "english": "My little brother likes red socks best.",
+        "japanese": "弟の靴下がテレビの後ろにありました。",
+        "english": "My little brother's socks were behind the TV.",
         "vocabulary_slugs": [
           "otouto",
-          "akai",
           "kutsushita",
-          "ichiban",
-          "suki"
+          "terebi",
+          "ushiro",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "コンビニで黒い靴下を買ってから、会社に行きました。",
+        "english": "I bought black socks at a convenience store, then went to work.",
+        "vocabulary_slugs": [
+          "konbini",
+          "kuroi",
+          "kutsushita",
+          "kau-v",
+          "kaisha",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "自分の靴下は自分で洗ってください。",
+        "english": "Please wash your own socks.",
+        "vocabulary_slugs": [
+          "jibun",
+          "kutsushita",
+          "arau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kuukou": {
@@ -19131,38 +19140,43 @@
   "mado": {
     "example_sentences": [
       {
-        "japanese": "どの窓を開けますか。",
-        "english": "Which window will you open?",
+        "japanese": "窓のそばのテーブルをお願いします。",
+        "english": "The table by the window, please.",
         "vocabulary_slugs": [
-          "dono",
           "mado",
-          "akeru"
+          "v-soba",
+          "teeburu",
+          "onegaishimasu"
         ]
       },
       {
-        "japanese": "私は窓から海を見ます。",
-        "english": "I look at the sea from the window.",
+        "japanese": "日曜日に、兄と二人で窓を洗いました。",
+        "english": "My older brother and I washed the windows together on Sunday.",
         "vocabulary_slugs": [
-          "watashi",
+          "nichiyoubi",
+          "ani",
+          "v-futari",
           "mado",
-          "umi",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんは、電車の窓からずっと月を見ています。",
+        "english": "The baby has been gazing at the moon through the train window the whole time.",
+        "vocabulary_slugs": [
+          "akachan",
+          "densha",
+          "mado",
+          "v-zutto",
+          "tsuki-v",
           "miru-v"
-        ]
-      },
-      {
-        "japanese": "寒いので、窓を閉めます。",
-        "english": "It's cold, so I'm closing the window.",
-        "vocabulary_slugs": [
-          "samui",
-          "mado",
-          "shimeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "madoguchi": {
@@ -34776,13 +34790,14 @@
   "tomodachi": {
     "example_sentences": [
       {
-        "japanese": "私は友達と映画を見ます。",
-        "english": "I watch a movie with my friend.",
+        "japanese": "金曜日の夜、友達がうちへ来ます。",
+        "english": "A friend is coming over to my place on Friday night.",
         "vocabulary_slugs": [
-          "watashi",
+          "kinyoubi",
+          "yoru",
           "tomodachi",
-          "eiga",
-          "miru-v"
+          "uchi",
+          "kuru-v"
         ]
       },
       {
@@ -34795,19 +34810,21 @@
         ]
       },
       {
-        "japanese": "週末に友達と遊びます。",
-        "english": "I hang out with friends on the weekend.",
+        "japanese": "アメリカの友達に、日本語で手紙を書きました。",
+        "english": "I wrote a letter in Japanese to my friend in America.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "v-amerika",
           "tomodachi",
-          "asobu"
+          "nihongo",
+          "tegami",
+          "kaku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tonari": {
@@ -55745,6 +55762,168 @@
           "v-jidousha",
           "kuru-v",
           "v-kiwotsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sha-2": {
+    "example_sentences": [
+      {
+        "japanese": "今年の入学者は二千人です。",
+        "english": "There are two thousand new students this year.",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "nyuugaku-suru",
+          "v-sha-2",
+          "ni-v",
+          "sen-v",
+          "nin-counter"
+        ]
+      },
+      {
+        "japanese": "叔父は医学者なので、毎日医学の本を読みます。",
+        "english": "My uncle is a medical researcher, so he reads medical books every day.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-igaku",
+          "v-sha-2",
+          "mainichi",
+          "hon",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "あの人は本物の医者ですか。",
+        "english": "Is that person a real doctor?",
+        "vocabulary_slugs": [
+          "v-anohito",
+          "v-honmono",
+          "isha",
+          "v-sha-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ningen": {
+    "example_sentences": [
+      {
+        "japanese": "人間も動物です。",
+        "english": "Humans are animals too.",
+        "vocabulary_slugs": [
+          "v-ningen",
+          "doubutsu"
+        ]
+      },
+      {
+        "japanese": "うちのペットは、自分も人間のつもりです。",
+        "english": "Our pet thinks he's a person too.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-petto",
+          "jibun",
+          "v-ningen",
+          "v-tsumori"
+        ]
+      },
+      {
+        "japanese": "間違えるのが人間ですよ。",
+        "english": "Making mistakes is what makes us human, you know.",
+        "vocabulary_slugs": [
+          "machigaeru",
+          "v-ningen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikiru": {
+    "example_sentences": [
+      {
+        "japanese": "祖母は九十八歳まで生きました。",
+        "english": "My grandmother lived to be ninety-eight.",
+        "vocabulary_slugs": [
+          "sobo",
+          "kyuu-v",
+          "juu-v",
+          "hachi-v",
+          "sai-age",
+          "v-ikiru"
+        ]
+      },
+      {
+        "japanese": "この木は千年間、ここで生きています。",
+        "english": "This tree has been living here for a thousand years.",
+        "vocabulary_slugs": [
+          "kono",
+          "ki-tree-v",
+          "sen-v",
+          "v-nenkan",
+          "koko",
+          "v-ikiru"
+        ]
+      },
+      {
+        "japanese": "毎日を大切に生きましょう。",
+        "english": "Let's make every day count.",
+        "vocabulary_slugs": [
+          "mainichi",
+          "taisetsu",
+          "v-ikiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yoru": {
+    "example_sentences": [
+      {
+        "japanese": "帰りの時間は電車による。",
+        "english": "What time I get home depends on the trains.",
+        "vocabulary_slugs": [
+          "v-kaeri",
+          "jikan",
+          "densha",
+          "v-yoru"
+        ]
+      },
+      {
+        "japanese": "タバコによる火事が多いです。",
+        "english": "A lot of fires are caused by cigarettes.",
+        "vocabulary_slugs": [
+          "v-tabako",
+          "v-yoru",
+          "v-kaji-2",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "母の料理は、その日の気分によるんです。",
+        "english": "What my mother cooks depends on her mood that day.",
+        "vocabulary_slugs": [
+          "haha",
+          "ryouri",
+          "sono",
+          "hi-sun-v",
+          "kibun",
+          "v-yoru"
         ]
       }
     ],
