@@ -12764,19 +12764,21 @@
         ]
       },
       {
-        "japanese": "科学の授業は難しいです。",
-        "english": "The science class is difficult.",
+        "japanese": "兄は毎朝、科学のニュースを読みます。",
+        "english": "My older brother reads the science news every morning.",
         "vocabulary_slugs": [
+          "ani",
+          "maiasa",
           "kagaku",
-          "jugyou",
-          "muzukashii"
+          "nyuusu",
+          "yomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kagetsu": {
@@ -18996,11 +18998,13 @@
   "kyoukasho": {
     "example_sentences": [
       {
-        "japanese": "教科書を忘れました。",
-        "english": "I forgot my textbook.",
+        "japanese": "教科書の五ページを読んでください。",
+        "english": "Please read page five of the textbook.",
         "vocabulary_slugs": [
           "kyoukasho",
-          "wasureru"
+          "go-v",
+          "v-peeji",
+          "yomu"
         ]
       },
       {
@@ -19023,9 +19027,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kyoushitsu": {
@@ -43646,44 +43650,44 @@
   "touzen": {
     "example_sentences": [
       {
-        "japanese": "毎日練習したのだから、上手になって当然です。",
-        "english": "You practiced every day, so of course you got good.",
+        "japanese": "かばんに本を十冊入れたから、重いのは当然です。",
+        "english": "I put ten books in the bag, so of course it's heavy.",
         "vocabulary_slugs": [
-          "mainichi",
-          "renshuu-suru",
-          "jouzu",
-          "naru-become",
+          "kaban",
+          "hon",
+          "juu-v",
+          "satsu-counter",
+          "ireru-v",
+          "omoi",
           "touzen"
         ]
       },
       {
-        "japanese": "約束を忘れたら、彼女が怒るのは当然だ。",
-        "english": "If you forget a promise, it's only natural that she gets angry.",
+        "japanese": "借りたお金は、当然返さなければなりません。",
+        "english": "Naturally, you have to pay back money you've borrowed.",
         "vocabulary_slugs": [
-          "yakusoku",
-          "wasureru",
-          "kanojo",
-          "okoru-angry",
-          "touzen"
-        ]
-      },
-      {
-        "japanese": "雪がたくさん降ったので、当然バスは遅れました。",
-        "english": "It snowed a lot, so naturally the bus was late.",
-        "vocabulary_slugs": [
-          "yuki",
-          "takusan",
-          "furu-rain",
+          "kariru",
+          "okane",
           "touzen",
-          "basu",
-          "okureru"
+          "kaesu"
+        ]
+      },
+      {
+        "japanese": "駅に近いアパートは、当然高いです。",
+        "english": "Apartments close to the station are expensive, of course.",
+        "vocabulary_slugs": [
+          "eki",
+          "chikai",
+          "v-apaato",
+          "touzen",
+          "takai-adj"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "saigo-ni": {
@@ -47040,42 +47044,45 @@
   "kagakusha": {
     "example_sentences": [
       {
-        "japanese": "科学者になるのが娘の夢です。",
-        "english": "Becoming a scientist is my daughter's dream.",
+        "japanese": "父の友達は、薬を作る科学者です。",
+        "english": "My father's friend is a scientist who makes medicines.",
         "vocabulary_slugs": [
-          "kagakusha",
-          "naru-become",
-          "musume",
-          "yume"
+          "chichi",
+          "tomodachi",
+          "kusuri",
+          "tsukuru",
+          "kagakusha"
         ]
       },
       {
-        "japanese": "その科学者は、毎晩星空を見ながら考える。",
-        "english": "Every night, that scientist thinks things over while looking at the starry sky.",
+        "japanese": "科学者たちは、台風の動きをコンピューターで見ています。",
+        "english": "The scientists are watching the typhoon's movement on a computer.",
         "vocabulary_slugs": [
-          "sono",
           "kagakusha",
-          "maiban",
-          "hoshizora",
-          "miru-v",
-          "kangaeru"
+          "v-tachi-2",
+          "taifuu",
+          "v-ugoki",
+          "konpyuutaa",
+          "miru-v"
         ]
       },
       {
-        "japanese": "有名な科学者でも、失敗することはある。",
-        "english": "Even famous scientists fail sometimes.",
+        "japanese": "子供は科学者に「星はいくつありますか」と聞きました。",
+        "english": "The child asked the scientist, \"How many stars are there?\"",
         "vocabulary_slugs": [
-          "yuumei",
+          "kodomo-v",
           "kagakusha",
-          "shippai-suru",
-          "aru"
+          "hoshi",
+          "ikutsu",
+          "aru",
+          "kiku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hatsumei": {
@@ -71043,6 +71050,474 @@
           "ichi-v",
           "v-ho-2",
           "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shudan": {
+    "example_sentences": [
+      {
+        "japanese": "山の上の旅館まで行く手段は、バスだけです。",
+        "english": "The bus is the only way to get to the inn at the top of the mountain.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "ue",
+          "ryokan",
+          "iku-v",
+          "v-shudan",
+          "basu"
+        ]
+      },
+      {
+        "japanese": "電話が切れて、彼に知らせる手段が無くなりました。",
+        "english": "The phone went dead, and we lost our way of letting him know.",
+        "vocabulary_slugs": [
+          "denwa",
+          "v-kireru",
+          "kare",
+          "shiraseru",
+          "v-shudan",
+          "nakunaru"
+        ]
+      },
+      {
+        "japanese": "自転車を売るのは、最後の手段です。",
+        "english": "Selling my bike is the last resort.",
+        "vocabulary_slugs": [
+          "jitensha",
+          "uru",
+          "saigo",
+          "v-shudan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oto": {
+    "example_sentences": [
+      {
+        "japanese": "テレビの音を少し下げてください。",
+        "english": "Please turn the TV down a little.",
+        "vocabulary_slugs": [
+          "terebi",
+          "v-oto",
+          "sukoshi",
+          "v-sageru"
+        ]
+      },
+      {
+        "japanese": "雨の音が好きなので、いつも窓の近くで寝ます。",
+        "english": "I like the sound of rain, so I always sleep near the window.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "v-oto",
+          "suki",
+          "itsumo",
+          "mado",
+          "chikaku",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "叔父のギターは、とてもいい音がします。",
+        "english": "My uncle's guitar has a really nice sound.",
+        "vocabulary_slugs": [
+          "oji",
+          "gitaa",
+          "totemo",
+          "ii",
+          "v-oto",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-monooto": {
+    "example_sentences": [
+      {
+        "japanese": "夜中に台所で物音がして、起きました。",
+        "english": "There was a noise in the kitchen in the middle of the night, and I woke up.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "daidokoro",
+          "v-monooto",
+          "suru",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんが寝たので、物音を立てないでください。",
+        "english": "The baby has fallen asleep, so please don't make any noise.",
+        "vocabulary_slugs": [
+          "akachan",
+          "neru",
+          "v-monooto",
+          "v-tateru"
+        ]
+      },
+      {
+        "japanese": "彼は外の物音を聞いて、電気を消しました。",
+        "english": "He heard a noise outside and turned off the light.",
+        "vocabulary_slugs": [
+          "kare",
+          "soto",
+          "v-monooto",
+          "kiku-v",
+          "denki",
+          "kesu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-keshigomu": {
+    "example_sentences": [
+      {
+        "japanese": "テストの前に、新しい消しゴムを買いました。",
+        "english": "I bought a new eraser before the test.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "mae",
+          "atarashii-adj",
+          "v-keshigomu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "ボールペンで書いたので、消しゴムで消すことができません。",
+        "english": "I wrote it in ballpoint pen, so I can't rub it out with an eraser.",
+        "vocabulary_slugs": [
+          "booru-pen",
+          "kaku",
+          "v-keshigomu",
+          "kesu"
+        ]
+      },
+      {
+        "japanese": "その赤い消しゴムは、食べ物ではありませんよ。",
+        "english": "That red eraser is not food, you know.",
+        "vocabulary_slugs": [
+          "sono",
+          "akai",
+          "v-keshigomu",
+          "tabemono"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koukou": {
+    "example_sentences": [
+      {
+        "japanese": "姉は高校で地理を教えています。",
+        "english": "My older sister teaches geography at a high school.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-koukou",
+          "chiri",
+          "oshieru"
+        ]
+      },
+      {
+        "japanese": "この駅の近くに、高校が三つあります。",
+        "english": "There are three high schools near this station.",
+        "vocabulary_slugs": [
+          "kono",
+          "eki",
+          "chikaku",
+          "v-koukou",
+          "mittsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "高校の友達と、十年後にまた会いました。",
+        "english": "I met up with my high school friends again ten years later.",
+        "vocabulary_slugs": [
+          "v-koukou",
+          "tomodachi",
+          "juu-v",
+          "v-nengo",
+          "mata",
+          "au"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kouchou-2": {
+    "example_sentences": [
+      {
+        "japanese": "校長先生の話は、今日も長いです。",
+        "english": "The principal's speech is long again today.",
+        "vocabulary_slugs": [
+          "v-kouchou-2",
+          "sensei",
+          "hanashi",
+          "kyou",
+          "nagai-adj"
+        ]
+      },
+      {
+        "japanese": "校長は学校の入口に立って、みんなに「おはよう」と言います。",
+        "english": "The principal stands at the school entrance and says \"Good morning\" to everyone.",
+        "vocabulary_slugs": [
+          "v-kouchou-2",
+          "gakkou-v",
+          "iriguchi",
+          "tatsu-v",
+          "minna",
+          "ohayou",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "校長の大切な花を、犬が食べました。",
+        "english": "A dog ate the principal's precious flowers.",
+        "vocabulary_slugs": [
+          "v-kouchou-2",
+          "taisetsu",
+          "hana-v",
+          "inu",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shougakkou": {
+    "example_sentences": [
+      {
+        "japanese": "うちの前に小学校があるので、昼はとてもうるさいです。",
+        "english": "There's an elementary school in front of our house, so it's very noisy during the day.",
+        "vocabulary_slugs": [
+          "uchi",
+          "mae",
+          "v-shougakkou",
+          "aru",
+          "hiru",
+          "totemo",
+          "v-urusai"
+        ]
+      },
+      {
+        "japanese": "小学校のプールは、大人には小さいです。",
+        "english": "The elementary school pool is small for adults.",
+        "vocabulary_slugs": [
+          "v-shougakkou",
+          "v-puuru",
+          "otona",
+          "chiisai"
+        ]
+      },
+      {
+        "japanese": "来年、下の子が小学校に入ります。",
+        "english": "My younger child starts elementary school next year.",
+        "vocabulary_slugs": [
+          "rainen",
+          "shita-v",
+          "v-ko",
+          "v-shougakkou",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koukousei": {
+    "example_sentences": [
+      {
+        "japanese": "あの歌手は、まだ高校生だと聞きました。",
+        "english": "I heard that singer is still a high school student.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kashu",
+          "mada",
+          "v-koukousei",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "電車の中で、高校生たちがずっとゲームをしていました。",
+        "english": "On the train, some high school students were playing games the whole time.",
+        "vocabulary_slugs": [
+          "densha",
+          "naka",
+          "v-koukousei",
+          "v-tachi-2",
+          "v-zutto",
+          "geemu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "高校生は、半分の料金で映画を見ることができます。",
+        "english": "High school students can see movies for half price.",
+        "vocabulary_slugs": [
+          "v-koukousei",
+          "hanbun",
+          "v-ryoukin",
+          "eiga",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chuugakkou": {
+    "example_sentences": [
+      {
+        "japanese": "水泳は中学校から始めました。",
+        "english": "I took up swimming in junior high school.",
+        "vocabulary_slugs": [
+          "suiei",
+          "v-chuugakkou",
+          "hajimeru"
+        ]
+      },
+      {
+        "japanese": "中学校の先生から、長い手紙をもらいました。",
+        "english": "I got a long letter from my junior high school teacher.",
+        "vocabulary_slugs": [
+          "v-chuugakkou",
+          "sensei",
+          "nagai-adj",
+          "tegami",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "この中学校では、スマホを使ってはいけません。",
+        "english": "You can't use smartphones at this junior high school.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-chuugakkou",
+          "v-sumaho",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gakushuu": {
+    "example_sentences": [
+      {
+        "japanese": "この辞書は、日本語の学習にとても便利です。",
+        "english": "This dictionary is really handy for learning Japanese.",
+        "vocabulary_slugs": [
+          "kono",
+          "jisho",
+          "nihongo",
+          "v-gakushuu",
+          "totemo",
+          "benri"
+        ]
+      },
+      {
+        "japanese": "今週の学習計画を、まだ立てていません。",
+        "english": "I haven't made this week's study plan yet.",
+        "vocabulary_slugs": [
+          "konshuu",
+          "v-gakushuu",
+          "keikaku",
+          "mada",
+          "v-tateru"
+        ]
+      },
+      {
+        "japanese": "子供の学習には、十分な休みも大切です。",
+        "english": "Getting enough rest is also important for children's learning.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-gakushuu",
+          "juubun",
+          "v-yasumi",
+          "taisetsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dan-2": {
+    "example_sentences": [
+      {
+        "japanese": "ここに段がありますから、気をつけてください。",
+        "english": "There's a step here, so please be careful.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-dan-2",
+          "aru",
+          "v-kiwotsukeru"
+        ]
+      },
+      {
+        "japanese": "祖母は段を一つずつ、ゆっくり上ります。",
+        "english": "My grandmother climbs slowly, one step at a time.",
+        "vocabulary_slugs": [
+          "sobo",
+          "hitotsu",
+          "v-dan-2",
+          "v-zutsu",
+          "yukkuri",
+          "v-noboru"
+        ]
+      },
+      {
+        "japanese": "弟は一番下の段で転んで、泣きました。",
+        "english": "My little brother tripped on the bottom step and cried.",
+        "vocabulary_slugs": [
+          "otouto",
+          "ichiban",
+          "shita-v",
+          "v-dan-2",
+          "v-korobu",
+          "naku"
         ]
       }
     ],
