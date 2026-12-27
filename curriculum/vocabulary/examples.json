@@ -14329,12 +14329,13 @@
   "kasanaru": {
     "example_sentences": [
       {
-        "japanese": "会議と約束の時間が重なってしまいました。",
-        "english": "The meeting ended up at the same time as my appointment.",
+        "japanese": "水泳の大会とテストの日が重なりました。",
+        "english": "The swim meet and my test fell on the same day.",
         "vocabulary_slugs": [
-          "kaigi",
-          "yakusoku",
-          "jikan",
+          "suiei",
+          "v-taikai",
+          "tesuto",
+          "hi-sun-v",
           "kasanaru"
         ]
       },
@@ -14349,21 +14350,24 @@
         ]
       },
       {
-        "japanese": "仕事が重なって、今週はとても忙しいです。",
-        "english": "Work has piled up, so I'm very busy this week.",
+        "japanese": "電話の声とテレビの音が重なって、話がよく分かりません。",
+        "english": "The voice on the phone and the TV are overlapping, so I can't really follow the conversation.",
         "vocabulary_slugs": [
-          "shigoto",
+          "denwa",
+          "koe",
+          "terebi",
+          "v-oto",
           "kasanaru",
-          "konshuu",
-          "totemo",
-          "isogashii"
+          "hanashi",
+          "yoku",
+          "wakaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kasaneru": {
@@ -73112,6 +73116,604 @@
           "taisetsu",
           "v-ippo",
           "omou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tengoku": {
+    "example_sentences": [
+      {
+        "japanese": "暑い日のプールは天国です。",
+        "english": "On a hot day, the pool is paradise.",
+        "vocabulary_slugs": [
+          "atsui-hot",
+          "hi-sun-v",
+          "v-puuru",
+          "v-tengoku"
+        ]
+      },
+      {
+        "japanese": "子供が「犬も天国に行くの？」と聞きました。",
+        "english": "The child asked, \"Do dogs go to heaven too?\"",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "inu",
+          "v-tengoku",
+          "iku-v",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "おばあちゃんは天国でおじいちゃんに会ったと思う。",
+        "english": "I think Grandma has met Grandpa again in heaven.",
+        "vocabulary_slugs": [
+          "v-obaachan",
+          "v-tengoku",
+          "v-ojiichan",
+          "au",
+          "omou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaeru-2": {
+    "example_sentences": [
+      {
+        "japanese": "今日はテストが返る日です。",
+        "english": "Today is the day we get our tests back.",
+        "vocabulary_slugs": [
+          "kyou",
+          "tesuto",
+          "v-kaeru-2",
+          "hi-sun-v"
+        ]
+      },
+      {
+        "japanese": "友達に貸したお金は、まだ返っていません。",
+        "english": "The money I lent my friend still hasn't come back.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "kasu",
+          "okane",
+          "mada",
+          "v-kaeru-2"
+        ]
+      },
+      {
+        "japanese": "おもちゃの店で、父は子供に返ります。",
+        "english": "In a toy shop, my father turns back into a child.",
+        "vocabulary_slugs": [
+          "v-omocha",
+          "mise",
+          "chichi",
+          "kodomo-v",
+          "v-kaeru-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-maemotte": {
+    "example_sentences": [
+      {
+        "japanese": "会社を休むときは、前もって部長に話してください。",
+        "english": "When you're going to take a day off work, please talk to the department manager in advance.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "yasumu",
+          "v-toki",
+          "v-maemotte",
+          "buchou",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "人気のレストランなので、前もって電話をかけました。",
+        "english": "It's a popular restaurant, so I called ahead.",
+        "vocabulary_slugs": [
+          "v-ninki",
+          "resutoran",
+          "v-maemotte",
+          "denwa",
+          "kakeru-call"
+        ]
+      },
+      {
+        "japanese": "山の天気は、前もってチェックしたほうがいいですよ。",
+        "english": "You should check the mountain weather beforehand.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "tenki",
+          "v-maemotte",
+          "v-chekku",
+          "suru",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jimi": {
+    "example_sentences": [
+      {
+        "japanese": "パーティーには、その服はちょっと地味だと思う。",
+        "english": "I think those clothes are a bit plain for a party.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "sono",
+          "fuku",
+          "chotto",
+          "v-jimi",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "あの店は地味です。でも、ラーメンは最高です。",
+        "english": "That place is nothing much to look at. But the ramen is fantastic.",
+        "vocabulary_slugs": [
+          "ano",
+          "mise",
+          "v-jimi",
+          "demo",
+          "raamen",
+          "v-saikou"
+        ]
+      },
+      {
+        "japanese": "箱に番号を書くだけの地味な仕事です。",
+        "english": "It's an unglamorous job: I just write numbers on boxes.",
+        "vocabulary_slugs": [
+          "hako",
+          "bangou",
+          "kaku",
+          "v-jimi",
+          "shigoto"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-meijin": {
+    "example_sentences": [
+      {
+        "japanese": "うちの犬は靴下を見つける名人です。",
+        "english": "Our dog is an expert at finding socks.",
+        "vocabulary_slugs": [
+          "uchi",
+          "inu",
+          "kutsushita",
+          "mitsukeru",
+          "v-meijin"
+        ]
+      },
+      {
+        "japanese": "あの名人が作る椅子はとても丈夫です。",
+        "english": "The chairs that master makes are really sturdy.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-meijin",
+          "tsukuru",
+          "isu",
+          "totemo",
+          "v-joubu-2"
+        ]
+      },
+      {
+        "japanese": "子供のとき、すしの名人になりたかったです。",
+        "english": "When I was a kid, I wanted to become a sushi master.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-toki",
+          "sushi",
+          "v-meijin",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-joutatsu": {
+    "example_sentences": [
+      {
+        "japanese": "妹のピアノはずいぶん上達しました。",
+        "english": "My little sister's piano playing has improved a lot.",
+        "vocabulary_slugs": [
+          "imouto",
+          "piano",
+          "v-zuibun",
+          "v-joutatsu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "料理が全然上達しないので、母に教わっています。",
+        "english": "My cooking isn't getting any better, so I'm learning from my mother.",
+        "vocabulary_slugs": [
+          "ryouri",
+          "zenzen",
+          "v-joutatsu",
+          "suru",
+          "haha",
+          "v-osowaru"
+        ]
+      },
+      {
+        "japanese": "上達が早いですね。前に習ったことがありますか。",
+        "english": "You're improving fast. Have you taken lessons before?",
+        "vocabulary_slugs": [
+          "v-joutatsu",
+          "hayai-early",
+          "mae",
+          "naru",
+          "koto",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jettoki": {
+    "example_sentences": [
+      {
+        "japanese": "ジェット機の音で、赤ちゃんが起きました。",
+        "english": "The noise of a jet woke the baby.",
+        "vocabulary_slugs": [
+          "v-jettoki",
+          "v-oto",
+          "akachan",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "社長は自分のジェット機で海外に行きます。",
+        "english": "The company president travels abroad on a private jet.",
+        "vocabulary_slugs": [
+          "shachou",
+          "jibun",
+          "v-jettoki",
+          "v-kaigai",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "このジェット機には何人乗ることができますか。",
+        "english": "How many people can this jet carry?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-jettoki",
+          "nan",
+          "nin-counter",
+          "noru",
+          "koto",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ooya": {
+    "example_sentences": [
+      {
+        "japanese": "鍵を無くしたので、大家さんの家に行きました。",
+        "english": "I lost my key, so I went to my landlord's house.",
+        "vocabulary_slugs": [
+          "kagi",
+          "nakusu",
+          "v-ooya",
+          "v-san-4",
+          "ie",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "大家さんが庭の野菜をたくさんくれました。",
+        "english": "My landlord gave me lots of vegetables from the garden.",
+        "vocabulary_slugs": [
+          "v-ooya",
+          "v-san-4",
+          "niwa",
+          "yasai",
+          "takusan",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "このアパートの大家さんは一階に住んでいます。",
+        "english": "The landlord of this apartment building lives on the first floor.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-apaato",
+          "v-ooya",
+          "v-san-4",
+          "ichi-v",
+          "kai-floor",
+          "sumu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hakujin": {
+    "example_sentences": [
+      {
+        "japanese": "その町の人口の半分は白人です。",
+        "english": "Half of that town's population is white.",
+        "vocabulary_slugs": [
+          "sono",
+          "machi-v",
+          "v-jinkou",
+          "hanbun",
+          "v-hakujin"
+        ]
+      },
+      {
+        "japanese": "アメリカ人には、白人ではない人も多いです。",
+        "english": "Many Americans are not white.",
+        "vocabulary_slugs": [
+          "v-amerikajin",
+          "v-hakujin",
+          "hito",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "白人の少年と犬が旅をする物語です。",
+        "english": "It's a story about a white boy and a dog who go on a journey.",
+        "vocabulary_slugs": [
+          "v-hakujin",
+          "shounen",
+          "inu",
+          "v-tabi",
+          "suru",
+          "v-monogatari"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoujiru": {
+    "example_sentences": [
+      {
+        "japanese": "台風で、電車に遅れが生じるでしょう。",
+        "english": "The typhoon will probably cause train delays.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "densha",
+          "v-okure",
+          "v-shoujiru"
+        ]
+      },
+      {
+        "japanese": "意見の違いが生じるのは当然です。",
+        "english": "It's only natural for differences of opinion to arise.",
+        "vocabulary_slugs": [
+          "iken",
+          "v-chigai",
+          "v-shoujiru",
+          "touzen"
+        ]
+      },
+      {
+        "japanese": "来月、アパートに空きが生じると聞きました。",
+        "english": "I heard there will be a vacancy in the apartment building next month.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "v-apaato",
+          "v-aki",
+          "v-shoujiru",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaji": {
+    "example_sentences": [
+      {
+        "japanese": "夫と家事を半分ずつしています。",
+        "english": "My husband and I each do half of the housework.",
+        "vocabulary_slugs": [
+          "otto",
+          "v-kaji",
+          "hanbun",
+          "v-zutsu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "家事が全部終わってから、コーヒーを飲みます。",
+        "english": "I have a coffee once all the housework is done.",
+        "vocabulary_slugs": [
+          "v-kaji",
+          "zenbu",
+          "owaru",
+          "koohii",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "家事の中で、料理が一番好きです。",
+        "english": "Of all the household chores, I like cooking the most.",
+        "vocabulary_slugs": [
+          "v-kaji",
+          "naka",
+          "ryouri",
+          "ichiban",
+          "suki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-daimei": {
+    "example_sentences": [
+      {
+        "japanese": "作文の題名をまだ書いていません。",
+        "english": "I haven't written the title of my essay yet.",
+        "vocabulary_slugs": [
+          "v-sakubun",
+          "v-daimei",
+          "mada",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "この曲の題名は何ですか。",
+        "english": "What's the title of this song?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kyoku",
+          "v-daimei",
+          "nan"
+        ]
+      },
+      {
+        "japanese": "題名が面白かったから、この本を借りました。",
+        "english": "I borrowed this book because the title was funny.",
+        "vocabulary_slugs": [
+          "v-daimei",
+          "omoshiroi",
+          "kono",
+          "hon",
+          "kariru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ka-4": {
+    "example_sentences": [
+      {
+        "japanese": "頭が痛いときは、どの科に行きますか。",
+        "english": "Which department do you go to when your head hurts?",
+        "vocabulary_slugs": [
+          "atama",
+          "itai",
+          "v-toki",
+          "dono",
+          "v-ka-4",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "この病院は科が多いので、入口に地図があります。",
+        "english": "This hospital has a lot of departments, so there's a map at the entrance.",
+        "vocabulary_slugs": [
+          "kono",
+          "byouin",
+          "v-ka-4",
+          "ooi",
+          "iriguchi",
+          "chizu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "高校の音楽科に入学したいです。",
+        "english": "I want to get into the music department of a high school.",
+        "vocabulary_slugs": [
+          "v-koukou",
+          "ongaku",
+          "v-ka-4",
+          "nyuugaku-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aki": {
+    "example_sentences": [
+      {
+        "japanese": "今夜、ホテルの部屋に空きはありますか。",
+        "english": "Does the hotel have any rooms available tonight?",
+        "vocabulary_slugs": [
+          "v-konya",
+          "hoteru",
+          "heya",
+          "v-aki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "十時のクラスにはもう空きがありません。",
+        "english": "There are no spots left in the ten o'clock class.",
+        "vocabulary_slugs": [
+          "juu-v",
+          "ji-oclock",
+          "v-kurasu",
+          "mou",
+          "v-aki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "机と窓の間に、少し空きがあります。",
+        "english": "There's a little empty space between the desk and the window.",
+        "vocabulary_slugs": [
+          "tsukue",
+          "mado",
+          "aida",
+          "sukoshi",
+          "v-aki",
+          "aru"
         ]
       }
     ],
