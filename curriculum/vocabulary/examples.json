@@ -41040,46 +41040,41 @@
   "konpyuutaa": {
     "example_sentences": [
       {
-        "japanese": "会社のコンピューターが壊れて、仕事ができませんでした。",
-        "english": "The office computer broke down, so I couldn't get any work done.",
+        "japanese": "コンピューターが動かないので、紙に書いてください。",
+        "english": "The computer isn't working, so please write it on paper.",
         "vocabulary_slugs": [
-          "kaisha",
           "konpyuutaa",
-          "kowareru",
-          "shigoto",
-          "dekiru"
+          "ugoku",
+          "kami-paper",
+          "kaku"
         ]
       },
       {
-        "japanese": "図書館のコンピューターは、三十分しか使えません。",
-        "english": "You can only use the library computers for thirty minutes.",
+        "japanese": "このコンピューターは私の車より高いです。",
+        "english": "This computer costs more than my car.",
         "vocabulary_slugs": [
-          "toshokan",
+          "kono",
           "konpyuutaa",
-          "san-v",
-          "juu-v",
-          "fun",
-          "tsukaeru"
+          "watashi",
+          "kuruma",
+          "takai-adj"
         ]
       },
       {
-        "japanese": "祖母は八十歳で、コンピューターを習い始めました。",
-        "english": "My grandmother started learning to use a computer at eighty.",
+        "japanese": "コンピューターで町の地図を作りました。",
+        "english": "I made a map of the town on the computer.",
         "vocabulary_slugs": [
-          "sobo",
-          "hachi-v",
-          "juu-v",
-          "sai-age",
           "konpyuutaa",
-          "naru",
-          "hajimeru"
+          "machi-v",
+          "chizu",
+          "tsukuru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "intaanetto": {
@@ -65770,6 +65765,584 @@
           "v-anoko",
           "v-shikkari",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kenka-2": {
+    "example_sentences": [
+      {
+        "japanese": "兄と弟が台所でけんかをしています。",
+        "english": "My older brother and younger brother are fighting in the kitchen.",
+        "vocabulary_slugs": [
+          "ani",
+          "otouto",
+          "daidokoro",
+          "v-kenka-2",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "けんかの後で、二人は何も話しませんでした。",
+        "english": "After the fight, the two of them didn't say a word.",
+        "vocabulary_slugs": [
+          "v-kenka-2",
+          "v-ato",
+          "v-futari",
+          "nani-mo",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "小さなことでけんかをしないでください。",
+        "english": "Please don't fight over little things.",
+        "vocabulary_slugs": [
+          "v-chiisana",
+          "koto",
+          "v-kenka-2",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suutsu": {
+    "example_sentences": [
+      {
+        "japanese": "大事な会があるので、黒いスーツを着ました。",
+        "english": "I had an important meeting, so I wore a black suit.",
+        "vocabulary_slugs": [
+          "v-daiji",
+          "v-kai-4",
+          "aru",
+          "kuroi",
+          "v-suutsu",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "このスーツに赤いネクタイはどうですか。",
+        "english": "How about a red tie with this suit?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-suutsu",
+          "akai",
+          "nekutai",
+          "dou"
+        ]
+      },
+      {
+        "japanese": "雨の日にスーツで自転車に乗るのは大変です。",
+        "english": "Riding a bicycle in a suit on a rainy day is tough.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "hi-sun-v",
+          "v-suutsu",
+          "jitensha",
+          "noru",
+          "taihen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-katagata": {
+    "example_sentences": [
+      {
+        "japanese": "近所の方々から、花をたくさんもらいました。",
+        "english": "I got lots of flowers from the people in the neighborhood.",
+        "vocabulary_slugs": [
+          "v-kinjo",
+          "v-katagata",
+          "hana-v",
+          "takusan",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "パーティーに来た方々の名前をノートに書きました。",
+        "english": "I wrote the names of everyone who came to the party in a notebook.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "kuru-v",
+          "v-katagata",
+          "namae",
+          "nooto",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "外国の方々も、この図書館で本を借りることができます。",
+        "english": "People from other countries can borrow books at this library too.",
+        "vocabulary_slugs": [
+          "gaikoku",
+          "v-katagata",
+          "kono",
+          "toshokan",
+          "hon",
+          "kariru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sayuu": {
+    "example_sentences": [
+      {
+        "japanese": "左右の靴が違いますよ。",
+        "english": "Your left and right shoes don't match, you know.",
+        "vocabulary_slugs": [
+          "v-sayuu",
+          "kutsu",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "大使館の左右に高いビルがあります。",
+        "english": "There are tall buildings to the left and right of the embassy.",
+        "vocabulary_slugs": [
+          "v-taishikan",
+          "v-sayuu",
+          "takai-adj",
+          "v-biru",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "車が多いから、左右を見てから渡りましょう。",
+        "english": "There are a lot of cars, so let's look both ways before we cross.",
+        "vocabulary_slugs": [
+          "kuruma",
+          "ooi",
+          "v-sayuu",
+          "miru-v",
+          "watar"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taihan": {
+    "example_sentences": [
+      {
+        "japanese": "クラスの大半が風邪で来ませんでした。",
+        "english": "Most of the class didn't come because of colds.",
+        "vocabulary_slugs": [
+          "v-kurasu",
+          "v-taihan",
+          "kaze-cold",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "今月のお金の大半を服に使いました。",
+        "english": "I spent most of this month's money on clothes.",
+        "vocabulary_slugs": [
+          "kongetsu",
+          "okane",
+          "v-taihan",
+          "fuku",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "この銀行の口座は、大半が会社の物です。",
+        "english": "Most of the accounts at this bank belong to companies.",
+        "vocabulary_slugs": [
+          "kono",
+          "ginkou",
+          "kouza",
+          "v-taihan",
+          "kaisha",
+          "mono"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iihito": {
+    "example_sentences": [
+      {
+        "japanese": "あのおまわりさんは、本当にいい人ですね。",
+        "english": "That police officer is a really nice person, isn't he?",
+        "vocabulary_slugs": [
+          "ano",
+          "v-omawarisan",
+          "v-hontou",
+          "v-iihito"
+        ]
+      },
+      {
+        "japanese": "部下がいい人だから、毎日楽しいです。",
+        "english": "My team member is such a nice person that every day is fun.",
+        "vocabulary_slugs": [
+          "v-buka",
+          "v-iihito",
+          "mainichi",
+          "tanoshii"
+        ]
+      },
+      {
+        "japanese": "アメリカで、いい人にたくさん会いました。",
+        "english": "I met a lot of kind people in America.",
+        "vocabulary_slugs": [
+          "v-amerika",
+          "v-iihito",
+          "takusan",
+          "au"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chuugaku": {
+    "example_sentences": [
+      {
+        "japanese": "中学のとき、僕は歌が下手でした。",
+        "english": "In junior high school, I was bad at singing.",
+        "vocabulary_slugs": [
+          "v-chuugaku",
+          "v-toki",
+          "boku",
+          "uta",
+          "heta"
+        ]
+      },
+      {
+        "japanese": "駅の近くに中学が二つあります。",
+        "english": "There are two junior high schools near the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "chikaku",
+          "v-chuugaku",
+          "futatsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "あの子は来年、中学に入ります。",
+        "english": "That child starts junior high school next year.",
+        "vocabulary_slugs": [
+          "v-anoko",
+          "rainen",
+          "v-chuugaku",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ohiru": {
+    "example_sentences": [
+      {
+        "japanese": "仕事が多くて、お昼を食べる時間がありませんでした。",
+        "english": "I had so much work that there was no time to eat lunch.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "ooi",
+          "v-ohiru",
+          "taberu",
+          "jikan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "コンビニへお昼を買いに行きませんか。",
+        "english": "Want to go to the convenience store to buy lunch?",
+        "vocabulary_slugs": [
+          "konbini",
+          "v-ohiru",
+          "kau-v",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "今日のお昼は、昨日のカレーです。",
+        "english": "Today's lunch is yesterday's curry.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-ohiru",
+          "kinou",
+          "karee"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-waruguchi": {
+    "example_sentences": [
+      {
+        "japanese": "親友の悪口は聞きたくないです。",
+        "english": "I don't want to hear bad things about my best friend.",
+        "vocabulary_slugs": [
+          "v-shinyuu",
+          "v-waruguchi",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "エレベーターの中で社長の悪口を言ってはいけません。",
+        "english": "You mustn't bad-mouth the company president in the elevator.",
+        "vocabulary_slugs": [
+          "erebeetaa",
+          "naka",
+          "shachou",
+          "v-waruguchi",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "姉の手紙は、半分が私の悪口でした。",
+        "english": "Half of my older sister's letter was complaints about me.",
+        "vocabulary_slugs": [
+          "ane",
+          "tegami",
+          "hanbun",
+          "watashi",
+          "v-waruguchi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bannin": {
+    "example_sentences": [
+      {
+        "japanese": "水は万人の物です。",
+        "english": "Water belongs to everyone.",
+        "vocabulary_slugs": [
+          "mizu",
+          "v-bannin",
+          "mono"
+        ]
+      },
+      {
+        "japanese": "万人が好む味を作るのは難しいです。",
+        "english": "It's hard to create a flavor that everybody likes.",
+        "vocabulary_slugs": [
+          "v-bannin",
+          "v-konomu",
+          "v-aji",
+          "tsukuru",
+          "muzukashii"
+        ]
+      },
+      {
+        "japanese": "これは万人に分かる映画ではありません。",
+        "english": "This isn't a movie that everyone will understand.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-bannin",
+          "wakaru",
+          "eiga"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hakaru": {
+    "example_sentences": [
+      {
+        "japanese": "二つの国は、スポーツで友好を図りました。",
+        "english": "The two countries tried to build friendly ties through sports.",
+        "vocabulary_slugs": [
+          "futatsu",
+          "v-kuni",
+          "supootsu",
+          "v-yuukou-2",
+          "v-hakaru"
+        ]
+      },
+      {
+        "japanese": "空港は、乗る人の安全を図らなければなりません。",
+        "english": "The airport must take steps to keep passengers safe.",
+        "vocabulary_slugs": [
+          "kuukou",
+          "noru",
+          "hito",
+          "anzen",
+          "v-hakaru"
+        ]
+      },
+      {
+        "japanese": "彼らは夜中に取引の中止を図りました。",
+        "english": "In the middle of the night, they tried to get the deal called off.",
+        "vocabulary_slugs": [
+          "v-karera",
+          "v-yonaka",
+          "torihiki",
+          "v-chuushi",
+          "v-hakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yoroshii": {
+    "example_sentences": [
+      {
+        "japanese": "明日の会は、午後三時でよろしいですか。",
+        "english": "Is three in the afternoon all right for tomorrow's meeting?",
+        "vocabulary_slugs": [
+          "ashita",
+          "v-kai-4",
+          "gogo",
+          "san-v",
+          "ji-oclock",
+          "v-yoroshii"
+        ]
+      },
+      {
+        "japanese": "お茶とコーヒーと、どちらがよろしいですか。",
+        "english": "Which would you prefer, tea or coffee?",
+        "vocabulary_slugs": [
+          "ocha",
+          "koohii",
+          "dochira",
+          "v-yoroshii"
+        ]
+      },
+      {
+        "japanese": "先生は作文を読んで、「よろしい」と言いました。",
+        "english": "The teacher read the essay and said, \"Very good.\"",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-sakubun",
+          "yomu",
+          "v-yoroshii",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iri": {
+    "example_sentences": [
+      {
+        "japanese": "父に名前入りのペンをあげました。",
+        "english": "I gave my father a pen with his name on it.",
+        "vocabulary_slugs": [
+          "chichi",
+          "namae",
+          "v-iri",
+          "pen",
+          "ageru"
+        ]
+      },
+      {
+        "japanese": "台風で、映画館は人の入りが悪かったです。",
+        "english": "Because of the typhoon, not many people came to the cinema.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "eigakan",
+          "hito",
+          "v-iri",
+          "warui"
+        ]
+      },
+      {
+        "japanese": "りんご入りのパンを四つ買いました。",
+        "english": "I bought four pieces of bread with apple in them.",
+        "vocabulary_slugs": [
+          "v-ringo",
+          "v-iri",
+          "pan",
+          "yottsu",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-teokure": {
+    "example_sentences": [
+      {
+        "japanese": "花に水をあげるのが遅くて、手遅れでした。",
+        "english": "I watered the flowers too late, and there was no saving them.",
+        "vocabulary_slugs": [
+          "hana-v",
+          "mizu",
+          "ageru",
+          "osoi",
+          "v-teokure"
+        ]
+      },
+      {
+        "japanese": "歯医者は「この歯は手遅れです」と言いました。",
+        "english": "The dentist said, \"This tooth is beyond saving.\"",
+        "vocabulary_slugs": [
+          "v-haisha-2",
+          "kono",
+          "ha-tooth",
+          "v-teokure",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "火事に気づいたときは、手遅れでした。",
+        "english": "By the time we noticed the fire, it was too late.",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "v-kizuku",
+          "v-toki",
+          "v-teokure"
         ]
       }
     ],
