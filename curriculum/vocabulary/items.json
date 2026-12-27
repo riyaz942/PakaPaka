@@ -80704,7 +80704,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -80752,40 +80752,40 @@
           "furigana": "ギターを売[う]って、新[あたら]しいパソコンを買[か]った。"
         },
         {
-          "japanese": "彼は駅で新聞を売ります。",
-          "english": "He sells newspapers at the station.",
+          "japanese": "祖母の大切な着物だから、売らないでください。",
+          "english": "It's my grandmother's precious kimono, so please don't sell it.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kare",
-            "eki",
-            "shinbun",
+            "sobo",
+            "taisetsu",
+            "v-kimono",
             "uru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "sobo",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "eki",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "taisetsu",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "shinbun",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "v-kimono",
+              "start": 6,
+              "end": 8
             },
             {
               "vocabulary_slug": "uru",
-              "start": 7,
-              "end": 11,
-              "surface_form": "売ります",
-              "inflection": "masu"
+              "start": 12,
+              "end": 17,
+              "surface_form": "売らないで",
+              "inflection": "nai"
             }
           ],
-          "furigana": "彼[かれ]は駅[えき]で新[しん]聞[ぶん]を売[う]ります。"
+          "furigana": "祖[そ]母[ぼ]の大[たい]切[せつ]な着[き]物[もの]だから、売[う]らないでください。"
         },
         {
           "japanese": "切手はどこで売っていますか。",
@@ -97629,52 +97629,52 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "バターが無くなったから、スーパーで買ってください。",
-          "english": "We've run out of butter, so please buy some at the supermarket.",
+          "japanese": "歯医者に行ってから、歯の痛みが無くなりました。",
+          "english": "Since I went to the dentist, my toothache has gone away.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "v-bataa",
-            "nakunaru",
-            "suupaa",
-            "kau-v",
-            "v-kudasai"
+            "v-haisha-2",
+            "iku-v",
+            "ha-tooth",
+            "v-itami",
+            "nakunaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-bataa",
+              "vocabulary_slug": "v-haisha-2",
               "start": 0,
               "end": 3
             },
             {
-              "vocabulary_slug": "nakunaru",
+              "vocabulary_slug": "iku-v",
               "start": 4,
-              "end": 9,
-              "surface_form": "無くなった",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "suupaa",
-              "start": 12,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 17,
-              "end": 20,
-              "surface_form": "買って",
+              "end": 7,
+              "surface_form": "行って",
               "inflection": "te"
             },
             {
-              "vocabulary_slug": "v-kudasai",
-              "start": 20,
-              "end": 24
+              "vocabulary_slug": "ha-tooth",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-itami",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "nakunaru",
+              "start": 15,
+              "end": 22,
+              "surface_form": "無くなりました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "バターが無[な]くなったから、スーパーで買[か]ってください。"
+          "furigana": "歯[は]医[い]者[しゃ]に行[い]ってから、歯[は]の痛[いた]みが無[な]くなりました。"
         },
         {
           "japanese": "近所の八百屋が、先月無くなりました。",
