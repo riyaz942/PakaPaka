@@ -12642,5 +12642,50 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-monogoto": {
+    "meaning_mnemonic": "Life is made of every <kanji form=\"物\">thing</kanji> you can touch and every <kanji form=\"事\">matter</kanji> you can only talk about. Put the two together and you have <vocabulary form=\"物事\">things</vocabulary> of every kind.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-juudai": {
+    "meaning_mnemonic": "A problem too <kanji form=\"重\">heavy</kanji> to lift and too <kanji form=\"大\">big</kanji> to walk around is a <vocabulary form=\"重大\">serious</vocabulary> one. The word takes な before the noun it describes.",
+    "description": "Used for weighty matters such as mistakes, accidents, decisions and announcements. It does not describe a person or an object that is dear to you.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-mikakeru": {
+    "meaning_mnemonic": "The <kanji form=\"見\">see</kanji> kanji and the <vocabulary form=\"見かける\">to (happen to) see</vocabulary> word share one meaning. With かける on the end, you see a person or a thing by chance, without looking for it.",
+    "reading_mnemonic": "The み you learned in 見る is still here, so when you were not even looking, <vocabulary form=\"見かける\">to (happen to) see</vocabulary> is <reading>みかける</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-denshi": {
+    "meaning_mnemonic": "Science words use <kanji form=\"子\">child</kanji> to name a tiny particle. The tiny particle that carries <kanji form=\"電\">electricity</kanji> is the <vocabulary form=\"電子\">electron</vocabulary>.",
+    "description": "In daily life you mostly meet this word in front of another noun, where it means electronic, as in the Japanese words for microwave oven and e-book.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-imani": {
+    "meaning_mnemonic": "The <kanji form=\"今\">now</kanji> kanji and the <vocabulary form=\"今に\">before long</vocabulary> word are nearly the same. The added に moves you from this moment to one that is coming soon.",
+    "reading_mnemonic": "You already know 今 by itself as いま, so add に to the end and <vocabulary form=\"今に\">before long</vocabulary> is <reading>いまに</reading>.",
+    "description": "Often used for a prediction or a warning, like telling someone that they will be sorry before long.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
