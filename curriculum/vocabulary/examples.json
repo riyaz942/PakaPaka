@@ -7248,20 +7248,22 @@
         ]
       },
       {
-        "japanese": "歯ブラシと石鹸をかばんに入れました。",
-        "english": "I put a toothbrush and soap in my bag.",
+        "japanese": "旅館に歯ブラシがあるので、持って行かなくてもいいです。",
+        "english": "The inn has toothbrushes, so you don't have to bring one.",
         "vocabulary_slugs": [
           "haburashi",
-          "sekken",
-          "kaban",
-          "ireru-v"
+          "ryokan",
+          "aru",
+          "motsu",
+          "iku-v",
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hachi-v": {
@@ -36972,44 +36974,46 @@
   "ushi": {
     "example_sentences": [
       {
-        "japanese": "農家の牛が道の真ん中で寝ていて、車が止まった。",
-        "english": "A farmer's cow was lying asleep in the middle of the road, so the cars stopped.",
+        "japanese": "大きい牛が道に立っていて、バスが止まりました。",
+        "english": "A big cow was standing in the road, and the bus stopped.",
         "vocabulary_slugs": [
-          "nouka",
           "ushi",
+          "ookii",
           "michi-v",
-          "mannaka",
-          "neru",
-          "kuruma",
+          "tatsu-v",
+          "basu",
           "tomaru"
         ]
       },
       {
-        "japanese": "牛は水をたくさん飲むそうです。",
-        "english": "I hear cows drink a lot of water.",
+        "japanese": "毎朝五時に起きて、牛に水をあげます。",
+        "english": "I get up at five every morning and give the cows water.",
         "vocabulary_slugs": [
           "ushi",
+          "maiasa",
+          "go-v",
+          "ji-oclock",
+          "okiru",
           "mizu",
-          "takusan",
-          "nomu-v"
+          "ageru"
         ]
       },
       {
-        "japanese": "子供のころ、牛が怖くて近くに行けなかった。",
-        "english": "As a kid, I was so scared of cows that I couldn't go near them.",
+        "japanese": "あの白い牛の名前は「バター」です。",
+        "english": "That white cow's name is \"Butter.\"",
         "vocabulary_slugs": [
-          "kodomo-v",
           "ushi",
-          "kowai",
-          "chikaku",
-          "ikeru"
+          "ano",
+          "shiroi",
+          "namae",
+          "v-bataa"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ushiro": {
@@ -75606,6 +75610,558 @@
           "jibun",
           "te-v",
           "v-mitsumeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-houbou": {
+    "example_sentences": [
+      {
+        "japanese": "傘を無くしたので、駅の近くを方々歩きました。",
+        "english": "I lost my umbrella, so I walked here and there around the station.",
+        "vocabulary_slugs": [
+          "v-houbou",
+          "kasa",
+          "nakusu",
+          "eki",
+          "chikaku",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "方々の本屋で聞いて、やっとこの辞書を見つけました。",
+        "english": "I asked at bookstores here and there, and at last I found this dictionary.",
+        "vocabulary_slugs": [
+          "v-houbou",
+          "v-honya",
+          "kiku-v",
+          "v-yatto",
+          "kono",
+          "jisho",
+          "mitsukeru"
+        ]
+      },
+      {
+        "japanese": "祖父は方々の港で働いたことがあります。",
+        "english": "My grandfather has worked in ports here and there.",
+        "vocabulary_slugs": [
+          "v-houbou",
+          "sofu",
+          "v-minato",
+          "hataraku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ate": {
+    "example_sentences": [
+      {
+        "japanese": "兄の地図は当てになりません。",
+        "english": "My older brother's map can't be relied on.",
+        "vocabulary_slugs": [
+          "v-ate",
+          "ani",
+          "chizu",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "親のお金を当てにしてはいけませんよ。",
+        "english": "You mustn't count on your parents' money.",
+        "vocabulary_slugs": [
+          "v-ate",
+          "oya",
+          "okane",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "当てもなく、夜の町を歩きました。",
+        "english": "I walked through the town at night with nowhere in mind.",
+        "vocabulary_slugs": [
+          "v-ate",
+          "v-nai-2",
+          "yoru",
+          "machi-v",
+          "aruku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-anime": {
+    "example_sentences": [
+      {
+        "japanese": "土曜日の朝は、妹とアニメを見ます。",
+        "english": "On Saturday mornings I watch anime with my younger sister.",
+        "vocabulary_slugs": [
+          "v-anime",
+          "doyoubi",
+          "asa",
+          "imouto",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "このアニメの歌はとても人気があります。",
+        "english": "The song from this anime is very popular.",
+        "vocabulary_slugs": [
+          "v-anime",
+          "kono",
+          "uta",
+          "totemo",
+          "v-ninki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "どんなアニメが一番好きですか。",
+        "english": "What kind of anime do you like best?",
+        "vocabulary_slugs": [
+          "v-anime",
+          "donna",
+          "ichiban",
+          "suki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tochi": {
+    "example_sentences": [
+      {
+        "japanese": "この土地は駅に近いので、高いです。",
+        "english": "This land is close to the station, so it's expensive.",
+        "vocabulary_slugs": [
+          "v-tochi",
+          "kono",
+          "eki",
+          "chikai",
+          "takai-adj"
+        ]
+      },
+      {
+        "japanese": "叔父の土地には、木が一本しかありません。",
+        "english": "There is only one tree on my uncle's land.",
+        "vocabulary_slugs": [
+          "v-tochi",
+          "oji",
+          "ki-tree-v",
+          "v-ippon",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "ここは市の土地だから、車を止めないでください。",
+        "english": "This is city land, so please don't park here.",
+        "vocabulary_slugs": [
+          "v-tochi",
+          "koko",
+          "shi-city",
+          "kuruma",
+          "tomeru-stop"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuchi": {
+    "example_sentences": [
+      {
+        "japanese": "子供たちは土で小さな山を作りました。",
+        "english": "The children made a small mountain out of dirt.",
+        "vocabulary_slugs": [
+          "v-tsuchi",
+          "v-kodomotachi",
+          "v-chiisana",
+          "yama-v",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "雨が降ったので、庭の土はまだ冷たいです。",
+        "english": "It rained, so the soil in the garden is still cold.",
+        "vocabulary_slugs": [
+          "v-tsuchi",
+          "ame-v",
+          "furu-rain",
+          "niwa",
+          "mada",
+          "tsumetai"
+        ]
+      },
+      {
+        "japanese": "この野菜は土の味がします。",
+        "english": "These vegetables taste like dirt.",
+        "vocabulary_slugs": [
+          "v-tsuchi",
+          "kono",
+          "yasai",
+          "v-aji",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuushoku": {
+    "example_sentences": [
+      {
+        "japanese": "ホテルの夕食は六時からです。",
+        "english": "Dinner at the hotel is from six o'clock.",
+        "vocabulary_slugs": [
+          "v-yuushoku",
+          "hoteru",
+          "roku-v",
+          "ji-oclock"
+        ]
+      },
+      {
+        "japanese": "帰りが遅くなって、夕食はパンだけでした。",
+        "english": "I got home late, and dinner was just bread.",
+        "vocabulary_slugs": [
+          "v-yuushoku",
+          "v-kaeri",
+          "osoi",
+          "naru-become",
+          "pan"
+        ]
+      },
+      {
+        "japanese": "犬が夕食の肉を全部食べました。",
+        "english": "The dog ate all the meat we had for dinner.",
+        "vocabulary_slugs": [
+          "v-yuushoku",
+          "inu",
+          "niku",
+          "zenbu",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-futoru": {
+    "example_sentences": [
+      {
+        "japanese": "夏休みの間に、三キロ太りました。",
+        "english": "I put on three kilos over the summer vacation.",
+        "vocabulary_slugs": [
+          "v-futoru",
+          "v-natsuyasumi",
+          "aida",
+          "san-v",
+          "v-kiro"
+        ]
+      },
+      {
+        "japanese": "太るから、夜中にラーメンを食べないほうがいいですよ。",
+        "english": "You'll put on weight, so you'd better not eat ramen in the middle of the night.",
+        "vocabulary_slugs": [
+          "v-futoru",
+          "v-yonaka",
+          "raamen",
+          "taberu",
+          "hou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "この魚は太っていて、おいしいです。",
+        "english": "This fish is nice and fat, and it tastes good.",
+        "vocabulary_slugs": [
+          "v-futoru",
+          "kono",
+          "sakana",
+          "oishii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saru-2": {
+    "example_sentences": [
+      {
+        "japanese": "台風は今朝、日本を去りました。",
+        "english": "The typhoon left Japan this morning.",
+        "vocabulary_slugs": [
+          "v-saru-2",
+          "taifuu",
+          "v-konchou",
+          "nihon"
+        ]
+      },
+      {
+        "japanese": "社長は「ありがとう」と言って、会社を去りました。",
+        "english": "The company president said \"thank you\" and left the company.",
+        "vocabulary_slugs": [
+          "v-saru-2",
+          "shachou",
+          "arigatou",
+          "iu-v",
+          "kaisha"
+        ]
+      },
+      {
+        "japanese": "親友が町を去る日、私は駅で泣きました。",
+        "english": "The day my best friend left town, I cried at the station.",
+        "vocabulary_slugs": [
+          "v-saru-2",
+          "v-shinyuu",
+          "machi-v",
+          "hi-sun-v",
+          "watashi",
+          "eki",
+          "naku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seimei": {
+    "example_sentences": [
+      {
+        "japanese": "大使館はまだ声明を出していません。",
+        "english": "The embassy has not issued a statement yet.",
+        "vocabulary_slugs": [
+          "v-seimei",
+          "v-taishikan",
+          "mada",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "市長の声明を新聞で読みましたか。",
+        "english": "Did you read the mayor's statement in the newspaper?",
+        "vocabulary_slugs": [
+          "v-seimei",
+          "v-shichou",
+          "shinbun",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "議長の声明は長くて、意味がよく分かりません。",
+        "english": "The chairperson's statement is long, and I don't really understand what it means.",
+        "vocabulary_slugs": [
+          "v-seimei",
+          "v-gichou",
+          "nagai-adj",
+          "imi",
+          "yoku",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tariru": {
+    "example_sentences": [
+      {
+        "japanese": "バスのお金が百円足りません。",
+        "english": "I'm a hundred yen short for the bus.",
+        "vocabulary_slugs": [
+          "v-tariru",
+          "basu",
+          "okane",
+          "hyaku-v",
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "椅子が二つ足りないので、教室から運びましょう。",
+        "english": "We're two chairs short, so let's carry some over from the classroom.",
+        "vocabulary_slugs": [
+          "v-tariru",
+          "isu",
+          "futatsu",
+          "kyoushitsu",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "十人のパーティーだから、ケーキは三つで足りるでしょう。",
+        "english": "It's a party for ten, so three cakes should be enough.",
+        "vocabulary_slugs": [
+          "v-tariru",
+          "juu-v",
+          "nin-counter",
+          "v-paatii",
+          "keeki",
+          "mittsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tasu": {
+    "example_sentences": [
+      {
+        "japanese": "八に六を足して、答えを書いてください。",
+        "english": "Add six to eight and write the answer.",
+        "vocabulary_slugs": [
+          "v-tasu",
+          "hachi-v",
+          "roku-v",
+          "kotae",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "弟は手を使って、三と四を足しました。",
+        "english": "My younger brother used his hands to add three and four.",
+        "vocabulary_slugs": [
+          "v-tasu",
+          "otouto",
+          "te-v",
+          "tsukau",
+          "san-v",
+          "yon-v"
+        ]
+      },
+      {
+        "japanese": "このカレーには、塩を少し足したほうがいいです。",
+        "english": "You'd better add a little salt to this curry.",
+        "vocabulary_slugs": [
+          "v-tasu",
+          "kono",
+          "karee",
+          "shio",
+          "sukoshi",
+          "hou",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-meue": {
+    "example_sentences": [
+      {
+        "japanese": "目上の人に「君」と言ってはいけません。",
+        "english": "You mustn't call a superior \"kimi.\"",
+        "vocabulary_slugs": [
+          "v-meue",
+          "hito",
+          "kimi",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "会議では、目上の人が先に座ります。",
+        "english": "At meetings, the senior people sit down first.",
+        "vocabulary_slugs": [
+          "v-meue",
+          "kaigi",
+          "hito",
+          "v-sakini",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "目上の人に手紙を書くとき、いつも辞書を使います。",
+        "english": "When I write a letter to someone senior to me, I always use a dictionary.",
+        "vocabulary_slugs": [
+          "v-meue",
+          "hito",
+          "tegami",
+          "kaku",
+          "v-toki",
+          "itsumo",
+          "jisho",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suisen-2": {
+    "example_sentences": [
+      {
+        "japanese": "この小屋のトイレは水洗ではありません。",
+        "english": "The toilet in this cabin isn't a flush toilet.",
+        "vocabulary_slugs": [
+          "v-suisen-2",
+          "kono",
+          "v-koya",
+          "toire"
+        ]
+      },
+      {
+        "japanese": "祖母の家のトイレは、去年水洗になりました。",
+        "english": "The toilet at my grandmother's house was changed to a flush toilet last year.",
+        "vocabulary_slugs": [
+          "v-suisen-2",
+          "sobo",
+          "ie",
+          "toire",
+          "kyonen",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "フィルムは、五分ぐらい水洗してください。",
+        "english": "Please wash the film in water for about five minutes.",
+        "vocabulary_slugs": [
+          "v-suisen-2",
+          "v-firumu",
+          "go-v",
+          "fun",
+          "suru"
         ]
       }
     ],
