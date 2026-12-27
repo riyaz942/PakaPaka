@@ -23768,42 +23768,43 @@
   "netsu": {
     "example_sentences": [
       {
-        "japanese": "熱があるので、今日は早く寝ます。",
-        "english": "I have a fever, so I'm going to bed early tonight.",
+        "japanese": "昨日から熱があって、頭が痛いです。",
+        "english": "I've had a fever since yesterday, and my head hurts.",
         "vocabulary_slugs": [
+          "kinou",
           "netsu",
           "aru",
-          "kyou",
-          "hayai-early",
-          "neru"
+          "atama",
+          "itai"
         ]
       },
       {
-        "japanese": "赤ちゃんの熱が夜になっても下がらない。",
-        "english": "The baby's fever still hasn't come down, even now that it's night.",
+        "japanese": "今朝、赤ちゃんの熱がやっと下がりました。",
+        "english": "This morning, the baby's fever finally went down.",
         "vocabulary_slugs": [
+          "v-konchou",
           "akachan",
           "netsu",
-          "yoru",
-          "naru-become",
+          "v-yatto",
           "sagaru"
         ]
       },
       {
-        "japanese": "パソコンが熱を持って、動かなくなった。",
-        "english": "The computer got hot and stopped working.",
+        "japanese": "このコップは熱に強いから、安全です。",
+        "english": "This glass stands up well to heat, so it's safe.",
         "vocabulary_slugs": [
-          "pasokon",
+          "kono",
+          "koppu",
           "netsu",
-          "motsu",
-          "ugoku"
+          "tsuyoi",
+          "anzen"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ni-v": {
@@ -27291,12 +27292,14 @@
         ]
       },
       {
-        "japanese": "毎晩ラーメンを食べないほうがいいですよ。",
-        "english": "You'd better not eat ramen every night.",
+        "japanese": "寒い夜は、熱いラーメンがうまい。",
+        "english": "On a cold night, hot ramen tastes great.",
         "vocabulary_slugs": [
-          "maiban",
+          "samui",
+          "yoru",
+          "atsui-obj",
           "raamen",
-          "taberu"
+          "v-umai"
         ]
       },
       {
@@ -27313,9 +27316,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "raigetsu": {
@@ -66981,6 +66984,540 @@
           "nakusu",
           "ii",
           "v-kimi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nanigoto": {
+    "example_sentences": [
+      {
+        "japanese": "何事も初めは難しいです。",
+        "english": "Everything is hard at first.",
+        "vocabulary_slugs": [
+          "v-nanigoto",
+          "hajime",
+          "muzukashii"
+        ]
+      },
+      {
+        "japanese": "こんな時間に何事ですか。",
+        "english": "What on earth is going on at this hour?",
+        "vocabulary_slugs": [
+          "konna",
+          "jikan",
+          "v-nanigoto"
+        ]
+      },
+      {
+        "japanese": "台風の夜は、何事もなく終わりました。",
+        "english": "The night of the typhoon passed without incident.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "yoru",
+          "v-nanigoto",
+          "v-nai-2",
+          "owaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sonohi": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、その日は仕事があります。",
+        "english": "Sorry, I have work that day.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-sonohi",
+          "shigoto",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "その日、初めて彼女と話した。",
+        "english": "That day, I talked with her for the first time.",
+        "vocabulary_slugs": [
+          "v-sonohi",
+          "v-hajimete",
+          "kanojo",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "父は、その日の新聞を今も持っています。",
+        "english": "My father still has the newspaper from that day.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-sonohi",
+          "shinbun",
+          "ima",
+          "motsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-imanimo": {
+    "example_sentences": [
+      {
+        "japanese": "今にもバスが出ると思って、走りました。",
+        "english": "I thought the bus was going to leave any second, so I ran.",
+        "vocabulary_slugs": [
+          "v-imanimo",
+          "basu",
+          "deru-v",
+          "omou",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "テストの後、今にも泣きたい気分でした。",
+        "english": "After the test, I felt like I could cry at any moment.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "v-ato",
+          "v-imanimo",
+          "naku",
+          "kibun"
+        ]
+      },
+      {
+        "japanese": "夜中のトイレは、今にも何かが出る気がする。",
+        "english": "In the middle of the night, the bathroom feels like something could pop out at any moment.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "toire",
+          "v-imanimo",
+          "v-nanika",
+          "deru-v",
+          "v-ki",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nakaba": {
+    "example_sentences": [
+      {
+        "japanese": "旅の半ばで、お金が無くなりました。",
+        "english": "Halfway through the trip, I ran out of money.",
+        "vocabulary_slugs": [
+          "v-tabi",
+          "v-nakaba",
+          "okane",
+          "nakunaru"
+        ]
+      },
+      {
+        "japanese": "八月の半ばは、どの電車も人が多い。",
+        "english": "In the middle of August, every train is crowded.",
+        "vocabulary_slugs": [
+          "hachi-v",
+          "gatsu-month",
+          "v-nakaba",
+          "dono",
+          "densha",
+          "hito",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "この物語の半ばで、医者は町を出ます。",
+        "english": "Halfway through this story, the doctor leaves town.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "v-nakaba",
+          "isha",
+          "machi-v",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kami-3": {
+    "example_sentences": [
+      {
+        "japanese": "ここから上は、水がきれいです。",
+        "english": "From here upstream, the water is clean.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-kami-3",
+          "mizu",
+          "kirei"
+        ]
+      },
+      {
+        "japanese": "上の町で雨が降ったから、今日は水が多い。",
+        "english": "It rained in the town upriver, so the water is high today.",
+        "vocabulary_slugs": [
+          "v-kami-3",
+          "machi-v",
+          "ame-v",
+          "furu-rain",
+          "kyou",
+          "mizu",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "アマゾンの上の方には、町が少ない。",
+        "english": "There are few towns along the upper part of the Amazon.",
+        "vocabulary_slugs": [
+          "v-kami-3",
+          "hou",
+          "machi-v",
+          "v-sukunai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kiji": {
+    "example_sentences": [
+      {
+        "japanese": "高いコートは、やっぱり生地が違いますね。",
+        "english": "With an expensive coat, the fabric really is different, isn't it?",
+        "vocabulary_slugs": [
+          "takai-adj",
+          "kooto",
+          "yappari",
+          "v-kiji",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "パンの生地を作って、一時間待ちます。",
+        "english": "You make the bread dough, then wait an hour.",
+        "vocabulary_slugs": [
+          "pan",
+          "v-kiji",
+          "tsukuru",
+          "ichi-v",
+          "jikan",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "夏の服は、どんな生地がいいですか。",
+        "english": "What kind of fabric is good for summer clothes?",
+        "vocabulary_slugs": [
+          "natsu",
+          "fuku",
+          "donna",
+          "v-kiji",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yomi": {
+    "example_sentences": [
+      {
+        "japanese": "名前の読みをカタカナで書いてください。",
+        "english": "Please write the reading of your name in katakana.",
+        "vocabulary_slugs": [
+          "namae",
+          "v-yomi",
+          "katakana",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "「生」は、読みが多くて難しい。",
+        "english": "The character 生 has so many readings that it's difficult.",
+        "vocabulary_slugs": [
+          "v-nama",
+          "v-yomi",
+          "ooi",
+          "muzukashii"
+        ]
+      },
+      {
+        "japanese": "日本語は、読みより会話が楽しいです。",
+        "english": "With Japanese, conversation is more fun than reading.",
+        "vocabulary_slugs": [
+          "nihongo",
+          "v-yomi",
+          "v-kaiwa",
+          "tanoshii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-takamaru": {
+    "example_sentences": [
+      {
+        "japanese": "大会の前の晩は、気分が高まる。",
+        "english": "The night before a tournament, my excitement builds.",
+        "vocabulary_slugs": [
+          "v-taikai",
+          "mae",
+          "ban",
+          "kibun",
+          "v-takamaru"
+        ]
+      },
+      {
+        "japanese": "あの歌手の人気は、今年すごく高まった。",
+        "english": "That singer's popularity has really grown this year.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kashu",
+          "v-ninki",
+          "kotoshi",
+          "sugoi",
+          "v-takamaru"
+        ]
+      },
+      {
+        "japanese": "火事のニュースで、人々の不安が高まりました。",
+        "english": "The news of the fire made people more anxious.",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "nyuusu",
+          "v-hitobito",
+          "fuan",
+          "v-takamaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikko": {
+    "example_sentences": [
+      {
+        "japanese": "このりんごは一個いくらですか。",
+        "english": "How much is one of these apples?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ringo",
+          "v-ikko",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "シャツのボタンが一個取れました。",
+        "english": "A button came off my shirt.",
+        "vocabulary_slugs": [
+          "shatsu",
+          "v-botan",
+          "v-ikko",
+          "v-toreru"
+        ]
+      },
+      {
+        "japanese": "甘い物は、一日に一個までですよ。",
+        "english": "Only one sweet a day, okay?",
+        "vocabulary_slugs": [
+          "amai",
+          "mono",
+          "v-ichinichi",
+          "v-ikko"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iikoto": {
+    "example_sentences": [
+      {
+        "japanese": "昨日は、いいことがたくさんありました。",
+        "english": "A lot of good things happened yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-iikoto",
+          "takusan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "あっ、いいことを思いついた！",
+        "english": "Oh, I just had a good idea!",
+        "vocabulary_slugs": [
+          "v-a",
+          "v-iikoto",
+          "v-omoitsuku"
+        ]
+      },
+      {
+        "japanese": "誰かにいいことをした日は、ご飯がおいしい。",
+        "english": "Food tastes better on days when I've done something good for someone.",
+        "vocabulary_slugs": [
+          "v-dareka",
+          "v-iikoto",
+          "suru",
+          "hi-sun-v",
+          "gohan",
+          "oishii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-honya": {
+    "example_sentences": [
+      {
+        "japanese": "本屋で地図を買ってから、旅に出た。",
+        "english": "I bought a map at a bookstore, then set off on my trip.",
+        "vocabulary_slugs": [
+          "v-honya",
+          "chizu",
+          "kau-v",
+          "v-tabi",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "うちの近所には、本屋が一つもありません。",
+        "english": "There isn't a single bookstore in my neighborhood.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-kinjo",
+          "v-honya",
+          "hitotsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "姉は駅の本屋で働いています。",
+        "english": "My older sister works at the bookstore in the station.",
+        "vocabulary_slugs": [
+          "ane",
+          "eki",
+          "v-honya",
+          "hataraku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kakkoii": {
+    "example_sentences": [
+      {
+        "japanese": "このチームの名前、かっこいいね。",
+        "english": "This team's name is cool, isn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-chiimu",
+          "namae",
+          "v-kakkoii"
+        ]
+      },
+      {
+        "japanese": "かっこいい靴を見つけたから、すぐに買った。",
+        "english": "I found some stylish shoes, so I bought them right away.",
+        "vocabulary_slugs": [
+          "v-kakkoii",
+          "kutsu",
+          "mitsukeru",
+          "v-suguni",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "青い自転車に乗るおばあちゃんは、かっこいい。",
+        "english": "Grandma looks cool riding her blue bicycle.",
+        "vocabulary_slugs": [
+          "aoi",
+          "jitensha",
+          "noru",
+          "v-obaachan",
+          "v-kakkoii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sumaho": {
+    "example_sentences": [
+      {
+        "japanese": "スマホの地図を見て、ホテルに着きました。",
+        "english": "I followed the map on my phone and got to the hotel.",
+        "vocabulary_slugs": [
+          "v-sumaho",
+          "chizu",
+          "miru-v",
+          "hoteru",
+          "v-tsuku-2"
+        ]
+      },
+      {
+        "japanese": "映画館では、スマホを使わないでください。",
+        "english": "Please don't use your phone in the movie theater.",
+        "vocabulary_slugs": [
+          "eigakan",
+          "v-sumaho",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "祖父は毎晩、スマホで歌を聞く。",
+        "english": "My grandfather listens to songs on his smartphone every night.",
+        "vocabulary_slugs": [
+          "sofu",
+          "maiban",
+          "v-sumaho",
+          "uta",
+          "kiku-v"
         ]
       }
     ],
