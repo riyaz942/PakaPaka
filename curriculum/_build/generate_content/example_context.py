@@ -54,6 +54,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+import furigana  # noqa: E402
 from generate_content import context, level_check, tatoeba  # noqa: E402
 
 
@@ -125,6 +126,7 @@ def vocab_context(slug):
         "extra_allowed": {form} | level_check.pattern_words(
             earlier_grammar + recent_grammar + later_grammar),
         "target_forms": [form] + ([reading] if reading and reading != form else []),
+        "target_suffix": furigana.example_suffix(item),
         "anchors": anchors,
         "starter": starter_words(vocab, item),
     }

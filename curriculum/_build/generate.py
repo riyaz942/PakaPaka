@@ -185,6 +185,7 @@ def _inline_examples(item, entry, known_readings, vocab_forms, label, errors, dr
     Furigana comes from the tokenizer at build time (never the LLM); the 2c
     gate already rejected drafts the tokenizer can't annotate, so a failure
     here means a hand edit needs fixing and is only warned about."""
+    target_suffix = furigana_lib.example_suffix(item)
     sentences = []
     ready = [s for i, s in enumerate(entry.get("example_sentences", [])) if f"vocabulary:{item['slug']}#{i}" not in draft]
     for j, s in enumerate(ready):
@@ -203,7 +204,7 @@ def _inline_examples(item, entry, known_readings, vocab_forms, label, errors, dr
             )
             if word_spans:
                 sentence["word_spans"] = word_spans
-        furigana = furigana_lib.annotate_sentence(s["japanese"], known_readings)
+        furigana = furigana_lib.annotate_sentence(s["japanese"], known_readings, target_suffix=target_suffix)
         if furigana:
             sentence["furigana"] = furigana
         elif any(furigana_lib.is_kanji(ch) for ch in s["japanese"]):

@@ -65,6 +65,31 @@ class GrammarTest(unittest.TestCase):
         self.assertTrue(any("potential" in x for x in ve.grammar_above(sentence("本が読めます。", "hon", "yomu"), 3)))
 
 
+class SuffixReadingTest(unittest.TestCase):
+    def test_productive_suffixes_keep_their_reading_without_changing_nouns(self):
+        import generate
+
+        for slug, text, expected in [
+            ("v-jou-3", "安全上、机の上に置いてください。", "安[あん]全[ぜん]上[じょう]、机[つくえ]の上[うえ]に置[お]いてください。"),
+            ("v-jou-3", "仕事上、医学上", "仕[し]事[ごと]上[じょう]、医[い]学[がく]上[じょう]"),
+            ("v-ka-6", "料理家の家", "料[りょう]理[り]家[か]の家[いえ]"),
+            ("v-ka-8", "台風下で泳いではいけません。", "台[たい]風[ふう]下[か]で泳[およ]いではいけません。"),
+            ("ue", "毎日上を見ます。", "毎[まい]日[にち]上[うえ]を見[み]ます。"),
+        ]:
+            with self.subTest(slug=slug, text=text):
+                item = dict(word(slug))
+                generate._inline_examples(item, draft(sentence(text)), ve._known_readings(), {}, slug, [], ())
+                self.assertEqual(item["example_sentences"][0]["furigana"], expected)
+
+    def test_suffix_gate_catches_a_noun_instead_of_the_requested_reading(self):
+        good = sentence("安全上、ここで泳いではいけません。", "anzen", "v-jou-3", "koko", "oyogu")
+        bad = sentence("本はテーブルの上です。", "hon", "teeburu", "v-jou-3")
+        errors = ve.validate_draft("vocab", "v-jou-3", draft(good, bad))
+        self.assertEqual(len(errors), 1, errors)
+        self.assertIn("example_sentences[1]", errors[0])
+        self.assertIn("上[じょう]", errors[0])
+
+
 class StarterTest(unittest.TestCase):
     def test_the_ten_planned_examples_pass(self):
         starters = sorted((w for w in context.load_vocab() if w.get("starter_order")), key=lambda w: w["starter_order"])

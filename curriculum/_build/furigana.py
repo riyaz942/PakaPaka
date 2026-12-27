@@ -494,7 +494,15 @@ def _fallback_annotate_token(surface, reading):
     )
 
 
-def annotate_sentence(text, known_readings=None):
+def example_suffix(item):
+    """The single-kanji suffix taught by this card, in bracket notation."""
+    form = item.get("primary_form", "")
+    if item.get("word_type") == "suffix" and len(form) == 1 and is_kanji(form):
+        return item.get("furigana")
+    return None
+
+
+def annotate_sentence(text, known_readings=None, *, target_suffix=None):
     """Tokenizes `text` and annotates each kanji-bearing token, falling back
     to the tokenizer's own reading when a token isn't in the dataset. Returns
     None (never a wrong/partial result) if the round-trip invariant fails.
@@ -505,6 +513,9 @@ def annotate_sentence(text, known_readings=None):
     (e.g. 私 -> わたくし) can differ from the reading the curriculum actually
     teaches for it (わたし), even when both are valid dictionary readings.
     See `_known_reading` for where that override stops applying.
+
+    For vocabulary examples, a suffix card can confirm the tokenizer's
+    reading even when the full compound has no dictionary entry.
     """
     by_word_reading, primary_by_word = _load_dataset()
     tagger = _get_tagger()
@@ -550,7 +561,13 @@ def annotate_sentence(text, known_readings=None):
         # "らい"/"き"), so a surface-keyed lookup cannot be the tiebreaker.
         # The curriculum's own reading wins where it applies, otherwise the
         # tokenizer's reading of this token in this sentence.
-        chosen = _known_reading(tokens, index, known_readings, primary_by_word) or reading
+        # In 安全上 the suffix card and tokenizer agree on じょう. A global
+        # override for 上 would also change the noun in 机の上 in the same text.
+        if (target_suffix and index > 0 and token.feature.pos1 == "接尾辞"
+                and target_suffix == f"{surface}[{reading}]"):
+            chosen = reading
+        else:
+            chosen = _known_reading(tokens, index, known_readings, primary_by_word) or reading
 
         # The dataset is consulted only for its *segmentation* (大[だい]学[がく]
         # rather than 大学[だいがく]); a miss costs granularity, not accuracy,

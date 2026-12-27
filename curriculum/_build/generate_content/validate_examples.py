@@ -321,11 +321,15 @@ def validate_draft(kind, slug, draft, ctx=None):
 
         # 5. furigana must annotate cleanly — a rejection, not a pass-through
         if any(furigana_lib.is_kanji(ch) for ch in jp):
-            if furigana_lib.annotate_sentence(jp, known_readings) is None:
+            suffix = ctx.get("target_suffix")
+            annotated = furigana_lib.annotate_sentence(jp, known_readings, target_suffix=suffix)
+            if annotated is None:
                 errors.append(
                     f"example_sentences[{i}] ({jp}): furigana annotation failed "
                     "(tokenizer round-trip)"
                 )
+            elif suffix and f"{target_label}[" in annotated and suffix not in annotated:
+                errors.append(f"example_sentences[{i}] ({jp}): expected the suffix {suffix}, got {annotated}")
 
     return errors
 
