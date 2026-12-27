@@ -2933,29 +2933,31 @@
         ]
       },
       {
-        "japanese": "地下は少し寒いです。",
-        "english": "It's a bit cold underground.",
+        "japanese": "車は、病院の地下に止めてください。",
+        "english": "Please park your car in the hospital basement.",
         "vocabulary_slugs": [
+          "kuruma",
+          "byouin",
           "chika",
-          "sukoshi",
-          "samui"
+          "tomeru-stop"
         ]
       },
       {
-        "japanese": "地下鉄の駅は地下にあります。",
-        "english": "The subway station is underground.",
+        "japanese": "地下の部屋は、窓がないので静かだ。",
+        "english": "The basement room has no windows, so it's quiet.",
         "vocabulary_slugs": [
-          "chikatetsu",
-          "eki",
           "chika",
-          "aru"
+          "heya",
+          "mado",
+          "v-nai-2",
+          "shizuka"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chikai": {
@@ -5481,44 +5483,44 @@
   "fuan": {
     "example_sentences": [
       {
-        "japanese": "一人で外国へ行くのは、ちょっと不安です。",
-        "english": "I'm a bit nervous about going abroad on my own.",
+        "japanese": "一人の夜は、少し不安です。",
+        "english": "I get a little uneasy on nights when I'm alone.",
         "vocabulary_slugs": [
-          "hitori-de",
-          "gaikoku",
-          "iku-v",
-          "chotto",
+          "v-hitori",
+          "yoru",
+          "sukoshi",
           "fuan"
         ]
       },
       {
-        "japanese": "夜の道が暗くて、娘は不安な顔をしていた。",
-        "english": "The road was dark at night, and my daughter looked uneasy.",
+        "japanese": "お金の不安がない人はいますか。",
+        "english": "Is there anyone who has no worries about money?",
         "vocabulary_slugs": [
-          "yoru",
-          "michi-v",
-          "kurai",
-          "musume",
+          "okane",
           "fuan",
-          "kao"
+          "v-nai-2",
+          "hito",
+          "iru-exist"
         ]
       },
       {
-        "japanese": "先生が説明してくれたので、不安がなくなりました。",
-        "english": "The teacher explained it to me, so my worries went away.",
+        "japanese": "兄から一ヶ月電話がないので、家族は不安な毎日です。",
+        "english": "My older brother hasn't called for a month, so these are anxious days for my family.",
         "vocabulary_slugs": [
-          "sensei",
-          "setsumei-suru",
-          "kureru",
+          "ani",
+          "v-ikkagetsu",
+          "denwa",
+          "v-nai-2",
+          "kazoku",
           "fuan",
-          "nakunaru"
+          "mainichi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "fuben": {
@@ -9049,13 +9051,13 @@
   "hikidashi": {
     "example_sentences": [
       {
-        "japanese": "机の引き出しに鍵があります。",
-        "english": "There's a key in the desk drawer.",
+        "japanese": "ナイフとフォークは、右の引き出しです。",
+        "english": "The knives and forks are in the drawer on the right.",
         "vocabulary_slugs": [
-          "tsukue",
-          "hikidashi",
-          "kagi",
-          "aru"
+          "naifu",
+          "fooku",
+          "migi-v",
+          "hikidashi"
         ]
       },
       {
@@ -9069,20 +9071,21 @@
         ]
       },
       {
-        "japanese": "引き出しを開けて写真を見ました。",
-        "english": "I opened the drawer and looked at the photos.",
+        "japanese": "弟の引き出しで、先月のパンを見つけました。",
+        "english": "I found last month's bread in my little brother's drawer.",
         "vocabulary_slugs": [
+          "otouto",
           "hikidashi",
-          "akeru",
-          "shashin",
-          "miru-v"
+          "sengetsu",
+          "pan",
+          "mitsukeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hikkosu": {
@@ -42797,46 +42800,46 @@
   "torihiki": {
     "example_sentences": [
       {
-        "japanese": "あの会社とは、もう十年も取引をしています。",
-        "english": "We've been doing business with that company for ten years now.",
+        "japanese": "この銀行は、アメリカの会社との取引が多いです。",
+        "english": "This bank does a lot of business with American companies.",
         "vocabulary_slugs": [
-          "ano",
+          "kono",
+          "ginkou",
+          "v-amerika",
           "kaisha",
-          "mou",
-          "juu-v",
-          "nen-year",
+          "torihiki",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "大きな取引の前に、父は赤いネクタイを買った。",
+        "english": "Before a big deal, my father bought a red necktie.",
+        "vocabulary_slugs": [
+          "v-ookina",
+          "torihiki",
+          "mae",
+          "chichi",
+          "akai",
+          "nekutai",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "りんご二つで、弟と取引をしました。",
+        "english": "I made a deal with my little brother for two apples.",
+        "vocabulary_slugs": [
+          "v-ringo",
+          "futatsu",
+          "otouto",
           "torihiki",
           "suru"
-        ]
-      },
-      {
-        "japanese": "現金だけの取引は、ちょっと怖いな。",
-        "english": "Deals in cash only scare me a little.",
-        "vocabulary_slugs": [
-          "genkin",
-          "torihiki",
-          "chotto",
-          "kowai"
-        ]
-      },
-      {
-        "japanese": "外国の企業との取引が決まって、社員はみんな喜んだ。",
-        "english": "When the deal with a foreign firm was settled, the whole staff was delighted.",
-        "vocabulary_slugs": [
-          "gaikoku",
-          "kigyou",
-          "torihiki",
-          "kimaru",
-          "shain",
-          "minna",
-          "yorokobu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shorui-teishutsu": {
@@ -48199,45 +48202,44 @@
   "chihou": {
     "example_sentences": [
       {
-        "japanese": "この地方では、冬に雪がたくさん降ります。",
-        "english": "In this region, it snows a lot in winter.",
+        "japanese": "この地方の料理は、少し甘いです。",
+        "english": "The food in this region is a little sweet.",
         "vocabulary_slugs": [
           "kono",
           "chihou",
-          "fuyu",
-          "yuki",
-          "takusan",
-          "furu-rain"
-        ]
-      },
-      {
-        "japanese": "地方によって、言葉が少し変わります。",
-        "english": "The way people speak changes a little from region to region.",
-        "vocabulary_slugs": [
-          "chihou",
-          "kotoba",
+          "ryouri",
           "sukoshi",
-          "kawaru"
+          "amai"
         ]
       },
       {
-        "japanese": "大学を卒業した後で、彼女は地方の病院で医者になりました。",
-        "english": "After graduating from university, she became a doctor at a regional hospital.",
+        "japanese": "地方の小さな駅には、駅員がいません。",
+        "english": "Small stations in the countryside have no staff.",
         "vocabulary_slugs": [
-          "daigaku",
-          "sotsugyou-suru",
-          "kanojo",
           "chihou",
-          "byouin",
-          "isha",
-          "naru-become"
+          "v-chiisana",
+          "eki",
+          "ekiin",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "姉は大学を出てから、地方の銀行に入った。",
+        "english": "After finishing university, my older sister joined a regional bank.",
+        "vocabulary_slugs": [
+          "ane",
+          "daigaku",
+          "deru-v",
+          "chihou",
+          "ginkou",
+          "hairu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kokka": {
@@ -63705,6 +63707,390 @@
           "mae",
           "v-sukoshimo",
           "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ippou": {
+    "example_sentences": [
+      {
+        "japanese": "兄は朝五時に起きる。一方、弟は昼まで起きない。",
+        "english": "My older brother gets up at five in the morning. My younger brother, on the other hand, doesn't get up until noon.",
+        "vocabulary_slugs": [
+          "ani",
+          "asa",
+          "go-v",
+          "ji-oclock",
+          "okiru",
+          "v-ippou",
+          "otouto",
+          "hiru"
+        ]
+      },
+      {
+        "japanese": "二つの会社の一方から、電話がありました。",
+        "english": "I got a call from one of the two companies.",
+        "vocabulary_slugs": [
+          "futatsu",
+          "kaisha",
+          "v-ippou",
+          "denwa",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "このアパートは駅に近いです。一方、夜は電車がうるさいです。",
+        "english": "This apartment is close to the station. On the other hand, the trains are noisy at night.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-apaato",
+          "eki",
+          "chikai",
+          "v-ippou",
+          "yoru",
+          "densha",
+          "v-urusai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-anatagata": {
+    "example_sentences": [
+      {
+        "japanese": "今日から、あなたがたは大学生です。",
+        "english": "From today, you are all university students.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-anatagata",
+          "v-daigakusei"
+        ]
+      },
+      {
+        "japanese": "この子を見つけたのは、あなたがたですか。",
+        "english": "Was it you two who found this child?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ko",
+          "mitsukeru",
+          "v-anatagata"
+        ]
+      },
+      {
+        "japanese": "あなたがたの先生は病気なので、私が教えます。",
+        "english": "Your teacher is ill, so I'll be teaching you.",
+        "vocabulary_slugs": [
+          "v-anatagata",
+          "sensei",
+          "byouki",
+          "watashi",
+          "oshieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shikatanai": {
+    "example_sentences": [
+      {
+        "japanese": "台風だから仕方ないです。来月行きましょう。",
+        "english": "It's a typhoon, so it can't be helped. Let's go next month.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-shikatanai",
+          "raigetsu",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんが泣くのは、仕方ないですよ。",
+        "english": "Babies cry. It can't be helped.",
+        "vocabulary_slugs": [
+          "akachan",
+          "naku",
+          "v-shikatanai"
+        ]
+      },
+      {
+        "japanese": "バスが来ないので、仕方なく駅まで走った。",
+        "english": "The bus didn't come, so I had no choice but to run to the station.",
+        "vocabulary_slugs": [
+          "basu",
+          "kuru-v",
+          "v-shikatanai",
+          "eki",
+          "hashiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fu-2": {
+    "example_sentences": [
+      {
+        "japanese": "この地図は不親切で、出口が分かりません。",
+        "english": "This map is unhelpful. I can't tell where the exit is.",
+        "vocabulary_slugs": [
+          "kono",
+          "chizu",
+          "v-fu-2",
+          "shinsetsu",
+          "deguchi",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "茶色のセーターは、子供たちに不人気です。",
+        "english": "The brown sweaters are unpopular with the children.",
+        "vocabulary_slugs": [
+          "chairo",
+          "seetaa",
+          "v-kodomotachi",
+          "v-fu-2",
+          "v-ninki"
+        ]
+      },
+      {
+        "japanese": "ここの明かりは、読書には不十分だ。",
+        "english": "The light here isn't good enough for reading.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-akari",
+          "dokusho",
+          "v-fu-2",
+          "juubun"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fumei": {
+    "example_sentences": [
+      {
+        "japanese": "この曲は、作った人が不明です。",
+        "english": "Nobody knows who wrote this piece of music.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kyoku",
+          "tsukuru",
+          "hito",
+          "v-fumei"
+        ]
+      },
+      {
+        "japanese": "箱の中の生き物は、名前も食べ物も不明だ。",
+        "english": "We don't know the name of the creature in the box, or what it eats.",
+        "vocabulary_slugs": [
+          "hako",
+          "naka",
+          "v-ikimono",
+          "namae",
+          "tabemono",
+          "v-fumei"
+        ]
+      },
+      {
+        "japanese": "部長の伝言は意味不明でした。",
+        "english": "The department manager's message made no sense.",
+        "vocabulary_slugs": [
+          "buchou",
+          "dengon",
+          "imi",
+          "v-fumei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yukuefumei": {
+    "example_sentences": [
+      {
+        "japanese": "昨日の夜から、八歳の男の子が行方不明です。",
+        "english": "An eight-year-old boy has been missing since last night.",
+        "vocabulary_slugs": [
+          "kinou",
+          "yoru",
+          "hachi-v",
+          "sai-age",
+          "otokonoko",
+          "v-yukuefumei"
+        ]
+      },
+      {
+        "japanese": "おまわりさんが、行方不明の女の人を港で見つけました。",
+        "english": "A police officer found the missing woman at the harbor.",
+        "vocabulary_slugs": [
+          "v-omawarisan",
+          "v-yukuefumei",
+          "onnanohito",
+          "v-minato",
+          "mitsukeru"
+        ]
+      },
+      {
+        "japanese": "僕の靴下が、一つ行方不明だ。",
+        "english": "One of my socks has gone missing.",
+        "vocabulary_slugs": [
+          "boku",
+          "kutsushita",
+          "hitotsu",
+          "v-yukuefumei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tenshi": {
+    "example_sentences": [
+      {
+        "japanese": "教会の窓に、小さな天使がいます。",
+        "english": "There's a little angel in the church window.",
+        "vocabulary_slugs": [
+          "v-kyoukai-2",
+          "mado",
+          "v-chiisana",
+          "v-tenshi",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "うちの赤ちゃんは、夜中は天使ではありません。",
+        "english": "Our baby is no angel in the middle of the night.",
+        "vocabulary_slugs": [
+          "uchi",
+          "akachan",
+          "v-yonaka",
+          "v-tenshi"
+        ]
+      },
+      {
+        "japanese": "「天使は何を食べるの？」と、女の子が聞きました。",
+        "english": "\"What do angels eat?\" the girl asked.",
+        "vocabulary_slugs": [
+          "v-tenshi",
+          "nani",
+          "taberu",
+          "onnanoko",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chi-2": {
+    "example_sentences": [
+      {
+        "japanese": "この地の人は、みんな泳ぐのが上手です。",
+        "english": "The people of this land are all good swimmers.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-chi-2",
+          "hito",
+          "minna",
+          "oyogu",
+          "jouzu"
+        ]
+      },
+      {
+        "japanese": "夫と二人、新たな地で店を始めます。",
+        "english": "My husband and I are opening a shop in a new land.",
+        "vocabulary_slugs": [
+          "otto",
+          "v-futari",
+          "v-arata",
+          "v-chi-2",
+          "mise",
+          "hajimeru"
+        ]
+      },
+      {
+        "japanese": "地が大きく動いて、犬たちは外へ走った。",
+        "english": "The ground shook hard, and the dogs ran outside.",
+        "vocabulary_slugs": [
+          "v-chi-2",
+          "ookii",
+          "ugoku",
+          "inu",
+          "v-tachi-2",
+          "soto",
+          "hashiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chijou": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、地上への出口はどこですか。",
+        "english": "Excuse me, where is the exit to street level?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-chijou",
+          "deguchi",
+          "doko"
+        ]
+      },
+      {
+        "japanese": "電車が地上に出て、窓から港が見えました。",
+        "english": "The train came up above ground, and I could see the harbor from the window.",
+        "vocabulary_slugs": [
+          "densha",
+          "v-chijou",
+          "deru-v",
+          "mado",
+          "v-minato",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "地上十メートルの木の上に、小屋があります。",
+        "english": "There's a hut up in a tree, ten meters above the ground.",
+        "vocabulary_slugs": [
+          "v-chijou",
+          "juu-v",
+          "v-meetoru",
+          "ki-tree-v",
+          "ue",
+          "v-koya",
+          "aru"
         ]
       }
     ],
