@@ -42446,40 +42446,43 @@
   "keikaku": {
     "example_sentences": [
       {
-        "japanese": "週末の計画を、恋人と話し合った。",
-        "english": "I talked over our weekend plans with my partner.",
+        "japanese": "来年、友達と店を出す計画があります。",
+        "english": "I have plans to open a shop with a friend next year.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "rainen",
+          "tomodachi",
+          "mise",
+          "dasu",
           "keikaku",
-          "koibito",
-          "hanashiau"
+          "aru"
         ]
       },
       {
-        "japanese": "台風で、旅行の計画を変えなければならなかった。",
-        "english": "Because of the typhoon, we had to change our travel plans.",
+        "japanese": "空が黒いから、今日の計画を変えましょう。",
+        "english": "The sky is black, so let's change today's plan.",
         "vocabulary_slugs": [
-          "taifuu",
-          "ryokou-suru",
+          "sora",
+          "kuroi",
+          "kyou",
           "keikaku",
           "kaeru-change"
         ]
       },
       {
-        "japanese": "叔父の計画は、いつも複雑すぎる。",
-        "english": "My uncle's plans are always far too complicated.",
+        "japanese": "その計画は、彼女には言わないでください。",
+        "english": "Please don't tell her about that plan.",
         "vocabulary_slugs": [
-          "oji",
+          "sono",
           "keikaku",
-          "itsumo",
-          "fukuzatsu"
+          "kanojo",
+          "iu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "setsumei": {
@@ -68005,6 +68008,614 @@
           "mise",
           "karee",
           "oishii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hatsu": {
+    "example_sentences": [
+      {
+        "japanese": "日本初の銀行は、この近くにありました。",
+        "english": "Japan's first bank was near here.",
+        "vocabulary_slugs": [
+          "nihon",
+          "v-hatsu",
+          "ginkou",
+          "kono",
+          "chikaku",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "あの歌手の初の映画は、来週の金曜日に始まります。",
+        "english": "That singer's first movie opens next Friday.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kashu",
+          "v-hatsu",
+          "eiga",
+          "raishuu",
+          "kinyoubi",
+          "hajimaru"
+        ]
+      },
+      {
+        "japanese": "初仕事の朝、父からネクタイを借りた。",
+        "english": "On the morning of my first job, I borrowed a tie from my father.",
+        "vocabulary_slugs": [
+          "v-hatsu",
+          "shigoto",
+          "asa",
+          "chichi",
+          "nekutai",
+          "kariru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-rikou-3": {
+    "example_sentences": [
+      {
+        "japanese": "うちの犬は利口で、毎朝、父に新聞を渡します。",
+        "english": "Our dog is clever and hands my father the newspaper every morning.",
+        "vocabulary_slugs": [
+          "uchi",
+          "inu",
+          "v-rikou-3",
+          "maiasa",
+          "chichi",
+          "shinbun",
+          "watasu"
+        ]
+      },
+      {
+        "japanese": "今日は高いから、明日買うのが利口だと思う。",
+        "english": "It's expensive today, so I think the smart thing is to buy it tomorrow.",
+        "vocabulary_slugs": [
+          "kyou",
+          "takai-adj",
+          "ashita",
+          "kau-v",
+          "v-rikou-3",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "三歳でひらがなが全部分かるの？利口な子だね。",
+        "english": "You know all your hiragana at three? What a clever kid.",
+        "vocabulary_slugs": [
+          "san-v",
+          "sai-age",
+          "hiragana",
+          "zenbu",
+          "wakaru",
+          "v-rikou-3",
+          "v-ko"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-furi": {
+    "example_sentences": [
+      {
+        "japanese": "私たちのチームは二人少ないから、不利だ。",
+        "english": "Our team is two people short, so we're at a disadvantage.",
+        "vocabulary_slugs": [
+          "watashitachi",
+          "v-chiimu",
+          "v-futari",
+          "v-sukunai",
+          "v-furi"
+        ]
+      },
+      {
+        "japanese": "手が小さい人は、ギターでは不利ですか。",
+        "english": "Are people with small hands at a disadvantage on the guitar?",
+        "vocabulary_slugs": [
+          "te-v",
+          "chiisai",
+          "hito",
+          "gitaa",
+          "v-furi"
+        ]
+      },
+      {
+        "japanese": "自分に不利なことは、何も言わなくてもいいです。",
+        "english": "You don't have to say anything that could count against you.",
+        "vocabulary_slugs": [
+          "jibun",
+          "v-furi",
+          "koto",
+          "nani-mo",
+          "iu-v",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gaka": {
+    "example_sentences": [
+      {
+        "japanese": "あの小屋には、画家が一人で住んでいます。",
+        "english": "A painter lives alone in that cabin over there.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-koya",
+          "v-gaka",
+          "v-hitori",
+          "sumu"
+        ]
+      },
+      {
+        "japanese": "その画家は、赤をほとんど使わない。",
+        "english": "That painter hardly ever uses red.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-gaka",
+          "aka-color",
+          "hotondo",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "一番好きな画家は誰ですか。",
+        "english": "Who's your favorite painter?",
+        "vocabulary_slugs": [
+          "suki",
+          "v-gaka",
+          "dare"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ita": {
+    "example_sentences": [
+      {
+        "japanese": "この板を半分に切ってください。",
+        "english": "Please cut this board in half.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ita",
+          "hanbun",
+          "kiru-cut"
+        ]
+      },
+      {
+        "japanese": "台風の前に、父と窓に板をつけました。",
+        "english": "Before the typhoon, my father and I put boards over the windows.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "mae",
+          "chichi",
+          "mado",
+          "v-ita",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "犬の小屋を作るから、板が六枚要る。",
+        "english": "I'm building a doghouse, so I need six boards.",
+        "vocabulary_slugs": [
+          "inu",
+          "v-koya",
+          "tsukuru",
+          "v-ita",
+          "roku-v",
+          "mai-counter",
+          "iru-need"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaikei": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、会計は先ですか、後ですか。",
+        "english": "Excuse me, do we pay first or afterward?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-kaikei",
+          "v-saki-2",
+          "v-ato"
+        ]
+      },
+      {
+        "japanese": "部長が会計をしているから、外で待ちましょう。",
+        "english": "The manager is paying the bill, so let's wait outside.",
+        "vocabulary_slugs": [
+          "buchou",
+          "v-kaikei",
+          "suru",
+          "soto",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "姉は、小さな会社で会計の仕事をしている。",
+        "english": "My older sister does accounting work at a small company.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-chiisana",
+          "kaisha",
+          "v-kaikei",
+          "shigoto",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shitsu-2": {
+    "example_sentences": [
+      {
+        "japanese": "図書室では、静かに話してください。",
+        "english": "Please talk quietly in the library room.",
+        "vocabulary_slugs": [
+          "v-tosho",
+          "v-shitsu-2",
+          "shizuka",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "社長室で、犬が二匹走っていた。",
+        "english": "Two dogs were running around in the president's office.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-shitsu-2",
+          "inu",
+          "ni-v",
+          "hiki",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "三号室の人が夜中に歌って、うるさいです。",
+        "english": "The person in Room 3 sings in the middle of the night, and it's noisy.",
+        "vocabulary_slugs": [
+          "san-v",
+          "v-gou-2",
+          "v-shitsu-2",
+          "hito",
+          "v-yonaka",
+          "utau",
+          "v-urusai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-utsuru-3": {
+    "example_sentences": [
+      {
+        "japanese": "昨日からテレビが映りません。",
+        "english": "The TV hasn't shown a picture since yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "terebi",
+          "v-utsuru-3"
+        ]
+      },
+      {
+        "japanese": "月が水にきれいに映っています。",
+        "english": "The moon is reflected beautifully in the water.",
+        "vocabulary_slugs": [
+          "tsuki-v",
+          "mizu",
+          "kirei",
+          "v-utsuru-3"
+        ]
+      },
+      {
+        "japanese": "朝のニュースに、近所の八百屋が映っていたよ。",
+        "english": "Our neighborhood greengrocer was on the morning news!",
+        "vocabulary_slugs": [
+          "asa",
+          "nyuusu",
+          "v-kinjo",
+          "v-yaoya",
+          "v-utsuru-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-utsusu-3": {
+    "example_sentences": [
+      {
+        "japanese": "先生は、町の地図をテレビに映しました。",
+        "english": "The teacher put a map of the town up on the TV.",
+        "vocabulary_slugs": [
+          "sensei",
+          "machi-v",
+          "chizu",
+          "terebi",
+          "v-utsusu-3"
+        ]
+      },
+      {
+        "japanese": "ビルの窓が、赤い空を映している。",
+        "english": "The building's windows are reflecting the red sky.",
+        "vocabulary_slugs": [
+          "v-biru",
+          "mado",
+          "akai",
+          "sora",
+          "v-utsusu-3"
+        ]
+      },
+      {
+        "japanese": "今晩、庭で映画を映して、みんなで見ませんか。",
+        "english": "Why don't we project a movie in the garden tonight and all watch it?",
+        "vocabulary_slugs": [
+          "v-konban",
+          "niwa",
+          "eiga",
+          "v-utsusu-3",
+          "minna",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kousoku": {
+    "example_sentences": [
+      {
+        "japanese": "高速に乗る前に、トイレに行きましょう。",
+        "english": "Let's go to the restroom before we get on the expressway.",
+        "vocabulary_slugs": [
+          "v-kousoku",
+          "noru",
+          "mae",
+          "toire",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "今朝の高速は、車が多くてほとんど動かなかった。",
+        "english": "There were so many cars on the expressway this morning that it hardly moved.",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "v-kousoku",
+          "kuruma",
+          "ooi",
+          "hotondo",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "このビルには、高速エレベーターが六台あります。",
+        "english": "This building has six high-speed elevators.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-biru",
+          "v-kousoku",
+          "erebeetaa",
+          "roku-v",
+          "dai-counter",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-untenshu": {
+    "example_sentences": [
+      {
+        "japanese": "運転手さん、ここで降ります。",
+        "english": "Driver, I'm getting off here.",
+        "vocabulary_slugs": [
+          "v-untenshu",
+          "v-san-4",
+          "koko",
+          "oriru"
+        ]
+      },
+      {
+        "japanese": "タクシーの運転手から、おいしい店を教わった。",
+        "english": "A taxi driver told me about a good place to eat.",
+        "vocabulary_slugs": [
+          "takushii",
+          "v-untenshu",
+          "oishii",
+          "mise",
+          "v-osowaru"
+        ]
+      },
+      {
+        "japanese": "父はバスの運転手だから、朝が早いです。",
+        "english": "My father is a bus driver, so his mornings start early.",
+        "vocabulary_slugs": [
+          "chichi",
+          "basu",
+          "v-untenshu",
+          "asa",
+          "hayai-early"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hanami": {
+    "example_sentences": [
+      {
+        "japanese": "雨だから、今年の花見は中止です。",
+        "english": "It's raining, so this year's cherry blossom viewing is off.",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "v-hanami",
+          "ame-v",
+          "v-chuushi"
+        ]
+      },
+      {
+        "japanese": "花見の飲み物は、誰が買いに行きますか。",
+        "english": "Who's going to go buy the drinks for the flower viewing?",
+        "vocabulary_slugs": [
+          "v-hanami",
+          "nomimono",
+          "dare",
+          "kau-v",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "兄は花見に行って、ずっとカレーを食べていた。",
+        "english": "My older brother went to see the cherry blossoms and ate curry the whole time.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-hanami",
+          "iku-v",
+          "v-zutto",
+          "karee",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hakaru-2": {
+    "example_sentences": [
+      {
+        "japanese": "朝と晩に、熱を計ってください。",
+        "english": "Please take your temperature in the morning and in the evening.",
+        "vocabulary_slugs": [
+          "asa",
+          "ban",
+          "netsu",
+          "v-hakaru-2"
+        ]
+      },
+      {
+        "japanese": "駅まで走る時間を、スマホで計った。",
+        "english": "I used my phone to time the run to the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "hashiru",
+          "jikan",
+          "v-sumaho",
+          "v-hakaru-2"
+        ]
+      },
+      {
+        "japanese": "祖父は、ラーメンの五分を大きな時計で計ります。",
+        "english": "My grandfather times his five minutes of ramen with a big clock.",
+        "vocabulary_slugs": [
+          "sofu",
+          "raamen",
+          "go-v",
+          "fun",
+          "v-ookina",
+          "tokei",
+          "v-hakaru-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kei-2": {
+    "example_sentences": [
+      {
+        "japanese": "りんごが三つとパンが二つで、計六百円です。",
+        "english": "Three apples and two breads come to 600 yen in total.",
+        "vocabulary_slugs": [
+          "v-ringo",
+          "mittsu",
+          "pan",
+          "futatsu",
+          "v-kei-2",
+          "roku-v",
+          "hyaku-v",
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "大人二人と子供三人、計五人でお願いします。",
+        "english": "Two adults and three children, five in total, please.",
+        "vocabulary_slugs": [
+          "otona",
+          "v-futari",
+          "kodomo-v",
+          "san-v",
+          "nin-counter",
+          "v-kei-2",
+          "go-v",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "今年は、計九回、歯医者に行った。",
+        "english": "I went to the dentist nine times in all this year.",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "v-kei-2",
+          "kyuu-v",
+          "kai-times",
+          "v-haisha-2",
+          "iku-v"
         ]
       }
     ],
