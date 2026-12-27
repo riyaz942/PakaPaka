@@ -124246,7 +124246,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -124312,32 +124312,48 @@
           "furigana": "私[わたし]は耳[みみ]で聞[き]く。"
         },
         {
-          "japanese": "犬の耳はいい。",
-          "english": "Dogs have good ears.",
+          "japanese": "「耳の後ろも洗ってください」と母が言いました。",
+          "english": "\"Wash behind your ears too,\" my mother said.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "inu",
             "mimi-v",
-            "ii"
+            "ushiro",
+            "arau",
+            "haha",
+            "iu-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "inu",
-              "start": 0,
-              "end": 1
-            },
-            {
               "vocabulary_slug": "mimi-v",
-              "start": 2,
-              "end": 3
+              "start": 1,
+              "end": 2
             },
             {
-              "vocabulary_slug": "ii",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "ushiro",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "arau",
+              "start": 6,
+              "end": 9,
+              "surface_form": "洗って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "haha",
+              "start": 15,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "iu-v",
+              "start": 17,
+              "end": 22,
+              "surface_form": "言いました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "犬[いぬ]の耳[みみ]はいい。"
+          "furigana": "「耳[みみ]の後[うし]ろも洗[あら]ってください」と母[はは]が言[い]いました。"
         }
       ],
       "level": 9
@@ -125529,7 +125545,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -125569,40 +125585,48 @@
           "furigana": "夏[なつ]は庭[にわ]で晩[ばん]ご飯[はん]を食[た]べます。"
         },
         {
-          "japanese": "父は今、庭に出ます。",
-          "english": "Dad is heading out to the garden now.",
+          "japanese": "朝、庭に知らない犬がいました。",
+          "english": "In the morning, there was a dog I didn't know in the yard.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "chichi",
-            "ima",
+            "asa",
             "niwa",
-            "deru-v"
+            "shiru",
+            "inu",
+            "iru-exist"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "chichi",
+              "vocabulary_slug": "asa",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "ima",
+              "vocabulary_slug": "niwa",
               "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "niwa",
+              "vocabulary_slug": "shiru",
               "start": 4,
-              "end": 5
+              "end": 8,
+              "surface_form": "知らない",
+              "inflection": "nai"
             },
             {
-              "vocabulary_slug": "deru-v",
-              "start": 6,
-              "end": 9,
-              "surface_form": "出ます",
+              "vocabulary_slug": "inu",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 10,
+              "end": 14,
+              "surface_form": "いました",
               "inflection": "masu"
             }
           ],
-          "furigana": "父[ちち]は今[いま]、庭[にわ]に出[で]ます。"
+          "furigana": "朝[あさ]、庭[にわ]に知[し]らない犬[いぬ]がいました。"
         },
         {
           "japanese": "彼女は庭で本を読みます。",
@@ -126646,7 +126670,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -126678,32 +126702,33 @@
           "furigana": "あの子[こ]は頭[あたま]がいいですね。"
         },
         {
-          "japanese": "私の頭は寒い。",
-          "english": "My head is cold.",
+          "japanese": "入口が小さいので、頭に気をつけてください。",
+          "english": "The entrance is small, so please watch your head.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "watashi",
+            "iriguchi",
+            "chiisai",
             "atama",
-            "samui"
+            "v-kiwotsukeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "iriguchi",
               "start": 0,
-              "end": 1
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "chiisai",
+              "start": 3,
+              "end": 6
             },
             {
               "vocabulary_slug": "atama",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "samui",
-              "start": 4,
-              "end": 6
+              "start": 9,
+              "end": 10
             }
           ],
-          "furigana": "私[わたし]の頭[あたま]は寒[さむ]い。"
+          "furigana": "入[いり]口[ぐち]が小[ちい]さいので、頭[あたま]に気[き]をつけてください。"
         },
         {
           "japanese": "彼は毎日頭を使う。",
@@ -128856,7 +128881,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -128936,48 +128961,40 @@
           "furigana": "やっぱり、この青[あお]いシャツにします。"
         },
         {
-          "japanese": "空が黒かったから、やっぱり雨が降りましたね。",
-          "english": "The sky was black, so sure enough, it rained.",
+          "japanese": "今日のテストは、やっぱり難しかったです。",
+          "english": "Today's test was hard, just as I expected.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "sora",
-            "kuroi",
+            "kyou",
+            "tesuto",
             "yappari",
-            "ame-v",
-            "furu-rain"
+            "muzukashii"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sora",
+              "vocabulary_slug": "kyou",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "kuroi",
-              "start": 2,
-              "end": 6,
-              "surface_form": "黒かった",
-              "inflection": "ta"
+              "vocabulary_slug": "tesuto",
+              "start": 3,
+              "end": 6
             },
             {
               "vocabulary_slug": "yappari",
-              "start": 9,
-              "end": 13
+              "start": 8,
+              "end": 12
             },
             {
-              "vocabulary_slug": "ame-v",
-              "start": 13,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "furu-rain",
-              "start": 15,
-              "end": 20,
-              "surface_form": "降りました",
-              "inflection": "masu"
+              "vocabulary_slug": "muzukashii",
+              "start": 12,
+              "end": 17,
+              "surface_form": "難しかった",
+              "inflection": "ta"
             }
           ],
-          "furigana": "空[そら]が黒[くろ]かったから、やっぱり雨[あめ]が降[ふ]りましたね。"
+          "furigana": "今日[きょう]のテストは、やっぱり難[むずか]しかったです。"
         }
       ],
       "level": 9
@@ -131113,7 +131130,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -131159,24 +131176,24 @@
           "furigana": "二[ふた]つの国[くに]は、スポーツで友[ゆう]好[こう]を図[はか]りました。"
         },
         {
-          "japanese": "空港は、乗る人の安全を図らなければなりません。",
-          "english": "The airport must take steps to keep passengers safe.",
+          "japanese": "会社は、働く人の安全を図らなければなりません。",
+          "english": "A company must take steps to keep its workers safe.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kuukou",
-            "noru",
+            "kaisha",
+            "hataraku",
             "hito",
             "anzen",
             "v-hakaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kuukou",
+              "vocabulary_slug": "kaisha",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "noru",
+              "vocabulary_slug": "hataraku",
               "start": 4,
               "end": 6
             },
@@ -131191,7 +131208,7 @@
               "end": 10
             }
           ],
-          "furigana": "空[くう]港[こう]は、乗[の]る人[ひと]の安[あん]全[ぜん]を図[はか]らなければなりません。"
+          "furigana": "会[かい]社[しゃ]は、働[はたら]く人[ひと]の安[あん]全[ぜん]を図[はか]らなければなりません。"
         },
         {
           "japanese": "彼らは夜中に取引の中止を図りました。",
@@ -132018,19 +132035,19 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "会員の人は、こちらの入口からどうぞ。",
-          "english": "Members, please come in through this entrance.",
+          "japanese": "会員は、このプールで毎日泳ぐことができます。",
+          "english": "Members can swim in this pool every day.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "v-kaiin",
-            "hito",
-            "kochira",
-            "iriguchi",
-            "douzo"
+            "kono",
+            "v-puuru",
+            "mainichi",
+            "oyogu"
           ],
           "word_spans": [
             {
@@ -132039,27 +132056,27 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "hito",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "kono",
+              "start": 4,
+              "end": 6
             },
             {
-              "vocabulary_slug": "kochira",
+              "vocabulary_slug": "v-puuru",
               "start": 6,
               "end": 9
             },
             {
-              "vocabulary_slug": "iriguchi",
+              "vocabulary_slug": "mainichi",
               "start": 10,
               "end": 12
             },
             {
-              "vocabulary_slug": "douzo",
-              "start": 14,
-              "end": 17
+              "vocabulary_slug": "oyogu",
+              "start": 12,
+              "end": 14
             }
           ],
-          "furigana": "会[かい]員[いん]の人[ひと]は、こちらの入[いり]口[ぐち]からどうぞ。"
+          "furigana": "会[かい]員[いん]は、このプールで毎[まい]日[にち]泳[およ]ぐことができます。"
         },
         {
           "japanese": "水曜日は、会員の料金が五百円です。",
@@ -134072,7 +134089,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -134120,39 +134137,60 @@
           "furigana": "今[いま]にもバスが出[で]ると思[おも]って、走[はし]りました。"
         },
         {
-          "japanese": "テストの後、今にも泣きたい気分でした。",
-          "english": "After the test, I felt like I could cry at any moment.",
+          "japanese": "エレベーターが変な動きをして、今にも止まるかと思いました。",
+          "english": "The elevator was moving strangely, and I thought it was going to stop any second.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "tesuto",
-            "v-ato",
+            "erebeetaa",
+            "v-hen-2",
+            "v-ugoki",
+            "suru",
             "v-imanimo",
-            "naku",
-            "kibun"
+            "tomaru",
+            "omou"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tesuto",
+              "vocabulary_slug": "erebeetaa",
               "start": 0,
-              "end": 3
+              "end": 6
             },
             {
-              "vocabulary_slug": "v-ato",
-              "start": 4,
-              "end": 5
+              "vocabulary_slug": "v-hen-2",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-ugoki",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "suru",
+              "start": 12,
+              "end": 14,
+              "surface_form": "して",
+              "inflection": "te"
             },
             {
               "vocabulary_slug": "v-imanimo",
-              "start": 6,
-              "end": 9
+              "start": 15,
+              "end": 18
             },
             {
-              "vocabulary_slug": "kibun",
-              "start": 13,
-              "end": 15
+              "vocabulary_slug": "tomaru",
+              "start": 18,
+              "end": 21
+            },
+            {
+              "vocabulary_slug": "omou",
+              "start": 23,
+              "end": 28,
+              "surface_form": "思いました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "テストの後[あと]、今[いま]にも泣[な]きたい気[き]分[ぶん]でした。"
+          "furigana": "エレベーターが変[へん]な動[うご]きをして、今[いま]にも止[と]まるかと思[おも]いました。"
         },
         {
           "japanese": "夜中のトイレは、今にも何かが出る気がする。",
@@ -134408,130 +134446,79 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "ここから上は、水がきれいです。",
-          "english": "From here upstream, the water is clean.",
+          "japanese": "上北沢は、下北沢より静かです。",
+          "english": "Kami-Kitazawa (\"Upper Kitazawa\") is quieter than Shimo-Kitazawa (\"Lower Kitazawa\").",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "koko",
             "v-kami-3",
-            "mizu",
+            "shizuka"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "shizuka",
+              "start": 10,
+              "end": 12
+            }
+          ],
+          "furigana": "上北沢[かみきたざわ]は、下北沢[しもきたざわ]より静[しず]かです。"
+        },
+        {
+          "japanese": "上賀茂から下鴨まで、自転車で行きました。",
+          "english": "I went by bicycle from Kamigamo (\"Upper Kamo\") down to Shimogamo (\"Lower Kamo\").",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kami-3",
+            "jitensha",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "jitensha",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 14,
+              "end": 19,
+              "surface_form": "行きました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "上賀茂[かみがも]から下鴨[しもがも]まで、自[じ]転[てん]車[しゃ]で行[い]きました。"
+        },
+        {
+          "japanese": "夏は、上富良野の花がきれいです。",
+          "english": "In summer, the flowers in Kami-Furano (\"Upper Furano\") are beautiful.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "natsu",
+            "v-kami-3",
+            "hana-v",
             "kirei"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "koko",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "v-kami-3",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "mizu",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "kirei",
-              "start": 9,
-              "end": 12
-            }
-          ],
-          "furigana": "ここから上[うえ]は、水[みず]がきれいです。"
-        },
-        {
-          "japanese": "上の町で雨が降ったから、今日は水が多い。",
-          "english": "It rained in the town upriver, so the water is high today.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "v-kami-3",
-            "machi-v",
-            "ame-v",
-            "furu-rain",
-            "kyou",
-            "mizu",
-            "ooi"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "v-kami-3",
+              "vocabulary_slug": "natsu",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "machi-v",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "hana-v",
+              "start": 8,
+              "end": 9
             },
             {
-              "vocabulary_slug": "ame-v",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "furu-rain",
-              "start": 6,
-              "end": 9,
-              "surface_form": "降った",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "kyou",
-              "start": 12,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "mizu",
-              "start": 15,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "ooi",
-              "start": 17,
-              "end": 19
+              "vocabulary_slug": "kirei",
+              "start": 10,
+              "end": 13
             }
           ],
-          "furigana": "上[うえ]の町[まち]で雨[あめ]が降[ふ]ったから、今日[きょう]は水[みず]が多[おお]い。"
-        },
-        {
-          "japanese": "アマゾンの上の方には、町が少ない。",
-          "english": "There are few towns along the upper part of the Amazon.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "v-kami-3",
-            "hou",
-            "machi-v",
-            "v-sukunai"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "v-kami-3",
-              "start": 5,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hou",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "machi-v",
-              "start": 11,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "v-sukunai",
-              "start": 13,
-              "end": 16
-            }
-          ],
-          "furigana": "アマゾンの上[うえ]の方[ほう]には、町[まち]が少[すく]ない。"
+          "furigana": "夏[なつ]は、上富良野[かみふらの]の花[はな]がきれいです。"
         }
       ],
       "level": 9
@@ -139862,51 +139849,45 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "りんごが三つとパンが二つで、計六百円です。",
-          "english": "Three apples and two breads come to 600 yen in total.",
+          "japanese": "午前に二時間、午後に三時間、計五時間働きました。",
+          "english": "I worked two hours in the morning and three in the afternoon, five hours in all.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "v-ringo",
-            "mittsu",
-            "pan",
-            "futatsu",
+            "gozen",
+            "gogo",
+            "jikan",
             "v-kei-2",
-            "roku-v",
-            "hyaku-v",
-            "en-money"
+            "hataraku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-ringo",
+              "vocabulary_slug": "gozen",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "mittsu",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "pan",
+              "vocabulary_slug": "gogo",
               "start": 7,
               "end": 9
-            },
-            {
-              "vocabulary_slug": "futatsu",
-              "start": 10,
-              "end": 12
             },
             {
               "vocabulary_slug": "v-kei-2",
               "start": 14,
               "end": 15
+            },
+            {
+              "vocabulary_slug": "hataraku",
+              "start": 18,
+              "end": 23,
+              "surface_form": "働きました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "りんごが三[みっ]つとパンが二[ふた]つで、計[けい]六[ろっ]百[ぴゃく]円[えん]です。"
+          "furigana": "午[ご]前[ぜん]に二[に]時[じ]間[かん]、午[ご]後[ご]に三[さん]時[じ]間[かん]、計[けい]五[ご]時[じ]間[かん]働[はたら]きました。"
         },
         {
           "japanese": "大人二人と子供三人、計五人でお願いします。",

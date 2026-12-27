@@ -1553,12 +1553,13 @@
         ]
       },
       {
-        "japanese": "私の頭は寒い。",
-        "english": "My head is cold.",
+        "japanese": "入口が小さいので、頭に気をつけてください。",
+        "english": "The entrance is small, so please watch your head.",
         "vocabulary_slugs": [
-          "watashi",
+          "iriguchi",
+          "chiisai",
           "atama",
-          "samui"
+          "v-kiwotsukeru"
         ]
       },
       {
@@ -20620,12 +20621,14 @@
         ]
       },
       {
-        "japanese": "犬の耳はいい。",
-        "english": "Dogs have good ears.",
+        "japanese": "「耳の後ろも洗ってください」と母が言いました。",
+        "english": "\"Wash behind your ears too,\" my mother said.",
         "vocabulary_slugs": [
-          "inu",
           "mimi-v",
-          "ii"
+          "ushiro",
+          "arau",
+          "haha",
+          "iu-v"
         ]
       }
     ],
@@ -24334,13 +24337,14 @@
         ]
       },
       {
-        "japanese": "父は今、庭に出ます。",
-        "english": "Dad is heading out to the garden now.",
+        "japanese": "朝、庭に知らない犬がいました。",
+        "english": "In the morning, there was a dog I didn't know in the yard.",
         "vocabulary_slugs": [
-          "chichi",
-          "ima",
+          "asa",
           "niwa",
-          "deru-v"
+          "shiru",
+          "inu",
+          "iru-exist"
         ]
       },
       {
@@ -44034,14 +44038,13 @@
         ]
       },
       {
-        "japanese": "空が黒かったから、やっぱり雨が降りましたね。",
-        "english": "The sky was black, so sure enough, it rained.",
+        "japanese": "今日のテストは、やっぱり難しかったです。",
+        "english": "Today's test was hard, just as I expected.",
         "vocabulary_slugs": [
-          "sora",
-          "kuroi",
+          "kyou",
+          "tesuto",
           "yappari",
-          "ame-v",
-          "furu-rain"
+          "muzukashii"
         ]
       }
     ],
@@ -66209,11 +66212,11 @@
         ]
       },
       {
-        "japanese": "空港は、乗る人の安全を図らなければなりません。",
-        "english": "The airport must take steps to keep passengers safe.",
+        "japanese": "会社は、働く人の安全を図らなければなりません。",
+        "english": "A company must take steps to keep its workers safe.",
         "vocabulary_slugs": [
-          "kuukou",
-          "noru",
+          "kaisha",
+          "hataraku",
           "hito",
           "anzen",
           "v-hakaru"
@@ -66871,14 +66874,14 @@
   "v-kaiin": {
     "example_sentences": [
       {
-        "japanese": "会員の人は、こちらの入口からどうぞ。",
-        "english": "Members, please come in through this entrance.",
+        "japanese": "会員は、このプールで毎日泳ぐことができます。",
+        "english": "Members can swim in this pool every day.",
         "vocabulary_slugs": [
           "v-kaiin",
-          "hito",
-          "kochira",
-          "iriguchi",
-          "douzo"
+          "kono",
+          "v-puuru",
+          "mainichi",
+          "oyogu"
         ]
       },
       {
@@ -67092,14 +67095,16 @@
         ]
       },
       {
-        "japanese": "テストの後、今にも泣きたい気分でした。",
-        "english": "After the test, I felt like I could cry at any moment.",
+        "japanese": "エレベーターが変な動きをして、今にも止まるかと思いました。",
+        "english": "The elevator was moving strangely, and I thought it was going to stop any second.",
         "vocabulary_slugs": [
-          "tesuto",
-          "v-ato",
+          "erebeetaa",
+          "v-hen-2",
+          "v-ugoki",
+          "suru",
           "v-imanimo",
-          "naku",
-          "kibun"
+          "tomaru",
+          "omou"
         ]
       },
       {
@@ -67169,36 +67174,30 @@
   "v-kami-3": {
     "example_sentences": [
       {
-        "japanese": "ここから上は、水がきれいです。",
-        "english": "From here upstream, the water is clean.",
+        "japanese": "上北沢は、下北沢より静かです。",
+        "english": "Kami-Kitazawa (\"Upper Kitazawa\") is quieter than Shimo-Kitazawa (\"Lower Kitazawa\").",
         "vocabulary_slugs": [
-          "koko",
           "v-kami-3",
-          "mizu",
+          "shizuka"
+        ]
+      },
+      {
+        "japanese": "上賀茂から下鴨まで、自転車で行きました。",
+        "english": "I went by bicycle from Kamigamo (\"Upper Kamo\") down to Shimogamo (\"Lower Kamo\").",
+        "vocabulary_slugs": [
+          "v-kami-3",
+          "jitensha",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "夏は、上富良野の花がきれいです。",
+        "english": "In summer, the flowers in Kami-Furano (\"Upper Furano\") are beautiful.",
+        "vocabulary_slugs": [
+          "natsu",
+          "v-kami-3",
+          "hana-v",
           "kirei"
-        ]
-      },
-      {
-        "japanese": "上の町で雨が降ったから、今日は水が多い。",
-        "english": "It rained in the town upriver, so the water is high today.",
-        "vocabulary_slugs": [
-          "v-kami-3",
-          "machi-v",
-          "ame-v",
-          "furu-rain",
-          "kyou",
-          "mizu",
-          "ooi"
-        ]
-      },
-      {
-        "japanese": "アマゾンの上の方には、町が少ない。",
-        "english": "There are few towns along the upper part of the Amazon.",
-        "vocabulary_slugs": [
-          "v-kami-3",
-          "hou",
-          "machi-v",
-          "v-sukunai"
         ]
       }
     ],
@@ -68584,17 +68583,14 @@
   "v-kei-2": {
     "example_sentences": [
       {
-        "japanese": "りんごが三つとパンが二つで、計六百円です。",
-        "english": "Three apples and two breads come to 600 yen in total.",
+        "japanese": "午前に二時間、午後に三時間、計五時間働きました。",
+        "english": "I worked two hours in the morning and three in the afternoon, five hours in all.",
         "vocabulary_slugs": [
-          "v-ringo",
-          "mittsu",
-          "pan",
-          "futatsu",
+          "gozen",
+          "gogo",
+          "jikan",
           "v-kei-2",
-          "roku-v",
-          "hyaku-v",
-          "en-money"
+          "hataraku"
         ]
       },
       {
