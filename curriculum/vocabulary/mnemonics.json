@@ -1326,11 +1326,11 @@
     }
   },
   "doyoubi": {
-    "meaning_mnemonic": "The startled <kanji>weekday</kanji> pheasant finally settles down to dig in the <kanji>earth</kanji>. That digging <kanji>day</kanji> is <vocabulary>Saturday</vocabulary>.",
+    "meaning_mnemonic": "Japanese calls the planet Saturn the <kanji form=\"土\">earth</kanji> star. So the <kanji form=\"曜\">day of the week</kanji> named after Saturn is the earth's <kanji form=\"日\">day</kanji>, <vocabulary form=\"土曜日\">Saturday</vocabulary>.",
     "_meta": {
-      "generator_model": "claude-sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "6",
-      "review_status": "flagged_for_rewrite"
+      "review_status": "draft"
     }
   },
   "e-picture": {
@@ -15503,6 +15503,55 @@
   },
   "v-gikai": {
     "meaning_mnemonic": "The whole country wants to <kanji form=\"議\">discuss</kanji> one new road, but it does not fit in one room. So each town sends one person to <kanji form=\"会\">meet</kanji> the others, and that group is a <vocabulary form=\"議会\">congress</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-yuuhan": {
+    "meaning_mnemonic": "When <kanji form=\"夕\">evening</kanji> comes, the cooking stops and you finally sit down to a proper <kanji form=\"飯\">meal</kanji>. That is your <vocabulary form=\"夕飯\">evening meal</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-gyuuniku": {
+    "meaning_mnemonic": "The English label in the butcher's window says <vocabulary form=\"牛肉\">beef</vocabulary> and never mentions the animal. The Japanese label hides nothing and just says <kanji form=\"牛\">cow</kanji> <kanji form=\"肉\">meat</kanji>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-okkee": {
+    "meaning_mnemonic": "The doctor asks how you feel, and you hiccup in the middle of your answer, “<reading>ock-kay</reading>”. He writes <reading>オッケー</reading>, with a small ッ for the hiccup, and sends you home because you are <vocabulary form=\"オッケー\">OK</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-nakanaka": {
+    "meaning_mnemonic": "You go <reading>knock-a, knock-a</reading> for an hour, but the door does not open easily. It is a <reading>なかなか</reading>な door, <vocabulary form=\"なかなか\">quite</vocabulary> a strong one, with な before the noun.",
+    "description": "With a positive word it means quite, often more than you expected. With a negative verb it means that something does not happen easily or soon. Do not use it to praise a teacher or a boss, because it can sound as if you are judging them.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-shoo": {
+    "meaning_mnemonic": "A seal slides onto the <reading>shore</reading>, bows to the beach, and juggles three fish. Then it passes round a hat for coins, because that was a <reading>ショー</reading>, a real <vocabulary form=\"ショー\">show</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-daitai-3": {
+    "meaning_mnemonic": "You <reading>dye ties</reading> blue for a living, but you always miss a white spot at the tip. When a customer asks if his tie is blue, you say <reading>だいたい</reading>, because it is <vocabulary form=\"だいたい\">approximately</vocabulary> blue.",
     "_meta": {
       "generator_model": "claude-opus-5-6",
       "prompt_version": "6",
