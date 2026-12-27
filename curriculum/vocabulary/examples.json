@@ -40460,12 +40460,16 @@
   "tenisu": {
     "example_sentences": [
       {
-        "japanese": "テニスって、思ったより難しいですね。",
-        "english": "Tennis is harder than I thought, isn't it?",
+        "japanese": "雨でテニスが中止になったので、家で映画を見ました。",
+        "english": "Tennis was called off because of rain, so I watched a movie at home.",
         "vocabulary_slugs": [
+          "ame-v",
           "tenisu",
-          "omou",
-          "muzukashii"
+          "v-chuushi",
+          "naru-become",
+          "ie",
+          "eiga",
+          "miru-v"
         ]
       },
       {
@@ -40497,9 +40501,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gorufu": {
@@ -77410,6 +77414,633 @@
           "hyaku-v",
           "v-meetoru",
           "oyogu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suutsukeesu": {
+    "example_sentences": [
+      {
+        "japanese": "祖母のスーツケースは重すぎるので、私が運びます。",
+        "english": "Grandma's suitcase is too heavy, so I'll carry it.",
+        "vocabulary_slugs": [
+          "sobo",
+          "v-suutsukeesu",
+          "omoi",
+          "watashi",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "空港で、同じ色のスーツケースを間違えて取りました。",
+        "english": "At the airport, I took a suitcase of the same color by mistake.",
+        "vocabulary_slugs": [
+          "kuukou",
+          "onaji",
+          "iro",
+          "v-suutsukeesu",
+          "machigaeru",
+          "toru"
+        ]
+      },
+      {
+        "japanese": "まだ何も入れていないスーツケースに、猫が入っています。",
+        "english": "I haven't packed anything in the suitcase yet, but the cat is already in it.",
+        "vocabulary_slugs": [
+          "mada",
+          "nani-mo",
+          "ireru-v",
+          "v-suutsukeesu",
+          "neko",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-rokku": {
+    "example_sentences": [
+      {
+        "japanese": "父は車の中で、いつも古いロックを聞いています。",
+        "english": "My dad always listens to old rock in the car.",
+        "vocabulary_slugs": [
+          "chichi",
+          "kuruma",
+          "naka",
+          "itsumo",
+          "furui-adj",
+          "v-rokku",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "寝る前に、ドアをちゃんとロックしましたか。",
+        "english": "Did you lock the door properly before going to bed?",
+        "vocabulary_slugs": [
+          "neru",
+          "mae",
+          "doa",
+          "v-chanto",
+          "v-rokku",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "スマホのロックの番号を忘れて、電話ができません。",
+        "english": "I forgot the number for my phone's lock, so I can't make calls.",
+        "vocabulary_slugs": [
+          "v-sumaho",
+          "v-rokku",
+          "bangou",
+          "wasureru",
+          "denwa",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sukuriin": {
+    "example_sentences": [
+      {
+        "japanese": "この映画館のスクリーンは、町で一番大きいです。",
+        "english": "This cinema's screen is the biggest in town.",
+        "vocabulary_slugs": [
+          "kono",
+          "eigakan",
+          "v-sukuriin",
+          "machi-v",
+          "ichiban",
+          "ookii"
+        ]
+      },
+      {
+        "japanese": "前の人の頭で、スクリーンの半分が見えません。",
+        "english": "I can't see half the screen because of the head of the person in front.",
+        "vocabulary_slugs": [
+          "mae",
+          "hito",
+          "atama",
+          "v-sukuriin",
+          "hanbun",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "会議が始まったとき、スクリーンに部長の猫が映りました。",
+        "english": "When the meeting started, the manager's cat appeared on the screen.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "hajimaru",
+          "v-toki",
+          "v-sukuriin",
+          "buchou",
+          "neko",
+          "v-utsuru-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tomoni": {
+    "example_sentences": [
+      {
+        "japanese": "夜明けとともに、鳥の声が聞こえます。",
+        "english": "With the dawn come the voices of the birds.",
+        "vocabulary_slugs": [
+          "v-yoake",
+          "v-tomoni",
+          "tori",
+          "koe",
+          "kikoeru"
+        ]
+      },
+      {
+        "japanese": "長い間ともに働いた友達が、会社を辞めます。",
+        "english": "A friend I worked together with for a long time is leaving the company.",
+        "vocabulary_slugs": [
+          "v-nagaiaida",
+          "v-tomoni",
+          "hataraku",
+          "tomodachi",
+          "kaisha",
+          "v-yameru-2"
+        ]
+      },
+      {
+        "japanese": "あの姉妹は、ともに有名な歌手です。",
+        "english": "Those sisters are both famous singers.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-shimai",
+          "v-tomoni",
+          "yuumei",
+          "v-kashu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-narubeku": {
+    "example_sentences": [
+      {
+        "japanese": "夜は、なるべくコーヒーを飲まないほうがいいですよ。",
+        "english": "At night, it's better to avoid coffee as much as possible.",
+        "vocabulary_slugs": [
+          "yoru",
+          "v-narubeku",
+          "koohii",
+          "nomu-v",
+          "hou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "なるべく駅から近いアパートがほしいです。",
+        "english": "I want an apartment as close to the station as possible.",
+        "vocabulary_slugs": [
+          "v-narubeku",
+          "eki",
+          "chikai",
+          "v-apaato",
+          "hoshii"
+        ]
+      },
+      {
+        "japanese": "卵は、なるべくかばんの一番上に入れてください。",
+        "english": "Please put the eggs as near the top of the bag as you can.",
+        "vocabulary_slugs": [
+          "tamago",
+          "v-narubeku",
+          "kaban",
+          "ichiban",
+          "ue",
+          "ireru-v",
+          "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konsaato": {
+    "example_sentences": [
+      {
+        "japanese": "コンサートは七時からなので、六時ごろ駅で会いましょう。",
+        "english": "The concert starts at seven, so let's meet at the station around six.",
+        "vocabulary_slugs": [
+          "v-konsaato",
+          "nana-v",
+          "ji-oclock",
+          "roku-v",
+          "eki",
+          "au"
+        ]
+      },
+      {
+        "japanese": "コンサートが終わってから、耳が少し変です。",
+        "english": "My ears have felt a bit strange since the concert ended.",
+        "vocabulary_slugs": [
+          "v-konsaato",
+          "owaru",
+          "mimi-v",
+          "sukoshi",
+          "v-hen-2"
+        ]
+      },
+      {
+        "japanese": "初めてのコンサートで、彼女は歌を一つ忘れました。",
+        "english": "At her first concert, she forgot one of the songs.",
+        "vocabulary_slugs": [
+          "v-hajimete",
+          "v-konsaato",
+          "kanojo",
+          "uta",
+          "hitotsu",
+          "wasureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-budou-2": {
+    "example_sentences": [
+      {
+        "japanese": "庭のぶどうはまだ緑で、全然甘くないです。",
+        "english": "The grapes in the garden are still green and not sweet at all.",
+        "vocabulary_slugs": [
+          "niwa",
+          "v-budou-2",
+          "mada",
+          "midori",
+          "zenzen",
+          "amai"
+        ]
+      },
+      {
+        "japanese": "弟は一人でぶどうを全部食べて、お腹が痛くなりました。",
+        "english": "My little brother ate all the grapes by himself and got a stomachache.",
+        "vocabulary_slugs": [
+          "otouto",
+          "hitori-de",
+          "v-budou-2",
+          "zenbu",
+          "taberu",
+          "onaka",
+          "itai",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "このケーキの上には、大きなぶどうが三つあります。",
+        "english": "There are three big grapes on top of this cake.",
+        "vocabulary_slugs": [
+          "kono",
+          "keeki",
+          "ue",
+          "v-ookina",
+          "v-budou-2",
+          "mittsu",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mataha": {
+    "example_sentences": [
+      {
+        "japanese": "名前は、ひらがなまたはカタカナで書いてください。",
+        "english": "Please write your name in hiragana or katakana.",
+        "vocabulary_slugs": [
+          "namae",
+          "hiragana",
+          "v-mataha",
+          "katakana",
+          "kaku",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "空港へは、電車またはバスで行くことができます。",
+        "english": "You can get to the airport by train or bus.",
+        "vocabulary_slugs": [
+          "kuukou",
+          "densha",
+          "v-mataha",
+          "basu",
+          "iku-v",
+          "koto",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "次の会議は、火曜日または木曜日になるかもしれません。",
+        "english": "The next meeting might be on Tuesday or Thursday.",
+        "vocabulary_slugs": [
+          "tsugi",
+          "kaigi",
+          "kayoubi",
+          "v-mataha",
+          "mokuyoubi",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tekisuto": {
+    "example_sentences": [
+      {
+        "japanese": "先生、テキストの何ページですか。",
+        "english": "Teacher, what page of the textbook is it?",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-tekisuto",
+          "nan",
+          "v-peeji"
+        ]
+      },
+      {
+        "japanese": "テストの間は、テキストを見てはいけません。",
+        "english": "You must not look at the textbook during the test.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "aida",
+          "v-tekisuto",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "兄のテキストを借りました。でも、答えが全部間違っていました。",
+        "english": "I borrowed my brother's textbook. But all the answers in it were wrong.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-tekisuto",
+          "kariru",
+          "demo",
+          "kotae",
+          "zenbu",
+          "machigau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-man": {
+    "example_sentences": [
+      {
+        "japanese": "彼は銀行マンなので、暑い日もスーツを着ています。",
+        "english": "He's a bank man, so he wears a suit even on hot days.",
+        "vocabulary_slugs": [
+          "kare",
+          "ginkou",
+          "v-man",
+          "atsui-hot",
+          "hi-sun-v",
+          "v-suutsu",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "ホテルマンが、重い箱を部屋まで運びました。",
+        "english": "The hotel man carried the heavy box to the room.",
+        "vocabulary_slugs": [
+          "hoteru",
+          "v-man",
+          "omoi",
+          "hako",
+          "heya",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "叔父は忙しいテレビマンで、日曜日もあまり家にいません。",
+        "english": "My uncle is a busy TV man, and he isn't home much even on Sundays.",
+        "vocabulary_slugs": [
+          "oji",
+          "isogashii",
+          "terebi",
+          "v-man",
+          "nichiyoubi",
+          "amari",
+          "ie",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuku-4": {
+    "example_sentences": [
+      {
+        "japanese": "トイレの電気がつかないので、スマホの明かりを使いました。",
+        "english": "The bathroom light wouldn't come on, so I used the light on my phone.",
+        "vocabulary_slugs": [
+          "toire",
+          "denki",
+          "v-tsuku-4",
+          "v-sumaho",
+          "v-akari",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "夜中にテレビがついて、びっくりしました。",
+        "english": "The TV came on in the middle of the night and startled me.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "terebi",
+          "v-tsuku-4",
+          "bikkuri-suru"
+        ]
+      },
+      {
+        "japanese": "冬は、五時ごろ橋の明かりがつきます。",
+        "english": "In winter, the lights on the bridge come on around five.",
+        "vocabulary_slugs": [
+          "fuyu",
+          "go-v",
+          "ji-oclock",
+          "hashi-bridge",
+          "v-akari",
+          "v-tsuku-4"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-osoraku": {
+    "example_sentences": [
+      {
+        "japanese": "このかばんは安すぎるので、おそらく本物ではありません。",
+        "english": "This bag is too cheap, so it's most likely not the real thing.",
+        "vocabulary_slugs": [
+          "kono",
+          "kaban",
+          "yasui-adj",
+          "v-osoraku",
+          "v-honmono"
+        ]
+      },
+      {
+        "japanese": "店の電気が消えています。おそらく今日は休みでしょう。",
+        "english": "The shop's lights are off. It's probably closed today.",
+        "vocabulary_slugs": [
+          "mise",
+          "denki",
+          "v-kieru",
+          "v-osoraku",
+          "kyou",
+          "v-yasumi"
+        ]
+      },
+      {
+        "japanese": "私の靴下を取ったのは、おそらく犬だろう。",
+        "english": "The one who took my socks was probably the dog.",
+        "vocabulary_slugs": [
+          "watashi",
+          "kutsushita",
+          "toru",
+          "v-osoraku",
+          "inu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gozaimasu": {
+    "example_sentences": [
+      {
+        "japanese": "お手洗いは、階段の右にございます。",
+        "english": "The restroom is to the right of the stairs.",
+        "vocabulary_slugs": [
+          "otearai",
+          "kaidan",
+          "migi-v",
+          "v-gozaimasu"
+        ]
+      },
+      {
+        "japanese": "こちらのセーターは、白と青がございます。",
+        "english": "This sweater comes in white and blue.",
+        "vocabulary_slugs": [
+          "kochira",
+          "seetaa",
+          "shiro-color",
+          "ao-color",
+          "v-gozaimasu"
+        ]
+      },
+      {
+        "japanese": "すみません、今日はもう魚の料理がございません。",
+        "english": "I'm sorry, we have no more fish dishes today.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kyou",
+          "mou",
+          "sakana",
+          "ryouri",
+          "v-gozaimasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hodo": {
+    "example_sentences": [
+      {
+        "japanese": "ここから港まで、歩いて五分ほどです。",
+        "english": "It's about five minutes on foot from here to the harbor.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-minato",
+          "aruku",
+          "go-v",
+          "fun",
+          "v-hodo"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんの声は、外まで聞こえるほど大きいです。",
+        "english": "The baby's voice is so loud that you can hear it outside.",
+        "vocabulary_slugs": [
+          "akachan",
+          "koe",
+          "soto",
+          "kikoeru",
+          "v-hodo",
+          "ookii"
+        ]
+      },
+      {
+        "japanese": "日曜日のデパートは、歩くことができないほど人が多いです。",
+        "english": "On Sundays the department store is so crowded that you can't walk.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "depaato",
+          "aruku",
+          "koto",
+          "dekiru",
+          "v-hodo",
+          "hito",
+          "ooi"
         ]
       }
     ],
