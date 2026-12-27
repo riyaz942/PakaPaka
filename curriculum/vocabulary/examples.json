@@ -2147,19 +2147,20 @@
         ]
       },
       {
-        "japanese": "弟と一緒に勉強する。",
-        "english": "I study together with my little brother.",
+        "japanese": "テストの前にカタカナを勉強しました。",
+        "english": "I studied katakana before the test.",
         "vocabulary_slugs": [
-          "otouto",
-          "v-issho",
+          "tesuto",
+          "mae",
+          "katakana",
           "benkyou-suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "benri": {
@@ -5901,12 +5902,13 @@
         ]
       },
       {
-        "japanese": "今雪が降っています。",
-        "english": "It's snowing right now.",
+        "japanese": "雨が降っているので、タクシーで帰ります。",
+        "english": "It's raining, so I'm taking a taxi home.",
         "vocabulary_slugs": [
-          "ima",
-          "yuki",
-          "furu-rain"
+          "ame-v",
+          "furu-rain",
+          "takushii",
+          "kaeru-v"
         ]
       },
       {
@@ -5920,9 +5922,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "furui-adj": {
@@ -7848,12 +7850,13 @@
   "hanashi": {
     "example_sentences": [
       {
-        "japanese": "私はよく友達と話します。",
-        "english": "I often talk with my friends.",
+        "japanese": "社長の話は長くて、つまらないです。",
+        "english": "The company president's talks are long and boring.",
         "vocabulary_slugs": [
-          "watashi",
-          "tomodachi",
-          "hanasu-v"
+          "shachou",
+          "hanashi",
+          "nagai-adj",
+          "tsumaranai"
         ]
       },
       {
@@ -7878,9 +7881,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hanashiau": {
@@ -8391,20 +8394,20 @@
         ]
       },
       {
-        "japanese": "明日早く学校に行きます。",
-        "english": "I'm going to school early tomorrow.",
+        "japanese": "月曜日は早い電車に乗らなければなりません。",
+        "english": "I have to catch an early train on Monday.",
         "vocabulary_slugs": [
-          "ashita",
+          "getsuyoubi",
           "hayai-early",
-          "gakkou-v",
-          "iku-v"
+          "densha",
+          "noru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hayai-fast": {
@@ -12862,14 +12865,14 @@
   "kai-times": {
     "example_sentences": [
       {
-        "japanese": "毎朝三回犬と歩きます。",
-        "english": "Every morning I walk with my dog three times.",
+        "japanese": "一週間に何回プールで泳ぎますか。",
+        "english": "How many times a week do you swim at the pool?",
         "vocabulary_slugs": [
-          "maiasa",
-          "san-v",
-          "inu",
-          "aruku",
-          "kai-times"
+          "v-isshuukan",
+          "nan",
+          "kai-times",
+          "v-puuru",
+          "oyogu"
         ]
       },
       {
@@ -12896,9 +12899,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaidan": {
@@ -14452,19 +14455,21 @@
         ]
       },
       {
-        "japanese": "その方はとても親切でした。",
-        "english": "That person was very kind.",
+        "japanese": "この手紙をあの方に渡してください。",
+        "english": "Please hand this letter to that person over there.",
         "vocabulary_slugs": [
-          "sono",
+          "kono",
+          "tegami",
+          "ano",
           "kata-person",
-          "shinsetsu"
+          "watasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "katakana": {
@@ -16371,13 +16376,13 @@
   "ko-counter": {
     "example_sentences": [
       {
-        "japanese": "卵を五個買いました。",
-        "english": "I bought five eggs.",
+        "japanese": "りんごを三個ください。",
+        "english": "Three apples, please.",
         "vocabulary_slugs": [
-          "tamago",
-          "go-v",
+          "v-ringo",
+          "san-v",
           "ko-counter",
-          "kau-v"
+          "v-kudasai"
         ]
       },
       {
@@ -16391,21 +16396,21 @@
         ]
       },
       {
-        "japanese": "かばんに卵が十個あります。",
-        "english": "There are ten eggs in the bag.",
+        "japanese": "シャツのボタンが一個取れました。",
+        "english": "A button came off my shirt.",
         "vocabulary_slugs": [
-          "kaban",
-          "tamago",
-          "juu-v",
+          "shatsu",
+          "v-botan",
+          "ichi-v",
           "ko-counter",
-          "aru"
+          "v-toreru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kochira": {
@@ -23325,29 +23330,31 @@
         ]
       },
       {
-        "japanese": "夏に海へ行きます。",
-        "english": "I go to the sea in summer.",
+        "japanese": "夏に着る着物を買いました。",
+        "english": "I bought a kimono to wear in summer.",
         "vocabulary_slugs": [
           "natsu",
-          "umi",
-          "iku-v"
+          "kiru-wear",
+          "v-kimono",
+          "kau-v"
         ]
       },
       {
-        "japanese": "私たちは夏に公園で遊びます。",
-        "english": "We play at the park in summer.",
+        "japanese": "夏の夜に屋上でビールを飲みました。",
+        "english": "We drank beer on the rooftop on a summer night.",
         "vocabulary_slugs": [
-          "watashitachi",
           "natsu",
-          "kouen",
-          "asobu"
+          "yoru",
+          "v-okujou",
+          "biiru",
+          "nomu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nayamu": {
@@ -28387,18 +28394,21 @@
         ]
       },
       {
-        "japanese": "冬は寒いですね。",
-        "english": "Winter is cold, isn't it?",
+        "japanese": "寒い朝は熱いお茶がおいしいです。",
+        "english": "Hot tea tastes great on a cold morning.",
         "vocabulary_slugs": [
-          "fuyu",
-          "samui"
+          "samui",
+          "asa",
+          "atsui-obj",
+          "ocha",
+          "oishii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "san-v": {
@@ -33509,30 +33519,32 @@
         ]
       },
       {
-        "japanese": "公園に猫がたくさんいます。",
-        "english": "There are a lot of cats in the park.",
+        "japanese": "この町にはたくさんの外国人が住んでいます。",
+        "english": "A lot of people from other countries live in this town.",
         "vocabulary_slugs": [
-          "kouen",
-          "neko",
-          "iru-exist",
-          "takusan"
+          "kono",
+          "machi-v",
+          "takusan",
+          "gaikokujin",
+          "sumu"
         ]
       },
       {
-        "japanese": "今日は宿題がたくさんあります。",
-        "english": "There's a lot of homework today.",
+        "japanese": "祖母の家でカレーをたくさん食べました。",
+        "english": "I ate a lot of curry at my grandmother's house.",
         "vocabulary_slugs": [
-          "kyou",
-          "shukudai",
-          "aru",
-          "takusan"
+          "sobo",
+          "ie",
+          "karee",
+          "takusan",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "takushii": {
@@ -34260,20 +34272,21 @@
         ]
       },
       {
-        "japanese": "天気がいいから公園に行きます。",
-        "english": "The weather's nice, so I'm going to the park.",
+        "japanese": "朝のニュースで天気を見てから出かけます。",
+        "english": "I check the weather on the morning news before I head out.",
         "vocabulary_slugs": [
+          "asa",
+          "nyuusu",
           "tenki",
-          "ii",
-          "kouen",
-          "iku-v"
+          "miru-v",
+          "dekakeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "terebi": {
@@ -36953,20 +36966,20 @@
         ]
       },
       {
-        "japanese": "友達と一緒に歌を歌いました。",
-        "english": "I sang a song together with my friend.",
+        "japanese": "ギターで新しい歌を作っています。",
+        "english": "I'm writing a new song on my guitar.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "v-issho",
+          "gitaa",
+          "atarashii-adj",
           "uta",
-          "utau"
+          "tsukuru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5-medium",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "utau": {
@@ -64908,6 +64921,125 @@
           "v-ijiwaru",
           "zenbu",
           "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chuu-3": {
+    "example_sentences": [
+      {
+        "japanese": "父は今、電話中です。",
+        "english": "My father is on the phone right now.",
+        "vocabulary_slugs": [
+          "chichi",
+          "ima",
+          "denwa",
+          "v-chuu-3"
+        ]
+      },
+      {
+        "japanese": "今週中にこの本を読みたいです。",
+        "english": "I want to read this book before the week is out.",
+        "vocabulary_slugs": [
+          "konshuu",
+          "v-chuu-3",
+          "kono",
+          "hon",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "食事中にタバコはだめですよ。",
+        "english": "No cigarettes while we're eating, okay?",
+        "vocabulary_slugs": [
+          "shokuji",
+          "v-chuu-3",
+          "v-tabako",
+          "v-dame"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hiku-3": {
+    "example_sentences": [
+      {
+        "japanese": "入口のドアは引いてください。",
+        "english": "Please pull the entrance door.",
+        "vocabulary_slugs": [
+          "iriguchi",
+          "doa",
+          "v-hiku-3"
+        ]
+      },
+      {
+        "japanese": "弟の手を引いて、バスを降りました。",
+        "english": "I led my little brother off the bus by the hand.",
+        "vocabulary_slugs": [
+          "otouto",
+          "te-v",
+          "v-hiku-3",
+          "basu",
+          "oriru"
+        ]
+      },
+      {
+        "japanese": "この引き出しは強く引かなければなりません。",
+        "english": "You have to pull this drawer hard.",
+        "vocabulary_slugs": [
+          "kono",
+          "hikidashi",
+          "tsuyoi",
+          "v-hiku-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-juu-3": {
+    "example_sentences": [
+      {
+        "japanese": "今日は体中が痛いです。",
+        "english": "My whole body aches today.",
+        "vocabulary_slugs": [
+          "kyou",
+          "karada",
+          "v-juu-3",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんが一晩中泣いていました。",
+        "english": "The baby was crying all night long.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-hitoban",
+          "v-juu-3",
+          "naku"
+        ]
+      },
+      {
+        "japanese": "そのニュースは国中に伝わりました。",
+        "english": "The news spread all over the country.",
+        "vocabulary_slugs": [
+          "sono",
+          "nyuusu",
+          "v-kuni",
+          "v-juu-3",
+          "tsutawaru"
         ]
       }
     ],
