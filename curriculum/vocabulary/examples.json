@@ -3670,10 +3670,12 @@
   "daijoubu": {
     "example_sentences": [
       {
-        "japanese": "足は大丈夫ですか？",
-        "english": "Is your foot okay?",
+        "japanese": "帰りの電車の時間は大丈夫ですか。",
+        "english": "Are you okay for time with your train home?",
         "vocabulary_slugs": [
-          "ashi-v",
+          "v-kaeri",
+          "densha",
+          "jikan",
           "daijoubu"
         ]
       },
@@ -3695,9 +3697,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dakara": {
@@ -8768,12 +8770,13 @@
   "heya": {
     "example_sentences": [
       {
-        "japanese": "この部屋は寒いです。",
-        "english": "This room is cold.",
+        "japanese": "部屋の電気をつけてください。",
+        "english": "Please turn on the light in the room.",
         "vocabulary_slugs": [
-          "kono",
           "heya",
-          "samui"
+          "denki",
+          "tsukeru",
+          "v-kudasai"
         ]
       },
       {
@@ -8796,9 +8799,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "heya-bangou": {
@@ -9003,43 +9006,44 @@
   "hiki": {
     "example_sentences": [
       {
-        "japanese": "犬を二匹飼っています。",
-        "english": "I have two dogs.",
+        "japanese": "外で犬が四匹走っています。",
+        "english": "Four dogs are running around outside.",
         "vocabulary_slugs": [
+          "soto",
           "inu",
-          "kau-v",
+          "yon-v",
           "hiki",
-          "ni-v"
+          "hashiru"
         ]
       },
       {
-        "japanese": "猫を一匹と犬を一匹飼っています。",
-        "english": "I have a cat and a dog.",
+        "japanese": "このアパートでは、ペットは二匹までです。",
+        "english": "In this apartment building, the limit is two pets.",
         "vocabulary_slugs": [
-          "neko",
-          "inu",
-          "kau-v",
-          "hiki",
-          "ichi-v"
+          "kono",
+          "v-apaato",
+          "v-petto",
+          "ni-v",
+          "hiki"
         ]
       },
       {
-        "japanese": "彼女の家には猫が三匹います。",
-        "english": "There are three cats at her house.",
+        "japanese": "箱に小さな生き物が五匹いました。",
+        "english": "There were five little creatures in the box.",
         "vocabulary_slugs": [
-          "kanojo",
-          "ie",
-          "neko",
-          "iru-exist",
+          "hako",
+          "v-chiisana",
+          "v-ikimono",
+          "go-v",
           "hiki",
-          "san-v"
+          "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hikidashi": {
@@ -9235,36 +9239,44 @@
   "hiragana": {
     "example_sentences": [
       {
-        "japanese": "私はひらがなを書けます。",
-        "english": "I can write hiragana.",
+        "japanese": "ここに名前をひらがなで書いてください。",
+        "english": "Please write your name here in hiragana.",
         "vocabulary_slugs": [
-          "watashi",
+          "koko",
+          "namae",
           "hiragana",
-          "kaku"
+          "kaku",
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "ひらがなは読めますか。",
-        "english": "Can you read hiragana?",
+        "japanese": "この子はひらがなを全部読むことができます。",
+        "english": "This child can read all the hiragana.",
         "vocabulary_slugs": [
+          "kono",
+          "v-ko",
           "hiragana",
-          "yomu"
+          "zenbu",
+          "yomu",
+          "koto",
+          "dekiru"
         ]
       },
       {
-        "japanese": "毎日ひらがなを勉強します。",
-        "english": "I study hiragana every day.",
+        "japanese": "アメリカ人の夫にひらがなを教えています。",
+        "english": "I'm teaching my American husband hiragana.",
         "vocabulary_slugs": [
-          "mainichi",
+          "v-amerikajin",
+          "otto",
           "hiragana",
-          "benkyou-suru"
+          "oshieru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hiroi": {
@@ -19356,32 +19368,31 @@
         ]
       },
       {
-        "japanese": "友達に切符を二枚あげました。",
-        "english": "I gave two tickets to my friend.",
+        "japanese": "はがきを十枚ください。",
+        "english": "Ten postcards, please.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "kippu",
-          "ni-v",
-          "ageru",
-          "mai-counter"
+          "v-hagaki",
+          "juu-v",
+          "mai-counter",
+          "v-kudasai"
         ]
       },
       {
-        "japanese": "彼女は写真を一枚見せました。",
-        "english": "She showed one photo.",
+        "japanese": "かばんにシャツを二枚入れました。",
+        "english": "I put two shirts in my bag.",
         "vocabulary_slugs": [
-          "kanojo",
-          "shashin",
-          "ichi-v",
-          "miseru",
-          "mai-counter"
+          "kaban",
+          "shatsu",
+          "ni-v",
+          "mai-counter",
+          "ireru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "maiasa": {
@@ -22638,36 +22649,42 @@
   "nakusu": {
     "example_sentences": [
       {
-        "japanese": "財布を無くしました。",
-        "english": "I lost my wallet.",
-        "vocabulary_slugs": [
-          "saifu",
-          "nakusu"
-        ]
-      },
-      {
-        "japanese": "駅で鍵を無くした。",
-        "english": "I lost my keys at the station.",
+        "japanese": "駅で上着を無くして、駅員に聞きました。",
+        "english": "I lost my jacket at the station, so I asked the staff.",
         "vocabulary_slugs": [
           "eki",
-          "kagi",
-          "nakusu"
+          "v-uwagi",
+          "nakusu",
+          "ekiin",
+          "kiku-v"
         ]
       },
       {
-        "japanese": "彼女は眼鏡を無くした。",
-        "english": "She lost her glasses.",
+        "japanese": "この手紙は無くさないでください。",
+        "english": "Please don't lose this letter.",
         "vocabulary_slugs": [
-          "kanojo",
-          "megane",
-          "nakusu"
+          "kono",
+          "tegami",
+          "nakusu",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "会社のパソコンを無くしたことがあります。",
+        "english": "I once lost a company computer.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "pasokon",
+          "nakusu",
+          "koto",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "namae": {
@@ -27793,28 +27810,30 @@
         ]
       },
       {
-        "japanese": "週末に旅行するのが好きです。",
-        "english": "I like traveling on the weekend.",
+        "japanese": "一人で旅行したことがありますか。",
+        "english": "Have you ever traveled alone?",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "v-hitori",
           "ryokou-suru",
-          "suki"
+          "koto",
+          "aru"
         ]
       },
       {
-        "japanese": "家族と旅行する暇がない。",
-        "english": "I have no free time to travel with my family.",
+        "japanese": "叔父は電車で全国を旅行しました。",
+        "english": "My uncle traveled all over the country by train.",
         "vocabulary_slugs": [
-          "kazoku",
-          "ryokou-suru",
-          "hima"
+          "oji",
+          "densha",
+          "v-zenkoku",
+          "ryokou-suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ryouri": {
@@ -28675,33 +28694,33 @@
         ]
       },
       {
-        "japanese": "図書館で辞書を二冊借りました。",
-        "english": "I borrowed two dictionaries from the library.",
+        "japanese": "兄は毎週、本を一冊読みます。",
+        "english": "My older brother reads one book every week.",
         "vocabulary_slugs": [
-          "toshokan",
-          "jisho",
-          "ni-v",
+          "ani",
+          "maishuu",
+          "hon",
+          "ichi-v",
           "satsu-counter",
-          "kariru"
+          "yomu"
         ]
       },
       {
-        "japanese": "机の上に雑誌が何冊もあります。",
-        "english": "There are quite a few magazines on the desk.",
+        "japanese": "友達にノートを二冊貸しています。",
+        "english": "A friend has two of my notebooks on loan.",
         "vocabulary_slugs": [
-          "tsukue",
-          "ue",
-          "zasshi",
-          "nan",
+          "tomodachi",
+          "nooto",
+          "ni-v",
           "satsu-counter",
-          "aru"
+          "kasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sayounara": {
@@ -29748,19 +29767,20 @@
         ]
       },
       {
-        "japanese": "明日は仕事を休みます。",
-        "english": "Tomorrow I'm taking the day off work.",
+        "japanese": "仕事の後で、ビールを飲みませんか。",
+        "english": "Want to have a beer after work?",
         "vocabulary_slugs": [
-          "ashita",
           "shigoto",
-          "yasumu"
+          "v-ato",
+          "biiru",
+          "nomu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shigotoba": {
@@ -32393,11 +32413,13 @@
   "suki": {
     "example_sentences": [
       {
-        "japanese": "私は猫が好きです。",
-        "english": "I like cats.",
+        "japanese": "祖父はこの店のカレーが好きです。",
+        "english": "My grandfather likes the curry at this place.",
         "vocabulary_slugs": [
-          "watashi",
-          "neko",
+          "sofu",
+          "kono",
+          "mise",
+          "karee",
           "suki"
         ]
       },
@@ -32410,18 +32432,19 @@
         ]
       },
       {
-        "japanese": "お酒は好きじゃない。",
-        "english": "I don't like alcohol.",
+        "japanese": "甘い物は好きじゃないです。",
+        "english": "I don't like sweet things.",
         "vocabulary_slugs": [
-          "osake",
+          "amai",
+          "mono",
           "suki"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sukoshi": {
@@ -32496,19 +32519,19 @@
         ]
       },
       {
-        "japanese": "家族と一緒に住みます。",
-        "english": "I live together with my family.",
+        "japanese": "港の近くに住みたいです。",
+        "english": "I want to live near the harbor.",
         "vocabulary_slugs": [
-          "kazoku",
-          "v-issho",
+          "v-minato",
+          "chikaku",
           "sumu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "suna": {
@@ -36917,12 +36940,12 @@
         ]
       },
       {
-        "japanese": "夜、友達と一緒に歌う。",
-        "english": "At night I sing with my friends.",
+        "japanese": "パーティーで日本語の曲を歌いました。",
+        "english": "I sang a Japanese song at the party.",
         "vocabulary_slugs": [
-          "yoru",
-          "tomodachi",
-          "v-issho",
+          "v-paatii",
+          "nihongo",
+          "v-kyoku",
           "utau"
         ]
       },
@@ -36937,9 +36960,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "wafuu": {
@@ -37319,28 +37342,29 @@
         ]
       },
       {
-        "japanese": "今日は天気が悪いです。",
-        "english": "The weather is bad today.",
+        "japanese": "タバコは体に悪いです。",
+        "english": "Smoking is bad for your health.",
         "vocabulary_slugs": [
-          "kyou",
-          "tenki",
+          "v-tabako",
+          "karada",
           "warui"
         ]
       },
       {
-        "japanese": "この映画は悪かったです。",
-        "english": "This movie was bad.",
+        "japanese": "歯が悪いので、歯医者に行きます。",
+        "english": "My teeth are bad, so I'm going to the dentist.",
         "vocabulary_slugs": [
-          "kono",
-          "eiga",
-          "warui"
+          "ha-tooth",
+          "warui",
+          "v-haisha-2",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "washoku": {
@@ -61801,6 +61825,48 @@
           "kuru-v",
           "v-deha",
           "dekakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-waishatsu": {
+    "example_sentences": [
+      {
+        "japanese": "父は毎朝、白いワイシャツを着ます。",
+        "english": "My father puts on a white dress shirt every morning.",
+        "vocabulary_slugs": [
+          "chichi",
+          "maiasa",
+          "shiroi",
+          "v-waishatsu",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "ワイシャツのボタンが一つ取れました。",
+        "english": "A button came off my dress shirt.",
+        "vocabulary_slugs": [
+          "v-waishatsu",
+          "v-botan",
+          "hitotsu",
+          "v-toreru"
+        ]
+      },
+      {
+        "japanese": "ワイシャツを洗う前に、ポケットを見てください。",
+        "english": "Check the pocket before you wash the dress shirt.",
+        "vocabulary_slugs": [
+          "v-waishatsu",
+          "arau",
+          "mae",
+          "v-poketto",
+          "miru-v",
+          "v-kudasai"
         ]
       }
     ],
