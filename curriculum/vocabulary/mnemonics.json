@@ -13047,5 +13047,51 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-rai": {
+    "meaning_mnemonic": "The <kanji form=\"来\">come</kanji> kanji and the <vocabulary form=\"来\">next (week, month, year)</vocabulary> word are the same idea. The week that is still to come is always the next one.",
+    "description": "It never stands alone. It goes on the front of a time word such as week, month or year.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-yamu": {
+    "meaning_mnemonic": "The <kanji form=\"止\">stop</kanji> kanji and the <vocabulary form=\"止む\">to cease</vocabulary> word mean the same thing. Nobody does the stopping here, because the rain or the noise just ends on its own.",
+    "reading_mnemonic": "A yam seller cannot turn off the rain, so he hides under his cart and moans <reading>\"yam, ooh\"</reading> at the sky. After an hour of <reading>やむ</reading>, the rain gets bored and decides <vocabulary form=\"止む\">to cease</vocabulary> all by itself.",
+    "description": "Used mostly for rain, snow, wind and sounds. A car or a person that stops moving takes a different verb.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-konomi": {
+    "meaning_mnemonic": "The <kanji form=\"好\">fond</kanji> kanji and the <vocabulary form=\"好み\">liking</vocabulary> word are the same feeling. The word turns it into a thing you have, like your own taste in food or music.",
+    "reading_mnemonic": "The woman drops her shopping to pick up her child, who points at the ice cream shop and screams <reading>\"cone, oh, me!\"</reading> The whole street hears <reading>このみ</reading> and learns of the child's <vocabulary form=\"好み\">liking</vocabulary> for ice cream.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-konomu": {
+    "meaning_mnemonic": "The <kanji form=\"好\">like</kanji> kanji and the <vocabulary form=\"好む\">to like</vocabulary> word are the same. As a verb, it needs a thing you like, such as the tea you pick over coffee every morning.",
+    "reading_mnemonic": "You already know 好 is 「この」 from 好み, so the verb <vocabulary form=\"好む\">to like</vocabulary> is <reading>このむ</reading>.",
+    "description": "It sounds formal and is more common in writing. It describes general tastes and habits, so it is stiff for telling a friend what you like.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-tetsudai": {
+    "meaning_mnemonic": "Shout loud enough to <kanji form=\"伝\">convey</kanji> that your box is too heavy. The extra <kanji form=\"手\">hand</kanji> that appears under it is your <vocabulary form=\"手伝い\">help</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
