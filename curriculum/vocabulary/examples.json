@@ -5548,20 +5548,22 @@
         ]
       },
       {
-        "japanese": "駅から遠い家は不便です。",
-        "english": "A house far from the station is inconvenient.",
+        "japanese": "トイレが外にある、不便なアパートに住んでいました。",
+        "english": "I used to live in an inconvenient apartment where the toilet was outside.",
         "vocabulary_slugs": [
-          "eki",
-          "tooi",
-          "ie",
-          "fuben"
+          "fuben",
+          "toire",
+          "soto",
+          "aru",
+          "v-apaato",
+          "sumu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "fueru-v": {
@@ -43336,44 +43338,44 @@
   "touji": {
     "example_sentences": [
       {
-        "japanese": "当時、祖父は駅員として働いていた。",
-        "english": "Back then, my grandfather worked as a station attendant.",
+        "japanese": "当時、この町には駅がなかった。",
+        "english": "Back then, this town didn't have a station.",
         "vocabulary_slugs": [
           "touji",
+          "kono",
+          "machi-v",
+          "eki",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "当時の新聞を読んで、祖父は少し泣いた。",
+        "english": "My grandfather read a newspaper from those days and cried a little.",
+        "vocabulary_slugs": [
+          "touji",
+          "shinbun",
+          "yomu",
           "sofu",
-          "ekiin",
-          "hataraku"
+          "sukoshi",
+          "naku"
         ]
       },
       {
-        "japanese": "当時はまだ携帯がなかったので、よく手紙を書いた。",
-        "english": "There were no cell phones yet back then, so we wrote a lot of letters.",
+        "japanese": "大学に入学した当時は、料理が下手でした。",
+        "english": "When I first started university, I was bad at cooking.",
         "vocabulary_slugs": [
           "touji",
-          "mada",
-          "keitai",
-          "aru",
-          "yoku",
-          "tegami",
-          "kaku"
-        ]
-      },
-      {
-        "japanese": "当時の写真を見ると、みんな若いですね。",
-        "english": "Looking at photos from those days, everyone looks so young.",
-        "vocabulary_slugs": [
-          "touji",
-          "shashin",
-          "miru-v",
-          "minna",
-          "wakai"
+          "daigaku",
+          "nyuugaku-suru",
+          "ryouri",
+          "heta"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "izen": {
@@ -48309,46 +48311,43 @@
   "bunmei": {
     "example_sentences": [
       {
-        "japanese": "歴史の授業で、古い文明について習いました。",
-        "english": "In history class, we learned about ancient civilizations.",
+        "japanese": "月に文明があると思いますか。",
+        "english": "Do you think there's a civilization on the moon?",
         "vocabulary_slugs": [
-          "rekishi",
-          "jugyou",
-          "furui-adj",
           "bunmei",
-          "naru"
+          "tsuki-v",
+          "aru",
+          "omou"
         ]
       },
       {
-        "japanese": "川の近くに文明が生まれた理由は何でしょう。",
-        "english": "Why do you think civilizations were born near rivers?",
+        "japanese": "この映画では、動物たちが文明を作ります。",
+        "english": "In this movie, the animals build a civilization.",
         "vocabulary_slugs": [
-          "kawa-v",
-          "chikaku",
           "bunmei",
-          "umareru",
-          "riyuu",
-          "nani"
+          "kono",
+          "eiga",
+          "doubutsu",
+          "v-tachi-2",
+          "tsukuru"
         ]
       },
       {
-        "japanese": "叔母はアプリで晩ご飯を注文して、文明はすごいと笑いました。",
-        "english": "My aunt ordered dinner through an app and laughed that civilization is amazing.",
+        "japanese": "水がない所に文明は生まれない。",
+        "english": "Civilizations don't arise where there's no water.",
         "vocabulary_slugs": [
-          "oba",
-          "apuri",
-          "bangohan",
-          "chuumon-suru",
           "bunmei",
-          "sugoi",
-          "warau"
+          "mizu",
+          "v-nai-2",
+          "tokoro",
+          "umareru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "seikatsu": {
@@ -67518,6 +67517,494 @@
           "v-sumaho",
           "uta",
           "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yoitenki": {
+    "example_sentences": [
+      {
+        "japanese": "いい天気ですね。庭でお茶を飲みませんか。",
+        "english": "Lovely weather, isn't it? Would you like to have tea in the garden?",
+        "vocabulary_slugs": [
+          "v-yoitenki",
+          "niwa",
+          "ocha",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "明日はいい天気だろうと父が言いました。",
+        "english": "My father said the weather will probably be nice tomorrow.",
+        "vocabulary_slugs": [
+          "v-yoitenki",
+          "ashita",
+          "chichi",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "いい天気なので、子供たちは外で走っています。",
+        "english": "It's a beautiful day, so the children are running around outside.",
+        "vocabulary_slugs": [
+          "v-yoitenki",
+          "v-kodomotachi",
+          "soto",
+          "hashiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bun-2": {
+    "example_sentences": [
+      {
+        "japanese": "この文の意味が分かりません。",
+        "english": "I don't understand what this sentence means.",
+        "vocabulary_slugs": [
+          "v-bun-2",
+          "kono",
+          "imi",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "先生は長い文を三つに分けました。",
+        "english": "The teacher split the long sentence into three.",
+        "vocabulary_slugs": [
+          "v-bun-2",
+          "sensei",
+          "nagai-adj",
+          "mittsu",
+          "v-wakeru"
+        ]
+      },
+      {
+        "japanese": "君の作文は、終わりの文が一番いいね。",
+        "english": "The last sentence is the best part of your essay.",
+        "vocabulary_slugs": [
+          "v-bun-2",
+          "kimi",
+          "v-sakubun",
+          "owari",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gou-2": {
+    "example_sentences": [
+      {
+        "japanese": "台風八号が近づいています。",
+        "english": "Typhoon No. 8 is getting closer.",
+        "vocabulary_slugs": [
+          "v-gou-2",
+          "taifuu",
+          "hachi-v",
+          "v-chikazuku"
+        ]
+      },
+      {
+        "japanese": "来月号に姉の料理が出ます。",
+        "english": "My older sister's cooking will be in next month's issue.",
+        "vocabulary_slugs": [
+          "v-gou-2",
+          "raigetsu",
+          "ane",
+          "ryouri",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "電車の三号車で会いましょう。",
+        "english": "Let's meet in car number three of the train.",
+        "vocabulary_slugs": [
+          "v-gou-2",
+          "densha",
+          "san-v",
+          "v-sha-3",
+          "au"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shujin": {
+    "example_sentences": [
+      {
+        "japanese": "主人は台所でカレーを作っています。",
+        "english": "My husband is making curry in the kitchen.",
+        "vocabulary_slugs": [
+          "v-shujin",
+          "daidokoro",
+          "karee",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "八百屋の主人が、りんごを一つくれました。",
+        "english": "The owner of the vegetable shop gave me an apple.",
+        "vocabulary_slugs": [
+          "v-shujin",
+          "v-yaoya",
+          "v-ringo",
+          "hitotsu",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "おまわりさんが「ご主人はいますか」と聞きました。",
+        "english": "The police officer asked, \"Is your husband at home?\"",
+        "vocabulary_slugs": [
+          "v-shujin",
+          "v-omawarisan",
+          "iru-exist",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omoni": {
+    "example_sentences": [
+      {
+        "japanese": "朝ご飯は主にパンです。",
+        "english": "For breakfast I mostly have bread.",
+        "vocabulary_slugs": [
+          "v-omoni",
+          "asagohan",
+          "pan"
+        ]
+      },
+      {
+        "japanese": "このバスに乗るのは、主に大学生だ。",
+        "english": "It's mainly university students who ride this bus.",
+        "vocabulary_slugs": [
+          "v-omoni",
+          "kono",
+          "basu",
+          "noru",
+          "v-daigakusei"
+        ]
+      },
+      {
+        "japanese": "兄の会社は、主に子供の靴を作っています。",
+        "english": "My older brother's company mainly makes children's shoes.",
+        "vocabulary_slugs": [
+          "v-omoni",
+          "ani",
+          "kaisha",
+          "kodomo-v",
+          "kutsu",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shuyou": {
+    "example_sentences": [
+      {
+        "japanese": "この電車は主要な駅に止まります。",
+        "english": "This train stops at the main stations.",
+        "vocabulary_slugs": [
+          "v-shuyou",
+          "kono",
+          "densha",
+          "eki",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "地図で、その国の主要な港を見つけてください。",
+        "english": "Please find that country's main ports on the map.",
+        "vocabulary_slugs": [
+          "v-shuyou",
+          "chizu",
+          "sono",
+          "v-kuni",
+          "v-minato",
+          "mitsukeru"
+        ]
+      },
+      {
+        "japanese": "毎朝、新聞で主要なニュースを読みます。",
+        "english": "Every morning I read the main news stories in the paper.",
+        "vocabulary_slugs": [
+          "v-shuyou",
+          "maiasa",
+          "shinbun",
+          "nyuusu",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shu-2": {
+    "example_sentences": [
+      {
+        "japanese": "教会で主の教えを学びました。",
+        "english": "I learned the Lord's teachings at church.",
+        "vocabulary_slugs": [
+          "v-shu-2",
+          "v-kyoukai-2",
+          "v-oshie",
+          "v-manabu"
+        ]
+      },
+      {
+        "japanese": "天使が主の意思を人々に伝えました。",
+        "english": "The angel told the people of the Lord's will.",
+        "vocabulary_slugs": [
+          "v-shu-2",
+          "v-tenshi",
+          "v-ishi",
+          "v-hitobito",
+          "tsutaeru"
+        ]
+      },
+      {
+        "japanese": "旅に出たのは、主と供の二人だった。",
+        "english": "Two people set out on the journey: the master and his attendant.",
+        "vocabulary_slugs": [
+          "v-shu-2",
+          "v-tabi",
+          "deru-v",
+          "v-tomo-2",
+          "v-futari"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ataru": {
+    "example_sentences": [
+      {
+        "japanese": "りんごが頭に当たって、痛かったです。",
+        "english": "An apple hit me on the head, and it hurt.",
+        "vocabulary_slugs": [
+          "v-ataru",
+          "v-ringo",
+          "atama",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "祖母の天気の話は、テレビより当たります。",
+        "english": "My grandmother is right about the weather more often than the TV is.",
+        "vocabulary_slugs": [
+          "v-ataru",
+          "sobo",
+          "tenki",
+          "hanashi",
+          "terebi"
+        ]
+      },
+      {
+        "japanese": "うちの犬は、日が当たる所が好きです。",
+        "english": "Our dog likes spots where the sun shines in.",
+        "vocabulary_slugs": [
+          "v-ataru",
+          "uchi",
+          "inu",
+          "hi-sun-v",
+          "tokoro",
+          "suki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ateru": {
+    "example_sentences": [
+      {
+        "japanese": "箱の中の物を当ててください。",
+        "english": "Guess what's in the box.",
+        "vocabulary_slugs": [
+          "v-ateru",
+          "hako",
+          "naka",
+          "mono"
+        ]
+      },
+      {
+        "japanese": "叔父はラーメンの味で店の名前を当てた。",
+        "english": "My uncle guessed the name of the shop from the taste of the ramen.",
+        "vocabulary_slugs": [
+          "v-ateru",
+          "oji",
+          "raamen",
+          "v-aji",
+          "mise",
+          "namae"
+        ]
+      },
+      {
+        "japanese": "弟がスプーンをテレビに当てました。",
+        "english": "My little brother hit the TV with a spoon.",
+        "vocabulary_slugs": [
+          "v-ateru",
+          "otouto",
+          "supuun",
+          "terebi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-atarimae": {
+    "example_sentences": [
+      {
+        "japanese": "友達だから、手伝うのは当たり前だよ。",
+        "english": "We're friends, so of course I'll help.",
+        "vocabulary_slugs": [
+          "v-atarimae",
+          "tomodachi",
+          "tetsudau"
+        ]
+      },
+      {
+        "japanese": "夏は暑いのが当たり前です。",
+        "english": "It's only natural for summer to be hot.",
+        "vocabulary_slugs": [
+          "v-atarimae",
+          "natsu",
+          "atsui-hot"
+        ]
+      },
+      {
+        "japanese": "スマホで買い物するのは、今は当たり前のことです。",
+        "english": "Shopping on your phone is perfectly normal these days.",
+        "vocabulary_slugs": [
+          "v-atarimae",
+          "v-sumaho",
+          "kaimono-suru",
+          "ima",
+          "koto"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kentou-3": {
+    "example_sentences": [
+      {
+        "japanese": "答えの見当をつけてから、本を見ます。",
+        "english": "I take a guess at the answer first, and then I look at the book.",
+        "vocabulary_slugs": [
+          "v-kentou-3",
+          "kotae",
+          "tsukeru",
+          "hon",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "あの人の仕事は見当もつきません。",
+        "english": "I have no idea what that person does for a living.",
+        "vocabulary_slugs": [
+          "v-kentou-3",
+          "v-anohito",
+          "shigoto"
+        ]
+      },
+      {
+        "japanese": "私の見当は外れて、出口は左でした。",
+        "english": "My guess was wrong, and the exit was on the left.",
+        "vocabulary_slugs": [
+          "v-kentou-3",
+          "watashi",
+          "v-hazureru",
+          "deguchi",
+          "hidari-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-atari": {
+    "example_sentences": [
+      {
+        "japanese": "おばあちゃんが一回で当たりを引いた。",
+        "english": "Grandma drew the winning ticket on her first try.",
+        "vocabulary_slugs": [
+          "v-atari",
+          "v-obaachan",
+          "v-ikkai",
+          "v-hiku-3"
+        ]
+      },
+      {
+        "japanese": "はい、当たりです。これは私が作りました。",
+        "english": "Yes, you guessed it. I made this.",
+        "vocabulary_slugs": [
+          "v-atari",
+          "hai",
+          "kore",
+          "watashi",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "この店は当たりだね。カレーがおいしい。",
+        "english": "This place is a real find. The curry is delicious.",
+        "vocabulary_slugs": [
+          "v-atari",
+          "kono",
+          "mise",
+          "karee",
+          "oishii"
         ]
       }
     ],
