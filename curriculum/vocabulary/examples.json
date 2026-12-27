@@ -33264,42 +33264,41 @@
   "taiju": {
     "example_sentences": [
       {
-        "japanese": "冬の間に体重が増えてしまった。",
-        "english": "I put on weight over the winter.",
+        "japanese": "赤ちゃんの体重はちょうど三キロです。",
+        "english": "The baby weighs exactly three kilos.",
         "vocabulary_slugs": [
-          "fuyu",
-          "aida",
           "taiju",
-          "fueru-v"
+          "akachan",
+          "v-choudo",
+          "san-v",
+          "v-kiro"
         ]
       },
       {
-        "japanese": "医者によると、うちの猫は体重が重すぎるそうです。",
-        "english": "According to the vet, our cat weighs too much.",
+        "japanese": "この紙に名前と体重を書いてください。",
+        "english": "Please write your name and weight on this sheet of paper.",
         "vocabulary_slugs": [
-          "isha",
-          "uchi",
-          "neko",
           "taiju",
-          "omoi"
+          "kono",
+          "kami-paper",
+          "namae",
+          "kaku"
         ]
       },
       {
-        "japanese": "甘い物を食べなくなったら、体重が減りました。",
-        "english": "Once I stopped eating sweets, my weight went down.",
+        "japanese": "体重は言わなくてもいいですか。",
+        "english": "Is it okay if I don't say my weight?",
         "vocabulary_slugs": [
-          "amai",
-          "mono",
-          "taberu",
           "taiju",
-          "heru-v"
+          "iu-v",
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taitei": {
@@ -47450,43 +47449,43 @@
   "kouza": {
     "example_sentences": [
       {
-        "japanese": "給料は毎月この口座に入ります。",
-        "english": "My salary goes into this account every month.",
+        "japanese": "口座には今いくらありますか。",
+        "english": "How much is in the account right now?",
         "vocabulary_slugs": [
-          "kyuuryou",
+          "kouza",
+          "ima",
+          "ikura",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "毎月、子供の口座に五千円を入れています。",
+        "english": "I put 5,000 yen into my child's account every month.",
+        "vocabulary_slugs": [
+          "kouza",
           "maitsuki",
-          "kono",
-          "kouza",
-          "hairu-v"
+          "kodomo-v",
+          "go-v",
+          "sen-v",
+          "en-money",
+          "ireru-v"
         ]
       },
       {
-        "japanese": "銀行の窓口で娘の口座を作りました。",
-        "english": "I opened an account for my daughter at the bank counter.",
+        "japanese": "銀行の口座は、本人が作らなければなりません。",
+        "english": "You have to open a bank account in person.",
         "vocabulary_slugs": [
+          "kouza",
           "ginkou",
-          "madoguchi",
-          "musume",
-          "kouza",
+          "v-honnin",
           "tsukuru"
-        ]
-      },
-      {
-        "japanese": "口座の番号を忘れてしまって、アプリが使えません。",
-        "english": "I forgot my account number, so I can't use the app.",
-        "vocabulary_slugs": [
-          "kouza",
-          "bangou",
-          "wasureru",
-          "apuri",
-          "tsukaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yokin": {
@@ -59519,6 +59518,337 @@
           "depaato",
           "iriguchi",
           "v-mouhitotsu",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-senjitsu": {
+    "example_sentences": [
+      {
+        "japanese": "先日はおいしいお茶をありがとうございました。",
+        "english": "Thank you for the delicious tea the other day.",
+        "vocabulary_slugs": [
+          "v-senjitsu",
+          "oishii",
+          "ocha",
+          "v-arigatougozaimasu"
+        ]
+      },
+      {
+        "japanese": "先日、駅で大学の先生に会いました。",
+        "english": "I ran into my university professor at the station the other day.",
+        "vocabulary_slugs": [
+          "v-senjitsu",
+          "eki",
+          "daigaku",
+          "sensei",
+          "au"
+        ]
+      },
+      {
+        "japanese": "先日の大会で、弟は千メートルを泳ぎました。",
+        "english": "At the meet the other day, my little brother swam 1,000 meters.",
+        "vocabulary_slugs": [
+          "v-senjitsu",
+          "v-taikai",
+          "otouto",
+          "sen-v",
+          "v-meetoru",
+          "oyogu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taiki": {
+    "example_sentences": [
+      {
+        "japanese": "大気は何でできていますか。",
+        "english": "What is the atmosphere made of?",
+        "vocabulary_slugs": [
+          "v-taiki",
+          "nan",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "大気の動きで風が生まれます。",
+        "english": "Wind is born from the movement of the atmosphere.",
+        "vocabulary_slugs": [
+          "v-taiki",
+          "v-ugoki",
+          "kaze-wind",
+          "umareru"
+        ]
+      },
+      {
+        "japanese": "ここは大気がきれいだから、夜は月が明るいです。",
+        "english": "The air is clear here, so the moon is bright at night.",
+        "vocabulary_slugs": [
+          "v-taiki",
+          "koko",
+          "kirei",
+          "yoru",
+          "tsuki-v",
+          "akarui"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitoban": {
+    "example_sentences": [
+      {
+        "japanese": "このホテルは一晩いくらですか。",
+        "english": "How much is this hotel for one night?",
+        "vocabulary_slugs": [
+          "v-hitoban",
+          "kono",
+          "hoteru",
+          "ikura"
+        ]
+      },
+      {
+        "japanese": "カレーは一晩待ってから食べましょう。",
+        "english": "Let's wait a night before we eat the curry.",
+        "vocabulary_slugs": [
+          "v-hitoban",
+          "karee",
+          "matsu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "作家は一晩でその物語を書きました。",
+        "english": "The author wrote that story in a single night.",
+        "vocabulary_slugs": [
+          "v-hitoban",
+          "v-sakka",
+          "sono",
+          "v-monogatari",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-amerikajin": {
+    "example_sentences": [
+      {
+        "japanese": "クラスにアメリカ人が二人います。",
+        "english": "There are two Americans in my class.",
+        "vocabulary_slugs": [
+          "v-amerikajin",
+          "v-kurasu",
+          "v-futari",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "新しい歯医者さんはアメリカ人ですか。",
+        "english": "Is the new dentist American?",
+        "vocabulary_slugs": [
+          "v-amerikajin",
+          "atarashii-adj",
+          "v-haisha-2",
+          "v-san-4"
+        ]
+      },
+      {
+        "japanese": "週に一時間、アメリカ人の友達に日本語を教えています。",
+        "english": "I teach Japanese to an American friend for an hour a week.",
+        "vocabulary_slugs": [
+          "v-amerikajin",
+          "v-shuu-2",
+          "ichi-v",
+          "jikan",
+          "tomodachi",
+          "nihongo",
+          "oshieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-wakareru": {
+    "example_sentences": [
+      {
+        "japanese": "この物語は四つの部分に分かれています。",
+        "english": "This story is divided into four parts.",
+        "vocabulary_slugs": [
+          "v-wakareru",
+          "kono",
+          "v-monogatari",
+          "yottsu",
+          "v-bubun"
+        ]
+      },
+      {
+        "japanese": "男の子と女の子に分かれて座ってください。",
+        "english": "Please split into boys and girls and sit down.",
+        "vocabulary_slugs": [
+          "v-wakareru",
+          "otokonoko",
+          "onnanoko",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "電車はあの駅で二つに分かれます。",
+        "english": "The train splits in two at that station.",
+        "vocabulary_slugs": [
+          "v-wakareru",
+          "densha",
+          "ano",
+          "eki",
+          "futatsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-niisan": {
+    "example_sentences": [
+      {
+        "japanese": "兄さん、ネクタイが変だよ。",
+        "english": "Hey, your tie looks weird. (to an older brother)",
+        "vocabulary_slugs": [
+          "v-niisan",
+          "nekutai",
+          "v-hen-2"
+        ]
+      },
+      {
+        "japanese": "君の兄さんはどこで働いているの？",
+        "english": "Where does your older brother work?",
+        "vocabulary_slugs": [
+          "v-niisan",
+          "kimi",
+          "doko",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "母さん、兄さんからはがきが来たよ。",
+        "english": "Mom, a postcard came from my big brother!",
+        "vocabulary_slugs": [
+          "v-niisan",
+          "v-kaasan",
+          "v-hagaki",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikka": {
+    "example_sentences": [
+      {
+        "japanese": "あの一家は駅の近くで店をやっています。",
+        "english": "That family runs a shop near the station.",
+        "vocabulary_slugs": [
+          "v-ikka",
+          "ano",
+          "eki",
+          "chikaku",
+          "mise",
+          "v-yaru"
+        ]
+      },
+      {
+        "japanese": "日曜日の朝は、一家でパンを作ります。",
+        "english": "On Sunday mornings, the whole family makes bread together.",
+        "vocabulary_slugs": [
+          "v-ikka",
+          "nichiyoubi",
+          "asa",
+          "pan",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "台風の夜、一家はテーブルの下にいました。",
+        "english": "On the night of the typhoon, the family was under the table.",
+        "vocabulary_slugs": [
+          "v-ikka",
+          "taifuu",
+          "yoru",
+          "teeburu",
+          "shita-v",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nengo": {
+    "example_sentences": [
+      {
+        "japanese": "十年後の自分に手紙を書きました。",
+        "english": "I wrote a letter to myself ten years from now.",
+        "vocabulary_slugs": [
+          "v-nengo",
+          "juu-v",
+          "jibun",
+          "tegami",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "二年後、彼は国に帰りました。",
+        "english": "Two years later, he went back to his home country.",
+        "vocabulary_slugs": [
+          "v-nengo",
+          "ni-v",
+          "kare",
+          "v-kuni",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "五十年後も、この木はここにありますか。",
+        "english": "Will this tree still be here in fifty years?",
+        "vocabulary_slugs": [
+          "v-nengo",
+          "go-v",
+          "juu-v",
+          "kono",
+          "ki-tree-v",
+          "koko",
           "aru"
         ]
       }
