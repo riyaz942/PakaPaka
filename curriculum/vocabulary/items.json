@@ -195773,7 +195773,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -195865,44 +195865,52 @@
           "furigana": "長[なが]い間[あいだ]ともに働[はたら]いた友[とも]達[だち]が、会[かい]社[しゃ]を辞[や]めます。"
         },
         {
-          "japanese": "あの姉妹は、ともに有名な歌手です。",
-          "english": "Those sisters are both famous singers.",
+          "japanese": "祖父は犬とともに、山の小屋に住んでいます。",
+          "english": "My grandfather lives in a mountain cabin together with his dog.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "ano",
-            "v-shimai",
+            "sofu",
+            "inu",
             "v-tomoni",
-            "yuumei",
-            "v-kashu"
+            "yama-v",
+            "v-koya",
+            "sumu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ano",
+              "vocabulary_slug": "sofu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-shimai",
-              "start": 2,
+              "vocabulary_slug": "inu",
+              "start": 3,
               "end": 4
             },
             {
               "vocabulary_slug": "v-tomoni",
-              "start": 6,
-              "end": 9
+              "start": 5,
+              "end": 8
             },
             {
-              "vocabulary_slug": "yuumei",
+              "vocabulary_slug": "yama-v",
               "start": 9,
-              "end": 11
+              "end": 10
             },
             {
-              "vocabulary_slug": "v-kashu",
-              "start": 12,
-              "end": 14
+              "vocabulary_slug": "v-koya",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "sumu",
+              "start": 14,
+              "end": 17,
+              "surface_form": "住んで",
+              "inflection": "te"
             }
           ],
-          "furigana": "あの姉[し]妹[まい]は、ともに有[ゆう]名[めい]な歌[か]手[しゅ]です。"
+          "furigana": "祖[そ]父[ふ]は犬[いぬ]とともに、山[やま]の小[こ]屋[や]に住[す]んでいます。"
         }
       ],
       "level": 12
@@ -198716,7 +198724,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -198762,96 +198770,97 @@
           "furigana": "校[こう]長[ちょう]が下[くだ]したのは、まさかの「大[たい]会[かい]中[ちゅう]止[し]」でした。"
         },
         {
-          "japanese": "「全員、ここで待機」。これを下したのは誰ですか。",
-          "english": "\"Everyone, stand by here.\" Who gave that order?",
+          "japanese": "社長が下した「計画中止」に、部下たちはびっくりしました。",
+          "english": "The president's order to scrap the plan stunned the team.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "v-zenin",
-            "koko",
-            "v-taiki-2",
-            "kore",
+            "shachou",
             "v-kudasu",
-            "dare"
+            "keikaku",
+            "v-chuushi",
+            "v-buka",
+            "v-tachi-2",
+            "bikkuri-suru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-zenin",
-              "start": 1,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "koko",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "v-taiki-2",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "kore",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "v-kudasu",
-              "start": 14,
-              "end": 17,
-              "surface_form": "下した",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "dare",
-              "start": 19,
-              "end": 20
-            }
-          ],
-          "furigana": "「全[ぜん]員[いん]、ここで待[たい]機[き]」。これを下[くだ]したのは誰[だれ]ですか。"
-        },
-        {
-          "japanese": "医者が父に下したのは「今日から入院」でした。",
-          "english": "The doctor ordered my father to be admitted to the hospital that very day.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "isha",
-            "chichi",
-            "v-kudasu",
-            "kyou",
-            "nyuuin-suru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "isha",
+              "vocabulary_slug": "shachou",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "chichi",
-              "start": 3,
-              "end": 4
-            },
-            {
               "vocabulary_slug": "v-kudasu",
-              "start": 5,
-              "end": 8,
+              "start": 3,
+              "end": 6,
               "surface_form": "下した",
               "inflection": "ta"
             },
             {
-              "vocabulary_slug": "kyou",
-              "start": 11,
-              "end": 13
+              "vocabulary_slug": "keikaku",
+              "start": 7,
+              "end": 9
             },
             {
-              "vocabulary_slug": "nyuuin-suru",
-              "start": 15,
-              "end": 17,
-              "surface_form": "入院",
-              "inflection": "stem"
+              "vocabulary_slug": "v-chuushi",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-buka",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "bikkuri-suru",
+              "start": 19,
+              "end": 27,
+              "surface_form": "びっくりしました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "医[い]者[しゃ]が父[ちち]に下[くだ]したのは「今日[きょう]から入[にゅう]院[いん]」でした。"
+          "furigana": "社[しゃ]長[ちょう]が下[くだ]した「計[けい]画[かく]中[ちゅう]止[し]」に、部[ぶ]下[か]たちはびっくりしました。"
+        },
+        {
+          "japanese": "最後に医者が下したのは、「ただの風邪」でした。",
+          "english": "In the end, the doctor's verdict was \"just a cold.\"",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "saigo",
+            "isha",
+            "v-kudasu",
+            "v-tada",
+            "kaze-cold"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "saigo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "isha",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-kudasu",
+              "start": 6,
+              "end": 9,
+              "surface_form": "下した",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "v-tada",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "kaze-cold",
+              "start": 16,
+              "end": 18
+            }
+          ],
+          "furigana": "最[さい]後[ご]に医[い]者[しゃ]が下[くだ]したのは、「ただの風邪[かぜ]」でした。"
         }
       ],
       "level": 12
@@ -199975,7 +199984,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -200009,8 +200018,8 @@
           "furigana": "夕[ゆう]食[しょく]は腹[はら]八[はち]分[ぶ]でやめるほうがいいですよ。"
         },
         {
-          "japanese": "ケーキもあるから、ご飯は腹八分目にしましょう。",
-          "english": "There's cake too, so let's only fill up to eighty percent on dinner.",
+          "japanese": "ケーキもあるから、ご飯は腹八分にしましょう。",
+          "english": "There's cake too, so let's stop at eight-tenths full on the meal.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "keeki",
@@ -200019,7 +200028,6 @@
             "v-hara",
             "hachi-v",
             "v-bu-3",
-            "me-v",
             "suru"
           ],
           "word_spans": [
@@ -200044,7 +200052,7 @@
               "end": 13
             }
           ],
-          "furigana": "ケーキもあるから、ご飯[はん]は腹[はら]八[はち]分[ぶ]目[め]にしましょう。"
+          "furigana": "ケーキもあるから、ご飯[はん]は腹[はら]八[はち]分[ぶ]にしましょう。"
         },
         {
           "japanese": "「いつも腹八分にしてください」と、医者が言いました。",
