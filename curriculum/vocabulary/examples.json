@@ -547,13 +547,13 @@
         ]
       },
       {
-        "japanese": "秋に友達と公園で遊びます。",
-        "english": "I play at the park with a friend in autumn.",
+        "japanese": "秋になって、山が赤くなりました。",
+        "english": "Autumn came, and the mountains turned red.",
         "vocabulary_slugs": [
           "aki",
-          "tomodachi",
-          "kouen",
-          "asobu"
+          "naru-become",
+          "yama-v",
+          "akai"
         ]
       },
       {
@@ -567,9 +567,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "amai": {
@@ -6563,20 +6563,21 @@
         ]
       },
       {
-        "japanese": "犬が公園で元気に遊ぶ。",
-        "english": "The dog plays energetically in the park.",
+        "japanese": "薬を飲んで、だいぶ元気になりました。",
+        "english": "I took some medicine, and I feel much better now.",
         "vocabulary_slugs": [
-          "inu",
-          "kouen",
+          "kusuri",
+          "nomu-v",
+          "v-daibu",
           "genki",
-          "asobu"
+          "naru-become"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "genkin": {
@@ -8136,13 +8137,13 @@
         ]
       },
       {
-        "japanese": "私は春に公園へ行きます。",
-        "english": "I go to the park in spring.",
+        "japanese": "姉は春から銀行で働きます。",
+        "english": "My older sister starts working at a bank this spring.",
         "vocabulary_slugs": [
-          "watashi",
+          "ane",
           "haru",
-          "kouen",
-          "iku-v"
+          "ginkou",
+          "hataraku"
         ]
       },
       {
@@ -8156,9 +8157,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "haru-attach": {
@@ -9350,12 +9351,13 @@
         ]
       },
       {
-        "japanese": "広い公園で遊びます。",
-        "english": "I play in a spacious park.",
+        "japanese": "新しい台所は前より広いです。",
+        "english": "The new kitchen is more spacious than the old one.",
         "vocabulary_slugs": [
-          "hiroi",
-          "kouen",
-          "asobu"
+          "atarashii-adj",
+          "daidokoro",
+          "mae",
+          "hiroi"
         ]
       },
       {
@@ -9369,9 +9371,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hiru": {
@@ -13301,30 +13303,30 @@
         ]
       },
       {
-        "japanese": "引っ越すのに、お金がたくさん掛かりました。",
-        "english": "Moving cost a lot of money.",
+        "japanese": "車はお金が掛かるから、自転車を買いました。",
+        "english": "Cars cost a lot of money, so I bought a bicycle.",
         "vocabulary_slugs": [
-          "hikkosu",
+          "kuruma",
           "okane",
-          "takusan",
-          "kakaru-v"
+          "kakaru-v",
+          "jitensha",
+          "kau-v"
         ]
       },
       {
-        "japanese": "部屋には母の絵が掛かっています。",
-        "english": "My mother's painting hangs in the room.",
+        "japanese": "台所にカレンダーが掛かっています。",
+        "english": "There's a calendar hanging in the kitchen.",
         "vocabulary_slugs": [
-          "heya",
-          "haha",
-          "e-picture",
+          "daidokoro",
+          "v-karendaa",
           "kakaru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kakeru-call": {
@@ -14632,12 +14634,13 @@
         ]
       },
       {
-        "japanese": "子供が川で遊びます。",
-        "english": "Children play in the river.",
+        "japanese": "この川には橋がありません。",
+        "english": "There's no bridge over this river.",
         "vocabulary_slugs": [
-          "kodomo-v",
+          "kono",
           "kawa-v",
-          "asobu"
+          "hashi-bridge",
+          "aru"
         ]
       },
       {
@@ -14651,9 +14654,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kawaii": {
@@ -23672,19 +23675,21 @@
         ]
       },
       {
-        "japanese": "公園で猫と遊びます。",
-        "english": "I play with a cat at the park.",
+        "japanese": "箱の中に小さい猫がいました。",
+        "english": "There was a little cat in the box.",
         "vocabulary_slugs": [
-          "kouen",
+          "hako",
+          "naka",
+          "chiisai",
           "neko",
-          "asobu"
+          "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nekutai": {
@@ -33102,12 +33107,13 @@
         ]
       },
       {
-        "japanese": "公園は朝涼しいです。",
-        "english": "The park is cool in the morning.",
+        "japanese": "雨の後は涼しくなるでしょう。",
+        "english": "It will probably get cooler after the rain.",
         "vocabulary_slugs": [
-          "kouen",
-          "asa",
-          "suzushii"
+          "ame-v",
+          "v-ato",
+          "suzushii",
+          "naru-become"
         ]
       },
       {
@@ -33120,9 +33126,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tabemono": {
@@ -35345,12 +35351,14 @@
   "tori": {
     "example_sentences": [
       {
-        "japanese": "公園で鳥を見ました。",
-        "english": "I saw a bird in the park.",
+        "japanese": "あの白い鳥の名前は何ですか。",
+        "english": "What is that white bird called?",
         "vocabulary_slugs": [
-          "kouen",
+          "ano",
+          "shiroi",
           "tori",
-          "miru-v"
+          "namae",
+          "nan"
         ]
       },
       {
@@ -35374,9 +35382,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "torikaeru": {
@@ -37593,11 +37601,11 @@
   "wasureru": {
     "example_sentences": [
       {
-        "japanese": "私は財布を忘れました。",
-        "english": "I forgot my wallet.",
+        "japanese": "ごめんなさい、お名前を忘れました。",
+        "english": "I'm sorry, I've forgotten your name.",
         "vocabulary_slugs": [
-          "watashi",
-          "saifu",
+          "gomennasai",
+          "namae",
           "wasureru"
         ]
       },
@@ -37610,20 +37618,20 @@
         ]
       },
       {
-        "japanese": "彼女は毎日弁当を忘れる。",
-        "english": "She forgets her lunch box every day.",
+        "japanese": "兄はバスにカメラを忘れた。",
+        "english": "My older brother left his camera on the bus.",
         "vocabulary_slugs": [
-          "kanojo",
-          "mainichi",
-          "bentou",
+          "ani",
+          "basu",
+          "kamera",
           "wasureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "watar": {
@@ -38422,19 +38430,21 @@
         ]
       },
       {
-        "japanese": "お茶を飲んでも良いですか。",
-        "english": "May I have some tea?",
+        "japanese": "駅の近くの良いレストランを知っていますか。",
+        "english": "Do you know a good restaurant near the station?",
         "vocabulary_slugs": [
-          "ocha",
-          "nomu-v",
-          "yoi"
+          "eki",
+          "chikaku",
+          "yoi",
+          "resutoran",
+          "shiru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yokka": {
@@ -39048,19 +39058,20 @@
         ]
       },
       {
-        "japanese": "子供が雪で遊ぶ。",
-        "english": "The kids are playing in the snow.",
+        "japanese": "雪が降ったので、電車が遅れました。",
+        "english": "The train was late because it snowed.",
         "vocabulary_slugs": [
-          "kodomo-v",
           "yuki",
-          "asobu"
+          "furu-rain",
+          "densha",
+          "okureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yukkuri": {
@@ -76791,6 +76802,127 @@
           "shigoto",
           "yasumu",
           "v-hara"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kiiroi": {
+    "example_sentences": [
+      {
+        "japanese": "このバナナはまだ黄色くないです。",
+        "english": "These bananas aren't yellow yet.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-banana",
+          "mada",
+          "v-kiiroi"
+        ]
+      },
+      {
+        "japanese": "外の黄色い車は誰のですか。",
+        "english": "Whose is the yellow car outside?",
+        "vocabulary_slugs": [
+          "soto",
+          "v-kiiroi",
+          "kuruma",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "妹は黄色い靴がほしいと言った。",
+        "english": "My little sister said she wants yellow shoes.",
+        "vocabulary_slugs": [
+          "imouto",
+          "v-kiiroi",
+          "kutsu",
+          "hoshii",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iya": {
+    "example_sentences": [
+      {
+        "japanese": "毎日同じ昼ご飯は嫌です。",
+        "english": "I don't want the same lunch every day.",
+        "vocabulary_slugs": [
+          "mainichi",
+          "onaji",
+          "hirugohan",
+          "v-iya"
+        ]
+      },
+      {
+        "japanese": "朝から嫌なニュースを聞いた。",
+        "english": "I heard some unpleasant news first thing in the morning.",
+        "vocabulary_slugs": [
+          "asa",
+          "v-iya",
+          "nyuusu",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "子供は「歯医者は嫌だ」と言って泣きました。",
+        "english": "The child cried, \"I don't want to go to the dentist!\"",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-haisha-2",
+          "v-iya",
+          "iu-v",
+          "naku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tame": {
+    "example_sentences": [
+      {
+        "japanese": "家族のために晩ご飯を作ります。",
+        "english": "I make dinner for my family.",
+        "vocabulary_slugs": [
+          "kazoku",
+          "v-tame",
+          "bangohan",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "雨のため、大会は中止になりました。",
+        "english": "The tournament was cancelled because of rain.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "v-tame",
+          "v-taikai",
+          "v-chuushi",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "日本で働くために、日本語を勉強しています。",
+        "english": "I'm studying Japanese so I can work in Japan.",
+        "vocabulary_slugs": [
+          "nihon",
+          "hataraku",
+          "v-tame",
+          "nihongo",
+          "benkyou-suru"
         ]
       }
     ],
