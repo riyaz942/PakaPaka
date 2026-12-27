@@ -10379,19 +10379,21 @@
         ]
       },
       {
-        "japanese": "医院は今、忙しいです。",
-        "english": "The clinic is busy right now.",
+        "japanese": "この医院には、先生が一人しかいません。",
+        "english": "There's only one doctor at this clinic.",
         "vocabulary_slugs": [
+          "kono",
           "iin",
-          "ima",
-          "isogashii"
+          "sensei",
+          "v-hitori",
+          "iru-exist"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ikaga": {
@@ -74354,6 +74356,601 @@
           "zenbu",
           "taberu",
           "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dai": {
+    "example_sentences": [
+      {
+        "japanese": "この作文には、まだ題がありません。",
+        "english": "This essay doesn't have a title yet.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-sakubun",
+          "mada",
+          "v-dai",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "題だけを見て、この本を買いました。",
+        "english": "I bought this book just from seeing the title.",
+        "vocabulary_slugs": [
+          "v-dai",
+          "miru-v",
+          "kono",
+          "hon",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "友達が「夏の海」という題の曲を作りました。",
+        "english": "My friend wrote a song titled \"Summer Sea.\"",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "natsu",
+          "umi",
+          "v-dai",
+          "v-kyoku",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ichizoku": {
+    "example_sentences": [
+      {
+        "japanese": "この町の店は、ほとんどあの一族の物です。",
+        "english": "Almost all the shops in this town belong to that family.",
+        "vocabulary_slugs": [
+          "kono",
+          "machi-v",
+          "mise",
+          "hotondo",
+          "ano",
+          "v-ichizoku",
+          "mono"
+        ]
+      },
+      {
+        "japanese": "夏休みに、一族の全員が祖母の家に来ます。",
+        "english": "The whole clan comes to my grandmother's house over summer vacation.",
+        "vocabulary_slugs": [
+          "v-natsuyasumi",
+          "v-ichizoku",
+          "v-zenin",
+          "sobo",
+          "ie",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "あの歌手は、医者の一族に生まれました。",
+        "english": "That singer was born into a family of doctors.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kashu",
+          "isha",
+          "v-ichizoku",
+          "umareru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kousha-3": {
+    "example_sentences": [
+      {
+        "japanese": "ひらがなとカタカナでは、後者が難しいと思います。",
+        "english": "Between hiragana and katakana, I think the latter is harder.",
+        "vocabulary_slugs": [
+          "hiragana",
+          "katakana",
+          "v-kousha-3",
+          "muzukashii",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "計画を二つ見せました。社長は「後者がいい」と言いました。",
+        "english": "I showed them two plans. The president said, \"The second one is better.\"",
+        "vocabulary_slugs": [
+          "keikaku",
+          "futatsu",
+          "miseru",
+          "shachou",
+          "v-kousha-3",
+          "ii",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "パンとケーキを買って、後者だけをすぐに食べました。",
+        "english": "I bought bread and cake, and ate only the latter right away.",
+        "vocabulary_slugs": [
+          "pan",
+          "keeki",
+          "kau-v",
+          "v-kousha-3",
+          "v-suguni",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ge": {
+    "example_sentences": [
+      {
+        "japanese": "この店のすしには、上中下があります。",
+        "english": "The sushi at this shop comes in high, medium and low grades.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "sushi",
+          "v-ge",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "この旅館の部屋は、上中下に分かれています。",
+        "english": "The rooms at this inn are split into top, middle and bottom classes.",
+        "vocabulary_slugs": [
+          "kono",
+          "ryokan",
+          "heya",
+          "v-ge",
+          "v-wakareru"
+        ]
+      },
+      {
+        "japanese": "仕事に上中下はありません。",
+        "english": "There's no such thing as a high, middle or low job.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-ge",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kamoku": {
+    "example_sentences": [
+      {
+        "japanese": "明日は、難しい科目のテストが二つあります。",
+        "english": "I have tests in two hard subjects tomorrow.",
+        "vocabulary_slugs": [
+          "ashita",
+          "muzukashii",
+          "v-kamoku",
+          "tesuto",
+          "futatsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "この高校には、料理という科目があります。",
+        "english": "This high school has a subject called \"cooking.\"",
+        "vocabulary_slugs": [
+          "kono",
+          "v-koukou",
+          "ryouri",
+          "v-kamoku",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "妹は、体育より静かな科目が好きです。",
+        "english": "My little sister likes quieter subjects than P.E.",
+        "vocabulary_slugs": [
+          "imouto",
+          "taiiku",
+          "shizuka",
+          "v-kamoku",
+          "suki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuyomeru": {
+    "example_sentences": [
+      {
+        "japanese": "寒いので、ストーブの火を強めました。",
+        "english": "It was cold, so I turned up the heater.",
+        "vocabulary_slugs": [
+          "samui",
+          "v-sutoobu",
+          "v-hi",
+          "v-tsuyomeru"
+        ]
+      },
+      {
+        "japanese": "塩は、トマトの甘い味を強めます。",
+        "english": "Salt brings out the sweetness of tomatoes.",
+        "vocabulary_slugs": [
+          "shio",
+          "v-tomato",
+          "amai",
+          "v-aji",
+          "v-tsuyomeru"
+        ]
+      },
+      {
+        "japanese": "母は声を強めて、「だめ」と言いました。",
+        "english": "Mom raised her voice and said, \"No.\"",
+        "vocabulary_slugs": [
+          "haha",
+          "koe",
+          "v-tsuyomeru",
+          "v-dame",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shomotsu": {
+    "example_sentences": [
+      {
+        "japanese": "図書館で、三百年前の書物を見ました。",
+        "english": "I saw a three-hundred-year-old book at the library.",
+        "vocabulary_slugs": [
+          "toshokan",
+          "san-v",
+          "hyaku-v",
+          "nen-year",
+          "mae",
+          "v-shomotsu",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "祖父は、机の上に医学の書物を重ねています。",
+        "english": "My grandfather keeps medical books piled up on his desk.",
+        "vocabulary_slugs": [
+          "sofu",
+          "tsukue",
+          "ue",
+          "v-igaku",
+          "v-shomotsu",
+          "kasaneru"
+        ]
+      },
+      {
+        "japanese": "大切な書物ですから、外に出さないでください。",
+        "english": "This is a precious volume, so please don't take it outside.",
+        "vocabulary_slugs": [
+          "taisetsu",
+          "v-shomotsu",
+          "soto",
+          "dasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-juutai-2": {
+    "example_sentences": [
+      {
+        "japanese": "運転手は重体で、まだ話すことができません。",
+        "english": "The driver is in critical condition and still can't speak.",
+        "vocabulary_slugs": [
+          "v-untenshu",
+          "v-juutai-2",
+          "mada",
+          "hanasu-v",
+          "koto",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "昨日の火事で、一人が重体です。",
+        "english": "One person is in critical condition after yesterday's fire.",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-kaji-2",
+          "v-hitori",
+          "v-juutai-2"
+        ]
+      },
+      {
+        "japanese": "叔父が重体だと聞いて、すぐ病院に行きました。",
+        "english": "When I heard my uncle was in critical condition, I went straight to the hospital.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-juutai-2",
+          "kiku-v",
+          "sugu",
+          "byouin",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shinshitsu": {
+    "example_sentences": [
+      {
+        "japanese": "寝室の電気を消してください。",
+        "english": "Please turn off the bedroom light.",
+        "vocabulary_slugs": [
+          "v-shinshitsu",
+          "denki",
+          "kesu"
+        ]
+      },
+      {
+        "japanese": "うちの犬は、寝室に入ってはいけません。",
+        "english": "Our dog isn't allowed in the bedroom.",
+        "vocabulary_slugs": [
+          "uchi",
+          "inu",
+          "v-shinshitsu",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "新しいアパートは、寝室が台所より小さいです。",
+        "english": "In my new apartment, the bedroom is smaller than the kitchen.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "v-apaato",
+          "v-shinshitsu",
+          "daidokoro",
+          "chiisai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuyomaru": {
+    "example_sentences": [
+      {
+        "japanese": "今夜は、雨がもっと強まるでしょう。",
+        "english": "The rain will probably get even heavier tonight.",
+        "vocabulary_slugs": [
+          "v-konya",
+          "ame-v",
+          "motto",
+          "v-tsuyomaru"
+        ]
+      },
+      {
+        "japanese": "ニュースを見て、不安が強まりました。",
+        "english": "After watching the news, I felt even more uneasy.",
+        "vocabulary_slugs": [
+          "nyuusu",
+          "miru-v",
+          "fuan",
+          "v-tsuyomaru"
+        ]
+      },
+      {
+        "japanese": "山の上は風が強まっていますから、もう帰りましょう。",
+        "english": "The wind is picking up at the top of the mountain, so let's head home now.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "ue",
+          "kaze-wind",
+          "v-tsuyomaru",
+          "mou",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kokugo": {
+    "example_sentences": [
+      {
+        "japanese": "国語の教科書で、この物語を読みました。",
+        "english": "I read this story in my Japanese textbook.",
+        "vocabulary_slugs": [
+          "v-kokugo",
+          "kyoukasho",
+          "kono",
+          "v-monogatari",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "国語の先生は、声がとてもきれいです。",
+        "english": "Our Japanese teacher has a really beautiful voice.",
+        "vocabulary_slugs": [
+          "v-kokugo",
+          "sensei",
+          "koe",
+          "totemo",
+          "kirei"
+        ]
+      },
+      {
+        "japanese": "その国には、国語が四つあります。",
+        "english": "That country has four national languages.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-kuni",
+          "v-kokugo",
+          "yottsu",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kinyou": {
+    "example_sentences": [
+      {
+        "japanese": "このごみは、金曜の朝に出してください。",
+        "english": "Please put this trash out on Friday morning.",
+        "vocabulary_slugs": [
+          "kono",
+          "gomi",
+          "v-kinyou",
+          "asa",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "金曜の会議は中止です。",
+        "english": "Friday's meeting is canceled.",
+        "vocabulary_slugs": [
+          "v-kinyou",
+          "kaigi",
+          "v-chuushi"
+        ]
+      },
+      {
+        "japanese": "金曜の夜は、いつも姉とカレーを作ります。",
+        "english": "On Friday nights, I always make curry with my older sister.",
+        "vocabulary_slugs": [
+          "v-kinyou",
+          "yoru",
+          "itsumo",
+          "ane",
+          "karee",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seinengappi": {
+    "example_sentences": [
+      {
+        "japanese": "口座を作るとき、生年月日を間違えました。",
+        "english": "I got my date of birth wrong when I opened a bank account.",
+        "vocabulary_slugs": [
+          "kouza",
+          "tsukuru",
+          "v-toki",
+          "v-seinengappi",
+          "machigaeru"
+        ]
+      },
+      {
+        "japanese": "この犬の生年月日は不明です。",
+        "english": "This dog's date of birth is unknown.",
+        "vocabulary_slugs": [
+          "kono",
+          "inu",
+          "v-seinengappi",
+          "v-fumei"
+        ]
+      },
+      {
+        "japanese": "薬をもらう前に、名前と生年月日を言いました。",
+        "english": "Before getting my medicine, I gave my name and date of birth.",
+        "vocabulary_slugs": [
+          "kusuri",
+          "morau",
+          "mae",
+          "namae",
+          "v-seinengappi",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zensha": {
+    "example_sentences": [
+      {
+        "japanese": "海と山に行きました。前者は人が多くて大変でした。",
+        "english": "We went to the sea and to the mountains. The former was crowded and exhausting.",
+        "vocabulary_slugs": [
+          "umi",
+          "yama-v",
+          "iku-v",
+          "v-zensha",
+          "hito",
+          "ooi",
+          "taihen"
+        ]
+      },
+      {
+        "japanese": "赤いネクタイと青いネクタイを見て、前者を買いました。",
+        "english": "I looked at a red tie and a blue tie, and bought the former.",
+        "vocabulary_slugs": [
+          "akai",
+          "nekutai",
+          "aoi",
+          "miru-v",
+          "v-zensha",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "家族に歌手と医者がいます。前者は祖母です。",
+        "english": "There's a singer and a doctor in my family. The former is my grandmother.",
+        "vocabulary_slugs": [
+          "kazoku",
+          "v-kashu",
+          "isha",
+          "iru-exist",
+          "v-zensha",
+          "sobo"
         ]
       }
     ],
