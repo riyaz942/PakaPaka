@@ -15982,5 +15982,64 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-dai": {
+    "meaning_mnemonic": "The <kanji form=\"題\">topic</kanji> kanji standing alone is the <vocabulary form=\"題\">title</vocabulary> word. A page has to stay on its topic, so its title only has to name that topic.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-ichizoku": {
+    "meaning_mnemonic": "When <kanji form=\"一\">one</kanji> war banner tells the whole <kanji form=\"族\">family</kanji> where to aim, even the cousins nobody has met, you are looking at a <vocabulary form=\"一族\">clan</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kousha-3": {
+    "meaning_mnemonic": "You name two choices, and they line up like people at a till. The <kanji form=\"者\">person</kanji> standing <kanji form=\"後\">behind</kanji> is <vocabulary form=\"後者\">the latter</vocabulary>.",
+    "description": "後者 picks out the second of two things you have just mentioned. Despite the kanji for a person, it works for objects and ideas as well as people. It sounds fairly formal.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-ge": {
+    "meaning_mnemonic": "A list of ranks puts the best name at the top. Your name dangles so far <kanji form=\"下\">down</kanji> the list that no one reads it, because you are <vocabulary form=\"下\">low in rank</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kamoku": {
+    "meaning_mnemonic": "Every <kanji form=\"科\">department</kanji> at the farm college has one giant <kanji form=\"目\">eye</kanji> that can stare at only one thing. Whatever it stares at becomes your <vocabulary form=\"科目\">school subject</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuyomeru": {
+    "meaning_mnemonic": "Your bow is weak, so you change its string for the insect's cocoon thread. You do this <vocabulary form=\"強める\">to strengthen</vocabulary> the bow, and now it is so <kanji form=\"強\">strong</kanji> that you cannot pull it.",
+    "reading_mnemonic": "You already know the つよ sound from 強い, so keep it, and <vocabulary form=\"強める\">to strengthen</vocabulary> something is <reading>つよめる</reading>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-shomotsu": {
+    "meaning_mnemonic": "Move a brush all day to <kanji form=\"書\">write</kanji>, and by evening your marks have piled up into a <kanji form=\"物\">thing</kanji> you can hold: a <vocabulary form=\"書物\">book</vocabulary>.",
+    "description": "書物 is a formal, literary word that you mostly meet in writing. For the book in your bag, everyday speech uses a plainer word.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
