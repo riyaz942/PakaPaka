@@ -41346,50 +41346,41 @@
   "apuri": {
     "example_sentences": [
       {
-        "japanese": "このアプリがあれば、電車の時間がすぐ分かります。",
-        "english": "With this app, you can check train times right away.",
+        "japanese": "このアプリは無料で使うことができます。",
+        "english": "You can use this app for free.",
         "vocabulary_slugs": [
           "kono",
           "apuri",
-          "aru",
-          "densha",
-          "jikan",
-          "sugu",
-          "wakaru"
+          "v-muryou",
+          "tsukau"
         ]
       },
       {
-        "japanese": "新しいアプリを入れたら、携帯が遅くなりました。",
-        "english": "After I installed a new app, my phone got slow.",
+        "japanese": "天気のアプリを見てから、出かけましょう。",
+        "english": "Let's check the weather app before we head out.",
         "vocabulary_slugs": [
-          "atarashii-adj",
+          "tenki",
+          "apuri",
+          "miru-v",
+          "dekakeru"
+        ]
+      },
+      {
+        "japanese": "スマホにアプリを入れすぎて、動きが遅くなった。",
+        "english": "I put too many apps on my phone, and it got slow.",
+        "vocabulary_slugs": [
+          "v-sumaho",
           "apuri",
           "ireru-v",
-          "keitai",
-          "osoi",
-          "naru-become"
-        ]
-      },
-      {
-        "japanese": "日本語のアプリで、毎晩寝る前に漢字を十個練習しています。",
-        "english": "Every night before bed, I practice ten kanji with a Japanese app.",
-        "vocabulary_slugs": [
-          "nihongo",
-          "apuri",
-          "maiban",
-          "neru",
-          "mae",
-          "kanji-word",
-          "juu-v",
-          "ko-counter",
-          "renshuu-suru"
+          "v-ugoki",
+          "osoi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dengon": {
@@ -79905,6 +79896,551 @@
           "okane",
           "mata",
           "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-eakon": {
+    "example_sentences": [
+      {
+        "japanese": "暑いので、エアコンをつけてもいいですか。",
+        "english": "It's hot, so is it okay if I turn on the air conditioner?",
+        "vocabulary_slugs": [
+          "atsui-hot",
+          "v-eakon",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "エアコンの風が強すぎて、首が痛い。",
+        "english": "The air conditioner is blowing so hard that my neck hurts.",
+        "vocabulary_slugs": [
+          "v-eakon",
+          "kaze-wind",
+          "tsuyoi",
+          "kubi",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "うちのエアコンは古いから、音がうるさい。",
+        "english": "Our air conditioner at home is old, so it's noisy.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-eakon",
+          "furui-adj",
+          "v-oto",
+          "v-urusai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyuujitsu": {
+    "example_sentences": [
+      {
+        "japanese": "休日の図書館は、高校生が多い。",
+        "english": "On days off, the library is full of high school students.",
+        "vocabulary_slugs": [
+          "v-kyuujitsu",
+          "toshokan",
+          "v-koukousei",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "夫は休日も六時に起きます。",
+        "english": "My husband gets up at six even on his days off.",
+        "vocabulary_slugs": [
+          "otto",
+          "v-kyuujitsu",
+          "roku-v",
+          "ji-oclock",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "次の休日は、海で泳いだり魚を食べたりしたいです。",
+        "english": "On my next day off, I want to do things like swim in the sea and eat fish.",
+        "vocabulary_slugs": [
+          "tsugi",
+          "v-kyuujitsu",
+          "umi",
+          "oyogu",
+          "sakana",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tenpura": {
+    "example_sentences": [
+      {
+        "japanese": "祖母の天ぷらは、野菜が甘くておいしい。",
+        "english": "The vegetables in my grandmother's tempura are sweet and delicious.",
+        "vocabulary_slugs": [
+          "sobo",
+          "v-tenpura",
+          "yasai",
+          "amai",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "天ぷらが冷める前に、早く食べましょう。",
+        "english": "Let's hurry and eat the tempura before it gets cold.",
+        "vocabulary_slugs": [
+          "v-tenpura",
+          "v-sameru-2",
+          "hayai-early",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "駅の近くに、有名な天ぷらの店があります。",
+        "english": "There's a famous tempura restaurant near the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "chikaku",
+          "yuumei",
+          "v-tenpura",
+          "mise",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-maru": {
+    "example_sentences": [
+      {
+        "japanese": "カレンダーの二十日に赤い丸をつけた。",
+        "english": "I put a red circle on the 20th on the calendar.",
+        "vocabulary_slugs": [
+          "v-karendaa",
+          "hatsuka",
+          "akai",
+          "v-maru",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "テストに丸が三つしかなかった。",
+        "english": "There were only three circles for correct answers on my test.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "v-maru",
+          "mittsu",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "女の子が砂の上に大きな丸を書いている。",
+        "english": "A girl is drawing a big circle in the sand.",
+        "vocabulary_slugs": [
+          "onnanoko",
+          "suna",
+          "ue",
+          "v-ookina",
+          "v-maru",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-moto": {
+    "example_sentences": [
+      {
+        "japanese": "この喫茶店は、元は銀行でした。",
+        "english": "This coffee shop was originally a bank.",
+        "vocabulary_slugs": [
+          "kono",
+          "kissaten",
+          "v-moto",
+          "ginkou"
+        ]
+      },
+      {
+        "japanese": "読んだ本は、元の所に返してください。",
+        "english": "Please return books to their original place after you read them.",
+        "vocabulary_slugs": [
+          "yomu",
+          "hon",
+          "v-moto",
+          "tokoro",
+          "kaesu"
+        ]
+      },
+      {
+        "japanese": "元の計画のほうがよかったと思います。",
+        "english": "I think the original plan was better.",
+        "vocabulary_slugs": [
+          "v-moto",
+          "keikaku",
+          "hou",
+          "ii",
+          "omou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jimoto": {
+    "example_sentences": [
+      {
+        "japanese": "地元の友達と、毎年花見をします。",
+        "english": "Every year I go cherry blossom viewing with my hometown friends.",
+        "vocabulary_slugs": [
+          "v-jimoto",
+          "tomodachi",
+          "mainen",
+          "v-hanami",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "台風で、地元の電車が止まった。",
+        "english": "The trains in my hometown stopped because of the typhoon.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-jimoto",
+          "densha",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "おいしい店は、地元の人に聞いたほうがいい。",
+        "english": "If you want a good place to eat, you should ask the locals.",
+        "vocabulary_slugs": [
+          "oishii",
+          "mise",
+          "v-jimoto",
+          "hito",
+          "kiku-v",
+          "hou",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ashimoto": {
+    "example_sentences": [
+      {
+        "japanese": "足元が暗いので、ゆっくり歩いてください。",
+        "english": "It's dark at your feet, so please walk slowly.",
+        "vocabulary_slugs": [
+          "v-ashimoto",
+          "kurai",
+          "yukkuri",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "猫が私の足元で寝ている。",
+        "english": "The cat is sleeping at my feet.",
+        "vocabulary_slugs": [
+          "neko",
+          "watashi",
+          "v-ashimoto",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "雪で足元が悪いから、タクシーで帰りましょう。",
+        "english": "The snow has made it hard to walk, so let's take a taxi home.",
+        "vocabulary_slugs": [
+          "yuki",
+          "v-ashimoto",
+          "warui",
+          "takushii",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-utsusu-2": {
+    "example_sentences": [
+      {
+        "japanese": "黒板の文を全部ノートに写しました。",
+        "english": "I copied all the sentences on the blackboard into my notebook.",
+        "vocabulary_slugs": [
+          "kokuban",
+          "v-bun-2",
+          "zenbu",
+          "nooto",
+          "v-utsusu-2"
+        ]
+      },
+      {
+        "japanese": "人の宿題を写してはいけません。",
+        "english": "You must not copy other people's homework.",
+        "vocabulary_slugs": [
+          "hito",
+          "shukudai",
+          "v-utsusu-2"
+        ]
+      },
+      {
+        "japanese": "電話番号を紙に写して、ポケットに入れた。",
+        "english": "I copied the phone number onto a piece of paper and put it in my pocket.",
+        "vocabulary_slugs": [
+          "denwa",
+          "bangou",
+          "kami-paper",
+          "v-utsusu-2",
+          "v-poketto",
+          "ireru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-utsuru": {
+    "example_sentences": [
+      {
+        "japanese": "この写真には、祖父も写っています。",
+        "english": "My grandfather is in this photo too.",
+        "vocabulary_slugs": [
+          "kono",
+          "shashin",
+          "sofu",
+          "v-utsuru"
+        ]
+      },
+      {
+        "japanese": "私はいつも変な顔で写真に写る。",
+        "english": "I always come out in photos with a weird look on my face.",
+        "vocabulary_slugs": [
+          "watashi",
+          "itsumo",
+          "v-hen-2",
+          "kao",
+          "shashin",
+          "v-utsuru"
+        ]
+      },
+      {
+        "japanese": "このカメラは、夜の空もきれいに写る。",
+        "english": "Even the night sky comes out beautifully with this camera.",
+        "vocabulary_slugs": [
+          "kono",
+          "kamera",
+          "yoru",
+          "sora",
+          "kirei",
+          "v-utsuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chuuko": {
+    "example_sentences": [
+      {
+        "japanese": "中古の自転車を五千円で買いました。",
+        "english": "I bought a used bicycle for five thousand yen.",
+        "vocabulary_slugs": [
+          "v-chuuko",
+          "jitensha",
+          "go-v",
+          "sen-v",
+          "en-money",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "中古のパソコンは、すぐに止まるから嫌だ。",
+        "english": "I don't like used computers because they freeze right away.",
+        "vocabulary_slugs": [
+          "v-chuuko",
+          "pasokon",
+          "v-suguni",
+          "tomaru",
+          "v-iya"
+        ]
+      },
+      {
+        "japanese": "すみません、この本は中古しかありません。",
+        "english": "I'm sorry, we only have this book secondhand.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "hon",
+          "v-chuuko",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hirogaru": {
+    "example_sentences": [
+      {
+        "japanese": "窓の外に、青い海が広がっている。",
+        "english": "Outside the window, the blue sea stretches out.",
+        "vocabulary_slugs": [
+          "mado",
+          "soto",
+          "aoi",
+          "umi",
+          "v-hirogaru"
+        ]
+      },
+      {
+        "japanese": "火事は風で町全体に広がった。",
+        "english": "The wind spread the fire through the whole town.",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "kaze-wind",
+          "machi-v",
+          "v-zentai",
+          "v-hirogaru"
+        ]
+      },
+      {
+        "japanese": "話がどんどん広がって、全然終わらなかった。",
+        "english": "The conversation kept branching out, and it just wouldn't end.",
+        "vocabulary_slugs": [
+          "hanashi",
+          "v-dondon",
+          "v-hirogaru",
+          "zenzen",
+          "owaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hirogeru": {
+    "example_sentences": [
+      {
+        "japanese": "みんなで地図を広げて、次に行く町を考えた。",
+        "english": "We all spread out the map and thought about which town to go to next.",
+        "vocabulary_slugs": [
+          "minna",
+          "chizu",
+          "v-hirogeru",
+          "tsugi",
+          "iku-v",
+          "machi-v",
+          "kangaeru"
+        ]
+      },
+      {
+        "japanese": "主人は店を広げるために、お金を借りた。",
+        "english": "My husband borrowed money to expand the shop.",
+        "vocabulary_slugs": [
+          "v-shujin",
+          "mise",
+          "v-hirogeru",
+          "okane",
+          "kariru"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんが小さな手を広げた。",
+        "english": "The baby opened its little hand wide.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-chiisana",
+          "te-v",
+          "v-hirogeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hiromaru": {
+    "example_sentences": [
+      {
+        "japanese": "部長の病気のことは、もうみんなに広まっている。",
+        "english": "News of the department manager's illness has already spread to everyone.",
+        "vocabulary_slugs": [
+          "buchou",
+          "byouki",
+          "koto",
+          "mou",
+          "minna",
+          "v-hiromaru"
+        ]
+      },
+      {
+        "japanese": "日本のアニメは海外でも広まっている。",
+        "english": "Japanese anime has become widespread overseas too.",
+        "vocabulary_slugs": [
+          "nihon",
+          "v-anime",
+          "v-kaigai",
+          "v-hiromaru"
+        ]
+      },
+      {
+        "japanese": "スマホが広まって、手紙を書く人が少なくなった。",
+        "english": "Smartphones became widespread, and fewer people write letters now.",
+        "vocabulary_slugs": [
+          "v-sumaho",
+          "v-hiromaru",
+          "tegami",
+          "kaku",
+          "hito",
+          "v-sukunai"
         ]
       }
     ],
