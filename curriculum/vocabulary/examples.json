@@ -44206,46 +44206,46 @@
   "sono-ue": {
     "example_sentences": [
       {
-        "japanese": "この部屋は広くて明るい。その上、駅から近い。",
-        "english": "This room is spacious and bright. On top of that, it's close to the station.",
+        "japanese": "夫は料理が上手です。その上、毎晩コップも洗います。",
+        "english": "My husband is a good cook. What's more, he washes the glasses every night.",
+        "vocabulary_slugs": [
+          "otto",
+          "ryouri",
+          "jouzu",
+          "sono-ue",
+          "maiban",
+          "koppu",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "入口を間違えて、その上、パーティーにも遅れました。",
+        "english": "I went to the wrong entrance, and on top of that, I was late for the party.",
+        "vocabulary_slugs": [
+          "iriguchi",
+          "machigaeru",
+          "sono-ue",
+          "v-paatii",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "このかばんは丈夫です。その上、色もきれいです。",
+        "english": "This bag is sturdy. On top of that, the color is pretty.",
         "vocabulary_slugs": [
           "kono",
-          "heya",
-          "hiroi",
-          "akarui",
+          "kaban",
+          "v-joubu-2",
           "sono-ue",
-          "eki",
-          "chikai"
-        ]
-      },
-      {
-        "japanese": "電車が遅れた。その上、席がなかった。",
-        "english": "The train was late. And on top of that, there were no seats.",
-        "vocabulary_slugs": [
-          "densha",
-          "okureru",
-          "sono-ue",
-          "seki-seat",
-          "aru"
-        ]
-      },
-      {
-        "japanese": "祖父は優しくて、その上とても面白い人だ。",
-        "english": "My grandfather is kind, and on top of that he's a really funny person.",
-        "vocabulary_slugs": [
-          "sofu",
-          "yasashii-n4",
-          "sono-ue",
-          "totemo",
-          "omoshiroi",
-          "hito"
+          "iro",
+          "kirei"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tokorode": {
@@ -58343,6 +58343,380 @@
           "v-monogoto",
           "v-tanoshimu",
           "jouzu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-juudai": {
+    "example_sentences": [
+      {
+        "japanese": "社長から重大なお話があります。",
+        "english": "The company president has something important to tell us.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-juudai",
+          "v-ohanashi",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "この間違いは重大ですから、すぐに部長に電話をかけてください。",
+        "english": "This mistake is serious, so please call the department manager right away.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-machigai",
+          "v-juudai",
+          "v-suguni",
+          "buchou",
+          "denwa",
+          "kakeru-call"
+        ]
+      },
+      {
+        "japanese": "新聞で今年の重大な出来事を読んだ。",
+        "english": "I read about this year's major events in the newspaper.",
+        "vocabulary_slugs": [
+          "shinbun",
+          "kotoshi",
+          "v-juudai",
+          "v-dekigoto",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mikakeru": {
+    "example_sentences": [
+      {
+        "japanese": "昨日、スーパーで歯医者さんを見かけました。",
+        "english": "I happened to see my dentist at the supermarket yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "suupaa",
+          "v-haisha-2",
+          "v-san-4",
+          "v-mikakeru"
+        ]
+      },
+      {
+        "japanese": "あの黒い自動車は、毎日この近所で見かけます。",
+        "english": "I see that black car around this neighborhood every day.",
+        "vocabulary_slugs": [
+          "ano",
+          "kuroi",
+          "v-jidousha",
+          "mainichi",
+          "kono",
+          "v-kinjo",
+          "v-mikakeru"
+        ]
+      },
+      {
+        "japanese": "うちのペットを見かけた人は、ここに電話をかけてください。",
+        "english": "If you have seen our pet, please call this number.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-petto",
+          "v-mikakeru",
+          "hito",
+          "koko",
+          "denwa",
+          "kakeru-call"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-denshi": {
+    "example_sentences": [
+      {
+        "japanese": "電子は小さいので、見えません。",
+        "english": "Electrons are tiny, so you can't see them.",
+        "vocabulary_slugs": [
+          "v-denshi",
+          "chiisai",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "レストランで電子タバコを使わないでください。",
+        "english": "Please don't use e-cigarettes in the restaurant.",
+        "vocabulary_slugs": [
+          "resutoran",
+          "v-denshi",
+          "v-tabako",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "父は毎朝、パソコンで電子新聞を読んでいます。",
+        "english": "My father reads a digital newspaper on his computer every morning.",
+        "vocabulary_slugs": [
+          "chichi",
+          "maiasa",
+          "pasokon",
+          "v-denshi",
+          "shinbun",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konohito": {
+    "example_sentences": [
+      {
+        "japanese": "テレビに出ているこの人は誰ですか。",
+        "english": "Who is this person on TV?",
+        "vocabulary_slugs": [
+          "terebi",
+          "deru-v",
+          "v-konohito",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "この人に出口を教えてください。",
+        "english": "Please show this person where the exit is.",
+        "vocabulary_slugs": [
+          "v-konohito",
+          "deguchi",
+          "oshieru"
+        ]
+      },
+      {
+        "japanese": "私に切手をくれたのは、この人です。",
+        "english": "This is the person who gave me the stamps.",
+        "vocabulary_slugs": [
+          "watashi",
+          "kitte",
+          "kureru",
+          "v-konohito"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-joshi": {
+    "example_sentences": [
+      {
+        "japanese": "クラスの女子は全員、プールで泳いでいます。",
+        "english": "All the girls in the class are swimming in the pool.",
+        "vocabulary_slugs": [
+          "v-kurasu",
+          "v-joshi",
+          "v-zenin",
+          "v-puuru",
+          "oyogu"
+        ]
+      },
+      {
+        "japanese": "姉は今年、女子大学に入学しました。",
+        "english": "My older sister started at a women's university this year.",
+        "vocabulary_slugs": [
+          "ane",
+          "kotoshi",
+          "v-joshi",
+          "daigaku",
+          "nyuugaku-suru"
+        ]
+      },
+      {
+        "japanese": "この青い靴は女子に人気があります。",
+        "english": "These blue shoes are popular with girls.",
+        "vocabulary_slugs": [
+          "kono",
+          "aoi",
+          "kutsu",
+          "v-joshi",
+          "v-ninki",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-honnin": {
+    "example_sentences": [
+      {
+        "japanese": "この手紙は、本人が書いた物ではありません。",
+        "english": "This letter was not written by the person themselves.",
+        "vocabulary_slugs": [
+          "kono",
+          "tegami",
+          "v-honnin",
+          "kaku",
+          "mono"
+        ]
+      },
+      {
+        "japanese": "先生に電話をかけて、本人から聞きました。",
+        "english": "I called the teacher and heard it from them directly.",
+        "vocabulary_slugs": [
+          "sensei",
+          "denwa",
+          "kakeru-call",
+          "v-honnin",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "パーティーの事を本人に言わないでください。",
+        "english": "Please don't tell the guest of honor about the party.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "koto",
+          "v-honnin",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-isshuukan": {
+    "example_sentences": [
+      {
+        "japanese": "この本を一週間借りてもいいですか。",
+        "english": "May I borrow this book for a week?",
+        "vocabulary_slugs": [
+          "kono",
+          "hon",
+          "v-isshuukan",
+          "kariru"
+        ]
+      },
+      {
+        "japanese": "祖父は病気で一週間入院しました。",
+        "english": "My grandfather was ill and spent a week in the hospital.",
+        "vocabulary_slugs": [
+          "sofu",
+          "byouki",
+          "v-isshuukan",
+          "nyuuin-suru"
+        ]
+      },
+      {
+        "japanese": "一週間、毎晩カレーを食べています。",
+        "english": "I've been eating curry every night for a week.",
+        "vocabulary_slugs": [
+          "v-isshuukan",
+          "maiban",
+          "karee",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-imani": {
+    "example_sentences": [
+      {
+        "japanese": "そのボタンは今に取れますよ。",
+        "english": "That button is going to come off before long.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-botan",
+          "v-imani",
+          "v-toreru"
+        ]
+      },
+      {
+        "japanese": "彼女も今に君の気持ちに気づきますよ。",
+        "english": "She'll notice how you feel before long, too.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-imani",
+          "kimi",
+          "kimochi",
+          "v-kizuku"
+        ]
+      },
+      {
+        "japanese": "この店のパンは、今に人気が出る。",
+        "english": "The bread at this shop will be a hit before long.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "pan",
+          "v-imani",
+          "v-ninki",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kanemochi": {
+    "example_sentences": [
+      {
+        "japanese": "あの金持ちの家は、プールが二つある。",
+        "english": "That rich person's house has two pools.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kanemochi",
+          "ie",
+          "v-puuru",
+          "futatsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "金持ちの叔父から五円もらいました。",
+        "english": "I got five yen from my rich uncle.",
+        "vocabulary_slugs": [
+          "v-kanemochi",
+          "oji",
+          "go-v",
+          "en-money",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "この近所は金持ちが多いですね。",
+        "english": "There are a lot of rich people in this neighborhood, aren't there?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kinjo",
+          "v-kanemochi",
+          "ooi"
         ]
       }
     ],
