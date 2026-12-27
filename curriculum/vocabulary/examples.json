@@ -4407,19 +4407,21 @@
         ]
       },
       {
-        "japanese": "猫が部屋から出た。",
-        "english": "The cat came out of the room.",
+        "japanese": "子供たちは昼ご飯を食べてから、外に出ました。",
+        "english": "The children went outside after eating lunch.",
         "vocabulary_slugs": [
-          "neko",
-          "heya",
+          "v-kodomotachi",
+          "hirugohan",
+          "taberu",
+          "soto",
           "deru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "do-degree": {
@@ -7437,11 +7439,11 @@
   "hairu-v": {
     "example_sentences": [
       {
-        "japanese": "私は部屋に入ります。",
-        "english": "I enter the room.",
+        "japanese": "どうぞ、こちらから入ってください。",
+        "english": "Please, come in this way.",
         "vocabulary_slugs": [
-          "watashi",
-          "heya",
+          "douzo",
+          "kochira",
           "hairu-v"
         ]
       },
@@ -7455,19 +7457,20 @@
         ]
       },
       {
-        "japanese": "猫が家に入る。",
-        "english": "The cat enters the house.",
+        "japanese": "兄は来年、大学に入ります。",
+        "english": "My older brother starts university next year.",
         "vocabulary_slugs": [
-          "neko",
-          "ie",
+          "ani",
+          "rainen",
+          "daigaku",
           "hairu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hajimaru": {
@@ -8254,21 +8257,20 @@
   "hashiru": {
     "example_sentences": [
       {
-        "japanese": "私は毎朝公園を走ります。",
-        "english": "I run in the park every morning.",
+        "japanese": "プールのそばで走ってはいけません。",
+        "english": "You mustn't run near the pool.",
         "vocabulary_slugs": [
-          "watashi",
-          "maiasa",
-          "kouen",
+          "v-puuru",
+          "v-soba",
           "hashiru"
         ]
       },
       {
-        "japanese": "彼は学校まで走りました。",
-        "english": "He ran to school.",
+        "japanese": "電車が来たよ。走って！",
+        "english": "The train's here. Run!",
         "vocabulary_slugs": [
-          "kare",
-          "gakkou-v",
+          "densha",
+          "kuru-v",
           "hashiru"
         ]
       },
@@ -8284,9 +8286,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "gpt-5.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hataraku": {
@@ -10213,20 +10215,21 @@
         ]
       },
       {
-        "japanese": "週末は家で映画を見ます。",
-        "english": "On weekends I watch movies at home.",
+        "japanese": "祖母の家には、大きい木があります。",
+        "english": "There's a big tree at my grandmother's house.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "sobo",
           "ie",
-          "eiga",
-          "miru-v"
+          "ookii",
+          "ki-tree-v",
+          "aru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ii": {
@@ -11621,12 +11624,12 @@
   "iu-v": {
     "example_sentences": [
       {
-        "japanese": "彼女はこれが好きだと言います。",
-        "english": "She says she likes this.",
+        "japanese": "この事は、誰にも言わないでくださいね。",
+        "english": "Please don't tell anyone about this, okay?",
         "vocabulary_slugs": [
-          "kanojo",
-          "kore",
-          "suki",
+          "kono",
+          "koto",
+          "dare",
           "iu-v"
         ]
       },
@@ -11651,9 +11654,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "gpt-5.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "iwa": {
@@ -19293,38 +19296,42 @@
   "magaru": {
     "example_sentences": [
       {
-        "japanese": "この角を曲がります。",
-        "english": "I turn at this corner.",
+        "japanese": "あのホテルを右に曲がってください。",
+        "english": "Please turn right at that hotel.",
+        "vocabulary_slugs": [
+          "ano",
+          "hoteru",
+          "migi-v",
+          "magaru"
+        ]
+      },
+      {
+        "japanese": "このバスは、病院の前で左に曲がりますか。",
+        "english": "Does this bus turn left in front of the hospital?",
         "vocabulary_slugs": [
           "kono",
-          "kado",
+          "basu",
+          "byouin",
+          "mae",
+          "hidari-v",
           "magaru"
         ]
       },
       {
-        "japanese": "角を曲がると駅がある。",
-        "english": "When you turn the corner, there's a station.",
+        "japanese": "ごめん、曲がる所を間違えた。",
+        "english": "Sorry, I turned in the wrong place.",
         "vocabulary_slugs": [
-          "kado",
+          "v-gomen",
           "magaru",
-          "eki",
-          "aru"
-        ]
-      },
-      {
-        "japanese": "タクシーが角を曲がった。",
-        "english": "The taxi turned the corner.",
-        "vocabulary_slugs": [
-          "takushii",
-          "kado",
-          "magaru"
+          "tokoro",
+          "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mai-counter": {
@@ -30492,11 +30499,13 @@
         ]
       },
       {
-        "japanese": "この道を知っていますか。",
-        "english": "Do you know this road?",
+        "japanese": "そのニュースは、今朝の新聞で知りました。",
+        "english": "I found out about that news from this morning's paper.",
         "vocabulary_slugs": [
-          "kono",
-          "michi-v",
+          "sono",
+          "nyuusu",
+          "v-konchou",
+          "shinbun",
           "shiru"
         ]
       },
@@ -30511,9 +30520,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shita-v": {
@@ -34742,10 +34751,12 @@
         ]
       },
       {
-        "japanese": "雨が止まった。",
-        "english": "The rain stopped.",
+        "japanese": "昨夜、台風で電車が止まりました。",
+        "english": "The trains stopped last night because of the typhoon.",
         "vocabulary_slugs": [
-          "ame-v",
+          "v-yuube",
+          "taifuu",
+          "densha",
           "tomaru"
         ]
       },
@@ -34759,9 +34770,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tomaru-stay": {
@@ -58118,6 +58129,85 @@
         "vocabulary_slugs": [
           "nekutai",
           "v-massugu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-joubu-2": {
+    "example_sentences": [
+      {
+        "japanese": "この箱は丈夫だから、上に座ってもいいですよ。",
+        "english": "This box is sturdy, so you can sit on it.",
+        "vocabulary_slugs": [
+          "kono",
+          "hako",
+          "v-joubu-2",
+          "ue",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "祖父は体が丈夫で、入院したことがありません。",
+        "english": "My grandfather is in strong health and has never been in the hospital.",
+        "vocabulary_slugs": [
+          "sofu",
+          "karada",
+          "v-joubu-2",
+          "nyuuin-suru"
+        ]
+      },
+      {
+        "japanese": "すみません、丈夫なかばんはありますか。",
+        "english": "Excuse me, do you have any sturdy bags?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-joubu-2",
+          "kaban",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-daisuki": {
+    "example_sentences": [
+      {
+        "japanese": "弟は甘い物が大好きだから、歯医者へ行かなければなりません。",
+        "english": "My little brother loves sweets, so he has to go to the dentist.",
+        "vocabulary_slugs": [
+          "otouto",
+          "amai",
+          "mono",
+          "v-daisuki",
+          "v-haisha-2",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "ママ、大好き！",
+        "english": "I love you, Mom!",
+        "vocabulary_slugs": [
+          "v-mama",
+          "v-daisuki"
+        ]
+      },
+      {
+        "japanese": "これは叔父が大好きなレコードです。",
+        "english": "This is a record my uncle loves.",
+        "vocabulary_slugs": [
+          "kore",
+          "oji",
+          "v-daisuki",
+          "v-rekoodo"
         ]
       }
     ],
