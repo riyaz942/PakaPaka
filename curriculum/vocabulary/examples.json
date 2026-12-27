@@ -19971,75 +19971,77 @@
         ]
       },
       {
-        "japanese": "お酒を飲みすぎて、部屋が回っているようだ。",
-        "english": "I drank too much, and the room seems to be spinning.",
+        "japanese": "このバスは、病院と大学を回って駅に行きます。",
+        "english": "This bus goes around by the hospital and the university on its way to the station.",
         "vocabulary_slugs": [
-          "osake",
-          "nomu-v",
-          "heya",
-          "mawaru"
+          "kono",
+          "basu",
+          "byouin",
+          "daigaku",
+          "mawaru",
+          "eki",
+          "iku-v"
         ]
       },
       {
-        "japanese": "犬はベッドの上で三回回ってから寝ました。",
-        "english": "The dog turned around three times on the bed before it went to sleep.",
+        "japanese": "叔父の部屋で、黒いレコードが回っている。",
+        "english": "A black record is spinning in my uncle's room.",
         "vocabulary_slugs": [
-          "inu",
-          "beddo",
-          "ue",
-          "san-v",
-          "kai-times",
-          "mawaru",
-          "neru"
+          "oji",
+          "heya",
+          "kuroi",
+          "v-rekoodo",
+          "mawaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mawasu": {
     "example_sentences": [
       {
-        "japanese": "鍵を右に回してから、ドアを開けてください。",
-        "english": "Turn the key to the right, then open the door.",
+        "japanese": "この紙に名前を書いて、右の人に回してください。",
+        "english": "Write your name on this sheet and pass it to the person on your right.",
         "vocabulary_slugs": [
-          "kagi",
+          "kono",
+          "kami-paper",
+          "namae",
+          "kaku",
           "migi-v",
-          "mawasu",
-          "doa",
-          "akeru"
-        ]
-      },
-      {
-        "japanese": "長い授業の後で、先生は首を回した。",
-        "english": "After the long class, the teacher rolled his neck.",
-        "vocabulary_slugs": [
-          "nagai-adj",
-          "jugyou",
-          "sensei",
-          "kubi",
+          "hito",
           "mawasu"
         ]
       },
       {
-        "japanese": "面白い写真を、みんなで回して見ました。",
-        "english": "We passed the funny photo around so everyone could see it.",
+        "japanese": "弟は考えるとき、ペンを回します。",
+        "english": "My little brother spins his pen when he's thinking.",
         "vocabulary_slugs": [
-          "omoshiroi",
-          "shashin",
-          "minna",
+          "otouto",
+          "kangaeru",
+          "pen",
+          "mawasu"
+        ]
+      },
+      {
+        "japanese": "シャワーは、これを左に回して止めます。",
+        "english": "To stop the shower, you turn this to the left.",
+        "vocabulary_slugs": [
+          "v-shawaa",
+          "kore",
+          "hidari-v",
           "mawasu",
-          "miru-v"
+          "tomeru-stop"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mazu": {
@@ -23044,11 +23046,13 @@
   "naosu": {
     "example_sentences": [
       {
-        "japanese": "父が時計を直します。",
-        "english": "My father fixes the clock.",
+        "japanese": "先生、私の日本語の間違いを直してください。",
+        "english": "Please correct the mistakes in my Japanese.",
         "vocabulary_slugs": [
-          "chichi",
-          "tokei",
+          "sensei",
+          "watashi",
+          "nihongo",
+          "v-machigai",
           "naosu"
         ]
       },
@@ -23072,9 +23076,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "naraberu": {
@@ -45938,45 +45942,42 @@
   "juuyou": {
     "example_sentences": [
       {
-        "japanese": "この書類はとても重要なので、無くさないでください。",
-        "english": "This document is very important, so please don't lose it.",
+        "japanese": "社長から、重要なお話があります。",
+        "english": "The president has something important to tell us.",
         "vocabulary_slugs": [
-          "kono",
-          "shorui",
-          "totemo",
+          "shachou",
           "juuyou",
-          "nakusu"
+          "v-ohanashi",
+          "aru"
         ]
       },
       {
-        "japanese": "部長は重要な会議の前に、いつも水を飲みます。",
-        "english": "The department head always drinks water before an important meeting.",
+        "japanese": "テストの前に、重要なページをコピーした。",
+        "english": "I copied the important pages before the test.",
         "vocabulary_slugs": [
-          "buchou",
+          "tesuto",
           "juuyou",
-          "kaigi",
-          "mae",
-          "itsumo",
-          "mizu",
-          "nomu-v"
+          "v-peeji",
+          "v-kopii",
+          "suru"
         ]
       },
       {
-        "japanese": "試験に合格するために、何が一番重要ですか。",
-        "english": "What matters most for passing the exam?",
+        "japanese": "旅で重要なのは、お金と丈夫な靴です。",
+        "english": "What matters on a trip is money and a sturdy pair of shoes.",
         "vocabulary_slugs": [
-          "shiken",
-          "goukaku-suru",
-          "nani",
-          "ichiban",
-          "juuyou"
+          "v-tabi",
+          "juuyou",
+          "okane",
+          "v-joubu-2",
+          "kutsu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taisetsu": {
@@ -64091,6 +64092,436 @@
           "ue",
           "v-koya",
           "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konkai": {
+    "example_sentences": [
+      {
+        "japanese": "今回は僕が出しますから、お金はいいですよ。",
+        "english": "This one's on me, so don't worry about the money.",
+        "vocabulary_slugs": [
+          "v-konkai",
+          "boku",
+          "dasu",
+          "okane",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "今回の台風は大きいから、出かけないでください。",
+        "english": "This typhoon is a big one, so please don't go out.",
+        "vocabulary_slugs": [
+          "v-konkai",
+          "taifuu",
+          "ookii",
+          "dekakeru"
+        ]
+      },
+      {
+        "japanese": "今回のチームには、泳ぐのが上手な人が多い。",
+        "english": "There are a lot of good swimmers on the team this time.",
+        "vocabulary_slugs": [
+          "v-konkai",
+          "v-chiimu",
+          "oyogu",
+          "jouzu",
+          "hito",
+          "ooi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikkai": {
+    "example_sentences": [
+      {
+        "japanese": "市のプールは、一回二百円です。",
+        "english": "The city pool is two hundred yen a visit.",
+        "vocabulary_slugs": [
+          "shi-city",
+          "v-puuru",
+          "v-ikkai",
+          "ni-v",
+          "hyaku-v",
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "叔母は一回、アメリカに行ったことがあります。",
+        "english": "My aunt has been to America once.",
+        "vocabulary_slugs": [
+          "oba",
+          "v-ikkai",
+          "v-amerika",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "家を出てから、週に一回は母に電話をかけています。",
+        "english": "Since I left home, I've been calling my mother at least once a week.",
+        "vocabulary_slugs": [
+          "ie",
+          "deru-v",
+          "v-shuu-2",
+          "v-ikkai",
+          "haha",
+          "denwa",
+          "kakeru-call"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zenkai": {
+    "example_sentences": [
+      {
+        "japanese": "前回は五ページまで読みました。今日は六ページからです。",
+        "english": "Last time we read up to page five. Today we start from page six.",
+        "vocabulary_slugs": [
+          "v-zenkai",
+          "go-v",
+          "v-peeji",
+          "yomu",
+          "kyou",
+          "roku-v"
+        ]
+      },
+      {
+        "japanese": "前回買った靴は大きかったので、今回は小さいのを買う。",
+        "english": "The shoes I bought last time were too big, so this time I'm getting a small pair.",
+        "vocabulary_slugs": [
+          "v-zenkai",
+          "kau-v",
+          "kutsu",
+          "ookii",
+          "v-konkai",
+          "chiisai"
+        ]
+      },
+      {
+        "japanese": "前回の大会は、見に来た人が少なかったです。",
+        "english": "Not many people came to watch the last tournament.",
+        "vocabulary_slugs": [
+          "v-zenkai",
+          "v-taikai",
+          "miru-v",
+          "kuru-v",
+          "hito",
+          "v-sukunai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zu": {
+    "example_sentences": [
+      {
+        "japanese": "この図の赤い所が、出口です。",
+        "english": "The red part of this diagram is the exit.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-zu",
+          "akai",
+          "tokoro",
+          "deguchi"
+        ]
+      },
+      {
+        "japanese": "図を見て、夫と二人でベッドを作った。",
+        "english": "My husband and I put the bed together by following the diagram.",
+        "vocabulary_slugs": [
+          "v-zu",
+          "miru-v",
+          "otto",
+          "v-futari",
+          "beddo",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "この医学の本は図が多いから、子供にも分かります。",
+        "english": "This medical book has a lot of pictures, so even children can understand it.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-igaku",
+          "hon",
+          "v-zu",
+          "ooi",
+          "kodomo-v",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tosho": {
+    "example_sentences": [
+      {
+        "japanese": "ここの図書は、部屋の外に出さないでください。",
+        "english": "Please don't take the books here out of the room.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-tosho",
+          "heya",
+          "soto",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "大学の図書は、一週間借りることができます。",
+        "english": "You can borrow the university's books for a week.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "v-tosho",
+          "v-isshuukan",
+          "kariru"
+        ]
+      },
+      {
+        "japanese": "市は毎年、新しい図書にお金を使っている。",
+        "english": "The city spends money on new library books every year.",
+        "vocabulary_slugs": [
+          "shi-city",
+          "mainen",
+          "atarashii-adj",
+          "v-tosho",
+          "okane",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chou-4": {
+    "example_sentences": [
+      {
+        "japanese": "有楽町で電車を降りて、デパートへ行きました。",
+        "english": "I got off the train at Yurakucho and went to the department store.",
+        "vocabulary_slugs": [
+          "v-chou-4",
+          "densha",
+          "oriru",
+          "depaato",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "すみません、山下町に止まるバスはどれですか。",
+        "english": "Excuse me, which bus stops at Yamashita-cho?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-chou-4",
+          "tomaru",
+          "basu",
+          "dore"
+        ]
+      },
+      {
+        "japanese": "永田町には、国の仕事をしている人が多い。",
+        "english": "A lot of people in Nagatacho work for the government.",
+        "vocabulary_slugs": [
+          "v-chou-4",
+          "v-kuni",
+          "shigoto",
+          "suru",
+          "hito",
+          "ooi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aji": {
+    "example_sentences": [
+      {
+        "japanese": "しょうゆを少し入れてから、味を見てください。",
+        "english": "Add a little soy sauce, then check the taste.",
+        "vocabulary_slugs": [
+          "v-shouyu",
+          "sukoshi",
+          "ireru-v",
+          "v-aji",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "このお茶は、ちょっと変な味ですね。",
+        "english": "This tea tastes a little strange, doesn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "ocha",
+          "chotto",
+          "v-hen-2",
+          "v-aji"
+        ]
+      },
+      {
+        "japanese": "病気で、ご飯の味が分かりません。",
+        "english": "I'm sick, and I can't taste my food.",
+        "vocabulary_slugs": [
+          "byouki",
+          "gohan",
+          "v-aji",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mikata-3": {
+    "example_sentences": [
+      {
+        "japanese": "赤いシャツを着ている人は、みんな味方です。",
+        "english": "Everyone in a red shirt is on our side.",
+        "vocabulary_slugs": [
+          "akai",
+          "shatsu",
+          "kiru-wear",
+          "hito",
+          "minna",
+          "v-mikata-3"
+        ]
+      },
+      {
+        "japanese": "おばあちゃんは、泣いている子の味方です。",
+        "english": "Grandma sides with whichever child is crying.",
+        "vocabulary_slugs": [
+          "v-obaachan",
+          "naku",
+          "v-ko",
+          "v-mikata-3"
+        ]
+      },
+      {
+        "japanese": "この会社には、私の味方が一人もいない。",
+        "english": "I don't have a single ally at this company.",
+        "vocabulary_slugs": [
+          "kono",
+          "kaisha",
+          "watashi",
+          "v-mikata-3",
+          "v-hitori",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-naoru": {
+    "example_sentences": [
+      {
+        "japanese": "エレベーターは、明日の朝に直ります。",
+        "english": "The elevator will be fixed tomorrow morning.",
+        "vocabulary_slugs": [
+          "erebeetaa",
+          "ashita",
+          "asa",
+          "v-naoru"
+        ]
+      },
+      {
+        "japanese": "部屋のストーブが直らないので、コートを着ています。",
+        "english": "The heater in my room still isn't fixed, so I'm wearing my coat.",
+        "vocabulary_slugs": [
+          "heya",
+          "v-sutoobu",
+          "v-naoru",
+          "kooto",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "テレビが直ったから、今夜は家族でニュースを見た。",
+        "english": "The TV was working again, so tonight we watched the news as a family.",
+        "vocabulary_slugs": [
+          "terebi",
+          "v-naoru",
+          "v-konya",
+          "kazoku",
+          "nyuusu",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tadachini": {
+    "example_sentences": [
+      {
+        "japanese": "火事です。直ちに外へ出てください。",
+        "english": "There's a fire. Please go outside immediately.",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "v-tadachini",
+          "soto",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "大使は知らせを聞いて、直ちに国へ帰った。",
+        "english": "The ambassador heard the news and went back to his country at once.",
+        "vocabulary_slugs": [
+          "v-taishi",
+          "v-shirase",
+          "kiku-v",
+          "v-tadachini",
+          "v-kuni",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "歯の痛みがひどいときは、直ちに歯医者に行かなければならない。",
+        "english": "When a toothache is really bad, you have to go to the dentist right away.",
+        "vocabulary_slugs": [
+          "ha-tooth",
+          "v-itami",
+          "v-hidoi",
+          "v-tadachini",
+          "v-haisha-2",
+          "iku-v"
         ]
       }
     ],
