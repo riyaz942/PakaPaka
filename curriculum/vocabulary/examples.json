@@ -3915,18 +3915,20 @@
         ]
       },
       {
-        "japanese": "お金を出してください。",
-        "english": "Please take out some money.",
+        "japanese": "バスの窓から手を出してはいけません。",
+        "english": "You mustn't stick your hand out of the bus window.",
         "vocabulary_slugs": [
-          "okane",
+          "basu",
+          "mado",
+          "te-v",
           "dasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "deguchi": {
@@ -8881,13 +8883,14 @@
   "hidari-v": {
     "example_sentences": [
       {
-        "japanese": "彼は角で左に曲がりました。",
-        "english": "He turned left at the corner.",
+        "japanese": "左の歯が痛いので、右で食べています。",
+        "english": "A tooth on my left side hurts, so I'm eating on the right.",
         "vocabulary_slugs": [
-          "kare",
-          "kado",
           "hidari-v",
-          "magaru"
+          "ha-tooth",
+          "itai",
+          "migi-v",
+          "taberu"
         ]
       },
       {
@@ -8901,19 +8904,21 @@
         ]
       },
       {
-        "japanese": "左の目が痛いです。",
-        "english": "My left eye hurts.",
+        "japanese": "左と右の靴下の色が違いますよ。",
+        "english": "Your left and right socks are different colors, you know.",
         "vocabulary_slugs": [
           "hidari-v",
-          "me-v",
-          "itai"
+          "migi-v",
+          "kutsushita",
+          "iro",
+          "v-chigau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "higashi-v": {
@@ -10884,19 +10889,20 @@
         ]
       },
       {
-        "japanese": "かばんに鍵を入れた。",
-        "english": "I put the key in the bag.",
+        "japanese": "祖父はコーヒーにバターを入れます。",
+        "english": "My grandfather puts butter in his coffee.",
         "vocabulary_slugs": [
-          "kaban",
-          "kagi",
+          "sofu",
+          "koohii",
+          "v-bataa",
           "ireru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "iriguchi": {
@@ -14128,28 +14134,30 @@
         ]
       },
       {
-        "japanese": "友達から傘を借ります。",
-        "english": "I'll borrow an umbrella from a friend.",
+        "japanese": "すみません、トイレを借りてもいいですか。",
+        "english": "Excuse me, may I use your bathroom?",
         "vocabulary_slugs": [
-          "tomodachi",
-          "kasa",
+          "sumimasen",
+          "toire",
           "kariru"
         ]
       },
       {
-        "japanese": "図書館で辞書を借りました。",
-        "english": "I borrowed a dictionary at the library.",
+        "japanese": "姉に借りたスカートは、ちょっと長い。",
+        "english": "The skirt I borrowed from my older sister is a little long.",
         "vocabulary_slugs": [
-          "toshokan",
-          "jisho",
-          "kariru"
+          "ane",
+          "kariru",
+          "sukaato",
+          "chotto",
+          "nagai-adj"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "karui": {
@@ -32830,28 +32838,34 @@
         ]
       },
       {
-        "japanese": "彼は椅子に座ります。",
-        "english": "He sits on the chair.",
+        "japanese": "バスで、私の前に大きい男の人が座った。",
+        "english": "On the bus, a big man sat down in front of me.",
         "vocabulary_slugs": [
-          "kare",
-          "isu",
+          "basu",
+          "watashi",
+          "mae",
+          "ookii",
+          "otokonohito",
           "suwaru"
         ]
       },
       {
-        "japanese": "猫がベッドに座った。",
-        "english": "The cat sat on the bed.",
+        "japanese": "子供たちは木の下に座って、昼ご飯を食べています。",
+        "english": "The children are sitting under a tree, eating lunch.",
         "vocabulary_slugs": [
-          "neko",
-          "beddo",
-          "suwaru"
+          "v-kodomotachi",
+          "ki-tree-v",
+          "shita-v",
+          "suwaru",
+          "hirugohan",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "suzushii": {
@@ -35218,36 +35232,40 @@
   "toru": {
     "example_sentences": [
       {
-        "japanese": "机の本を取る。",
-        "english": "I take the book on the desk.",
+        "japanese": "すみません、そこのスプーンを取ってください。",
+        "english": "Excuse me, could you pass me that spoon?",
         "vocabulary_slugs": [
-          "tsukue",
-          "hon",
+          "sumimasen",
+          "soko",
+          "supuun",
           "toru"
         ]
       },
       {
-        "japanese": "塩を取ってください。",
-        "english": "Please pass the salt.",
+        "japanese": "赤ちゃんが医者のペンを取りました。",
+        "english": "The baby grabbed the doctor's pen.",
         "vocabulary_slugs": [
-          "shio",
+          "akachan",
+          "isha",
+          "pen",
           "toru"
         ]
       },
       {
-        "japanese": "彼女が写真を取った。",
-        "english": "She took a photo.",
+        "japanese": "りんごは一人二つまで取ってもいいです。",
+        "english": "You may take up to two apples each.",
         "vocabulary_slugs": [
-          "kanojo",
-          "shashin",
+          "v-ringo",
+          "v-hitori",
+          "futatsu",
           "toru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "toshokan": {
@@ -35485,11 +35503,12 @@
         ]
       },
       {
-        "japanese": "彼女はお金を使う。",
-        "english": "She spends money.",
+        "japanese": "火事の時は、エレベーターを使わないでください。",
+        "english": "In case of fire, please don't use the elevator.",
         "vocabulary_slugs": [
-          "kanojo",
-          "okane",
+          "v-kaji-2",
+          "v-toki",
+          "erebeetaa",
           "tsukau"
         ]
       },
@@ -35504,9 +35523,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsukeru": {
@@ -35638,20 +35657,21 @@
         ]
       },
       {
-        "japanese": "友達と一緒に弁当を作る。",
-        "english": "I make boxed lunches with a friend.",
+        "japanese": "兄は木で小さいテーブルを作っています。",
+        "english": "My older brother is making a small table out of wood.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "v-issho",
-          "bentou",
+          "ani",
+          "ki-tree-v",
+          "chiisai",
+          "teeburu",
           "tsukuru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsukutte-ageru": {
@@ -36693,13 +36713,14 @@
   "uru": {
     "example_sentences": [
       {
-        "japanese": "母は古い服を売ります。",
-        "english": "My mother sells old clothes.",
+        "japanese": "ギターを売って、新しいパソコンを買った。",
+        "english": "I sold my guitar and bought a new computer.",
         "vocabulary_slugs": [
-          "haha",
-          "furui-adj",
-          "fuku",
-          "uru"
+          "gitaa",
+          "uru",
+          "atarashii-adj",
+          "pasokon",
+          "kau-v"
         ]
       },
       {
@@ -36724,9 +36745,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "gpt-5.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ushi": {
@@ -58058,6 +58079,45 @@
           "chiisai",
           "tegami",
           "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-massugu": {
+    "example_sentences": [
+      {
+        "japanese": "病院はここからまっすぐ行った所です。",
+        "english": "The hospital is straight ahead from here.",
+        "vocabulary_slugs": [
+          "byouin",
+          "koko",
+          "v-massugu",
+          "iku-v",
+          "tokoro"
+        ]
+      },
+      {
+        "japanese": "金曜日の夜も、父はまっすぐ帰る。",
+        "english": "Even on Friday nights, my father comes straight home.",
+        "vocabulary_slugs": [
+          "kinyoubi",
+          "yoru",
+          "chichi",
+          "v-massugu",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "ネクタイがまっすぐではありませんよ。",
+        "english": "Your tie isn't straight.",
+        "vocabulary_slugs": [
+          "nekutai",
+          "v-massugu"
         ]
       }
     ],
