@@ -27777,12 +27777,15 @@
   "ryokan": {
     "example_sentences": [
       {
-        "japanese": "私たちは旅館に泊まりました。",
-        "english": "We stayed at the inn.",
+        "japanese": "空港から旅館まで、タクシーで十五分です。",
+        "english": "It's fifteen minutes by taxi from the airport to the inn.",
         "vocabulary_slugs": [
-          "watashitachi",
+          "kuukou",
           "ryokan",
-          "tomaru-stay"
+          "takushii",
+          "juu-v",
+          "go-v",
+          "fun"
         ]
       },
       {
@@ -27806,9 +27809,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ryokou": {
@@ -43216,41 +43219,43 @@
   "saikin": {
     "example_sentences": [
       {
-        "japanese": "最近、野菜の値段がかなり上がった。",
-        "english": "Vegetable prices have gone up quite a bit lately.",
+        "japanese": "最近、仕事の後でプールに行っています。",
+        "english": "Lately I've been going to the pool after work.",
         "vocabulary_slugs": [
           "saikin",
-          "yasai",
-          "nedan",
-          "agaru"
+          "shigoto",
+          "v-ato",
+          "v-puuru",
+          "iku-v"
         ]
       },
       {
-        "japanese": "最近、元気がないね。何かあった？",
-        "english": "You've seemed down lately. Did something happen?",
+        "japanese": "祖父は「最近の歌は分からない」と言います。",
+        "english": "My grandfather says, \"I don't get the songs they make these days.\"",
         "vocabulary_slugs": [
+          "sofu",
           "saikin",
-          "genki",
-          "nani",
-          "aru"
+          "uta",
+          "wakaru",
+          "iu-v"
         ]
       },
       {
-        "japanese": "最近の子供は、外であまり遊ばないらしい。",
-        "english": "Apparently kids these days don't play outside much.",
+        "japanese": "最近、何か面白い映画を見ましたか。",
+        "english": "Have you seen any good movies recently?",
         "vocabulary_slugs": [
           "saikin",
-          "kodomo-v",
-          "soto",
-          "amari",
-          "asobu"
+          "v-nanika",
+          "omoshiroi",
+          "eiga",
+          "miru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shourai": {
@@ -43468,42 +43473,42 @@
   "saichuu": {
     "example_sentences": [
       {
-        "japanese": "食事の最中に、電話が鳴りました。",
-        "english": "The phone rang right in the middle of dinner.",
+        "japanese": "食事の最中だから、電話に出ないでください。",
+        "english": "We're in the middle of a meal, so please don't answer the phone.",
         "vocabulary_slugs": [
           "shokuji",
           "saichuu",
           "denwa",
-          "naru-ring"
+          "deru-v"
         ]
       },
       {
-        "japanese": "試験の最中に、お腹が痛くなりました。",
-        "english": "My stomach started to hurt in the middle of the exam.",
+        "japanese": "部長は今、銀行の人と話している最中です。",
+        "english": "The department head is in the middle of talking with someone from the bank.",
         "vocabulary_slugs": [
-          "shiken",
-          "saichuu",
-          "onaka",
-          "itai",
-          "naru-become"
-        ]
-      },
-      {
-        "japanese": "会議をしている最中に、部長が寝てしまった。",
-        "english": "The department head fell asleep in the middle of the meeting.",
-        "vocabulary_slugs": [
-          "kaigi",
-          "suru",
-          "saichuu",
           "buchou",
-          "neru"
+          "ima",
+          "ginkou",
+          "hito",
+          "hanasu-v",
+          "saichuu"
+        ]
+      },
+      {
+        "japanese": "テストの最中は、スマホを使ってはいけません。",
+        "english": "You must not use your smartphone during the test.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "saichuu",
+          "v-sumaho",
+          "tsukau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shibaraku": {
@@ -68616,6 +68621,520 @@
           "kai-times",
           "v-haisha-2",
           "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-korobu": {
+    "example_sentences": [
+      {
+        "japanese": "雨の日に、自転車で転んだことがあります。",
+        "english": "I've fallen off my bike on a rainy day before.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "hi-sun-v",
+          "jitensha",
+          "v-korobu"
+        ]
+      },
+      {
+        "japanese": "プールのそばで走らないでください。転びますよ。",
+        "english": "Please don't run by the pool. You'll fall.",
+        "vocabulary_slugs": [
+          "v-puuru",
+          "v-soba",
+          "hashiru",
+          "v-korobu"
+        ]
+      },
+      {
+        "japanese": "祖父は庭で転んで、今、入院しています。",
+        "english": "My grandfather fell in the garden, and he's in the hospital now.",
+        "vocabulary_slugs": [
+          "sofu",
+          "niwa",
+          "v-korobu",
+          "ima",
+          "nyuuin-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-geshuku": {
+    "example_sentences": [
+      {
+        "japanese": "この下宿は、朝ご飯と晩ご飯があって、一ヶ月四万円です。",
+        "english": "This boarding house is forty thousand yen a month, with breakfast and dinner.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-geshuku",
+          "asagohan",
+          "bangohan",
+          "aru",
+          "v-ikkagetsu",
+          "yon-v",
+          "man-v",
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "下宿のおばさんから、りんごを三つもらいました。",
+        "english": "The lady who runs my boarding house gave me three apples.",
+        "vocabulary_slugs": [
+          "v-geshuku",
+          "v-obasan",
+          "v-ringo",
+          "mittsu",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "兄は大学生のとき、教会の近くに下宿していた。",
+        "english": "When my older brother was in college, he lodged near a church.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-daigakusei",
+          "v-toki",
+          "v-kyoukai-2",
+          "chikaku",
+          "v-geshuku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yado": {
+    "example_sentences": [
+      {
+        "japanese": "夜の八時に、やっと宿に着きました。",
+        "english": "We finally got to the inn at eight at night.",
+        "vocabulary_slugs": [
+          "yoru",
+          "hachi-v",
+          "ji-oclock",
+          "v-yatto",
+          "v-yado",
+          "v-tsuku-2"
+        ]
+      },
+      {
+        "japanese": "宿の窓から、港の明かりが見えます。",
+        "english": "You can see the harbor lights from the inn's window.",
+        "vocabulary_slugs": [
+          "v-yado",
+          "mado",
+          "v-minato",
+          "v-akari",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "この町には、安い宿が一つもない。",
+        "english": "There isn't a single cheap place to stay in this town.",
+        "vocabulary_slugs": [
+          "kono",
+          "machi-v",
+          "yasui-adj",
+          "v-yado",
+          "hitotsu",
+          "v-nai-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-banme": {
+    "example_sentences": [
+      {
+        "japanese": "地下に降りて、二番目の出口から出てください。",
+        "english": "Go down to the basement level and take the second exit.",
+        "vocabulary_slugs": [
+          "chika",
+          "oriru",
+          "ni-v",
+          "v-banme",
+          "deguchi",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "右から三番目の人が、私の祖母です。",
+        "english": "The third person from the right is my grandmother.",
+        "vocabulary_slugs": [
+          "migi-v",
+          "san-v",
+          "v-banme",
+          "hito",
+          "watashi",
+          "sobo"
+        ]
+      },
+      {
+        "japanese": "これはあの作家の五番目の本で、一番面白いです。",
+        "english": "This is that author's fifth book, and it's the most interesting one.",
+        "vocabulary_slugs": [
+          "kore",
+          "ano",
+          "v-sakka",
+          "go-v",
+          "v-banme",
+          "hon",
+          "omoshiroi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saikou": {
+    "example_sentences": [
+      {
+        "japanese": "暑い日のビールは最高ですね。",
+        "english": "Nothing beats a beer on a hot day, right?",
+        "vocabulary_slugs": [
+          "atsui-hot",
+          "hi-sun-v",
+          "biiru",
+          "v-saikou"
+        ]
+      },
+      {
+        "japanese": "最高の天気だから、花見に行きませんか。",
+        "english": "The weather's perfect, so why don't we go see the cherry blossoms?",
+        "vocabulary_slugs": [
+          "v-saikou",
+          "tenki",
+          "v-hanami",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "「このチームは最高だ」と、みんなが言った。",
+        "english": "\"This team is the best,\" everyone said.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-chiimu",
+          "v-saikou",
+          "minna",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mottomo": {
+    "example_sentences": [
+      {
+        "japanese": "家族の中で、最も早く起きるのは母です。",
+        "english": "The one who gets up earliest in my family is my mother.",
+        "vocabulary_slugs": [
+          "kazoku",
+          "naka",
+          "v-mottomo",
+          "hayai-early",
+          "okiru",
+          "haha"
+        ]
+      },
+      {
+        "japanese": "この町で最も高いビルは、銀行です。",
+        "english": "The tallest building in this town is a bank.",
+        "vocabulary_slugs": [
+          "kono",
+          "machi-v",
+          "v-mottomo",
+          "takai-adj",
+          "v-biru",
+          "ginkou"
+        ]
+      },
+      {
+        "japanese": "人生で最も大切な物は何ですか。",
+        "english": "What is the most important thing in life?",
+        "vocabulary_slugs": [
+          "v-jinsei",
+          "v-mottomo",
+          "taisetsu",
+          "mono",
+          "nani"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saiaku": {
+    "example_sentences": [
+      {
+        "japanese": "最悪だ。タクシーの中でスマホを無くした。",
+        "english": "This is the worst. I lost my phone in a taxi.",
+        "vocabulary_slugs": [
+          "v-saiaku",
+          "takushii",
+          "naka",
+          "v-sumaho",
+          "nakusu"
+        ]
+      },
+      {
+        "japanese": "この店のラーメンは、町で最悪の味です。",
+        "english": "This shop's ramen is the worst-tasting in town.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "raamen",
+          "machi-v",
+          "v-saiaku",
+          "v-aji"
+        ]
+      },
+      {
+        "japanese": "旅行の日に風邪を引いて、最悪でした。",
+        "english": "I caught a cold on the day of the trip. It was awful.",
+        "vocabulary_slugs": [
+          "ryokou-suru",
+          "hi-sun-v",
+          "kaze-cold",
+          "v-hiku-3",
+          "v-saiaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saishuu": {
+    "example_sentences": [
+      {
+        "japanese": "父は今夜、最終の便で帰ります。",
+        "english": "My father is coming home on the last flight tonight.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-konya",
+          "v-saishuu",
+          "v-bin-2",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "部長が計画の最終チェックをしています。",
+        "english": "The department head is doing a final check of the plan.",
+        "vocabulary_slugs": [
+          "buchou",
+          "keikaku",
+          "v-saishuu",
+          "v-chekku",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "テストの最終日は、来週の水曜日です。",
+        "english": "The last day of exams is next Wednesday.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "v-saishuu",
+          "hi-sun-v",
+          "raishuu",
+          "suiyoubi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saidai": {
+    "example_sentences": [
+      {
+        "japanese": "ここは、この地方で最大のスーパーです。",
+        "english": "This is the biggest supermarket in the region.",
+        "vocabulary_slugs": [
+          "koko",
+          "kono",
+          "chihou",
+          "v-saidai",
+          "suupaa"
+        ]
+      },
+      {
+        "japanese": "この小屋には、最大で六人が入ることができます。",
+        "english": "This cabin can hold six people at most.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-koya",
+          "v-saidai",
+          "roku-v",
+          "nin-counter",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "仕事の最大の楽しみは、昼ご飯です。",
+        "english": "The greatest pleasure of my job is lunch.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-saidai",
+          "v-tanoshimi",
+          "hirugohan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sai-6": {
+    "example_sentences": [
+      {
+        "japanese": "最重要の手紙だから、今すぐ送ってください。",
+        "english": "This letter is top priority, so please send it right away.",
+        "vocabulary_slugs": [
+          "v-sai-6",
+          "juuyou",
+          "tegami",
+          "v-imasugu",
+          "okuru"
+        ]
+      },
+      {
+        "japanese": "友達の家で、最高のカレーを食べました。",
+        "english": "I had the best curry ever at my friend's house.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "ie",
+          "v-sai-6",
+          "v-saikou",
+          "karee",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "最悪の天気で、旅行は中止でした。",
+        "english": "The weather was the worst, so the trip was called off.",
+        "vocabulary_slugs": [
+          "v-sai-6",
+          "v-saiaku",
+          "tenki",
+          "ryokou-suru",
+          "v-chuushi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kan-7": {
+    "example_sentences": [
+      {
+        "japanese": "叔父は大使館員で、外国に住んでいます。",
+        "english": "My uncle works for an embassy and lives abroad.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-taishikan",
+          "v-kan-7",
+          "v-in",
+          "gaikoku",
+          "sumu"
+        ]
+      },
+      {
+        "japanese": "日曜日の映画館は、人が多くてうるさい。",
+        "english": "The movie theater is crowded and noisy on Sundays.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "eigakan",
+          "v-kan-7",
+          "hito",
+          "ooi",
+          "v-urusai"
+        ]
+      },
+      {
+        "japanese": "寒い日は、図書館で新聞を読みます。",
+        "english": "On cold days, I read the newspaper at the library.",
+        "vocabulary_slugs": [
+          "samui",
+          "hi-sun-v",
+          "toshokan",
+          "v-kan-7",
+          "shinbun",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zutsuu": {
+    "example_sentences": [
+      {
+        "japanese": "頭痛がするから、少し静かにしてください。",
+        "english": "I have a headache, so please be a little quieter.",
+        "vocabulary_slugs": [
+          "v-zutsuu",
+          "suru",
+          "sukoshi",
+          "shizuka"
+        ]
+      },
+      {
+        "japanese": "昨日の頭痛は大丈夫ですか。",
+        "english": "Is your headache from yesterday all right now?",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-zutsuu",
+          "daijoubu"
+        ]
+      },
+      {
+        "japanese": "ひどい頭痛で、晩ご飯を食べなかった。",
+        "english": "I had such a terrible headache that I didn't eat dinner.",
+        "vocabulary_slugs": [
+          "v-hidoi",
+          "v-zutsuu",
+          "bangohan",
+          "taberu"
         ]
       }
     ],
