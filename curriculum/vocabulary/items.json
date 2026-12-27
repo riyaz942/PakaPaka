@@ -61409,72 +61409,77 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "週末は公園に子供が多いです。",
-          "english": "On weekends there are a lot of kids at the park.",
+          "japanese": "この駅は出口が多いので、気をつけてください。",
+          "english": "This station has a lot of exits, so be careful.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "shuumatsu",
-            "kouen",
-            "kodomo-v",
-            "ooi"
+            "eki",
+            "deguchi",
+            "ooi",
+            "v-kiwotsukeru",
+            "kono"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shuumatsu",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "kouen",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "eki",
+              "start": 2,
+              "end": 3
             },
             {
-              "vocabulary_slug": "kodomo-v",
-              "start": 6,
-              "end": 8
+              "vocabulary_slug": "deguchi",
+              "start": 4,
+              "end": 6
             },
             {
               "vocabulary_slug": "ooi",
-              "start": 9,
-              "end": 11
+              "start": 7,
+              "end": 9
             }
           ],
-          "furigana": "週[しゅう]末[まつ]は公[こう]園[えん]に子[こ]供[ども]が多[おお]いです。"
+          "furigana": "この駅[えき]は出[で]口[ぐち]が多[おお]いので、気[き]をつけてください。"
         },
         {
-          "japanese": "去年は雪が多かった。",
-          "english": "We got a lot of snow last year.",
+          "japanese": "昼のコンビニは会社員が多いですね。",
+          "english": "There are a lot of office workers at the convenience store at noon, aren't there?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kyonen",
-            "yuki",
+            "hiru",
+            "konbini",
+            "kaishain",
             "ooi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kyonen",
+              "vocabulary_slug": "hiru",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "yuki",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "konbini",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kaishain",
+              "start": 7,
+              "end": 10
             },
             {
               "vocabulary_slug": "ooi",
-              "start": 5,
-              "end": 9,
-              "surface_form": "多かった",
-              "inflection": "ta"
+              "start": 11,
+              "end": 13
             }
           ],
-          "furigana": "去[きょ]年[ねん]は雪[ゆき]が多[おお]かった。"
+          "furigana": "昼[ひる]のコンビニは会[かい]社[しゃ]員[いん]が多[おお]いですね。"
         },
         {
           "japanese": "私の家族は兄弟が多いです。",
@@ -61658,7 +61663,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -61690,62 +61695,61 @@
           "furigana": "この本[ほん]はつまらない。"
         },
         {
-          "japanese": "つまらない映画を見ました。",
-          "english": "I watched a boring movie.",
+          "japanese": "一人の食事はつまらないです。",
+          "english": "Eating alone is boring.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "tsumaranai",
-            "eiga",
-            "miru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tsumaranai",
-              "start": 0,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "eiga",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 8,
-              "end": 12,
-              "surface_form": "見ました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "つまらない映[えい]画[が]を見[み]ました。"
-        },
-        {
-          "japanese": "毎日学校はつまらない。",
-          "english": "School is boring every day.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "mainichi",
-            "gakkou-v",
+            "v-hitori",
+            "shokuji",
             "tsumaranai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "mainichi",
+              "vocabulary_slug": "v-hitori",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "gakkou-v",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "shokuji",
+              "start": 3,
+              "end": 5
             },
             {
               "vocabulary_slug": "tsumaranai",
-              "start": 5,
-              "end": 10
+              "start": 6,
+              "end": 11
             }
           ],
-          "furigana": "毎[まい]日[にち]学[がっ]校[こう]はつまらない。"
+          "furigana": "一人[ひとり]の食[しょく]事[じ]はつまらないです。"
+        },
+        {
+          "japanese": "このパーティーはつまらないから、帰りましょう。",
+          "english": "This party is boring, so let's go home.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "v-paatii",
+            "tsumaranai",
+            "kaeru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 2,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "tsumaranai",
+              "start": 8,
+              "end": 13
+            }
+          ],
+          "furigana": "このパーティーはつまらないから、帰[かえ]りましょう。"
         }
       ],
       "level": 6
@@ -61776,60 +61780,32 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "今日の学校は楽しいです。",
-          "english": "School is fun today.",
+          "japanese": "祖母と料理をするのは楽しいです。",
+          "english": "Cooking with my grandmother is fun.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kyou",
-            "gakkou-v",
+            "sobo",
+            "ryouri",
+            "suru",
             "tanoshii"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "sobo",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "gakkou-v",
+              "vocabulary_slug": "ryouri",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "tanoshii",
-              "start": 6,
-              "end": 9
-            }
-          ],
-          "furigana": "今日[きょう]の学[がっ]校[こう]は楽[たの]しいです。"
-        },
-        {
-          "japanese": "友達と映画を見るのは楽しい。",
-          "english": "Watching a movie with friends is fun.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "tomodachi",
-            "eiga",
-            "miru-v",
-            "tanoshii"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "tomodachi",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "eiga",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "miru-v",
+              "vocabulary_slug": "suru",
               "start": 6,
               "end": 8
             },
@@ -61839,41 +61815,67 @@
               "end": 13
             }
           ],
-          "furigana": "友[とも]達[だち]と映[えい]画[が]を見[み]るのは楽[たの]しい。"
+          "furigana": "祖[そ]母[ぼ]と料[りょう]理[り]をするのは楽[たの]しいです。"
         },
         {
-          "japanese": "週末は公園で遊ぶと楽しいです。",
-          "english": "Playing in the park on the weekend is fun.",
-          "sort_order": 2,
+          "japanese": "アメリカは楽しかったですか。",
+          "english": "Was America fun?",
+          "sort_order": 1,
           "vocabulary_slugs": [
-            "shuumatsu",
-            "kouen",
-            "asobu",
+            "v-amerika",
             "tanoshii"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shuumatsu",
+              "vocabulary_slug": "v-amerika",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kouen",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "asobu",
-              "start": 6,
-              "end": 8
+              "end": 4
             },
             {
               "vocabulary_slug": "tanoshii",
-              "start": 9,
-              "end": 12
+              "start": 5,
+              "end": 10,
+              "surface_form": "楽しかった",
+              "inflection": "ta"
             }
           ],
-          "furigana": "週[しゅう]末[まつ]は公[こう]園[えん]で遊[あそ]ぶと楽[たの]しいです。"
+          "furigana": "アメリカは楽[たの]しかったですか。"
+        },
+        {
+          "japanese": "プールが楽しいので、子供たちは帰りません。",
+          "english": "The pool is so much fun that the kids won't go home.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-puuru",
+            "tanoshii",
+            "v-kodomotachi",
+            "kaeru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-puuru",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "tanoshii",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-kodomotachi",
+              "start": 10,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "kaeru-v",
+              "start": 15,
+              "end": 20,
+              "surface_form": "帰りません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "プールが楽[たの]しいので、子[こ]供[ども]たちは帰[かえ]りません。"
         }
       ],
       "level": 6
@@ -61912,27 +61914,27 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "この部屋は明るいです。",
-          "english": "This room is bright.",
+          "japanese": "今日は月が明るいですね。",
+          "english": "The moon is bright today, isn't it?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kono",
-            "heya",
+            "kyou",
+            "tsuki-v",
             "akarui"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "kyou",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "heya",
-              "start": 2,
+              "vocabulary_slug": "tsuki-v",
+              "start": 3,
               "end": 4
             },
             {
@@ -61941,69 +61943,84 @@
               "end": 8
             }
           ],
-          "furigana": "この部屋[へや]は明[あか]るいです。"
+          "furigana": "今日[きょう]は月[つき]が明[あか]るいですね。"
         },
         {
-          "japanese": "朝の空は明るいです。",
-          "english": "The morning sky is bright.",
+          "japanese": "入口のそばは明るいので、あそこで読みましょう。",
+          "english": "It's bright by the entrance, so let's read over there.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "asa",
-            "sora",
-            "akarui"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "asa",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "sora",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "akarui",
-              "start": 4,
-              "end": 7
-            }
-          ],
-          "furigana": "朝[あさ]の空[そら]は明[あか]るいです。"
-        },
-        {
-          "japanese": "明るい部屋で本を読む。",
-          "english": "I read a book in a bright room.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
+            "iriguchi",
+            "v-soba",
             "akarui",
-            "heya",
-            "hon",
+            "asoko",
             "yomu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "akarui",
+              "vocabulary_slug": "iriguchi",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "heya",
+              "vocabulary_slug": "v-soba",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "akarui",
               "start": 6,
-              "end": 7
+              "end": 9
             },
             {
-              "vocabulary_slug": "yomu",
-              "start": 8,
-              "end": 10
+              "vocabulary_slug": "asoko",
+              "start": 12,
+              "end": 15
             }
           ],
-          "furigana": "明[あか]るい部屋[へや]で本[ほん]を読[よ]む。"
+          "furigana": "入[いり]口[ぐち]のそばは明[あか]るいので、あそこで読[よ]みましょう。"
+        },
+        {
+          "japanese": "夜は明るい色のコートを着てください。",
+          "english": "Please wear a brightly colored coat at night.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "yoru",
+            "akarui",
+            "iro",
+            "kooto",
+            "kiru-wear"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "yoru",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "akarui",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "iro",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kooto",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kiru-wear",
+              "start": 11,
+              "end": 13,
+              "surface_form": "着て",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "夜[よる]は明[あか]るい色[いろ]のコートを着[き]てください。"
         }
       ],
       "level": 6
@@ -62045,7 +62062,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -62105,13 +62122,14 @@
           "furigana": "お母[かあ]さんの料[りょう]理[り]はおいしいです。"
         },
         {
-          "japanese": "おいしい魚を食べます。",
-          "english": "I'm going to eat some delicious fish.",
+          "japanese": "おいしいコーヒーがあります。飲みませんか。",
+          "english": "I have some delicious coffee. Would you like some?",
           "sort_order": 2,
           "vocabulary_slugs": [
             "oishii",
-            "sakana",
-            "taberu"
+            "koohii",
+            "aru",
+            "nomu-v"
           ],
           "word_spans": [
             {
@@ -62120,19 +62138,26 @@
               "end": 4
             },
             {
-              "vocabulary_slug": "sakana",
+              "vocabulary_slug": "koohii",
               "start": 4,
-              "end": 5
+              "end": 8
             },
             {
-              "vocabulary_slug": "taberu",
-              "start": 6,
-              "end": 10,
-              "surface_form": "食べます",
+              "vocabulary_slug": "aru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "あります",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "nomu-v",
+              "start": 14,
+              "end": 19,
+              "surface_form": "飲みません",
               "inflection": "masu"
             }
           ],
-          "furigana": "おいしい魚[さかな]を食[た]べます。"
+          "furigana": "おいしいコーヒーがあります。飲[の]みませんか。"
         }
       ],
       "level": 6
@@ -62182,7 +62207,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -62214,34 +62239,40 @@
           "furigana": "このご飯[はん]はまずいです。"
         },
         {
-          "japanese": "昨日の魚はまずかった。",
-          "english": "Yesterday's fish tasted awful.",
+          "japanese": "まずいりんごは、動物も食べません。",
+          "english": "Even animals won't eat apples that taste bad.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kinou",
-            "sakana",
-            "mazui"
+            "mazui",
+            "v-ringo",
+            "doubutsu",
+            "taberu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kinou",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "sakana",
-              "start": 3,
-              "end": 4
-            },
-            {
               "vocabulary_slug": "mazui",
-              "start": 5,
-              "end": 10,
-              "surface_form": "まずかった",
-              "inflection": "ta"
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-ringo",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "doubutsu",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 11,
+              "end": 16,
+              "surface_form": "食べません",
+              "inflection": "masu"
             }
           ],
-          "furigana": "昨日[きのう]の魚[さかな]はまずかった。"
+          "furigana": "まずいりんごは、動[どう]物[ぶつ]も食[た]べません。"
         },
         {
           "japanese": "まずい飲み物を飲みました。",
@@ -62302,7 +62333,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -62334,34 +62365,44 @@
           "furigana": "このシャツは白[しろ]いです。"
         },
         {
-          "japanese": "白い花を見ます。",
-          "english": "I look at white flowers.",
+          "japanese": "すみません、あの白いかばんはいくらですか。",
+          "english": "Excuse me, how much is that white bag over there?",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "sumimasen",
+            "ano",
             "shiroi",
-            "hana-v",
-            "miru-v"
+            "kaban",
+            "ikura"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shiroi",
+              "vocabulary_slug": "sumimasen",
               "start": 0,
-              "end": 2
+              "end": 5
             },
             {
-              "vocabulary_slug": "hana-v",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "ano",
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 4,
-              "end": 7,
-              "surface_form": "見ます",
-              "inflection": "masu"
+              "vocabulary_slug": "shiroi",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "ikura",
+              "start": 14,
+              "end": 17
             }
           ],
-          "furigana": "白[しろ]い花[はな]を見[み]ます。"
+          "furigana": "すみません、あの白[しろ]いかばんはいくらですか。"
         },
         {
           "japanese": "私は白いパンを買います。",
@@ -62428,36 +62469,50 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "私の髪は黒いです。",
-          "english": "My hair is black.",
+          "japanese": "台所で何か黒い物が動いていますよ。",
+          "english": "Something black is moving in the kitchen!",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "watashi",
-            "kami-hair",
-            "kuroi"
+            "daidokoro",
+            "v-nanika",
+            "kuroi",
+            "mono",
+            "ugoku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "daidokoro",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "kami-hair",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "v-nanika",
+              "start": 3,
+              "end": 5
             },
             {
               "vocabulary_slug": "kuroi",
-              "start": 4,
-              "end": 6
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "mono",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "ugoku",
+              "start": 9,
+              "end": 12,
+              "surface_form": "動いて",
+              "inflection": "te"
             }
           ],
-          "furigana": "私[わたし]の髪[かみ]は黒[くろ]いです。"
+          "furigana": "台[だい]所[どころ]で何[なに]か黒[くろ]い物[もの]が動[うご]いていますよ。"
         },
         {
           "japanese": "彼女は黒い靴を買いました。",
@@ -62496,34 +62551,38 @@
           "furigana": "彼[かの]女[じょ]は黒[くろ]い靴[くつ]を買[か]いました。"
         },
         {
-          "japanese": "黒い猫を見ました。",
-          "english": "I saw a black cat.",
+          "japanese": "兄のコートは全部黒いです。",
+          "english": "All of my older brother's coats are black.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kuroi",
-            "neko",
-            "miru-v"
+            "ani",
+            "kooto",
+            "zenbu",
+            "kuroi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kuroi",
+              "vocabulary_slug": "ani",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "neko",
+              "vocabulary_slug": "kooto",
               "start": 2,
-              "end": 3
+              "end": 5
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 4,
-              "end": 8,
-              "surface_form": "見ました",
-              "inflection": "masu"
+              "vocabulary_slug": "zenbu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kuroi",
+              "start": 8,
+              "end": 10
             }
           ],
-          "furigana": "黒[くろ]い猫[ねこ]を見[み]ました。"
+          "furigana": "兄[あに]のコートは全[ぜん]部[ぶ]黒[くろ]いです。"
         }
       ],
       "level": 6
@@ -62553,36 +62612,44 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "この猫はかわいいです。",
-          "english": "This cat is cute.",
+          "japanese": "かわいい切手ですね。どこで買いましたか。",
+          "english": "What a cute stamp! Where did you buy it?",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kono",
-            "neko",
-            "kawaii"
+            "kawaii",
+            "kitte",
+            "doko",
+            "kau-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "neko",
-              "start": 2,
-              "end": 3
-            },
-            {
               "vocabulary_slug": "kawaii",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kitte",
               "start": 4,
-              "end": 8
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "doko",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 13,
+              "end": 18,
+              "surface_form": "買いました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "この猫[ねこ]はかわいいです。"
+          "furigana": "かわいい切[きっ]手[て]ですね。どこで買[か]いましたか。"
         },
         {
           "japanese": "赤ちゃんがかわいいですね。",
@@ -62607,34 +62674,40 @@
           "furigana": "赤[あか]ちゃんがかわいいですね。"
         },
         {
-          "japanese": "かわいい花を買いました。",
-          "english": "I bought a cute flower.",
+          "japanese": "ペットがかわいいから、出かけるのをやめました。",
+          "english": "My pet is so cute that I decided not to go out.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "v-petto",
             "kawaii",
-            "hana-v",
-            "kau-v"
+            "dekakeru",
+            "v-yameru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kawaii",
+              "vocabulary_slug": "v-petto",
               "start": 0,
-              "end": 4
+              "end": 3
             },
             {
-              "vocabulary_slug": "hana-v",
+              "vocabulary_slug": "kawaii",
               "start": 4,
-              "end": 5
+              "end": 8
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 6,
-              "end": 11,
-              "surface_form": "買いました",
+              "vocabulary_slug": "dekakeru",
+              "start": 11,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "v-yameru",
+              "start": 17,
+              "end": 22,
+              "surface_form": "やめました",
               "inflection": "masu"
             }
           ],
-          "furigana": "かわいい花[はな]を買[か]いました。"
+          "furigana": "ペットがかわいいから、出[で]かけるのをやめました。"
         }
       ],
       "level": 6
@@ -62664,36 +62737,42 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "友達は写真が上手です。",
-          "english": "My friend is good at photography.",
+          "japanese": "祖父は物語を語るのが上手です。",
+          "english": "My grandfather is good at telling stories.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "tomodachi",
-            "shashin",
+            "sofu",
+            "v-monogatari",
+            "v-kataru",
             "jouzu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "sofu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "shashin",
+              "vocabulary_slug": "v-monogatari",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "jouzu",
+              "vocabulary_slug": "v-kataru",
               "start": 6,
               "end": 8
+            },
+            {
+              "vocabulary_slug": "jouzu",
+              "start": 10,
+              "end": 12
             }
           ],
-          "furigana": "友[とも]達[だち]は写[しゃ]真[しん]が上手[じょうず]です。"
+          "furigana": "祖[そ]父[ふ]は物[もの]語[がたり]を語[かた]るのが上手[じょうず]です。"
         },
         {
           "japanese": "彼は上手に書きます。",
@@ -62726,32 +62805,39 @@
           "furigana": "彼[かれ]は上手[じょうず]に書[か]きます。"
         },
         {
-          "japanese": "妹は話すのが上手ですね。",
-          "english": "My younger sister is good at speaking, isn't she?",
+          "japanese": "新しい店員さんは、日本語が上手ですね。",
+          "english": "The new shop clerk is good at Japanese, don't you think?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "imouto",
-            "hanasu-v",
+            "atarashii-adj",
+            "ten-in",
+            "v-san-4",
+            "nihongo",
             "jouzu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "imouto",
+              "vocabulary_slug": "atarashii-adj",
               "start": 0,
-              "end": 1
+              "end": 3
             },
             {
-              "vocabulary_slug": "hanasu-v",
-              "start": 2,
-              "end": 4
+              "vocabulary_slug": "ten-in",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 9,
+              "end": 12
             },
             {
               "vocabulary_slug": "jouzu",
-              "start": 6,
-              "end": 8
+              "start": 13,
+              "end": 15
             }
           ],
-          "furigana": "妹[いもうと]は話[はな]すのが上手[じょうず]ですね。"
+          "furigana": "新[あたら]しい店[てん]員[いん]さんは、日本[にほん]語[ご]が上手[じょうず]ですね。"
         }
       ],
       "level": 6

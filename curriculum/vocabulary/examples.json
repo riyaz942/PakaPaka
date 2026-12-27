@@ -459,38 +459,41 @@
   "akarui": {
     "example_sentences": [
       {
-        "japanese": "この部屋は明るいです。",
-        "english": "This room is bright.",
+        "japanese": "今日は月が明るいですね。",
+        "english": "The moon is bright today, isn't it?",
         "vocabulary_slugs": [
-          "kono",
-          "heya",
+          "kyou",
+          "tsuki-v",
           "akarui"
         ]
       },
       {
-        "japanese": "朝の空は明るいです。",
-        "english": "The morning sky is bright.",
+        "japanese": "入口のそばは明るいので、あそこで読みましょう。",
+        "english": "It's bright by the entrance, so let's read over there.",
         "vocabulary_slugs": [
-          "asa",
-          "sora",
-          "akarui"
-        ]
-      },
-      {
-        "japanese": "明るい部屋で本を読む。",
-        "english": "I read a book in a bright room.",
-        "vocabulary_slugs": [
+          "iriguchi",
+          "v-soba",
           "akarui",
-          "heya",
-          "hon",
+          "asoko",
           "yomu"
+        ]
+      },
+      {
+        "japanese": "夜は明るい色のコートを着てください。",
+        "english": "Please wear a brightly colored coat at night.",
+        "vocabulary_slugs": [
+          "yoru",
+          "akarui",
+          "iro",
+          "kooto",
+          "kiru-wear"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "akeru": {
@@ -12094,11 +12097,12 @@
   "jouzu": {
     "example_sentences": [
       {
-        "japanese": "友達は写真が上手です。",
-        "english": "My friend is good at photography.",
+        "japanese": "祖父は物語を語るのが上手です。",
+        "english": "My grandfather is good at telling stories.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "shashin",
+          "sofu",
+          "v-monogatari",
+          "v-kataru",
           "jouzu"
         ]
       },
@@ -12112,19 +12116,21 @@
         ]
       },
       {
-        "japanese": "妹は話すのが上手ですね。",
-        "english": "My younger sister is good at speaking, isn't she?",
+        "japanese": "新しい店員さんは、日本語が上手ですね。",
+        "english": "The new shop clerk is good at Japanese, don't you think?",
         "vocabulary_slugs": [
-          "imouto",
-          "hanasu-v",
+          "atarashii-adj",
+          "ten-in",
+          "v-san-4",
+          "nihongo",
           "jouzu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "jugyou": {
@@ -14495,12 +14501,13 @@
   "kawaii": {
     "example_sentences": [
       {
-        "japanese": "この猫はかわいいです。",
-        "english": "This cat is cute.",
+        "japanese": "かわいい切手ですね。どこで買いましたか。",
+        "english": "What a cute stamp! Where did you buy it?",
         "vocabulary_slugs": [
-          "kono",
-          "neko",
-          "kawaii"
+          "kawaii",
+          "kitte",
+          "doko",
+          "kau-v"
         ]
       },
       {
@@ -14512,19 +14519,20 @@
         ]
       },
       {
-        "japanese": "かわいい花を買いました。",
-        "english": "I bought a cute flower.",
+        "japanese": "ペットがかわいいから、出かけるのをやめました。",
+        "english": "My pet is so cute that I decided not to go out.",
         "vocabulary_slugs": [
+          "v-petto",
           "kawaii",
-          "hana-v",
-          "kau-v"
+          "dekakeru",
+          "v-yameru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kawakasu": {
@@ -18383,12 +18391,14 @@
   "kuroi": {
     "example_sentences": [
       {
-        "japanese": "私の髪は黒いです。",
-        "english": "My hair is black.",
+        "japanese": "台所で何か黒い物が動いていますよ。",
+        "english": "Something black is moving in the kitchen!",
         "vocabulary_slugs": [
-          "watashi",
-          "kami-hair",
-          "kuroi"
+          "daidokoro",
+          "v-nanika",
+          "kuroi",
+          "mono",
+          "ugoku"
         ]
       },
       {
@@ -18402,19 +18412,20 @@
         ]
       },
       {
-        "japanese": "黒い猫を見ました。",
-        "english": "I saw a black cat.",
+        "japanese": "兄のコートは全部黒いです。",
+        "english": "All of my older brother's coats are black.",
         "vocabulary_slugs": [
-          "kuroi",
-          "neko",
-          "miru-v"
+          "ani",
+          "kooto",
+          "zenbu",
+          "kuroi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kuru-v": {
@@ -19974,12 +19985,13 @@
         ]
       },
       {
-        "japanese": "昨日の魚はまずかった。",
-        "english": "Yesterday's fish tasted awful.",
+        "japanese": "まずいりんごは、動物も食べません。",
+        "english": "Even animals won't eat apples that taste bad.",
         "vocabulary_slugs": [
-          "kinou",
-          "sakana",
-          "mazui"
+          "mazui",
+          "v-ringo",
+          "doubutsu",
+          "taberu"
         ]
       },
       {
@@ -19993,9 +20005,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "me-v": {
@@ -25037,19 +25049,20 @@
         ]
       },
       {
-        "japanese": "おいしい魚を食べます。",
-        "english": "I'm going to eat some delicious fish.",
+        "japanese": "おいしいコーヒーがあります。飲みませんか。",
+        "english": "I have some delicious coffee. Would you like some?",
         "vocabulary_slugs": [
           "oishii",
-          "sakana",
-          "taberu"
+          "koohii",
+          "aru",
+          "nomu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oji": {
@@ -26022,21 +26035,23 @@
   "ooi": {
     "example_sentences": [
       {
-        "japanese": "週末は公園に子供が多いです。",
-        "english": "On weekends there are a lot of kids at the park.",
+        "japanese": "この駅は出口が多いので、気をつけてください。",
+        "english": "This station has a lot of exits, so be careful.",
         "vocabulary_slugs": [
-          "shuumatsu",
-          "kouen",
-          "kodomo-v",
-          "ooi"
+          "eki",
+          "deguchi",
+          "ooi",
+          "v-kiwotsukeru",
+          "kono"
         ]
       },
       {
-        "japanese": "去年は雪が多かった。",
-        "english": "We got a lot of snow last year.",
+        "japanese": "昼のコンビニは会社員が多いですね。",
+        "english": "There are a lot of office workers at the convenience store at noon, aren't there?",
         "vocabulary_slugs": [
-          "kyonen",
-          "yuki",
+          "hiru",
+          "konbini",
+          "kaishain",
           "ooi"
         ]
       },
@@ -26052,9 +26067,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "opus-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ookii": {
@@ -30343,12 +30358,14 @@
         ]
       },
       {
-        "japanese": "白い花を見ます。",
-        "english": "I look at white flowers.",
+        "japanese": "すみません、あの白いかばんはいくらですか。",
+        "english": "Excuse me, how much is that white bag over there?",
         "vocabulary_slugs": [
+          "sumimasen",
+          "ano",
           "shiroi",
-          "hana-v",
-          "miru-v"
+          "kaban",
+          "ikura"
         ]
       },
       {
@@ -30363,9 +30380,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shiru": {
@@ -33483,39 +33500,38 @@
   "tanoshii": {
     "example_sentences": [
       {
-        "japanese": "今日の学校は楽しいです。",
-        "english": "School is fun today.",
+        "japanese": "祖母と料理をするのは楽しいです。",
+        "english": "Cooking with my grandmother is fun.",
         "vocabulary_slugs": [
-          "kyou",
-          "gakkou-v",
+          "sobo",
+          "ryouri",
+          "suru",
           "tanoshii"
         ]
       },
       {
-        "japanese": "友達と映画を見るのは楽しい。",
-        "english": "Watching a movie with friends is fun.",
+        "japanese": "アメリカは楽しかったですか。",
+        "english": "Was America fun?",
         "vocabulary_slugs": [
-          "tomodachi",
-          "eiga",
-          "miru-v",
+          "v-amerika",
           "tanoshii"
         ]
       },
       {
-        "japanese": "週末は公園で遊ぶと楽しいです。",
-        "english": "Playing in the park on the weekend is fun.",
+        "japanese": "プールが楽しいので、子供たちは帰りません。",
+        "english": "The pool is so much fun that the kids won't go home.",
         "vocabulary_slugs": [
-          "shuumatsu",
-          "kouen",
-          "asobu",
-          "tanoshii"
+          "v-puuru",
+          "tanoshii",
+          "v-kodomotachi",
+          "kaeru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taoru": {
@@ -35639,28 +35655,29 @@
         ]
       },
       {
-        "japanese": "つまらない映画を見ました。",
-        "english": "I watched a boring movie.",
+        "japanese": "一人の食事はつまらないです。",
+        "english": "Eating alone is boring.",
         "vocabulary_slugs": [
-          "tsumaranai",
-          "eiga",
-          "miru-v"
+          "v-hitori",
+          "shokuji",
+          "tsumaranai"
         ]
       },
       {
-        "japanese": "毎日学校はつまらない。",
-        "english": "School is boring every day.",
+        "japanese": "このパーティーはつまらないから、帰りましょう。",
+        "english": "This party is boring, so let's go home.",
         "vocabulary_slugs": [
-          "mainichi",
-          "gakkou-v",
-          "tsumaranai"
+          "kono",
+          "v-paatii",
+          "tsumaranai",
+          "kaeru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsumetai": {
