@@ -47546,32 +47546,34 @@
         ]
       },
       {
-        "japanese": "借金があるうちは、新しい服は買わないようにしています。",
-        "english": "While I still have debt, I try not to buy new clothes.",
+        "japanese": "叔父の店には、百万円の借金があります。",
+        "english": "My uncle's shop is a million yen in debt.",
         "vocabulary_slugs": [
+          "oji",
+          "mise",
+          "hyaku-v",
+          "man-v",
+          "en-money",
           "shakkin",
-          "aru",
-          "atarashii-adj",
-          "fuku",
-          "kau-v"
+          "aru"
         ]
       },
       {
-        "japanese": "借金を返すために、父は夜も働いています。",
-        "english": "My father works nights too, to pay back the debt.",
+        "japanese": "夫に借金があるのを、今朝知りました。",
+        "english": "I found out this morning that my husband is in debt.",
         "vocabulary_slugs": [
+          "otto",
           "shakkin",
-          "kaesu",
-          "chichi",
-          "yoru",
-          "hataraku"
+          "aru",
+          "v-konchou",
+          "shiru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hoken": {
@@ -59133,6 +59135,391 @@
           "toire",
           "koto",
           "v-toriageru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taikai": {
+    "example_sentences": [
+      {
+        "japanese": "日曜日に、プールで水泳の大会があります。",
+        "english": "There's a swim meet at the pool on Sunday.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "v-puuru",
+          "suiei",
+          "v-taikai",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "弟はギターの大会に出たことがあります。",
+        "english": "My younger brother has competed in a guitar contest.",
+        "vocabulary_slugs": [
+          "otouto",
+          "gitaa",
+          "v-taikai",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "台風が来ているので、明日の大会はありません。",
+        "english": "A typhoon is on its way, so there's no tournament tomorrow.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "kuru-v",
+          "ashita",
+          "v-taikai",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tassuru": {
+    "example_sentences": [
+      {
+        "japanese": "市の人口が、今年十万人に達しました。",
+        "english": "The city's population reached a hundred thousand this year.",
+        "vocabulary_slugs": [
+          "shi-city",
+          "v-jinkou",
+          "kotoshi",
+          "juu-v",
+          "man-v",
+          "nin-counter",
+          "v-tassuru"
+        ]
+      },
+      {
+        "japanese": "電車の遅れは、二時間に達しました。",
+        "english": "The train delay reached two hours.",
+        "vocabulary_slugs": [
+          "densha",
+          "v-okure",
+          "ni-v",
+          "jikan",
+          "v-tassuru"
+        ]
+      },
+      {
+        "japanese": "体重が百キロに達してから、兄は毎朝泳いでいます。",
+        "english": "My older brother has been swimming every morning ever since his weight hit a hundred kilos.",
+        "vocabulary_slugs": [
+          "taiju",
+          "hyaku-v",
+          "v-kiro",
+          "v-tassuru",
+          "ani",
+          "maiasa",
+          "oyogu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikasu": {
+    "example_sentences": [
+      {
+        "japanese": "彼女は日本語を生かして、ホテルで働いています。",
+        "english": "She puts her Japanese to good use working at a hotel.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "nihongo",
+          "v-ikasu",
+          "hoteru",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "このテーブルは、木の色を生かして作りました。",
+        "english": "I made this table to bring out the natural color of the wood.",
+        "vocabulary_slugs": [
+          "kono",
+          "teeburu",
+          "ki-tree-v",
+          "iro",
+          "v-ikasu",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "大学で学んだ医学を、自分の国で生かしたいです。",
+        "english": "I want to use the medicine I studied at university in my own country.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "v-manabu",
+          "v-igaku",
+          "jibun",
+          "v-kuni",
+          "v-ikasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sakka": {
+    "example_sentences": [
+      {
+        "japanese": "この物語を書いた作家は、八歳の女の子です。",
+        "english": "The author who wrote this story is an eight-year-old girl.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "kaku",
+          "v-sakka",
+          "hachi-v",
+          "sai-age",
+          "onnanoko"
+        ]
+      },
+      {
+        "japanese": "バスで、大好きな作家を見かけました。",
+        "english": "I spotted my favorite author on the bus.",
+        "vocabulary_slugs": [
+          "basu",
+          "v-daisuki",
+          "v-sakka",
+          "v-mikakeru"
+        ]
+      },
+      {
+        "japanese": "あの作家は、夜に台所で本を書いています。",
+        "english": "That author writes books in the kitchen at night.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-sakka",
+          "yoru",
+          "daidokoro",
+          "hon",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kon-2": {
+    "example_sentences": [
+      {
+        "japanese": "今週は、昼ご飯を食べる時間もありません。",
+        "english": "I don't even have time to eat lunch this week.",
+        "vocabulary_slugs": [
+          "v-kon-2",
+          "konshuu",
+          "hirugohan",
+          "taberu",
+          "jikan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "今月から、新しい部長が来ます。",
+        "english": "A new department manager is starting this month.",
+        "vocabulary_slugs": [
+          "v-kon-2",
+          "kongetsu",
+          "atarashii-adj",
+          "buchou",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "今晩、おばあさんに電話をかけてください。",
+        "english": "Please give your grandmother a call tonight.",
+        "vocabulary_slugs": [
+          "v-kon-2",
+          "v-konban",
+          "obaasan",
+          "denwa",
+          "kakeru-call"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-umare": {
+    "example_sentences": [
+      {
+        "japanese": "お生まれはどちらですか。",
+        "english": "Where were you born?",
+        "vocabulary_slugs": [
+          "v-umare",
+          "dochira"
+        ]
+      },
+      {
+        "japanese": "私のクラスには、五月生まれの子が四人います。",
+        "english": "There are four kids with May birthdays in my class.",
+        "vocabulary_slugs": [
+          "watashi",
+          "v-kurasu",
+          "go-v",
+          "gatsu-month",
+          "v-umare",
+          "v-ko",
+          "v-yonin",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "社長は、日本生まれのアメリカ人です。",
+        "english": "The company president is an American who was born in Japan.",
+        "vocabulary_slugs": [
+          "shachou",
+          "nihon",
+          "v-umare",
+          "v-amerikajin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kan-9": {
+    "example_sentences": [
+      {
+        "japanese": "二週間、タバコをやめています。",
+        "english": "I've been off cigarettes for two weeks.",
+        "vocabulary_slugs": [
+          "ni-v",
+          "v-shuu-2",
+          "v-kan-9",
+          "v-tabako",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "この紙を、三時間水に入れてください。",
+        "english": "Please leave this paper in water for three hours.",
+        "vocabulary_slugs": [
+          "kono",
+          "kami-paper",
+          "san-v",
+          "jikan",
+          "v-kan-9",
+          "mizu",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "祖父は六年間、アメリカの銀行で働いていました。",
+        "english": "My grandfather worked at a bank in America for six years.",
+        "vocabulary_slugs": [
+          "sofu",
+          "roku-v",
+          "v-nenkan",
+          "v-kan-9",
+          "v-amerika",
+          "ginkou",
+          "hataraku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-deai": {
+    "example_sentences": [
+      {
+        "japanese": "二人の出会いは、病院のエレベーターでした。",
+        "english": "The two of them first met in a hospital elevator.",
+        "vocabulary_slugs": [
+          "v-futari",
+          "v-deai",
+          "byouin",
+          "erebeetaa"
+        ]
+      },
+      {
+        "japanese": "パーティーには、色々な出会いがあります。",
+        "english": "You meet all sorts of people at parties.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "iroiro",
+          "v-deai",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "あの先生との出会いは、一生の思い出です。",
+        "english": "Meeting that teacher is a memory I'll keep all my life.",
+        "vocabulary_slugs": [
+          "ano",
+          "sensei",
+          "v-deai",
+          "v-isshou",
+          "v-omoide"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mouhitotsu": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、もう一つお願いがあります。",
+        "english": "Excuse me, I have one more favor to ask.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-mouhitotsu",
+          "v-onegai",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "靴を入れる箱が、もう一つほしいです。",
+        "english": "I want another box to put shoes in.",
+        "vocabulary_slugs": [
+          "kutsu",
+          "ireru-v",
+          "hako",
+          "v-mouhitotsu"
+        ]
+      },
+      {
+        "japanese": "このデパートには、入口がもう一つあります。",
+        "english": "This department store has another entrance.",
+        "vocabulary_slugs": [
+          "kono",
+          "depaato",
+          "iriguchi",
+          "v-mouhitotsu",
+          "aru"
         ]
       }
     ],

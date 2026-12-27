@@ -88653,6 +88653,130 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "日曜日に、プールで水泳の大会があります。",
+          "english": "There's a swim meet at the pool on Sunday.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "nichiyoubi",
+            "v-puuru",
+            "suiei",
+            "v-taikai",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nichiyoubi",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-puuru",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "suiei",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-taikai",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 15,
+              "end": 19,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "日[にち]曜[よう]日[び]に、プールで水[すい]泳[えい]の大[たい]会[かい]があります。"
+        },
+        {
+          "japanese": "弟はギターの大会に出たことがあります。",
+          "english": "My younger brother has competed in a guitar contest.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "otouto",
+            "gitaa",
+            "v-taikai",
+            "deru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "gitaa",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-taikai",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "deru-v",
+              "start": 9,
+              "end": 11,
+              "surface_form": "出た",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "弟[おとうと]はギターの大[たい]会[かい]に出[で]たことがあります。"
+        },
+        {
+          "japanese": "台風が来ているので、明日の大会はありません。",
+          "english": "A typhoon is on its way, so there's no tournament tomorrow.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "taifuu",
+            "kuru-v",
+            "ashita",
+            "v-taikai",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "taifuu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 3,
+              "end": 5,
+              "surface_form": "来て",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "ashita",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-taikai",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 16,
+              "end": 21,
+              "surface_form": "ありません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "台[たい]風[ふう]が来[き]ているので、明日[あした]の大[たい]会[かい]はありません。"
+        }
+      ],
       "level": 7
     },
     {
@@ -88679,7 +88803,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -88733,88 +88857,85 @@
           "furigana": "兄[あに]は友[とも]達[だち]から借[しゃっ]金[きん]をして、カメラを買[か]いました。"
         },
         {
-          "japanese": "借金があるうちは、新しい服は買わないようにしています。",
-          "english": "While I still have debt, I try not to buy new clothes.",
+          "japanese": "叔父の店には、百万円の借金があります。",
+          "english": "My uncle's shop is a million yen in debt.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "oji",
+            "mise",
+            "hyaku-v",
+            "man-v",
+            "en-money",
             "shakkin",
-            "aru",
-            "atarashii-adj",
-            "fuku",
-            "kau-v"
+            "aru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shakkin",
+              "vocabulary_slug": "oji",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "aru",
+              "vocabulary_slug": "mise",
               "start": 3,
-              "end": 5
+              "end": 4
             },
             {
-              "vocabulary_slug": "atarashii-adj",
-              "start": 9,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "fuku",
-              "start": 12,
+              "vocabulary_slug": "shakkin",
+              "start": 11,
               "end": 13
             },
             {
-              "vocabulary_slug": "kau-v",
+              "vocabulary_slug": "aru",
               "start": 14,
               "end": 18,
-              "surface_form": "買わない",
-              "inflection": "nai"
+              "surface_form": "あります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "借[しゃっ]金[きん]があるうちは、新[あたら]しい服[ふく]は買[か]わないようにしています。"
+          "furigana": "叔父[おじ]の店[みせ]には、百[ひゃく]万[まん]円[えん]の借[しゃっ]金[きん]があります。"
         },
         {
-          "japanese": "借金を返すために、父は夜も働いています。",
-          "english": "My father works nights too, to pay back the debt.",
+          "japanese": "夫に借金があるのを、今朝知りました。",
+          "english": "I found out this morning that my husband is in debt.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "otto",
             "shakkin",
-            "kaesu",
-            "chichi",
-            "yoru",
-            "hataraku"
+            "aru",
+            "v-konchou",
+            "shiru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "shakkin",
+              "vocabulary_slug": "otto",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "kaesu",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "shakkin",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "chichi",
-              "start": 9,
-              "end": 10
+              "vocabulary_slug": "aru",
+              "start": 5,
+              "end": 7
             },
             {
-              "vocabulary_slug": "yoru",
-              "start": 11,
+              "vocabulary_slug": "v-konchou",
+              "start": 10,
               "end": 12
             },
             {
-              "vocabulary_slug": "hataraku",
-              "start": 13,
-              "end": 16,
-              "surface_form": "働いて",
-              "inflection": "te"
+              "vocabulary_slug": "shiru",
+              "start": 12,
+              "end": 17,
+              "surface_form": "知りました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "借[しゃっ]金[きん]を返[かえ]すために、父[ちち]は夜[よる]も働[はたら]いています。"
+          "furigana": "夫[おっと]に借[しゃっ]金[きん]があるのを、今朝[けさ]知[し]りました。"
         }
       ],
       "level": 7
@@ -88845,6 +88966,125 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "市の人口が、今年十万人に達しました。",
+          "english": "The city's population reached a hundred thousand this year.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "shi-city",
+            "v-jinkou",
+            "kotoshi",
+            "juu-v",
+            "man-v",
+            "nin-counter",
+            "v-tassuru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "shi-city",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-jinkou",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kotoshi",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-tassuru",
+              "start": 12,
+              "end": 17,
+              "surface_form": "達しました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "市[し]の人[じん]口[こう]が、今年[ことし]十[じゅう]万[まん]人[にん]に達[たっ]しました。"
+        },
+        {
+          "japanese": "電車の遅れは、二時間に達しました。",
+          "english": "The train delay reached two hours.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "densha",
+            "v-okure",
+            "ni-v",
+            "jikan",
+            "v-tassuru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "densha",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-okure",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-tassuru",
+              "start": 11,
+              "end": 16,
+              "surface_form": "達しました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "電[でん]車[しゃ]の遅[おく]れは、二[に]時[じ]間[かん]に達[たっ]しました。"
+        },
+        {
+          "japanese": "体重が百キロに達してから、兄は毎朝泳いでいます。",
+          "english": "My older brother has been swimming every morning ever since his weight hit a hundred kilos.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "taiju",
+            "hyaku-v",
+            "v-kiro",
+            "v-tassuru",
+            "ani",
+            "maiasa",
+            "oyogu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "taiju",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-tassuru",
+              "start": 7,
+              "end": 10,
+              "surface_form": "達して",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "ani",
+              "start": 13,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "maiasa",
+              "start": 15,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "oyogu",
+              "start": 17,
+              "end": 20,
+              "surface_form": "泳いで",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "体[たい]重[じゅう]が百[ひゃく]キロに達[たっ]してから、兄[あに]は毎[まい]朝[あさ]泳[およ]いでいます。"
+        }
+      ],
       "level": 7
     },
     {
@@ -88895,6 +89135,145 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "彼女は日本語を生かして、ホテルで働いています。",
+          "english": "She puts her Japanese to good use working at a hotel.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kanojo",
+            "nihongo",
+            "v-ikasu",
+            "hoteru",
+            "hataraku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kanojo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-ikasu",
+              "start": 7,
+              "end": 11,
+              "surface_form": "生かして",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "hataraku",
+              "start": 16,
+              "end": 19,
+              "surface_form": "働いて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "彼[かの]女[じょ]は日本[にほん]語[ご]を生[い]かして、ホテルで働[はたら]いています。"
+        },
+        {
+          "japanese": "このテーブルは、木の色を生かして作りました。",
+          "english": "I made this table to bring out the natural color of the wood.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kono",
+            "teeburu",
+            "ki-tree-v",
+            "iro",
+            "v-ikasu",
+            "tsukuru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "teeburu",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "ki-tree-v",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "iro",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-ikasu",
+              "start": 12,
+              "end": 16,
+              "surface_form": "生かして",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 16,
+              "end": 21,
+              "surface_form": "作りました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "このテーブルは、木[き]の色[いろ]を生[い]かして作[つく]りました。"
+        },
+        {
+          "japanese": "大学で学んだ医学を、自分の国で生かしたいです。",
+          "english": "I want to use the medicine I studied at university in my own country.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "daigaku",
+            "v-manabu",
+            "v-igaku",
+            "jibun",
+            "v-kuni",
+            "v-ikasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-manabu",
+              "start": 3,
+              "end": 6,
+              "surface_form": "学んだ",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "v-igaku",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "jibun",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-kuni",
+              "start": 13,
+              "end": 14
+            }
+          ],
+          "furigana": "大[だい]学[がく]で学[まな]んだ医[い]学[がく]を、自[じ]分[ぶん]の国[くに]で生[い]かしたいです。"
+        }
+      ],
       "level": 7
     },
     {
@@ -88926,6 +89305,136 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この物語を書いた作家は、八歳の女の子です。",
+          "english": "The author who wrote this story is an eight-year-old girl.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "v-monogatari",
+            "kaku",
+            "v-sakka",
+            "hachi-v",
+            "sai-age",
+            "onnanoko"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-monogatari",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 5,
+              "end": 8,
+              "surface_form": "書いた",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "v-sakka",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "onnanoko",
+              "start": 15,
+              "end": 18
+            }
+          ],
+          "furigana": "この物[もの]語[がたり]を書[か]いた作[さっ]家[か]は、八[はち]歳[さい]の女[おんな]の子[こ]です。"
+        },
+        {
+          "japanese": "バスで、大好きな作家を見かけました。",
+          "english": "I spotted my favorite author on the bus.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "basu",
+            "v-daisuki",
+            "v-sakka",
+            "v-mikakeru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "basu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-daisuki",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-sakka",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-mikakeru",
+              "start": 11,
+              "end": 17,
+              "surface_form": "見かけました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "バスで、大[だい]好[す]きな作[さっ]家[か]を見[み]かけました。"
+        },
+        {
+          "japanese": "あの作家は、夜に台所で本を書いています。",
+          "english": "That author writes books in the kitchen at night.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ano",
+            "v-sakka",
+            "yoru",
+            "daidokoro",
+            "hon",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-sakka",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "yoru",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "daidokoro",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 13,
+              "end": 16,
+              "surface_form": "書いて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "あの作[さっ]家[か]は、夜[よる]に台[だい]所[どころ]で本[ほん]を書[か]いています。"
+        }
+      ],
       "level": 7
     },
     {
@@ -88962,6 +89471,125 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "今週は、昼ご飯を食べる時間もありません。",
+          "english": "I don't even have time to eat lunch this week.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-kon-2",
+            "konshuu",
+            "hirugohan",
+            "taberu",
+            "jikan",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "konshuu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hirugohan",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "jikan",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 14,
+              "end": 19,
+              "surface_form": "ありません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "今[こん]週[しゅう]は、昼[ひる]ご飯[はん]を食[た]べる時[じ]間[かん]もありません。"
+        },
+        {
+          "japanese": "今月から、新しい部長が来ます。",
+          "english": "A new department manager is starting this month.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kon-2",
+            "kongetsu",
+            "atarashii-adj",
+            "buchou",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kongetsu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "atarashii-adj",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "buchou",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 11,
+              "end": 14,
+              "surface_form": "来ます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "今[こん]月[げつ]から、新[あたら]しい部[ぶ]長[ちょう]が来[き]ます。"
+        },
+        {
+          "japanese": "今晩、おばあさんに電話をかけてください。",
+          "english": "Please give your grandmother a call tonight.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-kon-2",
+            "v-konban",
+            "obaasan",
+            "denwa",
+            "kakeru-call"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-konban",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "obaasan",
+              "start": 3,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "denwa",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "kakeru-call",
+              "start": 12,
+              "end": 15,
+              "surface_form": "かけて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "今[こん]晩[ばん]、おばあさんに電[でん]話[わ]をかけてください。"
+        }
+      ],
       "level": 7
     },
     {
@@ -88995,6 +89623,114 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "お生まれはどちらですか。",
+          "english": "Where were you born?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-umare",
+            "dochira"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-umare",
+              "start": 1,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "dochira",
+              "start": 5,
+              "end": 8
+            }
+          ],
+          "furigana": "お生[う]まれはどちらですか。"
+        },
+        {
+          "japanese": "私のクラスには、五月生まれの子が四人います。",
+          "english": "There are four kids with May birthdays in my class.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "watashi",
+            "v-kurasu",
+            "go-v",
+            "gatsu-month",
+            "v-umare",
+            "v-ko",
+            "v-yonin",
+            "iru-exist"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "watashi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-kurasu",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-umare",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-ko",
+              "start": 14,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "v-yonin",
+              "start": 16,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 18,
+              "end": 21,
+              "surface_form": "います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "私[わたし]のクラスには、五[ご]月[がつ]生[う]まれの子[こ]が四[よ]人[にん]います。"
+        },
+        {
+          "japanese": "社長は、日本生まれのアメリカ人です。",
+          "english": "The company president is an American who was born in Japan.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "shachou",
+            "nihon",
+            "v-umare",
+            "v-amerikajin"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "shachou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nihon",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-umare",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-amerikajin",
+              "start": 10,
+              "end": 15
+            }
+          ],
+          "furigana": "社[しゃ]長[ちょう]は、日本[にほん]生[う]まれのアメリカ人[じん]です。"
+        }
+      ],
       "level": 7
     },
     {
@@ -89040,6 +89776,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "二週間、タバコをやめています。",
+          "english": "I've been off cigarettes for two weeks.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ni-v",
+            "v-shuu-2",
+            "v-kan-9",
+            "v-tabako",
+            "v-yameru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-tabako",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-yameru",
+              "start": 8,
+              "end": 11,
+              "surface_form": "やめて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "二[に]週[しゅう]間[かん]、タバコをやめています。"
+        },
+        {
+          "japanese": "この紙を、三時間水に入れてください。",
+          "english": "Please leave this paper in water for three hours.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kono",
+            "kami-paper",
+            "san-v",
+            "jikan",
+            "v-kan-9",
+            "mizu",
+            "ireru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kami-paper",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "ireru-v",
+              "start": 10,
+              "end": 13,
+              "surface_form": "入れて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "この紙[かみ]を、三[さん]時[じ]間[かん]水[みず]に入[い]れてください。"
+        },
+        {
+          "japanese": "祖父は六年間、アメリカの銀行で働いていました。",
+          "english": "My grandfather worked at a bank in America for six years.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sofu",
+            "roku-v",
+            "v-nenkan",
+            "v-kan-9",
+            "v-amerika",
+            "ginkou",
+            "hataraku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sofu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-amerika",
+              "start": 7,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "ginkou",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "hataraku",
+              "start": 15,
+              "end": 18,
+              "surface_form": "働いて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "祖[そ]父[ふ]は六[ろく]年[ねん]間[かん]、アメリカの銀[ぎん]行[こう]で働[はたら]いていました。"
+        }
+      ],
       "level": 7
     },
     {
@@ -89068,6 +89906,118 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "二人の出会いは、病院のエレベーターでした。",
+          "english": "The two of them first met in a hospital elevator.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-futari",
+            "v-deai",
+            "byouin",
+            "erebeetaa"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-futari",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-deai",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "byouin",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "erebeetaa",
+              "start": 11,
+              "end": 17
+            }
+          ],
+          "furigana": "二人[ふたり]の出[で]会[あ]いは、病[びょう]院[いん]のエレベーターでした。"
+        },
+        {
+          "japanese": "パーティーには、色々な出会いがあります。",
+          "english": "You meet all sorts of people at parties.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-paatii",
+            "iroiro",
+            "v-deai",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-paatii",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "iroiro",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-deai",
+              "start": 11,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 15,
+              "end": 19,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "パーティーには、色[いろ]々[いろ]な出[で]会[あ]いがあります。"
+        },
+        {
+          "japanese": "あの先生との出会いは、一生の思い出です。",
+          "english": "Meeting that teacher is a memory I'll keep all my life.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ano",
+            "sensei",
+            "v-deai",
+            "v-isshou",
+            "v-omoide"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "sensei",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-deai",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-isshou",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-omoide",
+              "start": 14,
+              "end": 17
+            }
+          ],
+          "furigana": "あの先[せん]生[せい]との出[で]会[あ]いは、一[いっ]生[しょう]の思[おも]い出[で]です。"
+        }
+      ],
       "level": 7
     },
     {
@@ -89101,6 +90051,120 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "すみません、もう一つお願いがあります。",
+          "english": "Excuse me, I have one more favor to ask.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "sumimasen",
+            "v-mouhitotsu",
+            "v-onegai",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sumimasen",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-mouhitotsu",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-onegai",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 14,
+              "end": 18,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "すみません、もう一[ひと]つお願[ねが]いがあります。"
+        },
+        {
+          "japanese": "靴を入れる箱が、もう一つほしいです。",
+          "english": "I want another box to put shoes in.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kutsu",
+            "ireru-v",
+            "hako",
+            "v-mouhitotsu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kutsu",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "ireru-v",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "hako",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-mouhitotsu",
+              "start": 8,
+              "end": 12
+            }
+          ],
+          "furigana": "靴[くつ]を入[い]れる箱[はこ]が、もう一[ひと]つほしいです。"
+        },
+        {
+          "japanese": "このデパートには、入口がもう一つあります。",
+          "english": "This department store has another entrance.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "depaato",
+            "iriguchi",
+            "v-mouhitotsu",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "depaato",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "iriguchi",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-mouhitotsu",
+              "start": 12,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 16,
+              "end": 20,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "このデパートには、入[いり]口[ぐち]がもう一[ひと]つあります。"
+        }
+      ],
       "level": 7
     },
     {
