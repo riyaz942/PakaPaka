@@ -17997,20 +17997,24 @@
   "kubi": {
     "example_sentences": [
       {
-        "japanese": "首が寒いです。",
-        "english": "My neck is cold.",
+        "japanese": "今朝から首が痛いので、病院へ行きます。",
+        "english": "My neck has been hurting since this morning, so I'm going to the hospital.",
         "vocabulary_slugs": [
+          "v-konchou",
           "kubi",
-          "samui"
+          "itai",
+          "byouin",
+          "iku-v"
         ]
       },
       {
-        "japanese": "猫の首を見ます。",
-        "english": "I look at the cat's neck.",
+        "japanese": "この動物は首が長いですね。",
+        "english": "This animal has a long neck, doesn't it?",
         "vocabulary_slugs": [
-          "neko",
+          "kono",
+          "doubutsu",
           "kubi",
-          "miru-v"
+          "nagai-adj"
         ]
       },
       {
@@ -18024,9 +18028,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kuchi-v": {
@@ -56993,6 +56997,356 @@
           "v-chou-2",
           "sofu",
           "sobo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okanemochi": {
+    "example_sentences": [
+      {
+        "japanese": "お金持ちの叔父から着物をもらいました。",
+        "english": "I got a kimono from my rich uncle.",
+        "vocabulary_slugs": [
+          "v-okanemochi",
+          "oji",
+          "v-kimono",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "お金持ちではありませんから、バスで帰りましょう。",
+        "english": "We're not rich, so let's take the bus home.",
+        "vocabulary_slugs": [
+          "v-okanemochi",
+          "basu",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "この近所にはお金持ちが多いですね。",
+        "english": "There are a lot of rich people in this neighborhood, aren't there?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kinjo",
+          "v-okanemochi",
+          "ooi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omoidasu": {
+    "example_sentences": [
+      {
+        "japanese": "駅に着いてから、かばんの事を思い出した。",
+        "english": "I only remembered my bag after I got to the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "v-tsuku-2",
+          "kaban",
+          "koto",
+          "v-omoidasu"
+        ]
+      },
+      {
+        "japanese": "毎年、この日に祖母を思い出します。",
+        "english": "Every year on this day, I think of my grandmother.",
+        "vocabulary_slugs": [
+          "mainen",
+          "kono",
+          "hi-sun-v",
+          "sobo",
+          "v-omoidasu"
+        ]
+      },
+      {
+        "japanese": "今すぐ思い出さなくてもいいですよ。",
+        "english": "You don't have to remember it right now.",
+        "vocabulary_slugs": [
+          "v-imasugu",
+          "v-omoidasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omoide": {
+    "example_sentences": [
+      {
+        "japanese": "父は思い出の靴を箱にしまいました。",
+        "english": "My father put away his old shoes, the ones full of memories, in a box.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-omoide",
+          "kutsu",
+          "hako",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "大学の楽しい思い出を話してください。",
+        "english": "Tell me about your fun memories from university.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "tanoshii",
+          "v-omoide",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "そのホテルにはいい思い出がありません。",
+        "english": "I don't have good memories of that hotel.",
+        "vocabulary_slugs": [
+          "sono",
+          "hoteru",
+          "ii",
+          "v-omoide",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omoitsuku": {
+    "example_sentences": [
+      {
+        "japanese": "ペットのいい名前を思いつきましたか。",
+        "english": "Have you thought of a good name for your pet?",
+        "vocabulary_slugs": [
+          "v-petto",
+          "ii",
+          "namae",
+          "v-omoitsuku"
+        ]
+      },
+      {
+        "japanese": "何も思いつかないので、お茶を飲みましょう。",
+        "english": "I can't think of anything, so let's have some tea.",
+        "vocabulary_slugs": [
+          "nani-mo",
+          "v-omoitsuku",
+          "ocha",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "弟は毎日変な事を思いつく。",
+        "english": "My little brother comes up with something weird every day.",
+        "vocabulary_slugs": [
+          "otouto",
+          "mainichi",
+          "v-hen-2",
+          "koto",
+          "v-omoitsuku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omoi": {
+    "example_sentences": [
+      {
+        "japanese": "彼女への思いを手紙に書きました。",
+        "english": "I put my feelings for her into a letter.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-omoi",
+          "tegami",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "みんなの思いは一つです。",
+        "english": "We're all thinking the same thing.",
+        "vocabulary_slugs": [
+          "minna",
+          "v-omoi",
+          "hitotsu"
+        ]
+      },
+      {
+        "japanese": "社長に私たちの思いを話しましょう。",
+        "english": "Let's tell the company president what we think.",
+        "vocabulary_slugs": [
+          "shachou",
+          "watashitachi",
+          "v-omoi",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-norimono": {
+    "example_sentences": [
+      {
+        "japanese": "男の子は毎晩、乗り物の本を読みます。",
+        "english": "The boy reads his book about vehicles every night.",
+        "vocabulary_slugs": [
+          "otokonoko",
+          "maiban",
+          "v-norimono",
+          "hon",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "会社までどんな乗り物で行きますか。",
+        "english": "What kind of transport do you take to work?",
+        "vocabulary_slugs": [
+          "kaisha",
+          "donna",
+          "v-norimono",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "あの小さな乗り物は電気で動きます。",
+        "english": "That little vehicle over there runs on electricity.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-chiisana",
+          "v-norimono",
+          "denki",
+          "ugoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-noseru": {
+    "example_sentences": [
+      {
+        "japanese": "お子さんは後ろに乗せてくださいね。",
+        "english": "Please put your child in the back, okay?",
+        "vocabulary_slugs": [
+          "v-okosan",
+          "ushiro",
+          "v-noseru"
+        ]
+      },
+      {
+        "japanese": "昨夜、友達を病院まで乗せました。",
+        "english": "Last night I gave a friend a ride to the hospital.",
+        "vocabulary_slugs": [
+          "v-yuube",
+          "tomodachi",
+          "byouin",
+          "v-noseru"
+        ]
+      },
+      {
+        "japanese": "ペットをバスに乗せてもいいですか。",
+        "english": "Is it okay to bring my pet on the bus?",
+        "vocabulary_slugs": [
+          "v-petto",
+          "basu",
+          "v-noseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okoru": {
+    "example_sentences": [
+      {
+        "japanese": "エレベーターで変な事が起こった。",
+        "english": "Something strange happened in the elevator.",
+        "vocabulary_slugs": [
+          "erebeetaa",
+          "v-hen-2",
+          "koto",
+          "v-okoru"
+        ]
+      },
+      {
+        "japanese": "外で何が起こっているんですか。",
+        "english": "What's going on outside?",
+        "vocabulary_slugs": [
+          "soto",
+          "nani",
+          "v-okoru"
+        ]
+      },
+      {
+        "japanese": "こんな間違いは毎週起こります。",
+        "english": "This kind of mistake happens every week.",
+        "vocabulary_slugs": [
+          "konna",
+          "v-machigai",
+          "maishuu",
+          "v-okoru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okosu": {
+    "example_sentences": [
+      {
+        "japanese": "明日、六時に起こしてください。",
+        "english": "Please wake me up at six tomorrow.",
+        "vocabulary_slugs": [
+          "ashita",
+          "roku-v",
+          "ji-oclock",
+          "v-okosu"
+        ]
+      },
+      {
+        "japanese": "うるさいですよ。赤ちゃんを起こさないでください。",
+        "english": "You're being noisy. Please don't wake the baby.",
+        "vocabulary_slugs": [
+          "v-urusai",
+          "akachan",
+          "v-okosu"
+        ]
+      },
+      {
+        "japanese": "タバコの火が火事を起こしました。",
+        "english": "A lit cigarette caused the fire.",
+        "vocabulary_slugs": [
+          "v-tabako",
+          "v-hi",
+          "v-kaji-2",
+          "v-okosu"
         ]
       }
     ],

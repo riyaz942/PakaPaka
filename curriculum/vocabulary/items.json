@@ -74140,6 +74140,101 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "お金持ちの叔父から着物をもらいました。",
+          "english": "I got a kimono from my rich uncle.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-okanemochi",
+            "oji",
+            "v-kimono",
+            "morau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-okanemochi",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "oji",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-kimono",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "morau",
+              "start": 12,
+              "end": 18,
+              "surface_form": "もらいました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "お金[かね]持[も]ちの叔父[おじ]から着[き]物[もの]をもらいました。"
+        },
+        {
+          "japanese": "お金持ちではありませんから、バスで帰りましょう。",
+          "english": "We're not rich, so let's take the bus home.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-okanemochi",
+            "basu",
+            "kaeru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-okanemochi",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "basu",
+              "start": 14,
+              "end": 16
+            }
+          ],
+          "furigana": "お金[かね]持[も]ちではありませんから、バスで帰[かえ]りましょう。"
+        },
+        {
+          "japanese": "この近所にはお金持ちが多いですね。",
+          "english": "There are a lot of rich people in this neighborhood, aren't there?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "v-kinjo",
+            "v-okanemochi",
+            "ooi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kinjo",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-okanemochi",
+              "start": 6,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "ooi",
+              "start": 11,
+              "end": 13
+            }
+          ],
+          "furigana": "この近[きん]所[じょ]にはお金[かね]持[も]ちが多[おお]いですね。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74168,6 +74263,118 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "駅に着いてから、かばんの事を思い出した。",
+          "english": "I only remembered my bag after I got to the station.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "eki",
+            "v-tsuku-2",
+            "kaban",
+            "koto",
+            "v-omoidasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "eki",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 2,
+              "end": 5,
+              "surface_form": "着いて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "kaban",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "koto",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-omoidasu",
+              "start": 14,
+              "end": 19,
+              "surface_form": "思い出した",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "駅[えき]に着[つ]いてから、かばんの事[こと]を思[おも]い出[だ]した。"
+        },
+        {
+          "japanese": "毎年、この日に祖母を思い出します。",
+          "english": "Every year on this day, I think of my grandmother.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "mainen",
+            "kono",
+            "hi-sun-v",
+            "sobo",
+            "v-omoidasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "mainen",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kono",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "hi-sun-v",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "sobo",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-omoidasu",
+              "start": 10,
+              "end": 16,
+              "surface_form": "思い出します",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "毎[まい]年[ねん]、この日[ひ]に祖[そ]母[ぼ]を思[おも]い出[だ]します。"
+        },
+        {
+          "japanese": "今すぐ思い出さなくてもいいですよ。",
+          "english": "You don't have to remember it right now.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-imasugu",
+            "v-omoidasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-imasugu",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-omoidasu",
+              "start": 3,
+              "end": 10,
+              "surface_form": "思い出さなくて",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "今[いま]すぐ思[おも]い出[だ]さなくてもいいですよ。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74203,6 +74410,128 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "父は思い出の靴を箱にしまいました。",
+          "english": "My father put away his old shoes, the ones full of memories, in a box.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "chichi",
+            "v-omoide",
+            "kutsu",
+            "hako",
+            "v-shimau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "chichi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-omoide",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "kutsu",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "hako",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-shimau",
+              "start": 10,
+              "end": 16,
+              "surface_form": "しまいました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "父[ちち]は思[おも]い出[で]の靴[くつ]を箱[はこ]にしまいました。"
+        },
+        {
+          "japanese": "大学の楽しい思い出を話してください。",
+          "english": "Tell me about your fun memories from university.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "daigaku",
+            "tanoshii",
+            "v-omoide",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "tanoshii",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-omoide",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 10,
+              "end": 13,
+              "surface_form": "話して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "大[だい]学[がく]の楽[たの]しい思[おも]い出[で]を話[はな]してください。"
+        },
+        {
+          "japanese": "そのホテルにはいい思い出がありません。",
+          "english": "I don't have good memories of that hotel.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sono",
+            "hoteru",
+            "ii",
+            "v-omoide",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hoteru",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-omoide",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 13,
+              "end": 18,
+              "surface_form": "ありません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "そのホテルにはいい思[おも]い出[で]がありません。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74241,6 +74570,115 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "ペットのいい名前を思いつきましたか。",
+          "english": "Have you thought of a good name for your pet?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-petto",
+            "ii",
+            "namae",
+            "v-omoitsuku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-petto",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "namae",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-omoitsuku",
+              "start": 9,
+              "end": 16,
+              "surface_form": "思いつきました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "ペットのいい名[な]前[まえ]を思[おも]いつきましたか。"
+        },
+        {
+          "japanese": "何も思いつかないので、お茶を飲みましょう。",
+          "english": "I can't think of anything, so let's have some tea.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "nani-mo",
+            "v-omoitsuku",
+            "ocha",
+            "nomu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nani-mo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-omoitsuku",
+              "start": 2,
+              "end": 8,
+              "surface_form": "思いつかない",
+              "inflection": "nai"
+            },
+            {
+              "vocabulary_slug": "ocha",
+              "start": 11,
+              "end": 13
+            }
+          ],
+          "furigana": "何[なに]も思[おも]いつかないので、お茶[ちゃ]を飲[の]みましょう。"
+        },
+        {
+          "japanese": "弟は毎日変な事を思いつく。",
+          "english": "My little brother comes up with something weird every day.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "otouto",
+            "mainichi",
+            "v-hen-2",
+            "koto",
+            "v-omoitsuku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "mainichi",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-hen-2",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "koto",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-omoitsuku",
+              "start": 8,
+              "end": 12
+            }
+          ],
+          "furigana": "弟[おとうと]は毎[まい]日[にち]変[へん]な事[こと]を思[おも]いつく。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74270,6 +74708,101 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "彼女への思いを手紙に書きました。",
+          "english": "I put my feelings for her into a letter.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kanojo",
+            "v-omoi",
+            "tegami",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kanojo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-omoi",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "tegami",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 10,
+              "end": 15,
+              "surface_form": "書きました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "彼[かの]女[じょ]への思[おも]いを手[て]紙[がみ]に書[か]きました。"
+        },
+        {
+          "japanese": "みんなの思いは一つです。",
+          "english": "We're all thinking the same thing.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "minna",
+            "v-omoi",
+            "hitotsu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "minna",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-omoi",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "hitotsu",
+              "start": 7,
+              "end": 9
+            }
+          ],
+          "furigana": "みんなの思[おも]いは一[ひと]つです。"
+        },
+        {
+          "japanese": "社長に私たちの思いを話しましょう。",
+          "english": "Let's tell the company president what we think.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "shachou",
+            "watashitachi",
+            "v-omoi",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "shachou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "watashitachi",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-omoi",
+              "start": 7,
+              "end": 9
+            }
+          ],
+          "furigana": "社[しゃ]長[ちょう]に私[わたし]たちの思[おも]いを話[はな]しましょう。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74301,6 +74834,128 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "男の子は毎晩、乗り物の本を読みます。",
+          "english": "The boy reads his book about vehicles every night.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "otokonoko",
+            "maiban",
+            "v-norimono",
+            "hon",
+            "yomu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otokonoko",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "maiban",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-norimono",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "yomu",
+              "start": 13,
+              "end": 17,
+              "surface_form": "読みます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "男[おとこ]の子[こ]は毎[まい]晩[ばん]、乗[の]り物[もの]の本[ほん]を読[よ]みます。"
+        },
+        {
+          "japanese": "会社までどんな乗り物で行きますか。",
+          "english": "What kind of transport do you take to work?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kaisha",
+            "donna",
+            "v-norimono",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kaisha",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "donna",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-norimono",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 11,
+              "end": 15,
+              "surface_form": "行きます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "会[かい]社[しゃ]までどんな乗[の]り物[もの]で行[い]きますか。"
+        },
+        {
+          "japanese": "あの小さな乗り物は電気で動きます。",
+          "english": "That little vehicle over there runs on electricity.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ano",
+            "v-chiisana",
+            "v-norimono",
+            "denki",
+            "ugoku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-chiisana",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-norimono",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "denki",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "ugoku",
+              "start": 12,
+              "end": 16,
+              "surface_form": "動きます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "あの小[ちい]さな乗[の]り物[もの]は電[でん]気[き]で動[うご]きます。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74355,6 +75010,104 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "お子さんは後ろに乗せてくださいね。",
+          "english": "Please put your child in the back, okay?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-okosan",
+            "ushiro",
+            "v-noseru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-okosan",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "ushiro",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-noseru",
+              "start": 8,
+              "end": 11,
+              "surface_form": "乗せて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "お子[こ]さんは後[うし]ろに乗[の]せてくださいね。"
+        },
+        {
+          "japanese": "昨夜、友達を病院まで乗せました。",
+          "english": "Last night I gave a friend a ride to the hospital.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-yuube",
+            "tomodachi",
+            "byouin",
+            "v-noseru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-yuube",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "tomodachi",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "byouin",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-noseru",
+              "start": 10,
+              "end": 15,
+              "surface_form": "乗せました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "昨夜[ゆうべ]、友[とも]達[だち]を病[びょう]院[いん]まで乗[の]せました。"
+        },
+        {
+          "japanese": "ペットをバスに乗せてもいいですか。",
+          "english": "Is it okay to bring my pet on the bus?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-petto",
+            "basu",
+            "v-noseru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-petto",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "basu",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-noseru",
+              "start": 7,
+              "end": 10,
+              "surface_form": "乗せて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "ペットをバスに乗[の]せてもいいですか。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74382,60 +75135,84 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "首が寒いです。",
-          "english": "My neck is cold.",
+          "japanese": "今朝から首が痛いので、病院へ行きます。",
+          "english": "My neck has been hurting since this morning, so I'm going to the hospital.",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "v-konchou",
             "kubi",
-            "samui"
+            "itai",
+            "byouin",
+            "iku-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kubi",
+              "vocabulary_slug": "v-konchou",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "samui",
-              "start": 2,
-              "end": 4
-            }
-          ],
-          "furigana": "首[くび]が寒[さむ]いです。"
-        },
-        {
-          "japanese": "猫の首を見ます。",
-          "english": "I look at the cat's neck.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "neko",
-            "kubi",
-            "miru-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "neko",
-              "start": 0,
-              "end": 1
+              "end": 2
             },
             {
               "vocabulary_slug": "kubi",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "miru-v",
               "start": 4,
-              "end": 7,
-              "surface_form": "見ます",
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "itai",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "byouin",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 14,
+              "end": 18,
+              "surface_form": "行きます",
               "inflection": "masu"
             }
           ],
-          "furigana": "猫[ねこ]の首[くび]を見[み]ます。"
+          "furigana": "今朝[けさ]から首[くび]が痛[いた]いので、病[びょう]院[いん]へ行[い]きます。"
+        },
+        {
+          "japanese": "この動物は首が長いですね。",
+          "english": "This animal has a long neck, doesn't it?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kono",
+            "doubutsu",
+            "kubi",
+            "nagai-adj"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "doubutsu",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kubi",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "nagai-adj",
+              "start": 7,
+              "end": 9
+            }
+          ],
+          "furigana": "この動[どう]物[ぶつ]は首[くび]が長[なが]いですね。"
         },
         {
           "japanese": "赤ちゃんの首はここです。",
@@ -74496,6 +75273,110 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "エレベーターで変な事が起こった。",
+          "english": "Something strange happened in the elevator.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "erebeetaa",
+            "v-hen-2",
+            "koto",
+            "v-okoru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "erebeetaa",
+              "start": 0,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-hen-2",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "koto",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-okoru",
+              "start": 11,
+              "end": 15,
+              "surface_form": "起こった",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "エレベーターで変[へん]な事[こと]が起[お]こった。"
+        },
+        {
+          "japanese": "外で何が起こっているんですか。",
+          "english": "What's going on outside?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "soto",
+            "nani",
+            "v-okoru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "soto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "nani",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-okoru",
+              "start": 4,
+              "end": 8,
+              "surface_form": "起こって",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "外[そと]で何[なに]が起[お]こっているんですか。"
+        },
+        {
+          "japanese": "こんな間違いは毎週起こります。",
+          "english": "This kind of mistake happens every week.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "konna",
+            "v-machigai",
+            "maishuu",
+            "v-okoru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "konna",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-machigai",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "maishuu",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-okoru",
+              "start": 9,
+              "end": 14,
+              "surface_form": "起こります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "こんな間[ま]違[ちが]いは毎[まい]週[しゅう]起[お]こります。"
+        }
+      ],
       "level": 6
     },
     {
@@ -74546,6 +75427,100 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "明日、六時に起こしてください。",
+          "english": "Please wake me up at six tomorrow.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ashita",
+            "roku-v",
+            "ji-oclock",
+            "v-okosu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ashita",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-okosu",
+              "start": 6,
+              "end": 10,
+              "surface_form": "起こして",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "明日[あした]、六[ろく]時[じ]に起[お]こしてください。"
+        },
+        {
+          "japanese": "うるさいですよ。赤ちゃんを起こさないでください。",
+          "english": "You're being noisy. Please don't wake the baby.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-urusai",
+            "akachan",
+            "v-okosu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-urusai",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "akachan",
+              "start": 8,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-okosu",
+              "start": 13,
+              "end": 19,
+              "surface_form": "起こさないで",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "うるさいですよ。赤[あか]ちゃんを起[お]こさないでください。"
+        },
+        {
+          "japanese": "タバコの火が火事を起こしました。",
+          "english": "A lit cigarette caused the fire.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-tabako",
+            "v-hi",
+            "v-kaji-2",
+            "v-okosu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-tabako",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-hi",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-kaji-2",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-okosu",
+              "start": 9,
+              "end": 15,
+              "surface_form": "起こしました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "タバコの火[ひ]が火[か]事[じ]を起[お]こしました。"
+        }
+      ],
       "level": 6
     },
     {
