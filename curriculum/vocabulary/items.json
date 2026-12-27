@@ -198724,112 +198724,121 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "校長が下したのは、まさかの「大会中止」でした。",
-          "english": "To everyone's surprise, the principal called off the tournament.",
+          "japanese": "長い会議の後、部長が下した答えは「計画中止」でした。",
+          "english": "After a long meeting, the department head handed down the final answer: the plan was canceled.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "v-kouchou-2",
+            "nagai-adj",
+            "kaigi",
+            "v-ato",
+            "buchou",
             "v-kudasu",
-            "masaka",
-            "v-taikai",
+            "kotae",
+            "keikaku",
             "v-chuushi"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-kouchou-2",
+              "vocabulary_slug": "nagai-adj",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-kudasu",
-              "start": 3,
-              "end": 6,
-              "surface_form": "下した",
-              "inflection": "ta"
+              "vocabulary_slug": "kaigi",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "masaka",
-              "start": 9,
-              "end": 12
+              "vocabulary_slug": "v-ato",
+              "start": 5,
+              "end": 6
             },
             {
-              "vocabulary_slug": "v-taikai",
-              "start": 14,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "v-chuushi",
-              "start": 16,
-              "end": 18
-            }
-          ],
-          "furigana": "校[こう]長[ちょう]が下[くだ]したのは、まさかの「大[たい]会[かい]中[ちゅう]止[し]」でした。"
-        },
-        {
-          "japanese": "社長が下した「計画中止」に、部下たちはびっくりしました。",
-          "english": "The president's order to scrap the plan stunned the team.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "shachou",
-            "v-kudasu",
-            "keikaku",
-            "v-chuushi",
-            "v-buka",
-            "v-tachi-2",
-            "bikkuri-suru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "shachou",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "v-kudasu",
-              "start": 3,
-              "end": 6,
-              "surface_form": "下した",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "keikaku",
+              "vocabulary_slug": "buchou",
               "start": 7,
               "end": 9
             },
             {
+              "vocabulary_slug": "v-kudasu",
+              "start": 10,
+              "end": 13,
+              "surface_form": "下した",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "kotae",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "keikaku",
+              "start": 17,
+              "end": 19
+            },
+            {
               "vocabulary_slug": "v-chuushi",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "v-buka",
-              "start": 14,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "bikkuri-suru",
               "start": 19,
-              "end": 27,
-              "surface_form": "びっくりしました",
-              "inflection": "masu"
+              "end": 21
             }
           ],
-          "furigana": "社[しゃ]長[ちょう]が下[くだ]した「計[けい]画[かく]中[ちゅう]止[し]」に、部[ぶ]下[か]たちはびっくりしました。"
+          "furigana": "長[なが]い会[かい]議[ぎ]の後[あと]、部[ぶ]長[ちょう]が下[くだ]した答[こた]えは「計[けい]画[かく]中[ちゅう]止[し]」でした。"
         },
         {
-          "japanese": "最後に医者が下したのは、「ただの風邪」でした。",
-          "english": "In the end, the doctor's verdict was \"just a cold.\"",
+          "japanese": "市長は、まだ最終的な答えを下していません。",
+          "english": "The mayor has not given a final decision yet.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-shichou",
+            "mada",
+            "v-saishuu",
+            "kotae",
+            "v-kudasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-shichou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mada",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-saishuu",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kotae",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-kudasu",
+              "start": 13,
+              "end": 16,
+              "surface_form": "下して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "市[し]長[ちょう]は、まだ最[さい]終[しゅう]的[てき]な答[こた]えを下[くだ]していません。"
+        },
+        {
+          "japanese": "最後に答えを下すのは、医者ではなく本人です。",
+          "english": "In the end, it is the patient, not the doctor, who makes the decision.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "saigo",
-            "isha",
+            "kotae",
             "v-kudasu",
-            "v-tada",
-            "kaze-cold"
+            "isha",
+            "v-honnin"
           ],
           "word_spans": [
             {
@@ -198838,29 +198847,27 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "isha",
+              "vocabulary_slug": "kotae",
               "start": 3,
               "end": 5
             },
             {
               "vocabulary_slug": "v-kudasu",
               "start": 6,
-              "end": 9,
-              "surface_form": "下した",
-              "inflection": "ta"
+              "end": 8
             },
             {
-              "vocabulary_slug": "v-tada",
-              "start": 13,
-              "end": 15
+              "vocabulary_slug": "isha",
+              "start": 11,
+              "end": 13
             },
             {
-              "vocabulary_slug": "kaze-cold",
-              "start": 16,
-              "end": 18
+              "vocabulary_slug": "v-honnin",
+              "start": 17,
+              "end": 19
             }
           ],
-          "furigana": "最[さい]後[ご]に医[い]者[しゃ]が下[くだ]したのは、「ただの風邪[かぜ]」でした。"
+          "furigana": "最[さい]後[ご]に答[こた]えを下[くだ]すのは、医[い]者[しゃ]ではなく本[ほん]人[にん]です。"
         }
       ],
       "level": 12
