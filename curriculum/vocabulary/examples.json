@@ -25478,39 +25478,40 @@
   "okureru": {
     "example_sentences": [
       {
-        "japanese": "今日、学校に遅れました。",
-        "english": "I was late for school today.",
+        "japanese": "今朝、電車が一時間遅れました。",
+        "english": "The train was an hour late this morning.",
         "vocabulary_slugs": [
-          "kyou",
-          "gakkou-v",
+          "v-konchou",
+          "densha",
+          "ichi-v",
+          "jikan",
           "okureru"
         ]
       },
       {
-        "japanese": "彼はいつも会議に遅れる。",
-        "english": "He is always late for meetings.",
+        "japanese": "ちょっと遅れるから、先に食べていてください。",
+        "english": "I'll be a little late, so please start eating without me.",
         "vocabulary_slugs": [
-          "kare",
-          "itsu",
-          "kaigi",
-          "okureru"
-        ]
-      },
-      {
-        "japanese": "バスが遅れて、駅で待ちました。",
-        "english": "The bus was late, so I waited at the station.",
-        "vocabulary_slugs": [
-          "basu",
+          "chotto",
           "okureru",
-          "eki",
-          "matsu"
+          "v-sakini",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "歯医者の時間に遅れてはいけませんよ。",
+        "english": "You mustn't be late for your dentist appointment.",
+        "vocabulary_slugs": [
+          "v-haisha-2",
+          "jikan",
+          "okureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "okuru": {
@@ -26911,29 +26912,30 @@
         ]
       },
       {
-        "japanese": "親は子供の名前を考えます。",
-        "english": "Parents think about their child's name.",
+        "japanese": "この紙に親の名前を書いてください。",
+        "english": "Please write your parent's name on this paper.",
         "vocabulary_slugs": [
+          "kono",
+          "kami-paper",
           "oya",
-          "kodomo-v",
           "namae",
-          "kangaeru"
+          "kaku"
         ]
       },
       {
-        "japanese": "親と一緒に旅行しました。",
-        "english": "I traveled together with my parent.",
+        "japanese": "親も人間ですから、間違えますよ。",
+        "english": "Parents are human too, so they make mistakes.",
         "vocabulary_slugs": [
           "oya",
-          "v-issho",
-          "ryokou-suru"
+          "v-ningen",
+          "machigaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oyasuminasai": {
@@ -39567,14 +39569,12 @@
   "nyuuin-suru": {
     "example_sentences": [
       {
-        "japanese": "弟は自転車から落ちて、一週間入院した。",
-        "english": "My little brother fell off his bike and spent a week in the hospital.",
+        "japanese": "祖母は来週の火曜日に入院します。",
+        "english": "My grandmother is going into the hospital next Tuesday.",
         "vocabulary_slugs": [
-          "otouto",
-          "jitensha",
-          "ochiru",
-          "ichi-v",
-          "shuukan",
+          "sobo",
+          "raishuu",
+          "kayoubi",
           "nyuuin-suru"
         ]
       },
@@ -39590,19 +39590,20 @@
         ]
       },
       {
-        "japanese": "入院するなら、何を持って行けばいいですか。",
-        "english": "If I'm going into the hospital, what should I bring?",
+        "japanese": "大した病気ではありませんから、入院しなくてもいいですよ。",
+        "english": "It's nothing serious, so you don't have to stay in the hospital.",
         "vocabulary_slugs": [
+          "v-taishita",
+          "byouki",
           "nyuuin-suru",
-          "nani",
-          "motteiku"
+          "ii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taiin-suru": {
@@ -57347,6 +57348,299 @@
           "v-hi",
           "v-kaji-2",
           "v-okosu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kidou-3": {
+    "example_sentences": [
+      {
+        "japanese": "このパソコンは起動が遅いですね。",
+        "english": "This computer is slow to start up, isn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "pasokon",
+          "v-kidou-3",
+          "osoi"
+        ]
+      },
+      {
+        "japanese": "昨日からカメラが起動しません。",
+        "english": "The camera hasn't started up since yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "kamera",
+          "v-kidou-3",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "会社でパソコンを起動してから、コーヒーを飲みます。",
+        "english": "At the office, I start up my computer and then have a coffee.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "pasokon",
+          "v-kidou-3",
+          "suru",
+          "koohii",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kari-2": {
+    "example_sentences": [
+      {
+        "japanese": "兄に千円の借りがあります。",
+        "english": "I owe my older brother a thousand yen.",
+        "vocabulary_slugs": [
+          "ani",
+          "sen-v",
+          "en-money",
+          "v-kari-2",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "君に一つ借りができたね。",
+        "english": "Looks like I owe you one now.",
+        "vocabulary_slugs": [
+          "kimi",
+          "hitotsu",
+          "v-kari-2",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "昼ご飯、ありがとう。これで借りはなしですね。",
+        "english": "Thanks for lunch. That makes us even.",
+        "vocabulary_slugs": [
+          "hirugohan",
+          "arigatou",
+          "kore",
+          "v-kari-2",
+          "v-nashi-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hahaoya": {
+    "example_sentences": [
+      {
+        "japanese": "この動物の赤ちゃんは、ずっと母親のそばにいます。",
+        "english": "The babies of this animal stay by their mother's side the whole time.",
+        "vocabulary_slugs": [
+          "kono",
+          "doubutsu",
+          "akachan",
+          "v-zutto",
+          "v-hahaoya",
+          "v-soba",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "母親たちが入口で先生と話しています。",
+        "english": "The mothers are talking with the teacher at the entrance.",
+        "vocabulary_slugs": [
+          "v-hahaoya",
+          "v-tachi-2",
+          "iriguchi",
+          "sensei",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "男の子は台所で母親に手紙を読みました。",
+        "english": "In the kitchen, the boy read the letter to his mother.",
+        "vocabulary_slugs": [
+          "otokonoko",
+          "daidokoro",
+          "v-hahaoya",
+          "tegami",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shinyuu": {
+    "example_sentences": [
+      {
+        "japanese": "来年、親友がアメリカへ行きます。",
+        "english": "My best friend is going to America next year.",
+        "vocabulary_slugs": [
+          "rainen",
+          "v-shinyuu",
+          "v-amerika",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "僕たちは大学で出会ってから、ずっと親友です。",
+        "english": "We've been best friends ever since we met in college.",
+        "vocabulary_slugs": [
+          "v-bokutachi",
+          "daigaku",
+          "v-deau",
+          "v-zutto",
+          "v-shinyuu"
+        ]
+      },
+      {
+        "japanese": "このカップは大切です。親友からもらいました。",
+        "english": "This cup is precious to me. I got it from my best friend.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kappu",
+          "taisetsu",
+          "v-shinyuu",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shitashii": {
+    "example_sentences": [
+      {
+        "japanese": "部長と社長は親しいですか。",
+        "english": "Are the department manager and the company president close?",
+        "vocabulary_slugs": [
+          "buchou",
+          "shachou",
+          "v-shitashii"
+        ]
+      },
+      {
+        "japanese": "私は近所のおばあさんと親しいです。",
+        "english": "I'm good friends with an old lady in my neighborhood.",
+        "vocabulary_slugs": [
+          "watashi",
+          "v-kinjo",
+          "obaasan",
+          "v-shitashii"
+        ]
+      },
+      {
+        "japanese": "金曜日の夜、うちで親しい人たちとパーティーをします。",
+        "english": "On Friday night I'm having a party at my place with people I'm close to.",
+        "vocabulary_slugs": [
+          "kinyoubi",
+          "yoru",
+          "uchi",
+          "v-shitashii",
+          "v-hitotachi",
+          "v-paatii",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-itami": {
+    "example_sentences": [
+      {
+        "japanese": "いつから痛みがありますか。",
+        "english": "How long have you had the pain?",
+        "vocabulary_slugs": [
+          "itsu",
+          "v-itami",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "首の痛みがひどいので、今日はプールへ行きません。",
+        "english": "My neck pain is really bad, so I'm not going to the pool today.",
+        "vocabulary_slugs": [
+          "kubi",
+          "v-itami",
+          "v-hidoi",
+          "kyou",
+          "v-puuru",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "歯の痛みに気づいて、すぐに歯医者へ行きました。",
+        "english": "I noticed a pain in my tooth and went straight to the dentist.",
+        "vocabulary_slugs": [
+          "ha-tooth",
+          "v-itami",
+          "v-kizuku",
+          "v-suguni",
+          "v-haisha-2",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chichioya": {
+    "example_sentences": [
+      {
+        "japanese": "青いシャツの男の人が、あの子の父親です。",
+        "english": "The man in the blue shirt is that child's father.",
+        "vocabulary_slugs": [
+          "aoi",
+          "shatsu",
+          "otokonohito",
+          "v-anoko",
+          "v-chichioya"
+        ]
+      },
+      {
+        "japanese": "彼女は毎月、父親と食事をしています。",
+        "english": "She has a meal with her father every month.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "maitsuki",
+          "v-chichioya",
+          "shokuji",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "友達の父親は、駅の近くで店をやっています。",
+        "english": "My friend's father runs a shop near the station.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "v-chichioya",
+          "eki",
+          "chikaku",
+          "mise",
+          "v-yaru"
         ]
       }
     ],
