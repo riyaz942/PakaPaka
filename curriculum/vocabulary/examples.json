@@ -13635,19 +13635,20 @@
         ]
       },
       {
-        "japanese": "考える時間が欲しい。",
-        "english": "I want some time to think.",
+        "japanese": "買う前に、一晩考えてもいいですか。",
+        "english": "Can I think it over for a night before I buy it?",
         "vocabulary_slugs": [
-          "kangaeru",
-          "jikan",
-          "hoshii"
+          "kau-v",
+          "mae",
+          "v-hitoban",
+          "kangaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kanji-word": {
@@ -30380,45 +30381,43 @@
   "shiraseru": {
     "example_sentences": [
       {
-        "japanese": "会議の場所が変わったことを、みんなに知らせるのを忘れた。",
-        "english": "I forgot to tell everyone that the meeting place had changed.",
+        "japanese": "電車が遅れているので、会社に電話で知らせる。",
+        "english": "The train is running late, so I'm calling the office to let them know.",
         "vocabulary_slugs": [
-          "kaigi",
-          "basho",
-          "kawaru",
-          "koto",
-          "minna",
-          "shiraseru",
-          "wasureru"
+          "densha",
+          "okureru",
+          "kaisha",
+          "denwa",
+          "shiraseru"
         ]
       },
       {
-        "japanese": "赤ちゃんが生まれたら、姉は電話で知らせると言っていた。",
-        "english": "My older sister said she'd call to let us know when the baby is born.",
+        "japanese": "赤ちゃんが生まれました。おばあさんにも知らせましょう。",
+        "english": "The baby's been born! Let's tell Grandma too.",
         "vocabulary_slugs": [
           "akachan",
           "umareru",
-          "ane",
-          "denwa",
-          "shiraseru",
-          "iu-v"
+          "obaasan",
+          "shiraseru"
         ]
       },
       {
-        "japanese": "授業に遅れるときは、先生に知らせるほうがいいですよ。",
-        "english": "If you're going to be late for class, you should let your teacher know.",
+        "japanese": "火事を知らせる前に、みんなで外に出ました。",
+        "english": "Before reporting the fire, we all went outside.",
         "vocabulary_slugs": [
-          "jugyou",
-          "okureru",
-          "sensei",
-          "shiraseru"
+          "v-kaji-2",
+          "shiraseru",
+          "mae",
+          "minna",
+          "soto",
+          "deru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shiro-color": {
@@ -41181,42 +41180,44 @@
   "dengon": {
     "example_sentences": [
       {
-        "japanese": "田中さんから「少し遅れる」という伝言がありました。",
-        "english": "There was a message from Tanaka-san saying he'd be a little late.",
+        "japanese": "先生から伝言がありますよ。",
+        "english": "There's a message for you from your teacher.",
         "vocabulary_slugs": [
-          "sukoshi",
-          "okureru",
+          "sensei",
           "dengon",
           "aru"
         ]
       },
       {
-        "japanese": "先生がいなかったので、他の先生に伝言を頼みました。",
-        "english": "My teacher wasn't there, so I asked another teacher to pass on a message.",
+        "japanese": "弟が伝言を間違えたので、父は違う駅で待っていた。",
+        "english": "My little brother got the message wrong, so Dad was waiting at a different station.",
         "vocabulary_slugs": [
-          "sensei",
-          "iru-exist",
-          "hoka",
+          "otouto",
           "dengon",
-          "tanomu"
+          "machigaeru",
+          "chichi",
+          "v-chigau",
+          "eki",
+          "matsu"
         ]
       },
       {
-        "japanese": "奥さんからの伝言を、ご主人に伝えるのを忘れてしまいました。",
-        "english": "I forgot to pass his wife's message on to him.",
+        "japanese": "ホテルに着いた後で、叔母の伝言を聞きました。",
+        "english": "I listened to my aunt's message after I got to the hotel.",
         "vocabulary_slugs": [
-          "okusan",
+          "hoteru",
+          "v-tsuku-2",
+          "v-ato",
+          "oba",
           "dengon",
-          "go-shujin",
-          "tsutaeru",
-          "wasureru"
+          "kiku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "renraku-suru": {
@@ -60392,6 +60393,254 @@
           "sofu",
           "v-tetsudai",
           "taihen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kangae": {
+    "example_sentences": [
+      {
+        "japanese": "バスでいい考えを思いついて、すぐにノートに書いた。",
+        "english": "I came up with a good idea on the bus and wrote it in my notebook right away.",
+        "vocabulary_slugs": [
+          "basu",
+          "ii",
+          "v-kangae",
+          "v-omoitsuku",
+          "v-suguni",
+          "nooto",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "夫の考えは私の考えと違います。",
+        "english": "My husband's view is different from mine.",
+        "vocabulary_slugs": [
+          "otto",
+          "v-kangae",
+          "watashi",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "部長の前で、自分の考えを話したことがありますか。",
+        "english": "Have you ever shared your own ideas in front of the department head?",
+        "vocabulary_slugs": [
+          "buchou",
+          "mae",
+          "jibun",
+          "v-kangae",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyoku": {
+    "example_sentences": [
+      {
+        "japanese": "この曲のギターはすごいですね。",
+        "english": "The guitar in this song is amazing, isn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kyoku",
+          "gitaa",
+          "sugoi"
+        ]
+      },
+      {
+        "japanese": "彼女は一晩で新しい曲を作った。",
+        "english": "She wrote a new song in a single night.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-hitoban",
+          "atarashii-adj",
+          "v-kyoku",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "祖父の大好きな曲をレコードで聞きました。",
+        "english": "I listened to my grandfather's favorite piece on a record.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-daisuki",
+          "v-kyoku",
+          "v-rekoodo",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitokoto": {
+    "example_sentences": [
+      {
+        "japanese": "おじいさん、食事の前に一言お願いします。",
+        "english": "Grandpa, please say a few words before the meal.",
+        "vocabulary_slugs": [
+          "ojiisan",
+          "shokuji",
+          "mae",
+          "v-hitokoto",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "はがきに一言書いて、友達に出した。",
+        "english": "I wrote a few words on a postcard and sent it to a friend.",
+        "vocabulary_slugs": [
+          "v-hagaki",
+          "v-hitokoto",
+          "kaku",
+          "tomodachi",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "あの子は歯医者で一言も話さなかった。",
+        "english": "That kid didn't say a single word at the dentist's.",
+        "vocabulary_slugs": [
+          "v-anoko",
+          "v-haisha-2",
+          "v-hitokoto",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gengo": {
+    "example_sentences": [
+      {
+        "japanese": "この国には言語がいくつありますか。",
+        "english": "How many languages are there in this country?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kuni",
+          "v-gengo",
+          "ikutsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "あの作家は二つの言語で本を書いています。",
+        "english": "That author writes books in two languages.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-sakka",
+          "futatsu",
+          "v-gengo",
+          "hon",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんは言語をどう学びますか。",
+        "english": "How do babies learn language?",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-gengo",
+          "dou",
+          "v-manabu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shirase": {
+    "example_sentences": [
+      {
+        "japanese": "昨夜、病院から知らせが来た。",
+        "english": "News came from the hospital last night.",
+        "vocabulary_slugs": [
+          "v-yuube",
+          "byouin",
+          "v-shirase",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "いい知らせがありますよ。今夜はビールを飲みましょう。",
+        "english": "I've got good news. Let's have some beer tonight.",
+        "vocabulary_slugs": [
+          "ii",
+          "v-shirase",
+          "aru",
+          "v-konya",
+          "biiru",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "兄は大学からの知らせをずっと待っています。",
+        "english": "My older brother has been waiting all this time for news from the university.",
+        "vocabulary_slugs": [
+          "ani",
+          "daigaku",
+          "v-shirase",
+          "v-zutto",
+          "matsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuuki": {
+    "example_sentences": [
+      {
+        "japanese": "夜明けの空気は気持ちがいいですね。",
+        "english": "The air at dawn feels lovely, doesn't it?",
+        "vocabulary_slugs": [
+          "v-yoake",
+          "v-kuuki",
+          "kimochi",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "子供たちのプールに空気を入れた。",
+        "english": "I pumped air into the kids' pool.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "v-puuru",
+          "v-kuuki",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "社長が来て、空気が変わった。",
+        "english": "The company president came in, and the mood changed.",
+        "vocabulary_slugs": [
+          "shachou",
+          "kuru-v",
+          "v-kuuki",
+          "kawaru"
         ]
       }
     ],

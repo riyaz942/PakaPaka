@@ -94436,6 +94436,147 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "バスでいい考えを思いついて、すぐにノートに書いた。",
+          "english": "I came up with a good idea on the bus and wrote it in my notebook right away.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "basu",
+            "ii",
+            "v-kangae",
+            "v-omoitsuku",
+            "v-suguni",
+            "nooto",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "basu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-kangae",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-omoitsuku",
+              "start": 8,
+              "end": 13,
+              "surface_form": "思いついて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-suguni",
+              "start": 14,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "nooto",
+              "start": 17,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 21,
+              "end": 24,
+              "surface_form": "書いた",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "バスでいい考[かんが]えを思[おも]いついて、すぐにノートに書[か]いた。"
+        },
+        {
+          "japanese": "夫の考えは私の考えと違います。",
+          "english": "My husband's view is different from mine.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "otto",
+            "v-kangae",
+            "watashi",
+            "v-chigau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-kangae",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "watashi",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-kangae",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-chigau",
+              "start": 10,
+              "end": 14,
+              "surface_form": "違います",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "夫[おっと]の考[かんが]えは私[わたし]の考[かんが]えと違[ちが]います。"
+        },
+        {
+          "japanese": "部長の前で、自分の考えを話したことがありますか。",
+          "english": "Have you ever shared your own ideas in front of the department head?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "buchou",
+            "mae",
+            "jibun",
+            "v-kangae",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "buchou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mae",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "jibun",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-kangae",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 12,
+              "end": 15,
+              "surface_form": "話した",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "部[ぶ]長[ちょう]の前[まえ]で、自[じ]分[ぶん]の考[かんが]えを話[はな]したことがありますか。"
+        }
+      ],
       "level": 7
     },
     {
@@ -94472,7 +94613,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -94534,32 +94675,40 @@
           "furigana": "あなたはどう考[かんが]えますか。"
         },
         {
-          "japanese": "考える時間が欲しい。",
-          "english": "I want some time to think.",
+          "japanese": "買う前に、一晩考えてもいいですか。",
+          "english": "Can I think it over for a night before I buy it?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kangaeru",
-            "jikan",
-            "hoshii"
+            "kau-v",
+            "mae",
+            "v-hitoban",
+            "kangaeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kangaeru",
+              "vocabulary_slug": "kau-v",
               "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mae",
+              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "jikan",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "v-hitoban",
+              "start": 5,
+              "end": 7
             },
             {
-              "vocabulary_slug": "hoshii",
-              "start": 6,
-              "end": 9
+              "vocabulary_slug": "kangaeru",
+              "start": 7,
+              "end": 10,
+              "surface_form": "考えて",
+              "inflection": "te"
             }
           ],
-          "furigana": "考[かんが]える時[じ]間[かん]が欲[ほ]しい。"
+          "furigana": "買[か]う前[まえ]に、一[ひと]晩[ばん]考[かんが]えてもいいですか。"
         }
       ],
       "level": 7
@@ -94590,6 +94739,126 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この曲のギターはすごいですね。",
+          "english": "The guitar in this song is amazing, isn't it?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "v-kyoku",
+            "gitaa",
+            "sugoi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kyoku",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "gitaa",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "sugoi",
+              "start": 8,
+              "end": 11
+            }
+          ],
+          "furigana": "この曲[きょく]のギターはすごいですね。"
+        },
+        {
+          "japanese": "彼女は一晩で新しい曲を作った。",
+          "english": "She wrote a new song in a single night.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kanojo",
+            "v-hitoban",
+            "atarashii-adj",
+            "v-kyoku",
+            "tsukuru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kanojo",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-hitoban",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "atarashii-adj",
+              "start": 6,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-kyoku",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 11,
+              "end": 14,
+              "surface_form": "作った",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "彼[かの]女[じょ]は一[ひと]晩[ばん]で新[あたら]しい曲[きょく]を作[つく]った。"
+        },
+        {
+          "japanese": "祖父の大好きな曲をレコードで聞きました。",
+          "english": "I listened to my grandfather's favorite piece on a record.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sofu",
+            "v-daisuki",
+            "v-kyoku",
+            "v-rekoodo",
+            "kiku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sofu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-daisuki",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-kyoku",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-rekoodo",
+              "start": 9,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "kiku-v",
+              "start": 14,
+              "end": 19,
+              "surface_form": "聞きました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "祖[そ]父[ふ]の大[だい]好[す]きな曲[きょく]をレコードで聞[き]きました。"
+        }
+      ],
       "level": 7
     },
     {
@@ -94618,6 +94887,128 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "おじいさん、食事の前に一言お願いします。",
+          "english": "Grandpa, please say a few words before the meal.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ojiisan",
+            "shokuji",
+            "mae",
+            "v-hitokoto",
+            "onegaishimasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ojiisan",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "shokuji",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "mae",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-hitokoto",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "onegaishimasu",
+              "start": 13,
+              "end": 19
+            }
+          ],
+          "furigana": "おじいさん、食[しょく]事[じ]の前[まえ]に一[ひと]言[こと]お願[ねが]いします。"
+        },
+        {
+          "japanese": "はがきに一言書いて、友達に出した。",
+          "english": "I wrote a few words on a postcard and sent it to a friend.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-hagaki",
+            "v-hitokoto",
+            "kaku",
+            "tomodachi",
+            "dasu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-hagaki",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-hitokoto",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 6,
+              "end": 9,
+              "surface_form": "書いて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "tomodachi",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "dasu",
+              "start": 13,
+              "end": 16,
+              "surface_form": "出した",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "はがきに一[ひと]言[こと]書[か]いて、友[とも]達[だち]に出[だ]した。"
+        },
+        {
+          "japanese": "あの子は歯医者で一言も話さなかった。",
+          "english": "That kid didn't say a single word at the dentist's.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-anoko",
+            "v-haisha-2",
+            "v-hitokoto",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-anoko",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-haisha-2",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-hitokoto",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 11,
+              "end": 17,
+              "surface_form": "話さなかった",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "あの子[こ]は歯[は]医[い]者[しゃ]で一[ひと]言[こと]も話[はな]さなかった。"
+        }
+      ],
       "level": 7
     },
     {
@@ -94644,55 +95035,17 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "田中さんから「少し遅れる」という伝言がありました。",
-          "english": "There was a message from Tanaka-san saying he'd be a little late.",
+          "japanese": "先生から伝言がありますよ。",
+          "english": "There's a message for you from your teacher.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "sukoshi",
-            "okureru",
+            "sensei",
             "dengon",
             "aru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "sukoshi",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "okureru",
-              "start": 9,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "dengon",
-              "start": 16,
-              "end": 18
-            },
-            {
-              "vocabulary_slug": "aru",
-              "start": 19,
-              "end": 24,
-              "surface_form": "ありました",
-              "inflection": "masu"
-            }
-          ],
-          "furigana": "田中[たなか]さんから「少[すこ]し遅[おく]れる」という伝[でん]言[ごん]がありました。"
-        },
-        {
-          "japanese": "先生がいなかったので、他の先生に伝言を頼みました。",
-          "english": "My teacher wasn't there, so I asked another teacher to pass on a message.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "sensei",
-            "iru-exist",
-            "hoka",
-            "dengon",
-            "tanomu"
           ],
           "word_spans": [
             {
@@ -94701,78 +95054,125 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "iru-exist",
-              "start": 3,
-              "end": 8,
-              "surface_form": "いなかった",
-              "inflection": "nai"
-            },
-            {
-              "vocabulary_slug": "hoka",
-              "start": 11,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "sensei",
-              "start": 13,
-              "end": 15
-            },
-            {
               "vocabulary_slug": "dengon",
-              "start": 16,
-              "end": 18
+              "start": 4,
+              "end": 6
             },
             {
-              "vocabulary_slug": "tanomu",
-              "start": 19,
-              "end": 24,
-              "surface_form": "頼みました",
+              "vocabulary_slug": "aru",
+              "start": 7,
+              "end": 11,
+              "surface_form": "あります",
               "inflection": "masu"
             }
           ],
-          "furigana": "先[せん]生[せい]がいなかったので、他[ほか]の先[せん]生[せい]に伝[でん]言[ごん]を頼[たの]みました。"
+          "furigana": "先[せん]生[せい]から伝[でん]言[ごん]がありますよ。"
         },
         {
-          "japanese": "奥さんからの伝言を、ご主人に伝えるのを忘れてしまいました。",
-          "english": "I forgot to pass his wife's message on to him.",
-          "sort_order": 2,
+          "japanese": "弟が伝言を間違えたので、父は違う駅で待っていた。",
+          "english": "My little brother got the message wrong, so Dad was waiting at a different station.",
+          "sort_order": 1,
           "vocabulary_slugs": [
-            "okusan",
+            "otouto",
             "dengon",
-            "go-shujin",
-            "tsutaeru",
-            "wasureru"
+            "machigaeru",
+            "chichi",
+            "v-chigau",
+            "eki",
+            "matsu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "okusan",
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "dengon",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "machigaeru",
+              "start": 5,
+              "end": 9,
+              "surface_form": "間違えた",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "chichi",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-chigau",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "eki",
+              "start": 16,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "matsu",
+              "start": 18,
+              "end": 21,
+              "surface_form": "待って",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "弟[おとうと]が伝[でん]言[ごん]を間[ま]違[ちが]えたので、父[ちち]は違[ちが]う駅[えき]で待[ま]っていた。"
+        },
+        {
+          "japanese": "ホテルに着いた後で、叔母の伝言を聞きました。",
+          "english": "I listened to my aunt's message after I got to the hotel.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "hoteru",
+            "v-tsuku-2",
+            "v-ato",
+            "oba",
+            "dengon",
+            "kiku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hoteru",
               "start": 0,
               "end": 3
             },
             {
-              "vocabulary_slug": "dengon",
-              "start": 6,
+              "vocabulary_slug": "v-tsuku-2",
+              "start": 4,
+              "end": 7,
+              "surface_form": "着いた",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "v-ato",
+              "start": 7,
               "end": 8
             },
             {
-              "vocabulary_slug": "go-shujin",
+              "vocabulary_slug": "oba",
               "start": 10,
-              "end": 13
+              "end": 12
             },
             {
-              "vocabulary_slug": "tsutaeru",
-              "start": 14,
-              "end": 17
+              "vocabulary_slug": "dengon",
+              "start": 13,
+              "end": 15
             },
             {
-              "vocabulary_slug": "wasureru",
-              "start": 19,
-              "end": 22,
-              "surface_form": "忘れて",
-              "inflection": "te"
+              "vocabulary_slug": "kiku-v",
+              "start": 16,
+              "end": 21,
+              "surface_form": "聞きました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "奥[おく]さんからの伝[でん]言[ごん]を、ご主[しゅ]人[じん]に伝[つた]えるのを忘[わす]れてしまいました。"
+          "furigana": "ホテルに着[つ]いた後[あと]で、叔母[おば]の伝[でん]言[ごん]を聞[き]きました。"
         }
       ],
       "level": 7
@@ -94803,6 +95203,134 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "この国には言語がいくつありますか。",
+          "english": "How many languages are there in this country?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "v-kuni",
+            "v-gengo",
+            "ikutsu",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-kuni",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-gengo",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "ikutsu",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 11,
+              "end": 15,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この国[くに]には言[げん]語[ご]がいくつありますか。"
+        },
+        {
+          "japanese": "あの作家は二つの言語で本を書いています。",
+          "english": "That author writes books in two languages.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ano",
+            "v-sakka",
+            "futatsu",
+            "v-gengo",
+            "hon",
+            "kaku"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ano",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-sakka",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "futatsu",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-gengo",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 13,
+              "end": 16,
+              "surface_form": "書いて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "あの作[さっ]家[か]は二[ふた]つの言[げん]語[ご]で本[ほん]を書[か]いています。"
+        },
+        {
+          "japanese": "赤ちゃんは言語をどう学びますか。",
+          "english": "How do babies learn language?",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "akachan",
+            "v-gengo",
+            "dou",
+            "v-manabu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "akachan",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-gengo",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "dou",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-manabu",
+              "start": 10,
+              "end": 14,
+              "surface_form": "学びます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "赤[あか]ちゃんは言[げん]語[ご]をどう学[まな]びますか。"
+        }
+      ],
       "level": 7
     },
     {
@@ -94961,71 +95489,60 @@
       "_meta": {
         "generator_model": "sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "会議の場所が変わったことを、みんなに知らせるのを忘れた。",
-          "english": "I forgot to tell everyone that the meeting place had changed.",
+          "japanese": "電車が遅れているので、会社に電話で知らせる。",
+          "english": "The train is running late, so I'm calling the office to let them know.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kaigi",
-            "basho",
-            "kawaru",
-            "koto",
-            "minna",
-            "shiraseru",
-            "wasureru"
+            "densha",
+            "okureru",
+            "kaisha",
+            "denwa",
+            "shiraseru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kaigi",
+              "vocabulary_slug": "densha",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "basho",
+              "vocabulary_slug": "okureru",
               "start": 3,
-              "end": 5
+              "end": 6,
+              "surface_form": "遅れて",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "kawaru",
-              "start": 6,
-              "end": 10,
-              "surface_form": "変わった",
-              "inflection": "ta"
+              "vocabulary_slug": "kaisha",
+              "start": 11,
+              "end": 13
             },
             {
-              "vocabulary_slug": "minna",
+              "vocabulary_slug": "denwa",
               "start": 14,
-              "end": 17
+              "end": 16
             },
             {
               "vocabulary_slug": "shiraseru",
-              "start": 18,
-              "end": 22
-            },
-            {
-              "vocabulary_slug": "wasureru",
-              "start": 24,
-              "end": 27,
-              "surface_form": "忘れた",
-              "inflection": "ta"
+              "start": 17,
+              "end": 21
             }
           ],
-          "furigana": "会[かい]議[ぎ]の場[ば]所[しょ]が変[か]わったことを、みんなに知[し]らせるのを忘[わす]れた。"
+          "furigana": "電[でん]車[しゃ]が遅[おく]れているので、会[かい]社[しゃ]に電[でん]話[わ]で知[し]らせる。"
         },
         {
-          "japanese": "赤ちゃんが生まれたら、姉は電話で知らせると言っていた。",
-          "english": "My older sister said she'd call to let us know when the baby is born.",
+          "japanese": "赤ちゃんが生まれました。おばあさんにも知らせましょう。",
+          "english": "The baby's been born! Let's tell Grandma too.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "akachan",
             "umareru",
-            "ane",
-            "denwa",
-            "shiraseru",
-            "iu-v"
+            "obaasan",
+            "shiraseru"
           ],
           "word_spans": [
             {
@@ -95034,63 +95551,67 @@
               "end": 4
             },
             {
-              "vocabulary_slug": "ane",
-              "start": 11,
-              "end": 12
+              "vocabulary_slug": "umareru",
+              "start": 5,
+              "end": 11,
+              "surface_form": "生まれました",
+              "inflection": "masu"
             },
             {
-              "vocabulary_slug": "denwa",
-              "start": 13,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "shiraseru",
-              "start": 16,
-              "end": 20
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 21,
-              "end": 24,
-              "surface_form": "言って",
-              "inflection": "te"
+              "vocabulary_slug": "obaasan",
+              "start": 12,
+              "end": 17
             }
           ],
-          "furigana": "赤[あか]ちゃんが生[う]まれたら、姉[あね]は電[でん]話[わ]で知[し]らせると言[い]っていた。"
+          "furigana": "赤[あか]ちゃんが生[う]まれました。おばあさんにも知[し]らせましょう。"
         },
         {
-          "japanese": "授業に遅れるときは、先生に知らせるほうがいいですよ。",
-          "english": "If you're going to be late for class, you should let your teacher know.",
+          "japanese": "火事を知らせる前に、みんなで外に出ました。",
+          "english": "Before reporting the fire, we all went outside.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "jugyou",
-            "okureru",
-            "sensei",
-            "shiraseru"
+            "v-kaji-2",
+            "shiraseru",
+            "mae",
+            "minna",
+            "soto",
+            "deru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "jugyou",
+              "vocabulary_slug": "v-kaji-2",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "okureru",
-              "start": 3,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "sensei",
-              "start": 10,
-              "end": 12
-            },
-            {
               "vocabulary_slug": "shiraseru",
-              "start": 13,
-              "end": 17
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "mae",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "minna",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "soto",
+              "start": 14,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "deru-v",
+              "start": 16,
+              "end": 20,
+              "surface_form": "出ました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "授[じゅ]業[ぎょう]に遅[おく]れるときは、先[せん]生[せい]に知[し]らせるほうがいいですよ。"
+          "furigana": "火[か]事[じ]を知[し]らせる前[まえ]に、みんなで外[そと]に出[で]ました。"
         }
       ],
       "level": 7
@@ -95129,6 +95650,129 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "昨夜、病院から知らせが来た。",
+          "english": "News came from the hospital last night.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-yuube",
+            "byouin",
+            "v-shirase",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-yuube",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "byouin",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-shirase",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 11,
+              "end": 13,
+              "surface_form": "来た",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "昨夜[ゆうべ]、病[びょう]院[いん]から知[し]らせが来[き]た。"
+        },
+        {
+          "japanese": "いい知らせがありますよ。今夜はビールを飲みましょう。",
+          "english": "I've got good news. Let's have some beer tonight.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ii",
+            "v-shirase",
+            "aru",
+            "v-konya",
+            "biiru",
+            "nomu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ii",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-shirase",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 6,
+              "end": 10,
+              "surface_form": "あります",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "v-konya",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "biiru",
+              "start": 15,
+              "end": 18
+            }
+          ],
+          "furigana": "いい知[し]らせがありますよ。今[こん]夜[や]はビールを飲[の]みましょう。"
+        },
+        {
+          "japanese": "兄は大学からの知らせをずっと待っています。",
+          "english": "My older brother has been waiting all this time for news from the university.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ani",
+            "daigaku",
+            "v-shirase",
+            "v-zutto",
+            "matsu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ani",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "daigaku",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-shirase",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-zutto",
+              "start": 11,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "matsu",
+              "start": 14,
+              "end": 17,
+              "surface_form": "待って",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "兄[あに]は大[だい]学[がく]からの知[し]らせをずっと待[ま]っています。"
+        }
+      ],
       "level": 7
     },
     {
@@ -95156,6 +95800,116 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "夜明けの空気は気持ちがいいですね。",
+          "english": "The air at dawn feels lovely, doesn't it?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-yoake",
+            "v-kuuki",
+            "kimochi",
+            "ii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-yoake",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-kuuki",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kimochi",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 11,
+              "end": 13
+            }
+          ],
+          "furigana": "夜[よ]明[あ]けの空[くう]気[き]は気[き]持[も]ちがいいですね。"
+        },
+        {
+          "japanese": "子供たちのプールに空気を入れた。",
+          "english": "I pumped air into the kids' pool.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kodomotachi",
+            "v-puuru",
+            "v-kuuki",
+            "ireru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-kodomotachi",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-puuru",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-kuuki",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "ireru-v",
+              "start": 12,
+              "end": 15,
+              "surface_form": "入れた",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "子[こ]供[ども]たちのプールに空[くう]気[き]を入[い]れた。"
+        },
+        {
+          "japanese": "社長が来て、空気が変わった。",
+          "english": "The company president came in, and the mood changed.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "shachou",
+            "kuru-v",
+            "v-kuuki",
+            "kawaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "shachou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 3,
+              "end": 5,
+              "surface_form": "来て",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-kuuki",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kawaru",
+              "start": 9,
+              "end": 13,
+              "surface_form": "変わった",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "社[しゃ]長[ちょう]が来[き]て、空[くう]気[き]が変[か]わった。"
+        }
+      ],
       "level": 7
     },
     {
