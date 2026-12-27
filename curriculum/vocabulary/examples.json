@@ -30828,44 +30828,45 @@
   "shizen": {
     "example_sentences": [
       {
-        "japanese": "祖父は自然の多い町に住みたいそうです。",
-        "english": "Apparently my grandfather wants to live in a town with lots of nature.",
+        "japanese": "自然の中をゆっくり歩くのが好きです。",
+        "english": "I like taking slow walks out in nature.",
         "vocabulary_slugs": [
-          "sofu",
           "shizen",
-          "ooi",
+          "naka",
+          "yukkuri",
+          "aruku",
+          "suki"
+        ]
+      },
+      {
+        "japanese": "この町はビルが多くて、自然がほとんどない。",
+        "english": "This town is full of tall buildings, and there's hardly any nature.",
+        "vocabulary_slugs": [
+          "kono",
           "machi-v",
-          "sumu"
-        ]
-      },
-      {
-        "japanese": "週末は自然を見に、川へ出かけることにしました。",
-        "english": "I decided to head out to the river this weekend to enjoy some nature.",
-        "vocabulary_slugs": [
-          "shuumatsu",
+          "v-biru",
+          "ooi",
           "shizen",
-          "miru-v",
-          "kawa-v",
-          "dekakeru"
+          "hotondo",
+          "v-nai-2"
         ]
       },
       {
-        "japanese": "子供のうちに、自然の中でたくさん遊んだほうがいい。",
-        "english": "Kids should play outdoors in nature as much as they can while they are young.",
+        "japanese": "子供は自然から多くのことを学ぶ。",
+        "english": "Children learn a lot from nature.",
         "vocabulary_slugs": [
           "kodomo-v",
           "shizen",
-          "naka",
-          "takusan",
-          "asobu",
-          "ii"
+          "v-ooku",
+          "koto",
+          "v-manabu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shizuka": {
@@ -42005,16 +42006,14 @@
   "kyuuka": {
     "example_sentences": [
       {
-        "japanese": "夏の休暇に、海の近くの旅館に泊まる予定です。",
-        "english": "For the summer vacation, I'm planning to stay at an inn near the sea.",
+        "japanese": "部長は今、休暇で海外にいます。",
+        "english": "The department manager is overseas on vacation right now.",
         "vocabulary_slugs": [
-          "natsu",
+          "buchou",
+          "ima",
           "kyuuka",
-          "umi",
-          "chikaku",
-          "ryokan",
-          "tomaru-stay",
-          "yotei"
+          "v-kaigai",
+          "iru-exist"
         ]
       },
       {
@@ -42029,22 +42028,21 @@
         ]
       },
       {
-        "japanese": "休暇の間、猫は隣の人に頼んだ。",
-        "english": "While I'm on vacation, I've asked the neighbor to look after the cat.",
+        "japanese": "夏の休暇は、あと二日しかない。",
+        "english": "There are only two days left of my summer vacation.",
         "vocabulary_slugs": [
+          "natsu",
           "kyuuka",
-          "aida",
-          "neko",
-          "tonari",
-          "hito",
-          "tanomu"
+          "v-ato",
+          "futsuka",
+          "v-nai-2"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shukkin-suru": {
@@ -46750,45 +46748,43 @@
   "kikai-chance": {
     "example_sentences": [
       {
-        "japanese": "外国人と英語で話す機会があまりありません。",
-        "english": "I don't get many chances to speak English with people from abroad.",
+        "japanese": "姉は海外で働く機会をもらいました。",
+        "english": "My older sister was given the opportunity to work abroad.",
         "vocabulary_slugs": [
-          "gaikokujin",
-          "eigo",
-          "hanasu-v",
-          "kikai-chance",
-          "aru",
-          "amari"
-        ]
-      },
-      {
-        "japanese": "社長に自分の計画を説明する機会をもらいました。",
-        "english": "I got the chance to explain my own plan to the company president.",
-        "vocabulary_slugs": [
-          "shachou",
-          "jibun",
-          "keikaku",
-          "setsumei-suru",
+          "ane",
+          "v-kaigai",
+          "hataraku",
           "kikai-chance",
           "morau"
         ]
       },
       {
-        "japanese": "こんないい機会はもう来ないかもしれないよ。",
-        "english": "A chance this good might never come again.",
+        "japanese": "最近、海で泳ぐ機会がほとんどない。",
+        "english": "Lately I hardly ever get the chance to swim in the sea.",
         "vocabulary_slugs": [
-          "konna",
+          "saikin",
+          "umi",
+          "oyogu",
+          "kikai-chance",
+          "hotondo",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "いい機会だから、先生に聞きましょう。",
+        "english": "This is a good opportunity, so let's ask the teacher.",
+        "vocabulary_slugs": [
           "ii",
           "kikai-chance",
-          "mou",
-          "kuru-v"
+          "sensei",
+          "kiku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "baai": {
@@ -47301,42 +47297,40 @@
   "kaigi-shitsu": {
     "example_sentences": [
       {
-        "japanese": "会議室は三階のエレベーターの隣です。",
-        "english": "The meeting room is on the third floor, next to the elevator.",
+        "japanese": "この会議室は、二十人まで入ることができます。",
+        "english": "This meeting room can hold up to twenty people.",
         "vocabulary_slugs": [
+          "kono",
           "kaigi-shitsu",
-          "san-v",
-          "kai-floor",
-          "erebeetaa",
-          "tonari"
+          "nin-counter",
+          "hairu-v"
         ]
       },
       {
-        "japanese": "明日の朝、会議室を予約しておきます。",
-        "english": "I'll book the meeting room for tomorrow morning ahead of time.",
+        "japanese": "部長は一人で会議室に座っている。",
+        "english": "The department manager is sitting alone in the meeting room.",
         "vocabulary_slugs": [
-          "ashita",
-          "asa",
+          "buchou",
+          "hitori-de",
           "kaigi-shitsu",
-          "yoyaku-suru"
+          "suwaru"
         ]
       },
       {
-        "japanese": "誰もいない会議室から、声が聞こえる。",
-        "english": "I can hear a voice coming from the empty meeting room.",
+        "japanese": "お茶を六つ、会議室に運んでください。",
+        "english": "Please take six teas to the meeting room.",
         "vocabulary_slugs": [
-          "dare",
-          "iru-exist",
+          "ocha",
+          "muttsu",
           "kaigi-shitsu",
-          "koe",
-          "kikoeru"
+          "hakobu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "uketsuke": {
@@ -71518,6 +71512,481 @@
           "v-dan-2",
           "v-korobu",
           "naku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tennen": {
+    "example_sentences": [
+      {
+        "japanese": "あの店では、山の天然の水を売っている。",
+        "english": "That shop sells natural water from the mountains.",
+        "vocabulary_slugs": [
+          "ano",
+          "mise",
+          "yama-v",
+          "v-tennen",
+          "mizu",
+          "uru"
+        ]
+      },
+      {
+        "japanese": "うちのストーブは天然ガスを使います。",
+        "english": "Our heater runs on natural gas.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-sutoobu",
+          "v-tennen",
+          "v-gasu",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "この赤は、花から取った天然の色だよ。",
+        "english": "This red is a natural color that comes from flowers.",
+        "vocabulary_slugs": [
+          "kono",
+          "aka-color",
+          "hana-v",
+          "toru",
+          "v-tennen",
+          "iro"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tooku": {
+    "example_sentences": [
+      {
+        "japanese": "屋上から、遠くに海が見えますよ。",
+        "english": "You can see the ocean in the distance from the rooftop.",
+        "vocabulary_slugs": [
+          "v-okujou",
+          "v-tooku",
+          "umi",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "子供だけで遠くへ行ってはいけません。",
+        "english": "Children mustn't go far away on their own.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-tooku",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "夜中に、遠くから電車の音が聞こえた。",
+        "english": "In the middle of the night, I heard a train far away.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "v-tooku",
+          "densha",
+          "v-oto",
+          "kikoeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yameru-2": {
+    "example_sentences": [
+      {
+        "japanese": "店員が二人も辞めたから、今週は大変だ。",
+        "english": "Two of the shop staff quit, so this week is rough.",
+        "vocabulary_slugs": [
+          "ten-in",
+          "v-futari",
+          "v-yameru-2",
+          "konshuu",
+          "taihen"
+        ]
+      },
+      {
+        "japanese": "仕事を辞める前に、家族と話したほうがいいよ。",
+        "english": "You should talk to your family before you quit your job.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-yameru-2",
+          "mae",
+          "kazoku",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "父は二十年働いた会社を辞めました。",
+        "english": "My father left the company where he had worked for twenty years.",
+        "vocabulary_slugs": [
+          "chichi",
+          "nen-year",
+          "hataraku",
+          "kaisha",
+          "v-yameru-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ki-2": {
+    "example_sentences": [
+      {
+        "japanese": "コピー機は部長の机の後ろにあります。",
+        "english": "The copy machine is behind the department manager's desk.",
+        "vocabulary_slugs": [
+          "v-kopii",
+          "v-ki-2",
+          "buchou",
+          "tsukue",
+          "ushiro",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "新しいゲーム機は高くて、まだ買っていない。",
+        "english": "The new game console is expensive, so I haven't bought it yet.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "geemu",
+          "v-ki-2",
+          "takai-adj",
+          "mada",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "祖母の家の電話機は、黒くて重い。",
+        "english": "The telephone at my grandmother's house is black and heavy.",
+        "vocabulary_slugs": [
+          "sobo",
+          "ie",
+          "denwa",
+          "v-ki-2",
+          "kuroi",
+          "omoi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taiki-2": {
+    "example_sentences": [
+      {
+        "japanese": "台風が近づいているので、駅員は朝まで駅で待機します。",
+        "english": "A typhoon is approaching, so the station staff will be on standby at the station until morning.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-chikazuku",
+          "ekiin",
+          "asa",
+          "eki",
+          "v-taiki-2",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "次の知らせまで、教室で待機してください。",
+        "english": "Please stand by in the classroom until the next announcement.",
+        "vocabulary_slugs": [
+          "tsugi",
+          "v-shirase",
+          "kyoushitsu",
+          "v-taiki-2",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "水泳の大会では、医者が二人待機している。",
+        "english": "At the swimming competition, two doctors are standing by.",
+        "vocabulary_slugs": [
+          "suiei",
+          "v-taikai",
+          "isha",
+          "v-futari",
+          "v-taiki-2",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fushigi": {
+    "example_sentences": [
+      {
+        "japanese": "海の中には、不思議な生き物がたくさんいる。",
+        "english": "There are lots of mysterious creatures in the sea.",
+        "vocabulary_slugs": [
+          "umi",
+          "naka",
+          "v-fushigi",
+          "v-ikimono",
+          "takusan",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "このカレーは青くて、不思議な味だった。",
+        "english": "This curry was blue and had a strange taste.",
+        "vocabulary_slugs": [
+          "kono",
+          "karee",
+          "aoi",
+          "v-fushigi",
+          "v-aji"
+        ]
+      },
+      {
+        "japanese": "不思議ですね。さっきまで、鍵はここにありました。",
+        "english": "That's strange. The key was right here until a moment ago.",
+        "vocabulary_slugs": [
+          "v-fushigi",
+          "v-sakki",
+          "kagi",
+          "koko",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gichou": {
+    "example_sentences": [
+      {
+        "japanese": "議長は「静かにしてください」と言った。",
+        "english": "The chairperson said, \"Please be quiet.\"",
+        "vocabulary_slugs": [
+          "v-gichou",
+          "shizuka",
+          "suru",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "次の議長は、あなたがいいと思います。",
+        "english": "I think you should be the next chairperson.",
+        "vocabulary_slugs": [
+          "tsugi",
+          "v-gichou",
+          "anata",
+          "ii",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "議長が遅れていて、会議がまだ始まっていない。",
+        "english": "The chairperson is running late, so the meeting hasn't started yet.",
+        "vocabulary_slugs": [
+          "v-gichou",
+          "okureru",
+          "kaigi",
+          "mada",
+          "hajimaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gikai": {
+    "example_sentences": [
+      {
+        "japanese": "今年の議会は、来週の月曜日に始まります。",
+        "english": "This year's session of parliament starts next Monday.",
+        "vocabulary_slugs": [
+          "kotoshi",
+          "v-gikai",
+          "raishuu",
+          "getsuyoubi",
+          "hajimaru"
+        ]
+      },
+      {
+        "japanese": "町の議会で、新しい病院の話が出た。",
+        "english": "The subject of a new hospital came up at the town council.",
+        "vocabulary_slugs": [
+          "machi-v",
+          "v-gikai",
+          "atarashii-adj",
+          "byouin",
+          "hanashi",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "祖父は毎日、テレビで議会を見ている。",
+        "english": "My grandfather watches parliament on TV every day.",
+        "vocabulary_slugs": [
+          "sofu",
+          "mainichi",
+          "terebi",
+          "v-gikai",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kiki": {
+    "example_sentences": [
+      {
+        "japanese": "お金がもうほとんどなくて、会社は今、危機にある。",
+        "english": "There's almost no money left, and the company is now in crisis.",
+        "vocabulary_slugs": [
+          "okane",
+          "mou",
+          "hotondo",
+          "v-nai-2",
+          "kaisha",
+          "ima",
+          "v-kiki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "危機のときに、本当の友達が分かる。",
+        "english": "In a crisis, you find out who your real friends are.",
+        "vocabulary_slugs": [
+          "v-kiki",
+          "v-toki",
+          "v-hontou",
+          "tomodachi",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "雨が少なくて、その国では食料危機が起こっている。",
+        "english": "There has been little rain, and a food crisis is happening in that country.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "v-sukunai",
+          "sono",
+          "v-kuni",
+          "v-shokuryou",
+          "v-kiki",
+          "v-okoru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-wadai": {
+    "example_sentences": [
+      {
+        "japanese": "昼休みの話題は、いつも食べ物です。",
+        "english": "The topic at lunch break is always food.",
+        "vocabulary_slugs": [
+          "v-hiruyasumi",
+          "v-wadai",
+          "itsumo",
+          "tabemono"
+        ]
+      },
+      {
+        "japanese": "近所で話題のラーメン屋に、もう行きましたか。",
+        "english": "Have you been to the ramen shop everyone in the neighborhood is talking about yet?",
+        "vocabulary_slugs": [
+          "v-kinjo",
+          "v-wadai",
+          "raamen",
+          "v-ya-2",
+          "mou",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "父の前では、お金の話題はだめだよ。",
+        "english": "Don't bring up the subject of money in front of Dad.",
+        "vocabulary_slugs": [
+          "chichi",
+          "mae",
+          "okane",
+          "v-wadai",
+          "v-dame"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-giin": {
+    "example_sentences": [
+      {
+        "japanese": "議員たちは、朝まで話をしていました。",
+        "english": "The legislators were talking until morning.",
+        "vocabulary_slugs": [
+          "v-giin",
+          "v-tachi-2",
+          "asa",
+          "hanashi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "あの議員は二十八歳で、とても人気がある。",
+        "english": "That legislator is twenty-eight and very popular.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-giin",
+          "sai-age",
+          "totemo",
+          "v-ninki",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "駅の前で、議員が町の人と話している。",
+        "english": "A legislator is talking with people from the town in front of the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "mae",
+          "v-giin",
+          "machi-v",
+          "hito",
+          "hanasu-v"
         ]
       }
     ],
