@@ -134089,7 +134089,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -134201,56 +134201,56 @@
           "furigana": "エレベーターが変[へん]な動[うご]きをして、今[いま]にも止[と]まるかと思[おも]いました。"
         },
         {
-          "japanese": "夜中のトイレは、今にも何かが出る気がする。",
-          "english": "In the middle of the night, the bathroom feels like something could pop out at any moment.",
+          "japanese": "今にも雨が降るかと思って、走って帰った。",
+          "english": "I thought it might start raining any second, so I ran home.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-yonaka",
-            "toire",
             "v-imanimo",
-            "v-nanika",
-            "deru-v",
-            "v-ki",
-            "suru"
+            "ame-v",
+            "furu-rain",
+            "omou",
+            "hashiru",
+            "kaeru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-yonaka",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "toire",
-              "start": 3,
-              "end": 6
-            },
-            {
               "vocabulary_slug": "v-imanimo",
-              "start": 8,
-              "end": 11
+              "start": 0,
+              "end": 3
             },
             {
-              "vocabulary_slug": "v-nanika",
-              "start": 11,
-              "end": 13
+              "vocabulary_slug": "ame-v",
+              "start": 3,
+              "end": 4
             },
             {
-              "vocabulary_slug": "deru-v",
-              "start": 14,
-              "end": 16
+              "vocabulary_slug": "furu-rain",
+              "start": 5,
+              "end": 7
             },
             {
-              "vocabulary_slug": "v-ki",
+              "vocabulary_slug": "omou",
+              "start": 9,
+              "end": 12,
+              "surface_form": "思って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "hashiru",
+              "start": 13,
+              "end": 16,
+              "surface_form": "走って",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "kaeru-v",
               "start": 16,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "suru",
-              "start": 18,
-              "end": 20
+              "end": 19,
+              "surface_form": "帰った",
+              "inflection": "ta"
             }
           ],
-          "furigana": "夜[よ]中[なか]のトイレは、今[いま]にも何[なに]かが出[で]る気[き]がする。"
+          "furigana": "今[いま]にも雨[あめ]が降[ふ]るかと思[おも]って、走[はし]って帰[かえ]った。"
         }
       ],
       "level": 9
