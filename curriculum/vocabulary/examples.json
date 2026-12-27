@@ -15052,22 +15052,23 @@
   "keeki": {
     "example_sentences": [
       {
-        "japanese": "冷蔵庫のケーキを半分食べてしまった。",
-        "english": "I ended up eating half the cake in the fridge.",
+        "japanese": "ケーキは、ご飯の後で食べましょう。",
+        "english": "Let's have the cake after the meal.",
         "vocabulary_slugs": [
-          "reizouko",
           "keeki",
-          "hanbun",
+          "gohan",
+          "v-ato",
           "taberu"
         ]
       },
       {
-        "japanese": "祖母の作るケーキは甘すぎない。",
-        "english": "The cakes my grandmother makes aren't too sweet.",
+        "japanese": "彼女が作ったケーキは、あまり甘くない。",
+        "english": "The cake she made isn't very sweet.",
         "vocabulary_slugs": [
-          "sobo",
+          "kanojo",
           "tsukuru",
           "keeki",
+          "amari",
           "amai"
         ]
       },
@@ -15085,9 +15086,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "keikan": {
@@ -31357,12 +31358,13 @@
   "shukudai": {
     "example_sentences": [
       {
-        "japanese": "今日の宿題を忘れました。",
-        "english": "I forgot today's homework.",
+        "japanese": "夏休みの宿題がまだ終わっていません。",
+        "english": "My summer vacation homework still isn't finished.",
         "vocabulary_slugs": [
-          "kyou",
+          "v-natsuyasumi",
           "shukudai",
-          "wasureru"
+          "mada",
+          "owaru"
         ]
       },
       {
@@ -31385,9 +31387,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shukufuku": {
@@ -40894,49 +40896,44 @@
   "geemu": {
     "example_sentences": [
       {
-        "japanese": "息子はゲームをしすぎて、目が悪くなってしまいました。",
-        "english": "My son played so many games that his eyesight got worse.",
+        "japanese": "兄は夜中の二時までゲームをしていました。",
+        "english": "My older brother was playing games until two in the morning.",
         "vocabulary_slugs": [
-          "musuko",
+          "ani",
+          "v-yonaka",
+          "ni-v",
+          "ji-oclock",
           "geemu",
-          "suru",
-          "me-v",
-          "warui",
-          "naru-become"
+          "suru"
         ]
       },
       {
-        "japanese": "雨の日は、家族みんなでゲームをして過ごします。",
-        "english": "On rainy days, the whole family spends the time playing games.",
+        "japanese": "雨だから、うちでゲームをしませんか。",
+        "english": "It's raining, so why don't we play a game at my place?",
         "vocabulary_slugs": [
           "ame-v",
-          "hi-sun-v",
-          "kazoku",
-          "minna",
+          "uchi",
           "geemu",
-          "suru",
-          "sugosu"
+          "suru"
         ]
       },
       {
-        "japanese": "祖父に新しいゲームを三回説明しましたが、まだ分からないようです。",
-        "english": "I explained the new game to Grandpa three times, but he still doesn't seem to get it.",
+        "japanese": "このゲームは、子供には少し難しいと思います。",
+        "english": "I think this game is a little hard for children.",
         "vocabulary_slugs": [
-          "sofu",
-          "atarashii-adj",
+          "kono",
           "geemu",
-          "san-v",
-          "kai-times",
-          "setsumei-suru",
-          "mada",
-          "wakaru"
+          "kodomo-v",
+          "sukoshi",
+          "muzukashii",
+          "omou"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsuri": {
@@ -45273,45 +45270,43 @@
   "naruhodo": {
     "example_sentences": [
       {
-        "japanese": "なるほど、この漢字は木が三つで森なんですね。",
-        "english": "I see, this kanji is three trees, so it means forest.",
+        "japanese": "なるほど、出口は地下にあるんですね。",
+        "english": "I see, so the exit is in the basement.",
         "vocabulary_slugs": [
           "naruhodo",
-          "kono",
-          "kanji-word",
-          "ki-tree-v",
-          "mittsu",
-          "mori"
+          "deguchi",
+          "chika",
+          "aru"
         ]
       },
       {
-        "japanese": "駅員の説明を聞いて、なるほどと思いました。",
-        "english": "After hearing the station staff's explanation, I thought, \"Ah, that makes sense.\"",
+        "japanese": "先生の図を見て、なるほどと思った。",
+        "english": "I looked at the teacher's diagram and thought, \"Ah, that makes sense.\"",
         "vocabulary_slugs": [
-          "ekiin",
-          "setsumei-suru",
-          "kiku-v",
+          "sensei",
+          "v-zu",
+          "miru-v",
           "naruhodo",
           "omou"
         ]
       },
       {
-        "japanese": "なるほど、だから猫が冷蔵庫の上にいるんですね。",
-        "english": "I see, so that's why the cat is on top of the fridge.",
+        "japanese": "「今日は大会があります。」「なるほど、人が多いですね。」",
+        "english": "\"There's a tournament today.\" \"Ah, no wonder it's so crowded.\"",
         "vocabulary_slugs": [
+          "kyou",
+          "v-taikai",
+          "aru",
           "naruhodo",
-          "dakara",
-          "neko",
-          "reizouko",
-          "ue",
-          "iru-exist"
+          "hito",
+          "ooi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "otsukaresama": {
@@ -45792,46 +45787,42 @@
   "kanari": {
     "example_sentences": [
       {
-        "japanese": "駅から旅館まで、歩くとかなり遠いです。",
-        "english": "It's quite a long way from the station to the inn on foot.",
+        "japanese": "熱がかなり高いので、今日は仕事を休みます。",
+        "english": "I have a pretty high fever, so I'm taking today off work.",
         "vocabulary_slugs": [
-          "eki",
-          "ryokan",
-          "aruku",
+          "netsu",
           "kanari",
-          "tooi"
+          "takai-adj",
+          "kyou",
+          "shigoto",
+          "yasumu"
         ]
       },
       {
-        "japanese": "一年でかなり日本語が上手になりましたね。",
-        "english": "Your Japanese has gotten a lot better in a year.",
+        "japanese": "昨日のテストは、かなり難しかったです。",
+        "english": "Yesterday's test was quite difficult.",
         "vocabulary_slugs": [
-          "ichi-v",
-          "nen-year",
+          "kinou",
+          "tesuto",
           "kanari",
-          "nihongo",
-          "jouzu",
-          "naru-become"
+          "muzukashii"
         ]
       },
       {
-        "japanese": "このカレーはかなり辛いので、牛乳を飲みながら食べました。",
-        "english": "This curry was pretty spicy, so I ate it while drinking milk.",
+        "japanese": "叔父はギターがかなり上手だ。",
+        "english": "My uncle is pretty good at the guitar.",
         "vocabulary_slugs": [
-          "kono",
-          "karee",
+          "oji",
+          "gitaa",
           "kanari",
-          "karai",
-          "gyuunyuu",
-          "nomu-v",
-          "taberu"
+          "jouzu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "juubun-na": {
@@ -69371,6 +69362,422 @@
           "v-sakubun",
           "pasokon",
           "v-kieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-beru": {
+    "example_sentences": [
+      {
+        "japanese": "後ろから自転車のベルが聞こえました。",
+        "english": "I heard a bicycle bell behind me.",
+        "vocabulary_slugs": [
+          "ushiro",
+          "jitensha",
+          "v-beru",
+          "kikoeru"
+        ]
+      },
+      {
+        "japanese": "店員がいないときは、このベルを使ってください。",
+        "english": "When there's no clerk here, please use this bell.",
+        "vocabulary_slugs": [
+          "ten-in",
+          "iru-exist",
+          "v-toki",
+          "kono",
+          "v-beru",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "ベルが止まらないので、全員外に出た。",
+        "english": "The bell wouldn't stop, so everyone went outside.",
+        "vocabulary_slugs": [
+          "v-beru",
+          "tomaru",
+          "v-zenin",
+          "soto",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chansu": {
+    "example_sentences": [
+      {
+        "japanese": "アメリカで働くチャンスをもらいました。",
+        "english": "I got a chance to work in America.",
+        "vocabulary_slugs": [
+          "v-amerika",
+          "hataraku",
+          "v-chansu",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "今がチャンスだ。赤ちゃんが寝ている。",
+        "english": "Now's our chance. The baby is asleep.",
+        "vocabulary_slugs": [
+          "ima",
+          "v-chansu",
+          "akachan",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "私たちのチームにも、まだチャンスがあります。",
+        "english": "Our team still has a chance, too.",
+        "vocabulary_slugs": [
+          "watashitachi",
+          "v-chiimu",
+          "mada",
+          "v-chansu",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-de": {
+    "example_sentences": [
+      {
+        "japanese": "このホテルのシャワーは、水の出が悪い。",
+        "english": "The shower at this hotel has weak water flow.",
+        "vocabulary_slugs": [
+          "kono",
+          "hoteru",
+          "v-shawaa",
+          "mizu",
+          "v-de",
+          "warui"
+        ]
+      },
+      {
+        "japanese": "今夜は月の出が遅いです。",
+        "english": "The moon rises late tonight.",
+        "vocabulary_slugs": [
+          "v-konya",
+          "tsuki-v",
+          "v-de",
+          "osoi"
+        ]
+      },
+      {
+        "japanese": "市長は地方の大学の出だ。",
+        "english": "The mayor is a graduate of a regional university.",
+        "vocabulary_slugs": [
+          "v-shichou",
+          "chihou",
+          "daigaku",
+          "v-de"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ittai": {
+    "example_sentences": [
+      {
+        "japanese": "朝の五時に電話をかけたのは、一体誰ですか。",
+        "english": "Who on earth called at five in the morning?",
+        "vocabulary_slugs": [
+          "asa",
+          "go-v",
+          "ji-oclock",
+          "denwa",
+          "kakeru-call",
+          "v-ittai",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "車の鍵は一体どこだろう。ポケットにもない。",
+        "english": "Where in the world are the car keys? They're not in my pocket either.",
+        "vocabulary_slugs": [
+          "kuruma",
+          "kagi",
+          "v-ittai",
+          "doko",
+          "v-poketto",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "この青い食べ物は一体何ですか。",
+        "english": "What on earth is this blue food?",
+        "vocabulary_slugs": [
+          "kono",
+          "aoi",
+          "tabemono",
+          "v-ittai",
+          "nan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-na": {
+    "example_sentences": [
+      {
+        "japanese": "この白い花の名を知っていますか。",
+        "english": "Do you know the name of this white flower?",
+        "vocabulary_slugs": [
+          "kono",
+          "shiroi",
+          "hana-v",
+          "v-na",
+          "shiru"
+        ]
+      },
+      {
+        "japanese": "叔母は犬に「パン」という名をつけた。",
+        "english": "My aunt gave her dog the name \"Bread.\"",
+        "vocabulary_slugs": [
+          "oba",
+          "inu",
+          "pan",
+          "v-na",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "名もない小さな店のラーメンが、一番おいしかった。",
+        "english": "The best ramen was at a little no-name shop.",
+        "vocabulary_slugs": [
+          "v-na",
+          "v-nai-2",
+          "v-chiisana",
+          "mise",
+          "raamen",
+          "ichiban",
+          "oishii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ofukuro": {
+    "example_sentences": [
+      {
+        "japanese": "昨日、おふくろから電話があった。",
+        "english": "I got a call from my mom yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-ofukuro",
+          "denwa",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "やっぱり、おふくろのカレーが一番うまい。",
+        "english": "My mom's curry really is the best.",
+        "vocabulary_slugs": [
+          "yappari",
+          "v-ofukuro",
+          "karee",
+          "ichiban",
+          "v-umai"
+        ]
+      },
+      {
+        "japanese": "日曜日は、入院しているおふくろに会いに行く。",
+        "english": "On Sunday I'm going to see my mom, who's in the hospital.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "nyuuin-suru",
+          "v-ofukuro",
+          "au",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sorosoro": {
+    "example_sentences": [
+      {
+        "japanese": "おじいちゃん、そろそろ薬の時間ですよ。",
+        "english": "Grandpa, it's almost time for your medicine.",
+        "vocabulary_slugs": [
+          "v-ojiichan",
+          "v-sorosoro",
+          "kusuri",
+          "jikan"
+        ]
+      },
+      {
+        "japanese": "そろそろ晩ご飯を作りましょう。",
+        "english": "Let's start making dinner soon.",
+        "vocabulary_slugs": [
+          "v-sorosoro",
+          "bangohan",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "スマホが遅いので、そろそろ新しい物がほしい。",
+        "english": "My phone is slow, so it's about time I got a new one.",
+        "vocabulary_slugs": [
+          "v-sumaho",
+          "osoi",
+          "v-sorosoro",
+          "atarashii-adj",
+          "mono"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taipu": {
+    "example_sentences": [
+      {
+        "japanese": "このタイプの傘は、風に強いです。",
+        "english": "This type of umbrella holds up well in the wind.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-taipu",
+          "kasa",
+          "kaze-wind",
+          "tsuyoi"
+        ]
+      },
+      {
+        "japanese": "姉は、考える前に動くタイプです。",
+        "english": "My older sister is the type who acts before she thinks.",
+        "vocabulary_slugs": [
+          "ane",
+          "kangaeru",
+          "mae",
+          "ugoku",
+          "v-taipu"
+        ]
+      },
+      {
+        "japanese": "僕は、よく食べる人がタイプだ。",
+        "english": "My type is someone who eats a lot.",
+        "vocabulary_slugs": [
+          "boku",
+          "yoku",
+          "taberu",
+          "hito",
+          "v-taipu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zuibun": {
+    "example_sentences": [
+      {
+        "japanese": "ずいぶん重い箱ですね。中は何ですか。",
+        "english": "That's a pretty heavy box. What's inside?",
+        "vocabulary_slugs": [
+          "v-zuibun",
+          "omoi",
+          "hako",
+          "naka",
+          "nan"
+        ]
+      },
+      {
+        "japanese": "今朝はずいぶん早く起きましたね。",
+        "english": "You got up awfully early this morning.",
+        "vocabulary_slugs": [
+          "v-konchou",
+          "v-zuibun",
+          "hayai-early",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "バスが来ないので、ずいぶん歩きました。",
+        "english": "The bus didn't come, so I walked quite a long way.",
+        "vocabulary_slugs": [
+          "basu",
+          "kuru-v",
+          "v-zuibun",
+          "aruku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dai-3": {
+    "example_sentences": [
+      {
+        "japanese": "ビールの大を二つお願いします。",
+        "english": "Two large beers, please.",
+        "vocabulary_slugs": [
+          "biiru",
+          "v-dai-3",
+          "futatsu",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "大ニュースだよ。先生に赤ちゃんが生まれた。",
+        "english": "Big news! Our teacher had a baby.",
+        "vocabulary_slugs": [
+          "v-dai-3",
+          "nyuusu",
+          "sensei",
+          "akachan",
+          "umareru"
+        ]
+      },
+      {
+        "japanese": "部長の家は、八人の大家族です。",
+        "english": "The department manager has a big family of eight.",
+        "vocabulary_slugs": [
+          "buchou",
+          "ie",
+          "hachi-v",
+          "nin-counter",
+          "v-dai-3",
+          "kazoku"
         ]
       }
     ],
