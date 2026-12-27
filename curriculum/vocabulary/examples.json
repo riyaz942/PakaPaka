@@ -7665,29 +7665,31 @@
         ]
       },
       {
-        "japanese": "友達と机を運ぶ。",
-        "english": "I carry the desk with a friend.",
+        "japanese": "駅員が、おばあさんのかばんを運んだ。",
+        "english": "The station attendant carried the old lady's bag.",
         "vocabulary_slugs": [
-          "tomodachi",
-          "tsukue",
+          "ekiin",
+          "obaasan",
+          "kaban",
           "hakobu"
         ]
       },
       {
-        "japanese": "母は野菜を家に運んだ。",
-        "english": "Mom carried the vegetables home.",
+        "japanese": "このベッドは重いから、二人で運びましょう。",
+        "english": "This bed is heavy, so let's carry it together.",
         "vocabulary_slugs": [
-          "haha",
-          "yasai",
-          "ie",
+          "kono",
+          "beddo",
+          "omoi",
+          "v-futari",
           "hakobu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "han-time": {
@@ -10474,14 +10476,14 @@
   "iken": {
     "example_sentences": [
       {
-        "japanese": "会議で自分の意見を言うのは難しいです。",
-        "english": "It's hard to give your own opinion in a meeting.",
+        "japanese": "部屋の色で、夫と意見が分かれました。",
+        "english": "My husband and I disagreed about the color of the room.",
         "vocabulary_slugs": [
-          "kaigi",
-          "jibun",
+          "heya",
+          "iro",
+          "otto",
           "iken",
-          "iu-v",
-          "muzukashii"
+          "v-wakareru"
         ]
       },
       {
@@ -10510,9 +10512,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ikeru": {
@@ -16558,45 +16560,42 @@
   "kojin": {
     "example_sentences": [
       {
-        "japanese": "これは会社のパソコンで、個人のものではありません。",
-        "english": "This is the company's computer, not a personal one.",
+        "japanese": "ここは個人の家ですから、入らないでください。",
+        "english": "This is a private home, so please don't come in.",
         "vocabulary_slugs": [
-          "kore",
+          "koko",
+          "kojin",
+          "ie",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "彼女はチームをやめて、個人で大会に出ました。",
+        "english": "She left the team and entered the tournament as an individual.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-chiimu",
+          "v-yameru",
+          "kojin",
+          "v-taikai",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "会社のお金と個人のお金は、分けなければならない。",
+        "english": "You have to keep company money and personal money separate.",
+        "vocabulary_slugs": [
           "kaisha",
-          "pasokon",
+          "okane",
           "kojin",
-          "mono"
-        ]
-      },
-      {
-        "japanese": "個人の電話番号は書かなくてもいいです。",
-        "english": "You don't have to write your personal phone number.",
-        "vocabulary_slugs": [
-          "kojin",
-          "denwabangou",
-          "kaku"
-        ]
-      },
-      {
-        "japanese": "私個人の意見ですが、この店のパンが一番おいしいと思います。",
-        "english": "That's just my personal opinion, but I think this shop's bread is the best.",
-        "vocabulary_slugs": [
-          "watashi",
-          "kojin",
-          "iken",
-          "kono",
-          "mise",
-          "pan",
-          "ichiban",
-          "oishii",
-          "omou"
+          "v-wakeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koko": {
@@ -25614,19 +25613,20 @@
         ]
       },
       {
-        "japanese": "母に写真を送った。",
-        "english": "I sent a photo to my mom.",
+        "japanese": "叔母に新しいセーターを送りました。",
+        "english": "I sent my aunt a new sweater.",
         "vocabulary_slugs": [
-          "haha",
-          "shashin",
+          "oba",
+          "atarashii-adj",
+          "seetaa",
           "okuru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "okusan": {
@@ -40110,47 +40110,42 @@
   "undou-suru": {
     "example_sentences": [
       {
-        "japanese": "祖父は八十歳ですが、毎朝庭で運動しています。",
-        "english": "My grandfather is eighty, but he exercises in the garden every morning.",
-        "vocabulary_slugs": [
-          "sofu",
-          "hachi-v",
-          "juu-v",
-          "sai-age",
-          "maiasa",
-          "niwa",
-          "undou-suru"
-        ]
-      },
-      {
-        "japanese": "運動しすぎて、次の日は階段を上がるのが大変でした。",
-        "english": "I overdid the exercise, and the next day even climbing the stairs was a struggle.",
+        "japanese": "運動した後で飲む水は、おいしいです。",
+        "english": "Water tastes great after you exercise.",
         "vocabulary_slugs": [
           "undou-suru",
-          "tsugi",
-          "hi-sun-v",
-          "kaidan",
-          "agaru",
-          "taihen"
+          "nomu-v",
+          "mizu",
+          "oishii"
         ]
       },
       {
-        "japanese": "体重を減らすために、夕方は一時間運動することにしました。",
-        "english": "To lose weight, I've decided to exercise for an hour every evening.",
+        "japanese": "医者は父に「もう少し運動してください」と言った。",
+        "english": "The doctor told my father, \"Please exercise a little more.\"",
         "vocabulary_slugs": [
-          "taiju",
-          "herasu",
-          "yuugata",
+          "isha",
+          "chichi",
+          "v-mousukoshi",
+          "undou-suru",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "一年間運動しなかったので、体が重いです。",
+        "english": "I didn't exercise for a whole year, so my body feels heavy.",
+        "vocabulary_slugs": [
           "ichi-v",
-          "jikan",
-          "undou-suru"
+          "v-nenkan",
+          "undou-suru",
+          "karada",
+          "omoi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yakyuu": {
@@ -64522,6 +64517,388 @@
           "v-tadachini",
           "v-haisha-2",
           "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yousuruni": {
+    "example_sentences": [
+      {
+        "japanese": "要するに、君はパーティーに行きたくないのですね。",
+        "english": "So in short, you don't want to go to the party.",
+        "vocabulary_slugs": [
+          "v-yousuruni",
+          "kimi",
+          "v-paatii",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "長い手紙を読んだ。要するに、彼はお金がほしいのだ。",
+        "english": "I read his long letter. To sum up, he wants money.",
+        "vocabulary_slugs": [
+          "nagai-adj",
+          "tegami",
+          "yomu",
+          "v-yousuruni",
+          "kare",
+          "okane"
+        ]
+      },
+      {
+        "japanese": "要するに、犬が父の靴下を食べたのです。",
+        "english": "In a word, the dog ate my dad's socks.",
+        "vocabulary_slugs": [
+          "v-yousuruni",
+          "inu",
+          "chichi",
+          "kutsushita",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bin-2": {
+    "example_sentences": [
+      {
+        "japanese": "アメリカ行きの便は、何時に出ますか。",
+        "english": "What time does the flight to America leave?",
+        "vocabulary_slugs": [
+          "v-amerika",
+          "v-iki-3",
+          "v-bin-2",
+          "nannji",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "台風で、午後の便が遅れています。",
+        "english": "The afternoon flights are running late because of the typhoon.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "gogo",
+          "v-bin-2",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "部長は明日、朝の便で帰ります。",
+        "english": "The department manager is coming back on the morning flight tomorrow.",
+        "vocabulary_slugs": [
+          "buchou",
+          "ashita",
+          "asa",
+          "v-bin-2",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-men": {
+    "example_sentences": [
+      {
+        "japanese": "箱は、赤い面を上にして重ねてください。",
+        "english": "Please stack the boxes with the red side facing up.",
+        "vocabulary_slugs": [
+          "hako",
+          "akai",
+          "v-men",
+          "ue",
+          "suru",
+          "kasaneru"
+        ]
+      },
+      {
+        "japanese": "うるさい社長にも、親切な面がある。",
+        "english": "Even our nagging company president has a kind side.",
+        "vocabulary_slugs": [
+          "v-urusai",
+          "shachou",
+          "shinsetsu",
+          "v-men",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "子供たちは、動物の面をつけて歌いました。",
+        "english": "The children put on animal masks and sang.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "doubutsu",
+          "v-men",
+          "tsukeru",
+          "utau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ishi": {
+    "example_sentences": [
+      {
+        "japanese": "会社をやめる意思を、部長に伝えました。",
+        "english": "I told my manager that I intend to leave the company.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "v-yameru",
+          "v-ishi",
+          "buchou",
+          "tsutaeru"
+        ]
+      },
+      {
+        "japanese": "彼女は自分の意思で、国に帰った。",
+        "english": "She went back to her country of her own free will.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "jibun",
+          "v-ishi",
+          "v-kuni",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "祖母には、この家を売る意思が全くない。",
+        "english": "My grandmother has no intention at all of selling this house.",
+        "vocabulary_slugs": [
+          "sobo",
+          "kono",
+          "ie",
+          "uru",
+          "v-ishi",
+          "v-mattaku",
+          "v-nai-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-igai": {
+    "example_sentences": [
+      {
+        "japanese": "昨日、意外な人から電話があった。",
+        "english": "Yesterday I got a call from someone I never expected.",
+        "vocabulary_slugs": [
+          "kinou",
+          "v-igai",
+          "hito",
+          "denwa",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "このコーヒーは、意外に甘いですね。",
+        "english": "This coffee is surprisingly sweet, isn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "koohii",
+          "v-igai",
+          "amai"
+        ]
+      },
+      {
+        "japanese": "あの静かな店員が歌手だったのは、意外でした。",
+        "english": "I was surprised that that quiet shop clerk was a singer.",
+        "vocabulary_slugs": [
+          "ano",
+          "shizuka",
+          "ten-in",
+          "v-kashu",
+          "v-igai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-i-4": {
+    "example_sentences": [
+      {
+        "japanese": "大使は、町の人々に友好の意を伝えました。",
+        "english": "The ambassador expressed goodwill to the people of the town.",
+        "vocabulary_slugs": [
+          "v-taishi",
+          "machi-v",
+          "v-hitobito",
+          "v-yuukou-2",
+          "v-i-4",
+          "tsutaeru"
+        ]
+      },
+      {
+        "japanese": "彼は、部下を意のままに動かしている。",
+        "english": "He moves his subordinates around just as he pleases.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-buka",
+          "v-i-4",
+          "v-mama-2",
+          "ugokasu"
+        ]
+      },
+      {
+        "japanese": "「昼食」は、「昼ご飯」の意です。",
+        "english": "\"Chūshoku\" means \"lunch.\"",
+        "vocabulary_slugs": [
+          "v-chuushoku",
+          "hirugohan",
+          "v-i-4"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-un": {
+    "example_sentences": [
+      {
+        "japanese": "今日は運が悪い。バスも電車も遅れている。",
+        "english": "I'm out of luck today. The bus and the train are both late.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-un",
+          "warui",
+          "basu",
+          "densha",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "無くしたカメラが見つかって、運がよかったですね。",
+        "english": "You were lucky that your lost camera turned up.",
+        "vocabulary_slugs": [
+          "nakusu",
+          "kamera",
+          "mitsukaru",
+          "v-un",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "テストができたのは、ただの運です。",
+        "english": "It was just luck that I did well on the test.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "dekiru",
+          "v-tada",
+          "v-un"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iji-2": {
+    "example_sentences": [
+      {
+        "japanese": "弟は、まずいカレーを意地で全部食べた。",
+        "english": "My little brother ate all of the awful curry out of sheer stubbornness.",
+        "vocabulary_slugs": [
+          "otouto",
+          "mazui",
+          "karee",
+          "v-iji-2",
+          "zenbu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "祖父は意地でも病院に行きません。",
+        "english": "My grandfather stubbornly refuses to go to the hospital.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-iji-2",
+          "byouin",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "僕にも意地がある。ここでやめたくない。",
+        "english": "I have my pride too. I don't want to quit here.",
+        "vocabulary_slugs": [
+          "boku",
+          "v-iji-2",
+          "aru",
+          "koko",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ijiwaru": {
+    "example_sentences": [
+      {
+        "japanese": "意地悪を言う店員がいるから、あの店には行かない。",
+        "english": "There's a clerk there who says mean things, so I don't go to that shop.",
+        "vocabulary_slugs": [
+          "v-ijiwaru",
+          "iu-v",
+          "ten-in",
+          "iru-exist",
+          "ano",
+          "mise",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "兄は意地悪をして、私の靴を屋上に出した。",
+        "english": "My older brother was being mean and put my shoes out on the roof.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-ijiwaru",
+          "suru",
+          "watashi",
+          "kutsu",
+          "v-okujou",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "子供のとき、弟に意地悪をしたことがあります。",
+        "english": "When I was a kid, I was sometimes mean to my little brother.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-toki",
+          "otouto",
+          "v-ijiwaru",
+          "suru"
         ]
       }
     ],
