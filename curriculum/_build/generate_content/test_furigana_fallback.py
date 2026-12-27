@@ -76,6 +76,20 @@ class KnownReadingTest(unittest.TestCase):
     def test_the_taught_reading_wins_for_the_word_itself(self):
         self.check({"私": "わたし", "今": "いま"}, ("私は今行く。", "私[わたし]は今[いま]行[い]く。"))
 
+    def test_a_dictionary_prefix_keeps_its_reading_beside_the_same_noun(self):
+        self.check({"中": "なか"}, ("中学校の中", "中[ちゅう]学[がっ]校[こう]の中[なか]"))
+
+    def test_reviewed_counter_changes_fill_dictionary_gaps(self):
+        self.check({"十": "じゅう", "匹": "ひき"},
+                   ("十冊の本", "十[じゅっ]冊[さつ]の本[ほん]"),
+                   ("三匹の猫", "三[さん]匹[びき]の猫[ねこ]"),
+                   ("何匹", "何[なん]匹[びき]"),
+                   ("八歳", "八[はっ]歳[さい]"), ("十個", "十[じゅっ]個[こ]"),
+                   ("九十八歳", "九[きゅう]十[じゅう]八[はっ]歳[さい]"),
+                   ("二十歳", "二十歳[はたち]"),
+                   ("二冊", "二[に]冊[さつ]"), ("十人", "十[じゅう]人[にん]"),
+                   ("十本", "十[じっ]本[ぽん]"))
+
     def test_nani_and_nan_follow_the_next_word(self):
         self.check({"何": "なん", "言う": "いう"}, ("何を食べる。", "何[なに]を食[た]べる。"), ("何か食べる。", "何[なに]か食[た]べる。"),
                    ("何も食べない。", "何[なに]も食[た]べない。"), ("何について書く。", "何[なに]について書[か]く。"),

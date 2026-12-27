@@ -22,6 +22,8 @@ import os
 import re
 import unicodedata
 
+from wordlist import counters
+
 BUILD_DIR = os.path.dirname(os.path.abspath(__file__))
 DATASET_PATH = os.path.join(BUILD_DIR, "data", "JmdictFurigana.txt")
 
@@ -211,6 +213,10 @@ def _known_reading(tokens, i, known_readings, primary_by_word):
     feature = tokens[i].feature
     if _fused_to_previous(tokens, i, primary_by_word):
         return None
+    # 中 in 中学校 is the prefix ちゅう. The standalone noun 中 is なか.
+    if getattr(feature, "pos1", None) == "接頭辞" and i + 1 < len(tokens):
+        if tokens[i].surface + tokens[i + 1].surface in primary_by_word:
+            return None
     if getattr(feature, "pos2", None) == "数詞" and i + 1 < len(tokens):
         if getattr(tokens[i + 1].feature, "pos1", None) == "接尾辞":
             return None
@@ -230,6 +236,22 @@ def _known_reading(tokens, i, known_readings, primary_by_word):
     if tokens[i].surface == "方" and i > 0 and tokens[i - 1].surface in _THIS_PERSON and after != "が":
         return "かた"
     return known_readings.get(tokens[i].surface)
+
+
+def _counter_notation(number, counter, host_reading, suffix_reading):
+    """Fill dictionary gaps from the reviewed counter table. Split only
+    when one side keeps its reading, as in 十冊 or 三匹."""
+    if len(number) != 1 or len(counter) != 1 or not is_kanji(number) or not is_kanji(counter):
+        return None
+    choices = counters.readings(counters.parse_number(number), counter)
+    if not choices or any(r.kind != "change" or r.text == host_reading + suffix_reading for r in choices):
+        return None
+    reading = choices[0].text
+    if reading.endswith(suffix_reading):
+        return f"{number}[{reading.removesuffix(suffix_reading)}]{counter}[{suffix_reading}]"
+    if reading.startswith(host_reading):
+        return f"{number}[{host_reading}]{counter}[{reading.removeprefix(host_reading)}]"
+    return None
 
 
 def _suffix_compound_notation(tokens, i, by_word_reading, primary_by_word):
@@ -257,10 +279,10 @@ def _suffix_compound_notation(tokens, i, by_word_reading, primary_by_word):
     host, suffix = tokens[i], tokens[i + 1]
     if getattr(suffix.feature, "pos1", None) != "接尾辞":
         return None
-    # A host already bound to a numeral belongs to the larger compound, so
-    # pairing it rightwards would annotate a word that isn't there: the 日中
-    # of 一日中 is not にっちゅう.
-    if i > 0 and getattr(tokens[i - 1].feature, "pos2", None) == "数詞":
+    # Don't read 日中 inside 一日中 as a separate dictionary word. A final
+    # digit can still undergo a counter sound change (九十 + 八 + 歳).
+    after_number = i > 0 and getattr(tokens[i - 1].feature, "pos2", None) == "数詞"
+    if after_number and host.surface not in counters.DIGIT:
         return None
 
     host_reading = _token_reading(host)
@@ -273,7 +295,9 @@ def _suffix_compound_notation(tokens, i, by_word_reading, primary_by_word):
         return None
 
     notation = primary_by_word.get(compound)
-    if notation is None or strip_furigana(notation) != compound:
+    if notation is None and getattr(host.feature, "pos2", None) == "数詞":
+        return _counter_notation(host.surface, suffix.surface, host_reading, suffix_reading)
+    if after_number or notation is None or strip_furigana(notation) != compound:
         return None
     return notation
 
