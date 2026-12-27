@@ -1503,19 +1503,20 @@
         ]
       },
       {
-        "japanese": "週末に海で遊ぶ。",
-        "english": "I play at the sea on the weekend.",
+        "japanese": "宿題が終わってから、ゲームで遊びましょう。",
+        "english": "Let's play a game after the homework is done.",
         "vocabulary_slugs": [
-          "shuumatsu",
-          "umi",
-          "asobu"
+          "asobu",
+          "shukudai",
+          "owaru",
+          "geemu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "asoko": {
@@ -17799,12 +17800,14 @@
         ]
       },
       {
-        "japanese": "公園でお弁当を食べる。",
-        "english": "I eat a boxed lunch at the park.",
+        "japanese": "公園の木の下で本を読んだ。",
+        "english": "I read a book under a tree in the park.",
         "vocabulary_slugs": [
           "kouen",
-          "bentou",
-          "taberu"
+          "ki-tree-v",
+          "shita-v",
+          "hon",
+          "yomu"
         ]
       },
       {
@@ -17818,9 +17821,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koujou": {
@@ -21494,19 +21497,21 @@
         ]
       },
       {
-        "japanese": "試験の問題は難しいです。",
-        "english": "The exam questions are difficult.",
+        "japanese": "お金の問題で友達とけんかした。",
+        "english": "I had a fight with a friend over money problems.",
         "vocabulary_slugs": [
-          "shiken",
           "mondai",
-          "muzukashii"
+          "okane",
+          "tomodachi",
+          "v-kenka-2",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mondaiten": {
@@ -24174,12 +24179,14 @@
         ]
       },
       {
-        "japanese": "週末の公園は賑やかです。",
-        "english": "The park is bustling on the weekend.",
+        "japanese": "兄弟が多くて、うちは毎日賑やかだ。",
+        "english": "I have a lot of siblings, so our house is lively every day.",
         "vocabulary_slugs": [
-          "shuumatsu",
-          "kouen",
-          "nigiyaka"
+          "nigiyaka",
+          "kyoudai",
+          "ooi",
+          "uchi",
+          "mainichi"
         ]
       },
       {
@@ -24193,9 +24200,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "nihon": {
@@ -81537,6 +81544,615 @@
           "furui-adj",
           "chizu",
           "naka",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aku-2": {
+    "example_sentences": [
+      {
+        "japanese": "あのパン屋は朝七時に開く。",
+        "english": "That bakery opens at seven in the morning.",
+        "vocabulary_slugs": [
+          "v-aku-2",
+          "ano",
+          "pan",
+          "v-ya-2",
+          "asa",
+          "nana-v",
+          "ji-oclock"
+        ]
+      },
+      {
+        "japanese": "ホテルの入口のドアは自動で開く。",
+        "english": "The door at the hotel entrance opens automatically.",
+        "vocabulary_slugs": [
+          "v-aku-2",
+          "hoteru",
+          "iriguchi",
+          "doa",
+          "v-jidou-2"
+        ]
+      },
+      {
+        "japanese": "この箱は小さい鍵で開くよ。",
+        "english": "This box opens with a small key.",
+        "vocabulary_slugs": [
+          "v-aku-2",
+          "kono",
+          "hako",
+          "chiisai",
+          "kagi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-arubaito": {
+    "example_sentences": [
+      {
+        "japanese": "土曜日は喫茶店でアルバイトをしています。",
+        "english": "On Saturdays I work part-time at a coffee shop.",
+        "vocabulary_slugs": [
+          "v-arubaito",
+          "doyoubi",
+          "kissaten",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "アルバイトのお金でギターを買った。",
+        "english": "I bought a guitar with the money from my part-time job.",
+        "vocabulary_slugs": [
+          "v-arubaito",
+          "okane",
+          "gitaa",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "今日はアルバイトがあるから、先に帰るね。",
+        "english": "I have my part-time job today, so I'm heading out first.",
+        "vocabulary_slugs": [
+          "v-arubaito",
+          "kyou",
+          "aru",
+          "v-sakini",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fakkusu": {
+    "example_sentences": [
+      {
+        "japanese": "父の会社では、まだファックスを使っている。",
+        "english": "They still use a fax machine at my father's company.",
+        "vocabulary_slugs": [
+          "v-fakkusu",
+          "chichi",
+          "kaisha",
+          "mada",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "駅からの地図をファックスで送ります。",
+        "english": "I'll fax you a map from the station.",
+        "vocabulary_slugs": [
+          "v-fakkusu",
+          "eki",
+          "chizu",
+          "okuru"
+        ]
+      },
+      {
+        "japanese": "ホテルから返事のファックスが来た。",
+        "english": "A fax came from the hotel in reply.",
+        "vocabulary_slugs": [
+          "v-fakkusu",
+          "hoteru",
+          "v-henji",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gawa": {
+    "example_sentences": [
+      {
+        "japanese": "紙の白い側に名前を書いてください。",
+        "english": "Please write your name on the white side of the paper.",
+        "vocabulary_slugs": [
+          "v-gawa",
+          "kami-paper",
+          "shiroi",
+          "namae",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "バスでは、海が見える側に座りたい。",
+        "english": "On the bus, I want to sit on the side where you can see the ocean.",
+        "vocabulary_slugs": [
+          "v-gawa",
+          "basu",
+          "umi",
+          "mieru",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "教える側も色々なことを学ぶ。",
+        "english": "The one doing the teaching learns all sorts of things too.",
+        "vocabulary_slugs": [
+          "v-gawa",
+          "oshieru",
+          "iroiro",
+          "koto",
+          "v-manabu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mousugu": {
+    "example_sentences": [
+      {
+        "japanese": "もうすぐ夏休みですね。",
+        "english": "It's almost summer vacation, isn't it?",
+        "vocabulary_slugs": [
+          "v-mousugu",
+          "v-natsuyasumi"
+        ]
+      },
+      {
+        "japanese": "もうすぐ妹が生まれます。",
+        "english": "My little sister is going to be born soon.",
+        "vocabulary_slugs": [
+          "v-mousugu",
+          "imouto",
+          "umareru"
+        ]
+      },
+      {
+        "japanese": "仕事はもうすぐ終わるから、少し待ってください。",
+        "english": "I'll be done with work soon, so please wait a little.",
+        "vocabulary_slugs": [
+          "v-mousugu",
+          "shigoto",
+          "owaru",
+          "sukoshi",
+          "matsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mukou-2": {
+    "example_sentences": [
+      {
+        "japanese": "川の向こうに小さい町が見えます。",
+        "english": "You can see a small town across the river.",
+        "vocabulary_slugs": [
+          "v-mukou-2",
+          "kawa-v",
+          "chiisai",
+          "machi-v",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "向こうに着いてから、電話してください。",
+        "english": "Please call me after you get there.",
+        "vocabulary_slugs": [
+          "v-mukou-2",
+          "v-tsuku-2",
+          "denwa",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "窓の向こうで猫が寝ている。",
+        "english": "A cat is sleeping on the other side of the window.",
+        "vocabulary_slugs": [
+          "v-mukou-2",
+          "mado",
+          "neko",
+          "neru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nandatte": {
+    "example_sentences": [
+      {
+        "japanese": "「昨日、会社を辞めたよ。」「なんだって！」",
+        "english": "\"I quit my job yesterday.\" \"What?!\"",
+        "vocabulary_slugs": [
+          "v-nandatte",
+          "kinou",
+          "kaisha",
+          "v-yameru-2"
+        ]
+      },
+      {
+        "japanese": "なんだって？僕の自転車を売ったの？",
+        "english": "What?! You sold my bicycle?",
+        "vocabulary_slugs": [
+          "v-nandatte",
+          "boku",
+          "jitensha",
+          "uru"
+        ]
+      },
+      {
+        "japanese": "なんだって？そんな話は聞いていないよ。",
+        "english": "What?! Nobody told me about that.",
+        "vocabulary_slugs": [
+          "v-nandatte",
+          "sonna",
+          "hanashi",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-narabu": {
+    "example_sentences": [
+      {
+        "japanese": "バスに乗る人はここに並んでください。",
+        "english": "If you're taking the bus, please line up here.",
+        "vocabulary_slugs": [
+          "v-narabu",
+          "basu",
+          "noru",
+          "hito",
+          "koko"
+        ]
+      },
+      {
+        "japanese": "一時間並んだのに、ケーキはもうなかった。",
+        "english": "I stood in line for an hour, but the cake was already gone.",
+        "vocabulary_slugs": [
+          "v-narabu",
+          "ichi-v",
+          "jikan",
+          "keeki",
+          "mou",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "机の上に同じ辞書が三冊並んでいる。",
+        "english": "Three copies of the same dictionary are lined up on the desk.",
+        "vocabulary_slugs": [
+          "v-narabu",
+          "tsukue",
+          "ue",
+          "onaji",
+          "jisho",
+          "san-v",
+          "satsu-counter"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ootobai": {
+    "example_sentences": [
+      {
+        "japanese": "兄はオートバイを二台持っている。",
+        "english": "My older brother has two motorcycles.",
+        "vocabulary_slugs": [
+          "v-ootobai",
+          "ani",
+          "ni-v",
+          "dai-counter",
+          "motsu"
+        ]
+      },
+      {
+        "japanese": "雪の日にオートバイに乗るのは危ない。",
+        "english": "It's dangerous to ride a motorcycle on a snowy day.",
+        "vocabulary_slugs": [
+          "v-ootobai",
+          "yuki",
+          "hi-sun-v",
+          "noru",
+          "abunai"
+        ]
+      },
+      {
+        "japanese": "オートバイの音で赤ちゃんが起きた。",
+        "english": "The sound of a motorcycle woke the baby up.",
+        "vocabulary_slugs": [
+          "v-ootobai",
+          "v-oto",
+          "akachan",
+          "okiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oozei": {
+    "example_sentences": [
+      {
+        "japanese": "大勢の人がコンサートに来ました。",
+        "english": "A lot of people came to the concert.",
+        "vocabulary_slugs": [
+          "v-oozei",
+          "hito",
+          "v-konsaato",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "大勢で食べるご飯はおいしい。",
+        "english": "Food tastes good when you eat with a big group.",
+        "vocabulary_slugs": [
+          "v-oozei",
+          "taberu",
+          "gohan",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "夏の海には子供が大勢いる。",
+        "english": "There are lots of children at the beach in summer.",
+        "vocabulary_slugs": [
+          "v-oozei",
+          "natsu",
+          "umi",
+          "kodomo-v",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ryoushin": {
+    "example_sentences": [
+      {
+        "japanese": "両親は小さな店をやっています。",
+        "english": "My parents run a small shop.",
+        "vocabulary_slugs": [
+          "v-ryoushin",
+          "v-chiisana",
+          "mise",
+          "v-yaru"
+        ]
+      },
+      {
+        "japanese": "旅行のことを、まだ両親に話していない。",
+        "english": "I haven't told my parents about the trip yet.",
+        "vocabulary_slugs": [
+          "v-ryoushin",
+          "ryokou-suru",
+          "koto",
+          "mada",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "これは両親にもらった時計です。",
+        "english": "This is a watch I got from my parents.",
+        "vocabulary_slugs": [
+          "v-ryoushin",
+          "kore",
+          "morau",
+          "tokei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sandaru": {
+    "example_sentences": [
+      {
+        "japanese": "サンダルの中に砂が入った。",
+        "english": "Sand got into my sandals.",
+        "vocabulary_slugs": [
+          "v-sandaru",
+          "naka",
+          "suna",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "このサンダルは私の足には大きすぎる。",
+        "english": "These sandals are too big for my feet.",
+        "vocabulary_slugs": [
+          "v-sandaru",
+          "kono",
+          "watashi",
+          "ashi-v",
+          "ookii"
+        ]
+      },
+      {
+        "japanese": "暑い日はいつもサンダルで出かけます。",
+        "english": "On hot days I always go out in sandals.",
+        "vocabulary_slugs": [
+          "v-sandaru",
+          "atsui-hot",
+          "hi-sun-v",
+          "itsumo",
+          "dekakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shimaru": {
+    "example_sentences": [
+      {
+        "japanese": "ドアが閉まります。気をつけてください。",
+        "english": "The doors are closing. Please be careful.",
+        "vocabulary_slugs": [
+          "v-shimaru",
+          "doa",
+          "v-kiwotsukeru"
+        ]
+      },
+      {
+        "japanese": "服が多すぎて、スーツケースが閉まらない。",
+        "english": "I have too many clothes, and my suitcase won't close.",
+        "vocabulary_slugs": [
+          "v-shimaru",
+          "fuku",
+          "ooi",
+          "v-suutsukeesu"
+        ]
+      },
+      {
+        "japanese": "店が閉まる前に、牛乳を買いに行った。",
+        "english": "I went to buy milk before the store closed.",
+        "vocabulary_slugs": [
+          "v-shimaru",
+          "mise",
+          "mae",
+          "gyuunyuu",
+          "kau-v",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suu": {
+    "example_sentences": [
+      {
+        "japanese": "ここでタバコを吸わないでください。",
+        "english": "Please don't smoke here.",
+        "vocabulary_slugs": [
+          "v-suu",
+          "koko",
+          "v-tabako"
+        ]
+      },
+      {
+        "japanese": "朝の山で冷たい空気を吸った。",
+        "english": "I breathed in the cold air on a mountain in the morning.",
+        "vocabulary_slugs": [
+          "v-suu",
+          "asa",
+          "yama-v",
+          "tsumetai",
+          "v-kuuki"
+        ]
+      },
+      {
+        "japanese": "土が水をどんどん吸っている。",
+        "english": "The soil is soaking up the water fast.",
+        "vocabulary_slugs": [
+          "v-suu",
+          "v-tsuchi",
+          "mizu",
+          "v-dondon"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tatemono": {
+    "example_sentences": [
+      {
+        "japanese": "あの古い建物は来年ホテルになるそうだ。",
+        "english": "I hear that old building is going to become a hotel next year.",
+        "vocabulary_slugs": [
+          "v-tatemono",
+          "ano",
+          "furui-adj",
+          "rainen",
+          "hoteru",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "寒いので、建物の中で待ちましょう。",
+        "english": "It's cold, so let's wait inside the building.",
+        "vocabulary_slugs": [
+          "v-tatemono",
+          "samui",
+          "naka",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "この建物にはエレベーターがありません。",
+        "english": "This building doesn't have an elevator.",
+        "vocabulary_slugs": [
+          "v-tatemono",
+          "kono",
+          "erebeetaa",
           "aru"
         ]
       }
