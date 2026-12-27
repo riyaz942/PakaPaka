@@ -242,10 +242,14 @@ class GateTest(unittest.TestCase):
         self.assertEqual(self.about(ba.point_gate_errors("baai", entry), sentence["japanese"]), [])
 
     def fixed_aida(self, fixed):
-        """The aida entry with its meeting/phone sentence
-        (会議の間に、電話が鳴った。) fixed to `fixed`."""
+        """Keep the test sentence stable when the live pool is rewritten."""
         entry = self.entry("aida")
-        current = next(s["japanese"] for s in entry["sentences"] if "電話が鳴った" in s["japanese"])
+        current = "会議の間に、雨が降った。"
+        if not any(s["japanese"] == current for s in entry["sentences"]):
+            entry["sentences"][0] = {
+                "japanese": current, "english": "It rained sometime during the meeting.",
+                "vocabulary_slugs": ["kaigi", "ame-v", "furu-rain"], "alternates": [],
+            }
         self.assertNotEqual(current, fixed)
         reply = {"sentences": [
             {"japanese": s["japanese"], "verdict": "ok", "reason": "x"}
@@ -255,22 +259,22 @@ class GateTest(unittest.TestCase):
         return ba.apply_fixes(entry, reply)[0]
 
     def test_fix_on_aida_passes_the_gate(self):
-        fixed = "会議の間、電話が鳴った。"
-        self.assertEqual(self.about(ba.fix_gate_errors("aida", self.fixed_aida(fixed)), fixed), [])
+        fixed = "会議の間、雨が降った。"
+        self.assertEqual(ba.fix_gate_errors("aida", self.fixed_aida(fixed)), [])
 
     def test_fix_that_drops_a_word_is_rejected(self):
         # The pool gate alone passes this: it never checks the main sentence
         # still holds its listed words.
         with mock.patch.object(ba, "point_gate_errors", return_value=[]):
-            errors = ba.fix_gate_errors("aida", self.fixed_aida("会議の間に、鳴った。"))
-        self.assertTrue(any("denwa" in e for e in errors))
+            errors = ba.fix_gate_errors("aida", self.fixed_aida("会議の間に、降った。"))
+        self.assertTrue(any("ame-v" in e for e in errors))
 
     def test_fix_that_changes_register_is_rejected(self):
-        errors = ba.fix_gate_errors("aida", self.fixed_aida("会議の間に、電話が鳴りました。"))
+        errors = ba.fix_gate_errors("aida", self.fixed_aida("会議の間に、雨が降りました。"))
         self.assertTrue(any("register" in e for e in errors))
 
     def test_fix_that_changes_tense_is_rejected(self):
-        errors = ba.fix_gate_errors("aida", self.fixed_aida("会議の間に、電話が鳴る。"))
+        errors = ba.fix_gate_errors("aida", self.fixed_aida("会議の間に、雨が降る。"))
         self.assertTrue(any("shape" in e for e in errors))
 
     def test_judge_prompt_carries_the_lesson_rules(self):

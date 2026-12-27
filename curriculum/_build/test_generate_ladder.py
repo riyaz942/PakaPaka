@@ -168,12 +168,29 @@ class WordItemTest(unittest.TestCase):
     def test_the_draft_stays_out(self):
         passages = {p["slug"] for p in self.read("readings/items.json")["passages"]}
         waiting = {d["id"] for d in self.read("_build/reports/reference-draft.json")["references"]}
-        self.assertTrue(waiting)
         self.assertFalse({f"passage:{s}" for s in passages} & waiting)
         points = {g["slug"]: g for g in self.read("grammar/items.json")["items"]}
         pool = self.read("grammar/pool.json")
-        slug, i = next(d for d in waiting if d.startswith("grammar:")).split(":")[1].split("#")
-        self.assertNotIn(pool[slug]["sentences"][int(i)]["japanese"], [s["japanese"] for s in points[slug]["example_sentences"]])
+        examples = self.read("vocabulary/examples.json")
+        for ref in waiting:
+            kind, key = ref.split(":", 1)
+            if kind == "passage":
+                continue
+            slug, index = key.split("#")
+            if kind == "grammar":
+                source, item = pool[slug]["sentences"], points[slug]
+            else:
+                self.assertEqual(kind, "vocabulary")
+                source, item = examples[slug]["example_sentences"], self.items[slug]
+            self.assertNotIn(source[int(index)]["japanese"],
+                             [s["japanese"] for s in item.get("example_sentences", [])], ref)
+
+    def test_pool_excludes_only_the_waiting_sentence(self):
+        # The live pool may have no remaining draft references.
+        entry = {"sentences": [{"japanese": jp, "english": en, "vocabulary_slugs": []}
+                               for jp, en in [("雨です。", "It's raining."), ("雪です。", "It's snowing.")]]}
+        kept = generate._pool_examples("desu", entry, {"grammar:desu#1"})
+        self.assertEqual([s["jp"] for s in kept], ["雨です。"])
 
 
 if __name__ == "__main__":
