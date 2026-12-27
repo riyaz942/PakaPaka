@@ -1414,12 +1414,14 @@
         ]
       },
       {
-        "japanese": "猫の足を見ます。",
-        "english": "I look at the cat's paws.",
+        "japanese": "この靴は小さいから、足が痛いです。",
+        "english": "These shoes are small, so my feet hurt.",
         "vocabulary_slugs": [
-          "neko",
+          "kono",
+          "kutsu",
+          "chiisai",
           "ashi-v",
-          "miru-v"
+          "itai"
         ]
       },
       {
@@ -1432,9 +1434,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ashita": {
@@ -4948,12 +4950,13 @@
   "doyoubi": {
     "example_sentences": [
       {
-        "japanese": "土曜日に公園で遊びます。",
-        "english": "I play at the park on Saturday.",
+        "japanese": "あの銀行は土曜日も休みですか。",
+        "english": "Is that bank closed on Saturdays too?",
         "vocabulary_slugs": [
+          "ano",
+          "ginkou",
           "doyoubi",
-          "kouen",
-          "asobu"
+          "v-yasumi"
         ]
       },
       {
@@ -4977,9 +4980,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "e-picture": {
@@ -6048,14 +6051,14 @@
         ]
       },
       {
-        "japanese": "兄は首が太くて、力が強いです。",
-        "english": "My older brother has a thick neck and is really strong.",
+        "japanese": "このバナナは太くて、とても甘いです。",
+        "english": "This banana is fat and very sweet.",
         "vocabulary_slugs": [
-          "ani",
-          "kubi",
+          "kono",
+          "v-banana",
           "futoi-adj",
-          "chikara-v",
-          "tsuyoi"
+          "totemo",
+          "amai"
         ]
       },
       {
@@ -6070,9 +6073,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "futsuka": {
@@ -8204,20 +8207,22 @@
         ]
       },
       {
-        "japanese": "今日、公園の橋に行きます。",
-        "english": "Today I'm going to the bridge in the park.",
+        "japanese": "この橋を渡ってから、左に曲がってください。",
+        "english": "After you cross this bridge, please turn left.",
         "vocabulary_slugs": [
-          "kyou",
-          "kouen",
+          "kono",
           "hashi-bridge",
-          "iku-v"
+          "watar",
+          "hidari-v",
+          "magaru",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hashi-chopsticks": {
@@ -10795,12 +10800,14 @@
         ]
       },
       {
-        "japanese": "妹と公園で遊びます。",
-        "english": "I play at the park with my younger sister.",
+        "japanese": "妹の自転車を借りて、駅まで行きました。",
+        "english": "I borrowed my little sister's bicycle and rode it to the station.",
         "vocabulary_slugs": [
           "imouto",
-          "kouen",
-          "asobu"
+          "jitensha",
+          "kariru",
+          "eki",
+          "iku-v"
         ]
       },
       {
@@ -10815,9 +10822,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "inoru": {
@@ -12577,19 +12584,20 @@
         ]
       },
       {
-        "japanese": "公園の角に行きます。",
-        "english": "I'm going to the corner of the park.",
+        "japanese": "すみません、次の角で降ります。",
+        "english": "Excuse me, I'll get out at the next corner.",
         "vocabulary_slugs": [
-          "kouen",
+          "sumimasen",
+          "tsugi",
           "kado",
-          "iku-v"
+          "oriru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaeru-change": {
@@ -12961,13 +12969,13 @@
         ]
       },
       {
-        "japanese": "階段の下に猫がいました。",
-        "english": "There was a cat at the bottom of the stairs.",
+        "japanese": "エレベーターは遅いから、階段で行きましょう。",
+        "english": "The elevator is slow, so let's take the stairs.",
         "vocabulary_slugs": [
+          "erebeetaa",
+          "osoi",
           "kaidan",
-          "shita-v",
-          "neko",
-          "iru-exist"
+          "iku-v"
         ]
       },
       {
@@ -12983,9 +12991,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaigi": {
@@ -14030,13 +14038,15 @@
         ]
       },
       {
-        "japanese": "この写真は誰の顔ですか。",
-        "english": "Whose face is in this photo?",
+        "japanese": "朝起きて、冷たい水で顔を洗いました。",
+        "english": "I got up in the morning and washed my face with cold water.",
         "vocabulary_slugs": [
-          "kono",
-          "shashin",
-          "dare",
-          "kao"
+          "asa",
+          "okiru",
+          "tsumetai",
+          "mizu",
+          "kao",
+          "arau"
         ]
       },
       {
@@ -14050,9 +14060,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "karada": {
@@ -16556,20 +16566,22 @@
         ]
       },
       {
-        "japanese": "夜、猫の声を聞きます。",
-        "english": "At night, I hear a cat's voice.",
+        "japanese": "赤ちゃんが寝ているので、小さい声で話してください。",
+        "english": "The baby is sleeping, so please speak in a quiet voice.",
         "vocabulary_slugs": [
-          "yoru",
-          "neko",
+          "akachan",
+          "neru",
+          "chiisai",
           "koe",
-          "kiku-v"
+          "hanasu-v",
+          "v-kudasai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koibito": {
@@ -18910,18 +18922,20 @@
         ]
       },
       {
-        "japanese": "去年は忙しかったです。",
-        "english": "I was busy last year.",
+        "japanese": "去年の夏は、今年より暑かったです。",
+        "english": "Last summer was hotter than this summer.",
         "vocabulary_slugs": [
           "kyonen",
-          "isogashii"
+          "natsu",
+          "kotoshi",
+          "atsui-hot"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kyou": {
@@ -26000,19 +26014,21 @@
         ]
       },
       {
-        "japanese": "猫のお腹はいいです。",
-        "english": "The cat's belly feels nice.",
+        "japanese": "お腹がすきましたね。あの店に入りましょう。",
+        "english": "I'm hungry, aren't you? Let's go into that place over there.",
         "vocabulary_slugs": [
-          "neko",
           "onaka",
-          "ii"
+          "v-suku",
+          "ano",
+          "mise",
+          "hairu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "oneesan": {
@@ -37953,20 +37969,21 @@
         ]
       },
       {
-        "japanese": "母と一緒に野菜を買います。",
-        "english": "I buy vegetables with my mom.",
+        "japanese": "祖父は庭で色々な野菜を作っています。",
+        "english": "My grandfather grows all kinds of vegetables in his garden.",
         "vocabulary_slugs": [
-          "haha",
-          "v-issho",
+          "sofu",
+          "niwa",
+          "iroiro",
           "yasai",
-          "kau-v"
+          "tsukuru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yasai-itame": {
@@ -39270,19 +39287,22 @@
         ]
       },
       {
-        "japanese": "今日の夕方は忙しいです。",
-        "english": "This evening I'm busy.",
+        "japanese": "夕方から雨が降るので、傘を持って出かけます。",
+        "english": "It's going to rain from the evening, so I'm taking an umbrella with me.",
         "vocabulary_slugs": [
-          "kyou",
           "yuugata",
-          "isogashii"
+          "ame-v",
+          "furu-rain",
+          "kasa",
+          "motsu",
+          "dekakeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yuujin": {
@@ -71997,6 +72017,91 @@
           "machi-v",
           "hito",
           "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuuhan": {
+    "example_sentences": [
+      {
+        "japanese": "夕飯はカレーですよ。手を洗ってください。",
+        "english": "Dinner is curry. Please wash your hands.",
+        "vocabulary_slugs": [
+          "v-yuuhan",
+          "karee",
+          "te-v",
+          "arau",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "夕飯の前にケーキを食べてはいけません。",
+        "english": "You mustn't eat cake before dinner.",
+        "vocabulary_slugs": [
+          "v-yuuhan",
+          "mae",
+          "keeki",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "父は仕事で遅いので、先に夕飯を食べましょう。",
+        "english": "Dad is working late, so let's eat dinner first.",
+        "vocabulary_slugs": [
+          "chichi",
+          "shigoto",
+          "osoi",
+          "v-sakini",
+          "v-yuuhan",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gyuuniku": {
+    "example_sentences": [
+      {
+        "japanese": "スーパーで牛肉を五百グラム買いました。",
+        "english": "I bought 500 grams of beef at the supermarket.",
+        "vocabulary_slugs": [
+          "suupaa",
+          "v-gyuuniku",
+          "go-v",
+          "hyaku-v",
+          "v-guramu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "お母さんはカレーに牛肉を入れますか。",
+        "english": "Does your mother put beef in her curry?",
+        "vocabulary_slugs": [
+          "okaasan",
+          "karee",
+          "v-gyuuniku",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "この牛肉はまだ生だから、食べないでください。",
+        "english": "This beef is still raw, so please don't eat it.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-gyuuniku",
+          "mada",
+          "v-nama",
+          "taberu",
+          "v-kudasai"
         ]
       }
     ],
