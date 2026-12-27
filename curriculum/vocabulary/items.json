@@ -58257,44 +58257,44 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "祖父は小さな店をやっています。",
-          "english": "My grandfather runs a small shop.",
+          "japanese": "今晩の料理は兄がやります。",
+          "english": "My older brother is doing the cooking tonight.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "sofu",
-            "v-chiisana",
-            "mise",
+            "v-konban",
+            "ryouri",
+            "ani",
             "v-yaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sofu",
+              "vocabulary_slug": "v-konban",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-chiisana",
+              "vocabulary_slug": "ryouri",
               "start": 3,
-              "end": 6
+              "end": 5
             },
             {
-              "vocabulary_slug": "mise",
+              "vocabulary_slug": "ani",
               "start": 6,
               "end": 7
             },
             {
               "vocabulary_slug": "v-yaru",
               "start": 8,
-              "end": 11,
-              "surface_form": "やって",
-              "inflection": "te"
+              "end": 12,
+              "surface_form": "やります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "祖[そ]父[ふ]は小[ちい]さな店[みせ]をやっています。"
+          "furigana": "今[こん]晩[ばん]の料[りょう]理[り]は兄[あに]がやります。"
         },
         {
           "japanese": "一人で全部やるんですか。",
@@ -64604,7 +64604,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -64650,40 +64650,46 @@
           "furigana": "すみません、あの赤[あか]いかばんを見[み]せてください。"
         },
         {
-          "japanese": "彼は新しい本を見せた。",
-          "english": "He showed a new book.",
+          "japanese": "祖母は赤ちゃんに動物の本を見せています。",
+          "english": "My grandmother is showing the baby a book about animals.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kare",
-            "atarashii-adj",
+            "sobo",
+            "akachan",
+            "doubutsu",
             "hon",
             "miseru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kare",
+              "vocabulary_slug": "sobo",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "atarashii-adj",
-              "start": 2,
-              "end": 5
+              "vocabulary_slug": "akachan",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "doubutsu",
+              "start": 8,
+              "end": 10
             },
             {
               "vocabulary_slug": "hon",
-              "start": 5,
-              "end": 6
+              "start": 11,
+              "end": 12
             },
             {
               "vocabulary_slug": "miseru",
-              "start": 7,
-              "end": 10,
-              "surface_form": "見せた",
-              "inflection": "ta"
+              "start": 13,
+              "end": 16,
+              "surface_form": "見せて",
+              "inflection": "te"
             }
           ],
-          "furigana": "彼[かれ]は新[あたら]しい本[ほん]を見[み]せた。"
+          "furigana": "祖[そ]母[ぼ]は赤[あか]ちゃんに動[どう]物[ぶつ]の本[ほん]を見[み]せています。"
         },
         {
           "japanese": "友達にこれを見せます。",
@@ -64759,36 +64765,62 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "今日スーパーで買い物する。",
-          "english": "I shop at the supermarket today.",
+          "japanese": "このアパートの人はみんな、あのスーパーで買い物します。",
+          "english": "Everyone in this apartment building shops at that supermarket.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kyou",
+            "kono",
+            "v-apaato",
+            "hito",
+            "minna",
+            "ano",
             "suupaa",
             "kaimono-suru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "suupaa",
+              "vocabulary_slug": "v-apaato",
               "start": 2,
               "end": 6
             },
             {
-              "vocabulary_slug": "kaimono-suru",
+              "vocabulary_slug": "hito",
               "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "minna",
+              "start": 9,
               "end": 12
+            },
+            {
+              "vocabulary_slug": "ano",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "suupaa",
+              "start": 15,
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "kaimono-suru",
+              "start": 20,
+              "end": 26,
+              "surface_form": "買い物します",
+              "inflection": "masu"
             }
           ],
-          "furigana": "今日[きょう]スーパーで買[か]い物[もの]する。"
+          "furigana": "このアパートの人[ひと]はみんな、あのスーパーで買[か]い物[もの]します。"
         },
         {
           "japanese": "叔母は駅の店で買い物しています。",
@@ -65181,7 +65213,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -65247,44 +65279,52 @@
           "furigana": "駅[えき]から近[ちか]いホテルはどれですか。"
         },
         {
-          "japanese": "今日は近い店で昼ご飯を食べる。",
-          "english": "Today I'll eat lunch at a nearby shop.",
+          "japanese": "アパートが会社に近いので、昼ご飯はうちで食べます。",
+          "english": "My apartment is close to the office, so I eat lunch at home.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kyou",
+            "v-apaato",
+            "kaisha",
             "chikai",
-            "mise",
             "hirugohan",
+            "uchi",
             "taberu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "v-apaato",
               "start": 0,
-              "end": 2
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "kaisha",
+              "start": 5,
+              "end": 7
             },
             {
               "vocabulary_slug": "chikai",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "mise",
-              "start": 5,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hirugohan",
-              "start": 7,
+              "start": 8,
               "end": 10
             },
             {
+              "vocabulary_slug": "hirugohan",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "uchi",
+              "start": 17,
+              "end": 19
+            },
+            {
               "vocabulary_slug": "taberu",
-              "start": 11,
-              "end": 14
+              "start": 20,
+              "end": 24,
+              "surface_form": "食べます",
+              "inflection": "masu"
             }
           ],
-          "furigana": "今日[きょう]は近[ちか]い店[みせ]で昼[ひる]ご飯[はん]を食[た]べる。"
+          "furigana": "アパートが会[かい]社[しゃ]に近[ちか]いので、昼[ひる]ご飯[はん]はうちで食[た]べます。"
         }
       ],
       "level": 6
@@ -65321,7 +65361,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -65361,14 +65401,58 @@
           "furigana": "叔父[おじ]は自[じ]動[どう]車[しゃ]の会[かい]社[しゃ]で働[はたら]いています。"
         },
         {
-          "japanese": "あの青い自動車は誰のですか。",
-          "english": "Whose is that blue car over there?",
+          "japanese": "日本の自動車は、アメリカでも人気がありますか。",
+          "english": "Are Japanese cars popular in America too?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "ano",
-            "aoi",
+            "nihon",
             "v-jidousha",
-            "dare"
+            "v-amerika",
+            "v-ninki",
+            "aru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "nihon",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-jidousha",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-amerika",
+              "start": 8,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-ninki",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 17,
+              "end": 21,
+              "surface_form": "あります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "日本[にほん]の自[じ]動[どう]車[しゃ]は、アメリカでも人[にん]気[き]がありますか。"
+        },
+        {
+          "japanese": "あの会社の自動車は全部、電気で動きます。",
+          "english": "All of that company's cars run on electricity.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ano",
+            "kaisha",
+            "v-jidousha",
+            "zenbu",
+            "denki",
+            "ugoku"
           ],
           "word_spans": [
             {
@@ -65377,45 +65461,34 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "aoi",
+              "vocabulary_slug": "kaisha",
               "start": 2,
               "end": 4
             },
             {
               "vocabulary_slug": "v-jidousha",
-              "start": 4,
-              "end": 7
+              "start": 5,
+              "end": 8
             },
             {
-              "vocabulary_slug": "dare",
-              "start": 8,
-              "end": 9
-            }
-          ],
-          "furigana": "あの青[あお]い自[じ]動[どう]車[しゃ]は誰[だれ]のですか。"
-        },
-        {
-          "japanese": "自動車が来るから、気をつけてください。",
-          "english": "There's a car coming, so please be careful.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "v-jidousha",
-            "kuru-v",
-            "v-kiwotsukeru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "v-jidousha",
-              "start": 0,
-              "end": 3
+              "vocabulary_slug": "zenbu",
+              "start": 9,
+              "end": 11
             },
             {
-              "vocabulary_slug": "kuru-v",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "denki",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "ugoku",
+              "start": 15,
+              "end": 19,
+              "surface_form": "動きます",
+              "inflection": "masu"
             }
           ],
-          "furigana": "自[じ]動[どう]車[しゃ]が来[く]るから、気[き]をつけてください。"
+          "furigana": "あの会[かい]社[しゃ]の自[じ]動[どう]車[しゃ]は全[ぜん]部[ぶ]、電[でん]気[き]で動[うご]きます。"
         }
       ],
       "level": 6
@@ -66014,7 +66087,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -66082,14 +66155,14 @@
           "furigana": "これは大[たい]した病[びょう]気[き]ではありませんよ。"
         },
         {
-          "japanese": "病気の人は医者に会います。",
-          "english": "A sick person goes to see a doctor.",
+          "japanese": "病気の時は、ビールを飲んではいけません。",
+          "english": "You mustn't drink beer when you're sick.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "byouki",
-            "hito",
-            "isha",
-            "au"
+            "v-toki",
+            "biiru",
+            "nomu-v"
           ],
           "word_spans": [
             {
@@ -66098,24 +66171,24 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "hito",
+              "vocabulary_slug": "v-toki",
               "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "isha",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "biiru",
+              "start": 6,
+              "end": 9
             },
             {
-              "vocabulary_slug": "au",
-              "start": 8,
-              "end": 12,
-              "surface_form": "会います",
-              "inflection": "masu"
+              "vocabulary_slug": "nomu-v",
+              "start": 10,
+              "end": 13,
+              "surface_form": "飲んで",
+              "inflection": "te"
             }
           ],
-          "furigana": "病[びょう]気[き]の人[ひと]は医[い]者[しゃ]に会[あ]います。"
+          "furigana": "病[びょう]気[き]の時[とき]は、ビールを飲[の]んではいけません。"
         }
       ],
       "level": 6
@@ -67500,7 +67573,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -67575,26 +67648,52 @@
           "furigana": "私[わたし]は店[みせ]で箱[はこ]を買[か]いました。"
         },
         {
-          "japanese": "箱に本があります。",
-          "english": "There's a book in the box.",
+          "japanese": "母は大切な手紙をこの箱にしまっています。",
+          "english": "My mother keeps her precious letters in this box.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "haha",
+            "taisetsu",
+            "tegami",
+            "kono",
             "hako",
-            "hon"
+            "v-shimau"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hako",
+              "vocabulary_slug": "haha",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "taisetsu",
               "start": 2,
-              "end": 3
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "tegami",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kono",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "hako",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-shimau",
+              "start": 12,
+              "end": 16,
+              "surface_form": "しまって",
+              "inflection": "te"
             }
           ],
-          "furigana": "箱[はこ]に本[ほん]があります。"
+          "furigana": "母[はは]は大[たい]切[せつ]な手[て]紙[がみ]をこの箱[はこ]にしまっています。"
         }
       ],
       "level": 6
@@ -69791,7 +69890,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -69877,38 +69976,46 @@
           "furigana": "人[にん]間[げん]の生[なま]は、いつ始[はじ]まるのですか。"
         },
         {
-          "japanese": "小さな動物の生も大切です。",
-          "english": "The life of a small animal matters too.",
+          "japanese": "人はみな、自分の生を生きています。",
+          "english": "Everyone is living their own life.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-chiisana",
-            "doubutsu",
+            "hito",
+            "v-mina",
+            "jibun",
             "v-sei-9",
-            "taisetsu"
+            "v-ikiru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-chiisana",
+              "vocabulary_slug": "hito",
               "start": 0,
-              "end": 3
+              "end": 1
             },
             {
-              "vocabulary_slug": "doubutsu",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "v-mina",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "v-sei-9",
-              "start": 6,
+              "vocabulary_slug": "jibun",
+              "start": 5,
               "end": 7
             },
             {
-              "vocabulary_slug": "taisetsu",
+              "vocabulary_slug": "v-sei-9",
               "start": 8,
-              "end": 10
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-ikiru",
+              "start": 10,
+              "end": 13,
+              "surface_form": "生きて",
+              "inflection": "te"
             }
           ],
-          "furigana": "小[ちい]さな動[どう]物[ぶつ]の生[なま]も大[たい]切[せつ]です。"
+          "furigana": "人[ひと]はみな、自[じ]分[ぶん]の生[なま]を生[い]きています。"
         }
       ],
       "level": 6
