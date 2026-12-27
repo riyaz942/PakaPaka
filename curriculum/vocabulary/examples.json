@@ -79278,5 +79278,640 @@
       "prompt_version": "1",
       "review_status": "draft"
     }
+  },
+  "v-koudo": {
+    "example_sentences": [
+      {
+        "japanese": "飛行機の高度が下がって、窓から町が見えました。",
+        "english": "The plane's altitude dropped, and I could see the town from the window.",
+        "vocabulary_slugs": [
+          "hikouki",
+          "v-koudo",
+          "sagaru",
+          "mado",
+          "machi-v",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "兄は高度な医学を学ぶために、アメリカへ行きました。",
+        "english": "My older brother went to America to study advanced medicine.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-koudo",
+          "v-igaku",
+          "v-manabu",
+          "v-tame",
+          "v-amerika",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "このテキストは高度すぎて、一ページで頭が痛くなりました。",
+        "english": "This textbook is so advanced that one page gave me a headache.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-tekisuto",
+          "v-koudo",
+          "v-peeji",
+          "atama",
+          "itai",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-warukunaru": {
+    "example_sentences": [
+      {
+        "japanese": "天気は夕方から悪くなるでしょう。",
+        "english": "The weather will probably get worse from the evening.",
+        "vocabulary_slugs": [
+          "tenki",
+          "yuugata",
+          "v-warukunaru"
+        ]
+      },
+      {
+        "japanese": "バスの中で本を読んで、気分が悪くなりました。",
+        "english": "I read a book on the bus and started to feel sick.",
+        "vocabulary_slugs": [
+          "basu",
+          "naka",
+          "hon",
+          "yomu",
+          "kibun",
+          "v-warukunaru"
+        ]
+      },
+      {
+        "japanese": "この魚、もう悪くなっていますよ。変な味です。",
+        "english": "This fish has already gone bad. It tastes strange.",
+        "vocabulary_slugs": [
+          "kono",
+          "sakana",
+          "mou",
+          "v-warukunaru",
+          "v-hen-2",
+          "v-aji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chokuzen": {
+    "example_sentences": [
+      {
+        "japanese": "寝る直前にコーヒーを飲まないほうがいいですよ。",
+        "english": "You shouldn't drink coffee right before you go to bed.",
+        "vocabulary_slugs": [
+          "neru",
+          "v-chokuzen",
+          "koohii",
+          "nomu-v",
+          "hou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "コンサートの直前に、歌手の声が変になりました。",
+        "english": "Just before the concert, the singer's voice went funny.",
+        "vocabulary_slugs": [
+          "v-konsaato",
+          "v-chokuzen",
+          "v-kashu",
+          "koe",
+          "v-hen-2",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "電車が出る直前に、駅の階段で転びました。",
+        "english": "I fell on the station stairs just before the train left.",
+        "vocabulary_slugs": [
+          "densha",
+          "deru-v",
+          "v-chokuzen",
+          "eki",
+          "kaidan",
+          "v-korobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-deiri": {
+    "example_sentences": [
+      {
+        "japanese": "うちの猫は、この小さい窓から出入りしています。",
+        "english": "Our cat goes in and out through this little window.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "kono",
+          "chiisai",
+          "mado",
+          "v-deiri"
+        ]
+      },
+      {
+        "japanese": "このアパートは人の出入りが多くて、夜もうるさいです。",
+        "english": "People are always coming and going in this apartment building, so it's noisy even at night.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-apaato",
+          "hito",
+          "v-deiri",
+          "ooi",
+          "yoru",
+          "v-urusai"
+        ]
+      },
+      {
+        "japanese": "会議の間は、この部屋に出入りしないでください。",
+        "english": "Please don't go in or out of this room during the meeting.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "aida",
+          "kono",
+          "heya",
+          "v-deiri"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tou-8": {
+    "example_sentences": [
+      {
+        "japanese": "叔父の家には、牛が二十頭います。",
+        "english": "There are twenty cows at my uncle's place.",
+        "vocabulary_slugs": [
+          "oji",
+          "ie",
+          "ushi",
+          "v-tou-8",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "大きな牛が一頭、道に座っていて、バスが動きません。",
+        "english": "One big cow is sitting in the road, and the bus isn't moving.",
+        "vocabulary_slugs": [
+          "v-ookina",
+          "ushi",
+          "v-tou-8",
+          "michi-v",
+          "suwaru",
+          "basu",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "昨日の夜、山で黒い動物を二頭見かけました。",
+        "english": "Last night I spotted two black animals in the mountains.",
+        "vocabulary_slugs": [
+          "kinou",
+          "yoru",
+          "yama-v",
+          "kuroi",
+          "doubutsu",
+          "v-tou-8",
+          "v-mikakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hikkakaru": {
+    "example_sentences": [
+      {
+        "japanese": "帽子が風で飛んで、高い木に引っかかりました。",
+        "english": "My hat blew off in the wind and got caught in a tall tree.",
+        "vocabulary_slugs": [
+          "boushi",
+          "kaze-wind",
+          "tobu",
+          "takai-adj",
+          "ki-tree-v",
+          "v-hikkakaru"
+        ]
+      },
+      {
+        "japanese": "叔母はうまい話に引っかかって、大金を無くしました。",
+        "english": "My aunt fell for a deal that was too good to be true and lost a lot of money.",
+        "vocabulary_slugs": [
+          "oba",
+          "v-umai",
+          "hanashi",
+          "v-hikkakaru",
+          "v-taikin",
+          "nakusu"
+        ]
+      },
+      {
+        "japanese": "上着のボタンがかばんに引っかかっていますよ。",
+        "english": "Your jacket button is caught on your bag.",
+        "vocabulary_slugs": [
+          "v-uwagi",
+          "v-botan",
+          "kaban",
+          "v-hikkakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nantomo": {
+    "example_sentences": [
+      {
+        "japanese": "自転車で転びました。でも、足は何ともないです。",
+        "english": "I fell off my bike. But my leg is perfectly fine.",
+        "vocabulary_slugs": [
+          "jitensha",
+          "v-korobu",
+          "demo",
+          "ashi-v",
+          "v-nantomo",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "それは何とも不思議な話ですね。",
+        "english": "That's really quite a mysterious story, isn't it?",
+        "vocabulary_slugs": [
+          "sore",
+          "v-nantomo",
+          "v-fushigi",
+          "hanashi"
+        ]
+      },
+      {
+        "japanese": "弟は冬の冷たいシャワーを何とも思っていません。",
+        "english": "My little brother thinks nothing of a cold shower in winter.",
+        "vocabulary_slugs": [
+          "otouto",
+          "fuyu",
+          "tsumetai",
+          "v-shawaa",
+          "v-nantomo",
+          "omou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ajiwau": {
+    "example_sentences": [
+      {
+        "japanese": "これが最後のケーキだから、よく味わってください。",
+        "english": "This is the last piece of cake, so savor it.",
+        "vocabulary_slugs": [
+          "kore",
+          "saigo",
+          "keeki",
+          "yoku",
+          "v-ajiwau"
+        ]
+      },
+      {
+        "japanese": "港の小さな店で、色々な魚を味わいました。",
+        "english": "At a little place by the harbor, I tasted all kinds of fish.",
+        "vocabulary_slugs": [
+          "v-minato",
+          "v-chiisana",
+          "mise",
+          "iroiro",
+          "sakana",
+          "v-ajiwau"
+        ]
+      },
+      {
+        "japanese": "父は休みの日に、いいお酒をゆっくり味わいます。",
+        "english": "On his days off, my father slowly savors some good sake.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-yasumi",
+          "hi-sun-v",
+          "ii",
+          "osake",
+          "yukkuri",
+          "v-ajiwau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toukyoku": {
+    "example_sentences": [
+      {
+        "japanese": "台風が近づいたので、市の当局は学校を休みにした。",
+        "english": "A typhoon was approaching, so the city authorities closed the schools.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-chikazuku",
+          "shi-city",
+          "v-toukyoku",
+          "gakkou-v",
+          "v-yasumi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "行方不明の人を見かけたときは、当局に知らせてください。",
+        "english": "If you spot a missing person, please inform the authorities.",
+        "vocabulary_slugs": [
+          "v-yukuefumei",
+          "hito",
+          "v-mikakeru",
+          "v-toki",
+          "v-toukyoku",
+          "shiraseru"
+        ]
+      },
+      {
+        "japanese": "当局は水が安全だと言った。でも、私はまだ飲まない。",
+        "english": "The authorities said the water is safe. But I'm not drinking it yet.",
+        "vocabulary_slugs": [
+          "v-toukyoku",
+          "mizu",
+          "anzen",
+          "iu-v",
+          "demo",
+          "watashi",
+          "mada",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuyosa": {
+    "example_sentences": [
+      {
+        "japanese": "外に出て、風の強さにびっくりしました。",
+        "english": "I stepped outside and was surprised by how strong the wind was.",
+        "vocabulary_slugs": [
+          "soto",
+          "deru-v",
+          "kaze-wind",
+          "v-tsuyosa",
+          "bikkuri-suru"
+        ]
+      },
+      {
+        "japanese": "祖母が病気になったとき、母の強さが分かりました。",
+        "english": "When my grandmother got sick, I saw how strong my mother is.",
+        "vocabulary_slugs": [
+          "sobo",
+          "byouki",
+          "naru-become",
+          "v-toki",
+          "haha",
+          "v-tsuyosa",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "このストーブは、火の強さを変えることができます。",
+        "english": "You can adjust how strong the flame is on this heater.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-sutoobu",
+          "v-hi",
+          "v-tsuyosa",
+          "kaeru-change",
+          "koto",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shi-7": {
+    "example_sentences": [
+      {
+        "japanese": "雨の日は、靴の中に新聞紙を入れます。",
+        "english": "On rainy days, I put newspaper inside my shoes.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "hi-sun-v",
+          "kutsu",
+          "naka",
+          "shinbun",
+          "v-shi-7",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "昨日の地方紙に、祖父の写真が出ました。",
+        "english": "My grandfather's photo was in yesterday's local paper.",
+        "vocabulary_slugs": [
+          "kinou",
+          "chihou",
+          "v-shi-7",
+          "sofu",
+          "shashin",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "部長は毎朝、全国紙を三つ読みます。",
+        "english": "Our department head reads three national newspapers every morning.",
+        "vocabulary_slugs": [
+          "buchou",
+          "maiasa",
+          "v-zenkoku",
+          "v-shi-7",
+          "mittsu",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fuun": {
+    "example_sentences": [
+      {
+        "japanese": "旅行の間に不運が重なって、かばんも靴も無くしました。",
+        "english": "One misfortune followed another on my trip, and I lost both my bag and my shoes.",
+        "vocabulary_slugs": [
+          "ryokou-suru",
+          "aida",
+          "v-fuun",
+          "kasanaru",
+          "kaban",
+          "kutsu",
+          "nakusu"
+        ]
+      },
+      {
+        "japanese": "雪で電車が止まったのは不運でした。でも、駅で夫と出会いました。",
+        "english": "It was bad luck that snow stopped the trains. But I met my husband at the station.",
+        "vocabulary_slugs": [
+          "yuki",
+          "densha",
+          "tomaru",
+          "v-fuun",
+          "demo",
+          "eki",
+          "otto",
+          "v-deau"
+        ]
+      },
+      {
+        "japanese": "不運にも、夏休みの最初の日に風邪を引きました。",
+        "english": "Unluckily, I caught a cold on the first day of summer vacation.",
+        "vocabulary_slugs": [
+          "v-fuun",
+          "v-natsuyasumi",
+          "saisho",
+          "hi-sun-v",
+          "kaze-cold",
+          "v-hiku-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hikidasu": {
+    "example_sentences": [
+      {
+        "japanese": "買い物の前に、口座から五万円引き出しました。",
+        "english": "Before shopping, I withdrew fifty thousand yen from my account.",
+        "vocabulary_slugs": [
+          "kaimono-suru",
+          "mae",
+          "kouza",
+          "man-v",
+          "en-money",
+          "v-hikidasu"
+        ]
+      },
+      {
+        "japanese": "うちの犬が、箱から靴下を全部引き出しました。",
+        "english": "Our dog pulled every single sock out of the box.",
+        "vocabulary_slugs": [
+          "uchi",
+          "inu",
+          "hako",
+          "kutsushita",
+          "zenbu",
+          "v-hikidasu"
+        ]
+      },
+      {
+        "japanese": "少しの塩が、野菜の甘い味を引き出します。",
+        "english": "A little salt brings out the sweetness of the vegetables.",
+        "vocabulary_slugs": [
+          "sukoshi",
+          "shio",
+          "yasai",
+          "amai",
+          "v-aji",
+          "v-hikidasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fuyou": {
+    "example_sentences": [
+      {
+        "japanese": "今夜は外で食べるので、晩ご飯は不要です。",
+        "english": "I'm eating out tonight, so I won't need dinner.",
+        "vocabulary_slugs": [
+          "v-konya",
+          "soto",
+          "taberu",
+          "bangohan",
+          "v-fuyou"
+        ]
+      },
+      {
+        "japanese": "不要な紙は、机の下の箱に入れてください。",
+        "english": "Please put any paper you don't need in the box under the desk.",
+        "vocabulary_slugs": [
+          "v-fuyou",
+          "kami-paper",
+          "tsukue",
+          "shita-v",
+          "hako",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "姉は不要な服を売って、そのお金でまた服を買いました。",
+        "english": "My older sister sold the clothes she didn't need, then bought more clothes with the money.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-fuyou",
+          "fuku",
+          "uru",
+          "sono",
+          "okane",
+          "mata",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
   }
 }
