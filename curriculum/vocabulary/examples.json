@@ -40110,44 +40110,44 @@
   "itamu": {
     "example_sentences": [
       {
-        "japanese": "雨の日は、古い怪我が痛むんです。",
-        "english": "On rainy days, my old injury aches.",
-        "vocabulary_slugs": [
-          "ame-v",
-          "hi-sun-v",
-          "furui-adj",
-          "kega",
-          "itamu"
-        ]
-      },
-      {
-        "japanese": "祖父は朝起きると、首が少し痛むそうです。",
-        "english": "My grandfather says his neck aches a little when he gets up in the morning.",
-        "vocabulary_slugs": [
-          "sofu",
-          "asa",
-          "okiru",
-          "kubi",
-          "sukoshi",
-          "itamu"
-        ]
-      },
-      {
-        "japanese": "冷たいジュースを飲みすぎて、お腹が痛みます。",
-        "english": "I drank too much cold juice, and now my stomach hurts.",
+        "japanese": "冷たい水を飲むとき、左の歯が痛みます。",
+        "english": "When I drink cold water, a tooth on the left side hurts.",
         "vocabulary_slugs": [
           "tsumetai",
-          "juusu",
+          "mizu",
           "nomu-v",
-          "onaka",
+          "v-toki",
+          "hidari-v",
+          "ha-tooth",
           "itamu"
+        ]
+      },
+      {
+        "japanese": "昨日走りすぎて、足が痛む。",
+        "english": "I ran too much yesterday, and my legs ache.",
+        "vocabulary_slugs": [
+          "kinou",
+          "hashiru",
+          "ashi-v",
+          "itamu"
+        ]
+      },
+      {
+        "japanese": "「お腹はまだ痛みますか」と医者が聞きました。",
+        "english": "\"Does your stomach still hurt?\" the doctor asked.",
+        "vocabulary_slugs": [
+          "onaka",
+          "mada",
+          "itamu",
+          "isha",
+          "kiku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "me-ga-warui": {
@@ -78680,6 +78680,596 @@
           "v-tensou",
           "v-onegai",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jimen": {
+    "example_sentences": [
+      {
+        "japanese": "雪で、地面が白くなりました。",
+        "english": "The ground turned white with snow.",
+        "vocabulary_slugs": [
+          "yuki",
+          "v-jimen",
+          "shiroi",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "地面に座らないで。ここに椅子がありますよ。",
+        "english": "Don't sit on the ground. There's a chair here.",
+        "vocabulary_slugs": [
+          "v-jimen",
+          "suwaru",
+          "koko",
+          "isu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "犬が地面の下から古い靴を見つけた。",
+        "english": "The dog found an old shoe under the ground.",
+        "vocabulary_slugs": [
+          "inu",
+          "v-jimen",
+          "shita-v",
+          "furui-adj",
+          "kutsu",
+          "mitsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hanashikakeru": {
+    "example_sentences": [
+      {
+        "japanese": "運転しているときは、話しかけないでください。",
+        "english": "Please don't talk to me while I'm driving.",
+        "vocabulary_slugs": [
+          "unten-suru",
+          "v-toki",
+          "v-hanashikakeru"
+        ]
+      },
+      {
+        "japanese": "祖母は毎朝、庭の花に話しかけます。",
+        "english": "My grandmother talks to the flowers in the garden every morning.",
+        "vocabulary_slugs": [
+          "sobo",
+          "maiasa",
+          "niwa",
+          "hana-v",
+          "v-hanashikakeru"
+        ]
+      },
+      {
+        "japanese": "空港で、知らない人に日本語で話しかけた。",
+        "english": "At the airport, I spoke to a stranger in Japanese.",
+        "vocabulary_slugs": [
+          "kuukou",
+          "shiru",
+          "hito",
+          "nihongo",
+          "v-hanashikakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toridasu": {
+    "example_sentences": [
+      {
+        "japanese": "おまわりさんは、ポケットから地図を取り出した。",
+        "english": "The police officer took a map out of a pocket.",
+        "vocabulary_slugs": [
+          "v-omawarisan",
+          "v-poketto",
+          "chizu",
+          "v-toridasu"
+        ]
+      },
+      {
+        "japanese": "弟がピアノの中から鍵を取り出しました。",
+        "english": "My younger brother took the key out from inside the piano.",
+        "vocabulary_slugs": [
+          "otouto",
+          "piano",
+          "naka",
+          "kagi",
+          "v-toridasu"
+        ]
+      },
+      {
+        "japanese": "とても熱いから、手で取り出さないでください。",
+        "english": "It's very hot, so please don't take it out with your hands.",
+        "vocabulary_slugs": [
+          "totemo",
+          "atsui-obj",
+          "te-v",
+          "v-toridasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kou-4": {
+    "example_sentences": [
+      {
+        "japanese": "高速バスは、電車より安いです。",
+        "english": "The highway bus is cheaper than the train.",
+        "vocabulary_slugs": [
+          "v-kou-4",
+          "v-kousoku",
+          "basu",
+          "densha",
+          "yasui-adj"
+        ]
+      },
+      {
+        "japanese": "屋上で飲むビールは最高だ。",
+        "english": "Beer on the rooftop is the best.",
+        "vocabulary_slugs": [
+          "v-okujou",
+          "nomu-v",
+          "biiru",
+          "v-kou-4",
+          "v-saikou"
+        ]
+      },
+      {
+        "japanese": "姉は高校で音楽を教えています。",
+        "english": "My older sister teaches music at a high school.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-kou-4",
+          "v-koukou",
+          "ongaku",
+          "oshieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hibi": {
+    "example_sentences": [
+      {
+        "japanese": "忙しい日々がやっと終わりました。",
+        "english": "The busy days are finally over.",
+        "vocabulary_slugs": [
+          "isogashii",
+          "v-hibi",
+          "v-yatto",
+          "owaru"
+        ]
+      },
+      {
+        "japanese": "日々の買い物は、近所のスーパーでします。",
+        "english": "I do my everyday shopping at the local supermarket.",
+        "vocabulary_slugs": [
+          "v-hibi",
+          "kaimono-suru",
+          "v-kinjo",
+          "suupaa",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "大学の楽しい日々を、時々思い出す。",
+        "english": "I sometimes think back on my fun days at university.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "tanoshii",
+          "v-hibi",
+          "tokidoki",
+          "v-omoidasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-medatsu": {
+    "example_sentences": [
+      {
+        "japanese": "黄色い帽子は、人ごみの中で目立ちます。",
+        "english": "A yellow hat stands out in a crowd.",
+        "vocabulary_slugs": [
+          "v-kiiroi",
+          "boushi",
+          "v-hitogomi",
+          "naka",
+          "v-medatsu"
+        ]
+      },
+      {
+        "japanese": "叔父は目立つために、ひげを青くした。",
+        "english": "My uncle made his beard blue to stand out.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-medatsu",
+          "v-tame",
+          "v-hige",
+          "aoi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "その喫茶店は小さくて、あまり目立たない。",
+        "english": "That coffee shop is small and doesn't stand out much.",
+        "vocabulary_slugs": [
+          "sono",
+          "kissaten",
+          "chiisai",
+          "amari",
+          "v-medatsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shouben": {
+    "example_sentences": [
+      {
+        "japanese": "ここで小便をしてはいけません。",
+        "english": "You must not urinate here.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-shouben",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "小便の色が変だったので、病院に行った。",
+        "english": "The color of my urine was strange, so I went to the hospital.",
+        "vocabulary_slugs": [
+          "v-shouben",
+          "iro",
+          "v-hen-2",
+          "byouin",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "犬が、父の新しい自転車に小便をした。",
+        "english": "The dog peed on my father's new bicycle.",
+        "vocabulary_slugs": [
+          "inu",
+          "chichi",
+          "atarashii-adj",
+          "jitensha",
+          "v-shouben",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-juu-4": {
+    "example_sentences": [
+      {
+        "japanese": "うちの猫は、体重が八キロあります。",
+        "english": "Our cat weighs eight kilos.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "v-juu-4",
+          "taiju",
+          "hachi-v",
+          "v-kiro",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "今日の会議で、社長から重大な話があります。",
+        "english": "The company president has something serious to tell us at today's meeting.",
+        "vocabulary_slugs": [
+          "kyou",
+          "kaigi",
+          "shachou",
+          "v-juu-4",
+          "v-juudai",
+          "hanashi",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "この引き出しには、重要な手紙しか入れません。",
+        "english": "I only put important letters in this drawer.",
+        "vocabulary_slugs": [
+          "kono",
+          "hikidashi",
+          "v-juu-4",
+          "juuyou",
+          "tegami",
+          "ireru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyou-4": {
+    "example_sentences": [
+      {
+        "japanese": "この町には、キリスト教の学校が二つある。",
+        "english": "There are two Christian schools in this town.",
+        "vocabulary_slugs": [
+          "kono",
+          "machi-v",
+          "v-kyou-4",
+          "gakkou-v",
+          "futatsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "祖母は、キリスト教の学者でした。",
+        "english": "My grandmother was a scholar of Christianity.",
+        "vocabulary_slugs": [
+          "sobo",
+          "v-kyou-4",
+          "gakusha"
+        ]
+      },
+      {
+        "japanese": "キリスト教では、日曜日は休む日です。",
+        "english": "In Christianity, Sunday is a day of rest.",
+        "vocabulary_slugs": [
+          "v-kyou-4",
+          "nichiyoubi",
+          "yasumu",
+          "hi-sun-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chikazukeru": {
+    "example_sentences": [
+      {
+        "japanese": "ストーブに紙を近づけてはいけません。",
+        "english": "You must not bring paper near the heater.",
+        "vocabulary_slugs": [
+          "v-sutoobu",
+          "kami-paper",
+          "v-chikazukeru"
+        ]
+      },
+      {
+        "japanese": "祖父は、新聞を顔に近づけて読みます。",
+        "english": "My grandfather holds the newspaper close to his face to read it.",
+        "vocabulary_slugs": [
+          "sofu",
+          "shinbun",
+          "kao",
+          "v-chikazukeru",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "椅子をもう少し机に近づけましょう。",
+        "english": "Let's move the chair a little closer to the desk.",
+        "vocabulary_slugs": [
+          "isu",
+          "v-mousukoshi",
+          "tsukue",
+          "v-chikazukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ryou-6": {
+    "example_sentences": [
+      {
+        "japanese": "先月の電話料は、三千円でした。",
+        "english": "Last month's phone bill was three thousand yen.",
+        "vocabulary_slugs": [
+          "sengetsu",
+          "denwa",
+          "v-ryou-6",
+          "san-v",
+          "sen-v",
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "来月から、バスの料金が高くなります。",
+        "english": "Bus fares are going up from next month.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "basu",
+          "v-ryou-6",
+          "v-ryoukin",
+          "takai-adj",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "図書館のコピー料は、一枚十円です。",
+        "english": "Copies at the library cost ten yen a sheet.",
+        "vocabulary_slugs": [
+          "toshokan",
+          "v-kopii",
+          "v-ryou-6",
+          "ichi-v",
+          "mai-counter",
+          "juu-v",
+          "en-money"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kokujin": {
+    "example_sentences": [
+      {
+        "japanese": "黒人の医者が、町で初めての病院を作った。",
+        "english": "A Black doctor built the town's first hospital.",
+        "vocabulary_slugs": [
+          "v-kokujin",
+          "isha",
+          "machi-v",
+          "v-hajimete",
+          "byouin",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "今、黒人の作家が書いた本を読んでいます。",
+        "english": "I'm reading a book by a Black author now.",
+        "vocabulary_slugs": [
+          "ima",
+          "v-kokujin",
+          "v-sakka",
+          "kaku",
+          "hon",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "この音楽は、アメリカの黒人たちが始めました。",
+        "english": "Black people in America started this music.",
+        "vocabulary_slugs": [
+          "kono",
+          "ongaku",
+          "v-amerika",
+          "v-kokujin",
+          "v-tachi-2",
+          "hajimeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-geka": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、外科は何階ですか。",
+        "english": "Excuse me, what floor is the surgery department on?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-geka",
+          "nan",
+          "kai-floor"
+        ]
+      },
+      {
+        "japanese": "ナイフで手を切って、外科に行きました。",
+        "english": "I cut my hand with a knife and went to the surgery department.",
+        "vocabulary_slugs": [
+          "naifu",
+          "te-v",
+          "kiru-cut",
+          "v-geka",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "妹は、外科の医者になりたいと言っている。",
+        "english": "My younger sister says she wants to become a surgeon.",
+        "vocabulary_slugs": [
+          "imouto",
+          "v-geka",
+          "isha",
+          "naru-become",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-otokotachi": {
+    "example_sentences": [
+      {
+        "japanese": "黒いスーツの男たちが、車の中で待っている。",
+        "english": "Men in black suits are waiting in the car.",
+        "vocabulary_slugs": [
+          "kuroi",
+          "v-suutsu",
+          "v-otokotachi",
+          "kuruma",
+          "naka",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "男たちは港で酒を飲みながら、歌を歌った。",
+        "english": "The men sang songs while drinking at the harbor.",
+        "vocabulary_slugs": [
+          "v-otokotachi",
+          "v-minato",
+          "v-sake",
+          "nomu-v",
+          "uta",
+          "utau"
+        ]
+      },
+      {
+        "japanese": "あの男たちを、前に見たことがありますか。",
+        "english": "Have you seen those men before?",
+        "vocabulary_slugs": [
+          "ano",
+          "v-otokotachi",
+          "mae",
+          "miru-v"
         ]
       }
     ],
