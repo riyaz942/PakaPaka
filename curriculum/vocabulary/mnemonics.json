@@ -12863,5 +12863,52 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-umare": {
+    "meaning_mnemonic": "This is the <kanji form=\"生\">life</kanji> kanji again, looking only at the moment a life begins. That moment is a <vocabulary form=\"生まれ\">birth</vocabulary>.",
+    "reading_mnemonic": "生む, to give birth, already taught you that 生 is 「う」, so the <vocabulary form=\"生まれ\">birth</vocabulary> itself is <reading>うまれ</reading>.",
+    "description": "Often placed right after a place or a year to say where or when someone was born. In that use it works like \"born in\".",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kan-9": {
+    "meaning_mnemonic": "The <kanji form=\"間\">interval</kanji> kanji and this word are the same character with the same meaning. Measure an interval with a clock and you get a <vocabulary form=\"間\">period of time</vocabulary>.",
+    "description": "With this reading it is a suffix, so it does not stand alone. It follows a length of time, as in \"for three days\", or a pair of places, as in \"between two cities\".",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-deai": {
+    "meaning_mnemonic": "<kanji form=\"出\">Exit</kanji> your house and you may <kanji form=\"会\">meet</kanji> a person you did not plan to see. That is a chance <vocabulary form=\"出会い\">meeting</vocabulary>.",
+    "description": "This is coming across someone or something, usually for the first time and often by chance. It is not a meeting at work with a table and an agenda.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-mouhitotsu": {
+    "meaning_mnemonic": "This is the <kanji form=\"一\">one</kanji> kanji with a word for \"more\" in front of it. One more is <vocabulary form=\"もう一つ\">another</vocabulary>.",
+    "reading_mnemonic": "You already know 一 is 「ひと」 from 一つ, so put もう in front and <vocabulary form=\"もう一つ\">another</vocabulary> is <reading>もうひとつ</reading>.",
+    "description": "This counts things, not people. It can also point to the second of two things, like \"the other one\" in English.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-senjitsu": {
+    "meaning_mnemonic": "A <kanji form=\"日\">day</kanji> that walked <kanji form=\"先\">ahead</kanji> of today has already gone past. Nobody counted how long ago, so it is just <vocabulary form=\"先日\">the other day</vocabulary>.",
+    "description": "A polite, slightly formal word. It fits emails, work and thanking someone for a recent favor, and it can sound stiff between close friends.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
