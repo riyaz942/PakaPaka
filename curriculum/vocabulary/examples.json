@@ -421,12 +421,13 @@
   "akai": {
     "example_sentences": [
       {
-        "japanese": "この花は赤いです。",
-        "english": "This flower is red.",
+        "japanese": "名前は赤いペンで書いてはいけません。",
+        "english": "You mustn't write names in red pen.",
         "vocabulary_slugs": [
-          "kono",
-          "hana-v",
-          "akai"
+          "namae",
+          "akai",
+          "pen",
+          "kaku"
         ]
       },
       {
@@ -439,18 +440,20 @@
         ]
       },
       {
-        "japanese": "空が赤いですね。",
-        "english": "The sky is red, isn't it?",
+        "japanese": "口が赤いですよ。何を食べましたか。",
+        "english": "Your mouth is red. What did you eat?",
         "vocabulary_slugs": [
-          "sora",
-          "akai"
+          "kuchi-v",
+          "akai",
+          "nani",
+          "taberu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "akarui": {
@@ -989,11 +992,13 @@
   "aoi": {
     "example_sentences": [
       {
-        "japanese": "空は青いです。",
-        "english": "The sky is blue.",
+        "japanese": "お手洗いは、あの青いドアです。",
+        "english": "The restroom is that blue door over there.",
         "vocabulary_slugs": [
-          "sora",
-          "aoi"
+          "otearai",
+          "ano",
+          "aoi",
+          "doa"
         ]
       },
       {
@@ -1006,19 +1011,20 @@
         ]
       },
       {
-        "japanese": "彼女の傘は青いです。",
-        "english": "Her umbrella is blue.",
+        "japanese": "青いバスは大学に行きますか。",
+        "english": "Does the blue bus go to the university?",
         "vocabulary_slugs": [
-          "kanojo",
-          "kasa",
-          "aoi"
+          "aoi",
+          "basu",
+          "daigaku",
+          "iku-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "arashi": {
@@ -2873,12 +2879,13 @@
   "chiisai": {
     "example_sentences": [
       {
-        "japanese": "この部屋は小さいです。",
-        "english": "This room is small.",
+        "japanese": "コートが小さいので、新しいのを買います。",
+        "english": "My coat is too small, so I'm going to buy a new one.",
         "vocabulary_slugs": [
-          "kono",
-          "heya",
-          "chiisai"
+          "kooto",
+          "chiisai",
+          "atarashii-adj",
+          "kau-v"
         ]
       },
       {
@@ -2891,19 +2898,19 @@
         ]
       },
       {
-        "japanese": "小さい箱を開けます。",
-        "english": "I open a small box.",
+        "japanese": "赤ちゃんの手は小さいですね。",
+        "english": "A baby's hands are so small, aren't they?",
         "vocabulary_slugs": [
-          "chiisai",
-          "hako",
-          "akeru"
+          "akachan",
+          "te-v",
+          "chiisai"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chika": {
@@ -5114,12 +5121,13 @@
   "eki": {
     "example_sentences": [
       {
-        "japanese": "駅で友達を待ちます。",
-        "english": "I wait for my friend at the station.",
+        "japanese": "すみません、駅の出口はどこですか。",
+        "english": "Excuse me, where is the station exit?",
         "vocabulary_slugs": [
+          "sumimasen",
           "eki",
-          "tomodachi",
-          "matsu"
+          "deguchi",
+          "doko"
         ]
       },
       {
@@ -5132,19 +5140,20 @@
         ]
       },
       {
-        "japanese": "駅で弁当を買いました。",
-        "english": "I bought a boxed lunch at the station.",
+        "japanese": "駅に着いてから、電話してください。",
+        "english": "Please call me after you get to the station.",
         "vocabulary_slugs": [
           "eki",
-          "bentou",
-          "kau-v"
+          "v-tsuku-2",
+          "denwa",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ekiin": {
@@ -9308,29 +9317,31 @@
         ]
       },
       {
-        "japanese": "僕は公園で昼ご飯を食べます。",
-        "english": "I eat lunch at the park.",
+        "japanese": "昼ご飯を食べてから、デパートに行きましょう。",
+        "english": "Let's go to the department store after we eat lunch.",
         "vocabulary_slugs": [
-          "boku",
-          "kouen",
           "hirugohan",
-          "taberu"
+          "taberu",
+          "depaato",
+          "iku-v"
         ]
       },
       {
-        "japanese": "昼ご飯を一緒に食べませんか。",
-        "english": "Would you like to eat lunch together?",
+        "japanese": "今週の昼ご飯は、ずっとパンとりんごです。",
+        "english": "Lunch has been bread and an apple all this week.",
         "vocabulary_slugs": [
+          "konshuu",
           "hirugohan",
-          "v-issho",
-          "taberu"
+          "v-zutto",
+          "pan",
+          "v-ringo"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hito": {
@@ -15877,19 +15888,22 @@
   "kirei": {
     "example_sentences": [
       {
-        "japanese": "この花はきれいです。",
-        "english": "This flower is pretty.",
+        "japanese": "このプールの水はきれいですか。",
+        "english": "Is the water in this pool clean?",
         "vocabulary_slugs": [
           "kono",
-          "hana-v",
+          "v-puuru",
+          "mizu",
           "kirei"
         ]
       },
       {
-        "japanese": "部屋をきれいにします。",
-        "english": "I'll clean the room.",
+        "japanese": "母の着物は色がきれいです。",
+        "english": "My mother's kimono has beautiful colors.",
         "vocabulary_slugs": [
-          "heya",
+          "haha",
+          "v-kimono",
+          "iro",
           "kirei"
         ]
       },
@@ -15904,9 +15918,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kiru-cut": {
@@ -38300,28 +38314,32 @@
         ]
       },
       {
-        "japanese": "夜は寒いです。",
-        "english": "It's cold at night.",
+        "japanese": "昨日の夜、外で何かが動きました。",
+        "english": "Last night, something moved outside.",
         "vocabulary_slugs": [
+          "kinou",
           "yoru",
-          "samui"
+          "soto",
+          "v-nanika",
+          "ugoku"
         ]
       },
       {
-        "japanese": "明日の夜、家に帰ります。",
-        "english": "Tomorrow night, I'll go home.",
+        "japanese": "金曜日の夜は、父が料理をします。",
+        "english": "On Friday nights, my dad does the cooking.",
         "vocabulary_slugs": [
-          "ashita",
+          "kinyoubi",
           "yoru",
-          "ie",
-          "kaeru-v"
+          "chichi",
+          "ryouri",
+          "suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yotei": {
@@ -55475,6 +55493,163 @@
           "v-meetoru",
           "hyaku-v",
           "en-money"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-peeji": {
+    "example_sentences": [
+      {
+        "japanese": "先生、今日は何ページからですか。",
+        "english": "What page are we starting from today?",
+        "vocabulary_slugs": [
+          "sensei",
+          "kyou",
+          "nan",
+          "v-peeji"
+        ]
+      },
+      {
+        "japanese": "このページをコピーしてもいいですか。",
+        "english": "Is it okay if I copy this page?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-peeji",
+          "v-kopii",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんが新聞のページを食べています。",
+        "english": "The baby is eating a page of the newspaper.",
+        "vocabulary_slugs": [
+          "akachan",
+          "shinbun",
+          "v-peeji",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kappu": {
+    "example_sentences": [
+      {
+        "japanese": "台所にカップが六つあります。",
+        "english": "There are six cups in the kitchen.",
+        "vocabulary_slugs": [
+          "daidokoro",
+          "v-kappu",
+          "muttsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "祖父は大きいカップでお茶を飲みます。",
+        "english": "My grandfather drinks his tea from a big cup.",
+        "vocabulary_slugs": [
+          "sofu",
+          "ookii",
+          "v-kappu",
+          "ocha",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "そのカップは熱いから、気をつけてください。",
+        "english": "That cup is hot, so be careful.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-kappu",
+          "atsui-obj",
+          "v-kiwotsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaburu": {
+    "example_sentences": [
+      {
+        "japanese": "弟が父のズボンをかぶっています。",
+        "english": "My little brother has Dad's trousers on his head.",
+        "vocabulary_slugs": [
+          "otouto",
+          "chichi",
+          "zubon",
+          "v-kaburu"
+        ]
+      },
+      {
+        "japanese": "台風なので、上着をかぶって帰りました。",
+        "english": "There was a typhoon, so I went home with my jacket over my head.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-uwagi",
+          "v-kaburu",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "パーティーで何をかぶりますか。",
+        "english": "What are you going to wear on your head at the party?",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "nani",
+          "v-kaburu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-petto": {
+    "example_sentences": [
+      {
+        "japanese": "このアパートは、ペットはだめですよ。",
+        "english": "Pets aren't allowed in this apartment building.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-apaato",
+          "v-petto",
+          "v-dame"
+        ]
+      },
+      {
+        "japanese": "うちのペットは、朝ご飯の時間が分かります。",
+        "english": "Our pet knows when it's breakfast time.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-petto",
+          "asagohan",
+          "jikan",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "ペットの食べ物は、スーパーで買っていますか。",
+        "english": "Do you buy your pet's food at the supermarket?",
+        "vocabulary_slugs": [
+          "v-petto",
+          "tabemono",
+          "suupaa",
+          "kau-v"
         ]
       }
     ],
