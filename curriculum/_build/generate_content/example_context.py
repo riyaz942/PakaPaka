@@ -89,7 +89,7 @@ def _grammar_split(level, position, total):
             same_level[cutoff:ahead])
 
 
-def vocab_context(slug):
+def vocab_context(slug, *, include_anchors=True):
     vocab = context.load_vocab()
     positions = {v["slug"]: i + 1 for i, v in enumerate(vocab)}
     if slug not in positions:
@@ -105,7 +105,8 @@ def vocab_context(slug):
     form = item["primary_form"]
     reading = _reading_of(item)
     allowed_index = level_check.build_allowed_index(allowed + later)
-    anchors = tatoeba.style_anchors([form], allowed_index, extra_allowed={form})
+    # Only authors need the style examples. Validation uses the same vocabulary and grammar.
+    anchors = tatoeba.style_anchors([form], allowed_index, extra_allowed={form}) if include_anchors else []
     earlier_grammar, recent_grammar, later_grammar = _grammar_split(
         level, same_level.index(slug) + 1, len(same_level))
 

@@ -327,8 +327,7 @@ def _feedback_block(validator_errors):
     )
 
 
-def build_user_prompt(kind, ctx, validator_errors=None):
-    template = _read_prompt(PROMPT_FILES[kind])
+def prompt_values(kind, ctx, validator_errors=None):
     if kind == "kanji":
         subs = {
             "{{LEVEL}}": f"level {ctx['level']}",
@@ -385,7 +384,12 @@ def build_user_prompt(kind, ctx, validator_errors=None):
             "{{LOOK_ALIKES}}": mc.format_look_alikes(ctx["look_alikes"]),
             "{{VALIDATOR_FEEDBACK}}": ctx.get("today", "") + _feedback_block(validator_errors),
         }
-    for token, value in subs.items():
+    return subs
+
+
+def build_user_prompt(kind, ctx, validator_errors=None):
+    template = _read_prompt(PROMPT_FILES[kind])
+    for token, value in prompt_values(kind, ctx, validator_errors).items():
         template = template.replace(token, value)
     return template
 

@@ -164,8 +164,7 @@ def _new_count(ctx):
     return str(max(FULL_SET - kept, 1) if kept else FULL_SET)
 
 
-def build_user_prompt(kind, ctx, validator_errors=None):
-    template = _read_prompt(PROMPT_FILES[kind])
+def prompt_values(ctx, validator_errors=None):
     subs = {
         "{{LEVEL}}": f"level {ctx['level']}",
         "{{ALLOWED_VOCAB}}": grammar_context.format_vocab_list(ctx["allowed"]),
@@ -187,7 +186,12 @@ def build_user_prompt(kind, ctx, validator_errors=None):
         "{{KANA_LINE}}": kana_line,
         "{{MEANING}}": ctx["meaning"],
     })
-    for token, value in subs.items():
+    return subs
+
+
+def build_user_prompt(kind, ctx, validator_errors=None):
+    template = _read_prompt(PROMPT_FILES[kind])
+    for token, value in prompt_values(ctx, validator_errors).items():
         template = template.replace(token, value)
     return template
 

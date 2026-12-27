@@ -46,10 +46,11 @@ scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1-2
 
 - `--workflow` is the file name before `-single-session-workflow-automation-prompt.md`.
 - The batch size (`slug-count`, `point-count` or `seed-count`, from `--prompt` or the
-  prompt's example value) is a target. Before each session the script counts the items
+  workflow default) is a target. Before each session the script counts the items
   left at the level and splits them into equal sessions near that size. A remainder of
   up to 3 items, and at most half the batch size, goes into the other sessions. With
   `point-count = 6`: 7 or 9 items left → 1 session; 10 → 5 + 5; 13 → 7 + 6.
+  Compact generation and independent review treat the batch size as a maximum.
 - Each session commits its own work only when it found no issues, and ends with
   `LEVEL_STATUS: done` or `LEVEL_STATUS: more` (the last step of each prompt).
 - The script stops when a session leaves uncommitted changes, fails, gives no
@@ -58,6 +59,38 @@ scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --levels 1-2
   from where it stopped and does not touch a finished item.
 - The working tree must be clean before the start (`.DS_Store` does not count).
 - Logs and the cost of each session go to `.content-runs/` (git ignores it).
+
+### Compact vocabulary batches
+
+Use `--compact` for vocabulary mnemonics (up to 10 words by default) and
+examples (up to 20 sets). The Level 13 pilot uses Opus at high effort.
+Run each generation step followed by a separate review. Repeat that pair
+for any flagged cards. The local overnight launcher handles this sequence.
+
+```bash
+scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --type vocab --compact --levels 13 --model opus --effort high
+scripts/run-content-lane.sh --workflow content-review --type vocab --levels 13 --model opus --effort high
+scripts/run-content-lane.sh --workflow example-sentences --compact --levels 13 --model opus --effort high
+scripts/run-content-lane.sh --workflow content-review --type examples --levels 13 --model opus --effort high
+```
+
+Python selects open cards in order. Each batch shares the original writing
+rules. Each word keeps its own readings, components, examples, vocabulary
+and grammar limits. Only the numbered reference lists are shared across
+example cards. The checker compares each range to the original prompt.
+
+The [author instructions](./vocabulary-batch.md) ask for one JSON object
+keyed by slug. Each changed reply gets up to four attempts. A failed check
+leaves the replies and the per-word errors in the session folder. After a
+successful model exit and `BATCH_READY`, the runner checks the selection and
+every reply again, merges the drafts, runs `generate.py`, verifies the open
+count and commits locally. The AI review stays independent. Human approval
+remains a separate step in Studio.
+
+For the pilot, compare the logged elapsed time and cost per word, the first
+review's findings and the attempts in `checks.json`. Use `selection.json` to
+sample the last cards of each batch for repetition, natural Japanese and
+correct readings before increasing the size.
 
 ## Ladder work list
 

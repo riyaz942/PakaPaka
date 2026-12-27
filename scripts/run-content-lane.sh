@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Runs one single-session content workflow level by level. Each session is a
-# new `claude -p` process; this script only starts it, waits, and checks git.
+# new `claude -p` process. With --compact the runner publishes validated drafts.
 # See "Unattended runner" in docs/workflows/README.md.
 set -euo pipefail
 
 usage() {
   cat <<'EOF'
 Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
-         [--type <type>] [--prompt "<values>"] [--model <model>] [--effort <level>]
+         [--type <type>] [--prompt "<values>"] [--model <model>] [--effort <level>] [--compact]
 
   --workflow  radical-kanji-vocab-mnemonic | grammar-pool | build-answers |
               reading-passages | example-sentences | content-review
@@ -19,6 +19,8 @@ Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
               e.g. "slug-count = 5" or "type = radical, slug-count = 5"
   --model     claude --model (default: the CLI default)
   --effort    claude --effort: low | medium | high | xhigh | max
+  --compact   vocabulary mnemonics and examples only. Share prompts, validate in
+              one process and use slug-count as a hard maximum.
 
 Before each session, the script counts the items left at the level
 (generate_content/lane_remaining.py) and skips the level when there are none.
@@ -27,13 +29,14 @@ prompt's example value) is a target. The script splits the items left into
 equal sessions near that size. A remainder of up to 3 items (and at most half
 the batch size) goes into the other sessions, not into a session of its own.
 With point-count = 6: 7 or 9 items left -> 1 session; 10 -> 5 + 5; 13 -> 7 + 6.
+Compact generation and content review always respect the requested maximum.
 Each session commits its own work and ends with "LEVEL_STATUS: done" or
 "LEVEL_STATUS: more". The script stops when a session fails, leaves
 uncommitted changes, gives no status line, or says "more" with no new commit or with no item closed.
 EOF
 }
 
-workflow="" levels="" kind="" extra="" model="" effort=""
+workflow="" levels="" kind="" extra="" model="" effort="" compact=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --workflow) workflow="${2:-}"; shift 2 ;;
@@ -42,6 +45,7 @@ while [ $# -gt 0 ]; do
     --prompt)   extra="${2:-}";    shift 2 ;;
     --model)    model="${2:-}";    shift 2 ;;
     --effort)   effort="${2:-}";   shift 2 ;;
+    --compact)  compact=1; shift ;;
     -h|--help)  usage; exit 0 ;;
     *) echo "Unknown argument: $1" >&2; usage >&2; exit 2 ;;
   esac
@@ -66,6 +70,13 @@ count_default="$(grep -m1 -oE '<[a-z]+-count = [0-9]+>' "$prompt_file" || true)"
 [[ "$count_default" =~ ^\<([a-z]+-count)\ =\ ([0-9]+)\>$ ]] \
   || { echo "No <...-count = N> value in $prompt_file" >&2; exit 2; }
 count_key="${BASH_REMATCH[1]}" size="${BASH_REMATCH[2]}"
+if [ "$compact" = 1 ]; then
+  case "$workflow:$kind" in
+    radical-kanji-vocab-mnemonic:vocab) lane=vocab; source_file=mnemonics; size=10 ;;
+    example-sentences:|example-sentences:vocab) lane=examples; source_file=examples; size=20 ;;
+    *) echo "--compact requires vocabulary mnemonics or example sentences" >&2; exit 2 ;;
+  esac
+fi
 
 # Split --prompt into its values. The script sets the batch-size value for each
 # session, so take it out of the others.
@@ -81,11 +92,16 @@ while IFS= read -r pair; do
 done < <(printf '%s\n' "$extra" | tr ',' '\n')
 [[ "$size" =~ ^[1-9][0-9]*$ ]] || { echo "$count_key must be a positive number, got: $size" >&2; exit 2; }
 
+if [ "$compact" = 1 ]; then
+  [ -z "$other_values" ] || { echo "--compact accepts only slug-count in --prompt" >&2; exit 2; }
+fi
+
 # Sessions for $1 items at $size items per session. A remainder of up to 3
 # items, and at most half of $size, goes into the other sessions.
 sessions_for() {
   local sessions=$(( ($1 + size - 1) / size )) rest=$(( $1 % size )) slack=$(( size / 2 ))
   [ "$slack" -le 3 ] || slack=3
+  if [ "$compact" = 1 ] || [ "$workflow" = content-review ]; then slack=0; fi
   if [ "$sessions" -gt 1 ] && [ "$rest" -gt 0 ] && [ "$rest" -le "$slack" ]; then
     sessions=$((sessions - 1))
   fi
@@ -122,6 +138,32 @@ remaining() {
      --workflow "$workflow" --level "$1" ${kind:+--type "$kind"})
 }
 
+vocab_batch() {
+  (cd curriculum/_build && .venv/bin/python -m generate_content.vocab_batch "$@" \
+     --dir "../../$batch_dir" --lane "$lane" --level "$level" --limit "$batch")
+}
+
+publish_batch() {
+  local author sidecar=curriculum/vocabulary/$source_file.json items=curriculum/vocabulary/items.json
+  [ "$head_before" = "$(git rev-parse HEAD)" ] && [ -z "$(dirty)" ] || stop "working tree changed during drafting"
+  jq -er '.result | split("\n") | map(select(length > 0)) | last' "$log" | grep -qx BATCH_READY \
+    || stop "the batch was not ready. Read $log"
+  # Some sessions also report a helper model. Match the requested family in that case.
+  author="$(jq -er --arg model "$model" '.modelUsage | keys |
+    if length > 1 then map(select(. == $model or startswith("claude-" + $model + "-"))) else . end |
+    select(length == 1) | .[0]' "$log")" \
+    || stop "cannot identify a single author model in $log"
+  vocab_batch apply --model "$author" || stop "could not validate and ingest $batch_dir"
+  (cd curriculum/_build && .venv/bin/python generate.py) || stop "generate.py failed after $batch_dir"
+  [ -z "$(dirty | grep -Fvx -e " M $sidecar" -e " M $items" || true)" ] \
+    || stop "unexpected changes after $batch_dir"
+  left="$(remaining "$level")" || stop "could not verify the batch"
+  [ "$left" -eq "$((before - batch))" ] || stop "expected $batch items to close, got $((before - left))"
+  git commit --only -m "feat(content): draft $batch vocabulary $source_file for level $level" -- "$sidecar" "$items" \
+    || stop "local commit failed after $batch_dir"
+  if [ "$left" = 0 ]; then status=done; else status=more; fi
+}
+
 for ((level = first; level <= last; level++)); do
   left="$(remaining "$level")" || stop "could not count the items left at level $level (see the error above)"
   if [ "$left" = 0 ]; then
@@ -135,21 +177,32 @@ for ((level = first; level <= last; level++)); do
     sessions="$(sessions_for "$left")"
     batch=$(( (left + sessions - 1) / sessions ))
     name="level-$(printf %02d "$level")-session-$session"
+    started=$SECONDS
     prompt_path="$run_dir/$name.prompt.md"
     log="$run_dir/$name.json"
 
-    {
-      cat "$prompt_file"
-      printf '\n---\n\nValues for this run. They replace the example values in angle brackets above.\n\n'
-      printf -- '- %s = %s\n' "$level_key" "$level"
-      [ -z "$kind" ] || printf -- '- type = %s\n' "$kind"
-      printf -- '- %s = %s\n' "$count_key" "$batch"
-      printf '%s' "$other_values"
-      printf '\nThis run is unattended. Nobody can answer a question, so do not ask one.\n'
-      printf 'Do the whole workflow, then its last step: commit, then LEVEL_STATUS.\n'
-    } > "$prompt_path"
-
     head_before="$(git rev-parse HEAD)"
+    if [ "$compact" = 1 ]; then
+      batch_dir="$run_dir/$name"
+      vocab_batch prepare || stop "could not prepare $batch_dir"
+      {
+        cat docs/workflows/vocabulary-batch.md
+        printf '\nBatch directory at the repository root is %s\n' "$batch_dir"
+        printf 'Check with (cd curriculum/_build && .venv/bin/python -m generate_content.vocab_batch check --dir ../../%s)\n\n' "$batch_dir"
+        cat "$batch_dir/brief.md"
+      } > "$prompt_path"
+    else
+      {
+        cat "$prompt_file"
+        printf '\n---\n\nValues for this run. They replace the example values in angle brackets above.\n\n'
+        printf -- '- %s = %s\n' "$level_key" "$level"
+        [ -z "$kind" ] || printf -- '- type = %s\n' "$kind"
+        printf -- '- %s = %s\n' "$count_key" "$batch"
+        printf '%s' "$other_values"
+        printf '\nThis run is unattended. Nobody can answer a question, so do not ask one.\n'
+        printf 'Do the whole workflow, then its last step: commit, then LEVEL_STATUS.\n'
+      } > "$prompt_path"
+    fi
     echo "-- level $level, session $session: $batch of $left item(s), running..."
     claude_ok=1
     claude "${claude_args[@]}" < "$prompt_path" > "$log" || claude_ok=0
@@ -158,18 +211,20 @@ for ((level = first; level <= last; level++)); do
     total_cost="$(awk -v a="$total_cost" -v b="$cost" 'BEGIN { printf "%.4f", a + b }')"
     status="$(jq -r '.result // ""' "$log" 2>/dev/null \
       | grep -oE 'LEVEL_STATUS: (done|more)' | tail -1 | sed 's/LEVEL_STATUS: //' || true)"
-    echo "   status: ${status:-none} | cost: \$$cost | log: $log"
-
     [ "$claude_ok" = 1 ] || stop "claude exited with an error. Read $log"
     [ "$(jq -r '.is_error // false' "$log")" = false ] || stop "the session ended with an error. Read $log"
+    before="$left"
+    if [ "$compact" = 1 ]; then publish_batch; fi
+    echo "   status: ${status:-none} | cost: \$$cost | log: $log | elapsed: $((SECONDS - started))s"
     [ -z "$(dirty)" ] || stop "level $level session $session left uncommitted changes (it found issues). Run git status and read $log"
 
     case "$status" in
       done) echo "   level $level is done"; break ;;
       more) [ "$head_before" != "$(git rev-parse HEAD)" ] \
               || stop "level $level session $session said more but made no commit. Read $log"
-            before="$left"
-            left="$(remaining "$level")" || stop "could not count the items left at level $level (see the error above)"
+            if [ "$compact" = 0 ]; then
+              left="$(remaining "$level")" || stop "could not count the items left at level $level (see the error above)"
+            fi
             [ "$left" -lt "$before" ] \
               || stop "level $level session $session made a commit, but $left item(s) are left and $before were left before it. The next session would do the same work again. Read $log"
             [ "$left" != 0 ] \
