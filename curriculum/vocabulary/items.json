@@ -169422,6 +169422,116 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "「六時に駅の前でどうですか。」「オッケーです。」",
+          "english": "\"How about six, in front of the station?\" \"OK.\"",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "roku-v",
+            "ji-oclock",
+            "eki",
+            "mae",
+            "dou",
+            "v-okkee"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "eki",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "mae",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "dou",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-okkee",
+              "start": 16,
+              "end": 20
+            }
+          ],
+          "furigana": "「六[ろく]時[じ]に駅[えき]の前[まえ]でどうですか。」「オッケーです。」"
+        },
+        {
+          "japanese": "名前はひらがなだけでオッケーです。",
+          "english": "It's OK to write your name in just hiragana.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "namae",
+            "hiragana",
+            "v-okkee"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "namae",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hiragana",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-okkee",
+              "start": 10,
+              "end": 14
+            }
+          ],
+          "furigana": "名[な]前[まえ]はひらがなだけでオッケーです。"
+        },
+        {
+          "japanese": "母のオッケーをもらってから、ゲームを買いました。",
+          "english": "I bought the game after I got my mom's OK.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "haha",
+            "v-okkee",
+            "morau",
+            "geemu",
+            "kau-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "haha",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-okkee",
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "morau",
+              "start": 7,
+              "end": 11,
+              "surface_form": "もらって",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "geemu",
+              "start": 14,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 18,
+              "end": 23,
+              "surface_form": "買いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "母[はは]のオッケーをもらってから、ゲームを買[か]いました。"
+        }
+      ],
       "level": 11
     },
     {
@@ -169448,7 +169558,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -169483,19 +169593,62 @@
           "furigana": "ごみは朝[あさ]早[はや]く出[だ]してください。"
         },
         {
-          "japanese": "燃えるごみは月曜日です。",
-          "english": "Burnable trash goes out on Mondays.",
+          "japanese": "パーティーの後で、ごみがたくさん出ました。",
+          "english": "There was a lot of trash after the party.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "moeru",
+            "v-paatii",
+            "v-ato",
             "gomi",
-            "getsuyoubi"
+            "takusan",
+            "deru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "moeru",
+              "vocabulary_slug": "v-paatii",
               "start": 0,
-              "end": 3
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-ato",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "gomi",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "takusan",
+              "start": 12,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "deru-v",
+              "start": 16,
+              "end": 20,
+              "surface_form": "出ました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "パーティーの後[あと]で、ごみがたくさん出[で]ました。"
+        },
+        {
+          "japanese": "それはごみじゃないです。大切な手紙です。",
+          "english": "That's not trash. It's an important letter.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sore",
+            "gomi",
+            "taisetsu",
+            "tegami"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sore",
+              "start": 0,
+              "end": 2
             },
             {
               "vocabulary_slug": "gomi",
@@ -169503,48 +169656,17 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "getsuyoubi",
-              "start": 6,
-              "end": 9
-            }
-          ],
-          "furigana": "燃[も]えるごみは月[げつ]曜[よう]日[び]です。"
-        },
-        {
-          "japanese": "海岸には、ごみがたくさん落ちていました。",
-          "english": "There was a lot of trash lying on the beach.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "kaigan",
-            "gomi",
-            "takusan",
-            "ochiru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "kaigan",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "gomi",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "takusan",
-              "start": 8,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "ochiru",
+              "vocabulary_slug": "taisetsu",
               "start": 12,
-              "end": 15,
-              "surface_form": "落ちて",
-              "inflection": "te"
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "tegami",
+              "start": 15,
+              "end": 17
             }
           ],
-          "furigana": "海[かい]岸[がん]には、ごみがたくさん落[お]ちていました。"
+          "furigana": "それはごみじゃないです。大[たい]切[せつ]な手[て]紙[がみ]です。"
         }
       ],
       "level": 11
@@ -169574,78 +169696,79 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "大きい声を聞くと、びっくりする。",
-          "english": "When I hear a loud voice, I get surprised.",
+          "japanese": "ラーメンが一万円だったので、びっくりしました。",
+          "english": "The ramen was ten thousand yen, so I was shocked.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "ookii",
-            "koe",
-            "kiku-v",
+            "raamen",
+            "ichi-v",
+            "man-v",
+            "en-money",
             "bikkuri-suru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ookii",
+              "vocabulary_slug": "raamen",
               "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "koe",
-              "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "kiku-v",
-              "start": 5,
-              "end": 7
-            },
-            {
               "vocabulary_slug": "bikkuri-suru",
-              "start": 9,
-              "end": 15
+              "start": 14,
+              "end": 22,
+              "surface_form": "びっくりしました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "大[おお]きい声[こえ]を聞[き]くと、びっくりする。"
+          "furigana": "ラーメンが一[いち]万[まん]円[えん]だったので、びっくりしました。"
         },
         {
-          "japanese": "犬が走ってきたら、びっくりすると思う。",
-          "english": "I think I'll be startled if the dog comes running over.",
+          "japanese": "びっくりしないでください。このケーキは僕が作りました。",
+          "english": "Don't be surprised. I made this cake.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "inu",
-            "hashiru",
-            "omou",
-            "bikkuri-suru"
+            "bikkuri-suru",
+            "kono",
+            "keeki",
+            "boku",
+            "tsukuru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "inu",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "hashiru",
-              "start": 2,
-              "end": 5,
-              "surface_form": "走って",
-              "inflection": "te"
-            },
-            {
               "vocabulary_slug": "bikkuri-suru",
-              "start": 9,
+              "start": 0,
+              "end": 8,
+              "surface_form": "びっくりしないで",
+              "inflection": "nai"
+            },
+            {
+              "vocabulary_slug": "kono",
+              "start": 13,
               "end": 15
             },
             {
-              "vocabulary_slug": "omou",
-              "start": 16,
+              "vocabulary_slug": "keeki",
+              "start": 15,
               "end": 18
+            },
+            {
+              "vocabulary_slug": "boku",
+              "start": 19,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 21,
+              "end": 26,
+              "surface_form": "作りました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "犬[いぬ]が走[はし]ってきたら、びっくりすると思[おも]う。"
+          "furigana": "びっくりしないでください。このケーキは僕[ぼく]が作[つく]りました。"
         },
         {
           "japanese": "先生の声が大きいので、学生はびっくりする。",
@@ -169722,86 +169845,35 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "京都に来たら、ぜひうちに泊まってね。",
-          "english": "If you come to Kyoto, you have to stay at our place.",
+          "japanese": "この映画は面白いので、ぜひ見てください。",
+          "english": "This movie is really interesting, so do watch it.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kuru-v",
-            "zehi",
-            "uchi",
-            "tomaru-stay"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "zehi",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "uchi",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "tomaru-stay",
-              "start": 12,
-              "end": 16,
-              "surface_form": "泊まって",
-              "inflection": "te"
-            }
-          ],
-          "furigana": "京[きょう]都[と]に来[き]たら、ぜひうちに泊[と]まってね。"
-        },
-        {
-          "japanese": "ぜひ一度、富士山に登りたいです。",
-          "english": "I'd really love to climb Mt. Fuji someday.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "zehi",
-            "ichi-v",
-            "do-degree",
-            "yama-v",
-            "noboru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "zehi",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "yama-v",
-              "start": 7,
-              "end": 8
-            }
-          ],
-          "furigana": "ぜひ一[いち]度[ど]、富[ふ]士[じ]山[やま]に登[のぼ]りたいです。"
-        },
-        {
-          "japanese": "その本、面白かったら、ぜひ貸してください。",
-          "english": "If that book is good, please lend it to me.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "sono",
-            "hon",
+            "kono",
+            "eiga",
             "omoshiroi",
             "zehi",
-            "kasu"
+            "miru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sono",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "hon",
+              "vocabulary_slug": "eiga",
               "start": 2,
-              "end": 3
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "omoshiroi",
+              "start": 5,
+              "end": 8
             },
             {
               "vocabulary_slug": "zehi",
@@ -169809,14 +169881,91 @@
               "end": 13
             },
             {
-              "vocabulary_slug": "kasu",
+              "vocabulary_slug": "miru-v",
               "start": 13,
-              "end": 16,
-              "surface_form": "貸して",
+              "end": 15,
+              "surface_form": "見て",
               "inflection": "te"
             }
           ],
-          "furigana": "その本[ほん]、面白[おもしろ]かったら、ぜひ貸[か]してください。"
+          "furigana": "この映[えい]画[が]は面[おも]白[しろ]いので、ぜひ見[み]てください。"
+        },
+        {
+          "japanese": "来年はぜひ日本で花見をしたいです。",
+          "english": "Next year I'd really love to go cherry blossom viewing in Japan.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "rainen",
+            "zehi",
+            "nihon",
+            "v-hanami",
+            "suru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "rainen",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "zehi",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "nihon",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-hanami",
+              "start": 8,
+              "end": 10
+            }
+          ],
+          "furigana": "来[らい]年[ねん]はぜひ日本[にほん]で花[はな]見[み]をしたいです。"
+        },
+        {
+          "japanese": "「明日、うちへ来ませんか。」「ええ、ぜひ。」",
+          "english": "\"Won't you come over to my place tomorrow?\" \"Yes, I'd love to.\"",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "ashita",
+            "uchi",
+            "kuru-v",
+            "ee",
+            "zehi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ashita",
+              "start": 1,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "uchi",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 7,
+              "end": 11,
+              "surface_form": "来ません",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "ee",
+              "start": 15,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "zehi",
+              "start": 18,
+              "end": 20
+            }
+          ],
+          "furigana": "「明日[あした]、うちへ来[き]ませんか。」「ええ、ぜひ。」"
         }
       ],
       "level": 11
@@ -169868,6 +170017,131 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "バスがなかなか来ないので、歩いて帰りました。",
+          "english": "The bus just wouldn't come, so I walked home.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "basu",
+            "v-nakanaka",
+            "kuru-v",
+            "aruku",
+            "kaeru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "basu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-nakanaka",
+              "start": 3,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 7,
+              "end": 10,
+              "surface_form": "来ない",
+              "inflection": "nai"
+            },
+            {
+              "vocabulary_slug": "aruku",
+              "start": 13,
+              "end": 16,
+              "surface_form": "歩いて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "kaeru-v",
+              "start": 16,
+              "end": 21,
+              "surface_form": "帰りました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "バスがなかなか来[こ]ないので、歩[ある]いて帰[かえ]りました。"
+        },
+        {
+          "japanese": "弟の料理はなかなかおいしいです。",
+          "english": "My younger brother's cooking is pretty good.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "otouto",
+            "ryouri",
+            "v-nakanaka",
+            "oishii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "otouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "ryouri",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-nakanaka",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "oishii",
+              "start": 9,
+              "end": 13
+            }
+          ],
+          "furigana": "弟[おとうと]の料[りょう]理[り]はなかなかおいしいです。"
+        },
+        {
+          "japanese": "暑い夜は、なかなか寝ることができません。",
+          "english": "On hot nights, I have a hard time getting to sleep.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "atsui-hot",
+            "yoru",
+            "v-nakanaka",
+            "neru",
+            "koto",
+            "dekiru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "atsui-hot",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "yoru",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-nakanaka",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "neru",
+              "start": 9,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "dekiru",
+              "start": 14,
+              "end": 19,
+              "surface_form": "できません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "暑[あつ]い夜[よる]は、なかなか寝[ね]ることができません。"
+        }
+      ],
       "level": 11
     },
     {
@@ -169899,6 +170173,105 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "ショーは七時に始まるので、早く行きましょう。",
+          "english": "The show starts at seven, so let's go early.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-shoo",
+            "nana-v",
+            "ji-oclock",
+            "hajimaru",
+            "hayai-early",
+            "iku-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-shoo",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "hajimaru",
+              "start": 7,
+              "end": 10
+            }
+          ],
+          "furigana": "ショーは七[しち]時[じ]に始[はじ]まるので、早[はや]く行[い]きましょう。"
+        },
+        {
+          "japanese": "子供たちは犬のショーが大好きです。",
+          "english": "The children love the dog show.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-kodomotachi",
+            "inu",
+            "v-shoo",
+            "v-daisuki"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-kodomotachi",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "inu",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-shoo",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-daisuki",
+              "start": 11,
+              "end": 14
+            }
+          ],
+          "furigana": "子[こ]供[ども]たちは犬[いぬ]のショーが大[だい]好[す]きです。"
+        },
+        {
+          "japanese": "ショーを見るとき、スマホを使わないでください。",
+          "english": "Please don't use your phone while you watch the show.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-shoo",
+            "miru-v",
+            "v-toki",
+            "v-sumaho",
+            "tsukau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-shoo",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-sumaho",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "tsukau",
+              "start": 13,
+              "end": 18,
+              "surface_form": "使わないで",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "ショーを見[み]るとき、スマホを使[つか]わないでください。"
+        }
+      ],
       "level": 11
     },
     {
@@ -169946,6 +170319,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "朝ご飯はだいたいパンと卵です。",
+          "english": "Breakfast is usually bread and eggs.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "asagohan",
+            "v-daitai-3",
+            "pan",
+            "tamago"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "asagohan",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-daitai-3",
+              "start": 4,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "pan",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "tamago",
+              "start": 11,
+              "end": 12
+            }
+          ],
+          "furigana": "朝[あさ]ご飯[はん]はだいたいパンと卵[たまご]です。"
+        },
+        {
+          "japanese": "家から会社まで、だいたい一時間です。",
+          "english": "It takes about an hour from home to the office.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "ie",
+            "kaisha",
+            "v-daitai-3",
+            "ichi-v",
+            "jikan"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ie",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "kaisha",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-daitai-3",
+              "start": 8,
+              "end": 12
+            }
+          ],
+          "furigana": "家[いえ]から会[かい]社[しゃ]まで、だいたい一[いち]時[じ]間[かん]です。"
+        },
+        {
+          "japanese": "先生の話はだいたい分かりました。",
+          "english": "I understood most of what the teacher said.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sensei",
+            "hanashi",
+            "v-daitai-3",
+            "wakaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sensei",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hanashi",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-daitai-3",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "wakaru",
+              "start": 9,
+              "end": 15,
+              "surface_form": "分かりました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "先[せん]生[せい]の話[はなし]はだいたい分[わ]かりました。"
+        }
+      ],
       "level": 11
     },
     {
@@ -169978,6 +170453,111 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "このドアはガラスなので、気をつけてください。",
+          "english": "This door is glass, so please be careful.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kono",
+            "doa",
+            "v-garasu",
+            "v-kiwotsukeru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "doa",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-garasu",
+              "start": 5,
+              "end": 8
+            }
+          ],
+          "furigana": "このドアはガラスなので、気[き]をつけてください。"
+        },
+        {
+          "japanese": "妹は「ガラスの靴がほしい」と言いました。",
+          "english": "My younger sister said, \"I want glass shoes.\"",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "imouto",
+            "v-garasu",
+            "kutsu",
+            "iu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "imouto",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-garasu",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "kutsu",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "iu-v",
+              "start": 14,
+              "end": 19,
+              "surface_form": "言いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "妹[いもうと]は「ガラスの靴[くつ]がほしい」と言[い]いました。"
+        },
+        {
+          "japanese": "窓のガラスを一枚ずつ洗いました。",
+          "english": "I washed the window panes one by one.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "mado",
+            "v-garasu",
+            "ichi-v",
+            "mai-counter",
+            "v-zutsu",
+            "arau"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "mado",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-garasu",
+              "start": 2,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-zutsu",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "arau",
+              "start": 10,
+              "end": 15,
+              "surface_form": "洗いました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "窓[まど]のガラスを一[いち]枚[まい]ずつ洗[あら]いました。"
+        }
+      ],
       "level": 11
     },
     {
@@ -170005,6 +170585,115 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "赤ちゃんはおもちゃより箱が好きです。",
+          "english": "The baby likes the box more than the toy.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "akachan",
+            "v-omocha",
+            "hako",
+            "suki"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "akachan",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-omocha",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "hako",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "suki",
+              "start": 13,
+              "end": 15
+            }
+          ],
+          "furigana": "赤[あか]ちゃんはおもちゃより箱[はこ]が好[す]きです。"
+        },
+        {
+          "japanese": "おもちゃは一つだけ買ってもいいですよ。",
+          "english": "You can buy just one toy.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-omocha",
+            "hitotsu",
+            "kau-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-omocha",
+              "start": 0,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "hitotsu",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "kau-v",
+              "start": 9,
+              "end": 12,
+              "surface_form": "買って",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "おもちゃは一[ひと]つだけ買[か]ってもいいですよ。"
+        },
+        {
+          "japanese": "祖父は木でおもちゃを作ることができます。",
+          "english": "My grandfather can make toys out of wood.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "sofu",
+            "ki-tree-v",
+            "v-omocha",
+            "tsukuru",
+            "koto",
+            "dekiru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sofu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "ki-tree-v",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-omocha",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "dekiru",
+              "start": 15,
+              "end": 19,
+              "surface_form": "できます",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "祖[そ]父[ふ]は木[き]でおもちゃを作[つく]ることができます。"
+        }
+      ],
       "level": 11
     },
     {
@@ -170040,6 +170729,108 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "えっ、今日は日曜日ですか。",
+          "english": "Huh? Today is Sunday?",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "v-e-2",
+            "kyou",
+            "nichiyoubi"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-e-2",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kyou",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "nichiyoubi",
+              "start": 6,
+              "end": 9
+            }
+          ],
+          "furigana": "えっ、今日[きょう]は日[にち]曜[よう]日[び]ですか。"
+        },
+        {
+          "japanese": "えっ、ケーキを全部食べたんですか。",
+          "english": "What? You ate the whole cake?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-e-2",
+            "keeki",
+            "zenbu",
+            "taberu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-e-2",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "keeki",
+              "start": 3,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "zenbu",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 9,
+              "end": 12,
+              "surface_form": "食べた",
+              "inflection": "ta"
+            }
+          ],
+          "furigana": "えっ、ケーキを全[ぜん]部[ぶ]食[た]べたんですか。"
+        },
+        {
+          "japanese": "えっ、何ですか。もう一度言ってください。",
+          "english": "Huh, what? Please say that again.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-e-2",
+            "nan",
+            "v-mouichido",
+            "iu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-e-2",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "nan",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-mouichido",
+              "start": 8,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "iu-v",
+              "start": 12,
+              "end": 15,
+              "surface_form": "言って",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "えっ、何[なん]ですか。もう一[いち]度[ど]言[い]ってください。"
+        }
+      ],
       "level": 11
     },
     {
@@ -170071,6 +170862,119 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "海へ行く前に、ガソリンを入れましょう。",
+          "english": "Let's get gas before we go to the sea.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "umi",
+            "iku-v",
+            "mae",
+            "v-gasorin",
+            "ireru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "umi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "iku-v",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "mae",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "v-gasorin",
+              "start": 7,
+              "end": 11
+            }
+          ],
+          "furigana": "海[うみ]へ行[い]く前[まえ]に、ガソリンを入[い]れましょう。"
+        },
+        {
+          "japanese": "先週よりガソリンが高いですね。",
+          "english": "Gas is more expensive than last week, isn't it?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "senshuu",
+            "v-gasorin",
+            "takai-adj"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "senshuu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-gasorin",
+              "start": 4,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "takai-adj",
+              "start": 9,
+              "end": 11
+            }
+          ],
+          "furigana": "先[せん]週[しゅう]よりガソリンが高[たか]いですね。"
+        },
+        {
+          "japanese": "この車は電気で動くので、ガソリンは要りません。",
+          "english": "This car runs on electricity, so it doesn't need gas.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "kuruma",
+            "denki",
+            "ugoku",
+            "v-gasorin",
+            "iru-need"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "kuruma",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "denki",
+              "start": 4,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "ugoku",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-gasorin",
+              "start": 12,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "iru-need",
+              "start": 17,
+              "end": 22,
+              "surface_form": "要りません",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "この車[くるま]は電[でん]気[き]で動[うご]くので、ガソリンは要[い]りません。"
+        }
+      ],
       "level": 11
     },
     {
@@ -170099,6 +171003,133 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "教室に入ったとき、テストはすでに始まっていました。",
+          "english": "When I entered the classroom, the test had already started.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "kyoushitsu",
+            "hairu-v",
+            "v-toki",
+            "tesuto",
+            "v-sudeni",
+            "hajimaru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kyoushitsu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hairu-v",
+              "start": 3,
+              "end": 6,
+              "surface_form": "入った",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "tesuto",
+              "start": 9,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-sudeni",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "hajimaru",
+              "start": 16,
+              "end": 20,
+              "surface_form": "始まって",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "教[きょう]室[しつ]に入[はい]ったとき、テストはすでに始[はじ]まっていました。"
+        },
+        {
+          "japanese": "その本はすでに三回読みました。",
+          "english": "I've already read that book three times.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "sono",
+            "hon",
+            "v-sudeni",
+            "san-v",
+            "kai-times",
+            "yomu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "sono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-sudeni",
+              "start": 4,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "yomu",
+              "start": 9,
+              "end": 14,
+              "surface_form": "読みました",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "その本[ほん]はすでに三[さん]回[かい]読[よ]みました。"
+        },
+        {
+          "japanese": "この話は、社長もすでに知っています。",
+          "english": "The company president already knows about this, too.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kono",
+            "hanashi",
+            "shachou",
+            "v-sudeni",
+            "shiru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "hanashi",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "shachou",
+              "start": 5,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-sudeni",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "shiru",
+              "start": 11,
+              "end": 14,
+              "surface_form": "知って",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "この話[はなし]は、社[しゃ]長[ちょう]もすでに知[し]っています。"
+        }
+      ],
       "level": 11
     },
     {
@@ -170125,88 +171156,91 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "reviewed"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "色々考えましたが、やはり行かないことにしました。",
-          "english": "I thought it over a lot, but in the end I decided not to go.",
+          "japanese": "兄は今日もやはり遅く起きました。",
+          "english": "As expected, my older brother got up late again today.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "iroiro",
-            "kangaeru",
+            "ani",
+            "kyou",
             "yahari",
-            "iku-v"
+            "osoi",
+            "okiru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "iroiro",
+              "vocabulary_slug": "ani",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "kangaeru",
-              "start": 2,
-              "end": 7,
-              "surface_form": "考えました",
-              "inflection": "masu"
-            },
-            {
-              "vocabulary_slug": "yahari",
-              "start": 9,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "iku-v",
-              "start": 12,
-              "end": 16,
-              "surface_form": "行かない",
-              "inflection": "nai"
-            }
-          ],
-          "furigana": "色[いろ]々[いろ]考[かんが]えましたが、やはり行[い]かないことにしました。"
-        },
-        {
-          "japanese": "安い時計は、やはりすぐ壊れますね。",
-          "english": "Cheap watches break quickly, just as you'd expect.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "yasui-adj",
-            "tokei",
-            "yahari",
-            "sugu",
-            "kowareru"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "yasui-adj",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "tokei",
+              "vocabulary_slug": "kyou",
               "start": 2,
               "end": 4
             },
             {
               "vocabulary_slug": "yahari",
-              "start": 6,
-              "end": 9
+              "start": 5,
+              "end": 8
             },
             {
-              "vocabulary_slug": "sugu",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "kowareru",
-              "start": 11,
+              "vocabulary_slug": "okiru",
+              "start": 10,
               "end": 15,
-              "surface_form": "壊れます",
+              "surface_form": "起きました",
               "inflection": "masu"
             }
           ],
-          "furigana": "安[やす]い時計[とけい]は、やはりすぐ壊[こわ]れますね。"
+          "furigana": "兄[あに]は今日[きょう]もやはり遅[おそ]く起[お]きました。"
+        },
+        {
+          "japanese": "海の近くの町は、やはり魚がおいしいですね。",
+          "english": "The fish really is good in a town near the sea, just as you'd expect.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "umi",
+            "chikaku",
+            "machi-v",
+            "yahari",
+            "sakana",
+            "oishii"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "umi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "chikaku",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "machi-v",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "yahari",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "sakana",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "oishii",
+              "start": 13,
+              "end": 17
+            }
+          ],
+          "furigana": "海[うみ]の近[ちか]くの町[まち]は、やはり魚[さかな]がおいしいですね。"
         },
         {
           "japanese": "旅行は楽しかったですが、やはり家が一番です。",
@@ -170280,6 +171314,131 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "カレーはたくさんありますから、どんどん食べてください。",
+          "english": "There's plenty of curry, so go ahead and eat up.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "karee",
+            "takusan",
+            "aru",
+            "v-dondon",
+            "taberu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "karee",
+              "start": 0,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "takusan",
+              "start": 4,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "aru",
+              "start": 8,
+              "end": 12,
+              "surface_form": "あります",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "v-dondon",
+              "start": 15,
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 19,
+              "end": 22,
+              "surface_form": "食べて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "カレーはたくさんありますから、どんどん食[た]べてください。"
+        },
+        {
+          "japanese": "子供の足はどんどん大きくなります。",
+          "english": "Children's feet get bigger and bigger so quickly.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kodomo-v",
+            "ashi-v",
+            "v-dondon",
+            "ookii",
+            "naru-become"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kodomo-v",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "ashi-v",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-dondon",
+              "start": 5,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "naru-become",
+              "start": 12,
+              "end": 16,
+              "surface_form": "なります",
+              "inflection": "masu"
+            }
+          ],
+          "furigana": "子[こ]供[ども]の足[あし]はどんどん大[おお]きくなります。"
+        },
+        {
+          "japanese": "人気の店なので、パンがどんどん売れています。",
+          "english": "It's a popular shop, so the bread is selling fast.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "v-ninki",
+            "mise",
+            "pan",
+            "v-dondon",
+            "v-ureru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-ninki",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mise",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "pan",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-dondon",
+              "start": 11,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "v-ureru",
+              "start": 15,
+              "end": 18,
+              "surface_form": "売れて",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "人[にん]気[き]の店[みせ]なので、パンがどんどん売[う]れています。"
+        }
+      ],
       "level": 11
     },
     {
@@ -170319,6 +171478,117 @@
         "prompt_version": "6",
         "review_status": "draft"
       },
+      "example_sentences": [
+        {
+          "japanese": "明日はできるだけ早く来てください。",
+          "english": "Please come as early as you can tomorrow.",
+          "sort_order": 0,
+          "vocabulary_slugs": [
+            "ashita",
+            "v-dekirudake",
+            "hayai-early",
+            "kuru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "ashita",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-dekirudake",
+              "start": 3,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kuru-v",
+              "start": 10,
+              "end": 12,
+              "surface_form": "来て",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "明日[あした]はできるだけ早[はや]く来[き]てください。"
+        },
+        {
+          "japanese": "寝る前は、できるだけスマホを見ないほうがいいです。",
+          "english": "It's better to avoid looking at your phone before bed as much as possible.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "neru",
+            "mae",
+            "v-dekirudake",
+            "v-sumaho",
+            "miru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "neru",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "mae",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-dekirudake",
+              "start": 5,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "v-sumaho",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 14,
+              "end": 17,
+              "surface_form": "見ない",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "寝[ね]る前[まえ]は、できるだけスマホを見[み]ないほうがいいです。"
+        },
+        {
+          "japanese": "友達とは、できるだけ日本語で話しています。",
+          "english": "I speak Japanese with my friends as much as possible.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "tomodachi",
+            "v-dekirudake",
+            "nihongo",
+            "hanasu-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "tomodachi",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "v-dekirudake",
+              "start": 5,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "nihongo",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "hanasu-v",
+              "start": 14,
+              "end": 17,
+              "surface_form": "話して",
+              "inflection": "te"
+            }
+          ],
+          "furigana": "友[とも]達[だち]とは、できるだけ日本[にほん]語[ご]で話[はな]しています。"
+        }
+      ],
       "level": 11
     },
     {

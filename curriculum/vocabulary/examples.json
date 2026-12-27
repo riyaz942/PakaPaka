@@ -2361,23 +2361,25 @@
   "bikkuri-suru": {
     "example_sentences": [
       {
-        "japanese": "大きい声を聞くと、びっくりする。",
-        "english": "When I hear a loud voice, I get surprised.",
+        "japanese": "ラーメンが一万円だったので、びっくりしました。",
+        "english": "The ramen was ten thousand yen, so I was shocked.",
         "vocabulary_slugs": [
-          "ookii",
-          "koe",
-          "kiku-v",
+          "raamen",
+          "ichi-v",
+          "man-v",
+          "en-money",
           "bikkuri-suru"
         ]
       },
       {
-        "japanese": "犬が走ってきたら、びっくりすると思う。",
-        "english": "I think I'll be startled if the dog comes running over.",
+        "japanese": "びっくりしないでください。このケーキは僕が作りました。",
+        "english": "Don't be surprised. I made this cake.",
         "vocabulary_slugs": [
-          "inu",
-          "hashiru",
-          "omou",
-          "bikkuri-suru"
+          "bikkuri-suru",
+          "kono",
+          "keeki",
+          "boku",
+          "tsukuru"
         ]
       },
       {
@@ -2393,9 +2395,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "boku": {
@@ -44057,24 +44059,26 @@
   "yahari": {
     "example_sentences": [
       {
-        "japanese": "色々考えましたが、やはり行かないことにしました。",
-        "english": "I thought it over a lot, but in the end I decided not to go.",
+        "japanese": "兄は今日もやはり遅く起きました。",
+        "english": "As expected, my older brother got up late again today.",
         "vocabulary_slugs": [
-          "iroiro",
-          "kangaeru",
+          "ani",
+          "kyou",
           "yahari",
-          "iku-v"
+          "osoi",
+          "okiru"
         ]
       },
       {
-        "japanese": "安い時計は、やはりすぐ壊れますね。",
-        "english": "Cheap watches break quickly, just as you'd expect.",
+        "japanese": "海の近くの町は、やはり魚がおいしいですね。",
+        "english": "The fish really is good in a town near the sea, just as you'd expect.",
         "vocabulary_slugs": [
-          "yasui-adj",
-          "tokei",
+          "umi",
+          "chikaku",
+          "machi-v",
           "yahari",
-          "sugu",
-          "kowareru"
+          "sakana",
+          "oishii"
         ]
       },
       {
@@ -44090,9 +44094,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yappari": {
@@ -44176,42 +44180,43 @@
   "zehi": {
     "example_sentences": [
       {
-        "japanese": "京都に来たら、ぜひうちに泊まってね。",
-        "english": "If you come to Kyoto, you have to stay at our place.",
+        "japanese": "この映画は面白いので、ぜひ見てください。",
+        "english": "This movie is really interesting, so do watch it.",
         "vocabulary_slugs": [
-          "kuru-v",
-          "zehi",
-          "uchi",
-          "tomaru-stay"
-        ]
-      },
-      {
-        "japanese": "ぜひ一度、富士山に登りたいです。",
-        "english": "I'd really love to climb Mt. Fuji someday.",
-        "vocabulary_slugs": [
-          "zehi",
-          "ichi-v",
-          "do-degree",
-          "yama-v",
-          "noboru"
-        ]
-      },
-      {
-        "japanese": "その本、面白かったら、ぜひ貸してください。",
-        "english": "If that book is good, please lend it to me.",
-        "vocabulary_slugs": [
-          "sono",
-          "hon",
+          "kono",
+          "eiga",
           "omoshiroi",
           "zehi",
-          "kasu"
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "来年はぜひ日本で花見をしたいです。",
+        "english": "Next year I'd really love to go cherry blossom viewing in Japan.",
+        "vocabulary_slugs": [
+          "rainen",
+          "zehi",
+          "nihon",
+          "v-hanami",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "「明日、うちへ来ませんか。」「ええ、ぜひ。」",
+        "english": "\"Won't you come over to my place tomorrow?\" \"Yes, I'd love to.\"",
+        "vocabulary_slugs": [
+          "ashita",
+          "uchi",
+          "kuru-v",
+          "ee",
+          "zehi"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "moshi": {
@@ -48817,29 +48822,31 @@
         ]
       },
       {
-        "japanese": "燃えるごみは月曜日です。",
-        "english": "Burnable trash goes out on Mondays.",
+        "japanese": "パーティーの後で、ごみがたくさん出ました。",
+        "english": "There was a lot of trash after the party.",
         "vocabulary_slugs": [
-          "moeru",
+          "v-paatii",
+          "v-ato",
           "gomi",
-          "getsuyoubi"
+          "takusan",
+          "deru-v"
         ]
       },
       {
-        "japanese": "海岸には、ごみがたくさん落ちていました。",
-        "english": "There was a lot of trash lying on the beach.",
+        "japanese": "それはごみじゃないです。大切な手紙です。",
+        "english": "That's not trash. It's an important letter.",
         "vocabulary_slugs": [
-          "kaigan",
+          "sore",
           "gomi",
-          "takusan",
-          "ochiru"
+          "taisetsu",
+          "tegami"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "gomibako": {
@@ -72102,6 +72109,457 @@
           "v-nama",
           "taberu",
           "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okkee": {
+    "example_sentences": [
+      {
+        "japanese": "「六時に駅の前でどうですか。」「オッケーです。」",
+        "english": "\"How about six, in front of the station?\" \"OK.\"",
+        "vocabulary_slugs": [
+          "roku-v",
+          "ji-oclock",
+          "eki",
+          "mae",
+          "dou",
+          "v-okkee"
+        ]
+      },
+      {
+        "japanese": "名前はひらがなだけでオッケーです。",
+        "english": "It's OK to write your name in just hiragana.",
+        "vocabulary_slugs": [
+          "namae",
+          "hiragana",
+          "v-okkee"
+        ]
+      },
+      {
+        "japanese": "母のオッケーをもらってから、ゲームを買いました。",
+        "english": "I bought the game after I got my mom's OK.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-okkee",
+          "morau",
+          "geemu",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nakanaka": {
+    "example_sentences": [
+      {
+        "japanese": "バスがなかなか来ないので、歩いて帰りました。",
+        "english": "The bus just wouldn't come, so I walked home.",
+        "vocabulary_slugs": [
+          "basu",
+          "v-nakanaka",
+          "kuru-v",
+          "aruku",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "弟の料理はなかなかおいしいです。",
+        "english": "My younger brother's cooking is pretty good.",
+        "vocabulary_slugs": [
+          "otouto",
+          "ryouri",
+          "v-nakanaka",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "暑い夜は、なかなか寝ることができません。",
+        "english": "On hot nights, I have a hard time getting to sleep.",
+        "vocabulary_slugs": [
+          "atsui-hot",
+          "yoru",
+          "v-nakanaka",
+          "neru",
+          "koto",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-daitai-3": {
+    "example_sentences": [
+      {
+        "japanese": "朝ご飯はだいたいパンと卵です。",
+        "english": "Breakfast is usually bread and eggs.",
+        "vocabulary_slugs": [
+          "asagohan",
+          "v-daitai-3",
+          "pan",
+          "tamago"
+        ]
+      },
+      {
+        "japanese": "家から会社まで、だいたい一時間です。",
+        "english": "It takes about an hour from home to the office.",
+        "vocabulary_slugs": [
+          "ie",
+          "kaisha",
+          "v-daitai-3",
+          "ichi-v",
+          "jikan"
+        ]
+      },
+      {
+        "japanese": "先生の話はだいたい分かりました。",
+        "english": "I understood most of what the teacher said.",
+        "vocabulary_slugs": [
+          "sensei",
+          "hanashi",
+          "v-daitai-3",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-garasu": {
+    "example_sentences": [
+      {
+        "japanese": "このドアはガラスなので、気をつけてください。",
+        "english": "This door is glass, so please be careful.",
+        "vocabulary_slugs": [
+          "kono",
+          "doa",
+          "v-garasu",
+          "v-kiwotsukeru"
+        ]
+      },
+      {
+        "japanese": "妹は「ガラスの靴がほしい」と言いました。",
+        "english": "My younger sister said, \"I want glass shoes.\"",
+        "vocabulary_slugs": [
+          "imouto",
+          "v-garasu",
+          "kutsu",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "窓のガラスを一枚ずつ洗いました。",
+        "english": "I washed the window panes one by one.",
+        "vocabulary_slugs": [
+          "mado",
+          "v-garasu",
+          "ichi-v",
+          "mai-counter",
+          "v-zutsu",
+          "arau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omocha": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんはおもちゃより箱が好きです。",
+        "english": "The baby likes the box more than the toy.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-omocha",
+          "hako",
+          "suki"
+        ]
+      },
+      {
+        "japanese": "おもちゃは一つだけ買ってもいいですよ。",
+        "english": "You can buy just one toy.",
+        "vocabulary_slugs": [
+          "v-omocha",
+          "hitotsu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "祖父は木でおもちゃを作ることができます。",
+        "english": "My grandfather can make toys out of wood.",
+        "vocabulary_slugs": [
+          "sofu",
+          "ki-tree-v",
+          "v-omocha",
+          "tsukuru",
+          "koto",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-e-2": {
+    "example_sentences": [
+      {
+        "japanese": "えっ、今日は日曜日ですか。",
+        "english": "Huh? Today is Sunday?",
+        "vocabulary_slugs": [
+          "v-e-2",
+          "kyou",
+          "nichiyoubi"
+        ]
+      },
+      {
+        "japanese": "えっ、ケーキを全部食べたんですか。",
+        "english": "What? You ate the whole cake?",
+        "vocabulary_slugs": [
+          "v-e-2",
+          "keeki",
+          "zenbu",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "えっ、何ですか。もう一度言ってください。",
+        "english": "Huh, what? Please say that again.",
+        "vocabulary_slugs": [
+          "v-e-2",
+          "nan",
+          "v-mouichido",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gasorin": {
+    "example_sentences": [
+      {
+        "japanese": "海へ行く前に、ガソリンを入れましょう。",
+        "english": "Let's get gas before we go to the sea.",
+        "vocabulary_slugs": [
+          "umi",
+          "iku-v",
+          "mae",
+          "v-gasorin",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "先週よりガソリンが高いですね。",
+        "english": "Gas is more expensive than last week, isn't it?",
+        "vocabulary_slugs": [
+          "senshuu",
+          "v-gasorin",
+          "takai-adj"
+        ]
+      },
+      {
+        "japanese": "この車は電気で動くので、ガソリンは要りません。",
+        "english": "This car runs on electricity, so it doesn't need gas.",
+        "vocabulary_slugs": [
+          "kono",
+          "kuruma",
+          "denki",
+          "ugoku",
+          "v-gasorin",
+          "iru-need"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sudeni": {
+    "example_sentences": [
+      {
+        "japanese": "教室に入ったとき、テストはすでに始まっていました。",
+        "english": "When I entered the classroom, the test had already started.",
+        "vocabulary_slugs": [
+          "kyoushitsu",
+          "hairu-v",
+          "v-toki",
+          "tesuto",
+          "v-sudeni",
+          "hajimaru"
+        ]
+      },
+      {
+        "japanese": "その本はすでに三回読みました。",
+        "english": "I've already read that book three times.",
+        "vocabulary_slugs": [
+          "sono",
+          "hon",
+          "v-sudeni",
+          "san-v",
+          "kai-times",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "この話は、社長もすでに知っています。",
+        "english": "The company president already knows about this, too.",
+        "vocabulary_slugs": [
+          "kono",
+          "hanashi",
+          "shachou",
+          "v-sudeni",
+          "shiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dondon": {
+    "example_sentences": [
+      {
+        "japanese": "カレーはたくさんありますから、どんどん食べてください。",
+        "english": "There's plenty of curry, so go ahead and eat up.",
+        "vocabulary_slugs": [
+          "karee",
+          "takusan",
+          "aru",
+          "v-dondon",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "子供の足はどんどん大きくなります。",
+        "english": "Children's feet get bigger and bigger so quickly.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "ashi-v",
+          "v-dondon",
+          "ookii",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "人気の店なので、パンがどんどん売れています。",
+        "english": "It's a popular shop, so the bread is selling fast.",
+        "vocabulary_slugs": [
+          "v-ninki",
+          "mise",
+          "pan",
+          "v-dondon",
+          "v-ureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dekirudake": {
+    "example_sentences": [
+      {
+        "japanese": "明日はできるだけ早く来てください。",
+        "english": "Please come as early as you can tomorrow.",
+        "vocabulary_slugs": [
+          "ashita",
+          "v-dekirudake",
+          "hayai-early",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "寝る前は、できるだけスマホを見ないほうがいいです。",
+        "english": "It's better to avoid looking at your phone before bed as much as possible.",
+        "vocabulary_slugs": [
+          "neru",
+          "mae",
+          "v-dekirudake",
+          "v-sumaho",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "友達とは、できるだけ日本語で話しています。",
+        "english": "I speak Japanese with my friends as much as possible.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "v-dekirudake",
+          "nihongo",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoo": {
+    "example_sentences": [
+      {
+        "japanese": "ショーは七時に始まるので、早く行きましょう。",
+        "english": "The show starts at seven, so let's go early.",
+        "vocabulary_slugs": [
+          "v-shoo",
+          "nana-v",
+          "ji-oclock",
+          "hajimaru",
+          "hayai-early",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "子供たちは犬のショーが大好きです。",
+        "english": "The children love the dog show.",
+        "vocabulary_slugs": [
+          "v-kodomotachi",
+          "inu",
+          "v-shoo",
+          "v-daisuki"
+        ]
+      },
+      {
+        "japanese": "ショーを見るとき、スマホを使わないでください。",
+        "english": "Please don't use your phone while you watch the show.",
+        "vocabulary_slugs": [
+          "v-shoo",
+          "miru-v",
+          "v-toki",
+          "v-sumaho",
+          "tsukau"
         ]
       }
     ],
