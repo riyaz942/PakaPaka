@@ -90,6 +90,21 @@ class KnownReadingTest(unittest.TestCase):
                    ("二冊", "二[に]冊[さつ]"), ("十人", "十[じゅう]人[にん]"),
                    ("十本", "十[じっ]本[ぽん]"))
 
+    def test_split_date_and_all_day_preserve_the_whole_reading(self):
+        self.check({"生": "なま", "中": "なか", "日": "ひ"},
+                   ("生年月日", "生[せい]年[ねん]月[がっ]日[ぴ]"),
+                   ("一日中、雨です。", "一[いち]日[にち]中[じゅう]、雨[あめ]です。"),
+                   ("一日中学校にいる。", "一[いち]日[にち]中[ちゅう]学[がっ]校[こう]にいる。"))
+        self.assertEqual(furigana.suspect_compound_readings("一日中、雨です。"), [])
+
+    def test_counters_tagged_as_nouns_use_the_reviewed_sound_change(self):
+        for text, want in [("六階", "六[ろっ]階[かい]"), ("六回", "六[ろっ]回[かい]"),
+                           ("十回", "十[じゅっ]回[かい]"), ("十回目", "十[じゅっ]回[かい]目[め]")]:
+            with self.subTest(text=text):
+                self.check({"十": "じゅう", "回": "かい"}, (text, want))
+        self.assertIn("八[はち]分[ぶ]", furigana.annotate_sentence("夕食は腹八分でやめる。"))
+        self.assertEqual(furigana.suspect_compound_readings("十回"), [])
+
     def test_nani_and_nan_follow_the_next_word(self):
         self.check({"何": "なん", "言う": "いう"}, ("何を食べる。", "何[なに]を食[た]べる。"), ("何か食べる。", "何[なに]か食[た]べる。"),
                    ("何も食べない。", "何[なに]も食[た]べない。"), ("何について書く。", "何[なに]について書[か]く。"),

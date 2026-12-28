@@ -258,6 +258,22 @@ def merge_kept(ctx, draft):
     return {**draft, "example_sentences": [s for s in out if s is not None] + list(rest)}
 
 
+def compound_reading_error(annotated, form, readings):
+    """Check standalone kanji compounds against all readings on the card.
+    A longer compound may change the sound (不足 in 運動不足), and a single
+    character may be a counter or an inflected stem. Leave those to context.
+    """
+    if not readings or not re.fullmatch(r"[一-鿿々]{2,}", form):
+        return None
+    for run in re.findall(r"(?:[一-鿿々]+\[[^\]]+\])+", annotated):
+        if furigana_lib.strip_furigana(run) != form:
+            continue
+        actual = "".join(re.findall(r"\[([^\]]+)\]", run))
+        if actual not in readings:
+            return f"{form} reads {actual}, expected {' or '.join(readings)}. Use a clear standalone example."
+    return None
+
+
 def validate_draft(kind, slug, draft, ctx=None):
     """List of error strings; empty means the draft passes the gate. A sentence of ctx["kept"] was judged before."""
     ctx = ctx or example_context.item_context(kind, slug)
@@ -322,7 +338,8 @@ def validate_draft(kind, slug, draft, ctx=None):
         # 5. furigana must annotate cleanly — a rejection, not a pass-through
         if any(furigana_lib.is_kanji(ch) for ch in jp):
             suffix = ctx.get("target_suffix")
-            annotated = furigana_lib.annotate_sentence(jp, known_readings, target_suffix=suffix)
+            annotated = furigana_lib.annotate_sentence(
+                jp, known_readings, target_suffix=suffix, target_compound=ctx.get("target_compound"))
             if annotated is None:
                 errors.append(
                     f"example_sentences[{i}] ({jp}): furigana annotation failed "
@@ -330,6 +347,8 @@ def validate_draft(kind, slug, draft, ctx=None):
                 )
             elif suffix and f"{target_label}[" in annotated and suffix not in annotated:
                 errors.append(f"example_sentences[{i}] ({jp}): expected the suffix {suffix}, got {annotated}")
+            elif problem := compound_reading_error(annotated, target_label, ctx.get("target_readings")):
+                errors.append(f"example_sentences[{i}] ({jp}): {problem}")
 
     return errors
 

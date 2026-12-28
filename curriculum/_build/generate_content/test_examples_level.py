@@ -65,6 +65,32 @@ class GrammarTest(unittest.TestCase):
         self.assertTrue(any("potential" in x for x in ve.grammar_above(sentence("本が読めます。", "hon", "yomu"), 3)))
 
 
+class CompoundReadingTest(unittest.TestCase):
+    def test_round_trip_alone_cannot_catch_a_wrong_compound_reading(self):
+        from unittest.mock import patch
+        text = "一日中、雨です。"
+        with patch.object(ve.furigana_lib, "annotate_sentence",
+                          return_value="一[いち]日[にち]中[ちゅう]、雨[あめ]です。"):
+            errors = ve.validate_draft("vocab", "v-ichinichijuu", draft(sentence(text, "v-ichinichijuu")))
+        self.assertTrue(any("いちにちちゅう" in e and "いちにちじゅう" in e for e in errors), errors)
+
+    def test_card_disambiguates_its_own_compound_only(self):
+        import generate
+        item = dict(word("v-hitotsuki"))
+        text = "十一月から一月働きました。"
+        generate._inline_examples(item, draft(sentence(text)), ve._known_readings(), {}, item["slug"], [], ())
+        result = item["example_sentences"][0]["furigana"]
+        self.assertIn("十[じゅう]一[いち]月[がつ]から一[ひと]月[つき]", result)
+        self.assertIn("一[いち]月[がつ]", ve.furigana_lib.annotate_sentence("一月です。"))
+        self.assertEqual(result, ve.furigana_lib.annotate_sentence(
+            text, ve._known_readings(), target_compound=ec.vocab_context(item["slug"])["target_compound"]))
+
+    def test_alternates_and_embedded_words_are_not_false_alarms(self):
+        self.assertIsNone(ve.compound_reading_error("其[そ]の他[ほか]です。", "その他", ["そのた", "そのほか"]))
+        self.assertIsNone(ve.compound_reading_error("日[にっ]本[ぽん]です。", "日本", ["にほん", "にっぽん"]))
+        self.assertIsNone(ve.compound_reading_error("運[うん]動[どう]不[ぶ]足[そく]です。", "不足", ["ふそく"]))
+
+
 class SuffixReadingTest(unittest.TestCase):
     def test_productive_suffixes_keep_their_reading_without_changing_nouns(self):
         import generate

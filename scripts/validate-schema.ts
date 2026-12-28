@@ -50,7 +50,8 @@ export type ValidateCurriculumResult =
   | { ok: true; fileCount: number; warnings: string[] }
   | { ok: false; errors: string[]; warnings: string[] };
 
-const KANJI_RE = /[一-鿿]/;
+// The app includes 々 in a kanji run, both in 野々市[ののいち] and in 時[とき]々[どき].
+const KANJI_RE = /[一-鿿々]/;
 const KANA_ONLY_RE = /^[぀-ヿ]*$/;
 const BRACKET_RE = /\[[^[\]]*]/g;
 

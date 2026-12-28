@@ -58,14 +58,6 @@ import furigana  # noqa: E402
 from generate_content import context, level_check, tatoeba  # noqa: E402
 
 
-def _reading_of(item):
-    return next(
-        (a["answer_text"] for a in item.get("accepted_answers", [])
-         if a.get("answer_type") == "reading"),
-        None,
-    )
-
-
 #: How many of the most recently taught grammar points the prompt offers first.
 RECENT_GRAMMAR_COUNT = 8
 
@@ -103,7 +95,8 @@ def vocab_context(slug, *, include_anchors=True):
     same_level = [v["slug"] for v in vocab if v["level"] == level]
 
     form = item["primary_form"]
-    reading = _reading_of(item)
+    readings = [a["answer_text"] for a in item.get("accepted_answers", []) if a.get("answer_type") == "reading"]
+    reading = readings[0] if readings else None
     allowed_index = level_check.build_allowed_index(allowed + later)
     # Only authors need the style examples. Validation uses the same vocabulary and grammar.
     anchors = tatoeba.style_anchors([form], allowed_index, extra_allowed={form}) if include_anchors else []
@@ -116,6 +109,8 @@ def vocab_context(slug, *, include_anchors=True):
         "slug": slug,
         "form": form,
         "reading": reading,
+        "target_readings": readings,
+        "target_compound": furigana.example_compound(item),
         "meaning": item["meaning"],
         "allowed": allowed,
         "later": later,

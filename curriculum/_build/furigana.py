@@ -241,6 +241,8 @@ def _known_reading(tokens, i, known_readings, primary_by_word):
 def _counter_notation(number, counter, host_reading, suffix_reading):
     """Fill dictionary gaps from the reviewed counter table. Split only
     when one side keeps its reading, as in 十冊 or 三匹."""
+    if not host_reading or not suffix_reading:
+        return None
     if len(number) != 1 or len(counter) != 1 or not is_kanji(number) or not is_kanji(counter):
         return None
     choices = counters.readings(counters.parse_number(number), counter)
@@ -278,6 +280,12 @@ def _suffix_compound_notation(tokens, i, by_word_reading, primary_by_word):
         return None
     host, suffix = tokens[i], tokens[i + 1]
     if getattr(suffix.feature, "pos1", None) != "接尾辞":
+        # UniDic also tags the counters 回 and 階 as ordinary nouns. The
+        # table allows both じっかい and じゅっかい for 十回. Other nouns
+        # such as 分 can change meaning (minutes or fractions).
+        if (getattr(host.feature, "pos2", None) == "数詞"
+                and suffix.surface in ("回", "階") and _token_reading(suffix) == "かい"):
+            return _counter_notation(host.surface, suffix.surface, _token_reading(host), "かい")
         return None
     # Don't read 日中 inside 一日中 as a separate dictionary word. A final
     # digit can still undergo a counter sound change (九十 + 八 + 歳).
@@ -335,7 +343,7 @@ def _solid_compound(text):
     return all(is_kanji(ch) or ch == "ヶ" for ch in text)
 
 
-def _split_compound_notation(tokens, i, primary_by_word):
+def _split_compound_notation(tokens, i, primary_by_word, target_compound=None):
     """Notation for a compound the tokenizer broke and then misread.
 
     `_suffix_compound_notation` handles this failure when unidic tags the
@@ -348,7 +356,9 @@ def _split_compound_notation(tokens, i, primary_by_word):
 
       * every token in the span must carry kanji, so a following particle
         cannot be swallowed (今日 + は is not the greeting 今日は こんにちは)
-      * the dictionary must list **exactly one** reading for the compound.
+      * unless a vocabulary card supplies the reading of its own compound,
+        or two spellings give the duration suffix じゅう, the dictionary
+        must list **exactly one** reading for the compound.
         This is the load-bearing one. 三分 is both さんぷん (three minutes) and
         さんぶん (a third); its primary is さんぶん, and forcing that onto a
         passage about three minutes would replace a wrong reading with another
@@ -366,7 +376,9 @@ def _split_compound_notation(tokens, i, primary_by_word):
     Returns (notation, tokens_consumed), or (None, 0).
     """
     readings_by_word = _readings_by_word()
-    for span_len in (3, 2):
+    # 生年月日 can arrive as four nouns. Repair the whole word before a
+    # taught reading of 生 (なま) can win over the token's せい.
+    for span_len in (4, 3, 2):
         if i + span_len > len(tokens):
             continue
         span = tokens[i:i + span_len]
@@ -374,7 +386,20 @@ def _split_compound_notation(tokens, i, primary_by_word):
             continue
         compound = "".join(t.surface for t in span)
         readings = readings_by_word.get(compound)
-        if readings is None or len(readings) != 1:
+        if not readings:
+            continue
+        # In 一日中 the dictionary lists じゅう and its spelling variant
+        # ぢゅう. Only use the duration reading for a suffix. In 一日中学校
+        # the prefix 中 belongs to 中学校 instead.
+        if len(readings) != 1:
+            if span[-1].feature.pos1 == "接頭辞" or (i and tokens[i - 1].feature.pos2 == "数詞"):
+                continue
+            if target_compound and compound == target_compound[0]:
+                if "".join(_token_reading(t) or "" for t in span) == target_compound[1]:
+                    continue  # Keep the existing segmentation when it already reads correctly.
+                return target_compound[2], span_len
+            if compound == "一日中" and span[-1].feature.pos1 == "接尾辞":
+                return primary_by_word[compound], span_len
             continue
         parts = [_token_reading(t) for t in span]
         if any(part is None for part in parts):
@@ -411,6 +436,7 @@ def suspect_compound_readings(text):
     by_word_reading, primary_by_word = _load_dataset()
     tokens = list(_get_tagger()(text))
     found = []
+    repaired_until = 0
     for i in range(len(tokens)):
         # Both repair paths, or the detector fails a passage that annotates
         # correctly: 日本人 has two dictionary readings so the split repair
@@ -420,10 +446,13 @@ def suspect_compound_readings(text):
             tokens, i, by_word_reading, primary_by_word
         ) is not None:
             repaired, repaired_len = True, 2
-        for span_len in (2, 3):
+        if repaired is not None and i >= repaired_until:
+            # Do not report an inner word such as 日中 in a repaired 一日中.
+            repaired_until = i + repaired_len
+        for span_len in (2, 3, 4):
             if i + span_len > len(tokens):
                 continue
-            if repaired is not None and span_len == repaired_len:
+            if i + span_len <= repaired_until:
                 continue
             span = tokens[i:i + span_len]
             if not all(any(is_kanji(ch) for ch in t.surface) for t in span):
@@ -526,7 +555,22 @@ def example_suffix(item):
     return None
 
 
-def annotate_sentence(text, known_readings=None, *, target_suffix=None):
+def example_compound(item):
+    """A card can disambiguate its own split compound (一月, one month).
+    Only use a dictionary reading, and only for a whole sequence of tokens.
+    """
+    form = item.get("primary_form", "")
+    if len(form) < 2 or not _solid_compound(form):
+        return None
+    reading = next((a["answer_text"] for a in item.get("accepted_answers", [])
+                    if a["answer_type"] == "reading"), None)
+    notation = _load_dataset()[0].get((form, reading))
+    if notation and strip_furigana(notation) == form:
+        return form, reading, notation
+    return None
+
+
+def annotate_sentence(text, known_readings=None, *, target_suffix=None, target_compound=None):
     """Tokenizes `text` and annotates each kanji-bearing token, falling back
     to the tokenizer's own reading when a token isn't in the dataset. Returns
     None (never a wrong/partial result) if the round-trip invariant fails.
@@ -539,7 +583,8 @@ def annotate_sentence(text, known_readings=None, *, target_suffix=None):
     See `_known_reading` for where that override stops applying.
 
     For vocabulary examples, a suffix card can confirm the tokenizer's
-    reading even when the full compound has no dictionary entry.
+    reading even when the full compound has no dictionary entry. A compound
+    card may select its own dictionary reading via example_compound.
     """
     by_word_reading, primary_by_word = _load_dataset()
     tagger = _get_tagger()
@@ -562,7 +607,7 @@ def annotate_sentence(text, known_readings=None, *, target_suffix=None):
 
         # The same repair where both halves are plain nouns and unidic read
         # the second from its own lemma: 月曜 + 日[ひ] for げつようび.
-        rendaku, span_len = _split_compound_notation(tokens, i, primary_by_word)
+        rendaku, span_len = _split_compound_notation(tokens, i, primary_by_word, target_compound)
         if rendaku is not None:
             pieces.append(rendaku)
             i += span_len

@@ -103,6 +103,27 @@ describe('validateCurriculum furigana checks', () => {
     }
   });
 
+  it.each([
+    ['野々市[ののいち]', false],
+    ['野[の]々[の]市[いち]', false],
+    ['野[の]々市[のいち]', false],
+    ['時[とき]々', true],
+  ])('checks whether the repeat mark has a reading in %s', (furigana, warns) => {
+    const tempDir = writeTempCurriculumDir({
+      slug: 'nonoichi',
+      primary_form: stripFurigana(furigana),
+      furigana,
+      meaning: 'Nonoichi',
+    });
+    try {
+      const result = validateCurriculum(tempDir);
+      expect(result.ok).toBe(true);
+      expect(result.warnings.some((w) => w.includes('not every kanji character'))).toBe(warns);
+    } finally {
+      fs.rmSync(tempDir, { recursive: true, force: true });
+    }
+  });
+
   it('errors when the furigana does not strip back to the plain primary_form', () => {
     const tempDir = writeTempCurriculumDir({
       slug: 'taberu',
