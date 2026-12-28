@@ -16280,14 +16280,15 @@
   "kitaisuru": {
     "example_sentences": [
       {
-        "japanese": "父が私に期待するのは、試験の結果です。",
-        "english": "What my father expects from me is exam results.",
+        "japanese": "この若い女優には、映画会社も期待しているらしい。",
+        "english": "Apparently the film company has high hopes for this young actress too.",
         "vocabulary_slugs": [
-          "chichi",
-          "watashi",
-          "kitaisuru",
-          "shiken",
-          "kekka"
+          "kono",
+          "wakai",
+          "v-joyuu",
+          "eiga",
+          "kaisha",
+          "kitaisuru"
         ]
       },
       {
@@ -16302,20 +16303,21 @@
         ]
       },
       {
-        "japanese": "あまり期待すると、残念に思いますよ。",
-        "english": "If you expect too much, you'll end up disappointed.",
+        "japanese": "誕生日のプレゼント、期待していてね。もう買ってあるから。",
+        "english": "Look forward to your birthday present, okay? I've already bought it.",
         "vocabulary_slugs": [
-          "amari",
-          "kitaisuru",
-          "zannen",
-          "omou"
+          "v-tanjoubi",
+          "v-purezento",
+          "mou",
+          "kau-v",
+          "kitaisuru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kitanai": {
@@ -34311,12 +34313,12 @@
   "teishutsu-suru": {
     "example_sentences": [
       {
-        "japanese": "銀行の窓口で書類を提出しました。",
-        "english": "I handed in the documents at the bank counter.",
+        "japanese": "この作文は、メールで提出してもいいですか。",
+        "english": "Is it okay if I submit this essay by email?",
         "vocabulary_slugs": [
-          "ginkou",
-          "madoguchi",
-          "shorui",
+          "kono",
+          "v-sakubun",
+          "meeru",
           "teishutsu-suru"
         ]
       },
@@ -34344,9 +34346,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tekitou": {
@@ -43260,24 +43262,29 @@
   "teikyou-suru": {
     "example_sentences": [
       {
-        "japanese": "このホテルは、和食の朝ご飯を提供しています。",
-        "english": "This hotel serves a Japanese-style breakfast.",
+        "japanese": "大学は、海外から来た学生に無料の日本語の授業を提供しています。",
+        "english": "The university provides free Japanese classes to students from overseas.",
         "vocabulary_slugs": [
-          "kono",
-          "hoteru",
-          "washoku",
-          "asagohan",
+          "daigaku",
+          "v-kaigai",
+          "kuru-v",
+          "gakusei",
+          "v-muryou",
+          "nihongo",
+          "jugyou",
           "teikyou-suru"
         ]
       },
       {
-        "japanese": "地震のとき、市が水と食べ物を提供します。",
-        "english": "When there's an earthquake, the city provides water and food.",
+        "japanese": "祖父が土地を提供して、村に小さな公園ができた。",
+        "english": "My grandfather provided the land, and the village got a little park.",
         "vocabulary_slugs": [
-          "jishin",
-          "shi-city",
-          "mizu",
-          "tabemono",
+          "sofu",
+          "v-tochi",
+          "v-mura",
+          "v-chiisana",
+          "kouen",
+          "dekiru",
           "teikyou-suru"
         ]
       },
@@ -43298,9 +43305,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kyouryoku-suru": {
@@ -106263,6 +106270,670 @@
           "saigo",
           "hashiru",
           "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chouki": {
+    "example_sentences": [
+      {
+        "japanese": "姉は長期の仕事で、アフリカに行っている。",
+        "english": "My older sister is away in Africa on a long-term job.",
+        "vocabulary_slugs": [
+          "ane",
+          "shigoto",
+          "v-afurika",
+          "iku-v",
+          "v-chouki"
+        ]
+      },
+      {
+        "japanese": "長期で部屋を借りるなら、もう少し安くしますよ。",
+        "english": "If you rent the room long-term, I'll make it a little cheaper.",
+        "vocabulary_slugs": [
+          "heya",
+          "kariru",
+          "v-mousukoshi",
+          "yasui-adj",
+          "v-chouki"
+        ]
+      },
+      {
+        "japanese": "祖父の入院は、長期になるかもしれない。",
+        "english": "My grandfather may be in the hospital for a long time.",
+        "vocabulary_slugs": [
+          "sofu",
+          "nyuuin-suru",
+          "naru-become",
+          "v-chouki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gakki": {
+    "example_sentences": [
+      {
+        "japanese": "新しい学期の最初の日に、教室を間違えた。",
+        "english": "On the first day of the new term, I went to the wrong classroom.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "saisho",
+          "hi-sun-v",
+          "kyoushitsu",
+          "machigaeru",
+          "v-gakki"
+        ]
+      },
+      {
+        "japanese": "次の学期は、どの授業を取りますか。",
+        "english": "Which classes are you taking next semester?",
+        "vocabulary_slugs": [
+          "tsugi",
+          "dono",
+          "jugyou",
+          "toru",
+          "v-gakki"
+        ]
+      },
+      {
+        "japanese": "学期の終わりに、机の中から古いパンが出てきた。",
+        "english": "At the end of the term, some old bread turned up inside my desk.",
+        "vocabulary_slugs": [
+          "owari",
+          "tsukue",
+          "naka",
+          "furui-adj",
+          "pan",
+          "deru-v",
+          "v-gakki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jiki": {
+    "example_sentences": [
+      {
+        "japanese": "今は、みかんが一番おいしい時期です。",
+        "english": "This is the time of year when mandarins taste best.",
+        "vocabulary_slugs": [
+          "ima",
+          "v-mikan",
+          "ichiban",
+          "oishii",
+          "v-jiki"
+        ]
+      },
+      {
+        "japanese": "花見の時期は、どのホテルも値段が上がる。",
+        "english": "During cherry blossom season, every hotel raises its prices.",
+        "vocabulary_slugs": [
+          "v-hanami",
+          "dono",
+          "hoteru",
+          "nedan",
+          "agaru",
+          "v-jiki"
+        ]
+      },
+      {
+        "japanese": "仕事がなくて、パンしか買えない時期もあった。",
+        "english": "There was also a time when I had no work and could only afford bread.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "aru",
+          "pan",
+          "kau-v",
+          "v-jiki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaeru": {
+    "example_sentences": [
+      {
+        "japanese": "花の水は、毎日替えてください。",
+        "english": "Please change the water for the flowers every day.",
+        "vocabulary_slugs": [
+          "hana-v",
+          "mizu",
+          "mainichi",
+          "v-kaeru"
+        ]
+      },
+      {
+        "japanese": "すみません、ここは寒いので、席を替えてもらえませんか。",
+        "english": "Excuse me, it's cold here. Could you move us to another table?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "koko",
+          "samui",
+          "seki-seat",
+          "morau",
+          "v-kaeru"
+        ]
+      },
+      {
+        "japanese": "台所のタオルを替えたばかりなのに、もう汚れている。",
+        "english": "I only just changed the kitchen towel, and it's already dirty.",
+        "vocabulary_slugs": [
+          "daidokoro",
+          "taoru",
+          "mou",
+          "v-yogoreru",
+          "v-kaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kanashimi": {
+    "example_sentences": [
+      {
+        "japanese": "この曲は、家族と別れた男の悲しみを歌っている。",
+        "english": "This song is about the sorrow of a man who parted from his family.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kyoku",
+          "kazoku",
+          "v-wakareru-2",
+          "v-otoko",
+          "utau",
+          "v-kanashimi"
+        ]
+      },
+      {
+        "japanese": "時間が、悲しみを少し軽くしてくれました。",
+        "english": "Time made the sadness a little lighter.",
+        "vocabulary_slugs": [
+          "jikan",
+          "sukoshi",
+          "karui",
+          "kureru",
+          "v-kanashimi"
+        ]
+      },
+      {
+        "japanese": "悲しみの中でも、彼女は猫の世話を忘れなかった。",
+        "english": "Even in her grief, she never forgot to take care of the cat.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "neko",
+          "v-sewa",
+          "wasureru",
+          "v-kanashimi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kanashimu": {
+    "example_sentences": [
+      {
+        "japanese": "犬が死んで、弟は一週間も悲しんでいた。",
+        "english": "Our dog died, and my little brother was sad for a whole week.",
+        "vocabulary_slugs": [
+          "inu",
+          "shinu",
+          "otouto",
+          "v-isshuukan",
+          "v-kanashimu"
+        ]
+      },
+      {
+        "japanese": "もう悲しまないで。夏休みにまた会えるよ。",
+        "english": "Don't be sad anymore. We can see each other again over summer vacation.",
+        "vocabulary_slugs": [
+          "mou",
+          "v-natsuyasumi",
+          "mata",
+          "au",
+          "v-kanashimu"
+        ]
+      },
+      {
+        "japanese": "あなたが学校を辞めたら、先生も悲しみますよ。",
+        "english": "If you quit school, your teacher will be sad too, you know.",
+        "vocabulary_slugs": [
+          "anata",
+          "gakkou-v",
+          "v-yameru-2",
+          "sensei",
+          "v-kanashimu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kanji-2": {
+    "example_sentences": [
+      {
+        "japanese": "あの店員さんは感じがいいので、また行きたくなる。",
+        "english": "That shop clerk is so pleasant that I want to go back.",
+        "vocabulary_slugs": [
+          "ano",
+          "ten-in",
+          "ii",
+          "mata",
+          "iku-v",
+          "v-kanji-2"
+        ]
+      },
+      {
+        "japanese": "暗い道で、誰かに見られている感じがした。",
+        "english": "On the dark street, I had the feeling that someone was watching me.",
+        "vocabulary_slugs": [
+          "kurai",
+          "michi-v",
+          "v-dareka",
+          "miru-v",
+          "suru",
+          "v-kanji-2"
+        ]
+      },
+      {
+        "japanese": "この絵は、冬の朝の静かな感じがよく出ていますね。",
+        "english": "This painting really captures the quiet feeling of a winter morning, doesn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "e-picture",
+          "fuyu",
+          "asa",
+          "shizuka",
+          "yoku",
+          "deru-v",
+          "v-kanji-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kawaru": {
+    "example_sentences": [
+      {
+        "japanese": "主人が替わってから、あの店のラーメンはまずくなった。",
+        "english": "Ever since the owner was replaced, that shop's ramen has gone downhill.",
+        "vocabulary_slugs": [
+          "v-shujin",
+          "ano",
+          "mise",
+          "raamen",
+          "mazui",
+          "v-kawaru"
+        ]
+      },
+      {
+        "japanese": "運転を替わりましょうか。もう三時間も走っていますよ。",
+        "english": "Shall I take over the driving? You've been on the road for three hours already.",
+        "vocabulary_slugs": [
+          "unten-suru",
+          "mou",
+          "jikan",
+          "hashiru",
+          "v-kawaru"
+        ]
+      },
+      {
+        "japanese": "この地下鉄の車両は、来年新しいのに替わるそうです。",
+        "english": "I hear the cars on this subway line will be replaced with new ones next year.",
+        "vocabulary_slugs": [
+          "kono",
+          "chikatetsu",
+          "v-sharyou",
+          "rainen",
+          "atarashii-adj",
+          "v-kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ki-4": {
+    "example_sentences": [
+      {
+        "japanese": "市長の仕事は、一期が四年です。",
+        "english": "For a mayor, one term in office is four years.",
+        "vocabulary_slugs": [
+          "v-shichou",
+          "shigoto",
+          "v-yonen",
+          "v-ki-4"
+        ]
+      },
+      {
+        "japanese": "前の期より売上が増えて、社長は機嫌がいい。",
+        "english": "Sales are up from the previous period, so the company president is in a good mood.",
+        "vocabulary_slugs": [
+          "mae",
+          "uriage",
+          "fueru-v",
+          "shachou",
+          "v-kigen-3",
+          "ii",
+          "v-ki-4"
+        ]
+      },
+      {
+        "japanese": "この本は、画家の一生を四期に分けて語っている。",
+        "english": "This book tells the painter's life story in four periods.",
+        "vocabulary_slugs": [
+          "kono",
+          "hon",
+          "v-gaka",
+          "v-isshou",
+          "v-wakeru",
+          "v-kataru",
+          "v-ki-4"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kigae": {
+    "example_sentences": [
+      {
+        "japanese": "妹の着替えは長いので、いつも外で待たされる。",
+        "english": "My little sister takes forever to get changed, so I'm always kept waiting outside.",
+        "vocabulary_slugs": [
+          "imouto",
+          "nagai-adj",
+          "itsumo",
+          "soto",
+          "matsu",
+          "v-kigae"
+        ]
+      },
+      {
+        "japanese": "着替えは、あのカーテンの向こうでお願いします。",
+        "english": "Please get changed behind that curtain over there.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kaaten",
+          "v-mukou-2",
+          "onegaishimasu",
+          "v-kigae"
+        ]
+      },
+      {
+        "japanese": "体育の後は、着替えの時間が五分しかない。",
+        "english": "After P.E., we only get five minutes to change.",
+        "vocabulary_slugs": [
+          "taiiku",
+          "v-ato",
+          "jikan",
+          "fun",
+          "aru",
+          "v-kigae"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kigaeru": {
+    "example_sentences": [
+      {
+        "japanese": "息子は一人で着替えられるようになったが、靴下は左右が違う。",
+        "english": "My son can get dressed by himself now, but his left and right socks don't match.",
+        "vocabulary_slugs": [
+          "musuko",
+          "hitori-de",
+          "kutsushita",
+          "v-sayuu",
+          "v-chigau",
+          "v-kigaeru"
+        ]
+      },
+      {
+        "japanese": "プールに入る前に、ここで水着に着替えてください。",
+        "english": "Please change into your swimsuit here before you get in the pool.",
+        "vocabulary_slugs": [
+          "v-puuru",
+          "hairu-v",
+          "mae",
+          "koko",
+          "v-mizugi",
+          "v-kigaeru"
+        ]
+      },
+      {
+        "japanese": "家に帰ったら、すぐにスーツから楽な服に着替える。",
+        "english": "As soon as I get home, I change out of my suit into comfortable clothes.",
+        "vocabulary_slugs": [
+          "ie",
+          "kaeru-v",
+          "v-suguni",
+          "v-suutsu",
+          "v-raku",
+          "fuku",
+          "v-kigaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kikan": {
+    "example_sentences": [
+      {
+        "japanese": "工事の期間中、駅の南の出口は使えません。",
+        "english": "The station's south exit is closed for the duration of the construction.",
+        "vocabulary_slugs": [
+          "v-kouji",
+          "v-chuu-3",
+          "eki",
+          "minami-v",
+          "deguchi",
+          "tsukau",
+          "v-kikan"
+        ]
+      },
+      {
+        "japanese": "短い期間でしたが、皆さんと働けて嬉しかったです。",
+        "english": "It was only a short time, but I was happy to work with you all.",
+        "vocabulary_slugs": [
+          "mijikai",
+          "v-minasan",
+          "hataraku",
+          "ureshii",
+          "v-kikan"
+        ]
+      },
+      {
+        "japanese": "この切符が使える期間は、たった三日だ。",
+        "english": "This ticket is only good for a period of three days.",
+        "vocabulary_slugs": [
+          "kono",
+          "kippu",
+          "tsukau",
+          "v-tatta",
+          "v-ka-5",
+          "v-kikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oudan": {
+    "example_sentences": [
+      {
+        "japanese": "祖父は若いとき、自転車でアメリカを横断した。",
+        "english": "When my grandfather was young, he crossed America by bicycle.",
+        "vocabulary_slugs": [
+          "sofu",
+          "wakai",
+          "v-toki",
+          "jitensha",
+          "v-amerika",
+          "v-oudan"
+        ]
+      },
+      {
+        "japanese": "バスの前を牛が横断していて、会議に遅れてしまいました。",
+        "english": "A cow was crossing in front of the bus, so I ended up late for the meeting.",
+        "vocabulary_slugs": [
+          "basu",
+          "mae",
+          "ushi",
+          "kaigi",
+          "okureru",
+          "v-oudan"
+        ]
+      },
+      {
+        "japanese": "ここは横断できません。あちらの橋を渡ってください。",
+        "english": "You can't cross here. Please use the bridge over there.",
+        "vocabulary_slugs": [
+          "koko",
+          "dekiru",
+          "achira",
+          "hashi-bridge",
+          "watar",
+          "v-oudan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ryougae": {
+    "example_sentences": [
+      {
+        "japanese": "旅行の前に、空港で五万円をドルに両替した。",
+        "english": "Before the trip, I changed fifty thousand yen into dollars at the airport.",
+        "vocabulary_slugs": [
+          "ryokou-suru",
+          "mae",
+          "kuukou",
+          "man-v",
+          "en-money",
+          "v-doru",
+          "v-ryougae"
+        ]
+      },
+      {
+        "japanese": "一万円を両替してもらえますか。細かいお金がないんです。",
+        "english": "Could you break a ten-thousand-yen bill for me? I don't have any small change.",
+        "vocabulary_slugs": [
+          "man-v",
+          "en-money",
+          "morau",
+          "v-komakai",
+          "okane",
+          "aru",
+          "v-ryougae"
+        ]
+      },
+      {
+        "japanese": "銀行の両替は三時までだから、急いだほうがいいよ。",
+        "english": "The bank only changes money until three, so you'd better hurry.",
+        "vocabulary_slugs": [
+          "ginkou",
+          "ji-oclock",
+          "isogu",
+          "v-ryougae"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-setsudan": {
+    "example_sentences": [
+      {
+        "japanese": "この工場では、強い水の力で鉄の板を切断する。",
+        "english": "At this factory, they cut iron sheets with the force of a powerful water jet.",
+        "vocabulary_slugs": [
+          "kono",
+          "koujou",
+          "tsuyoi",
+          "mizu",
+          "chikara-v",
+          "v-tetsu",
+          "v-ita",
+          "v-setsudan"
+        ]
+      },
+      {
+        "japanese": "工事の人が、間違えて電話のコードを切断してしまった。",
+        "english": "A construction worker cut the telephone cord by mistake.",
+        "vocabulary_slugs": [
+          "v-kouji",
+          "hito",
+          "machigaeru",
+          "denwa",
+          "v-koodo",
+          "v-setsudan"
+        ]
+      },
+      {
+        "japanese": "会議中に、急にネットが切断されました。",
+        "english": "The internet suddenly cut out during the meeting.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "v-chuu-3",
+          "v-kyuuni",
+          "v-netto",
+          "v-setsudan"
         ]
       }
     ],
