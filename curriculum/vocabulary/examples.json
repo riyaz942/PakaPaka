@@ -36666,31 +36666,31 @@
         ]
       },
       {
-        "japanese": "海では体が軽いから、簡単に浮かぶことができます。",
-        "english": "Your body is light in the sea, so you can float easily.",
+        "japanese": "すみません、お茶に何か浮かんでいます。",
+        "english": "Excuse me, there's something floating in my tea.",
         "vocabulary_slugs": [
-          "umi",
-          "karada",
-          "karui",
-          "kantan-n4",
+          "sumimasen",
+          "ocha",
+          "v-nanika",
           "ukabu"
         ]
       },
       {
-        "japanese": "試験のとき、答えが全然浮かびませんでした。",
-        "english": "During the exam, the answers just wouldn't come to me.",
+        "japanese": "シャワーを浴びていると、いい考えが浮かぶ。",
+        "english": "Good ideas come to me when I'm in the shower.",
         "vocabulary_slugs": [
-          "shiken",
-          "kotae",
-          "zenzen",
+          "v-shawaa",
+          "v-abiru",
+          "ii",
+          "v-kangae",
           "ukabu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ukagau": {
@@ -42046,15 +42046,15 @@
   "goukaku-suru": {
     "example_sentences": [
       {
-        "japanese": "試験に合格して、父がケーキを買ってくれた。",
-        "english": "I passed the exam, and Dad bought me a cake.",
+        "japanese": "息子が高校に合格したので、家族で食事に行きました。",
+        "english": "Our son got into high school, so we went out for a family meal.",
         "vocabulary_slugs": [
-          "shiken",
+          "musuko",
+          "v-koukou",
           "goukaku-suru",
-          "chichi",
-          "keeki",
-          "kau-v",
-          "kureru"
+          "kazoku",
+          "shokuji",
+          "iku-v"
         ]
       },
       {
@@ -42069,20 +42069,22 @@
         ]
       },
       {
-        "japanese": "合格するまで、何度でも頑張るつもりだ。",
-        "english": "I'll keep at it as many times as it takes until I pass.",
+        "japanese": "合格するために、毎朝五時に起きて勉強している。",
+        "english": "I get up at five every morning to study so that I'll pass.",
         "vocabulary_slugs": [
           "goukaku-suru",
-          "nan",
-          "do-degree",
-          "ganbaru"
+          "maiasa",
+          "go-v",
+          "ji-oclock",
+          "okiru",
+          "benkyou-suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "fugoukaku": {
@@ -46818,13 +46820,15 @@
   "teian": {
     "example_sentences": [
       {
-        "japanese": "会議で私の提案が選ばれました。",
-        "english": "My proposal was chosen at the meeting.",
+        "japanese": "昼休みを長くする提案をしたら、みんなが喜んだ。",
+        "english": "When I proposed making the lunch break longer, everyone was delighted.",
         "vocabulary_slugs": [
-          "kaigi",
-          "watashi",
+          "v-hiruyasumi",
+          "nagai-adj",
+          "suru",
           "teian",
-          "erabu"
+          "minna",
+          "yorokobu"
         ]
       },
       {
@@ -46854,9 +46858,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kikai-machine": {
@@ -47091,30 +47095,34 @@
         ]
       },
       {
-        "japanese": "姉の性格なら、きっと最後まで頑張るでしょう。",
-        "english": "Knowing my sister's personality, she'll surely keep at it to the end.",
+        "japanese": "姉と私は声が同じなのに、性格は全然違う。",
+        "english": "My older sister and I have the same voice, but our personalities are completely different.",
         "vocabulary_slugs": [
           "ane",
+          "watashi",
+          "koe",
+          "onaji",
           "seikaku",
-          "kitto",
-          "saigo",
-          "ganbaru"
+          "zenzen",
+          "v-chigau"
         ]
       },
       {
-        "japanese": "性格は簡単には直せないものだ。",
-        "english": "Your personality isn't something you can fix easily.",
+        "japanese": "新しい部長は、どんな性格の人ですか。",
+        "english": "What's the new department manager like as a person?",
         "vocabulary_slugs": [
+          "atarashii-adj",
+          "buchou",
+          "donna",
           "seikaku",
-          "kantan-n4",
-          "naosu"
+          "hito"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "taido": {
@@ -111083,6 +111091,628 @@
           "v-yaru-2",
           "v-sakini",
           "v-bokutachi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-an": {
+    "example_sentences": [
+      {
+        "japanese": "父の誕生日プレゼント、何かいい案はない？",
+        "english": "Got any good ideas for Dad's birthday present?",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-tanjoubi",
+          "v-purezento",
+          "v-nanika",
+          "ii",
+          "v-an",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "部長に案を三つ見せたのに、全部だめだった。",
+        "english": "I showed the manager three ideas, but every one of them got turned down.",
+        "vocabulary_slugs": [
+          "buchou",
+          "v-an",
+          "mittsu",
+          "miseru",
+          "zenbu",
+          "v-dame"
+        ]
+      },
+      {
+        "japanese": "古い映画館を公園にする案について、町の人が話し合っています。",
+        "english": "The townspeople are discussing an idea to turn the old cinema into a park.",
+        "vocabulary_slugs": [
+          "furui-adj",
+          "eigakan",
+          "kouen",
+          "suru",
+          "v-an",
+          "machi-v",
+          "hito",
+          "hanashiau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-angai": {
+    "example_sentences": [
+      {
+        "japanese": "父が作ったカレーは、案外おいしかった。",
+        "english": "The curry my dad made was surprisingly good.",
+        "vocabulary_slugs": [
+          "chichi",
+          "tsukuru",
+          "karee",
+          "v-angai",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "ホテルは駅から遠いと聞いたのに、歩いたら案外近かった。",
+        "english": "I'd heard the hotel was far from the station, but when I walked it, it was closer than I expected.",
+        "vocabulary_slugs": [
+          "hoteru",
+          "eki",
+          "tooi",
+          "kiku-v",
+          "aruku",
+          "v-angai",
+          "chikai"
+        ]
+      },
+      {
+        "japanese": "小さいかばんなのに、案外たくさん入りますね。",
+        "english": "It's a small bag, but it holds a surprising amount, doesn't it?",
+        "vocabulary_slugs": [
+          "chiisai",
+          "kaban",
+          "v-angai",
+          "takusan",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-denryuu": {
+    "example_sentences": [
+      {
+        "japanese": "危ない！その水には電流が流れているよ。",
+        "english": "Watch out! There's an electric current running through that water.",
+        "vocabulary_slugs": [
+          "abunai",
+          "sono",
+          "mizu",
+          "v-denryuu",
+          "nagareru"
+        ]
+      },
+      {
+        "japanese": "科学の授業で、電流の強さを計りました。",
+        "english": "In science class, we measured the strength of an electric current.",
+        "vocabulary_slugs": [
+          "kagaku",
+          "jugyou",
+          "v-denryuu",
+          "v-tsuyosa",
+          "v-hakaru-2"
+        ]
+      },
+      {
+        "japanese": "電流が急に強くなって、電子レンジが壊れた。",
+        "english": "The current suddenly surged, and the microwave broke.",
+        "vocabulary_slugs": [
+          "v-denryuu",
+          "v-kyuuni",
+          "tsuyoi",
+          "v-denshirenji",
+          "kowareru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gouryuu": {
+    "example_sentences": [
+      {
+        "japanese": "兄とは空港で合流することになっています。",
+        "english": "The plan is to meet up with my older brother at the airport.",
+        "vocabulary_slugs": [
+          "ani",
+          "kuukou",
+          "v-gouryuu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "山から来た二つの川は、この町で合流する。",
+        "english": "The two rivers that come down from the mountains join in this town.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "kuru-v",
+          "futatsu",
+          "kawa-v",
+          "kono",
+          "machi-v",
+          "v-gouryuu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "高速に合流するのは、まだ少し怖いです。",
+        "english": "Merging onto the expressway still scares me a little.",
+        "vocabulary_slugs": [
+          "v-kousoku",
+          "v-gouryuu",
+          "suru",
+          "mada",
+          "sukoshi",
+          "kowai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hayaru": {
+    "example_sentences": [
+      {
+        "japanese": "今、娘の学校で黄色い靴下が流行っています。",
+        "english": "Yellow socks are all the rage at my daughter's school right now.",
+        "vocabulary_slugs": [
+          "ima",
+          "musume",
+          "gakkou-v",
+          "v-kiiroi",
+          "kutsushita",
+          "v-hayaru"
+        ]
+      },
+      {
+        "japanese": "母が若いころに流行った歌を、今は僕が歌っている。",
+        "english": "These days I'm the one singing the songs that were popular when Mom was young.",
+        "vocabulary_slugs": [
+          "haha",
+          "wakai",
+          "v-koro",
+          "v-hayaru",
+          "uta",
+          "ima",
+          "boku",
+          "utau"
+        ]
+      },
+      {
+        "japanese": "トマト味のコーヒーなんて、流行るはずがないよ。",
+        "english": "There's no way tomato-flavored coffee is going to catch on.",
+        "vocabulary_slugs": [
+          "v-tomato",
+          "v-aji",
+          "koohii",
+          "v-nante",
+          "v-hayaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ichiryuu": {
+    "example_sentences": [
+      {
+        "japanese": "父は一流の会社を辞めて、八百屋を始めた。",
+        "english": "My dad quit a top-flight company and opened a greengrocer's.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-ichiryuu",
+          "kaisha",
+          "v-yameru-2",
+          "v-yaoya",
+          "hajimeru"
+        ]
+      },
+      {
+        "japanese": "この店は、料理は一流なのに、サービスがひどい。",
+        "english": "The food at this place is first-rate, but the service is awful.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "ryouri",
+          "v-ichiryuu",
+          "v-saabisu",
+          "v-hidoi"
+        ]
+      },
+      {
+        "japanese": "一流になるまで、国には帰らないつもりです。",
+        "english": "I don't intend to go back to my country until I'm one of the best.",
+        "vocabulary_slugs": [
+          "v-ichiryuu",
+          "v-kuni",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kakkou": {
+    "example_sentences": [
+      {
+        "japanese": "そんな格好で出かけたら、風邪を引くよ。",
+        "english": "If you go out dressed like that, you'll catch a cold.",
+        "vocabulary_slugs": [
+          "sonna",
+          "v-kakkou",
+          "dekakeru",
+          "kaze-cold",
+          "v-hiku-3"
+        ]
+      },
+      {
+        "japanese": "明日は山に登るので、暖かい格好で来てください。",
+        "english": "We're climbing a mountain tomorrow, so please come in warm clothes.",
+        "vocabulary_slugs": [
+          "ashita",
+          "yama-v",
+          "noboru",
+          "atatakai",
+          "v-kakkou",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "うちの猫は、いつも変な格好で寝ている。",
+        "english": "Our cat always sleeps in a weird position.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "itsumo",
+          "v-hen-2",
+          "v-kakkou",
+          "neru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaku-2": {
+    "example_sentences": [
+      {
+        "japanese": "プロのピアノは、やっぱり格が違うね。",
+        "english": "A professional's piano playing really is in a class of its own, isn't it?",
+        "vocabulary_slugs": [
+          "v-puro",
+          "piano",
+          "yappari",
+          "v-kaku-2",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "この旅館は、町で一番格が高いです。",
+        "english": "This inn has the highest standing in town.",
+        "vocabulary_slugs": [
+          "kono",
+          "ryokan",
+          "machi-v",
+          "ichiban",
+          "v-kaku-2",
+          "takai-adj"
+        ]
+      },
+      {
+        "japanese": "着物にも格があると、祖母が教えてくれた。",
+        "english": "My grandmother taught me that kimono have ranks, too.",
+        "vocabulary_slugs": [
+          "v-kimono",
+          "v-kaku-2",
+          "aru",
+          "sobo",
+          "oshieru",
+          "kureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kouryuu": {
+    "example_sentences": [
+      {
+        "japanese": "私たちの学校は、中国の高校と交流があります。",
+        "english": "Our school has an exchange program with a high school in China.",
+        "vocabulary_slugs": [
+          "watashitachi",
+          "gakkou-v",
+          "v-chuugoku",
+          "v-koukou",
+          "v-kouryuu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "隣の家の人とは、全然交流がない。",
+        "english": "I have no contact at all with the people next door.",
+        "vocabulary_slugs": [
+          "tonari",
+          "ie",
+          "hito",
+          "zenzen",
+          "v-kouryuu",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "パーティーで、外国の学生と交流することができました。",
+        "english": "At the party, I was able to get to know some students from abroad.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "gaikoku",
+          "gakusei",
+          "v-kouryuu",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nagare": {
+    "example_sentences": [
+      {
+        "japanese": "この川は流れが急なので、泳がないでください。",
+        "english": "The current in this river is fast, so please don't swim here.",
+        "vocabulary_slugs": [
+          "kono",
+          "kawa-v",
+          "v-nagare",
+          "v-kyuu",
+          "oyogu"
+        ]
+      },
+      {
+        "japanese": "朝の駅は、人の流れが止まらない。",
+        "english": "At the station in the morning, the stream of people never stops.",
+        "vocabulary_slugs": [
+          "asa",
+          "eki",
+          "hito",
+          "v-nagare",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "窓を二つ開けると、空気の流れがよくなりますよ。",
+        "english": "If you open two windows, the air will flow better.",
+        "vocabulary_slugs": [
+          "mado",
+          "futatsu",
+          "akeru",
+          "v-kuuki",
+          "v-nagare",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ryuu-2": {
+    "example_sentences": [
+      {
+        "japanese": "母流のおにぎりには、少しだけ砂糖が入っています。",
+        "english": "Rice balls made my mom's way have just a little sugar in them.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-ryuu-2",
+          "v-onigiri",
+          "sukoshi",
+          "satou",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "このクラスでは、アメリカ流に、先生を下の名前で呼ぶ。",
+        "english": "In this class, we call our teacher by first name, American style.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kurasu",
+          "v-amerika",
+          "v-ryuu-2",
+          "sensei",
+          "shita-v",
+          "namae",
+          "yobu"
+        ]
+      },
+      {
+        "japanese": "弟は屋上で、自分流のダンスを練習している。",
+        "english": "My little brother is up on the roof, practicing his own style of dance.",
+        "vocabulary_slugs": [
+          "otouto",
+          "v-okujou",
+          "jibun",
+          "v-ryuu-2",
+          "dansu",
+          "renshuu-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ryuukou": {
+    "example_sentences": [
+      {
+        "japanese": "彼女は流行の服しか買わない。",
+        "english": "She only buys clothes that are in fashion.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-ryuukou",
+          "fuku",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "流行が終わったため、店に同じ帽子がたくさん残っています。",
+        "english": "The trend is over, so the shop has a lot of the same hat left.",
+        "vocabulary_slugs": [
+          "v-ryuukou",
+          "owaru",
+          "mise",
+          "onaji",
+          "boushi",
+          "takusan",
+          "nokoru"
+        ]
+      },
+      {
+        "japanese": "ニュースによると、今年は古いカメラが流行だそうだ。",
+        "english": "According to the news, old cameras are in vogue this year.",
+        "vocabulary_slugs": [
+          "nyuusu",
+          "kotoshi",
+          "furui-adj",
+          "kamera",
+          "v-ryuukou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-touan": {
+    "example_sentences": [
+      {
+        "japanese": "答案に名前を書くのを忘れてしまった。",
+        "english": "I forgot to write my name on my answer sheet.",
+        "vocabulary_slugs": [
+          "v-touan",
+          "namae",
+          "kaku",
+          "wasureru",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "先生は週末、家で百枚の答案を見なければなりません。",
+        "english": "The teacher has to go through a hundred exam papers at home this weekend.",
+        "vocabulary_slugs": [
+          "sensei",
+          "shuumatsu",
+          "ie",
+          "hyaku-v",
+          "mai-counter",
+          "v-touan",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "母に見つからないように、悪い答案を押入れに入れておいた。",
+        "english": "I put my bad exam paper in the closet so Mom wouldn't find it.",
+        "vocabulary_slugs": [
+          "haha",
+          "mitsukaru",
+          "warui",
+          "v-touan",
+          "v-oshiire",
+          "ireru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-uwaki": {
+    "example_sentences": [
+      {
+        "japanese": "叔父の浮気が分かって、叔母は家を出てしまった。",
+        "english": "When my uncle's affair came out, my aunt left home.",
+        "vocabulary_slugs": [
+          "oji",
+          "v-uwaki",
+          "wakaru",
+          "oba",
+          "ie",
+          "deru-v",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "犬とばかり遊ぶのも浮気だと、彼女に言われた。",
+        "english": "My girlfriend told me that spending all my time playing with the dog counts as cheating, too.",
+        "vocabulary_slugs": [
+          "inu",
+          "asobu",
+          "v-uwaki",
+          "kanojo",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "昨日見た映画は、医者の浮気の話でした。",
+        "english": "The movie I saw yesterday was about a doctor's affair.",
+        "vocabulary_slugs": [
+          "kinou",
+          "miru-v",
+          "eiga",
+          "isha",
+          "v-uwaki",
+          "hanashi"
         ]
       }
     ],
