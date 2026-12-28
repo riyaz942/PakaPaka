@@ -1043,14 +1043,16 @@
   "arashi": {
     "example_sentences": [
       {
-        "japanese": "嵐の夜は怖くて、全然寝られませんでした。",
-        "english": "The stormy night was so scary that I couldn't sleep at all.",
+        "japanese": "夜中の嵐が去って、今朝の海はとても静かです。",
+        "english": "Last night's storm has passed, and the sea is very calm this morning.",
         "vocabulary_slugs": [
+          "v-yonaka",
           "arashi",
-          "yoru",
-          "kowai",
-          "zenzen",
-          "neru"
+          "v-saru-2",
+          "v-konchou",
+          "umi",
+          "totemo",
+          "shizuka"
         ]
       },
       {
@@ -1079,9 +1081,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "arau": {
@@ -5614,14 +5616,14 @@
   "fueru-v": {
     "example_sentences": [
       {
-        "japanese": "夏になると、公園に来る人が増えます。",
-        "english": "When summer comes, more people visit the park.",
+        "japanese": "冬の間に、体重が三キロ増えてしまった。",
+        "english": "I ended up gaining three kilos over the winter.",
         "vocabulary_slugs": [
-          "natsu",
-          "naru-become",
-          "kouen",
-          "kuru-v",
-          "hito",
+          "fuyu",
+          "aida",
+          "taiju",
+          "san-v",
+          "v-kiro",
           "fueru-v"
         ]
       },
@@ -5637,21 +5639,23 @@
         ]
       },
       {
-        "japanese": "漢字を覚えたので、読める本が増えました。",
-        "english": "I've learned kanji, so there are more books I can read now.",
+        "japanese": "庭に来る猫が、毎週一匹ずつ増えています。",
+        "english": "The number of cats coming to our garden is going up by one every week.",
         "vocabulary_slugs": [
-          "kanji-word",
-          "oboeru",
-          "yomu",
-          "hon",
+          "niwa",
+          "kuru-v",
+          "neko",
+          "maishuu",
+          "v-ippiki",
+          "v-zutsu",
           "fueru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "fukai": {
@@ -6173,43 +6177,42 @@
   "fuyasu": {
     "example_sentences": [
       {
-        "japanese": "客を増やすために、店の前に大きい看板を置きました。",
-        "english": "To bring in more customers, they put a big sign in front of the shop.",
+        "japanese": "来月から、アルバイトの日を増やすつもりです。",
+        "english": "I'm planning to work more days at my part-time job starting next month.",
         "vocabulary_slugs": [
-          "kyaku",
-          "fuyasu",
-          "mise",
-          "mae",
-          "ookii",
-          "kanban",
-          "oku"
-        ]
-      },
-      {
-        "japanese": "お弁当の野菜を少し増やしてください。",
-        "english": "Please put a few more vegetables in the boxed lunch.",
-        "vocabulary_slugs": [
-          "bentou",
-          "yasai",
-          "sukoshi",
+          "raigetsu",
+          "v-arubaito",
+          "hi-sun-v",
           "fuyasu"
         ]
       },
       {
-        "japanese": "趣味の仲間をもっと増やしたいです。",
-        "english": "I want to make more friends who share my hobby.",
+        "japanese": "客が多いので、店の椅子を三つ増やしました。",
+        "english": "We were getting a lot of customers, so we added three more chairs to the shop.",
         "vocabulary_slugs": [
-          "shumi",
-          "nakama",
-          "motto",
+          "kyaku",
+          "ooi",
+          "mise",
+          "isu",
+          "mittsu",
+          "fuyasu"
+        ]
+      },
+      {
+        "japanese": "部長、会議をこれ以上増やさないでください。",
+        "english": "Boss, please don't add any more meetings.",
+        "vocabulary_slugs": [
+          "buchou",
+          "kaigi",
+          "v-koreijou",
           "fuyasu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "fuyu": {
@@ -15504,15 +15507,15 @@
   "kibishii": {
     "example_sentences": [
       {
-        "japanese": "あの数学の先生は宿題にとても厳しい。",
-        "english": "That math teacher is really strict about homework.",
+        "japanese": "この高校はルールが厳しくて、アルバイトもできません。",
+        "english": "This high school has strict rules, so we can't even have part-time jobs.",
         "vocabulary_slugs": [
-          "ano",
-          "suugaku",
-          "sensei",
-          "shukudai",
-          "totemo",
-          "kibishii"
+          "kono",
+          "v-koukou",
+          "v-ruuru",
+          "kibishii",
+          "v-arubaito",
+          "dekiru"
         ]
       },
       {
@@ -15537,9 +15540,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kibun": {
@@ -18036,15 +18039,14 @@
   "kowareru": {
     "example_sentences": [
       {
-        "japanese": "暑い日に冷蔵庫が壊れて、本当に困りました。",
-        "english": "The fridge broke on a hot day, and I was really stuck.",
+        "japanese": "社長が座ったら、会議室の椅子が壊れてしまった。",
+        "english": "When the company president sat down, the meeting room chair broke.",
         "vocabulary_slugs": [
-          "atsui-hot",
-          "hi-sun-v",
-          "reizouko",
-          "kowareru",
-          "hontou-ni",
-          "komaru"
+          "shachou",
+          "suwaru",
+          "kaigi-shitsu",
+          "isu",
+          "kowareru"
         ]
       },
       {
@@ -18071,9 +18073,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kowasu": {
@@ -18101,21 +18103,22 @@
         ]
       },
       {
-        "japanese": "箱を開けるとき、中の皿を壊さないでください。",
-        "english": "When you open the box, please don't break the plates inside.",
+        "japanese": "家の鍵を無くしたので、窓を壊して入りました。",
+        "english": "I'd lost my house key, so I broke a window to get in.",
         "vocabulary_slugs": [
-          "hako",
-          "akeru",
-          "naka",
-          "sara",
-          "kowasu"
+          "ie",
+          "kagi",
+          "nakusu",
+          "mado",
+          "kowasu",
+          "hairu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ku-num": {
@@ -101997,6 +102000,603 @@
           "itsumo",
           "ashi-v",
           "itai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-akumu": {
+    "example_sentences": [
+      {
+        "japanese": "テストに遅れる悪夢を見て、夜中に起きました。",
+        "english": "I had a nightmare about being late for a test and woke up in the middle of the night.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "okureru",
+          "v-akumu",
+          "miru-v",
+          "v-yonaka",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "昨夜の悪夢では、大きな魚に食べられてしまった。",
+        "english": "In last night's nightmare, I got eaten by a giant fish.",
+        "vocabulary_slugs": [
+          "v-yuube",
+          "v-akumu",
+          "v-ookina",
+          "sakana",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "悪夢を見た妹が、泣きながら私の部屋に入ってきた。",
+        "english": "My little sister had a nightmare and came into my room crying.",
+        "vocabulary_slugs": [
+          "v-akumu",
+          "miru-v",
+          "imouto",
+          "naku",
+          "watashi",
+          "heya",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-genjuu": {
+    "example_sentences": [
+      {
+        "japanese": "大使館に入る前に、厳重なチェックがあります。",
+        "english": "There's a strict security check before you enter the embassy.",
+        "vocabulary_slugs": [
+          "v-taishikan",
+          "hairu-v",
+          "mae",
+          "v-genjuu",
+          "v-chekku",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "薬の箱には、厳重に鍵を掛けておいてください。",
+        "english": "Please keep the medicine box securely locked.",
+        "vocabulary_slugs": [
+          "kusuri",
+          "hako",
+          "v-genjuu",
+          "kagi",
+          "kakeru-hang"
+        ]
+      },
+      {
+        "japanese": "厳重に閉めてある箱の中は、みかん一つだけだった。",
+        "english": "Inside the tightly sealed box was a single mandarin orange.",
+        "vocabulary_slugs": [
+          "v-genjuu",
+          "shimeru",
+          "aru",
+          "hako",
+          "naka",
+          "v-mikan",
+          "hitotsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hiroba": {
+    "example_sentences": [
+      {
+        "japanese": "六時に、広場の時計の下で会いましょう。",
+        "english": "Let's meet under the clock in the square at six.",
+        "vocabulary_slugs": [
+          "roku-v",
+          "ji-oclock",
+          "v-hiroba",
+          "tokei",
+          "shita-v",
+          "au"
+        ]
+      },
+      {
+        "japanese": "夏休みの最後の夜、村の広場で花火をした。",
+        "english": "On the last night of summer vacation, we set off fireworks in the village square.",
+        "vocabulary_slugs": [
+          "v-natsuyasumi",
+          "saigo",
+          "yoru",
+          "v-mura",
+          "v-hiroba",
+          "hanabi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "すみません、この道をまっすぐ行ったら、広場に出ますか。",
+        "english": "Excuse me, if I go straight down this street, will I come out at the plaza?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "michi-v",
+          "v-massugu",
+          "iku-v",
+          "v-hiroba",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ichiba": {
+    "example_sentences": [
+      {
+        "japanese": "市場で安い魚を買って、昼ご飯に食べました。",
+        "english": "I bought some cheap fish at the market and had it for lunch.",
+        "vocabulary_slugs": [
+          "v-ichiba",
+          "yasui-adj",
+          "sakana",
+          "kau-v",
+          "hirugohan",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "朝の市場は、野菜を売る人の声で賑やかだ。",
+        "english": "In the morning, the market is lively with the voices of people selling vegetables.",
+        "vocabulary_slugs": [
+          "asa",
+          "v-ichiba",
+          "yasai",
+          "uru",
+          "hito",
+          "koe",
+          "nigiyaka"
+        ]
+      },
+      {
+        "japanese": "この市場は水曜日が休みだから、明日は開いていないよ。",
+        "english": "This market is closed on Wednesdays, so it won't be open tomorrow.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ichiba",
+          "suiyoubi",
+          "v-yasumi",
+          "ashita",
+          "v-aku-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-masu": {
+    "example_sentences": [
+      {
+        "japanese": "川の水が増しているので、近づかないでください。",
+        "english": "The river is rising, so please don't go near it.",
+        "vocabulary_slugs": [
+          "kawa-v",
+          "mizu",
+          "v-masu",
+          "v-chikazuku"
+        ]
+      },
+      {
+        "japanese": "夕方から、風がだんだん強さを増してきた。",
+        "english": "The wind has been getting stronger and stronger since evening.",
+        "vocabulary_slugs": [
+          "yuugata",
+          "kaze-wind",
+          "dandan",
+          "v-tsuyosa",
+          "v-masu"
+        ]
+      },
+      {
+        "japanese": "電車は駅を出て、ゆっくり速度を増していった。",
+        "english": "The train left the station and slowly picked up speed.",
+        "vocabulary_slugs": [
+          "densha",
+          "eki",
+          "deru-v",
+          "yukkuri",
+          "v-sokudo",
+          "v-masu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-muchuu": {
+    "example_sentences": [
+      {
+        "japanese": "娘はアニメに夢中で、呼んでも返事をしません。",
+        "english": "My daughter is so absorbed in her anime that she doesn't answer even when I call her.",
+        "vocabulary_slugs": [
+          "musume",
+          "v-anime",
+          "v-muchuu",
+          "yobu",
+          "v-henji",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "友達との話に夢中になって、駅で降りるのを忘れてしまった。",
+        "english": "I got so caught up in talking with my friend that I forgot to get off at my station.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "hanashi",
+          "v-muchuu",
+          "naru-become",
+          "eki",
+          "oriru",
+          "wasureru"
+        ]
+      },
+      {
+        "japanese": "部長は最近カメラに夢中で、休みの日は鳥を撮るそうです。",
+        "english": "I hear our department manager is really into cameras lately and photographs birds on days off.",
+        "vocabulary_slugs": [
+          "buchou",
+          "saikin",
+          "kamera",
+          "v-muchuu",
+          "v-yasumi",
+          "hi-sun-v",
+          "tori",
+          "v-toru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nyuujou": {
+    "example_sentences": [
+      {
+        "japanese": "動物園の入場は四時までなので、明日にしましょう。",
+        "english": "The zoo stops letting people in at four, so let's make it tomorrow.",
+        "vocabulary_slugs": [
+          "v-doubutsuen",
+          "v-nyuujou",
+          "yon-v",
+          "ji-oclock",
+          "ashita",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "子供の入場は無料で、大人は五百円です。",
+        "english": "Admission is free for children and five hundred yen for adults.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-nyuujou",
+          "v-muryou",
+          "otona",
+          "go-v",
+          "hyaku-v",
+          "en-money"
+        ]
+      },
+      {
+        "japanese": "雨の中で一時間待って、やっとコンサートに入場できた。",
+        "english": "After waiting an hour in the rain, I finally got into the concert.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "naka",
+          "ichi-v",
+          "jikan",
+          "matsu",
+          "v-yatto",
+          "v-konsaato",
+          "v-nyuujou",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sakaba": {
+    "example_sentences": [
+      {
+        "japanese": "酒場は夕方五時に開くので、まだ誰もいません。",
+        "english": "The bar opens at five in the evening, so there's nobody here yet.",
+        "vocabulary_slugs": [
+          "v-sakaba",
+          "yuugata",
+          "go-v",
+          "ji-oclock",
+          "v-aku-2",
+          "mada",
+          "dare-mo",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "あの古い酒場は、カレーが一番おいしいらしいよ。",
+        "english": "I hear the best thing at that old bar is the curry.",
+        "vocabulary_slugs": [
+          "ano",
+          "furui-adj",
+          "v-sakaba",
+          "karee",
+          "ichiban",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "父は酒場で隣の人と友達になって、朝まで帰らなかった。",
+        "english": "My father made friends with the person next to him at a bar and didn't come home until morning.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-sakaba",
+          "tonari",
+          "hito",
+          "tomodachi",
+          "naru-become",
+          "asa",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shutsujou": {
+    "example_sentences": [
+      {
+        "japanese": "姉は来月、水泳の大会に出場します。",
+        "english": "My older sister is competing in a swim meet next month.",
+        "vocabulary_slugs": [
+          "ane",
+          "raigetsu",
+          "suiei",
+          "v-taikai",
+          "v-shutsujou"
+        ]
+      },
+      {
+        "japanese": "足が痛いなら、明日の大会には出場しないほうがいいよ。",
+        "english": "If your foot hurts, you'd better not compete in tomorrow's tournament.",
+        "vocabulary_slugs": [
+          "ashi-v",
+          "itai",
+          "ashita",
+          "v-taikai",
+          "v-shutsujou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "出場する人は、あちらで番号をもらってください。",
+        "english": "If you're competing, please pick up your number over there.",
+        "vocabulary_slugs": [
+          "v-shutsujou",
+          "hito",
+          "achira",
+          "bangou",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toujou": {
+    "example_sentences": [
+      {
+        "japanese": "この物語には、日本語を話す猫が登場します。",
+        "english": "A cat that speaks Japanese appears in this story.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "nihongo",
+          "hanasu-v",
+          "neko",
+          "v-toujou"
+        ]
+      },
+      {
+        "japanese": "大好きな歌手の登場に、みんな立ち上がった。",
+        "english": "Everyone jumped to their feet when their favorite singer came on stage.",
+        "vocabulary_slugs": [
+          "v-daisuki",
+          "v-kashu",
+          "v-toujou",
+          "minna",
+          "v-tachiagaru"
+        ]
+      },
+      {
+        "japanese": "兄が登場する場面は、映画の最後の一分だけです。",
+        "english": "The only scene my older brother appears in is the last minute of the movie.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-toujou",
+          "v-bamen",
+          "eiga",
+          "saigo",
+          "ichi-v",
+          "fun"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsutome": {
+    "example_sentences": [
+      {
+        "japanese": "父は朝早く勤めに出て、夜遅く帰ってくる。",
+        "english": "My father leaves for work early in the morning and comes home late at night.",
+        "vocabulary_slugs": [
+          "chichi",
+          "asa",
+          "hayai-early",
+          "v-tsutome",
+          "deru-v",
+          "yoru",
+          "osoi",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "姉は会社の勤めを辞めて、小さい本屋を始めた。",
+        "english": "My older sister quit her company job and started a small bookstore.",
+        "vocabulary_slugs": [
+          "ane",
+          "kaisha",
+          "v-tsutome",
+          "v-yameru-2",
+          "chiisai",
+          "v-honya",
+          "hajimeru"
+        ]
+      },
+      {
+        "japanese": "隣の奥さんに「お勤めはどちらですか」と聞かれました。",
+        "english": "The woman next door asked me, \"Where do you work?\"",
+        "vocabulary_slugs": [
+          "tonari",
+          "okusan",
+          "v-tsutome",
+          "dochira",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yorokobi": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんが生まれた喜びを、すぐ両親に伝えました。",
+        "english": "I shared the joy of our baby's birth with my parents right away.",
+        "vocabulary_slugs": [
+          "akachan",
+          "umareru",
+          "v-yorokobi",
+          "sugu",
+          "v-ryoushin",
+          "tsutaeru"
+        ]
+      },
+      {
+        "japanese": "花を育てることが、祖母の毎日の喜びです。",
+        "english": "Growing flowers is my grandmother's daily joy.",
+        "vocabulary_slugs": [
+          "hana-v",
+          "sodateru",
+          "sobo",
+          "mainichi",
+          "v-yorokobi"
+        ]
+      },
+      {
+        "japanese": "手紙を読んで、母の顔が喜びで明るくなった。",
+        "english": "As she read the letter, my mother's face lit up with joy.",
+        "vocabulary_slugs": [
+          "tegami",
+          "yomu",
+          "haha",
+          "kao",
+          "v-yorokobi",
+          "akarui",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zouka": {
+    "example_sentences": [
+      {
+        "japanese": "車の増加で、この町の空気は汚くなってしまった。",
+        "english": "With the increase in cars, the air in this town has gotten dirty.",
+        "vocabulary_slugs": [
+          "kuruma",
+          "v-zouka",
+          "kono",
+          "machi-v",
+          "v-kuuki",
+          "kitanai",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "ジムの会員は、去年より二百人増加しました。",
+        "english": "The gym has two hundred more members than last year.",
+        "vocabulary_slugs": [
+          "v-jimu-2",
+          "v-kaiin",
+          "kyonen",
+          "ni-v",
+          "hyaku-v",
+          "nin-counter",
+          "v-zouka"
+        ]
+      },
+      {
+        "japanese": "仕事の増加で、昼休みに寝ることもできない。",
+        "english": "With the increase in work, I can't even take a nap on my lunch break.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-zouka",
+          "v-hiruyasumi",
+          "neru",
+          "dekiru"
         ]
       }
     ],
