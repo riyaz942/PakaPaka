@@ -20807,25 +20807,25 @@
   "miokuru": {
     "example_sentences": [
       {
-        "japanese": "空港で娘を見送ったとき、少し泣いてしまいました。",
-        "english": "When I saw my daughter off at the airport, I cried a little.",
+        "japanese": "転校する友達を、クラスの全員が校庭で見送った。",
+        "english": "The whole class saw off our friend, who was changing schools, in the schoolyard.",
         "vocabulary_slugs": [
-          "kuukou",
-          "musume",
           "miokuru",
-          "sukoshi",
-          "naku"
+          "v-tenkou-2",
+          "suru",
+          "tomodachi",
+          "v-kurasu",
+          "v-zenin",
+          "koutei"
         ]
       },
       {
-        "japanese": "お客さんが帰るときは、外まで出て見送りましょう。",
-        "english": "When guests leave, let's go outside and see them off.",
+        "japanese": "雨が降っていますから、見送らなくてもいいですよ。",
+        "english": "It's raining, so you don't have to see me off.",
         "vocabulary_slugs": [
-          "okyakusan",
-          "kaeru-v",
-          "soto",
-          "deru-v",
-          "miokuru"
+          "miokuru",
+          "ame-v",
+          "furu-rain"
         ]
       },
       {
@@ -20841,9 +20841,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "mirareru": {
@@ -37827,20 +37827,23 @@
         ]
       },
       {
-        "japanese": "薬局は病院の隣にあります。",
-        "english": "The pharmacy is next to the hospital.",
+        "japanese": "薬局で「この薬は食事の後で飲んでください」と言われた。",
+        "english": "At the pharmacy, I was told, \"Please take this medicine after meals.\"",
         "vocabulary_slugs": [
           "yakkyoku",
-          "byouin",
-          "tonari",
-          "aru"
+          "kono",
+          "kusuri",
+          "shokuji",
+          "v-ato",
+          "nomu-v",
+          "iu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5-low",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yakusoku": {
@@ -89961,6 +89964,739 @@
           "hiru",
           "ginkou",
           "hataraku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chaku": {
+    "example_sentences": [
+      {
+        "japanese": "この飛行機は、午後三時東京着です。",
+        "english": "This plane arrives in Tokyo at three in the afternoon.",
+        "vocabulary_slugs": [
+          "v-chaku",
+          "kono",
+          "hikouki",
+          "gogo",
+          "san-v",
+          "ji-oclock"
+        ]
+      },
+      {
+        "japanese": "デパートで、スーツを二着買った。",
+        "english": "I bought two suits at the department store.",
+        "vocabulary_slugs": [
+          "v-chaku",
+          "depaato",
+          "v-suutsu",
+          "ni-v",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "妹は一度転んだのに、三着だった。",
+        "english": "My little sister fell once, but she still came in third.",
+        "vocabulary_slugs": [
+          "v-chaku",
+          "imouto",
+          "v-ichido",
+          "v-korobu",
+          "san-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-getsuyou": {
+    "example_sentences": [
+      {
+        "japanese": "月曜の朝は、誰もエレベーターで話さない。",
+        "english": "On Monday mornings, nobody talks in the elevator.",
+        "vocabulary_slugs": [
+          "v-getsuyou",
+          "asa",
+          "dare-mo",
+          "erebeetaa",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "すみません、月曜は休みです。火曜日にまた来てください。",
+        "english": "Sorry, we're closed on Mondays. Please come again on Tuesday.",
+        "vocabulary_slugs": [
+          "v-getsuyou",
+          "sumimasen",
+          "v-yasumi",
+          "kayoubi",
+          "mata",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "今度の月曜、一緒にテニスをしない？",
+        "english": "Want to play tennis together this Monday?",
+        "vocabulary_slugs": [
+          "v-getsuyou",
+          "v-kondo",
+          "v-issho",
+          "tenisu",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hinode": {
+    "example_sentences": [
+      {
+        "japanese": "山の小屋で日の出を待ちながら、熱いお茶を飲んだ。",
+        "english": "I drank hot tea at the mountain hut while waiting for the sunrise.",
+        "vocabulary_slugs": [
+          "v-hinode",
+          "yama-v",
+          "v-koya",
+          "matsu",
+          "atsui-obj",
+          "ocha",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "「明日の日の出は何時ですか。」「六時半ごろです。」",
+        "english": "\"What time is sunrise tomorrow?\" \"Around six thirty.\"",
+        "vocabulary_slugs": [
+          "v-hinode",
+          "ashita",
+          "nannji",
+          "roku-v",
+          "ji-oclock",
+          "han-time"
+        ]
+      },
+      {
+        "japanese": "うちの鳥は、日の出の前から大きい声で歌う。",
+        "english": "Our bird sings in a loud voice from before sunrise.",
+        "vocabulary_slugs": [
+          "v-hinode",
+          "uchi",
+          "tori",
+          "mae",
+          "ookii",
+          "koe",
+          "utau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jinji": {
+    "example_sentences": [
+      {
+        "japanese": "住所が変わったら、人事に知らせてください。",
+        "english": "If your address changes, please let HR know.",
+        "vocabulary_slugs": [
+          "v-jinji",
+          "juusho",
+          "kawaru",
+          "shiraseru"
+        ]
+      },
+      {
+        "japanese": "姉は銀行の人事で働いている。",
+        "english": "My older sister works in personnel at a bank.",
+        "vocabulary_slugs": [
+          "v-jinji",
+          "ane",
+          "ginkou",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "来月の人事で、部長が変わるそうだ。",
+        "english": "I hear we're getting a new manager in next month's staff changes.",
+        "vocabulary_slugs": [
+          "v-jinji",
+          "raigetsu",
+          "buchou",
+          "kawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaitou": {
+    "example_sentences": [
+      {
+        "japanese": "市に送った意見に、やっと回答が来た。",
+        "english": "I finally got a reply to the comments I sent to the city.",
+        "vocabulary_slugs": [
+          "v-kaitou",
+          "shi-city",
+          "okuru",
+          "iken",
+          "v-yatto",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "全部の問いに回答してから、このボタンを押してください。",
+        "english": "Please press this button after you have answered all the questions.",
+        "vocabulary_slugs": [
+          "v-kaitou",
+          "zenbu",
+          "v-toi",
+          "suru",
+          "kono",
+          "v-botan",
+          "v-osu-2"
+        ]
+      },
+      {
+        "japanese": "部長の回答は、いつも「もう少し待って」だ。",
+        "english": "The manager's answer is always \"Wait a little longer.\"",
+        "vocabulary_slugs": [
+          "v-kaitou",
+          "buchou",
+          "itsumo",
+          "v-mousukoshi",
+          "matsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kengaku": {
+    "example_sentences": [
+      {
+        "japanese": "来週、クラスのみんなで新聞社を見学します。",
+        "english": "Next week, our whole class will tour a newspaper company.",
+        "vocabulary_slugs": [
+          "v-kengaku",
+          "raishuu",
+          "v-kurasu",
+          "minna",
+          "shinbun-sha",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "すみません、テニスの練習を見学してもいいですか。",
+        "english": "Excuse me, may I watch the tennis practice?",
+        "vocabulary_slugs": [
+          "v-kengaku",
+          "sumimasen",
+          "tenisu",
+          "renshuu-suru",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "国会の見学から帰った弟は、階段の話しかしない。",
+        "english": "Back from a tour of the Diet, my little brother talks about nothing but the stairs.",
+        "vocabulary_slugs": [
+          "v-kengaku",
+          "v-kokkai",
+          "kaeru-v",
+          "otouto",
+          "kaidan",
+          "hanashi",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kou-6": {
+    "example_sentences": [
+      {
+        "japanese": "横浜港の花火を、ビルの屋上から見た。",
+        "english": "I watched the fireworks over Yokohama Port from the roof of a building.",
+        "vocabulary_slugs": [
+          "v-kou-6",
+          "hanabi",
+          "v-biru",
+          "v-okujou",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "神戸港へ行くなら、三番のバスに乗ってください。",
+        "english": "If you're going to Kobe Port, please take the number three bus.",
+        "vocabulary_slugs": [
+          "v-kou-6",
+          "iku-v",
+          "san-v",
+          "ban-order",
+          "basu",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "台風が近づいていて、那覇港には誰もいなかった。",
+        "english": "A typhoon was coming, and there was no one at Naha Port.",
+        "vocabulary_slugs": [
+          "v-kou-6",
+          "taifuu",
+          "v-chikazuku",
+          "dare-mo",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-machi": {
+    "example_sentences": [
+      {
+        "japanese": "バス待ちの人が、駅の前に大勢並んでいた。",
+        "english": "A lot of people were lined up in front of the station, waiting for the bus.",
+        "vocabulary_slugs": [
+          "v-machi",
+          "basu",
+          "hito",
+          "eki",
+          "mae",
+          "v-oozei",
+          "v-narabu"
+        ]
+      },
+      {
+        "japanese": "今、三十分待ちです。あちらの椅子に座ってください。",
+        "english": "It's a thirty-minute wait right now. Please take a seat over there.",
+        "vocabulary_slugs": [
+          "v-machi",
+          "ima",
+          "san-v",
+          "juu-v",
+          "fun",
+          "achira",
+          "isu",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "メールは送ったよ。今は先生の返事待ち。",
+        "english": "I sent the email. Now I'm just waiting for the teacher's reply.",
+        "vocabulary_slugs": [
+          "v-machi",
+          "meeru",
+          "okuru",
+          "ima",
+          "sensei",
+          "v-henji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mikake": {
+    "example_sentences": [
+      {
+        "japanese": "このぶどうは、見かけは悪いのに、とても甘い。",
+        "english": "These grapes don't look good, but they're very sweet.",
+        "vocabulary_slugs": [
+          "v-mikake",
+          "kono",
+          "v-budou-2",
+          "warui",
+          "totemo",
+          "amai"
+        ]
+      },
+      {
+        "japanese": "この箱は見かけより重いから、二人で運びましょう。",
+        "english": "This box is heavier than it looks, so let's carry it together.",
+        "vocabulary_slugs": [
+          "v-mikake",
+          "kono",
+          "hako",
+          "omoi",
+          "v-futari",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "叔父は見かけが気に入って、動かない車を買った。",
+        "english": "My uncle liked the look of it and bought a car that doesn't run.",
+        "vocabulary_slugs": [
+          "v-mikake",
+          "oji",
+          "v-kiniiru",
+          "ugoku",
+          "kuruma",
+          "kau-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nagabiku": {
+    "example_sentences": [
+      {
+        "japanese": "会議が長引いて、デートに一時間遅れた。",
+        "english": "The meeting ran long, and I was an hour late for my date.",
+        "vocabulary_slugs": [
+          "v-nagabiku",
+          "kaigi",
+          "v-deeto",
+          "ichi-v",
+          "jikan",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "風邪が長引いているなら、病院に行ったほうがいいよ。",
+        "english": "If your cold is dragging on, you should go to the hospital.",
+        "vocabulary_slugs": [
+          "v-nagabiku",
+          "kaze-cold",
+          "byouin",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "母の電話は長引きそうだから、先に食べましょう。",
+        "english": "Mom's phone call looks like it will take a while, so let's eat first.",
+        "vocabulary_slugs": [
+          "v-nagabiku",
+          "haha",
+          "denwa",
+          "v-sakini",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-naniyori": {
+    "example_sentences": [
+      {
+        "japanese": "皆さん、お元気で何よりです。",
+        "english": "I'm so glad to see you are all well.",
+        "vocabulary_slugs": [
+          "v-naniyori",
+          "v-minasan",
+          "genki"
+        ]
+      },
+      {
+        "japanese": "仕事の後は、冷たいビールが何よりうまい。",
+        "english": "After work, nothing tastes better than a cold beer.",
+        "vocabulary_slugs": [
+          "v-naniyori",
+          "shigoto",
+          "v-ato",
+          "tsumetai",
+          "biiru",
+          "v-umai"
+        ]
+      },
+      {
+        "japanese": "山を歩くときは、何より足元に気をつけてください。",
+        "english": "When you walk in the mountains, watch your step above all.",
+        "vocabulary_slugs": [
+          "v-naniyori",
+          "yama-v",
+          "aruku",
+          "v-toki",
+          "v-ashimoto",
+          "v-kiwotsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nichiyou": {
+    "example_sentences": [
+      {
+        "japanese": "日曜は、父が朝ご飯を作ってくれる。",
+        "english": "On Sundays, my dad makes breakfast for us.",
+        "vocabulary_slugs": [
+          "v-nichiyou",
+          "chichi",
+          "asagohan",
+          "tsukuru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "日曜の公園は、子供と犬で賑やかだ。",
+        "english": "On Sundays the park is lively with children and dogs.",
+        "vocabulary_slugs": [
+          "v-nichiyou",
+          "kouen",
+          "kodomo-v",
+          "inu",
+          "nigiyaka"
+        ]
+      },
+      {
+        "japanese": "すみません、日曜も荷物を送ることができますか。",
+        "english": "Excuse me, can I send packages on Sundays too?",
+        "vocabulary_slugs": [
+          "v-nichiyou",
+          "sumimasen",
+          "nimotsu",
+          "okuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-okaeri": {
+    "example_sentences": [
+      {
+        "japanese": "お帰り。外、寒かったでしょう。",
+        "english": "Welcome home. It was cold out, wasn't it?",
+        "vocabulary_slugs": [
+          "v-okaeri",
+          "soto",
+          "samui"
+        ]
+      },
+      {
+        "japanese": "ご主人のお帰りは、何時ですか。",
+        "english": "What time will your husband be back?",
+        "vocabulary_slugs": [
+          "v-okaeri",
+          "go-shujin",
+          "nannji"
+        ]
+      },
+      {
+        "japanese": "祖母は、外から帰った猫にも「お帰り」と言う。",
+        "english": "My grandmother says \"welcome home\" even to the cat when it comes in from outside.",
+        "vocabulary_slugs": [
+          "v-okaeri",
+          "sobo",
+          "soto",
+          "kaeru-v",
+          "neko",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sumai": {
+    "example_sentences": [
+      {
+        "japanese": "お住まいの近くに、スーパーはありますか。",
+        "english": "Is there a supermarket near your home?",
+        "vocabulary_slugs": [
+          "v-sumai",
+          "chikaku",
+          "suupaa",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "今の住まいには庭がないので、屋上で野菜を育てている。",
+        "english": "My current place has no garden, so I grow vegetables on the roof.",
+        "vocabulary_slugs": [
+          "v-sumai",
+          "ima",
+          "niwa",
+          "v-nai-2",
+          "v-okujou",
+          "yasai",
+          "sodateru"
+        ]
+      },
+      {
+        "japanese": "両親は、海が見える所に新しい住まいを見つけた。",
+        "english": "My parents found a new home in a spot where you can see the sea.",
+        "vocabulary_slugs": [
+          "v-sumai",
+          "v-ryoushin",
+          "umi",
+          "mieru",
+          "tokoro",
+          "atarashii-adj",
+          "mitsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taishite": {
+    "example_sentences": [
+      {
+        "japanese": "この店は有名なのに、コーヒーは大しておいしくない。",
+        "english": "This place is famous, but the coffee isn't very good.",
+        "vocabulary_slugs": [
+          "v-taishite",
+          "kono",
+          "mise",
+          "yuumei",
+          "koohii",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "駅から大して遠くないですから、歩きましょう。",
+        "english": "It's not very far from the station, so let's walk.",
+        "vocabulary_slugs": [
+          "v-taishite",
+          "eki",
+          "tooi",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "今日のテスト、大して難しくなかったね。",
+        "english": "Today's test wasn't all that hard, was it?",
+        "vocabulary_slugs": [
+          "v-taishite",
+          "kyou",
+          "tesuto",
+          "muzukashii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tan": {
+    "example_sentences": [
+      {
+        "japanese": "短時間なら、ここに車を止めてもいいですよ。",
+        "english": "If it's just for a short time, you can park your car here.",
+        "vocabulary_slugs": [
+          "v-tan",
+          "jikan",
+          "koko",
+          "kuruma",
+          "tomeru-stop"
+        ]
+      },
+      {
+        "japanese": "母は、短時間でできる料理をたくさん知っている。",
+        "english": "My mother knows lots of dishes you can make in a short time.",
+        "vocabulary_slugs": [
+          "v-tan",
+          "haha",
+          "jikan",
+          "dekiru",
+          "ryouri",
+          "takusan",
+          "shiru"
+        ]
+      },
+      {
+        "japanese": "短時間の散歩でも、体にいいですよ。",
+        "english": "Even a short walk is good for you.",
+        "vocabulary_slugs": [
+          "v-tan",
+          "jikan",
+          "sanpo-suru",
+          "karada",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakubutsu": {
+    "example_sentences": [
+      {
+        "japanese": "学校で、薬物は一度も使ってはいけないと教わった。",
+        "english": "At school we were taught that you must never use drugs, not even once.",
+        "vocabulary_slugs": [
+          "v-yakubutsu",
+          "gakkou-v",
+          "v-ichido",
+          "tsukau",
+          "v-osowaru"
+        ]
+      },
+      {
+        "japanese": "この薬物は、医者しか使うことができません。",
+        "english": "Only doctors can use this drug.",
+        "vocabulary_slugs": [
+          "v-yakubutsu",
+          "kono",
+          "isha",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "空港で、スーツケースの中から薬物が見つかったそうだ。",
+        "english": "I heard that drugs were found inside a suitcase at the airport.",
+        "vocabulary_slugs": [
+          "v-yakubutsu",
+          "kuukou",
+          "v-suutsukeesu",
+          "naka",
+          "mitsukaru"
         ]
       }
     ],
