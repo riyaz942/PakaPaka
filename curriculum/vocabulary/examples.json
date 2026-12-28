@@ -1337,13 +1337,14 @@
         ]
       },
       {
-        "japanese": "浅い皿に魚を並べました。",
-        "english": "I laid the fish out on a shallow plate.",
+        "japanese": "この箱は浅すぎて、靴が入らないね。",
+        "english": "This box is too shallow. The shoes won't fit, will they?",
         "vocabulary_slugs": [
           "asai",
-          "sara",
-          "sakana",
-          "naraberu"
+          "kono",
+          "hako",
+          "kutsu",
+          "hairu-v"
         ]
       },
       {
@@ -1359,9 +1360,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "asatte": {
@@ -8524,15 +8525,15 @@
         ]
       },
       {
-        "japanese": "犬と散歩するときは、いつも林を通って帰ります。",
-        "english": "When I walk the dog, I always go home through the woods.",
+        "japanese": "外は暑いのに、林の中はとても涼しいです。",
+        "english": "It's hot out, but in the woods it's lovely and cool.",
         "vocabulary_slugs": [
-          "inu",
-          "sanpo-suru",
-          "itsumo",
           "hayashi",
-          "tooru",
-          "kaeru-v"
+          "soto",
+          "atsui-hot",
+          "naka",
+          "totemo",
+          "suzushii"
         ]
       },
       {
@@ -8550,9 +8551,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hazukashii": {
@@ -17508,23 +17509,27 @@
   "korosu": {
     "example_sentences": [
       {
-        "japanese": "図書館で声を殺して笑いました。",
-        "english": "I laughed in the library, trying not to make a sound.",
+        "japanese": "この薬は、台所のネズミを殺すために使います。",
+        "english": "This poison is for killing the mice in the kitchen.",
         "vocabulary_slugs": [
-          "toshokan",
-          "koe",
           "korosu",
-          "warau"
+          "kono",
+          "kusuri",
+          "daidokoro",
+          "v-nezumi",
+          "v-tame",
+          "tsukau"
         ]
       },
       {
-        "japanese": "部屋の蚊を殺すまで、寝ることができなかった。",
-        "english": "I couldn't sleep until I'd killed the mosquito in my room.",
+        "japanese": "みんなが寝ていたので、声を殺して泣いた。",
+        "english": "Everyone was asleep, so I cried without making a sound.",
         "vocabulary_slugs": [
-          "heya",
-          "ka-mosquito",
           "korosu",
-          "neru"
+          "minna",
+          "neru",
+          "koe",
+          "naku"
         ]
       },
       {
@@ -17540,9 +17545,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kotae": {
@@ -39512,22 +39517,21 @@
         ]
       },
       {
-        "japanese": "残念な結果でしたが、次の試験のためにまた勉強します。",
-        "english": "The result was disappointing, but I'll study again for the next exam.",
+        "japanese": "雨で花火が中止になって、残念だったね。",
+        "english": "It's a shame the fireworks were canceled because of the rain, isn't it?",
         "vocabulary_slugs": [
           "zannen",
-          "kekka",
-          "tsugi",
-          "shiken",
-          "mata",
-          "benkyou-suru"
+          "ame-v",
+          "hanabi",
+          "v-chuushi",
+          "naru-become"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "zasshi": {
@@ -46144,14 +46148,15 @@
         ]
       },
       {
-        "japanese": "このお茶は、特別なお客さんにだけ出します。",
-        "english": "We only serve this tea to special guests.",
+        "japanese": "このドアは、特別な鍵がないと開きません。",
+        "english": "This door won't open without a special key.",
         "vocabulary_slugs": [
-          "kono",
-          "ocha",
           "tokubetsu",
-          "okyakusan",
-          "dasu"
+          "kono",
+          "doa",
+          "kagi",
+          "v-nai-2",
+          "v-aku-2"
         ]
       },
       {
@@ -46167,9 +46172,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "juuyou": {
@@ -110487,6 +110492,597 @@
           "watashi",
           "daidokoro",
           "neru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ansatsu": {
+    "example_sentences": [
+      {
+        "japanese": "スパイは長官の暗殺を止めるために、会場へ急いだ。",
+        "english": "The spy rushed to the venue to stop the director's assassination.",
+        "vocabulary_slugs": [
+          "v-ansatsu",
+          "v-supai",
+          "v-choukan",
+          "tomeru-stop",
+          "v-tame",
+          "v-kaijou",
+          "isogu"
+        ]
+      },
+      {
+        "japanese": "百年前、この駅の前で有名な議員が暗殺されました。",
+        "english": "A hundred years ago, a famous politician was assassinated in front of this station.",
+        "vocabulary_slugs": [
+          "v-ansatsu",
+          "hyaku-v",
+          "nen-year",
+          "mae",
+          "kono",
+          "eki",
+          "yuumei",
+          "v-giin",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "祖父によると、うちの先祖は暗殺されたそうだ。",
+        "english": "According to my grandfather, one of our ancestors was assassinated.",
+        "vocabulary_slugs": [
+          "v-ansatsu",
+          "sofu",
+          "uchi",
+          "v-senzo",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitogoroshi": {
+    "example_sentences": [
+      {
+        "japanese": "「この人殺し！」と女優が大きな声で言った。",
+        "english": "\"You murderer!\" the actress said in a loud voice.",
+        "vocabulary_slugs": [
+          "v-hitogoroshi",
+          "kono",
+          "v-joyuu",
+          "v-ookina",
+          "koe",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "人殺しをした人が、まだこの町にいるかもしれない。",
+        "english": "The person who committed the murder might still be in this town.",
+        "vocabulary_slugs": [
+          "v-hitogoroshi",
+          "suru",
+          "hito",
+          "mada",
+          "kono",
+          "machi-v",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "お金のために人殺しをする人の気持ちは、全然分からない。",
+        "english": "I can't understand at all how someone could commit murder for money.",
+        "vocabulary_slugs": [
+          "v-hitogoroshi",
+          "okane",
+          "v-tame",
+          "suru",
+          "hito",
+          "kimochi",
+          "zenzen",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikinokoru": {
+    "example_sentences": [
+      {
+        "japanese": "大きなスーパーができたのに、あの八百屋は生き残った。",
+        "english": "A big supermarket opened, but that greengrocer survived.",
+        "vocabulary_slugs": [
+          "v-ikinokoru",
+          "v-ookina",
+          "suupaa",
+          "dekiru",
+          "ano",
+          "v-yaoya"
+        ]
+      },
+      {
+        "japanese": "寒い冬を生き残るために、動物は秋にたくさん食べます。",
+        "english": "To survive the cold winter, animals eat a lot in autumn.",
+        "vocabulary_slugs": [
+          "v-ikinokoru",
+          "samui",
+          "fuyu",
+          "v-tame",
+          "doubutsu",
+          "aki",
+          "takusan",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "ゾンビのゲームで、最後まで生き残ったのは祖母だった。",
+        "english": "In the zombie game, the one who survived to the end was my grandmother.",
+        "vocabulary_slugs": [
+          "v-ikinokoru",
+          "v-zonbi",
+          "geemu",
+          "saigo",
+          "sobo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jisatsu": {
+    "example_sentences": [
+      {
+        "japanese": "自殺を考えている人のために、無料の電話番号があります。",
+        "english": "There is a free phone number for people who are thinking about suicide.",
+        "vocabulary_slugs": [
+          "v-jisatsu",
+          "kangaeru",
+          "hito",
+          "v-tame",
+          "v-muryou",
+          "denwabangou",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "ゆっくり話を聞けば、友達の自殺を止められるかもしれない。",
+        "english": "If you take the time to listen, you might be able to prevent a friend's suicide.",
+        "vocabulary_slugs": [
+          "v-jisatsu",
+          "yukkuri",
+          "hanashi",
+          "kiku-v",
+          "tomodachi",
+          "tomeru-stop"
+        ]
+      },
+      {
+        "japanese": "学校で自殺についての授業があって、みんな真面目に聞いた。",
+        "english": "We had a class about suicide at school, and everyone listened seriously.",
+        "vocabulary_slugs": [
+          "v-jisatsu",
+          "gakkou-v",
+          "jugyou",
+          "aru",
+          "minna",
+          "majime",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koroshi": {
+    "example_sentences": [
+      {
+        "japanese": "警部、これは自殺ではなく、殺しだと思います。",
+        "english": "Inspector, I don't think this is a suicide. I think it's murder.",
+        "vocabulary_slugs": [
+          "v-koroshi",
+          "v-keibu",
+          "kore",
+          "v-jisatsu",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "「殺しは私の仕事ではない」と医者は静かに言った。",
+        "english": "\"Killing is not my job,\" the doctor said quietly.",
+        "vocabulary_slugs": [
+          "v-koroshi",
+          "watashi",
+          "shigoto",
+          "isha",
+          "shizuka",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "この映画は殺しの場面が多すぎて、妹には見せられない。",
+        "english": "This movie has too many killing scenes for me to show it to my little sister.",
+        "vocabulary_slugs": [
+          "v-koroshi",
+          "kono",
+          "eiga",
+          "v-bamen",
+          "ooi",
+          "imouto",
+          "miseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koroshiya": {
+    "example_sentences": [
+      {
+        "japanese": "隣の優しいおじいさんは、殺し屋だったらしい。",
+        "english": "Apparently the kind old man next door used to be a hitman.",
+        "vocabulary_slugs": [
+          "v-koroshiya",
+          "tonari",
+          "yasashii-n4",
+          "ojiisan"
+        ]
+      },
+      {
+        "japanese": "殺し屋は、なぜいつも黒い服を着ているの？",
+        "english": "Why do hitmen always wear black?",
+        "vocabulary_slugs": [
+          "v-koroshiya",
+          "naze",
+          "itsumo",
+          "kuroi",
+          "fuku",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "その殺し屋は、仕事の後で同じ店のラーメンを食べる。",
+        "english": "After every job, the hitman eats ramen at the same shop.",
+        "vocabulary_slugs": [
+          "v-koroshiya",
+          "sono",
+          "shigoto",
+          "v-ato",
+          "onaji",
+          "mise",
+          "raamen",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nokori": {
+    "example_sentences": [
+      {
+        "japanese": "残りのご飯で、おにぎりを作りました。",
+        "english": "I made rice balls with the leftover rice.",
+        "vocabulary_slugs": [
+          "v-nokori",
+          "gohan",
+          "v-onigiri",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "夏休みは残り三日なのに、宿題が全然終わっていない。",
+        "english": "There are only three days of summer vacation left, but my homework is nowhere near done.",
+        "vocabulary_slugs": [
+          "v-nokori",
+          "v-natsuyasumi",
+          "mikka",
+          "shukudai",
+          "zenzen",
+          "owaru"
+        ]
+      },
+      {
+        "japanese": "半分は今払って、残りは来月払います。",
+        "english": "I'll pay half now and the rest next month.",
+        "vocabulary_slugs": [
+          "v-nokori",
+          "hanbun",
+          "ima",
+          "harau",
+          "raigetsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nokosu": {
+    "example_sentences": [
+      {
+        "japanese": "弟はいつも野菜を残して、母に叱られます。",
+        "english": "My little brother always leaves his vegetables and gets scolded by our mom.",
+        "vocabulary_slugs": [
+          "v-nokosu",
+          "otouto",
+          "itsumo",
+          "yasai",
+          "haha",
+          "shikaru"
+        ]
+      },
+      {
+        "japanese": "父は短い手紙を残して、朝早く出かけた。",
+        "english": "My father left a short letter and went out early in the morning.",
+        "vocabulary_slugs": [
+          "v-nokosu",
+          "chichi",
+          "mijikai",
+          "tegami",
+          "asa",
+          "hayai-early",
+          "dekakeru"
+        ]
+      },
+      {
+        "japanese": "祖母が残した着物を、姉が大切に着ています。",
+        "english": "My older sister takes good care of the kimono our grandmother left behind, and wears it.",
+        "vocabulary_slugs": [
+          "v-nokosu",
+          "sobo",
+          "v-kimono",
+          "ane",
+          "taisetsu",
+          "kiru-wear"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-satsujin": {
+    "example_sentences": [
+      {
+        "japanese": "この町で殺人があったと、ニュースで聞きました。",
+        "english": "I heard on the news that there was a murder in this town.",
+        "vocabulary_slugs": [
+          "v-satsujin",
+          "kono",
+          "machi-v",
+          "aru",
+          "nyuusu",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "あの作家の物語には、いつも殺人が出てくる。",
+        "english": "There's always a murder in that author's stories.",
+        "vocabulary_slugs": [
+          "v-satsujin",
+          "ano",
+          "v-sakka",
+          "v-monogatari",
+          "itsumo",
+          "deru-v",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "警官は、殺人があった部屋の写真を撮りました。",
+        "english": "The police officer took photos of the room where the murder happened.",
+        "vocabulary_slugs": [
+          "v-satsujin",
+          "keikan",
+          "aru",
+          "heya",
+          "shashin",
+          "v-toru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-satsujinsha": {
+    "example_sentences": [
+      {
+        "japanese": "最後のページまで、誰が殺人者か分からなかった。",
+        "english": "I couldn't tell who the killer was until the very last page.",
+        "vocabulary_slugs": [
+          "v-satsujinsha",
+          "saigo",
+          "v-peeji",
+          "dare",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "その殺人者は若い医者で、町の人に信頼されていた。",
+        "english": "The killer was a young doctor, and the people of the town trusted him.",
+        "vocabulary_slugs": [
+          "v-satsujinsha",
+          "sono",
+          "wakai",
+          "isha",
+          "machi-v",
+          "hito",
+          "v-shinrai",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "殺人者の母親は、毎週息子に手紙を書いている。",
+        "english": "The killer's mother writes her son a letter every week.",
+        "vocabulary_slugs": [
+          "v-satsujinsha",
+          "v-hahaoya",
+          "maishuu",
+          "musuko",
+          "tegami",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tokkyuu": {
+    "example_sentences": [
+      {
+        "japanese": "特急に乗れば、港まで一時間で着きます。",
+        "english": "If you take the limited express, you'll get to the port in an hour.",
+        "vocabulary_slugs": [
+          "v-tokkyuu",
+          "noru",
+          "v-minato",
+          "ichi-v",
+          "jikan",
+          "v-tsuku-2"
+        ]
+      },
+      {
+        "japanese": "すみません、この切符で特急に乗れますか。",
+        "english": "Excuse me, can I ride the limited express with this ticket?",
+        "vocabulary_slugs": [
+          "v-tokkyuu",
+          "sumimasen",
+          "kono",
+          "kippu",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "特急の窓から、雪の山が見えた。",
+        "english": "I could see snowy mountains from the window of the limited express.",
+        "vocabulary_slugs": [
+          "v-tokkyuu",
+          "mado",
+          "yuki",
+          "yama-v",
+          "mieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tokuchou-2": {
+    "example_sentences": [
+      {
+        "japanese": "このかばんは、軽くて丈夫なのが特長です。",
+        "english": "This bag's strong points are that it's light and sturdy.",
+        "vocabulary_slugs": [
+          "v-tokuchou-2",
+          "kono",
+          "kaban",
+          "karui",
+          "v-joubu-2"
+        ]
+      },
+      {
+        "japanese": "店員は、新しいスマホの特長を一つずつ教えてくれた。",
+        "english": "The clerk told me the new smartphone's strong points one by one.",
+        "vocabulary_slugs": [
+          "v-tokuchou-2",
+          "ten-in",
+          "atarashii-adj",
+          "v-sumaho",
+          "hitotsu",
+          "v-zutsu",
+          "oshieru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "この旅館の特長は、駅から近いことだけだ。",
+        "english": "This inn's only strong point is that it's close to the station.",
+        "vocabulary_slugs": [
+          "v-tokuchou-2",
+          "kono",
+          "ryokan",
+          "eki",
+          "chikai",
+          "koto"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yaru-2": {
+    "example_sentences": [
+      {
+        "japanese": "ボス、車が壊れて、まだあいつを殺っていません。",
+        "english": "Boss, the car broke down, so we haven't bumped him off yet.",
+        "vocabulary_slugs": [
+          "v-yaru-2",
+          "v-bosu",
+          "kuruma",
+          "kowareru",
+          "mada",
+          "v-aitsu"
+        ]
+      },
+      {
+        "japanese": "「今夜、あいつを殺る」と男は小さい声で言った。",
+        "english": "\"Tonight, I take him out,\" the man said in a low voice.",
+        "vocabulary_slugs": [
+          "v-yaru-2",
+          "v-konya",
+          "v-aitsu",
+          "v-otoko",
+          "chiisai",
+          "koe",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "先に殺らなければ、僕たちが殺られるよ。",
+        "english": "If we don't kill them first, we'll be the ones who get killed.",
+        "vocabulary_slugs": [
+          "v-yaru-2",
+          "v-sakini",
+          "v-bokutachi"
         ]
       }
     ],
