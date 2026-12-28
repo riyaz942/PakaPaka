@@ -3554,14 +3554,13 @@
         ]
       },
       {
-        "japanese": "兄はいつも一番安いものを注文する。",
-        "english": "My older brother always orders the cheapest thing.",
+        "japanese": "英語が分からなかったので、写真を見せて注文した。",
+        "english": "I didn't understand the English, so I showed them a photo to order.",
         "vocabulary_slugs": [
-          "ani",
-          "itsumo",
-          "ichiban",
-          "yasui-adj",
-          "mono",
+          "eigo",
+          "wakaru",
+          "shashin",
+          "miseru",
           "chuumon-suru"
         ]
       },
@@ -3577,9 +3576,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dai-counter": {
@@ -10158,21 +10157,21 @@
         ]
       },
       {
-        "japanese": "来月から法律が変わるので、会社は準備しています。",
-        "english": "The law changes next month, so the company is getting ready.",
+        "japanese": "新しい法律について、テレビで知事が話していました。",
+        "english": "The governor was on TV talking about a new law.",
         "vocabulary_slugs": [
-          "raigetsu",
+          "atarashii-adj",
           "houritsu",
-          "kawaru",
-          "kaisha",
-          "junbi-suru"
+          "terebi",
+          "v-chiji",
+          "hanasu-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hyaku-v": {
@@ -37428,15 +37427,16 @@
         ]
       },
       {
-        "japanese": "山の上で、湖の水を沸かして飲みました。",
-        "english": "Up on the mountain, we boiled lake water and drank it.",
+        "japanese": "母が水を沸かしている間に、私は野菜を洗った。",
+        "english": "While my mother was boiling water, I washed the vegetables.",
         "vocabulary_slugs": [
-          "yama-v",
-          "ue",
-          "mizuumi",
+          "haha",
           "mizu",
           "wakasu",
-          "nomu-v"
+          "aida",
+          "watashi",
+          "yasai",
+          "arau"
         ]
       },
       {
@@ -37454,9 +37454,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "waku": {
@@ -46725,27 +46725,27 @@
   "houhou": {
     "example_sentences": [
       {
-        "japanese": "漢字を覚えるいい方法を先生に聞きました。",
-        "english": "I asked my teacher for a good way to memorize kanji.",
+        "japanese": "彼女と仲直りする方法を、姉が教えてくれた。",
+        "english": "My older sister told me how to make up with my girlfriend.",
         "vocabulary_slugs": [
-          "kanji-word",
-          "oboeru",
-          "ii",
+          "kanojo",
+          "v-nakanaori",
           "houhou",
-          "sensei",
-          "kiku-v"
+          "ane",
+          "oshieru",
+          "kureru"
         ]
       },
       {
-        "japanese": "パソコンが壊れたので、直す方法をインターネットで探した。",
-        "english": "My computer broke, so I looked online for a way to fix it.",
+        "japanese": "この箱を開ける方法が、まだ分からない。",
+        "english": "I still don't know how to open this box.",
         "vocabulary_slugs": [
-          "pasokon",
-          "kowareru",
-          "naosu",
+          "kono",
+          "hako",
+          "akeru",
           "houhou",
-          "intaanetto",
-          "sagasu"
+          "mada",
+          "wakaru"
         ]
       },
       {
@@ -46760,9 +46760,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "jouken": {
@@ -47643,21 +47643,22 @@
         ]
       },
       {
-        "japanese": "夫は健康に注意して、毎朝走っている。",
-        "english": "My husband takes care of his health and runs every morning.",
+        "japanese": "ナイフを洗うときは、手を切らないように注意している。",
+        "english": "When I wash knives, I'm careful not to cut my hand.",
         "vocabulary_slugs": [
-          "otto",
-          "kenkou",
-          "chuui-suru",
-          "maiasa",
-          "hashiru"
+          "naifu",
+          "arau",
+          "v-toki",
+          "te-v",
+          "kiru-cut",
+          "chuui-suru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kiroku": {
@@ -109908,6 +109909,584 @@
           "hashi-bridge",
           "v-dekiagaru",
           "v-sue"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bunpou": {
+    "example_sentences": [
+      {
+        "japanese": "文法は分かるのに、会話になると何も言えない。",
+        "english": "I understand the grammar, but when it comes to conversation, I can't say a thing.",
+        "vocabulary_slugs": [
+          "v-bunpou",
+          "wakaru",
+          "v-kaiwa",
+          "naru-become",
+          "nani-mo",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "文法が変でも、弟の手紙は面白い。",
+        "english": "Even with its strange grammar, my little brother's letter is fun to read.",
+        "vocabulary_slugs": [
+          "v-bunpou",
+          "v-hen-2",
+          "otouto",
+          "tegami",
+          "omoshiroi"
+        ]
+      },
+      {
+        "japanese": "すみません、この文法をもう一度教えてください。",
+        "english": "Excuse me, could you teach me this grammar point one more time?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "v-bunpou",
+          "v-mouichido",
+          "oshieru",
+          "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chuu-2": {
+    "example_sentences": [
+      {
+        "japanese": "難しい言葉には、ページの下に注があります。",
+        "english": "For difficult words, there are notes at the bottom of the page.",
+        "vocabulary_slugs": [
+          "muzukashii",
+          "kotoba",
+          "v-peeji",
+          "shita-v",
+          "v-chuu-2",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "注を読んだら、この歌の意味が分かった。",
+        "english": "Once I read the note, I understood what this song means.",
+        "vocabulary_slugs": [
+          "v-chuu-2",
+          "yomu",
+          "kono",
+          "uta",
+          "imi",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "レポートが短すぎたので、注を増やした。",
+        "english": "My report was too short, so I added more notes.",
+        "vocabulary_slugs": [
+          "v-repooto",
+          "mijikai",
+          "v-chuu-2",
+          "fuyasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chuumoku": {
+    "example_sentences": [
+      {
+        "japanese": "真っ赤なドレスの女優が、会場の注目を浴びた。",
+        "english": "The actress in the bright red dress drew the attention of the whole hall.",
+        "vocabulary_slugs": [
+          "v-makka",
+          "v-doresu",
+          "v-joyuu",
+          "v-kaijou",
+          "v-chuumoku",
+          "v-abiru"
+        ]
+      },
+      {
+        "japanese": "この小さな村は、おいしい水で注目されている。",
+        "english": "This little village is getting attention for its delicious water.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-chiisana",
+          "v-mura",
+          "oishii",
+          "mizu",
+          "v-chuumoku"
+        ]
+      },
+      {
+        "japanese": "では、写真の左の男に注目してください。",
+        "english": "Now, please look closely at the man on the left of the photo.",
+        "vocabulary_slugs": [
+          "v-deha",
+          "shashin",
+          "hidari-v",
+          "v-otoko",
+          "v-chuumoku",
+          "v-kudasai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-haku-5": {
+    "example_sentences": [
+      {
+        "japanese": "海の近くの旅館に二泊して、毎日泳いだ。",
+        "english": "I stayed two nights at an inn near the sea and swam every day.",
+        "vocabulary_slugs": [
+          "umi",
+          "chikaku",
+          "ryokan",
+          "ni-v",
+          "v-haku-5",
+          "mainichi",
+          "oyogu"
+        ]
+      },
+      {
+        "japanese": "もう一泊したかったのに、父が帰ると言った。",
+        "english": "I wanted to stay one more night, but my father said we were going home.",
+        "vocabulary_slugs": [
+          "mou",
+          "ichi-v",
+          "v-haku-5",
+          "chichi",
+          "kaeru-v",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "一泊だけなら、小さいかばんで大丈夫ですよ。",
+        "english": "If it's just one night, a small bag will be fine.",
+        "vocabulary_slugs": [
+          "ichi-v",
+          "v-haku-5",
+          "chiisai",
+          "kaban",
+          "daijoubu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hou-3": {
+    "example_sentences": [
+      {
+        "japanese": "法の前では、社長も店員も同じです。",
+        "english": "Before the law, a company president and a store clerk are the same.",
+        "vocabulary_slugs": [
+          "v-hou-3",
+          "mae",
+          "shachou",
+          "ten-in",
+          "onaji"
+        ]
+      },
+      {
+        "japanese": "古い法が、今の社会に合わなくなってきた。",
+        "english": "The old law no longer fits today's society.",
+        "vocabulary_slugs": [
+          "furui-adj",
+          "v-hou-3",
+          "ima",
+          "shakai",
+          "v-au"
+        ]
+      },
+      {
+        "japanese": "人を助けるための法が、人を困らせている。",
+        "english": "A law meant to help people is causing them trouble.",
+        "vocabulary_slugs": [
+          "hito",
+          "tasukeru",
+          "v-tame",
+          "v-hou-3",
+          "komaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ihou": {
+    "example_sentences": [
+      {
+        "japanese": "他人の手紙を開けるのは違法ですよ。",
+        "english": "It's illegal to open other people's letters, you know.",
+        "vocabulary_slugs": [
+          "v-tanin",
+          "tegami",
+          "akeru",
+          "v-ihou"
+        ]
+      },
+      {
+        "japanese": "違法な仕事だと気づいて、その日に辞めた。",
+        "english": "I realized the work was illegal and quit that same day.",
+        "vocabulary_slugs": [
+          "v-ihou",
+          "shigoto",
+          "v-kizuku",
+          "v-sonohi",
+          "v-yameru-2"
+        ]
+      },
+      {
+        "japanese": "外国で買った薬が、日本では違法になる場合があります。",
+        "english": "Medicine you bought abroad can sometimes be illegal in Japan.",
+        "vocabulary_slugs": [
+          "gaikoku",
+          "kau-v",
+          "kusuri",
+          "nihon",
+          "v-ihou",
+          "naru-become",
+          "baai",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kekkou-2": {
+    "example_sentences": [
+      {
+        "japanese": "父は熱があるのに、山に登る計画を決行した。",
+        "english": "My father had a fever, but he went ahead with his plan to climb the mountain.",
+        "vocabulary_slugs": [
+          "chichi",
+          "netsu",
+          "aru",
+          "yama-v",
+          "noboru",
+          "keikaku",
+          "v-kekkou-2"
+        ]
+      },
+      {
+        "japanese": "客が三人しか来なくても、コンサートは決行します。",
+        "english": "Even if only three people come, the concert will go ahead.",
+        "vocabulary_slugs": [
+          "kyaku",
+          "san-v",
+          "nin-counter",
+          "kuru-v",
+          "v-konsaato",
+          "v-kekkou-2"
+        ]
+      },
+      {
+        "japanese": "決行の前に、みんなの時計を合わせましょう。",
+        "english": "Before we carry out the plan, let's set everyone's watches to the same time.",
+        "vocabulary_slugs": [
+          "v-kekkou-2",
+          "mae",
+          "minna",
+          "tokei",
+          "v-awaseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-naosu": {
+    "example_sentences": [
+      {
+        "japanese": "動物の病気を治す医者になりたい。",
+        "english": "I want to become a doctor who cures sick animals.",
+        "vocabulary_slugs": [
+          "doubutsu",
+          "byouki",
+          "v-naosu",
+          "isha",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "早く足を治して、また一緒にテニスをしましょう。",
+        "english": "Get your leg better soon, and let's play tennis together again.",
+        "vocabulary_slugs": [
+          "hayai-early",
+          "ashi-v",
+          "v-naosu",
+          "mata",
+          "v-issho",
+          "tenisu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "悪い歯を治したので、やっと甘いケーキが食べられる。",
+        "english": "I got my bad tooth treated, so I can finally eat sweet cake.",
+        "vocabulary_slugs": [
+          "warui",
+          "ha-tooth",
+          "v-naosu",
+          "v-yatto",
+          "amai",
+          "keeki",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-osameru-2": {
+    "example_sentences": [
+      {
+        "japanese": "父が死んだ後で、娘がその土地を治めた。",
+        "english": "After her father died, the daughter ruled the land.",
+        "vocabulary_slugs": [
+          "chichi",
+          "shinu",
+          "v-ato",
+          "musume",
+          "sono",
+          "v-tochi",
+          "v-osameru-2"
+        ]
+      },
+      {
+        "japanese": "国を治める人も、家では茶碗を洗う。",
+        "english": "Even a person who rules a country washes the dishes at home.",
+        "vocabulary_slugs": [
+          "v-kuni",
+          "v-osameru-2",
+          "hito",
+          "ie",
+          "chawan",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "力だけで人々を治めることはできない。",
+        "english": "You can't rule people by force alone.",
+        "vocabulary_slugs": [
+          "chikara-v",
+          "v-hitobito",
+          "v-osameru-2",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sahou": {
+    "example_sentences": [
+      {
+        "japanese": "お茶の作法を習うために、毎週祖母の家に行く。",
+        "english": "I go to my grandmother's house every week to learn tea etiquette.",
+        "vocabulary_slugs": [
+          "ocha",
+          "v-sahou",
+          "naru",
+          "v-tame",
+          "maishuu",
+          "sobo",
+          "ie",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "食事の作法が悪いと、祖父に叱られる。",
+        "english": "If my table manners are bad, my grandfather scolds me.",
+        "vocabulary_slugs": [
+          "shokuji",
+          "v-sahou",
+          "warui",
+          "sofu",
+          "shikaru"
+        ]
+      },
+      {
+        "japanese": "教会の作法を知らないので、隣の人を見ながら座った。",
+        "english": "I don't know church etiquette, so I watched the person next to me and sat down when they did.",
+        "vocabulary_slugs": [
+          "v-kyoukai-2",
+          "v-sahou",
+          "shiru",
+          "tonari",
+          "hito",
+          "miru-v",
+          "suwaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shukuhaku": {
+    "example_sentences": [
+      {
+        "japanese": "この旅館は、ペットも宿泊できます。",
+        "english": "Pets can stay at this inn too.",
+        "vocabulary_slugs": [
+          "kono",
+          "ryokan",
+          "v-petto",
+          "v-shukuhaku",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "宿泊する人は、ここに名前と住所を書いてください。",
+        "english": "If you are staying overnight, please write your name and address here.",
+        "vocabulary_slugs": [
+          "v-shukuhaku",
+          "hito",
+          "koko",
+          "namae",
+          "juusho",
+          "kaku",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "会社が宿泊の料金を払ってくれるそうだ。",
+        "english": "I hear the company will pay for our lodging.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "v-shukuhaku",
+          "v-ryoukin",
+          "harau",
+          "kureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sosogu": {
+    "example_sentences": [
+      {
+        "japanese": "店員がカップに熱いコーヒーを注いでくれた。",
+        "english": "The server poured hot coffee into my cup.",
+        "vocabulary_slugs": [
+          "ten-in",
+          "v-kappu",
+          "atsui-obj",
+          "koohii",
+          "v-sosogu",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "父は古い車に、時間とお金を注いでいる。",
+        "english": "My father pours his time and money into an old car.",
+        "vocabulary_slugs": [
+          "chichi",
+          "furui-adj",
+          "kuruma",
+          "jikan",
+          "okane",
+          "v-sosogu"
+        ]
+      },
+      {
+        "japanese": "ワインを注ぎすぎて、テーブルを汚してしまった。",
+        "english": "I poured too much wine and made a mess of the table.",
+        "vocabulary_slugs": [
+          "wain",
+          "v-sosogu",
+          "teeburu",
+          "v-yogosu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tomeru": {
+    "example_sentences": [
+      {
+        "japanese": "雪で帰れなくなった友達を、家に泊めてあげた。",
+        "english": "My friend couldn't get home because of the snow, so I let them stay at my place.",
+        "vocabulary_slugs": [
+          "yuki",
+          "kaeru-v",
+          "tomodachi",
+          "ie",
+          "v-tomeru",
+          "ageru"
+        ]
+      },
+      {
+        "japanese": "今晩だけ、君の部屋に泊めてくれない？",
+        "english": "Could you let me stay in your room, just for tonight?",
+        "vocabulary_slugs": [
+          "v-konban",
+          "kimi",
+          "heya",
+          "v-tomeru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "家が狭いので、客を泊めるとき、私は台所で寝る。",
+        "english": "Our house is small, so when we put up a guest, I sleep in the kitchen.",
+        "vocabulary_slugs": [
+          "ie",
+          "semai",
+          "kyaku",
+          "v-tomeru",
+          "v-toki",
+          "watashi",
+          "daidokoro",
+          "neru"
         ]
       }
     ],
