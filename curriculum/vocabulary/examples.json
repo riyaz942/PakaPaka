@@ -41551,13 +41551,16 @@
   "gamen": {
     "example_sentences": [
       {
-        "japanese": "携帯を落として、画面が壊れてしまいました。",
-        "english": "I dropped my phone and broke the screen.",
+        "japanese": "このボタンを押すと、画面の言葉が日本語に変わります。",
+        "english": "When you press this button, the words on the screen change to Japanese.",
         "vocabulary_slugs": [
-          "keitai",
-          "otosu",
+          "kono",
+          "v-botan",
+          "v-osu-2",
           "gamen",
-          "kowareru"
+          "kotoba",
+          "nihongo",
+          "kawaru"
         ]
       },
       {
@@ -41586,9 +41589,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "sofuto": {
@@ -118610,6 +118613,802 @@
           "tomodachi",
           "v-hakaru-2",
           "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-intai": {
+    "example_sentences": [
+      {
+        "japanese": "父は引退してから、毎日庭で野菜を育てている。",
+        "english": "Since he retired, my father has been growing vegetables in the garden every day.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-intai",
+          "mainichi",
+          "niwa",
+          "yasai",
+          "sodateru"
+        ]
+      },
+      {
+        "japanese": "その歌手は、今年の冬に引退するそうです。",
+        "english": "I hear that singer is going to retire this winter.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-kashu",
+          "kotoshi",
+          "fuyu",
+          "v-intai"
+        ]
+      },
+      {
+        "japanese": "引退の前に、社長は社員全員に手紙を書いた。",
+        "english": "Before retiring, the company president wrote a letter to every employee.",
+        "vocabulary_slugs": [
+          "v-intai",
+          "mae",
+          "shachou",
+          "shain",
+          "v-zenin",
+          "tegami",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iutoori": {
+    "example_sentences": [
+      {
+        "japanese": "医者の言う通りに薬を飲んだら、すぐ元気になった。",
+        "english": "I took the medicine just as the doctor said, and I got better right away.",
+        "vocabulary_slugs": [
+          "isha",
+          "v-iutoori",
+          "kusuri",
+          "nomu-v",
+          "sugu",
+          "genki",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "母の言う通り、もっと早く起きればよかった。",
+        "english": "It's just as my mother says: I should have gotten up earlier.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-iutoori",
+          "motto",
+          "hayai-early",
+          "okiru",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "店員の言う通りに歩いたのに、駅に着かない。",
+        "english": "I walked the way the shop clerk told me to, but I'm still not at the station.",
+        "vocabulary_slugs": [
+          "ten-in",
+          "v-iutoori",
+          "aruku",
+          "eki",
+          "v-tsuku-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jitai-2": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんが生まれたばかりなので、海外の仕事を辞退しました。",
+        "english": "Our baby was just born, so I turned down a job overseas.",
+        "vocabulary_slugs": [
+          "akachan",
+          "umareru",
+          "v-kaigai",
+          "shigoto",
+          "v-jitai-2"
+        ]
+      },
+      {
+        "japanese": "彼女は、部長になる話を辞退したらしい。",
+        "english": "Apparently she turned down the offer to become department manager.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "buchou",
+          "naru-become",
+          "hanashi",
+          "v-jitai-2"
+        ]
+      },
+      {
+        "japanese": "パーティーへの参加を辞退する場合は、メールで知らせてください。",
+        "english": "If you are unable to attend the party, please let us know by email.",
+        "vocabulary_slugs": [
+          "v-paatii",
+          "sanka-suru",
+          "v-jitai-2",
+          "baai",
+          "meeru",
+          "shiraseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koutsuu": {
+    "example_sentences": [
+      {
+        "japanese": "この町は交通が便利なので、車がなくても大丈夫です。",
+        "english": "This town has good public transportation, so you'll be fine without a car.",
+        "vocabulary_slugs": [
+          "kono",
+          "machi-v",
+          "v-koutsuu",
+          "benri",
+          "kuruma",
+          "v-nai-2",
+          "daijoubu"
+        ]
+      },
+      {
+        "japanese": "雪のため、朝から交通が止まっています。",
+        "english": "Traffic has been at a standstill since this morning because of the snow.",
+        "vocabulary_slugs": [
+          "yuki",
+          "asa",
+          "v-koutsuu",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "学校の前で、先生が子供たちに交通のルールを教えている。",
+        "english": "In front of the school, a teacher is teaching the children the rules of the road.",
+        "vocabulary_slugs": [
+          "gakkou-v",
+          "mae",
+          "sensei",
+          "v-kodomotachi",
+          "v-koutsuu",
+          "v-ruuru",
+          "oshieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-minogasu": {
+    "example_sentences": [
+      {
+        "japanese": "友達がテレビに出たのに、見逃してしまった。",
+        "english": "My friend was on TV, but I missed it.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "terebi",
+          "deru-v",
+          "v-minogasu"
+        ]
+      },
+      {
+        "japanese": "夜は暗くて、駅の入口を見逃しやすいです。",
+        "english": "It's dark at night, so it's easy to miss the station entrance.",
+        "vocabulary_slugs": [
+          "yoru",
+          "kurai",
+          "eki",
+          "iriguchi",
+          "v-minogasu"
+        ]
+      },
+      {
+        "japanese": "先生は、どんな間違いも見逃さない。",
+        "english": "Our teacher never misses a single mistake.",
+        "vocabulary_slugs": [
+          "sensei",
+          "donna",
+          "v-machigai",
+          "v-minogasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mukae": {
+    "example_sentences": [
+      {
+        "japanese": "荷物が多いなら、駅まで迎えに行くよ。",
+        "english": "If you have a lot of luggage, I'll come and meet you at the station.",
+        "vocabulary_slugs": [
+          "nimotsu",
+          "ooi",
+          "eki",
+          "v-mukae",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "今日は子供の迎えがあるので、残業できません。",
+        "english": "I have to pick up my child today, so I can't work overtime.",
+        "vocabulary_slugs": [
+          "kyou",
+          "kodomo-v",
+          "v-mukae",
+          "aru",
+          "zangyou",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "空港を出ると、ホテルから迎えの車が来ていた。",
+        "english": "When I came out of the airport, a car from the hotel was there to pick me up.",
+        "vocabulary_slugs": [
+          "kuukou",
+          "deru-v",
+          "hoteru",
+          "v-mukae",
+          "kuruma",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nigasu": {
+    "example_sentences": [
+      {
+        "japanese": "小さい魚は、川に逃がすことにしています。",
+        "english": "I make it a rule to let small fish go back into the river.",
+        "vocabulary_slugs": [
+          "chiisai",
+          "sakana",
+          "kawa-v",
+          "v-nigasu"
+        ]
+      },
+      {
+        "japanese": "部屋に入ってきた虫を、窓から外に逃がした。",
+        "english": "I let the bug that had come into my room out through the window.",
+        "vocabulary_slugs": [
+          "heya",
+          "hairu-v",
+          "mushi",
+          "mado",
+          "soto",
+          "v-nigasu"
+        ]
+      },
+      {
+        "japanese": "このチャンスを逃がしたら、もう次はないかもしれない。",
+        "english": "If I let this chance slip away, there might not be another one.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-chansu",
+          "v-nigasu",
+          "mou",
+          "tsugi",
+          "v-nai-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nigedasu": {
+    "example_sentences": [
+      {
+        "japanese": "私の犬は、シャワーの音を聞くと逃げ出す。",
+        "english": "My dog runs away when he hears the shower.",
+        "vocabulary_slugs": [
+          "watashi",
+          "inu",
+          "v-shawaa",
+          "v-oto",
+          "kiku-v",
+          "v-nigedasu"
+        ]
+      },
+      {
+        "japanese": "動物園から猿が逃げ出したというニュースを見た。",
+        "english": "I saw on the news that a monkey had escaped from the zoo.",
+        "vocabulary_slugs": [
+          "v-doubutsuen",
+          "saru",
+          "v-nigedasu",
+          "nyuusu",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "仕事が多すぎて、会社から逃げ出したくなった。",
+        "english": "I had so much work that I wanted to run away from the office.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "ooi",
+          "kaisha",
+          "v-nigedasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nigete": {
+    "example_sentences": [
+      {
+        "japanese": "火事だ！早く外に逃げて！",
+        "english": "Fire! Get outside, quick!",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "hayai-early",
+          "soto",
+          "v-nigete"
+        ]
+      },
+      {
+        "japanese": "ドアを開けたら、黒い猫が逃げてしまいました。",
+        "english": "When I opened the door, the black cat ran away.",
+        "vocabulary_slugs": [
+          "doa",
+          "akeru",
+          "kuroi",
+          "neko",
+          "v-nigete"
+        ]
+      },
+      {
+        "japanese": "山で熊に会ったとき、走って逃げてはいけません。",
+        "english": "If you meet a bear in the mountains, you must not run away.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "kuma",
+          "au",
+          "v-toki",
+          "hashiru",
+          "v-nigete"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oidasu": {
+    "example_sentences": [
+      {
+        "japanese": "掃除するとき、母はみんなを部屋から追い出します。",
+        "english": "When my mother cleans, she kicks everyone out of the room.",
+        "vocabulary_slugs": [
+          "souji-suru",
+          "v-toki",
+          "haha",
+          "minna",
+          "heya",
+          "v-oidasu"
+        ]
+      },
+      {
+        "japanese": "猫をベッドから追い出したのに、朝、また隣で寝ていた。",
+        "english": "I kicked the cat off the bed, but in the morning it was sleeping next to me again.",
+        "vocabulary_slugs": [
+          "neko",
+          "beddo",
+          "v-oidasu",
+          "asa",
+          "mata",
+          "tonari",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "図書館で歌を歌ったら、追い出されてしまいました。",
+        "english": "I sang a song in the library and got thrown out.",
+        "vocabulary_slugs": [
+          "toshokan",
+          "uta",
+          "utau",
+          "v-oidasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oitsuku": {
+    "example_sentences": [
+      {
+        "japanese": "先に行っていいよ。すぐ追いつくから。",
+        "english": "You can go on ahead. I'll catch up soon.",
+        "vocabulary_slugs": [
+          "v-sakini",
+          "iku-v",
+          "ii",
+          "sugu",
+          "v-oitsuku"
+        ]
+      },
+      {
+        "japanese": "一週間休んだので、授業に追いつくのが大変です。",
+        "english": "I was out for a week, so it's hard to catch up in class.",
+        "vocabulary_slugs": [
+          "v-isshuukan",
+          "yasumu",
+          "jugyou",
+          "v-oitsuku",
+          "taihen"
+        ]
+      },
+      {
+        "japanese": "妹の自転車は速くて、走っても追いつけなかった。",
+        "english": "My little sister's bike was so fast that I couldn't catch up even by running.",
+        "vocabulary_slugs": [
+          "imouto",
+          "jitensha",
+          "hayai-fast",
+          "hashiru",
+          "v-oitsuku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ou-2": {
+    "example_sentences": [
+      {
+        "japanese": "風で飛んだ帽子を追って、公園の中を走った。",
+        "english": "I ran through the park after my hat, which the wind had blown away.",
+        "vocabulary_slugs": [
+          "kaze-wind",
+          "tobu",
+          "boushi",
+          "v-ou-2",
+          "kouen",
+          "naka",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "兄は医者になる夢を追って、海外の大学に入った。",
+        "english": "My older brother went to a university abroad to pursue his dream of becoming a doctor.",
+        "vocabulary_slugs": [
+          "ani",
+          "isha",
+          "naru-become",
+          "yume",
+          "v-ou-2",
+          "v-kaigai",
+          "daigaku",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "これは、一人の男が消えた友達を追う映画です。",
+        "english": "This is a movie about a man who goes after a friend who has disappeared.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-hitori",
+          "v-otoko",
+          "v-kieru",
+          "tomodachi",
+          "v-ou-2",
+          "eiga"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-reshipi": {
+    "example_sentences": [
+      {
+        "japanese": "祖母のレシピで作ったのに、全然同じ味にならない。",
+        "english": "I used my grandmother's recipe, but it doesn't taste the same at all.",
+        "vocabulary_slugs": [
+          "sobo",
+          "v-reshipi",
+          "tsukuru",
+          "zenzen",
+          "onaji",
+          "v-aji",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "このケーキ、おいしいですね。レシピを教えてください。",
+        "english": "This cake is delicious. Please tell me the recipe.",
+        "vocabulary_slugs": [
+          "kono",
+          "keeki",
+          "oishii",
+          "v-reshipi",
+          "oshieru"
+        ]
+      },
+      {
+        "japanese": "「塩を少し」って、どのくらい？このレシピ、分かりにくいね。",
+        "english": "\"A little salt\"? How much is that? This recipe is hard to follow, isn't it?",
+        "vocabulary_slugs": [
+          "shio",
+          "sukoshi",
+          "dono",
+          "kono",
+          "v-reshipi",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sonotoori": {
+    "example_sentences": [
+      {
+        "japanese": "「つまり、会議は来週ですか。」「はい、その通りです。」",
+        "english": "\"So the meeting is next week?\" \"Yes, that's right.\"",
+        "vocabulary_slugs": [
+          "tsumari",
+          "kaigi",
+          "raishuu",
+          "hai",
+          "v-sonotoori"
+        ]
+      },
+      {
+        "japanese": "その通り！よく分かったね。",
+        "english": "Exactly! How did you figure it out?",
+        "vocabulary_slugs": [
+          "v-sonotoori",
+          "yoku",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "「山の上は寒いよ」と父が言った。行ったら、その通りだった。",
+        "english": "\"It's cold at the top of the mountain,\" my father said. I went, and he was exactly right.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "ue",
+          "samui",
+          "chichi",
+          "iu-v",
+          "iku-v",
+          "v-sonotoori"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taigaku": {
+    "example_sentences": [
+      {
+        "japanese": "退学する前に、一度先生と話したほうがいいよ。",
+        "english": "You should talk to your teacher once before you drop out.",
+        "vocabulary_slugs": [
+          "v-taigaku",
+          "mae",
+          "v-ichido",
+          "sensei",
+          "hanasu-v",
+          "hou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "退学の理由は、まだ家族にも話していません。",
+        "english": "I haven't even told my family yet why I dropped out.",
+        "vocabulary_slugs": [
+          "v-taigaku",
+          "riyuu",
+          "mada",
+          "kazoku",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "大学に払うお金がなくて、退学する学生もいる。",
+        "english": "Some students drop out because they don't have the money to pay their university.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "harau",
+          "okane",
+          "v-nai-2",
+          "v-taigaku",
+          "gakusei",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toori": {
+    "example_sentences": [
+      {
+        "japanese": "この通りには、安くておいしい店がたくさんあります。",
+        "english": "There are lots of good, cheap places to eat on this street.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-toori",
+          "yasui-adj",
+          "oishii",
+          "mise",
+          "takusan",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "朝の五時、通りには私と犬しかいなかった。",
+        "english": "At five in the morning, there was no one on the street but me and my dog.",
+        "vocabulary_slugs": [
+          "asa",
+          "go-v",
+          "ji-oclock",
+          "v-toori",
+          "watashi",
+          "inu",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "通りを渡るときは、車に気をつけてね。",
+        "english": "Watch out for cars when you cross the street, okay?",
+        "vocabulary_slugs": [
+          "v-toori",
+          "watar",
+          "v-toki",
+          "kuruma",
+          "v-kiwotsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuuka-2": {
+    "example_sentences": [
+      {
+        "japanese": "急行はこの駅を通過しますから、次の電車に乗ってください。",
+        "english": "The express doesn't stop at this station, so please take the next train.",
+        "vocabulary_slugs": [
+          "v-kyuukou",
+          "kono",
+          "eki",
+          "v-tsuuka-2",
+          "tsugi",
+          "densha",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "台風は夜中に通過して、朝はとてもいい天気になった。",
+        "english": "The typhoon passed through in the middle of the night, and the morning turned out beautiful.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "v-yonaka",
+          "v-tsuuka-2",
+          "asa",
+          "totemo",
+          "ii",
+          "tenki",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "大きい船が橋の下を通過するとき、みんなが写真を撮った。",
+        "english": "Everyone took pictures as the big ship passed under the bridge.",
+        "vocabulary_slugs": [
+          "ookii",
+          "fune",
+          "hashi-bridge",
+          "shita-v",
+          "v-tsuuka-2",
+          "v-toki",
+          "minna",
+          "shashin",
+          "v-toru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuushin": {
+    "example_sentences": [
+      {
+        "japanese": "ホテルの通信が遅いので、映画がすぐに止まってしまう。",
+        "english": "The hotel's connection is slow, so the movie keeps stopping.",
+        "vocabulary_slugs": [
+          "hoteru",
+          "v-tsuushin",
+          "osoi",
+          "eiga",
+          "sugu",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "夜の海では、船は光で通信することができる。",
+        "english": "On the sea at night, ships can communicate using light.",
+        "vocabulary_slugs": [
+          "yoru",
+          "umi",
+          "fune",
+          "v-hikari",
+          "v-tsuushin"
+        ]
+      },
+      {
+        "japanese": "飛行機との通信が、急に切れてしまいました。",
+        "english": "Communication with the plane was suddenly cut off.",
+        "vocabulary_slugs": [
+          "hikouki",
+          "v-tsuushin",
+          "v-kyuuni",
+          "v-kireru"
         ]
       }
     ],
