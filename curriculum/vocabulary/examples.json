@@ -47545,13 +47545,15 @@
   "uketsuke": {
     "example_sentences": [
       {
-        "japanese": "ホテルの受付で、部屋番号を聞きました。",
-        "english": "I asked for my room number at the hotel reception desk.",
+        "japanese": "病院の受付で名前を呼ばれるまで、本を読んでいた。",
+        "english": "I read a book until they called my name at the hospital reception desk.",
         "vocabulary_slugs": [
-          "hoteru",
           "uketsuke",
-          "heya-bangou",
-          "kiku-v"
+          "byouin",
+          "namae",
+          "yobu",
+          "hon",
+          "yomu"
         ]
       },
       {
@@ -47566,21 +47568,22 @@
         ]
       },
       {
-        "japanese": "受付の机の上で、鳥が寝ている。",
-        "english": "A bird is asleep on top of the reception desk.",
+        "japanese": "ホテルの受付に電話をしたのに、誰も出ません。",
+        "english": "I called the hotel reception, but nobody is answering.",
         "vocabulary_slugs": [
           "uketsuke",
-          "tsukue",
-          "ue",
-          "tori",
-          "neru"
+          "hoteru",
+          "denwa",
+          "suru",
+          "dare-mo",
+          "deru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "annai": {
@@ -123850,6 +123853,746 @@
           "nedan",
           "ageru-raise",
           "okyakusan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-akanbou": {
+    "example_sentences": [
+      {
+        "japanese": "隣の赤ん坊が夜中に泣いて、目が覚めてしまった。",
+        "english": "The baby next door cried in the middle of the night and woke me up.",
+        "vocabulary_slugs": [
+          "v-akanbou",
+          "tonari",
+          "v-yonaka",
+          "naku",
+          "me-v",
+          "v-sameru",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "父は赤ん坊の前では、いつも高い声で話す。",
+        "english": "My father always talks in a high voice around the baby.",
+        "vocabulary_slugs": [
+          "v-akanbou",
+          "chichi",
+          "mae",
+          "itsumo",
+          "takai-adj",
+          "koe",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "赤ん坊が寝ているので、ベルを鳴らさないでください。",
+        "english": "The baby is asleep, so please don't ring the bell.",
+        "vocabulary_slugs": [
+          "v-akanbou",
+          "neru",
+          "v-beru",
+          "v-narasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-danbou": {
+    "example_sentences": [
+      {
+        "japanese": "駅に着いてから、暖房を消したかどうか心配になった。",
+        "english": "After I got to the station, I started to worry about whether I had turned off the heating.",
+        "vocabulary_slugs": [
+          "v-danbou",
+          "eki",
+          "v-tsuku-2",
+          "kesu",
+          "shinpai-suru"
+        ]
+      },
+      {
+        "japanese": "冬の間、暖房の前はいつも猫の場所だ。",
+        "english": "All winter, the spot in front of the heater belongs to the cat.",
+        "vocabulary_slugs": [
+          "v-danbou",
+          "fuyu",
+          "aida",
+          "mae",
+          "itsumo",
+          "neko",
+          "basho"
+        ]
+      },
+      {
+        "japanese": "この教室は暖房が弱いので、コートを着ていてもいいですよ。",
+        "english": "The heating in this classroom is weak, so you can keep your coats on.",
+        "vocabulary_slugs": [
+          "v-danbou",
+          "kono",
+          "kyoushitsu",
+          "yowai",
+          "kooto",
+          "kiru-wear"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dougu": {
+    "example_sentences": [
+      {
+        "japanese": "釣りの道具を持って、朝早く湖へ行った。",
+        "english": "I took my fishing gear and went to the lake early in the morning.",
+        "vocabulary_slugs": [
+          "v-dougu",
+          "tsuri",
+          "motsu",
+          "asa",
+          "hayai-early",
+          "mizuumi",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "使った道具は、元の場所に返してください。",
+        "english": "Please return the tools to their place after you use them.",
+        "vocabulary_slugs": [
+          "v-dougu",
+          "tsukau",
+          "v-moto",
+          "basho",
+          "kaesu"
+        ]
+      },
+      {
+        "japanese": "すみません、これは何に使う道具ですか。",
+        "english": "Excuse me, what is this tool used for?",
+        "vocabulary_slugs": [
+          "v-dougu",
+          "sumimasen",
+          "kore",
+          "nani",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-guai": {
+    "example_sentences": [
+      {
+        "japanese": "具合が悪いなら、早く帰ったほうがいいよ。",
+        "english": "If you're not feeling well, you should go home early.",
+        "vocabulary_slugs": [
+          "v-guai",
+          "warui",
+          "hayai-early",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "新しい眼鏡の具合はいかがですか。",
+        "english": "How are your new glasses working out?",
+        "vocabulary_slugs": [
+          "v-guai",
+          "atarashii-adj",
+          "megane",
+          "ikaga"
+        ]
+      },
+      {
+        "japanese": "洗濯機の具合がおかしい。水が全然出ない。",
+        "english": "Something's wrong with the washing machine. No water comes out at all.",
+        "vocabulary_slugs": [
+          "v-guai",
+          "v-sentakuki",
+          "v-okashii",
+          "mizu",
+          "zenzen",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gutai": {
+    "example_sentences": [
+      {
+        "japanese": "「変な音」って、具体的にどんな音ですか。",
+        "english": "When you say \"a strange noise,\" what kind of noise is it, specifically?",
+        "vocabulary_slugs": [
+          "v-gutai",
+          "v-hen-2",
+          "v-oto",
+          "donna"
+        ]
+      },
+      {
+        "japanese": "引っ越しの具体的な日は、まだ決まっていない。",
+        "english": "The exact date of the move hasn't been decided yet.",
+        "vocabulary_slugs": [
+          "v-gutai",
+          "hikkoshi",
+          "hi-sun-v",
+          "mada",
+          "kimaru"
+        ]
+      },
+      {
+        "japanese": "部長の話は長いのに、具体案が一つもなかった。",
+        "english": "The manager talked for a long time, but there wasn't a single concrete proposal.",
+        "vocabulary_slugs": [
+          "v-gutai",
+          "buchou",
+          "hanashi",
+          "nagai-adj",
+          "v-an",
+          "hitotsu",
+          "v-nai-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kagu": {
+    "example_sentences": [
+      {
+        "japanese": "部屋が狭いので、小さい家具を選びました。",
+        "english": "My room is small, so I chose small furniture.",
+        "vocabulary_slugs": [
+          "v-kagu",
+          "heya",
+          "semai",
+          "chiisai",
+          "erabu"
+        ]
+      },
+      {
+        "japanese": "この家具は重すぎて、一人では動かせない。",
+        "english": "This piece of furniture is too heavy for me to move alone.",
+        "vocabulary_slugs": [
+          "v-kagu",
+          "kono",
+          "omoi",
+          "hitori-de",
+          "ugokasu"
+        ]
+      },
+      {
+        "japanese": "祖父が作った家具を、今も大切に使っています。",
+        "english": "We still use the furniture my grandfather made, and we take good care of it.",
+        "vocabulary_slugs": [
+          "v-kagu",
+          "sofu",
+          "tsukuru",
+          "ima",
+          "taisetsu",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-katachi": {
+    "example_sentences": [
+      {
+        "japanese": "見て、あの雲、魚みたいな形だね。",
+        "english": "Look, that cloud is shaped like a fish.",
+        "vocabulary_slugs": [
+          "v-katachi",
+          "miru-v",
+          "ano",
+          "kumo",
+          "sakana"
+        ]
+      },
+      {
+        "japanese": "誕生日に、星の形のケーキを作ってもらいました。",
+        "english": "I had a star-shaped cake made for my birthday.",
+        "vocabulary_slugs": [
+          "v-katachi",
+          "v-tanjoubi",
+          "hoshi",
+          "keeki",
+          "tsukuru",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "帽子の形が変わってしまうので、上に座らないでください。",
+        "english": "Please don't sit on my hat. It'll lose its shape.",
+        "vocabulary_slugs": [
+          "v-katachi",
+          "boushi",
+          "kawaru",
+          "v-shimau",
+          "ue",
+          "suwaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nebou": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、寝坊しました。今から急いで行きます。",
+        "english": "I'm sorry, I overslept. I'll hurry over right now.",
+        "vocabulary_slugs": [
+          "v-nebou",
+          "sumimasen",
+          "ima",
+          "isogu",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "明日は休みだから、寝坊してもいいよ。",
+        "english": "Tomorrow's a day off, so you can sleep in.",
+        "vocabulary_slugs": [
+          "v-nebou",
+          "ashita",
+          "v-yasumi"
+        ]
+      },
+      {
+        "japanese": "ベッドの横に時計を三つ置いたのに、また寝坊した。",
+        "english": "I put three clocks next to my bed, and I still overslept again.",
+        "vocabulary_slugs": [
+          "v-nebou",
+          "beddo",
+          "v-yoko",
+          "tokei",
+          "mittsu",
+          "oku",
+          "mata"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ningyou": {
+    "example_sentences": [
+      {
+        "japanese": "娘はどこへ行くときも、この人形を連れて行く。",
+        "english": "My daughter takes this doll with her everywhere she goes.",
+        "vocabulary_slugs": [
+          "v-ningyou",
+          "musume",
+          "doko",
+          "iku-v",
+          "v-toki",
+          "kono",
+          "tsuredeiku"
+        ]
+      },
+      {
+        "japanese": "祖母の部屋の人形が、いつも私を見ているようで怖い。",
+        "english": "The doll in my grandmother's room is scary. It always seems to be watching me.",
+        "vocabulary_slugs": [
+          "v-ningyou",
+          "sobo",
+          "heya",
+          "itsumo",
+          "watashi",
+          "miru-v",
+          "kowai"
+        ]
+      },
+      {
+        "japanese": "この人形は、古い着物の布で作りました。",
+        "english": "I made this doll out of cloth from an old kimono.",
+        "vocabulary_slugs": [
+          "v-ningyou",
+          "kono",
+          "furui-adj",
+          "v-kimono",
+          "v-nuno",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oreru": {
+    "example_sentences": [
+      {
+        "japanese": "昨日の台風で、庭の木が折れてしまいました。",
+        "english": "A tree in our yard snapped in yesterday's typhoon.",
+        "vocabulary_slugs": [
+          "v-oreru",
+          "kinou",
+          "taifuu",
+          "niwa",
+          "ki-tree-v",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "ラーメンを食べる前に、箸が折れた。",
+        "english": "My chopsticks broke before I could eat my ramen.",
+        "vocabulary_slugs": [
+          "v-oreru",
+          "raamen",
+          "taberu",
+          "mae",
+          "hashi-chopsticks"
+        ]
+      },
+      {
+        "japanese": "図書館で借りた本は、ページが少し折れていた。",
+        "english": "The pages of the book I borrowed from the library were a little bent.",
+        "vocabulary_slugs": [
+          "v-oreru",
+          "toshokan",
+          "kariru",
+          "hon",
+          "v-peeji",
+          "sukoshi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oru-2": {
+    "example_sentences": [
+      {
+        "japanese": "もらった手紙を小さく折って、財布に入れた。",
+        "english": "I folded up the letter I got and put it in my wallet.",
+        "vocabulary_slugs": [
+          "v-oru-2",
+          "morau",
+          "tegami",
+          "chiisai",
+          "saifu",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "スキーで足を折ったことがあります。",
+        "english": "I once broke my leg skiing.",
+        "vocabulary_slugs": [
+          "v-oru-2",
+          "sukii",
+          "ashi-v"
+        ]
+      },
+      {
+        "japanese": "きれいでも、公園の花を折ってはいけないよ。",
+        "english": "Even if they're pretty, you mustn't break off the flowers in the park.",
+        "vocabulary_slugs": [
+          "v-oru-2",
+          "kirei",
+          "kouen",
+          "hana-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-reibou": {
+    "example_sentences": [
+      {
+        "japanese": "暑いね。冷房を入れてもいい？",
+        "english": "It's hot, isn't it? Can I turn on the air conditioning?",
+        "vocabulary_slugs": [
+          "v-reibou",
+          "atsui-hot",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "バスの冷房が強すぎて、お腹が痛くなった。",
+        "english": "The air conditioning on the bus was so strong that my stomach started to hurt.",
+        "vocabulary_slugs": [
+          "v-reibou",
+          "basu",
+          "tsuyoi",
+          "onaka",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "叔父は、夏でも冷房をほとんど使いません。",
+        "english": "My uncle hardly ever uses the air conditioning, even in summer.",
+        "vocabulary_slugs": [
+          "v-reibou",
+          "oji",
+          "natsu",
+          "hotondo",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sai-5": {
+    "example_sentences": [
+      {
+        "japanese": "スマホの画面が動かなくなったので、再起動した。",
+        "english": "My phone screen froze, so I restarted it.",
+        "vocabulary_slugs": [
+          "v-sai-5",
+          "v-sumaho",
+          "gamen",
+          "ugoku",
+          "v-kidou-3"
+        ]
+      },
+      {
+        "japanese": "お菓子の箱を再利用して、ペンを入れています。",
+        "english": "I reuse a candy box to hold my pens.",
+        "vocabulary_slugs": [
+          "v-sai-5",
+          "okashi",
+          "hako",
+          "v-riyou",
+          "pen",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "字が汚くて、レポートを再提出することになりました。",
+        "english": "My handwriting was so messy that I have to resubmit my report.",
+        "vocabulary_slugs": [
+          "v-sai-5",
+          "v-ji",
+          "kitanai",
+          "v-repooto",
+          "teishutsu-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ukeireru": {
+    "example_sentences": [
+      {
+        "japanese": "この大学は、毎年多くの外国人学生を受け入れている。",
+        "english": "This university accepts many foreign students every year.",
+        "vocabulary_slugs": [
+          "v-ukeireru",
+          "kono",
+          "daigaku",
+          "mainen",
+          "v-ooku",
+          "gaikokujin",
+          "gakusei"
+        ]
+      },
+      {
+        "japanese": "お客さんの意見を受け入れて、スープの味を変えました。",
+        "english": "We accepted our customers' suggestions and changed the flavor of the soup.",
+        "vocabulary_slugs": [
+          "v-ukeireru",
+          "okyakusan",
+          "iken",
+          "v-suupu",
+          "v-aji",
+          "kaeru-change"
+        ]
+      },
+      {
+        "japanese": "うちの犬が死んだことを、まだ受け入れられない。",
+        "english": "I still can't accept that our dog has died.",
+        "vocabulary_slugs": [
+          "v-ukeireru",
+          "uchi",
+          "inu",
+          "shinu",
+          "koto",
+          "mada"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ukeru": {
+    "example_sentences": [
+      {
+        "japanese": "自信がなかったのに、受けたテストに全部合格した。",
+        "english": "I had no confidence, but I passed every test I took.",
+        "vocabulary_slugs": [
+          "v-ukeru",
+          "v-jishin-2",
+          "v-nai-2",
+          "tesuto",
+          "zenbu",
+          "goukaku-suru"
+        ]
+      },
+      {
+        "japanese": "この授業を受けたい人は、先に名前を書いてください。",
+        "english": "If you want to take this class, please write your name down first.",
+        "vocabulary_slugs": [
+          "v-ukeru",
+          "kono",
+          "jugyou",
+          "hito",
+          "v-sakini",
+          "namae",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "町の新聞のインタビューを受けて、母は嬉しそうだ。",
+        "english": "My mother looks happy after being interviewed by the town newspaper.",
+        "vocabulary_slugs": [
+          "v-ukeru",
+          "machi-v",
+          "shinbun",
+          "v-intabyuu",
+          "haha",
+          "ureshii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-uketoru": {
+    "example_sentences": [
+      {
+        "japanese": "荷物を受け取ったら、メールで知らせてください。",
+        "english": "Please let me know by email when you receive the package.",
+        "vocabulary_slugs": [
+          "v-uketoru",
+          "nimotsu",
+          "meeru",
+          "shiraseru"
+        ]
+      },
+      {
+        "japanese": "彼女は、僕の手紙を受け取ってくれなかった。",
+        "english": "She wouldn't accept my letter.",
+        "vocabulary_slugs": [
+          "v-uketoru",
+          "kanojo",
+          "boku",
+          "tegami",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "レジでお釣りを受け取るのを忘れて、店を出た。",
+        "english": "I forgot to take my change at the register and walked out of the store.",
+        "vocabulary_slugs": [
+          "v-uketoru",
+          "v-reji",
+          "otsuri",
+          "wasureru",
+          "mise",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yaku-3": {
+    "example_sentences": [
+      {
+        "japanese": "家から空港まで、車で約二時間です。",
+        "english": "It's about two hours by car from my house to the airport.",
+        "vocabulary_slugs": [
+          "v-yaku-3",
+          "ie",
+          "kuukou",
+          "kuruma",
+          "jikan"
+        ]
+      },
+      {
+        "japanese": "この木は、約三百年前からここに立っている。",
+        "english": "This tree has been standing here for about three hundred years.",
+        "vocabulary_slugs": [
+          "v-yaku-3",
+          "kono",
+          "ki-tree-v",
+          "nen-year",
+          "mae",
+          "koko",
+          "tatsu-v"
+        ]
+      },
+      {
+        "japanese": "ニュースによると、約三千人が花火を見に来たそうだ。",
+        "english": "According to the news, about three thousand people came to see the fireworks.",
+        "vocabulary_slugs": [
+          "v-yaku-3",
+          "nyuusu",
+          "nin-counter",
+          "hanabi",
+          "miru-v",
+          "kuru-v"
         ]
       }
     ],
