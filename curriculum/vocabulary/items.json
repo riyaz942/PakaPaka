@@ -412071,7 +412071,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -412181,13 +412181,13 @@
           "furigana": "妹[いもうと]はレースで転[ころ]んでしまった。それでも、最[さい]後[ご]まで走[はし]った。"
         },
         {
-          "japanese": "すみません、馬のレースは何時に始まりますか。",
-          "english": "Excuse me, what time does the horse race start?",
+          "japanese": "すみません、次のレースは何時に始まりますか。",
+          "english": "Excuse me, what time does the next race start?",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-reesu",
             "sumimasen",
-            "uma",
+            "tsugi",
+            "v-reesu",
             "nannji",
             "hajimaru"
           ],
@@ -412198,7 +412198,7 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "uma",
+              "vocabulary_slug": "tsugi",
               "start": 6,
               "end": 7
             },
@@ -412220,7 +412220,7 @@
               "inflection": "masu"
             }
           ],
-          "furigana": "すみません、馬[うま]のレースは何[なん]時[じ]に始[はじ]まりますか。"
+          "furigana": "すみません、次[つぎ]のレースは何[なん]時[じ]に始[はじ]まりますか。"
         }
       ],
       "level": 21
@@ -415882,7 +415882,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -415963,40 +415963,39 @@
           "furigana": "先[せん]生[せい]の答[こた]えが、必[かなら]ずしも正[ただ]しいとは思[おも]いません。"
         },
         {
-          "japanese": "大きい犬は、必ずしも怖くないよ。",
-          "english": "Big dogs aren't necessarily scary, you know.",
+          "japanese": "仕事を辞めるのは、必ずしも悪いことではないよ。",
+          "english": "Quitting your job isn't necessarily a bad thing, you know.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "shigoto",
+            "v-yameru-2",
             "v-kanarazushimo",
-            "ookii",
-            "inu",
-            "kowai"
+            "warui",
+            "koto"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ookii",
+              "vocabulary_slug": "shigoto",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "inu",
+              "vocabulary_slug": "v-yameru-2",
               "start": 3,
-              "end": 4
+              "end": 6
             },
             {
               "vocabulary_slug": "v-kanarazushimo",
-              "start": 6,
-              "end": 10
+              "start": 9,
+              "end": 13
             },
             {
-              "vocabulary_slug": "kowai",
-              "start": 10,
-              "end": 14,
-              "surface_form": "怖くない",
-              "inflection": "nai"
+              "vocabulary_slug": "warui",
+              "start": 13,
+              "end": 15
             }
           ],
-          "furigana": "大[おお]きい犬[いぬ]は、必[かなら]ずしも怖[こわ]くないよ。"
+          "furigana": "仕[し]事[ごと]を辞[や]めるのは、必[かなら]ずしも悪[わる]いことではないよ。"
         }
       ],
       "level": 21
@@ -423789,54 +423788,58 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "古い本の間に、祖母の手紙を発見した。",
-          "english": "I discovered a letter from my grandmother between the pages of an old book.",
+          "japanese": "発見が早かったので、父の病気はすぐに治った。",
+          "english": "My father's illness was found early, so he soon recovered.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "furui-adj",
-            "hon",
-            "aida",
-            "sobo",
-            "tegami",
-            "v-hakken"
+            "v-hakken",
+            "hayai-early",
+            "chichi",
+            "byouki",
+            "v-suguni",
+            "naoru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "furui-adj",
+              "vocabulary_slug": "v-hakken",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "hon",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "hayai-early",
+              "start": 3,
+              "end": 7,
+              "surface_form": "早かった",
+              "inflection": "ta"
             },
             {
-              "vocabulary_slug": "aida",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "sobo",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "tegami",
+              "vocabulary_slug": "chichi",
               "start": 10,
-              "end": 12
+              "end": 11
             },
             {
-              "vocabulary_slug": "v-hakken",
-              "start": 13,
-              "end": 15
+              "vocabulary_slug": "byouki",
+              "start": 12,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "v-suguni",
+              "start": 15,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "naoru",
+              "start": 18,
+              "end": 21,
+              "surface_form": "治った",
+              "inflection": "ta"
             }
           ],
-          "furigana": "古[ふる]い本[ほん]の間[あいだ]に、祖[そ]母[ぼ]の手[て]紙[がみ]を発[はっ]見[けん]した。"
+          "furigana": "発[はっ]見[けん]が早[はや]かったので、父[ちち]の病[びょう]気[き]はすぐに治[なお]った。"
         },
         {
           "japanese": "公園の向かいに、安くておいしい店を発見したよ。",
@@ -428578,7 +428581,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -428653,23 +428656,20 @@
           "furigana": "叔父[おじ]の土産[みやげ]は、いつも変[へん]な人[にん]形[ぎょう]だ。"
         },
         {
-          "japanese": "旅行の土産です。どうぞ、みんなで食べてください。",
-          "english": "This is a little something from my trip. Please share it with everyone.",
+          "japanese": "母への土産を、電車に忘れてしまった。",
+          "english": "I left the souvenir for my mother on the train.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "ryokou-suru",
-            "douzo",
-            "minna",
-            "taberu",
-            "v-miyage"
+            "haha",
+            "v-miyage",
+            "densha",
+            "wasureru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ryokou-suru",
+              "vocabulary_slug": "haha",
               "start": 0,
-              "end": 2,
-              "surface_form": "旅行",
-              "inflection": "stem"
+              "end": 1
             },
             {
               "vocabulary_slug": "v-miyage",
@@ -428677,24 +428677,19 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "douzo",
-              "start": 8,
-              "end": 11
+              "vocabulary_slug": "densha",
+              "start": 7,
+              "end": 9
             },
             {
-              "vocabulary_slug": "minna",
-              "start": 12,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 16,
-              "end": 19,
-              "surface_form": "食べて",
+              "vocabulary_slug": "wasureru",
+              "start": 10,
+              "end": 13,
+              "surface_form": "忘れて",
               "inflection": "te"
             }
           ],
-          "furigana": "旅[りょ]行[こう]の土産[みやげ]です。どうぞ、みんなで食[た]べてください。"
+          "furigana": "母[はは]への土産[みやげ]を、電[でん]車[しゃ]に忘[わす]れてしまった。"
         }
       ],
       "level": 21
@@ -429922,7 +429917,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -429970,42 +429965,48 @@
           "furigana": "お腹[なか]が空[あ]いて、授[じゅ]業[ぎょう]に集[しゅう]中[ちゅう]できなかった。"
         },
         {
-          "japanese": "運転しているときは、道に集中してください。",
-          "english": "Please keep your focus on the road when you're driving.",
+          "japanese": "電話には私が出ますから、運転に集中してください。",
+          "english": "I'll answer the phone, so please concentrate on driving.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "denwa",
+            "watashi",
+            "deru-v",
             "unten-suru",
-            "michi-v",
-            "suru",
             "v-shuuchuu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "unten-suru",
+              "vocabulary_slug": "denwa",
               "start": 0,
-              "end": 4,
-              "surface_form": "運転して",
-              "inflection": "te"
+              "end": 2
             },
             {
-              "vocabulary_slug": "michi-v",
-              "start": 10,
-              "end": 11
+              "vocabulary_slug": "watashi",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "deru-v",
+              "start": 6,
+              "end": 9,
+              "surface_form": "出ます",
+              "inflection": "masu"
+            },
+            {
+              "vocabulary_slug": "unten-suru",
+              "start": 12,
+              "end": 14,
+              "surface_form": "運転",
+              "inflection": "stem"
             },
             {
               "vocabulary_slug": "v-shuuchuu",
-              "start": 12,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "suru",
-              "start": 14,
-              "end": 16,
-              "surface_form": "して",
-              "inflection": "te"
+              "start": 15,
+              "end": 17
             }
           ],
-          "furigana": "運[うん]転[てん]しているときは、道[みち]に集[しゅう]中[ちゅう]してください。"
+          "furigana": "電[でん]話[わ]には私[わたし]が出[で]ますから、運[うん]転[てん]に集[しゅう]中[ちゅう]してください。"
         },
         {
           "japanese": "この町のホテルは、駅の近くに集中している。",
