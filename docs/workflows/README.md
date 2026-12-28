@@ -69,9 +69,9 @@ for any flagged cards. The local overnight launcher handles this sequence.
 
 ```bash
 scripts/run-content-lane.sh --workflow radical-kanji-vocab-mnemonic --type vocab --compact --levels 13 --model opus --effort high
-scripts/run-content-lane.sh --workflow content-review --type vocab --levels 13 --model opus --effort high
+scripts/run-content-lane.sh --workflow content-review --type vocab --compact --levels 13 --model opus --effort high
 scripts/run-content-lane.sh --workflow example-sentences --compact --levels 13 --model opus --effort high
-scripts/run-content-lane.sh --workflow content-review --type examples --levels 13 --model opus --effort high
+scripts/run-content-lane.sh --workflow content-review --type examples --compact --levels 13 --model opus --effort high
 ```
 
 Python selects open cards in order. Each batch shares the original writing
@@ -86,8 +86,12 @@ successful model exit and `BATCH_READY`, the runner checks the selection and
 every reply again, merges the drafts, runs `generate.py`, verifies the open
 count and commits locally. When an example drops its last link to a retired
 word, the same commit removes that entry from `reference-draft.json`.
-The AI review stays independent. Human approval
-remains a separate step in Studio.
+
+With `--compact`, a fresh [review session](./review-batch.md) writes only
+its reply in the session folder. The runner checks the selection, text and
+findings again before recording the AI review. A quota interruption leaves
+the unfinished batch in the queue. Completed batches stay committed.
+Human approval remains a separate step in Studio.
 
 For the pilot, compare the logged elapsed time and cost per word, the first
 review's findings and the attempts in `checks.json`. Use `selection.json` to

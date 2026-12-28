@@ -19,8 +19,8 @@ Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
               e.g. "slug-count = 5" or "type = radical, slug-count = 5"
   --model     claude --model (default: the CLI default)
   --effort    claude --effort: low | medium | high | xhigh | max
-  --compact   vocabulary mnemonics and examples only. Share prompts, validate in
-              one process and use slug-count as a hard maximum.
+  --compact   vocabulary mnemonics, examples and their independent reviews.
+              Validate before publishing and respect the batch maximum.
 
 Before each session, the script counts the items left at the level
 (generate_content/lane_remaining.py) and skips the level when there are none.
@@ -74,7 +74,8 @@ if [ "$compact" = 1 ]; then
   case "$workflow:$kind" in
     radical-kanji-vocab-mnemonic:vocab) lane=vocab; source_file=mnemonics; size=10 ;;
     example-sentences:|example-sentences:vocab) lane=examples; source_file=examples; size=20 ;;
-    *) echo "--compact requires vocabulary mnemonics or example sentences" >&2; exit 2 ;;
+    content-review:vocab|content-review:examples) lane="$kind"; size=20 ;;
+    *) echo "--compact requires vocabulary mnemonics, examples or their reviews" >&2; exit 2 ;;
   esac
 fi
 
@@ -93,7 +94,10 @@ done < <(printf '%s\n' "$extra" | tr ',' '\n')
 [[ "$size" =~ ^[1-9][0-9]*$ ]] || { echo "$count_key must be a positive number, got: $size" >&2; exit 2; }
 
 if [ "$compact" = 1 ]; then
-  [ -z "$other_values" ] || { echo "--compact accepts only slug-count in --prompt" >&2; exit 2; }
+  [ -z "$other_values" ] || { echo "--compact accepts only $count_key in --prompt" >&2; exit 2; }
+  if [ "$workflow" = content-review ] && [ "$size" -gt 20 ]; then
+    echo "Review at most 20 texts per session" >&2; exit 2
+  fi
 fi
 
 # Sessions for $1 items at $size items per session. A remainder of up to 3
@@ -138,16 +142,23 @@ remaining() {
      --workflow "$workflow" --level "$1" ${kind:+--type "$kind"})
 }
 
-vocab_batch() {
-  (cd curriculum/_build && .venv/bin/python -m generate_content.vocab_batch "$@" \
+batch_tool=(generate_content.vocab_batch)
+if [ "$workflow" = content-review ]; then batch_tool=(generate_content.content_review batch); fi
+run_batch() {
+  (cd curriculum/_build && .venv/bin/python -m "${batch_tool[@]}" "$@" \
      --dir "../../$batch_dir" --lane "$lane" --level "$level" --limit "$batch")
 }
 
 publish_batch() {
-  local author sidecar=curriculum/vocabulary/$source_file.json items=curriculum/vocabulary/items.json
-  local files=("$sidecar" "$items")
-  if [ "$lane" = examples ]; then
-    files+=(curriculum/_build/reports/reference-draft.json)
+  local author subject
+  local files=(curriculum/vocabulary/items.json)
+  if [ "$workflow" = content-review ]; then
+    files+=(curriculum/_build/review_records.json)
+    subject="chore(review): AI review of $batch texts of level $level"
+  else
+    files+=("curriculum/vocabulary/$source_file.json")
+    subject="feat(content): draft $batch vocabulary $source_file for level $level"
+    if [ "$lane" = examples ]; then files+=(curriculum/_build/reports/reference-draft.json); fi
   fi
   [ "$head_before" = "$(git rev-parse HEAD)" ] && [ -z "$(dirty)" ] || stop "working tree changed during drafting"
   jq -er '.result | split("\n") | map(select(length > 0)) | last' "$log" | grep -qx BATCH_READY \
@@ -157,13 +168,13 @@ publish_batch() {
     if length > 1 then map(select(. == $model or startswith("claude-" + $model + "-"))) else . end |
     select(length == 1) | .[0]' "$log")" \
     || stop "cannot identify a single author model in $log"
-  vocab_batch apply --model "$author" || stop "could not validate and ingest $batch_dir"
+  run_batch apply --model "$author" || stop "could not validate and ingest $batch_dir"
   (cd curriculum/_build && .venv/bin/python generate.py) || stop "generate.py failed after $batch_dir"
   [ -z "$(dirty | grep -Fvx -f <(printf ' M %s\n' "${files[@]}") || true)" ] \
     || stop "unexpected changes after $batch_dir"
   left="$(remaining "$level")" || stop "could not verify the batch"
   [ "$left" -eq "$((before - batch))" ] || stop "expected $batch items to close, got $((before - left))"
-  git commit --only -m "feat(content): draft $batch vocabulary $source_file for level $level" -- "${files[@]}" \
+  git commit --only -m "$subject" -- "${files[@]}" \
     || stop "local commit failed after $batch_dir"
   if [ "$left" = 0 ]; then status=done; else status=more; fi
 }
@@ -188,12 +199,21 @@ for ((level = first; level <= last; level++)); do
     head_before="$(git rev-parse HEAD)"
     if [ "$compact" = 1 ]; then
       batch_dir="$run_dir/$name"
-      vocab_batch prepare || stop "could not prepare $batch_dir"
+      run_batch prepare || stop "could not prepare $batch_dir"
       {
-        cat docs/workflows/vocabulary-batch.md
+        if [ "$workflow" = content-review ]; then
+          cat curriculum/_build/generate_content/prompts/{persona,cast-bible}.md
+          cat docs/workflows/review-batch.md
+        else
+          cat docs/workflows/vocabulary-batch.md
+        fi
         printf '\nBatch directory at the repository root is %s\n' "$batch_dir"
-        printf 'Check with (cd curriculum/_build && .venv/bin/python -m generate_content.vocab_batch check --dir ../../%s)\n\n' "$batch_dir"
+        printf 'Check with (cd curriculum/_build && .venv/bin/python -m %s check --dir ../../%s --lane %s --level %s --limit %s)\n\n' \
+          "${batch_tool[*]}" "$batch_dir" "$lane" "$level" "$batch"
         cat "$batch_dir/brief.md"
+        if [ "$workflow" = content-review ]; then
+          printf '\nThe JSON block goes in %s/review.reply.md. Run the supplied check. End with BATCH_READY only after PASS.\n' "$batch_dir"
+        fi
       } > "$prompt_path"
     else
       {

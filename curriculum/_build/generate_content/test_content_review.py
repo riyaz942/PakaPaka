@@ -92,6 +92,38 @@ class ContentReviewTest(unittest.TestCase):
             cr.ingest(reply, "some-model")
         self.assertIsNone(self.records.get(f"radical:{self.slugs[1]}"))
 
+    @mock.patch("builtins.print")
+    def test_batch_only_records_after_a_successful_session_and_rechecks_the_reply(self, report):
+        folder = cr.WEB_DIR / "batch"
+        args = (folder, 1, "radical", 2)
+        before = copy.deepcopy(self.records)
+        cr.review_batch("prepare", *args)
+        reply = folder / "review.reply.md"
+        error = {"code": "M", "quote": "story", "fix": "Explain the shape."}
+        text = "```json\n" + json.dumps({"items": [self.row(0, error), self.row(1)]}) + "\n```"
+        reply.write_text(text)
+        cr.review_batch("check", *args)
+        report.assert_called_once_with("PASS 2 reviews, 1 flagged")
+        self.assertEqual(self.records, before)  # A quota stop here leaves both texts waiting.
+        reply.write_text(text.replace("Explain the shape.", "Changed."))
+        with self.assertRaisesRegex(cr.ReplyError, "changed after check"):
+            cr.review_batch("apply", *args, model="test-model")
+        self.assertEqual(self.records, before)
+        reply.write_text(text)
+        cr.review_batch("apply", *args, model="test-model")
+        self.assertEqual(cr.waiting([1], "radical"), [])
+        self.assertEqual(self.records[self.row(0)["id"]]["ai"]["errors"], [error])
+        self.assertEqual(set(self.records[self.row(1)["id"]]), {"ai"})
+
+    def test_batch_refuses_changed_text_or_selection(self):
+        args = (cr.WEB_DIR / "session", 1, "radical", 2)
+        cr.review_batch("prepare", *args)
+        self.now["radical"][self.slugs[0]]["mnemonic_text"] = "Updated."
+        with self.assertRaisesRegex(cr.ReplyError, "changed"):
+            cr.review_batch("apply", *args, model="test-model")
+        with mock.patch.object(cr, "waiting", return_value=[]), self.assertRaisesRegex(cr.ReplyError, "selection"):
+            cr.review_batch("apply", *args, model="test-model")
+
     def test_each_lane_has_a_card_for_the_reviewer(self):
         for lane in reviews.LANES:
             slug = next(s for s, i in worklist._items(worklist.KIND[lane]).items() if reviews.content(lane, REAL[lane].get(s)))

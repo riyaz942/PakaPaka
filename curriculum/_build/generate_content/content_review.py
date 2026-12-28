@@ -119,6 +119,34 @@ def ingest(reply, model) -> dict:
     return found
 
 
+def review_batch(action, folder, level, lane, limit, model=None):
+    """Keep reviews out of the curriculum until the session exits successfully."""
+    selection = waiting([level], lane)[:limit]
+    if not 1 <= limit <= 20 or len(selection) != limit:
+        raise ReplyError("review selection changed or outside 1–20 items")
+    items = [review_item(*key) for key in selection]
+    brief = build_prompt(items)
+    if action == "prepare":
+        folder.mkdir(parents=True, exist_ok=False)
+        (folder / "brief.md").write_text(brief, encoding="utf-8")
+        return
+    if (folder / "brief.md").read_text(encoding="utf-8") != brief:
+        raise ReplyError("review selection or text changed")
+    reply = (folder / "review.reply.md").read_text(encoding="utf-8")
+    findings = read_reply(reply, items)
+    checked = folder / "checked.json"
+    if action == "check":
+        checked.write_text(json.dumps(findings, ensure_ascii=False), encoding="utf-8")
+    elif action == "apply":
+        if not model or json.loads(checked.read_text(encoding="utf-8")) != findings:
+            raise ReplyError("missing model or review changed after check")
+        entries = reviews.entries(lane)
+        reviews.record_ai([(lane, slug, entries[slug], findings[f"{lane}:{slug}"]) for _, slug in selection], model)
+    else:
+        raise ReplyError("unknown review action")
+    print(f"PASS {len(items)} reviews, {sum(bool(errors) for errors in findings.values())} flagged")
+
+
 def calibration_items() -> list:
     """20 texts; `planted` is the wrong part, or null. They are in no curriculum file."""
     return json.loads((HERE / "review_calibration.json").read_text(encoding="utf-8"))["items"]
@@ -162,8 +190,18 @@ def main(argv=None):
     p.add_argument("--model", required=True, help="the model that read the texts")
     p = sub.add_parser("selftest", help="calibrate the reviewer with 10 planted errors")
     p.add_argument("--file", type=Path)
+    p = sub.add_parser("batch", help="prepare, check or publish an independent vocabulary review")
+    p.add_argument("action", choices=("prepare", "check", "apply"))
+    p.add_argument("--dir", type=Path, required=True)
+    p.add_argument("--level", type=int, required=True)
+    p.add_argument("--lane", choices=("examples", "vocab"), required=True)
+    p.add_argument("--limit", type=int, required=True)
+    p.add_argument("--model")
     args = ap.parse_args(argv)
     try:
+        if args.cmd == "batch":
+            review_batch(args.action, args.dir, args.level, args.lane, args.limit, args.model)
+            return 0
         if args.cmd == "selftest":
             return selftest(args.file)
         if args.cmd == "webprompts":
