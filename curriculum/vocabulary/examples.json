@@ -12176,15 +12176,16 @@
         ]
       },
       {
-        "japanese": "週末は予定がないので、自由な時間がたくさんあります。",
-        "english": "I have no plans this weekend, so I have lots of free time.",
+        "japanese": "お金より自由がほしいと言って、叔父は会社を辞めた。",
+        "english": "Saying he wanted freedom more than money, my uncle quit his job.",
         "vocabulary_slugs": [
-          "shuumatsu",
-          "yotei",
           "jiyuu",
-          "jikan",
-          "takusan",
-          "aru"
+          "okane",
+          "hoshii",
+          "iu-v",
+          "oji",
+          "kaisha",
+          "v-yameru-2"
         ]
       },
       {
@@ -12200,9 +12201,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "josei": {
@@ -114710,6 +114711,760 @@
           "uriage",
           "shachou",
           "v-kigen-3",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fujiyuu": {
+    "example_sentences": [
+      {
+        "japanese": "目の不自由な人が、犬と一緒に電車に乗ってきた。",
+        "english": "A blind person got on the train with their dog.",
+        "vocabulary_slugs": [
+          "v-fujiyuu",
+          "me-v",
+          "hito",
+          "inu",
+          "v-issho",
+          "densha",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "この町は店が多いので、買い物には不自由しませんよ。",
+        "english": "There are lots of shops in this town, so you won't have any trouble with shopping.",
+        "vocabulary_slugs": [
+          "v-fujiyuu",
+          "kono",
+          "machi-v",
+          "mise",
+          "ooi",
+          "kaimono-suru"
+        ]
+      },
+      {
+        "japanese": "夏に水道が止まって、とても不自由な思いをした。",
+        "english": "The water was cut off in summer, and it made life really difficult.",
+        "vocabulary_slugs": [
+          "v-fujiyuu",
+          "natsu",
+          "v-suidou",
+          "tomaru",
+          "totemo",
+          "v-omoi",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-inyou": {
+    "example_sentences": [
+      {
+        "japanese": "レポートに本の言葉を引用するときは、ページも書いてください。",
+        "english": "When you quote from a book in your report, please include the page number too.",
+        "vocabulary_slugs": [
+          "v-inyou",
+          "v-repooto",
+          "hon",
+          "kotoba",
+          "v-toki",
+          "v-peeji",
+          "kaku",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "校長の話は引用が多くて、とても長い。",
+        "english": "The principal's speeches are full of quotations and very long.",
+        "vocabulary_slugs": [
+          "v-inyou",
+          "v-kouchou-2",
+          "hanashi",
+          "ooi",
+          "totemo",
+          "nagai-adj"
+        ]
+      },
+      {
+        "japanese": "祖母の一言が、町の新聞に引用された。",
+        "english": "Something my grandmother said was quoted in the town newspaper.",
+        "vocabulary_slugs": [
+          "v-inyou",
+          "sobo",
+          "v-hitokoto",
+          "machi-v",
+          "shinbun"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mai-2": {
+    "example_sentences": [
+      {
+        "japanese": "この動物園では、毎時間、猿のショーがあります。",
+        "english": "This zoo has a monkey show every hour.",
+        "vocabulary_slugs": [
+          "v-mai-2",
+          "kono",
+          "v-doubutsuen",
+          "jikan",
+          "saru",
+          "v-shoo",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "毎学期、最後の日にみんなで教室を掃除する。",
+        "english": "Every term, we all clean the classroom on the last day.",
+        "vocabulary_slugs": [
+          "v-mai-2",
+          "v-gakki",
+          "saigo",
+          "hi-sun-v",
+          "minna",
+          "kyoushitsu",
+          "souji-suru"
+        ]
+      },
+      {
+        "japanese": "毎土曜日の朝は、父とプールで泳いでいます。",
+        "english": "Every Saturday morning, I swim at the pool with my dad.",
+        "vocabulary_slugs": [
+          "v-mai-2",
+          "doyoubi",
+          "asa",
+          "chichi",
+          "v-puuru",
+          "oyogu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mochiiru": {
+    "example_sentences": [
+      {
+        "japanese": "この作者は、難しい言葉をあまり用いない。",
+        "english": "This author doesn't use difficult words very often.",
+        "vocabulary_slugs": [
+          "v-mochiiru",
+          "kono",
+          "v-sakusha",
+          "muzukashii",
+          "kotoba",
+          "amari"
+        ]
+      },
+      {
+        "japanese": "この布は、着物を作るために用いられます。",
+        "english": "This cloth is used to make kimonos.",
+        "vocabulary_slugs": [
+          "v-mochiiru",
+          "kono",
+          "v-nuno",
+          "v-kimono",
+          "tsukuru",
+          "v-tame"
+        ]
+      },
+      {
+        "japanese": "新しい方法を用いたら、仕事が半分の時間で終わった。",
+        "english": "When we used a new method, the work was done in half the time.",
+        "vocabulary_slugs": [
+          "v-mochiiru",
+          "atarashii-adj",
+          "houhou",
+          "shigoto",
+          "hanbun",
+          "jikan",
+          "owaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oudanhodou": {
+    "example_sentences": [
+      {
+        "japanese": "鳥が歩いて横断歩道を渡るまで、車がみんな待っていた。",
+        "english": "All the cars waited until the bird had walked across the crosswalk.",
+        "vocabulary_slugs": [
+          "v-oudanhodou",
+          "tori",
+          "aruku",
+          "watar",
+          "kuruma",
+          "minna",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "信号が青になっても、横断歩道では左右をよく見てね。",
+        "english": "Even when the light turns green, look carefully both ways at the crosswalk.",
+        "vocabulary_slugs": [
+          "v-oudanhodou",
+          "v-shingou",
+          "ao-color",
+          "naru-become",
+          "v-sayuu",
+          "yoku",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "この辺りは横断歩道が少なくて、向こうの店に行きにくいです。",
+        "english": "There aren't many crosswalks around here, so it's hard to get to the shops on the other side.",
+        "vocabulary_slugs": [
+          "v-oudanhodou",
+          "kono",
+          "v-atari-2",
+          "v-sukunai",
+          "v-mukou-2",
+          "mise",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-riyou": {
+    "example_sentences": [
+      {
+        "japanese": "昼休みを利用して、銀行に行ってきた。",
+        "english": "I used my lunch break to go to the bank.",
+        "vocabulary_slugs": [
+          "v-riyou",
+          "v-hiruyasumi",
+          "ginkou",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "町のプールは、六十歳以上なら無料で利用できます。",
+        "english": "If you're sixty or over, you can use the town pool for free.",
+        "vocabulary_slugs": [
+          "v-riyou",
+          "machi-v",
+          "v-puuru",
+          "sai-age",
+          "v-ijou-3",
+          "v-muryou",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "雪が降ると、地下鉄を利用する人が増える。",
+        "english": "When it snows, more people use the subway.",
+        "vocabulary_slugs": [
+          "v-riyou",
+          "yuki",
+          "furu-rain",
+          "chikatetsu",
+          "hito",
+          "fueru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sangurasu": {
+    "example_sentences": [
+      {
+        "japanese": "サングラスなら、頭の上にあるよ。",
+        "english": "If you're looking for your sunglasses, they're on top of your head.",
+        "vocabulary_slugs": [
+          "v-sangurasu",
+          "atama",
+          "ue",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "サングラスをかけると、優しい先生も怖く見える。",
+        "english": "Even our kind teacher looks scary in sunglasses.",
+        "vocabulary_slugs": [
+          "v-sangurasu",
+          "kakeru-call",
+          "yasashii-n4",
+          "sensei",
+          "kowai",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "雪の山は明るすぎるので、サングラスを持って行ってください。",
+        "english": "Snowy mountains are too bright, so please take sunglasses with you.",
+        "vocabulary_slugs": [
+          "v-sangurasu",
+          "yuki",
+          "yama-v",
+          "akarui",
+          "motteiku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sayou": {
+    "example_sentences": [
+      {
+        "japanese": "この薬は、どのように体に作用するんですか。",
+        "english": "How does this medicine act on the body?",
+        "vocabulary_slugs": [
+          "v-sayou",
+          "kono",
+          "kusuri",
+          "dono",
+          "karada"
+        ]
+      },
+      {
+        "japanese": "アルコールの作用で、父の顔が真っ赤になった。",
+        "english": "The effect of the alcohol turned my dad's face bright red.",
+        "vocabulary_slugs": [
+          "v-sayou",
+          "v-arukooru",
+          "chichi",
+          "kao",
+          "v-makka",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "月の重力が作用して、海の水が動くそうだ。",
+        "english": "Apparently the moon's gravity acts on the sea and makes the water move.",
+        "vocabulary_slugs": [
+          "v-sayou",
+          "tsuki-v",
+          "v-juuryoku",
+          "umi",
+          "mizu",
+          "ugoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shinyou": {
+    "example_sentences": [
+      {
+        "japanese": "妹の「すぐ行く」という言葉は、もう信用しない。",
+        "english": "I no longer trust my little sister when she says \"I'll be right there.\"",
+        "vocabulary_slugs": [
+          "v-shinyou",
+          "imouto",
+          "sugu",
+          "iku-v",
+          "kotoba",
+          "mou"
+        ]
+      },
+      {
+        "japanese": "ここは小さい薬局ですが、町の人に信用されています。",
+        "english": "This is a small pharmacy, but the people in town trust it.",
+        "vocabulary_slugs": [
+          "v-shinyou",
+          "koko",
+          "chiisai",
+          "yakkyoku",
+          "machi-v",
+          "hito"
+        ]
+      },
+      {
+        "japanese": "遅れてばかりいると、信用を無くすよ。",
+        "english": "If you're always late, people will stop trusting you.",
+        "vocabulary_slugs": [
+          "v-shinyou",
+          "okureru",
+          "nakusu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shinyoudekiru": {
+    "example_sentences": [
+      {
+        "japanese": "この人なら信用できると思って、家の鍵を渡した。",
+        "english": "I felt this was someone I could trust, so I handed over my house key.",
+        "vocabulary_slugs": [
+          "v-shinyoudekiru",
+          "kono",
+          "hito",
+          "omou",
+          "ie",
+          "kagi",
+          "watasu"
+        ]
+      },
+      {
+        "japanese": "二十年前の地図だから、あまり信用できないよ。",
+        "english": "The map is twenty years old, so you can't really rely on it.",
+        "vocabulary_slugs": [
+          "v-shinyoudekiru",
+          "nen-year",
+          "mae",
+          "chizu",
+          "amari"
+        ]
+      },
+      {
+        "japanese": "信用できる歯医者を探しているんですが、誰か知りませんか。",
+        "english": "I'm looking for a dentist I can trust. Do you know anyone?",
+        "vocabulary_slugs": [
+          "v-shinyoudekiru",
+          "v-haisha-2",
+          "sagasu",
+          "v-dareka",
+          "shiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiyou-3": {
+    "example_sentences": [
+      {
+        "japanese": "明日は私用のため、会社を休みます。",
+        "english": "I'll be off work tomorrow for personal reasons.",
+        "vocabulary_slugs": [
+          "v-shiyou-3",
+          "ashita",
+          "v-tame",
+          "kaisha",
+          "yasumu"
+        ]
+      },
+      {
+        "japanese": "これは会社の車なので、私用では使えません。",
+        "english": "This is a company car, so I can't use it for personal things.",
+        "vocabulary_slugs": [
+          "v-shiyou-3",
+          "kore",
+          "kaisha",
+          "kuruma",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "姉はスマホを、仕事用と私用に分けている。",
+        "english": "My older sister keeps separate smartphones for work and personal use.",
+        "vocabulary_slugs": [
+          "v-shiyou-3",
+          "ane",
+          "v-sumaho",
+          "shigoto",
+          "v-wakeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiyou": {
+    "example_sentences": [
+      {
+        "japanese": "ただいま、こちらのエレベーターは使用できません。",
+        "english": "This elevator is currently out of use.",
+        "vocabulary_slugs": [
+          "v-shiyou",
+          "tadaima",
+          "kochira",
+          "erebeetaa",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "会議室の使用は、午後八時までです。",
+        "english": "The meeting room may be used until 8 p.m.",
+        "vocabulary_slugs": [
+          "v-shiyou",
+          "kaigi-shitsu",
+          "gogo",
+          "ji-oclock"
+        ]
+      },
+      {
+        "japanese": "トイレはずっと「使用中」なのに、中には誰もいなかった。",
+        "english": "The restroom said \"Occupied\" the whole time, but there was nobody inside.",
+        "vocabulary_slugs": [
+          "v-shiyou",
+          "toire",
+          "v-zutto",
+          "v-chuu-3",
+          "naka",
+          "dare-mo",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shuuden": {
+    "example_sentences": [
+      {
+        "japanese": "終電で寝てしまって、海の近くの駅まで行った。",
+        "english": "I fell asleep on the last train and ended up at a station by the sea.",
+        "vocabulary_slugs": [
+          "v-shuuden",
+          "neru",
+          "umi",
+          "chikaku",
+          "eki",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "すみません、終電は何時に出ますか。",
+        "english": "Excuse me, what time does the last train leave?",
+        "vocabulary_slugs": [
+          "v-shuuden",
+          "sumimasen",
+          "nannji",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "話が楽しくて、気づいたら終電の時間だった。",
+        "english": "The conversation was so much fun that before I knew it, it was time for the last train.",
+        "vocabulary_slugs": [
+          "v-shuuden",
+          "hanashi",
+          "tanoshii",
+          "v-kizuku",
+          "jikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-you-3": {
+    "example_sentences": [
+      {
+        "japanese": "急な用で、今日の会議に出られなくなりました。",
+        "english": "Something urgent has come up, and I can't make it to today's meeting.",
+        "vocabulary_slugs": [
+          "v-you-3",
+          "v-kyuu",
+          "kyou",
+          "kaigi",
+          "deru-v",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "君に用がある人が、外で待っているよ。",
+        "english": "There's someone waiting outside who has business with you.",
+        "vocabulary_slugs": [
+          "v-you-3",
+          "kimi",
+          "aru",
+          "hito",
+          "soto",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "用もないのに、弟が何度も部屋に入ってくる。",
+        "english": "My little brother keeps coming into my room even though he doesn't need anything.",
+        "vocabulary_slugs": [
+          "v-you-3",
+          "v-nai-2",
+          "otouto",
+          "do-degree",
+          "heya",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yougo": {
+    "example_sentences": [
+      {
+        "japanese": "医学用語が多くて、医者の話が半分も分からなかった。",
+        "english": "There were so many medical terms that I didn't understand even half of what the doctor said.",
+        "vocabulary_slugs": [
+          "v-yougo",
+          "v-igaku",
+          "ooi",
+          "isha",
+          "hanashi",
+          "hanbun",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "祖父は覚えたばかりのネット用語を、毎日メールで使っている。",
+        "english": "Every day, my grandfather uses the internet terms he's just learned in his emails.",
+        "vocabulary_slugs": [
+          "v-yougo",
+          "sofu",
+          "oboeru",
+          "v-netto",
+          "mainichi",
+          "meeru",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "テニスを始める前に、まず用語を覚えましょう。",
+        "english": "Before we start playing tennis, let's learn the terms first.",
+        "vocabulary_slugs": [
+          "v-yougo",
+          "tenisu",
+          "hajimeru",
+          "mae",
+          "mazu",
+          "oboeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-youi-2": {
+    "example_sentences": [
+      {
+        "japanese": "晩ご飯の用意ができたから、テレビを消して。",
+        "english": "Dinner's ready, so turn off the TV.",
+        "vocabulary_slugs": [
+          "v-youi-2",
+          "bangohan",
+          "dekiru",
+          "terebi",
+          "kesu"
+        ]
+      },
+      {
+        "japanese": "会議の前に、お茶を八人分用意しておいた。",
+        "english": "I got tea ready for eight people before the meeting.",
+        "vocabulary_slugs": [
+          "v-youi-2",
+          "kaigi",
+          "mae",
+          "ocha",
+          "nin-counter"
+        ]
+      },
+      {
+        "japanese": "お部屋に、タオルと歯ブラシが用意してあります。",
+        "english": "Towels and toothbrushes are provided in your room.",
+        "vocabulary_slugs": [
+          "v-youi-2",
+          "heya",
+          "taoru",
+          "haburashi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-youjin-2": {
+    "example_sentences": [
+      {
+        "japanese": "昨日転んだばかりなので、今日は用心して歩いている。",
+        "english": "I fell over just yesterday, so today I'm walking carefully.",
+        "vocabulary_slugs": [
+          "v-youjin-2",
+          "kinou",
+          "v-korobu",
+          "kyou",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "「火の用心」と書いた紙が、台所に貼ってある。",
+        "english": "There's a sign in the kitchen that says \"Be careful with fire.\"",
+        "vocabulary_slugs": [
+          "v-youjin-2",
+          "v-hi",
+          "kaku",
+          "kami-paper",
+          "daidokoro",
+          "haru-attach"
+        ]
+      },
+      {
+        "japanese": "用心のため、窓にも鍵をつけたほうがいいですよ。",
+        "english": "As a precaution, you should put locks on the windows too.",
+        "vocabulary_slugs": [
+          "v-youjin-2",
+          "v-tame",
+          "mado",
+          "kagi",
+          "tsukeru",
           "ii"
         ]
       }
