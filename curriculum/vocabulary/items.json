@@ -226720,7 +226720,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -226796,41 +226796,50 @@
           "furigana": "家[いえ]から高[こう]校[こう]まで、自[じ]転[てん]車[しゃ]で二[に]十[じゅう]分[ふん]ぐらいです。"
         },
         {
-          "japanese": "昨日、学校に傘を忘れました。",
-          "english": "I left my umbrella at school yesterday.",
+          "japanese": "子供が少なくなったので、町の小学校は二校だけになりました。",
+          "english": "There are fewer children now, so the town is down to just two elementary schools.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-kou-5",
-            "kinou",
-            "gakkou-v",
-            "kasa",
-            "wasureru"
+            "kodomo-v",
+            "v-sukunai",
+            "naru-become",
+            "machi-v",
+            "v-shougakkou",
+            "ni-v",
+            "v-kou-5"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kinou",
+              "vocabulary_slug": "kodomo-v",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "gakkou-v",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "kasa",
+              "vocabulary_slug": "naru-become",
               "start": 6,
-              "end": 7
+              "end": 9,
+              "surface_form": "なった",
+              "inflection": "ta"
             },
             {
-              "vocabulary_slug": "wasureru",
-              "start": 8,
-              "end": 13,
-              "surface_form": "忘れました",
+              "vocabulary_slug": "machi-v",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "v-shougakkou",
+              "start": 14,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "naru-become",
+              "start": 23,
+              "end": 28,
+              "surface_form": "なりました",
               "inflection": "masu"
             }
           ],
-          "furigana": "昨日[きのう]、学[がっ]校[こう]に傘[かさ]を忘[わす]れました。"
+          "furigana": "子[こ]供[ども]が少[すく]なくなったので、町[まち]の小[しょう]学[がっ]校[こう]は二[に]校[こう]だけになりました。"
         }
       ],
       "level": 13
