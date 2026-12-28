@@ -15672,14 +15672,15 @@
   "kiken": {
     "example_sentences": [
       {
-        "japanese": "携帯を見ながら自転車に乗るのは危険です。",
-        "english": "Riding a bike while looking at your phone is dangerous.",
+        "japanese": "窓のない部屋でストーブを使うのは危険だよ。",
+        "english": "It's dangerous to use a heater in a room with no windows.",
         "vocabulary_slugs": [
-          "keitai",
-          "miru-v",
-          "jitensha",
-          "noru",
-          "kiken"
+          "kiken",
+          "mado",
+          "v-nai-2",
+          "heya",
+          "v-sutoobu",
+          "tsukau"
         ]
       },
       {
@@ -15705,9 +15706,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kikoeru": {
@@ -30495,13 +30496,14 @@
         ]
       },
       {
-        "japanese": "彼は試験のことを心配するでしょう。",
-        "english": "He'll probably worry about the exam.",
+        "japanese": "ちゃんと鍵を掛けたから、心配しなくてもいいよ。",
+        "english": "I locked the door properly, so you don't have to worry.",
         "vocabulary_slugs": [
-          "kare",
-          "shiken",
-          "koto",
-          "shinpai-suru"
+          "shinpai-suru",
+          "v-chanto",
+          "kagi",
+          "kakeru-hang",
+          "ii"
         ]
       },
       {
@@ -30517,9 +30519,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shinsetsu": {
@@ -36158,15 +36160,16 @@
   "tsuredeiku": {
     "example_sentences": [
       {
-        "japanese": "夏になったら、娘を海へ連れて行くと約束しました。",
-        "english": "I promised my daughter I'd take her to the sea when summer comes.",
+        "japanese": "子供のころ、叔母がよく花火に連れて行ってくれた。",
+        "english": "When I was a kid, my aunt often took me to see the fireworks.",
         "vocabulary_slugs": [
-          "natsu",
-          "naru-become",
-          "musume",
-          "umi",
           "tsuredeiku",
-          "yakusoku"
+          "kodomo-v",
+          "v-koro",
+          "oba",
+          "yoku",
+          "hanabi",
+          "kureru"
         ]
       },
       {
@@ -36193,9 +36196,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsuretekuru": {
@@ -119409,6 +119412,687 @@
           "v-tsuushin",
           "v-kyuuni",
           "v-kireru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-baba": {
+    "example_sentences": [
+      {
+        "japanese": "今日は初めて馬に乗って、馬場をゆっくり回った。",
+        "english": "Today I rode a horse for the first time and went slowly around the riding ground.",
+        "vocabulary_slugs": [
+          "v-baba",
+          "kyou",
+          "v-hajimete",
+          "uma",
+          "noru",
+          "yukkuri",
+          "mawaru"
+        ]
+      },
+      {
+        "japanese": "馬場に入る前に、この帽子をかぶってください。",
+        "english": "Please put on this hat before you enter the riding ground.",
+        "vocabulary_slugs": [
+          "v-baba",
+          "hairu-v",
+          "mae",
+          "kono",
+          "boushi",
+          "v-kaburu"
+        ]
+      },
+      {
+        "japanese": "雨の後は馬場が重くて、馬が走りにくいそうだ。",
+        "english": "I hear the racetrack gets heavy after rain, which makes it hard for the horses to run.",
+        "vocabulary_slugs": [
+          "v-baba",
+          "ame-v",
+          "v-ato",
+          "omoi",
+          "uma",
+          "hashiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-choujou": {
+    "example_sentences": [
+      {
+        "japanese": "頂上に着いたら、おにぎりを食べましょう。",
+        "english": "When we get to the top, let's eat our rice balls.",
+        "vocabulary_slugs": [
+          "v-choujou",
+          "v-tsuku-2",
+          "v-onigiri",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "頂上まであと少しなのに、もう足が動かない。",
+        "english": "The summit is just a little further, but my legs won't move anymore.",
+        "vocabulary_slugs": [
+          "v-choujou",
+          "v-ato",
+          "sukoshi",
+          "mou",
+          "ashi-v",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "あの山の頂上には、小さな郵便局があるんだって。",
+        "english": "I hear there's a little post office at the top of that mountain.",
+        "vocabulary_slugs": [
+          "v-choujou",
+          "ano",
+          "yama-v",
+          "v-chiisana",
+          "yuubinkyoku",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-futsuu": {
+    "example_sentences": [
+      {
+        "japanese": "昨夜の火事で、町の電話が一時不通になった。",
+        "english": "Last night's fire knocked out the town's phones for a while.",
+        "vocabulary_slugs": [
+          "v-futsuu",
+          "v-yuube",
+          "v-kaji-2",
+          "machi-v",
+          "denwa",
+          "ichiji",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "電車が不通の間、駅の前から無料のバスが出ます。",
+        "english": "While the trains are out of service, free buses leave from in front of the station.",
+        "vocabulary_slugs": [
+          "v-futsuu",
+          "densha",
+          "aida",
+          "eki",
+          "mae",
+          "v-muryou",
+          "basu",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "鉄道が不通でも、会社を休むことはできない。",
+        "english": "Even with the railway down, I can't take the day off work.",
+        "vocabulary_slugs": [
+          "v-futsuu",
+          "v-tetsudou",
+          "kaisha",
+          "yasumu",
+          "koto",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-haichi": {
+    "example_sentences": [
+      {
+        "japanese": "机の配置を変えたら、教室が広く見えた。",
+        "english": "When we changed the layout of the desks, the classroom looked bigger.",
+        "vocabulary_slugs": [
+          "v-haichi",
+          "tsukue",
+          "kaeru-change",
+          "kyoushitsu",
+          "hiroi",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "会場の入口には、警官が二人配置されている。",
+        "english": "Two police officers are posted at the entrance to the venue.",
+        "vocabulary_slugs": [
+          "v-haichi",
+          "v-kaijou",
+          "iriguchi",
+          "keikan",
+          "v-futari",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "ボタンの配置が変わって、このアプリは使いにくくなった。",
+        "english": "The buttons got moved around, and now this app is hard to use.",
+        "vocabulary_slugs": [
+          "v-haichi",
+          "v-botan",
+          "kawaru",
+          "kono",
+          "apuri",
+          "tsukau",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-haitatsu": {
+    "example_sentences": [
+      {
+        "japanese": "雨の日も、新聞の配達は朝四時に始まります。",
+        "english": "Even on rainy days, the newspaper delivery starts at four in the morning.",
+        "vocabulary_slugs": [
+          "v-haitatsu",
+          "ame-v",
+          "hi-sun-v",
+          "shinbun",
+          "asa",
+          "yon-v",
+          "ji-oclock",
+          "hajimaru"
+        ]
+      },
+      {
+        "japanese": "新しいベッドの配達は土曜日の午後だって。",
+        "english": "They say the new bed is being delivered on Saturday afternoon.",
+        "vocabulary_slugs": [
+          "v-haitatsu",
+          "atarashii-adj",
+          "beddo",
+          "doyoubi",
+          "gogo"
+        ]
+      },
+      {
+        "japanese": "すみません、この花を病院まで配達してもらえますか。",
+        "english": "Excuse me, could you deliver these flowers to the hospital?",
+        "vocabulary_slugs": [
+          "v-haitatsu",
+          "sumimasen",
+          "kono",
+          "hana-v",
+          "byouin",
+          "suru",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-renchuu": {
+    "example_sentences": [
+      {
+        "japanese": "うるさい連中が公園で一晩中歌っていた。",
+        "english": "A noisy bunch was singing in the park all night long.",
+        "vocabulary_slugs": [
+          "v-renchuu",
+          "v-urusai",
+          "kouen",
+          "v-hitobanjuu",
+          "utau"
+        ]
+      },
+      {
+        "japanese": "あんな連中とはもう遊ばないほうがいいよ。",
+        "english": "You'd better not hang out with that gang anymore.",
+        "vocabulary_slugs": [
+          "v-renchuu",
+          "anna",
+          "mou",
+          "asobu",
+          "hou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "昨日は会社の連中とビールを飲みに行った。",
+        "english": "Yesterday I went out for beers with the bunch from work.",
+        "vocabulary_slugs": [
+          "v-renchuu",
+          "kinou",
+          "kaisha",
+          "biiru",
+          "nomu-v",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-renzoku": {
+    "example_sentences": [
+      {
+        "japanese": "弟は五日連続で宿題を忘れた。",
+        "english": "My little brother forgot his homework five days in a row.",
+        "vocabulary_slugs": [
+          "v-renzoku",
+          "otouto",
+          "itsuka",
+          "shukudai",
+          "wasureru"
+        ]
+      },
+      {
+        "japanese": "今日はミスの連続で、部長に叱られてしまった。",
+        "english": "It was one mistake after another today, and I ended up getting scolded by my manager.",
+        "vocabulary_slugs": [
+          "v-renzoku",
+          "kyou",
+          "v-misu",
+          "buchou",
+          "shikaru"
+        ]
+      },
+      {
+        "japanese": "今夜は好きなアニメを四時間連続で見るつもりだ。",
+        "english": "Tonight I plan to watch my favorite anime for four hours straight.",
+        "vocabulary_slugs": [
+          "v-renzoku",
+          "v-konya",
+          "suki",
+          "v-anime",
+          "yon-v",
+          "jikan",
+          "miru-v",
+          "v-tsumori"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tehai": {
+    "example_sentences": [
+      {
+        "japanese": "部長、明日の会議のお弁当はもう手配しました。",
+        "english": "I've already arranged the boxed lunches for tomorrow's meeting, sir.",
+        "vocabulary_slugs": [
+          "v-tehai",
+          "buchou",
+          "ashita",
+          "kaigi",
+          "v-obentou",
+          "mou",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "旅行の手配は全部姉がしてくれた。",
+        "english": "My older sister made all the travel arrangements for us.",
+        "vocabulary_slugs": [
+          "v-tehai",
+          "ryokou-suru",
+          "zenbu",
+          "ane",
+          "suru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "お客さんが増えたから、もっと椅子を手配しなければならない。",
+        "english": "We have more guests now, so I have to arrange for more chairs.",
+        "vocabulary_slugs": [
+          "v-tehai",
+          "okyakusan",
+          "fueru-v",
+          "motto",
+          "isu",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tokai": {
+    "example_sentences": [
+      {
+        "japanese": "都会は夜も明るくて、星があまり見えない。",
+        "english": "The city is bright even at night, and you can hardly see the stars.",
+        "vocabulary_slugs": [
+          "v-tokai",
+          "yoru",
+          "akarui",
+          "hoshi",
+          "amari",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "息子は都会で働きたいと言って、村を出ていった。",
+        "english": "My son said he wanted to work in the city, and he left the village.",
+        "vocabulary_slugs": [
+          "v-tokai",
+          "musuko",
+          "hataraku",
+          "iu-v",
+          "v-mura",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "都会の電車は人が多すぎて、まだ慣れていません。",
+        "english": "The trains in the city are far too crowded, and I'm still not used to them.",
+        "vocabulary_slugs": [
+          "v-tokai",
+          "densha",
+          "hito",
+          "v-oosugiru",
+          "mada",
+          "nareru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toorisugiru": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、美術館はもう通り過ぎてしまいましたか。",
+        "english": "Excuse me, have we already gone past the art museum?",
+        "vocabulary_slugs": [
+          "v-toorisugiru",
+          "sumimasen",
+          "v-bijutsukan",
+          "mou"
+        ]
+      },
+      {
+        "japanese": "嵐が通り過ぎるまで、この店で待ちましょう。",
+        "english": "Let's wait in this shop until the storm goes past.",
+        "vocabulary_slugs": [
+          "v-toorisugiru",
+          "arashi",
+          "kono",
+          "mise",
+          "matsu"
+        ]
+      },
+      {
+        "japanese": "黒い猫が私の前を通り過ぎて、隣の庭に入っていった。",
+        "english": "A black cat went past me and into the garden next door.",
+        "vocabulary_slugs": [
+          "v-toorisugiru",
+          "kuroi",
+          "neko",
+          "watashi",
+          "mae",
+          "tonari",
+          "niwa",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsure": {
+    "example_sentences": [
+      {
+        "japanese": "連れが後から来るので、席を二つお願いします。",
+        "english": "My companion is coming later, so two seats, please.",
+        "vocabulary_slugs": [
+          "v-tsure",
+          "v-ato",
+          "kuru-v",
+          "seki-seat",
+          "futatsu",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "旅で出会ったおじいさんの連れは、小さな猿だった。",
+        "english": "The old man I met on my trip had a small monkey for a companion.",
+        "vocabulary_slugs": [
+          "v-tsure",
+          "v-tabi",
+          "v-deau",
+          "ojiisan",
+          "v-chiisana",
+          "saru"
+        ]
+      },
+      {
+        "japanese": "連れは今、お手洗いに行っています。",
+        "english": "The person I'm with is in the restroom right now.",
+        "vocabulary_slugs": [
+          "v-tsure",
+          "ima",
+          "otearai",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuredasu": {
+    "example_sentences": [
+      {
+        "japanese": "天気がいいから、祖父を庭に連れ出した。",
+        "english": "The weather was nice, so I took my grandfather out into the garden.",
+        "vocabulary_slugs": [
+          "v-tsuredasu",
+          "tenki",
+          "ii",
+          "sofu",
+          "niwa"
+        ]
+      },
+      {
+        "japanese": "姉は部屋で泣いていた私を、映画に連れ出してくれた。",
+        "english": "I was crying in my room, and my older sister took me out to a movie.",
+        "vocabulary_slugs": [
+          "v-tsuredasu",
+          "ane",
+          "heya",
+          "naku",
+          "watashi",
+          "eiga",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "誰かが夜中に、小屋から牛を連れ出したらしい。",
+        "english": "Apparently someone took a cow out of the shed in the middle of the night.",
+        "vocabulary_slugs": [
+          "v-tsuredasu",
+          "v-dareka",
+          "v-yonaka",
+          "v-koya",
+          "ushi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsureru": {
+    "example_sentences": [
+      {
+        "japanese": "子供を連れて電車に乗るのは大変だ。",
+        "english": "Riding the train with a child in tow is hard work.",
+        "vocabulary_slugs": [
+          "v-tsureru",
+          "kodomo-v",
+          "densha",
+          "noru",
+          "taihen"
+        ]
+      },
+      {
+        "japanese": "あの人は毎朝、大きい犬を三匹連れて歩いている。",
+        "english": "Every morning, that person walks along with three big dogs.",
+        "vocabulary_slugs": [
+          "v-tsureru",
+          "v-anohito",
+          "maiasa",
+          "ookii",
+          "inu",
+          "san-v",
+          "hiki",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "兄は正月に、恋人を連れて帰ってきた。",
+        "english": "My older brother came home for New Year's and brought his partner with him.",
+        "vocabulary_slugs": [
+          "v-tsureru",
+          "ani",
+          "v-shougatsu",
+          "koibito",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuujiru": {
+    "example_sentences": [
+      {
+        "japanese": "私の日本語が通じるかどうか、少し不安です。",
+        "english": "I'm a little nervous about whether my Japanese will be understood.",
+        "vocabulary_slugs": [
+          "v-tsuujiru",
+          "watashi",
+          "nihongo",
+          "sukoshi",
+          "fuan"
+        ]
+      },
+      {
+        "japanese": "海に通じる細い道を、自転車でゆっくり走った。",
+        "english": "I rode my bicycle slowly along a narrow road that leads to the sea.",
+        "vocabulary_slugs": [
+          "v-tsuujiru",
+          "umi",
+          "hosoi-adj",
+          "michi-v",
+          "jitensha",
+          "yukkuri",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "この村では、電話が通じる所は学校の屋上だけだ。",
+        "english": "In this village, the only place where phones connect is the school roof.",
+        "vocabulary_slugs": [
+          "v-tsuujiru",
+          "kono",
+          "v-mura",
+          "denwa",
+          "tokoro",
+          "gakkou-v",
+          "v-okujou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuukou": {
+    "example_sentences": [
+      {
+        "japanese": "この先は工事のため、車の通行ができません。",
+        "english": "Because of construction, cars can't pass beyond this point.",
+        "vocabulary_slugs": [
+          "v-tsuukou",
+          "kono",
+          "v-saki-2",
+          "v-kouji",
+          "v-tame",
+          "kuruma",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "大きいトラックの通行が増えて、家の前がうるさくなった。",
+        "english": "More big trucks are passing through now, and it has gotten noisy in front of our house.",
+        "vocabulary_slugs": [
+          "v-tsuukou",
+          "ookii",
+          "v-torakku",
+          "fueru-v",
+          "ie",
+          "mae",
+          "v-urusai",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "入口に自転車を置くと、通行する人が困ります。",
+        "english": "If you leave your bicycle in the entrance, it gets in the way of people passing through.",
+        "vocabulary_slugs": [
+          "v-tsuukou",
+          "iriguchi",
+          "jitensha",
+          "oku",
+          "suru",
+          "hito",
+          "komaru"
         ]
       }
     ],
