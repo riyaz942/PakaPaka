@@ -42709,14 +42709,17 @@
   "uriage": {
     "example_sentences": [
       {
-        "japanese": "夏はアイスクリームの売上が一番多いです。",
-        "english": "Ice cream sales are highest in summer.",
+        "japanese": "店を閉めた後で、その日の売上をノートに書く。",
+        "english": "After closing the shop, I write the day's sales in a notebook.",
         "vocabulary_slugs": [
-          "natsu",
-          "aisukuriimu",
           "uriage",
-          "ichiban",
-          "ooi"
+          "mise",
+          "shimeru",
+          "v-ato",
+          "sono",
+          "hi-sun-v",
+          "nooto",
+          "kaku"
         ]
       },
       {
@@ -42731,21 +42734,22 @@
         ]
       },
       {
-        "japanese": "新しいメニューを始めてから、売上が増えました。",
-        "english": "Sales have gone up since we started the new menu.",
+        "japanese": "コンサートの売上は、全部動物園のために使われます。",
+        "english": "All the sales from the concert will be used for the zoo.",
         "vocabulary_slugs": [
-          "atarashii-adj",
-          "menyuu",
-          "hajimeru",
           "uriage",
-          "fueru-v"
+          "v-konsaato",
+          "zenbu",
+          "v-doubutsuen",
+          "v-tame",
+          "tsukau"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "rieki": {
@@ -89166,6 +89170,797 @@
           "v-wakeru",
           "miru-v",
           "v-ya-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chijin": {
+    "example_sentences": [
+      {
+        "japanese": "知人から、駅に近い安いアパートの話を聞いた。",
+        "english": "I heard from an acquaintance about a cheap apartment near the station.",
+        "vocabulary_slugs": [
+          "v-chijin",
+          "eki",
+          "chikai",
+          "yasui-adj",
+          "v-apaato",
+          "hanashi",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "「友達ですか。」「いいえ、ただの知人です。」",
+        "english": "\"Is he a friend of yours?\" \"No, just an acquaintance.\"",
+        "vocabulary_slugs": [
+          "v-chijin",
+          "tomodachi",
+          "iie",
+          "v-tada"
+        ]
+      },
+      {
+        "japanese": "父の知人に、有名な作家がいるそうだ。",
+        "english": "Apparently, one of my father's acquaintances is a famous writer.",
+        "vocabulary_slugs": [
+          "v-chijin",
+          "chichi",
+          "yuumei",
+          "v-sakka",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hajimeni": {
+    "example_sentences": [
+      {
+        "japanese": "初めに、ここに名前と住所を書いてください。",
+        "english": "First, please write your name and address here.",
+        "vocabulary_slugs": [
+          "v-hajimeni",
+          "koko",
+          "namae",
+          "juusho",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "カレーを作るとき、僕は初めに野菜を全部切る。",
+        "english": "When I make curry, I cut up all the vegetables first.",
+        "vocabulary_slugs": [
+          "v-hajimeni",
+          "karee",
+          "tsukuru",
+          "boku",
+          "yasai",
+          "zenbu",
+          "kiru-cut"
+        ]
+      },
+      {
+        "japanese": "旅館に着いたら、初めにお茶とお菓子が出た。",
+        "english": "When we got to the inn, we were first served tea and sweets.",
+        "vocabulary_slugs": [
+          "v-hajimeni",
+          "ryokan",
+          "v-tsuku-2",
+          "ocha",
+          "okashi",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hatashite": {
+    "example_sentences": [
+      {
+        "japanese": "この古い車で、果たして山の上まで行けるだろうか。",
+        "english": "Can we really make it to the top of the mountain in this old car?",
+        "vocabulary_slugs": [
+          "v-hatashite",
+          "kono",
+          "furui-adj",
+          "kuruma",
+          "yama-v",
+          "ue",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "果たして、弟が作ったケーキは食べられるのでしょうか。",
+        "english": "Is the cake my little brother made really edible?",
+        "vocabulary_slugs": [
+          "v-hatashite",
+          "otouto",
+          "tsukuru",
+          "keeki",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "雨が降ると思っていたら、果たして夕方から降った。",
+        "english": "I'd been thinking it would rain, and sure enough, it did from the evening.",
+        "vocabulary_slugs": [
+          "v-hatashite",
+          "ame-v",
+          "furu-rain",
+          "omou",
+          "yuugata"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikisaki": {
+    "example_sentences": [
+      {
+        "japanese": "バスに乗る前に、行き先をよく見てください。",
+        "english": "Please check the destination carefully before you get on the bus.",
+        "vocabulary_slugs": [
+          "v-ikisaki",
+          "basu",
+          "noru",
+          "mae",
+          "yoku",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "次の旅行の行き先は、海と山のどちらがいい？",
+        "english": "For our next trip, which would you rather go to, the sea or the mountains?",
+        "vocabulary_slugs": [
+          "v-ikisaki",
+          "tsugi",
+          "ryokou-suru",
+          "umi",
+          "yama-v",
+          "dochira",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "父は毎週土曜日に出かけるのに、行き先は誰も知らない。",
+        "english": "My dad goes out every Saturday, yet nobody knows where he goes.",
+        "vocabulary_slugs": [
+          "v-ikisaki",
+          "chichi",
+          "maishuu",
+          "doyoubi",
+          "dekakeru",
+          "dare-mo",
+          "shiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jisoku": {
+    "example_sentences": [
+      {
+        "japanese": "学校の前の道は、時速三十キロまでです。",
+        "english": "The speed limit on the road in front of the school is 30 kilometers per hour.",
+        "vocabulary_slugs": [
+          "v-jisoku",
+          "gakkou-v",
+          "mae",
+          "michi-v",
+          "san-v",
+          "juu-v",
+          "v-kiro"
+        ]
+      },
+      {
+        "japanese": "台風は今、時速二十キロで北に向かっています。",
+        "english": "The typhoon is now heading north at 20 kilometers per hour.",
+        "vocabulary_slugs": [
+          "v-jisoku",
+          "taifuu",
+          "ima",
+          "ni-v",
+          "juu-v",
+          "v-kiro",
+          "kita-v",
+          "v-mukau"
+        ]
+      },
+      {
+        "japanese": "あの鳥は、時速何キロで飛べるの？",
+        "english": "How many kilometers per hour can that bird fly?",
+        "vocabulary_slugs": [
+          "v-jisoku",
+          "ano",
+          "tori",
+          "nan",
+          "v-kiro",
+          "tobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-korogaru": {
+    "example_sentences": [
+      {
+        "japanese": "おにぎりが階段を転がって、犬の前で止まった。",
+        "english": "The rice ball rolled down the stairs and stopped in front of the dog.",
+        "vocabulary_slugs": [
+          "v-korogaru",
+          "v-onigiri",
+          "kaidan",
+          "inu",
+          "mae",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "すみません、私のペンがそちらに転がりました。",
+        "english": "Excuse me, my pen rolled over your way.",
+        "vocabulary_slugs": [
+          "v-korogaru",
+          "sumimasen",
+          "watashi",
+          "pen",
+          "sochira"
+        ]
+      },
+      {
+        "japanese": "卵が転がらないように、タオルの上に置いた。",
+        "english": "I put the eggs on a towel so they wouldn't roll.",
+        "vocabulary_slugs": [
+          "v-korogaru",
+          "tamago",
+          "taoru",
+          "ue",
+          "oku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koukai": {
+    "example_sentences": [
+      {
+        "japanese": "好きなアニメの映画が、やっと明日公開される！",
+        "english": "The movie of my favorite anime is finally coming out tomorrow!",
+        "vocabulary_slugs": [
+          "v-koukai",
+          "suki",
+          "v-anime",
+          "eiga",
+          "v-yatto",
+          "ashita"
+        ]
+      },
+      {
+        "japanese": "この古い家の庭は、春だけ公開されています。",
+        "english": "The garden of this old house is open to the public only in spring.",
+        "vocabulary_slugs": [
+          "v-koukai",
+          "kono",
+          "furui-adj",
+          "ie",
+          "niwa",
+          "haru"
+        ]
+      },
+      {
+        "japanese": "彼女は、自分で作ったアプリを無料で公開した。",
+        "english": "She released an app she had made herself for free.",
+        "vocabulary_slugs": [
+          "v-koukai",
+          "kanojo",
+          "jibun",
+          "tsukuru",
+          "apuri",
+          "v-muryou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mageru": {
+    "example_sentences": [
+      {
+        "japanese": "手首を曲げたとき、どこが痛いですか。",
+        "english": "Where does it hurt when you bend your wrist?",
+        "vocabulary_slugs": [
+          "v-mageru",
+          "v-tekubi",
+          "doko",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんがスプーンを曲げたので、全員びっくりした。",
+        "english": "The baby bent a spoon, and everyone was astonished.",
+        "vocabulary_slugs": [
+          "v-mageru",
+          "akachan",
+          "supuun",
+          "v-zenin",
+          "bikkuri-suru"
+        ]
+      },
+      {
+        "japanese": "祖父は、一度言った意見を全然曲げない。",
+        "english": "Once my grandfather gives an opinion, he won't bend at all.",
+        "vocabulary_slugs": [
+          "v-mageru",
+          "sofu",
+          "v-ichido",
+          "iu-v",
+          "iken",
+          "zenzen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mouikkai": {
+    "example_sentences": [
+      {
+        "japanese": "よく聞こえませんでした。もう一回お願いします。",
+        "english": "I couldn't hear you well. One more time, please.",
+        "vocabulary_slugs": [
+          "v-mouikkai",
+          "yoku",
+          "kikoeru",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "いい映画でしたね。もう一回見に行きませんか。",
+        "english": "That was a good movie, wasn't it? Shall we go see it one more time?",
+        "vocabulary_slugs": [
+          "v-mouikkai",
+          "ii",
+          "eiga",
+          "miru-v",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "このゲーム、もう一回やったら寝るよ。",
+        "english": "I'll go to bed after I play this game one more time.",
+        "vocabulary_slugs": [
+          "v-mouikkai",
+          "kono",
+          "geemu",
+          "v-yaru",
+          "neru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mujin": {
+    "example_sentences": [
+      {
+        "japanese": "この駅は無人なので、切符は電車の中で買ってください。",
+        "english": "This station is unstaffed, so please buy your ticket on the train.",
+        "vocabulary_slugs": [
+          "v-mujin",
+          "kono",
+          "eki",
+          "kippu",
+          "densha",
+          "naka",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "無人のレジは、まだ使い方がよく分からない。",
+        "english": "I still don't really understand how to use the unstaffed registers.",
+        "vocabulary_slugs": [
+          "v-mujin",
+          "v-reji",
+          "mada",
+          "tsukau",
+          "yoku",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "無人の車が町を走っていて、祖母はびっくりした。",
+        "english": "My grandmother was amazed to see a driverless car going through town.",
+        "vocabulary_slugs": [
+          "v-mujin",
+          "kuruma",
+          "machi-v",
+          "hashiru",
+          "sobo",
+          "bikkuri-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ososugiru": {
+    "example_sentences": [
+      {
+        "japanese": "夜十時に先生に電話するのは、遅すぎるでしょうか。",
+        "english": "Would ten at night be too late to call my teacher?",
+        "vocabulary_slugs": [
+          "v-ososugiru",
+          "yoru",
+          "juu-v",
+          "ji-oclock",
+          "sensei",
+          "denwa",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "ごめん、起きるのが遅すぎた。今すぐ行く！",
+        "english": "Sorry, I got up too late. I'm coming right now!",
+        "vocabulary_slugs": [
+          "v-ososugiru",
+          "v-gomen",
+          "okiru",
+          "v-imasugu",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "返事が遅すぎて、安い部屋はもう借りられていた。",
+        "english": "My reply came too late, and the cheap room had already been rented.",
+        "vocabulary_slugs": [
+          "v-ososugiru",
+          "v-henji",
+          "yasui-adj",
+          "heya",
+          "mou",
+          "kariru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-san-2": {
+    "example_sentences": [
+      {
+        "japanese": "日本に、富士山より高い山はありません。",
+        "english": "There is no mountain in Japan higher than Mt. Fuji.",
+        "vocabulary_slugs": [
+          "v-san-2",
+          "nihon",
+          "takai-adj",
+          "yama-v",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "御岳山で食べたおにぎりは、とてもおいしかった。",
+        "english": "The rice balls we ate on Mt. Mitake were delicious.",
+        "vocabulary_slugs": [
+          "v-san-2",
+          "taberu",
+          "v-onigiri",
+          "totemo",
+          "oishii"
+        ]
+      },
+      {
+        "japanese": "五台山の上から、町と海がきれいに見えた。",
+        "english": "From the top of Mt. Godai, we had a beautiful view of the town and the sea.",
+        "vocabulary_slugs": [
+          "v-san-2",
+          "ue",
+          "machi-v",
+          "umi",
+          "kirei",
+          "mieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sankaku": {
+    "example_sentences": [
+      {
+        "japanese": "母はサンドイッチをいつも三角に切る。",
+        "english": "My mom always cuts sandwiches into triangles.",
+        "vocabulary_slugs": [
+          "v-sankaku",
+          "haha",
+          "sandoicchi",
+          "itsumo",
+          "kiru-cut"
+        ]
+      },
+      {
+        "japanese": "すみません、あの三角の建物は何ですか。",
+        "english": "Excuse me, what is that triangular building?",
+        "vocabulary_slugs": [
+          "v-sankaku",
+          "sumimasen",
+          "ano",
+          "v-tatemono",
+          "nan"
+        ]
+      },
+      {
+        "japanese": "妹の絵では、山も木も全部三角だ。",
+        "english": "In my little sister's drawings, the mountains and trees are all triangles.",
+        "vocabulary_slugs": [
+          "v-sankaku",
+          "imouto",
+          "e-picture",
+          "yama-v",
+          "ki-tree-v",
+          "zenbu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shikou-3": {
+    "example_sentences": [
+      {
+        "japanese": "熱が高くて、思考がはっきりしない。",
+        "english": "I have a high fever, and I can't think clearly.",
+        "vocabulary_slugs": [
+          "v-shikou-3",
+          "netsu",
+          "takai-adj",
+          "v-hakkiri",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "外国語を学べば、思考も広がるでしょう。",
+        "english": "If you learn a foreign language, your thinking will probably broaden too.",
+        "vocabulary_slugs": [
+          "v-shikou-3",
+          "gaikoku",
+          "v-go-2",
+          "v-manabu",
+          "v-hirogaru"
+        ]
+      },
+      {
+        "japanese": "うちの猫の思考は、僕には全然分からない。",
+        "english": "I have no idea at all what goes on in our cat's mind.",
+        "vocabulary_slugs": [
+          "v-shikou-3",
+          "uchi",
+          "neko",
+          "boku",
+          "zenzen",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiritsu": {
+    "example_sentences": [
+      {
+        "japanese": "姉は私立の中学校で英語を教えている。",
+        "english": "My older sister teaches English at a private junior high school.",
+        "vocabulary_slugs": [
+          "v-shiritsu",
+          "ane",
+          "v-chuugakkou",
+          "eigo",
+          "oshieru"
+        ]
+      },
+      {
+        "japanese": "ここは私立の図書館なので、料金が要ります。",
+        "english": "This is a private library, so there is a fee.",
+        "vocabulary_slugs": [
+          "v-shiritsu",
+          "koko",
+          "toshokan",
+          "v-ryoukin",
+          "iru-need"
+        ]
+      },
+      {
+        "japanese": "私立の大学は高いから、アルバイトをしなければならない。",
+        "english": "Private universities are expensive, so I have to work part-time.",
+        "vocabulary_slugs": [
+          "v-shiritsu",
+          "daigaku",
+          "takai-adj",
+          "v-arubaito",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tachidomaru": {
+    "example_sentences": [
+      {
+        "japanese": "どこからかピアノの音が聞こえて、思わず立ち止まった。",
+        "english": "I heard a piano from somewhere and stopped without thinking.",
+        "vocabulary_slugs": [
+          "v-tachidomaru",
+          "doko",
+          "piano",
+          "v-oto",
+          "kikoeru",
+          "v-omowazu"
+        ]
+      },
+      {
+        "japanese": "危ないですから、出口の前で立ち止まらないでください。",
+        "english": "It's dangerous, so please don't stop in front of the exit.",
+        "vocabulary_slugs": [
+          "v-tachidomaru",
+          "abunai",
+          "deguchi",
+          "mae"
+        ]
+      },
+      {
+        "japanese": "うちの犬は、散歩のとき、いつも同じ木の前で立ち止まる。",
+        "english": "On walks, our dog always stops in front of the same tree.",
+        "vocabulary_slugs": [
+          "v-tachidomaru",
+          "uchi",
+          "inu",
+          "sanpo-suru",
+          "itsumo",
+          "onaji",
+          "ki-tree-v",
+          "mae"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-temae": {
+    "example_sentences": [
+      {
+        "japanese": "銀行の手前で、右に曲がってください。",
+        "english": "Please turn right just before the bank.",
+        "vocabulary_slugs": [
+          "v-temae",
+          "ginkou",
+          "migi-v",
+          "magaru"
+        ]
+      },
+      {
+        "japanese": "写真の手前に写っている少年が、私の祖父です。",
+        "english": "The boy at the front of the photo is my grandfather.",
+        "vocabulary_slugs": [
+          "v-temae",
+          "shashin",
+          "v-utsuru",
+          "shounen",
+          "watashi",
+          "sofu"
+        ]
+      },
+      {
+        "japanese": "降りる駅の一つ手前で起こしてね。",
+        "english": "Wake me up one stop before ours, okay?",
+        "vocabulary_slugs": [
+          "v-temae",
+          "oriru",
+          "eki",
+          "hitotsu",
+          "v-okosu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakan": {
+    "example_sentences": [
+      {
+        "japanese": "夜間は、病院の後ろの入口から入ってください。",
+        "english": "At night, please come in through the entrance at the back of the hospital.",
+        "vocabulary_slugs": [
+          "v-yakan",
+          "byouin",
+          "ushiro",
+          "iriguchi",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "夜間の運転は目が疲れるから、好きじゃない。",
+        "english": "I don't like driving at night because it tires my eyes.",
+        "vocabulary_slugs": [
+          "v-yakan",
+          "unten-suru",
+          "me-v",
+          "v-tsukareru",
+          "suki"
+        ]
+      },
+      {
+        "japanese": "兄は夜間の大学で学びながら、昼は銀行で働いている。",
+        "english": "My older brother works at a bank by day while studying at a night college.",
+        "vocabulary_slugs": [
+          "v-yakan",
+          "ani",
+          "daigaku",
+          "v-manabu",
+          "hiru",
+          "ginkou",
+          "hataraku"
         ]
       }
     ],
