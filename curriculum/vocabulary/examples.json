@@ -13817,37 +13817,34 @@
         ]
       },
       {
-        "japanese": "新しい町に引っ越してから、少し寂しく感じる日が多い。",
-        "english": "Since moving to a new town, I often have days when I feel a little lonely.",
+        "japanese": "同じ道なのに、帰りは短く感じるね。",
+        "english": "It's the same road, but the way back feels shorter, doesn't it?",
         "vocabulary_slugs": [
-          "atarashii-adj",
-          "machi-v",
-          "hikkosu",
-          "sukoshi",
-          "sabishii",
-          "kanjiru",
-          "hi-sun-v",
-          "ooi"
+          "onaji",
+          "michi-v",
+          "v-kaeri",
+          "mijikai",
+          "kanjiru"
         ]
       },
       {
-        "japanese": "試験の前は、一時間がとても短く感じる。",
-        "english": "Right before an exam, an hour feels really short.",
+        "japanese": "去年買ったズボンが、少しきつく感じる。太ったかもしれない。",
+        "english": "The pants I bought last year feel a little tight. I may have put on weight.",
         "vocabulary_slugs": [
-          "shiken",
-          "mae",
-          "ichi-v",
-          "jikan",
-          "totemo",
-          "mijikai",
+          "kyonen",
+          "kau-v",
+          "zubon",
+          "sukoshi",
+          "kitsui",
+          "v-futoru",
           "kanjiru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kankyou": {
@@ -47043,14 +47040,15 @@
         ]
       },
       {
-        "japanese": "怒っても、お客さんの前では感情を見せないでください。",
-        "english": "Even if you're angry, please don't show your emotions in front of customers.",
+        "japanese": "短いメールだけでは、私の感情は伝わらないと思う。",
+        "english": "I don't think a short email alone will get my feelings across.",
         "vocabulary_slugs": [
-          "okoru-angry",
-          "okyakusan",
-          "mae",
-          "kanjou",
-          "miseru"
+          "mijikai",
+          "meeru",
+          "watashi",
+          "tsutawaru",
+          "omou",
+          "kanjou"
         ]
       },
       {
@@ -47065,9 +47063,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "seikaku": {
@@ -49063,12 +49061,17 @@
         ]
       },
       {
-        "japanese": "地方によって、習慣が変わります。",
-        "english": "Customs change from region to region.",
+        "japanese": "日本には、家に入るときに靴を脱ぐ習慣があります。",
+        "english": "In Japan, it is the custom to take off your shoes when you enter a home.",
         "vocabulary_slugs": [
-          "chihou",
-          "shuukan-custom",
-          "kawaru"
+          "nihon",
+          "ie",
+          "hairu-v",
+          "v-toki",
+          "kutsu",
+          "nugu",
+          "aru",
+          "shuukan-custom"
         ]
       },
       {
@@ -49086,9 +49089,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "souiu": {
@@ -106934,6 +106937,690 @@
           "v-kyuuni",
           "v-netto",
           "v-setsudan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iikanji": {
+    "example_sentences": [
+      {
+        "japanese": "この喫茶店、静かでいい感じだね。",
+        "english": "This coffee shop is nice and quiet. I like the feel of it.",
+        "vocabulary_slugs": [
+          "kono",
+          "kissaten",
+          "shizuka",
+          "v-iikanji"
+        ]
+      },
+      {
+        "japanese": "いい感じですよ。そのままゆっくり泳いでください。",
+        "english": "That's looking good. Keep swimming slowly, just like that.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-mama-2",
+          "yukkuri",
+          "oyogu",
+          "v-iikanji"
+        ]
+      },
+      {
+        "japanese": "机を窓の近くに動かしたら、部屋がいい感じになった。",
+        "english": "When I moved the desk near the window, the room started to feel really nice.",
+        "vocabulary_slugs": [
+          "tsukue",
+          "mado",
+          "chikaku",
+          "ugokasu",
+          "heya",
+          "naru-become",
+          "v-iikanji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kan-8": {
+    "example_sentences": [
+      {
+        "japanese": "この車は大きくて、安心感がありますね。",
+        "english": "This car is big, so it gives you a feeling of security, doesn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "kuruma",
+          "ookii",
+          "v-anshin",
+          "aru",
+          "v-kan-8"
+        ]
+      },
+      {
+        "japanese": "明日はテストなのに、弟には危機感が全然ない。",
+        "english": "The test is tomorrow, but my little brother feels no sense of urgency at all.",
+        "vocabulary_slugs": [
+          "ashita",
+          "tesuto",
+          "otouto",
+          "v-kiki",
+          "zenzen",
+          "v-nai-2",
+          "v-kan-8"
+        ]
+      },
+      {
+        "japanese": "コンサートが始まる前の、あの期待感が好きだ。",
+        "english": "I love that feeling of anticipation before a concert starts.",
+        "vocabulary_slugs": [
+          "v-konsaato",
+          "hajimaru",
+          "mae",
+          "ano",
+          "kitaisuru",
+          "suki",
+          "v-kan-8"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kandou": {
+    "example_sentences": [
+      {
+        "japanese": "山の上から日の出を見て、とても感動しました。",
+        "english": "I watched the sunrise from the top of the mountain and was deeply moved.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "ue",
+          "v-hinode",
+          "miru-v",
+          "totemo",
+          "v-kandou"
+        ]
+      },
+      {
+        "japanese": "父は「感動した」と言っているのに、映画の間ずっと寝ていた。",
+        "english": "My dad says he was moved, but he slept through the whole movie.",
+        "vocabulary_slugs": [
+          "chichi",
+          "iu-v",
+          "eiga",
+          "aida",
+          "v-zutto",
+          "neru",
+          "v-kandou"
+        ]
+      },
+      {
+        "japanese": "感動する話が読みたいなら、この本がいいですよ。",
+        "english": "If you want to read a moving story, this book is a good one.",
+        "vocabulary_slugs": [
+          "hanashi",
+          "yomu",
+          "kono",
+          "hon",
+          "ii",
+          "v-kandou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kankaku": {
+    "example_sentences": [
+      {
+        "japanese": "彼は時間の感覚がないから、いつも遅れて来る。",
+        "english": "He has no sense of time, so he always shows up late.",
+        "vocabulary_slugs": [
+          "kare",
+          "jikan",
+          "v-nai-2",
+          "itsumo",
+          "okureru",
+          "kuru-v",
+          "v-kankaku"
+        ]
+      },
+      {
+        "japanese": "ボートを降りても、まだ体が動いているような感覚があります。",
+        "english": "Even after getting off the boat, I still have the sensation that my body is moving.",
+        "vocabulary_slugs": [
+          "v-booto",
+          "oriru",
+          "mada",
+          "karada",
+          "ugoku",
+          "v-you-2",
+          "aru",
+          "v-kankaku"
+        ]
+      },
+      {
+        "japanese": "真っ暗な部屋で、手の感覚だけで鍵を探した。",
+        "english": "In the pitch-dark room, I searched for the key by touch alone.",
+        "vocabulary_slugs": [
+          "v-makkura",
+          "heya",
+          "te-v",
+          "kagi",
+          "sagasu",
+          "v-kankaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kankou-2": {
+    "example_sentences": [
+      {
+        "japanese": "この会社には、毎朝全員で歌を歌う慣行があります。",
+        "english": "At this company, it is the practice for everyone to sing a song together every morning.",
+        "vocabulary_slugs": [
+          "kono",
+          "kaisha",
+          "maiasa",
+          "v-zenin",
+          "uta",
+          "utau",
+          "aru",
+          "v-kankou-2"
+        ]
+      },
+      {
+        "japanese": "村の慣行で、取れた魚はみんなで分けることになっている。",
+        "english": "By village custom, everyone shares the fish that are caught.",
+        "vocabulary_slugs": [
+          "v-mura",
+          "v-toreru",
+          "sakana",
+          "minna",
+          "v-wakeru",
+          "v-kankou-2"
+        ]
+      },
+      {
+        "japanese": "「なぜこうするんですか」と聞いたら、「慣行だから」と言われた。",
+        "english": "When I asked, \"Why do you do it this way?\", I was told, \"Because that's the convention.\"",
+        "vocabulary_slugs": [
+          "naze",
+          "v-kou-3",
+          "suru",
+          "kiku-v",
+          "iu-v",
+          "v-kankou-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kanshin-2": {
+    "example_sentences": [
+      {
+        "japanese": "五歳の娘さんが上手に箸を使うので、感心しました。",
+        "english": "I was impressed by how well your five-year-old daughter uses chopsticks.",
+        "vocabulary_slugs": [
+          "go-v",
+          "sai-age",
+          "v-musumesan",
+          "jouzu",
+          "hashi-chopsticks",
+          "tsukau",
+          "v-kanshin-2"
+        ]
+      },
+      {
+        "japanese": "自分でドアを開けて出ていく猫に、家族みんなが感心した。",
+        "english": "The whole family was impressed by the cat, who opened the door and walked out by itself.",
+        "vocabulary_slugs": [
+          "jibun",
+          "doa",
+          "akeru",
+          "deru-v",
+          "iku-v",
+          "neko",
+          "kazoku",
+          "minna",
+          "v-kanshin-2"
+        ]
+      },
+      {
+        "japanese": "毎日おばあさんを手伝っているの？感心だね。",
+        "english": "You help your grandmother every day? That's admirable.",
+        "vocabulary_slugs": [
+          "mainichi",
+          "obaasan",
+          "tetsudau",
+          "v-kanshin-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kazoeru": {
+    "example_sentences": [
+      {
+        "japanese": "先生の「えっと」を数えていたら、授業が終わってしまった。",
+        "english": "I was counting the teacher's \"ums\", and before I knew it, class was over.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-etto",
+          "jugyou",
+          "owaru",
+          "v-kazoeru"
+        ]
+      },
+      {
+        "japanese": "駅の階段を数えながら上ったら、百二十段あった。",
+        "english": "I counted the station stairs as I climbed them, and there were a hundred and twenty.",
+        "vocabulary_slugs": [
+          "eki",
+          "kaidan",
+          "v-noboru",
+          "hyaku-v",
+          "v-dan-2",
+          "aru",
+          "v-kazoeru"
+        ]
+      },
+      {
+        "japanese": "もう一度お金を数えてください。千円足りません。",
+        "english": "Please count the money again. It's a thousand yen short.",
+        "vocabulary_slugs": [
+          "v-mouichido",
+          "okane",
+          "sen-v",
+          "en-money",
+          "v-tariru",
+          "v-kazoeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kazu": {
+    "example_sentences": [
+      {
+        "japanese": "椅子の数が足りないので、隣の部屋から持って来ます。",
+        "english": "There aren't enough chairs, so I'll bring some from the next room.",
+        "vocabulary_slugs": [
+          "isu",
+          "v-tariru",
+          "tonari",
+          "heya",
+          "mottekuru",
+          "v-kazu"
+        ]
+      },
+      {
+        "japanese": "この村では、牛の数が人の数より多いそうだ。",
+        "english": "Apparently there are more cows than people in this village.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-mura",
+          "ushi",
+          "hito",
+          "ooi",
+          "v-kazu"
+        ]
+      },
+      {
+        "japanese": "切符の数を間違えて、一枚多く買ってしまった。",
+        "english": "I got the number of tickets wrong and bought one too many.",
+        "vocabulary_slugs": [
+          "kippu",
+          "machigaeru",
+          "mai-counter",
+          "ooi",
+          "kau-v",
+          "v-kazu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-musuu": {
+    "example_sentences": [
+      {
+        "japanese": "飛行機の窓から、町の無数の明かりが見えた。",
+        "english": "From the airplane window, I could see the countless lights of the town.",
+        "vocabulary_slugs": [
+          "hikouki",
+          "mado",
+          "machi-v",
+          "v-akari",
+          "mieru",
+          "v-musuu"
+        ]
+      },
+      {
+        "japanese": "仕事は無数にありますから、ゆっくり探しましょう。",
+        "english": "There are countless jobs out there, so let's take our time looking.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "aru",
+          "yukkuri",
+          "sagasu",
+          "v-musuu"
+        ]
+      },
+      {
+        "japanese": "嵐の後、庭に無数の葉が散っていた。",
+        "english": "After the storm, countless leaves lay scattered across the garden.",
+        "vocabulary_slugs": [
+          "arashi",
+          "v-ato",
+          "niwa",
+          "v-ha",
+          "v-chiru",
+          "v-musuu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-narasu-2": {
+    "example_sentences": [
+      {
+        "japanese": "プールに入る前に、水を浴びて体を慣らしてください。",
+        "english": "Before getting in the pool, please rinse off with water to let your body adjust.",
+        "vocabulary_slugs": [
+          "v-puuru",
+          "hairu-v",
+          "mae",
+          "mizu",
+          "v-abiru",
+          "karada",
+          "v-narasu-2"
+        ]
+      },
+      {
+        "japanese": "人を怖がる小鳥を、毎日少しずつ手に慣らした。",
+        "english": "Day by day, I got the little bird, who was afraid of people, used to my hand.",
+        "vocabulary_slugs": [
+          "hito",
+          "v-kowagaru",
+          "v-kotori",
+          "mainichi",
+          "sukoshi",
+          "v-zutsu",
+          "te-v",
+          "v-narasu-2"
+        ]
+      },
+      {
+        "japanese": "耳を英語に慣らすために、毎晩ニュースを聞くようにしている。",
+        "english": "To get my ears used to English, I make a point of listening to the news every night.",
+        "vocabulary_slugs": [
+          "mimi-v",
+          "eigo",
+          "maiban",
+          "nyuusu",
+          "kiku-v",
+          "v-narasu-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suujikan": {
+    "example_sentences": [
+      {
+        "japanese": "飛行機が遅れて、空港で数時間待たされました。",
+        "english": "My plane was delayed, and I was made to wait at the airport for hours.",
+        "vocabulary_slugs": [
+          "hikouki",
+          "okureru",
+          "kuukou",
+          "matsu",
+          "v-suujikan"
+        ]
+      },
+      {
+        "japanese": "数時間しか寝ていないなら、車を運転しないほうがいいよ。",
+        "english": "If you've only slept a few hours, you shouldn't drive.",
+        "vocabulary_slugs": [
+          "neru",
+          "kuruma",
+          "unten-suru",
+          "ii",
+          "v-suujikan"
+        ]
+      },
+      {
+        "japanese": "カレーは作ってから数時間置くと、もっとおいしくなる。",
+        "english": "Curry gets even tastier if you let it sit for a few hours after making it.",
+        "vocabulary_slugs": [
+          "karee",
+          "tsukuru",
+          "oku",
+          "motto",
+          "oishii",
+          "naru-become",
+          "v-suujikan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suujitsu": {
+    "example_sentences": [
+      {
+        "japanese": "この肉は、冷やしておけば数日は大丈夫ですよ。",
+        "english": "This meat will be fine for a few days if you keep it chilled.",
+        "vocabulary_slugs": [
+          "kono",
+          "niku",
+          "v-hiyasu",
+          "daijoubu",
+          "v-suujitsu"
+        ]
+      },
+      {
+        "japanese": "ここ数日雨ばかりで、洗濯ができない。",
+        "english": "It's been nothing but rain these past few days, so I can't do the laundry.",
+        "vocabulary_slugs": [
+          "koko",
+          "ame-v",
+          "sentaku-suru",
+          "dekiru",
+          "v-suujitsu"
+        ]
+      },
+      {
+        "japanese": "無くした眼鏡は、数日後に靴の中から出てきた。",
+        "english": "The glasses I'd lost turned up inside a shoe a few days later.",
+        "vocabulary_slugs": [
+          "nakusu",
+          "megane",
+          "v-go-3",
+          "kutsu",
+          "naka",
+          "deru-v",
+          "v-suujitsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suukagetsu": {
+    "example_sentences": [
+      {
+        "japanese": "この子は、数ヶ月前まで歩けなかったんですよ。",
+        "english": "This little one couldn't even walk until a few months ago.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ko",
+          "mae",
+          "aruku",
+          "v-suukagetsu"
+        ]
+      },
+      {
+        "japanese": "数ヶ月かけて育てた花を、犬に食べられた。",
+        "english": "The dog ate the flowers I'd spent months growing.",
+        "vocabulary_slugs": [
+          "kakeru-hang",
+          "sodateru",
+          "hana-v",
+          "inu",
+          "taberu",
+          "v-suukagetsu"
+        ]
+      },
+      {
+        "japanese": "工事のため、図書館は数ヶ月閉まることになりました。",
+        "english": "The library will be closed for several months due to construction.",
+        "vocabulary_slugs": [
+          "v-kouji",
+          "toshokan",
+          "v-shimaru",
+          "v-suukagetsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suunen": {
+    "example_sentences": [
+      {
+        "japanese": "あと数年で、この木は家より高くなるでしょう。",
+        "english": "In a few more years, this tree will probably be taller than the house.",
+        "vocabulary_slugs": [
+          "v-ato",
+          "kono",
+          "ki-tree-v",
+          "ie",
+          "takai-adj",
+          "naru-become",
+          "v-suunen"
+        ]
+      },
+      {
+        "japanese": "叔父とはもう数年会っていないので、顔を忘れてしまいそうだ。",
+        "english": "I haven't seen my uncle in several years, so I feel like I'm about to forget his face.",
+        "vocabulary_slugs": [
+          "oji",
+          "mou",
+          "au",
+          "kao",
+          "wasureru",
+          "v-suunen"
+        ]
+      },
+      {
+        "japanese": "この数年で、町の本屋が全部無くなってしまった。",
+        "english": "Over the past several years, every bookstore in town has disappeared.",
+        "vocabulary_slugs": [
+          "kono",
+          "machi-v",
+          "v-honya",
+          "zenbu",
+          "nakunaru",
+          "v-suunen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suushuukan": {
+    "example_sentences": [
+      {
+        "japanese": "国から送った荷物は、数週間で届くと思います。",
+        "english": "I think the package I sent from my home country will arrive in a few weeks.",
+        "vocabulary_slugs": [
+          "v-kuni",
+          "okuru",
+          "nimotsu",
+          "todoku-v",
+          "omou",
+          "v-suushuukan"
+        ]
+      },
+      {
+        "japanese": "数週間入院していた祖母が、昨日元気に帰ってきた。",
+        "english": "My grandmother, who had been in the hospital for several weeks, came home yesterday in good health.",
+        "vocabulary_slugs": [
+          "nyuuin-suru",
+          "sobo",
+          "kinou",
+          "genki",
+          "kaeru-v",
+          "kuru-v",
+          "v-suushuukan"
+        ]
+      },
+      {
+        "japanese": "妹は旅行の数週間前から、もうかばんに服を入れている。",
+        "english": "My little sister is already packing clothes in her bag, weeks before the trip.",
+        "vocabulary_slugs": [
+          "imouto",
+          "ryokou-suru",
+          "mae",
+          "mou",
+          "kaban",
+          "fuku",
+          "ireru-v",
+          "v-suushuukan"
         ]
       }
     ],
