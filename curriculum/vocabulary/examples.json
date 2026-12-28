@@ -9052,20 +9052,21 @@
         ]
       },
       {
-        "japanese": "月が海の上で光っていました。",
-        "english": "The moon was shining over the sea.",
+        "japanese": "夜、庭で猫の目が光った。",
+        "english": "At night, a cat's eyes shone in the garden.",
         "vocabulary_slugs": [
-          "tsuki-v",
-          "umi",
-          "ue",
-          "hikaru"
+          "hikaru",
+          "yoru",
+          "niwa",
+          "neko",
+          "me-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hiki": {
@@ -43553,13 +43554,14 @@
         ]
       },
       {
-        "japanese": "以前より日本語が上手に話せるようになりました。",
-        "english": "I can speak Japanese better than I used to.",
+        "japanese": "以前、この歌をどこかで聞いたことがあります。",
+        "english": "I've heard this song somewhere before.",
         "vocabulary_slugs": [
           "izen",
-          "nihongo",
-          "jouzu",
-          "hanaseru"
+          "kono",
+          "uta",
+          "doko",
+          "kiku-v"
         ]
       },
       {
@@ -43574,9 +43576,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "igo": {
@@ -95585,6 +95587,745 @@
           "suru",
           "v-shichou",
           "v-hitobito"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-atari-2": {
+    "example_sentences": [
+      {
+        "japanese": "この辺りに、トイレはありますか。",
+        "english": "Is there a restroom around here?",
+        "vocabulary_slugs": [
+          "v-atari-2",
+          "kono",
+          "toire",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "辺りが暗くなったから、もう帰りましょう。",
+        "english": "It's gotten dark around us, so let's head home now.",
+        "vocabulary_slugs": [
+          "v-atari-2",
+          "kurai",
+          "naru-become",
+          "mou",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "駅の辺りで財布を無くしたみたいだ。",
+        "english": "It looks like I lost my wallet somewhere around the station.",
+        "vocabulary_slugs": [
+          "v-atari-2",
+          "eki",
+          "saifu",
+          "nakusu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hikari": {
+    "example_sentences": [
+      {
+        "japanese": "カーテンを開けて、朝の光を部屋に入れた。",
+        "english": "I opened the curtains and let the morning light into the room.",
+        "vocabulary_slugs": [
+          "v-hikari",
+          "v-kaaten",
+          "akeru",
+          "asa",
+          "heya",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "山の上から、町の光が見えました。",
+        "english": "From the top of the mountain, we could see the lights of the town.",
+        "vocabulary_slugs": [
+          "v-hikari",
+          "yama-v",
+          "ue",
+          "machi-v",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "暗い道で、スマホの光を使って鍵を見つけた。",
+        "english": "On the dark street, I found my key using the light of my phone.",
+        "vocabulary_slugs": [
+          "v-hikari",
+          "kurai",
+          "michi-v",
+          "v-sumaho",
+          "tsukau",
+          "kagi",
+          "mitsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-igai-2": {
+    "example_sentences": [
+      {
+        "japanese": "魚以外なら、何でも食べられます。",
+        "english": "I can eat anything except fish.",
+        "vocabulary_slugs": [
+          "v-igai-2",
+          "sakana",
+          "nani-demo",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "私以外、みんなスーツを着ていた。",
+        "english": "Everyone except me was wearing a suit.",
+        "vocabulary_slugs": [
+          "v-igai-2",
+          "watashi",
+          "minna",
+          "v-suutsu",
+          "kiru-wear"
+        ]
+      },
+      {
+        "japanese": "店の人以外は、ここに入らないでください。",
+        "english": "Staff only beyond this point, please.",
+        "vocabulary_slugs": [
+          "v-igai-2",
+          "mise",
+          "hito",
+          "koko",
+          "hairu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ijou-3": {
+    "example_sentences": [
+      {
+        "japanese": "駅で一時間以上待ったのに、友達は来なかった。",
+        "english": "I waited at the station for over an hour, but my friend never came.",
+        "vocabulary_slugs": [
+          "v-ijou-3",
+          "eki",
+          "ichi-v",
+          "jikan",
+          "matsu",
+          "tomodachi",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "今日の会議は以上です。ありがとうございました。",
+        "english": "That's all for today's meeting. Thank you, everyone.",
+        "vocabulary_slugs": [
+          "v-ijou-3",
+          "kyou",
+          "kaigi",
+          "arigatou"
+        ]
+      },
+      {
+        "japanese": "弟は一ヶ月以上、部屋を掃除していません。",
+        "english": "My younger brother hasn't cleaned his room in over a month.",
+        "vocabulary_slugs": [
+          "v-ijou-3",
+          "otouto",
+          "v-ikkagetsu",
+          "heya",
+          "souji-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ika": {
+    "example_sentences": [
+      {
+        "japanese": "六歳以下の子供は、切符を買わなくてもいいです。",
+        "english": "Children six and under don't need to buy a ticket.",
+        "vocabulary_slugs": [
+          "v-ika",
+          "roku-v",
+          "sai-age",
+          "kodomo-v",
+          "kippu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "荷物は二十キロ以下にしてください。",
+        "english": "Please keep your luggage to twenty kilos or less.",
+        "vocabulary_slugs": [
+          "v-ika",
+          "nimotsu",
+          "ni-v",
+          "juu-v",
+          "v-kiro",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "夜は十度以下になるから、コートを着たほうがいいよ。",
+        "english": "It'll drop to ten degrees or below tonight, so you should wear a coat.",
+        "vocabulary_slugs": [
+          "v-ika",
+          "yoru",
+          "juu-v",
+          "do-degree",
+          "naru-become",
+          "kooto",
+          "kiru-wear"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ikou-3": {
+    "example_sentences": [
+      {
+        "japanese": "六時以降なら、電話に出られます。",
+        "english": "I can answer the phone any time after six.",
+        "vocabulary_slugs": [
+          "v-ikou-3",
+          "roku-v",
+          "ji-oclock",
+          "denwa",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "薬を飲んで、来週以降にもう一度来てください。",
+        "english": "Take the medicine and come back again next week or later.",
+        "vocabulary_slugs": [
+          "v-ikou-3",
+          "kusuri",
+          "nomu-v",
+          "raishuu",
+          "v-mouichido",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "夜十時以降は、ギターを練習してはいけない。",
+        "english": "You mustn't practice the guitar after ten at night.",
+        "vocabulary_slugs": [
+          "v-ikou-3",
+          "yoru",
+          "juu-v",
+          "ji-oclock",
+          "gitaa",
+          "renshuu-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-inai": {
+    "example_sentences": [
+      {
+        "japanese": "三日以内に、電話で返事をください。",
+        "english": "Please give us your answer by phone within three days.",
+        "vocabulary_slugs": [
+          "v-inai",
+          "mikka",
+          "denwa",
+          "v-henji",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "千円以内で、妹のプレゼントを買いたい。",
+        "english": "I want to buy my little sister a present for no more than a thousand yen.",
+        "vocabulary_slugs": [
+          "v-inai",
+          "sen-v",
+          "en-money",
+          "imouto",
+          "v-purezento",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "五分以内に着くから、店の前で待っていてね。",
+        "english": "I'll be there within five minutes, so wait for me in front of the shop, okay?",
+        "vocabulary_slugs": [
+          "v-inai",
+          "go-v",
+          "fun",
+          "v-tsuku-2",
+          "mise",
+          "mae",
+          "matsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-irai": {
+    "example_sentences": [
+      {
+        "japanese": "大学に入って以来、毎日自分で料理をしています。",
+        "english": "I've cooked for myself every day since I started university.",
+        "vocabulary_slugs": [
+          "v-irai",
+          "daigaku",
+          "hairu-v",
+          "mainichi",
+          "jibun",
+          "ryouri",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "あの日以来、兄はお酒を一度も飲んでいない。",
+        "english": "My older brother hasn't had a single drink since that day.",
+        "vocabulary_slugs": [
+          "v-irai",
+          "ano",
+          "hi-sun-v",
+          "ani",
+          "osake",
+          "v-ichido",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "山田さんには、夏休み以来会っていません。",
+        "english": "I haven't seen Yamada since summer vacation.",
+        "vocabulary_slugs": [
+          "v-irai",
+          "v-san-4",
+          "v-natsuyasumi",
+          "au"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-konoyo": {
+    "example_sentences": [
+      {
+        "japanese": "この世で一番好きな所は、自分のベッドだ。",
+        "english": "My favorite place in this whole world is my own bed.",
+        "vocabulary_slugs": [
+          "v-konoyo",
+          "ichiban",
+          "suki",
+          "tokoro",
+          "jibun",
+          "beddo"
+        ]
+      },
+      {
+        "japanese": "この世には、同じ顔の人が三人いるそうです。",
+        "english": "They say there are three people in this world with the same face.",
+        "vocabulary_slugs": [
+          "v-konoyo",
+          "onaji",
+          "kao",
+          "hito",
+          "san-v",
+          "nin-counter",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "こんなにおいしいパンがこの世にあるの？",
+        "english": "Does bread this delicious really exist in this world?",
+        "vocabulary_slugs": [
+          "v-konoyo",
+          "konna",
+          "oishii",
+          "pan",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koreijou": {
+    "example_sentences": [
+      {
+        "japanese": "お腹がいっぱいで、これ以上食べられません。",
+        "english": "I'm full. I can't eat any more.",
+        "vocabulary_slugs": [
+          "v-koreijou",
+          "onaka",
+          "v-ippai-2",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "すみません、これ以上安くなりませんか。",
+        "english": "Excuse me, could you go any lower on the price?",
+        "vocabulary_slugs": [
+          "v-koreijou",
+          "sumimasen",
+          "yasui-adj",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "これ以上雪が降ったら、電車が止まるかもしれない。",
+        "english": "If it snows any more, the trains might stop.",
+        "vocabulary_slugs": [
+          "v-koreijou",
+          "yuki",
+          "furu-rain",
+          "densha",
+          "tomaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-naka": {
+    "example_sentences": [
+      {
+        "japanese": "うちの犬と猫は、とても仲がいいです。",
+        "english": "Our dog and cat get along really well.",
+        "vocabulary_slugs": [
+          "v-naka",
+          "uchi",
+          "inu",
+          "neko",
+          "totemo"
+        ]
+      },
+      {
+        "japanese": "あの二人は仲が悪いので、隣に座らせないでください。",
+        "english": "Those two don't get along, so please don't seat them next to each other.",
+        "vocabulary_slugs": [
+          "v-naka",
+          "ano",
+          "v-futari",
+          "warui",
+          "tonari",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "彼とは、何でも話せる仲だ。",
+        "english": "He and I are close enough to talk about anything.",
+        "vocabulary_slugs": [
+          "v-naka",
+          "kare",
+          "nani-demo",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nakanaori": {
+    "example_sentences": [
+      {
+        "japanese": "仲直りするために、姉が好きなケーキを買った。",
+        "english": "I bought my older sister's favorite cake to make up with her.",
+        "vocabulary_slugs": [
+          "v-nakanaori",
+          "suru",
+          "v-tame",
+          "ane",
+          "suki",
+          "keeki",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "両親はもう仲直りしたみたいだ。一緒にテレビを見ている。",
+        "english": "It looks like my parents have already made up. They're watching TV together.",
+        "vocabulary_slugs": [
+          "v-nakanaori",
+          "v-ryoushin",
+          "mou",
+          "suru",
+          "v-issho",
+          "terebi",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "けんかをした日に仲直りするのが、私たちのルールです。",
+        "english": "Our rule is to make up on the same day we fight.",
+        "vocabulary_slugs": [
+          "v-nakanaori",
+          "v-kenka-2",
+          "suru",
+          "hi-sun-v",
+          "watashitachi",
+          "v-ruuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nakayoku": {
+    "example_sentences": [
+      {
+        "japanese": "おもちゃは、みんなで仲良く使ってね。",
+        "english": "Share the toys nicely, everyone, okay?",
+        "vocabulary_slugs": [
+          "v-nakayoku",
+          "v-omocha",
+          "minna",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "隣のおばあさんと仲良くなって、野菜をもらった。",
+        "english": "I made friends with the old lady next door, and she gave me some vegetables.",
+        "vocabulary_slugs": [
+          "v-nakayoku",
+          "tonari",
+          "obaasan",
+          "naru-become",
+          "yasai",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "祖父と祖母は、毎朝仲良く散歩しています。",
+        "english": "My grandfather and grandmother take a walk together happily every morning.",
+        "vocabulary_slugs": [
+          "v-nakayoku",
+          "sofu",
+          "sobo",
+          "maiasa",
+          "sanpo-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seken": {
+    "example_sentences": [
+      {
+        "japanese": "母は世間の目を気にしすぎる。",
+        "english": "My mother worries too much about what people think.",
+        "vocabulary_slugs": [
+          "v-seken",
+          "haha",
+          "me-v",
+          "v-ki",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "新しい先生は、兄の友達でした。世間は狭いですね。",
+        "english": "The new teacher turned out to be my older brother's friend. It's a small world, isn't it?",
+        "vocabulary_slugs": [
+          "v-seken",
+          "atarashii-adj",
+          "sensei",
+          "ani",
+          "tomodachi",
+          "semai"
+        ]
+      },
+      {
+        "japanese": "この店は、世間ではあまり知られていません。",
+        "english": "This shop isn't very well known to the public.",
+        "vocabulary_slugs": [
+          "v-seken",
+          "kono",
+          "mise",
+          "shiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-soreijou": {
+    "example_sentences": [
+      {
+        "japanese": "お菓子は二つまで。それ以上はだめだよ。",
+        "english": "Two sweets at most. Any more than that is a no.",
+        "vocabulary_slugs": [
+          "v-soreijou",
+          "okashi",
+          "futatsu",
+          "v-dame"
+        ]
+      },
+      {
+        "japanese": "彼は「ごめん」と言って、それ以上何も話さなかった。",
+        "english": "He said \"Sorry\" and didn't say anything further.",
+        "vocabulary_slugs": [
+          "v-soreijou",
+          "kare",
+          "v-gomen",
+          "iu-v",
+          "nani-mo",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "海まで車で二時間、雨の日はそれ以上かかります。",
+        "english": "It's two hours to the sea by car, and longer than that on rainy days.",
+        "vocabulary_slugs": [
+          "v-soreijou",
+          "umi",
+          "kuruma",
+          "ni-v",
+          "jikan",
+          "ame-v",
+          "hi-sun-v",
+          "kakaru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yo": {
+    "example_sentences": [
+      {
+        "japanese": "あの画家は、若いときに世を去りました。",
+        "english": "That painter passed away young.",
+        "vocabulary_slugs": [
+          "v-yo",
+          "ano",
+          "v-gaka",
+          "wakai",
+          "v-toki",
+          "v-saru-2"
+        ]
+      },
+      {
+        "japanese": "世のために働く医者になりたい。",
+        "english": "I want to become a doctor who works for the good of society.",
+        "vocabulary_slugs": [
+          "v-yo",
+          "v-tame",
+          "hataraku",
+          "isha",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "先生の書いた本が、来月やっと世に出るそうだ。",
+        "english": "I hear the book our teacher wrote is finally coming out next month.",
+        "vocabulary_slugs": [
+          "v-yo",
+          "sensei",
+          "kaku",
+          "hon",
+          "raigetsu",
+          "v-yatto",
+          "deru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yononaka": {
+    "example_sentences": [
+      {
+        "japanese": "スマホのおかげで、世の中は便利になった。",
+        "english": "Thanks to smartphones, the world has become a convenient place.",
+        "vocabulary_slugs": [
+          "v-yononaka",
+          "v-sumaho",
+          "v-okage",
+          "benri",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "毎朝新聞を読んで、世の中のことを勉強しています。",
+        "english": "I read the newspaper every morning to learn about what's going on in the world.",
+        "vocabulary_slugs": [
+          "v-yononaka",
+          "maiasa",
+          "shinbun",
+          "yomu",
+          "benkyou-suru"
+        ]
+      },
+      {
+        "japanese": "世の中には、猫が嫌いな人もいるらしい。",
+        "english": "Apparently there are people in this world who don't like cats.",
+        "vocabulary_slugs": [
+          "v-yononaka",
+          "neko",
+          "kirai",
+          "hito",
+          "iru-exist"
         ]
       }
     ],
