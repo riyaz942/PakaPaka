@@ -392174,7 +392174,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -392273,46 +392273,60 @@
           "furigana": "気[き]楽[らく]な仕[し]事[ごと]だと思[おも]ったのに、毎[まい]日[にち]とても忙[いそが]しい。"
         },
         {
-          "japanese": "今日は最初の授業ですから、気楽に質問してください。",
-          "english": "It's only the first class today, so feel free to ask questions.",
+          "japanese": "祖父は会社を辞めてから、海の近くで気楽に過ごしている。",
+          "english": "Since leaving his company, my grandfather has been taking life easy near the sea.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kyou",
-            "saisho",
-            "jugyou",
+            "sofu",
+            "kaisha",
+            "v-yameru-2",
+            "umi",
+            "chikaku",
             "kiraku",
-            "shitsumon-suru"
+            "sugosu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "sofu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "saisho",
+              "vocabulary_slug": "kaisha",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "jugyou",
+              "vocabulary_slug": "v-yameru-2",
               "start": 6,
-              "end": 8
+              "end": 9,
+              "surface_form": "辞めて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "umi",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "chikaku",
+              "start": 14,
+              "end": 16
             },
             {
               "vocabulary_slug": "kiraku",
-              "start": 13,
-              "end": 15
+              "start": 17,
+              "end": 19
             },
             {
-              "vocabulary_slug": "shitsumon-suru",
-              "start": 16,
-              "end": 20,
-              "surface_form": "質問して",
+              "vocabulary_slug": "sugosu",
+              "start": 20,
+              "end": 24,
+              "surface_form": "過ごして",
               "inflection": "te"
             }
           ],
-          "furigana": "今日[きょう]は最[さい]初[しょ]の授[じゅ]業[ぎょう]ですから、気[き]楽[らく]に質[しつ]問[もん]してください。"
+          "furigana": "祖[そ]父[ふ]は会[かい]社[しゃ]を辞[や]めてから、海[うみ]の近[ちか]くで気[き]楽[らく]に過[す]ごしている。"
         }
       ],
       "level": 20
