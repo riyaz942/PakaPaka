@@ -362208,44 +362208,59 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "何しろ初めてなので、ゆっくり教えてください。",
-          "english": "In any case, this is my first time, so please take it slow when you teach me.",
+          "japanese": "この荷物は一人では運べないよ。何しろ本が百冊も入っているんだ。",
+          "english": "You can't carry this luggage by yourself. There are a hundred books in it, after all.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "v-hajimete",
-            "yukkuri",
-            "oshieru",
-            "v-nanishiro"
+            "kono",
+            "nimotsu",
+            "v-hitori",
+            "hakobu",
+            "v-nanishiro",
+            "hon",
+            "hyaku-v",
+            "satsu-counter",
+            "hairu-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-nanishiro",
+              "vocabulary_slug": "kono",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "v-hajimete",
-              "start": 3,
-              "end": 6
+              "vocabulary_slug": "nimotsu",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "yukkuri",
-              "start": 10,
-              "end": 14
+              "vocabulary_slug": "v-hitori",
+              "start": 5,
+              "end": 7
             },
             {
-              "vocabulary_slug": "oshieru",
-              "start": 14,
-              "end": 17,
-              "surface_form": "教えて",
+              "vocabulary_slug": "v-nanishiro",
+              "start": 15,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "hon",
+              "start": 18,
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "hairu-v",
+              "start": 23,
+              "end": 26,
+              "surface_form": "入って",
               "inflection": "te"
             }
           ],
-          "furigana": "何[なに]しろ初[はじ]めてなので、ゆっくり教[おし]えてください。"
+          "furigana": "この荷[に]物[もつ]は一人[ひとり]では運[はこ]べないよ。何[なに]しろ本[ほん]が百[ひゃく]冊[さつ]も入[はい]っているんだ。"
         },
         {
           "japanese": "あのラーメン屋はいつも人が多い。何しろ安くておいしいからね。",
@@ -362309,15 +362324,17 @@
           "furigana": "あのラーメン屋[や]はいつも人[ひと]が多[おお]い。何[なに]しろ安[やす]くておいしいからね。"
         },
         {
-          "japanese": "何しろ時間がないから、タクシーで行きましょう。",
-          "english": "In any case, we don't have time, so let's go by taxi.",
+          "japanese": "何しろ祖母は話が長いので、電話は一時間では終わりません。",
+          "english": "My grandmother really does talk a lot, so a phone call with her never ends within an hour.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "v-nanishiro",
+            "sobo",
+            "hanashi",
+            "nagai-adj",
+            "denwa",
             "jikan",
-            "v-nai-2",
-            "takushii",
-            "iku-v",
-            "v-nanishiro"
+            "owaru"
           ],
           "word_spans": [
             {
@@ -362326,22 +362343,34 @@
               "end": 3
             },
             {
-              "vocabulary_slug": "jikan",
+              "vocabulary_slug": "sobo",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "v-nai-2",
+              "vocabulary_slug": "hanashi",
               "start": 6,
-              "end": 8
+              "end": 7
             },
             {
-              "vocabulary_slug": "takushii",
-              "start": 11,
+              "vocabulary_slug": "nagai-adj",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "denwa",
+              "start": 13,
               "end": 15
+            },
+            {
+              "vocabulary_slug": "owaru",
+              "start": 21,
+              "end": 27,
+              "surface_form": "終わりません",
+              "inflection": "masu"
             }
           ],
-          "furigana": "何[なに]しろ時[じ]間[かん]がないから、タクシーで行[い]きましょう。"
+          "furigana": "何[なに]しろ祖[そ]母[ぼ]は話[はなし]が長[なが]いので、電[でん]話[わ]は一[いち]時[じ]間[かん]では終[お]わりません。"
         }
       ],
       "level": 19
@@ -363506,56 +363535,64 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "ベッドを買う前に、部屋の広さを計った。",
-          "english": "Before buying a bed, I measured the size of the room.",
+          "japanese": "台所の広さを見て、母はこの家に決めた。",
+          "english": "When she saw how big the kitchen was, my mother decided on this house.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "beddo",
-            "kau-v",
-            "mae",
-            "heya",
-            "v-hakaru-2",
-            "v-hirosa"
+            "daidokoro",
+            "v-hirosa",
+            "miru-v",
+            "haha",
+            "kono",
+            "ie",
+            "kimeru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "beddo",
+              "vocabulary_slug": "daidokoro",
               "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "mae",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "heya",
-              "start": 9,
-              "end": 11
+              "end": 2
             },
             {
               "vocabulary_slug": "v-hirosa",
-              "start": 12,
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "miru-v",
+              "start": 6,
+              "end": 8,
+              "surface_form": "見て",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "haha",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "kono",
+              "start": 11,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "ie",
+              "start": 13,
               "end": 14
             },
             {
-              "vocabulary_slug": "v-hakaru-2",
+              "vocabulary_slug": "kimeru-v",
               "start": 15,
               "end": 18,
-              "surface_form": "計った",
+              "surface_form": "決めた",
               "inflection": "ta"
             }
           ],
-          "furigana": "ベッドを買[か]う前[まえ]に、部屋[へや]の広[ひろ]さを計[はか]った。"
+          "furigana": "台[だい]所[どころ]の広[ひろ]さを見[み]て、母[はは]はこの家[いえ]に決[き]めた。"
         },
         {
           "japanese": "この公園は、町の半分ぐらいの広さがあります。",
@@ -363901,7 +363938,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -364011,39 +364048,48 @@
           "furigana": "この店[みせ]の手[て]洗[あら]いは狭[せま]くて、かばんを置[お]く所[ところ]もない。"
         },
         {
-          "japanese": "すみません、二階の手洗いは今使えません。",
-          "english": "I'm sorry, the second-floor restroom is out of use right now.",
+          "japanese": "バスに三時間も乗るので、先に手洗いに行っておいた。",
+          "english": "I was going to be on the bus for three whole hours, so I went to the restroom first.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "basu",
+            "san-v",
+            "jikan",
+            "noru",
+            "v-sakini",
             "v-tearai",
-            "sumimasen",
-            "v-nikai",
-            "ima",
-            "tsukau"
+            "iku-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sumimasen",
+              "vocabulary_slug": "basu",
               "start": 0,
-              "end": 5
+              "end": 2
             },
             {
-              "vocabulary_slug": "v-nikai",
-              "start": 6,
-              "end": 8
+              "vocabulary_slug": "noru",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "v-sakini",
+              "start": 12,
+              "end": 14
             },
             {
               "vocabulary_slug": "v-tearai",
-              "start": 9,
-              "end": 12
+              "start": 14,
+              "end": 17
             },
             {
-              "vocabulary_slug": "ima",
-              "start": 13,
-              "end": 14
+              "vocabulary_slug": "iku-v",
+              "start": 18,
+              "end": 21,
+              "surface_form": "行って",
+              "inflection": "te"
             }
           ],
-          "furigana": "すみません、二[に]階[かい]の手[て]洗[あら]いは今[いま]使[つか]えません。"
+          "furigana": "バスに三[さん]時[じ]間[かん]も乗[の]るので、先[さき]に手[て]洗[あら]いに行[い]っておいた。"
         }
       ],
       "level": 19
@@ -364721,7 +364767,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -364800,50 +364846,64 @@
           "furigana": "顔[かお]が怖[こわ]いだけで、おじさんは悪[あく]人[にん]じゃないよ。"
         },
         {
-          "japanese": "弟と遊ぶと、いつも私が悪人になる。",
-          "english": "Whenever I play with my little brother, I always end up as the villain.",
+          "japanese": "あの男は本当の悪人だ。病気の人からもお金を取っていた。",
+          "english": "That man is truly a bad person. He was taking money even from sick people.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "ano",
+            "v-otoko",
+            "v-hontou",
             "v-akunin",
-            "otouto",
-            "asobu",
-            "itsumo",
-            "watashi",
-            "naru-become"
+            "byouki",
+            "hito",
+            "okane",
+            "toru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "otouto",
+              "vocabulary_slug": "ano",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "asobu",
+              "vocabulary_slug": "v-otoko",
               "start": 2,
-              "end": 4
+              "end": 3
             },
             {
-              "vocabulary_slug": "itsumo",
-              "start": 6,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 9,
-              "end": 10
+              "vocabulary_slug": "v-hontou",
+              "start": 4,
+              "end": 6
             },
             {
               "vocabulary_slug": "v-akunin",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "byouki",
               "start": 11,
               "end": 13
             },
             {
-              "vocabulary_slug": "naru-become",
+              "vocabulary_slug": "hito",
               "start": 14,
-              "end": 16
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "okane",
+              "start": 18,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "toru",
+              "start": 21,
+              "end": 24,
+              "surface_form": "取って",
+              "inflection": "te"
             }
           ],
-          "furigana": "弟[おとうと]と遊[あそ]ぶと、いつも私[わたし]が悪[あく]人[にん]になる。"
+          "furigana": "あの男[おとこ]は本[ほん]当[とう]の悪[あく]人[にん]だ。病[びょう]気[き]の人[ひと]からもお金[かね]を取[と]っていた。"
         }
       ],
       "level": 19
@@ -365538,7 +365598,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -365614,48 +365674,52 @@
           "furigana": "ある人[ひと]に頼[たの]まれて、この箱[はこ]を持[も]ってきました。"
         },
         {
-          "japanese": "ある人は海が好きで、ある人は山が好きだ。",
-          "english": "Some people like the sea, and others like the mountains.",
+          "japanese": "昨日パーティーで、ある人に会ったよ。誰だと思う？",
+          "english": "I met a certain someone at the party yesterday. Who do you think it was?",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "kinou",
+            "v-paatii",
             "v-aruhito",
-            "umi",
-            "suki",
-            "yama-v"
+            "au",
+            "dare",
+            "omou"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-aruhito",
+              "vocabulary_slug": "kinou",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "umi",
-              "start": 4,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "suki",
-              "start": 6,
-              "end": 8
+              "vocabulary_slug": "v-paatii",
+              "start": 2,
+              "end": 7
             },
             {
               "vocabulary_slug": "v-aruhito",
-              "start": 10,
-              "end": 13
+              "start": 9,
+              "end": 12
             },
             {
-              "vocabulary_slug": "yama-v",
-              "start": 14,
-              "end": 15
+              "vocabulary_slug": "au",
+              "start": 13,
+              "end": 16,
+              "surface_form": "会った",
+              "inflection": "ta"
             },
             {
-              "vocabulary_slug": "suki",
-              "start": 16,
-              "end": 18
+              "vocabulary_slug": "dare",
+              "start": 18,
+              "end": 19
+            },
+            {
+              "vocabulary_slug": "omou",
+              "start": 21,
+              "end": 23
             }
           ],
-          "furigana": "ある人[ひと]は海[うみ]が好[す]きで、ある人[ひと]は山[やま]が好[す]きだ。"
+          "furigana": "昨日[きのう]パーティーで、ある人[ひと]に会[あ]ったよ。誰[だれ]だと思[おも]う？"
         }
       ],
       "level": 19
@@ -366002,7 +366066,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -366089,47 +366153,58 @@
           "furigana": "作[さく]者[しゃ]に手[て]紙[がみ]を書[か]いたら、本[ほん]当[とう]に返[へん]事[じ]が来[き]た。"
         },
         {
-          "japanese": "絵の後ろに、作者の名前が小さく書いてある。",
-          "english": "The artist's name is written in small letters on the back of the picture.",
+          "japanese": "この歌は有名なのに、作者の名前は誰も知らない。",
+          "english": "This song is famous, but nobody knows the name of the person who wrote it.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "kono",
+            "uta",
+            "yuumei",
             "v-sakusha",
-            "e-picture",
-            "ushiro",
             "namae",
-            "chiisai",
-            "kaku"
+            "dare-mo",
+            "shiru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "e-picture",
+              "vocabulary_slug": "kono",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "ushiro",
+              "vocabulary_slug": "uta",
               "start": 2,
-              "end": 4
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "yuumei",
+              "start": 4,
+              "end": 6
             },
             {
               "vocabulary_slug": "v-sakusha",
-              "start": 6,
-              "end": 8
+              "start": 10,
+              "end": 12
             },
             {
               "vocabulary_slug": "namae",
-              "start": 9,
-              "end": 11
+              "start": 13,
+              "end": 15
             },
             {
-              "vocabulary_slug": "kaku",
-              "start": 15,
-              "end": 18,
-              "surface_form": "書いて",
-              "inflection": "te"
+              "vocabulary_slug": "dare-mo",
+              "start": 16,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "shiru",
+              "start": 18,
+              "end": 22,
+              "surface_form": "知らない",
+              "inflection": "nai"
             }
           ],
-          "furigana": "絵[え]の後[うし]ろに、作[さく]者[しゃ]の名[な]前[まえ]が小[ちい]さく書[か]いてある。"
+          "furigana": "この歌[うた]は有[ゆう]名[めい]なのに、作[さく]者[しゃ]の名[な]前[まえ]は誰[だれ]も知[し]らない。"
         }
       ],
       "level": 19
