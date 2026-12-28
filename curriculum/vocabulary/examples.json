@@ -44283,29 +44283,35 @@
         ]
       },
       {
-        "japanese": "家に帰ったら、必ず連絡してください。",
-        "english": "When you get home, be sure to let me know.",
+        "japanese": "部屋を出るときは、必ず電気を消してください。",
+        "english": "Please be sure to turn off the light when you leave the room.",
         "vocabulary_slugs": [
-          "ie",
-          "kaeru-v",
           "kanarazu",
-          "renraku-suru"
+          "heya",
+          "deru-v",
+          "v-toki",
+          "denki",
+          "kesu"
         ]
       },
       {
-        "japanese": "努力すれば、必ず成功しますよ。",
-        "english": "If you put in the effort, you'll definitely succeed.",
+        "japanese": "部長は、会議に必ず五分遅れて来る。",
+        "english": "The department manager always comes to meetings five minutes late, without fail.",
         "vocabulary_slugs": [
-          "doryoku-suru",
           "kanarazu",
-          "seikou-suru"
+          "buchou",
+          "kaigi",
+          "go-v",
+          "fun",
+          "okureru",
+          "kuru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "zehi": {
@@ -122309,6 +122315,754 @@
           "hairu-v",
           "kodomo-v",
           "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-borantia": {
+    "example_sentences": [
+      {
+        "japanese": "夏休みに、病院でボランティアをしたことがあります。",
+        "english": "I once volunteered at a hospital during summer vacation.",
+        "vocabulary_slugs": [
+          "v-borantia",
+          "v-natsuyasumi",
+          "byouin",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "ボランティアの人が、駅までの道を教えてくれた。",
+        "english": "A volunteer told me the way to the station.",
+        "vocabulary_slugs": [
+          "v-borantia",
+          "hito",
+          "eki",
+          "michi-v",
+          "oshieru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "月に一度、ボランティアで海を掃除しています。",
+        "english": "Once a month, I volunteer to clean up the beach.",
+        "vocabulary_slugs": [
+          "v-borantia",
+          "tsuki-v",
+          "v-ichido",
+          "umi",
+          "souji-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-dezain": {
+    "example_sentences": [
+      {
+        "japanese": "この椅子はデザインがいいだけでなく、座りやすいです。",
+        "english": "This chair isn't just well designed, it's also comfortable to sit in.",
+        "vocabulary_slugs": [
+          "v-dezain",
+          "kono",
+          "isu",
+          "ii",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "姉は子供の服のデザインを考える仕事をしている。",
+        "english": "My sister's job is coming up with designs for children's clothes.",
+        "vocabulary_slugs": [
+          "v-dezain",
+          "ane",
+          "kodomo-v",
+          "fuku",
+          "kangaeru",
+          "shigoto",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "すみません、同じデザインで、もっと小さいのはありますか。",
+        "english": "Excuse me, do you have a smaller one in the same design?",
+        "vocabulary_slugs": [
+          "v-dezain",
+          "sumimasen",
+          "onaji",
+          "motto",
+          "chiisai",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hisshi": {
+    "example_sentences": [
+      {
+        "japanese": "会議中、寝ないように必死だった。",
+        "english": "I was desperately trying not to fall asleep during the meeting.",
+        "vocabulary_slugs": [
+          "v-hisshi",
+          "kaigi",
+          "v-chuu-3",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "女の子が泣きながら、必死に猫を探していた。",
+        "english": "A girl was crying and frantically looking for her cat.",
+        "vocabulary_slugs": [
+          "v-hisshi",
+          "onnanoko",
+          "naku",
+          "neko",
+          "sagasu"
+        ]
+      },
+      {
+        "japanese": "テストの前の夜は、いつも必死で勉強します。",
+        "english": "The night before a test, I always study like crazy.",
+        "vocabulary_slugs": [
+          "v-hisshi",
+          "tesuto",
+          "mae",
+          "yoru",
+          "itsumo",
+          "benkyou-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitsuyou": {
+    "example_sentences": [
+      {
+        "japanese": "新しい仕事には、車が必要です。",
+        "english": "I need a car for my new job.",
+        "vocabulary_slugs": [
+          "v-hitsuyou",
+          "atarashii-adj",
+          "shigoto",
+          "kuruma"
+        ]
+      },
+      {
+        "japanese": "カレーに必要な野菜は、もう全部買ったよ。",
+        "english": "I've already bought all the vegetables we need for the curry.",
+        "vocabulary_slugs": [
+          "v-hitsuyou",
+          "karee",
+          "yasai",
+          "mou",
+          "zenbu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "山に登る前に、必要な物を紙に書いた。",
+        "english": "Before climbing the mountain, I wrote down the things I needed on a piece of paper.",
+        "vocabulary_slugs": [
+          "v-hitsuyou",
+          "yama-v",
+          "noboru",
+          "mae",
+          "mono",
+          "kami-paper",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitsuyounai": {
+    "example_sentences": [
+      {
+        "japanese": "今日はずっと晴れるそうだから、傘は必要ないよ。",
+        "english": "They say it'll be sunny all day today, so you don't need an umbrella.",
+        "vocabulary_slugs": [
+          "v-hitsuyounai",
+          "kyou",
+          "v-zutto",
+          "v-hareru",
+          "kasa"
+        ]
+      },
+      {
+        "japanese": "五歳までの子供は、切符が必要ないです。",
+        "english": "Children up to five years old don't need a ticket.",
+        "vocabulary_slugs": [
+          "v-hitsuyounai",
+          "go-v",
+          "sai-age",
+          "kodomo-v",
+          "kippu"
+        ]
+      },
+      {
+        "japanese": "スマホがあるから時計は必要ないと、妹は言う。",
+        "english": "My little sister says she doesn't need a watch because she has a smartphone.",
+        "vocabulary_slugs": [
+          "v-hitsuyounai",
+          "v-sumaho",
+          "aru",
+          "tokei",
+          "imouto",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kanarazushimo": {
+    "example_sentences": [
+      {
+        "japanese": "高いレストランが、必ずしもおいしいとは言えない。",
+        "english": "You can't say that expensive restaurants are always good.",
+        "vocabulary_slugs": [
+          "v-kanarazushimo",
+          "takai-adj",
+          "resutoran",
+          "oishii",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "先生の答えが、必ずしも正しいとは思いません。",
+        "english": "I don't think the teacher's answers are necessarily correct.",
+        "vocabulary_slugs": [
+          "v-kanarazushimo",
+          "sensei",
+          "kotae",
+          "v-tadashii",
+          "omou"
+        ]
+      },
+      {
+        "japanese": "大きい犬は、必ずしも怖くないよ。",
+        "english": "Big dogs aren't necessarily scary, you know.",
+        "vocabulary_slugs": [
+          "v-kanarazushimo",
+          "ookii",
+          "inu",
+          "kowai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kikoku": {
+    "example_sentences": [
+      {
+        "japanese": "友達のマリアは、来月帰国することになりました。",
+        "english": "It's been decided that my friend Maria will go back to her country next month.",
+        "vocabulary_slugs": [
+          "v-kikoku",
+          "tomodachi",
+          "raigetsu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "帰国する前に、日本のお菓子をたくさん買いたいです。",
+        "english": "I want to buy lots of Japanese sweets before I go back to my country.",
+        "vocabulary_slugs": [
+          "v-kikoku",
+          "suru",
+          "mae",
+          "nihon",
+          "okashi",
+          "takusan",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "帰国してから、兄は毎日すしばかり食べている。",
+        "english": "Ever since he came back to Japan, my brother has eaten nothing but sushi every day.",
+        "vocabulary_slugs": [
+          "v-kikoku",
+          "suru",
+          "ani",
+          "mainichi",
+          "sushi",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-makkuro": {
+    "example_sentences": [
+      {
+        "japanese": "真っ黒な雲が出てきたね。傘を持っていったほうがいいよ。",
+        "english": "Some pitch-black clouds have come out. You'd better take an umbrella.",
+        "vocabulary_slugs": [
+          "v-makkuro",
+          "kumo",
+          "deru-v",
+          "kuru-v",
+          "kasa",
+          "motsu",
+          "iku-v",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "弟は毎日海で遊んで、真っ黒になりました。",
+        "english": "My little brother played at the beach every day and got a really dark tan.",
+        "vocabulary_slugs": [
+          "v-makkuro",
+          "otouto",
+          "mainichi",
+          "umi",
+          "asobu",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "暗い道で、真っ黒な犬にぶつかりそうになった。",
+        "english": "I almost bumped into a pitch-black dog on a dark street.",
+        "vocabulary_slugs": [
+          "v-makkuro",
+          "kurai",
+          "michi-v",
+          "inu",
+          "v-butsukaru",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-masshiro": {
+    "example_sentences": [
+      {
+        "japanese": "真っ白なシャツを着ているときは、カレーを食べたくない。",
+        "english": "I don't want to eat curry when I'm wearing a pure white shirt.",
+        "vocabulary_slugs": [
+          "v-masshiro",
+          "shatsu",
+          "kiru-wear",
+          "v-toki",
+          "karee",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "祖母の髪は真っ白で、とてもきれいです。",
+        "english": "My grandmother's hair is pure white and very beautiful.",
+        "vocabulary_slugs": [
+          "v-masshiro",
+          "sobo",
+          "kami-hair",
+          "totemo",
+          "kirei"
+        ]
+      },
+      {
+        "japanese": "朝、窓を開けると、庭が雪で真っ白になっていた。",
+        "english": "When I opened the window in the morning, the garden had turned completely white with snow.",
+        "vocabulary_slugs": [
+          "v-masshiro",
+          "asa",
+          "mado",
+          "akeru",
+          "niwa",
+          "yuki",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nagaiki": {
+    "example_sentences": [
+      {
+        "japanese": "祖母は、よく笑う人は長生きすると言っている。",
+        "english": "My grandmother says that people who laugh a lot live long lives.",
+        "vocabulary_slugs": [
+          "v-nagaiki",
+          "sobo",
+          "yoku",
+          "warau",
+          "hito",
+          "suru",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "「うちの猫は二十歳です。」「長生きですね。」",
+        "english": "\"Our cat is twenty years old.\" \"That's a long life!\"",
+        "vocabulary_slugs": [
+          "v-nagaiki",
+          "uchi",
+          "neko",
+          "v-hatachi"
+        ]
+      },
+      {
+        "japanese": "祖父は長生きするために、お酒をやめました。",
+        "english": "My grandfather quit drinking so that he would live a long life.",
+        "vocabulary_slugs": [
+          "v-nagaiki",
+          "sofu",
+          "suru",
+          "osake",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-naito": {
+    "example_sentences": [
+      {
+        "japanese": "弟はゲームで、いつも一番強いナイトを選ぶ。",
+        "english": "My little brother always picks the strongest knight in games.",
+        "vocabulary_slugs": [
+          "v-naito",
+          "otouto",
+          "geemu",
+          "itsumo",
+          "ichiban",
+          "tsuyoi",
+          "erabu"
+        ]
+      },
+      {
+        "japanese": "この映画では、若いナイトが馬に乗って女の子を助けに行きます。",
+        "english": "In this movie, a young knight rides off on horseback to save a girl.",
+        "vocabulary_slugs": [
+          "v-naito",
+          "kono",
+          "eiga",
+          "wakai",
+          "uma",
+          "noru",
+          "onnanoko",
+          "tasukeru",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "息子は「ナイトになりたい」と言って、傘を持って走っている。",
+        "english": "My son says he wants to be a knight, and he's running around with an umbrella.",
+        "vocabulary_slugs": [
+          "v-naito",
+          "musuko",
+          "naru-become",
+          "iu-v",
+          "kasa",
+          "motsu",
+          "hashiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shukujitsu": {
+    "example_sentences": [
+      {
+        "japanese": "明日は祝日なので、銀行は開いていませんよ。",
+        "english": "Tomorrow is a public holiday, so the banks won't be open.",
+        "vocabulary_slugs": [
+          "v-shukujitsu",
+          "ashita",
+          "ginkou",
+          "v-aku-2"
+        ]
+      },
+      {
+        "japanese": "祝日なのに、父は朝から会社へ行った。",
+        "english": "Even though it was a public holiday, my dad went to the office first thing in the morning.",
+        "vocabulary_slugs": [
+          "v-shukujitsu",
+          "chichi",
+          "asa",
+          "kaisha",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "次の祝日に、みんなで動物園へ行きませんか。",
+        "english": "Would you like to go to the zoo together on the next public holiday?",
+        "vocabulary_slugs": [
+          "v-shukujitsu",
+          "tsugi",
+          "minna",
+          "v-doubutsuen",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsukiai": {
+    "example_sentences": [
+      {
+        "japanese": "隣の家の人とは、もう十年の付き合いです。",
+        "english": "I've known the people next door for ten years now.",
+        "vocabulary_slugs": [
+          "v-tsukiai",
+          "tonari",
+          "ie",
+          "hito",
+          "mou",
+          "juu-v",
+          "nen-year"
+        ]
+      },
+      {
+        "japanese": "仕事の付き合いでも、飲みたくないときは飲まなくてもいいですよ。",
+        "english": "Even when it's socializing for work, you don't have to drink if you don't want to.",
+        "vocabulary_slugs": [
+          "v-tsukiai",
+          "shigoto",
+          "nomu-v",
+          "v-toki"
+        ]
+      },
+      {
+        "japanese": "姉は友達との付き合いが忙しくて、あまり家にいない。",
+        "english": "My sister is so busy socializing with her friends that she's hardly ever home.",
+        "vocabulary_slugs": [
+          "v-tsukiai",
+          "ane",
+          "tomodachi",
+          "isogashii",
+          "amari",
+          "ie",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsukiau": {
+    "example_sentences": [
+      {
+        "japanese": "あの二人は、高校生のときから付き合っているらしい。",
+        "english": "Apparently those two have been going out since they were in high school.",
+        "vocabulary_slugs": [
+          "v-tsukiau",
+          "ano",
+          "v-futari",
+          "v-koukousei",
+          "v-toki"
+        ]
+      },
+      {
+        "japanese": "昨日は父の長い話に付き合って、寝るのが遅くなった。",
+        "english": "Last night I kept my dad company through one of his long stories and got to bed late.",
+        "vocabulary_slugs": [
+          "v-tsukiau",
+          "kinou",
+          "chichi",
+          "nagai-adj",
+          "hanashi",
+          "neru",
+          "osoi",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "「付き合ってください」と言ったら、彼は「どこへ？」と聞いた。",
+        "english": "When I said, \"Please go out with me,\" he asked, \"Where to?\"",
+        "vocabulary_slugs": [
+          "v-tsukiau",
+          "iu-v",
+          "kare",
+          "doko",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuku-3": {
+    "example_sentences": [
+      {
+        "japanese": "口にチョコレートが付いているよ。",
+        "english": "You've got chocolate on your mouth.",
+        "vocabulary_slugs": [
+          "v-tsuku-3",
+          "kuchi-v",
+          "chokoreeto"
+        ]
+      },
+      {
+        "japanese": "このかばんには、大きいポケットが三つ付いている。",
+        "english": "This bag has three big pockets on it.",
+        "vocabulary_slugs": [
+          "v-tsuku-3",
+          "kono",
+          "kaban",
+          "ookii",
+          "v-poketto",
+          "mittsu"
+        ]
+      },
+      {
+        "japanese": "このホテルは、朝ご飯が付いて八千円です。",
+        "english": "This hotel is eight thousand yen with breakfast included.",
+        "vocabulary_slugs": [
+          "v-tsuku-3",
+          "kono",
+          "hoteru",
+          "asagohan",
+          "hachi-v",
+          "sen-v",
+          "en-money"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yoki-2": {
+    "example_sentences": [
+      {
+        "japanese": "予期していないことを聞かれて、何も言えなかった。",
+        "english": "I was asked something I hadn't expected, and I couldn't say anything.",
+        "vocabulary_slugs": [
+          "v-yoki-2",
+          "suru",
+          "kiku-v",
+          "nani-mo",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "雪で電車が止まることは、誰も予期していませんでした。",
+        "english": "Nobody had expected the trains to stop because of the snow.",
+        "vocabulary_slugs": [
+          "v-yoki-2",
+          "yuki",
+          "densha",
+          "tomaru",
+          "dare-mo",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "お客さんは、予期していたよりずっと多かったです。",
+        "english": "There were far more customers than we had anticipated.",
+        "vocabulary_slugs": [
+          "v-yoki-2",
+          "okyakusan",
+          "suru",
+          "v-zutto",
+          "ooi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yoshuu": {
+    "example_sentences": [
+      {
+        "japanese": "明日の授業は難しそうだから、今夜予習しておきます。",
+        "english": "Tomorrow's class looks hard, so I'll prepare for it tonight.",
+        "vocabulary_slugs": [
+          "v-yoshuu",
+          "ashita",
+          "jugyou",
+          "muzukashii",
+          "v-konya",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "予習をしたのに、先生の話が全然分からなかった。",
+        "english": "I prepared for class, but I still didn't understand a thing the teacher said.",
+        "vocabulary_slugs": [
+          "v-yoshuu",
+          "suru",
+          "sensei",
+          "hanashi",
+          "zenzen",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "電車で予習をしていて、駅で降りるのを忘れた。",
+        "english": "I was preparing for class on the train and forgot to get off at my station.",
+        "vocabulary_slugs": [
+          "v-yoshuu",
+          "densha",
+          "suru",
+          "eki",
+          "oriru",
+          "wasureru"
         ]
       }
     ],
