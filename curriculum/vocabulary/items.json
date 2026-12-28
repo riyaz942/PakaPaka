@@ -345790,7 +345790,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -345831,116 +345831,116 @@
           "furigana": "客[きゃく]が来[く]るから、急[いそ]いでお茶[ちゃ]を沸[わ]かしましょう。"
         },
         {
-          "japanese": "母が水を沸かしている間に、私は野菜を洗った。",
-          "english": "While my mother was boiling water, I washed the vegetables.",
+          "japanese": "キャンプの朝、父が外でコーヒーを沸かしてくれた。",
+          "english": "On the morning of our camping trip, my dad made us coffee outside.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "haha",
-            "mizu",
+            "v-kyanpu",
+            "asa",
+            "chichi",
+            "soto",
+            "koohii",
             "wakasu",
-            "aida",
-            "watashi",
-            "yasai",
-            "arau"
+            "kureru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "haha",
+              "vocabulary_slug": "v-kyanpu",
               "start": 0,
-              "end": 1
+              "end": 4
             },
             {
-              "vocabulary_slug": "mizu",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "asa",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "chichi",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "soto",
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "koohii",
+              "start": 11,
+              "end": 15
             },
             {
               "vocabulary_slug": "wakasu",
-              "start": 4,
-              "end": 8,
+              "start": 16,
+              "end": 20,
               "surface_form": "沸かして",
               "inflection": "te"
             },
             {
-              "vocabulary_slug": "aida",
-              "start": 10,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 13,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "yasai",
-              "start": 15,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "arau",
-              "start": 18,
-              "end": 21,
-              "surface_form": "洗った",
+              "vocabulary_slug": "kureru",
+              "start": 20,
+              "end": 23,
+              "surface_form": "くれた",
               "inflection": "ta"
             }
           ],
-          "furigana": "母[はは]が水[みず]を沸[わ]かしている間[あいだ]に、私[わたし]は野[や]菜[さい]を洗[あら]った。"
+          "furigana": "キャンプの朝[あさ]、父[ちち]が外[そと]でコーヒーを沸[わ]かしてくれた。"
         },
         {
-          "japanese": "弟は水を沸かすのを忘れて、冷たいコーヒーを飲んだ。",
-          "english": "My little brother forgot to boil the water and drank cold coffee.",
+          "japanese": "寒い夜は、牛乳を沸かして、砂糖を少し入れます。",
+          "english": "On cold nights, I boil some milk and add a little sugar.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "otouto",
-            "mizu",
+            "samui",
+            "yoru",
+            "gyuunyuu",
             "wakasu",
-            "wasureru",
-            "tsumetai",
-            "koohii",
-            "nomu-v"
+            "satou",
+            "sukoshi",
+            "ireru-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "otouto",
+              "vocabulary_slug": "samui",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "mizu",
+              "vocabulary_slug": "yoru",
               "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "wakasu",
-              "start": 4,
+              "vocabulary_slug": "gyuunyuu",
+              "start": 5,
               "end": 7
             },
             {
-              "vocabulary_slug": "wasureru",
-              "start": 9,
+              "vocabulary_slug": "wakasu",
+              "start": 8,
               "end": 12,
-              "surface_form": "忘れて",
+              "surface_form": "沸かして",
               "inflection": "te"
             },
             {
-              "vocabulary_slug": "tsumetai",
+              "vocabulary_slug": "satou",
               "start": 13,
-              "end": 16
+              "end": 15
             },
             {
-              "vocabulary_slug": "koohii",
+              "vocabulary_slug": "sukoshi",
               "start": 16,
-              "end": 20
+              "end": 18
             },
             {
-              "vocabulary_slug": "nomu-v",
-              "start": 21,
-              "end": 24,
-              "surface_form": "飲んだ",
-              "inflection": "ta"
+              "vocabulary_slug": "ireru-v",
+              "start": 18,
+              "end": 22,
+              "surface_form": "入れます",
+              "inflection": "masu"
             }
           ],
-          "furigana": "弟[おとうと]は水[みず]を沸[わ]かすのを忘[わす]れて、冷[つめ]たいコーヒーを飲[の]んだ。"
+          "furigana": "寒[さむ]い夜[よる]は、牛[ぎゅう]乳[にゅう]を沸[わ]かして、砂[さ]糖[とう]を少[すこ]し入[い]れます。"
         }
       ],
       "level": 18
@@ -346438,7 +346438,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -346496,50 +346496,52 @@
           "furigana": "この薬[くすり]は、台[だい]所[どころ]のネズミを殺[ころ]すために使[つか]います。"
         },
         {
-          "japanese": "みんなが寝ていたので、声を殺して泣いた。",
-          "english": "Everyone was asleep, so I cried without making a sound.",
+          "japanese": "この映画で社長を殺したのは、誰だと思う？",
+          "english": "Who do you think killed the company president in this movie?",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "kono",
+            "eiga",
+            "shachou",
             "korosu",
-            "minna",
-            "neru",
-            "koe",
-            "naku"
+            "dare",
+            "omou"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "minna",
+              "vocabulary_slug": "kono",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "neru",
-              "start": 4,
-              "end": 6,
-              "surface_form": "寝て",
-              "inflection": "te"
+              "vocabulary_slug": "eiga",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "koe",
-              "start": 11,
-              "end": 12
+              "vocabulary_slug": "shachou",
+              "start": 5,
+              "end": 7
             },
             {
               "vocabulary_slug": "korosu",
-              "start": 13,
-              "end": 16,
-              "surface_form": "殺して",
-              "inflection": "te"
+              "start": 8,
+              "end": 11,
+              "surface_form": "殺した",
+              "inflection": "ta"
             },
             {
-              "vocabulary_slug": "naku",
-              "start": 16,
-              "end": 19,
-              "surface_form": "泣いた",
-              "inflection": "ta"
+              "vocabulary_slug": "dare",
+              "start": 14,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "omou",
+              "start": 17,
+              "end": 19
             }
           ],
-          "furigana": "みんなが寝[ね]ていたので、声[こえ]を殺[ころ]して泣[な]いた。"
+          "furigana": "この映[えい]画[が]で社[しゃ]長[ちょう]を殺[ころ]したのは、誰[だれ]だと思[おも]う？"
         },
         {
           "japanese": "祖父は「動物を殺してはいけない」とよく言っていました。",
@@ -347306,7 +347308,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -347392,62 +347394,59 @@
           "furigana": "殺[ころ]し屋[や]は、なぜいつも黒[くろ]い服[ふく]を着[き]ているの？"
         },
         {
-          "japanese": "その殺し屋は、仕事の後で同じ店のラーメンを食べる。",
-          "english": "After every job, the hitman eats ramen at the same shop.",
+          "japanese": "昨夜は殺し屋が家に来る夢を見て、その後全然寝られなかった。",
+          "english": "Last night I dreamed a hitman came to my house, and I couldn't sleep at all after that.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "v-yuube",
             "v-koroshiya",
-            "sono",
-            "shigoto",
-            "v-ato",
-            "onaji",
-            "mise",
-            "raamen",
-            "taberu"
+            "ie",
+            "kuru-v",
+            "yume",
+            "miru-v",
+            "v-sonoato",
+            "neru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sono",
+              "vocabulary_slug": "v-yuube",
               "start": 0,
               "end": 2
             },
             {
               "vocabulary_slug": "v-koroshiya",
-              "start": 2,
-              "end": 5
+              "start": 3,
+              "end": 6
             },
             {
-              "vocabulary_slug": "shigoto",
+              "vocabulary_slug": "ie",
               "start": 7,
-              "end": 9
+              "end": 8
             },
             {
-              "vocabulary_slug": "v-ato",
-              "start": 10,
+              "vocabulary_slug": "kuru-v",
+              "start": 9,
               "end": 11
             },
             {
-              "vocabulary_slug": "onaji",
-              "start": 12,
-              "end": 14
+              "vocabulary_slug": "yume",
+              "start": 11,
+              "end": 12
             },
             {
-              "vocabulary_slug": "mise",
-              "start": 14,
-              "end": 15
+              "vocabulary_slug": "miru-v",
+              "start": 13,
+              "end": 15,
+              "surface_form": "見て",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "raamen",
+              "vocabulary_slug": "v-sonoato",
               "start": 16,
-              "end": 20
-            },
-            {
-              "vocabulary_slug": "taberu",
-              "start": 21,
-              "end": 24
+              "end": 19
             }
           ],
-          "furigana": "その殺[ころ]し屋[や]は、仕[し]事[ごと]の後[あと]で同[おな]じ店[みせ]のラーメンを食[た]べる。"
+          "furigana": "昨夜[ゆうべ]は殺[ころ]し屋[や]が家[いえ]に来[く]る夢[ゆめ]を見[み]て、その後[あと]全[ぜん]然[ぜん]寝[ね]られなかった。"
         }
       ],
       "level": 18
@@ -350924,7 +350923,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -351009,54 +351008,46 @@
           "furigana": "先[せん]生[せい]は週[しゅう]末[まつ]、家[いえ]で百[ひゃく]枚[まい]の答[とう]案[あん]を見[み]なければなりません。"
         },
         {
-          "japanese": "母に見つからないように、悪い答案を押入れに入れておいた。",
-          "english": "I put my bad exam paper in the closet so Mom wouldn't find it.",
+          "japanese": "答案を出す前に、もう一度見直してください。",
+          "english": "Please check your answer sheet once more before you hand it in.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "haha",
-            "mitsukaru",
-            "warui",
             "v-touan",
-            "v-oshiire",
-            "ireru-v"
+            "dasu",
+            "mae",
+            "v-mouichido",
+            "v-minaosu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "haha",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "mitsukaru",
-              "start": 2,
-              "end": 8,
-              "surface_form": "見つからない",
-              "inflection": "nai"
-            },
-            {
-              "vocabulary_slug": "warui",
-              "start": 12,
-              "end": 14
-            },
-            {
               "vocabulary_slug": "v-touan",
-              "start": 14,
-              "end": 16
+              "start": 0,
+              "end": 2
             },
             {
-              "vocabulary_slug": "v-oshiire",
-              "start": 17,
-              "end": 20
+              "vocabulary_slug": "dasu",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "ireru-v",
-              "start": 21,
-              "end": 24,
-              "surface_form": "入れて",
+              "vocabulary_slug": "mae",
+              "start": 5,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-mouichido",
+              "start": 8,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-minaosu",
+              "start": 12,
+              "end": 16,
+              "surface_form": "見直して",
               "inflection": "te"
             }
           ],
-          "furigana": "母[はは]に見[み]つからないように、悪[わる]い答[とう]案[あん]を押[おし]入[い]れに入[い]れておいた。"
+          "furigana": "答[とう]案[あん]を出[だ]す前[まえ]に、もう一[いち]度[ど]見[み]直[なお]してください。"
         }
       ],
       "level": 18
@@ -352620,7 +352611,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -352666,46 +352657,46 @@
           "furigana": "危[あぶ]ない！その水[みず]には電[でん]流[りゅう]が流[なが]れているよ。"
         },
         {
-          "japanese": "科学の授業で、電流の強さを計りました。",
-          "english": "In science class, we measured the strength of an electric current.",
+          "japanese": "このボタンを押すと、電流が止まります。",
+          "english": "When you press this button, the electric current stops.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "kagaku",
-            "jugyou",
+            "kono",
+            "v-botan",
+            "v-osu-2",
             "v-denryuu",
-            "v-tsuyosa",
-            "v-hakaru-2"
+            "tomaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kagaku",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "jugyou",
-              "start": 3,
+              "vocabulary_slug": "v-botan",
+              "start": 2,
               "end": 5
             },
             {
-              "vocabulary_slug": "v-denryuu",
-              "start": 7,
-              "end": 9
+              "vocabulary_slug": "v-osu-2",
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "v-tsuyosa",
+              "vocabulary_slug": "v-denryuu",
               "start": 10,
               "end": 12
             },
             {
-              "vocabulary_slug": "v-hakaru-2",
+              "vocabulary_slug": "tomaru",
               "start": 13,
               "end": 18,
-              "surface_form": "計りました",
+              "surface_form": "止まります",
               "inflection": "masu"
             }
           ],
-          "furigana": "科[か]学[がく]の授[じゅ]業[ぎょう]で、電[でん]流[りゅう]の強[つよ]さを計[はか]りました。"
+          "furigana": "このボタンを押[お]すと、電[でん]流[りゅう]が止[と]まります。"
         },
         {
           "japanese": "電流が急に強くなって、電子レンジが壊れた。",
