@@ -7077,22 +7077,21 @@
         ]
       },
       {
-        "japanese": "あの方は日本の歴史をよくご存じです。",
-        "english": "That gentleman knows Japanese history very well.",
+        "japanese": "新しい社長は、私の名前もご存じでした。",
+        "english": "The new company president even knew my name.",
         "vocabulary_slugs": [
-          "ano",
-          "kata-person",
-          "nihon",
-          "rekishi",
-          "yoku",
+          "atarashii-adj",
+          "shachou",
+          "watashi",
+          "namae",
           "gozonji"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "guuzen": {
@@ -14040,20 +14039,21 @@
         ]
       },
       {
-        "japanese": "旅行の準備は完全にできました。",
-        "english": "The preparations for the trip are completely done.",
+        "japanese": "雪が降って、道が完全に見えなくなった。",
+        "english": "It snowed, and the road completely disappeared from view.",
         "vocabulary_slugs": [
-          "ryokou-suru",
-          "junbi-suru",
+          "yuki",
+          "furu-rain",
+          "michi-v",
           "kanzen",
-          "dekiru"
+          "mieru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kao": {
@@ -33986,14 +33986,16 @@
   "tasukeru": {
     "example_sentences": [
       {
-        "japanese": "猫が川に落ちて、私が助けました。",
-        "english": "The cat fell into the river, and I saved it.",
+        "japanese": "階段で転んだとき、知らない人が助けてくれました。",
+        "english": "When I fell on the stairs, a stranger helped me.",
         "vocabulary_slugs": [
-          "neko",
-          "kawa-v",
-          "ochiru",
-          "watashi",
-          "tasukeru"
+          "kaidan",
+          "v-korobu",
+          "v-toki",
+          "shiru",
+          "hito",
+          "tasukeru",
+          "kureru"
         ]
       },
       {
@@ -34016,9 +34018,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tatsu-time": {
@@ -34692,12 +34694,14 @@
   "todokeru": {
     "example_sentences": [
       {
-        "japanese": "落とした財布を交番に届けました。",
-        "english": "I took the wallet someone dropped to the police box.",
+        "japanese": "先生が忘れた眼鏡を、走って教室に届けました。",
+        "english": "I ran to the classroom to deliver the glasses my teacher had forgotten.",
         "vocabulary_slugs": [
-          "otosu",
-          "saifu",
-          "kouban",
+          "sensei",
+          "wasureru",
+          "megane",
+          "hashiru",
+          "kyoushitsu",
           "todokeru"
         ]
       },
@@ -34726,31 +34730,34 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "todoku-v": {
     "example_sentences": [
       {
-        "japanese": "外国の友人から大きい荷物が届きました。",
-        "english": "A big package arrived from a friend abroad.",
+        "japanese": "昨日頼んだ本が、今朝もう届きました。",
+        "english": "The book I ordered yesterday already arrived this morning.",
         "vocabulary_slugs": [
-          "gaikoku",
-          "yuujin",
-          "ookii",
-          "nimotsu",
+          "kinou",
+          "tanomu",
+          "hon",
+          "v-konchou",
+          "mou",
           "todoku-v"
         ]
       },
       {
-        "japanese": "冷蔵庫の上の箱に手が届かない。",
-        "english": "I can't reach the box on top of the fridge.",
+        "japanese": "妹はまだ小さくて、エレベーターのボタンに手が届かない。",
+        "english": "My little sister is still small and can't reach the elevator buttons.",
         "vocabulary_slugs": [
-          "reizouko",
-          "ue",
-          "hako",
+          "imouto",
+          "mada",
+          "chiisai",
+          "erebeetaa",
+          "v-botan",
           "te-v",
           "todoku-v"
         ]
@@ -34768,9 +34775,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "toire": {
@@ -36023,20 +36030,22 @@
         ]
       },
       {
-        "japanese": "週末は妻と公園に行きます。",
-        "english": "On the weekend I go to the park with my wife.",
+        "japanese": "この帽子は、妻が誕生日にくれた物です。",
+        "english": "This hat is something my wife gave me for my birthday.",
         "vocabulary_slugs": [
-          "shuumatsu",
+          "kono",
+          "boushi",
           "tsuma",
-          "kouen",
-          "iku-v"
+          "v-tanjoubi",
+          "kureru",
+          "mono"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "cursor-grok-4.5-high",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tsumaranai": {
@@ -43335,13 +43344,15 @@
   "sanka-suru": {
     "example_sentences": [
       {
-        "japanese": "週末、ダンスの練習に参加しませんか。",
-        "english": "Would you like to join the dance practice this weekend?",
+        "japanese": "参加する人は、この紙に名前を書いてください。",
+        "english": "If you're taking part, please write your name on this sheet.",
         "vocabulary_slugs": [
-          "shuumatsu",
-          "dansu",
-          "renshuu-suru",
-          "sanka-suru"
+          "sanka-suru",
+          "hito",
+          "kono",
+          "kami-paper",
+          "namae",
+          "kaku"
         ]
       },
       {
@@ -43368,9 +43379,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "saikin": {
@@ -100888,6 +100899,524 @@
           "taberu",
           "pan",
           "mada"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fusai": {
+    "example_sentences": [
+      {
+        "japanese": "隣の田中夫妻は、毎朝一緒に散歩しています。",
+        "english": "Mr. and Mrs. Tanaka next door take a walk together every morning.",
+        "vocabulary_slugs": [
+          "tonari",
+          "v-fusai",
+          "maiasa",
+          "v-issho",
+          "sanpo-suru"
+        ]
+      },
+      {
+        "japanese": "社長夫妻もパーティーに呼びましょう。",
+        "english": "Let's invite the company president and his wife to the party too.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-fusai",
+          "v-paatii",
+          "yobu"
+        ]
+      },
+      {
+        "japanese": "あの作家夫妻は、同じ机で本を書くそうだ。",
+        "english": "I hear that writer couple write their books at the same desk.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-sakka",
+          "v-fusai",
+          "onaji",
+          "tsukue",
+          "hon",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gouri": {
+    "example_sentences": [
+      {
+        "japanese": "仕事の合理化のために、新しいソフトを入れました。",
+        "english": "We put in new software to streamline our work.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-gouri",
+          "v-ka-7",
+          "v-tame",
+          "atarashii-adj",
+          "sofuto",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "安い卵を買うためにタクシーに乗るのは、不合理だよ。",
+        "english": "Taking a taxi to go and buy cheap eggs makes no sense.",
+        "vocabulary_slugs": [
+          "yasui-adj",
+          "tamago",
+          "kau-v",
+          "v-tame",
+          "takushii",
+          "noru",
+          "v-fu-2",
+          "v-gouri"
+        ]
+      },
+      {
+        "japanese": "合理だけでは、人の気持ちは分かりません。",
+        "english": "You can't understand people's feelings through rationality alone.",
+        "vocabulary_slugs": [
+          "v-gouri",
+          "hito",
+          "kimochi",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hanashiai": {
+    "example_sentences": [
+      {
+        "japanese": "大家さんとの話し合いは、明日の午後です。",
+        "english": "The talks with the landlord are tomorrow afternoon.",
+        "vocabulary_slugs": [
+          "v-ooya",
+          "v-san-4",
+          "v-hanashiai",
+          "ashita",
+          "gogo"
+        ]
+      },
+      {
+        "japanese": "話し合いの結果、犬の名前は「くろ」になりました。",
+        "english": "After some discussion, the dog ended up being named Kuro.",
+        "vocabulary_slugs": [
+          "v-hanashiai",
+          "kekka",
+          "inu",
+          "namae",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "けんかになりそうだったから、話し合いをやめた。",
+        "english": "It looked like it was about to turn into a fight, so I stopped the discussion.",
+        "vocabulary_slugs": [
+          "v-kenka-2",
+          "naru-become",
+          "v-hanashiai",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jisan": {
+    "example_sentences": [
+      {
+        "japanese": "明日の見学には、昼ご飯を持参してください。",
+        "english": "Please bring your own lunch on tomorrow's tour.",
+        "vocabulary_slugs": [
+          "ashita",
+          "v-kengaku",
+          "hirugohan",
+          "v-jisan",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "カップを持参すれば、コーヒーが安くなりますよ。",
+        "english": "If you bring your own cup, the coffee is cheaper.",
+        "vocabulary_slugs": [
+          "v-kappu",
+          "v-jisan",
+          "suru",
+          "koohii",
+          "yasui-adj",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "叔父はどこのレストランにも、自分の塩を持参する。",
+        "english": "My uncle brings his own salt to every restaurant.",
+        "vocabulary_slugs": [
+          "oji",
+          "doko",
+          "resutoran",
+          "jibun",
+          "shio",
+          "v-jisan",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jogen": {
+    "example_sentences": [
+      {
+        "japanese": "医者の助言で、お酒をやめました。",
+        "english": "I quit drinking on my doctor's advice.",
+        "vocabulary_slugs": [
+          "isha",
+          "v-jogen",
+          "osake",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "作文を直す前に、先生に助言をもらったほうがいいよ。",
+        "english": "You should get some advice from the teacher before you fix your essay.",
+        "vocabulary_slugs": [
+          "v-sakubun",
+          "naosu",
+          "sensei",
+          "v-jogen",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "祖父の助言は短すぎて、意味が分からない。",
+        "english": "My grandfather's advice is so short that I can't tell what it means.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-jogen",
+          "mijikai",
+          "imi",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-joshu": {
+    "example_sentences": [
+      {
+        "japanese": "歯医者の助手が、優しく話しかけてくれました。",
+        "english": "The dentist's assistant spoke to me kindly.",
+        "vocabulary_slugs": [
+          "v-haisha-2",
+          "v-joshu",
+          "yasashii-n4",
+          "v-hanashikakeru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "今日は私が料理の助手だから、野菜を洗うよ。",
+        "english": "I'm the cooking assistant today, so I'll wash the vegetables.",
+        "vocabulary_slugs": [
+          "kyou",
+          "watashi",
+          "ryouri",
+          "v-joshu",
+          "yasai",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "科学者は助手を呼んで、窓を開けさせた。",
+        "english": "The scientist called the assistant over and had them open the window.",
+        "vocabulary_slugs": [
+          "kagakusha",
+          "v-joshu",
+          "yobu",
+          "mado",
+          "akeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sankou": {
+    "example_sentences": [
+      {
+        "japanese": "母のノートを参考にして、カレーを作った。",
+        "english": "I made curry using my mother's notebook as a guide.",
+        "vocabulary_slugs": [
+          "haha",
+          "nooto",
+          "v-sankou",
+          "suru",
+          "karee",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "参考のために、去年の計画も見せてください。",
+        "english": "For reference, please show me last year's plan too.",
+        "vocabulary_slugs": [
+          "v-sankou",
+          "v-tame",
+          "kyonen",
+          "keikaku",
+          "miseru"
+        ]
+      },
+      {
+        "japanese": "ネットの答えは、あまり参考にならなかった。",
+        "english": "The answers online weren't much help.",
+        "vocabulary_slugs": [
+          "v-netto",
+          "kotae",
+          "amari",
+          "v-sankou",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seizon": {
+    "example_sentences": [
+      {
+        "japanese": "この魚は、冷たい水の中でしか生存できません。",
+        "english": "This fish can only survive in cold water.",
+        "vocabulary_slugs": [
+          "kono",
+          "sakana",
+          "tsumetai",
+          "mizu",
+          "naka",
+          "v-seizon",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "冬の山での生存には、火と食料が大切です。",
+        "english": "Fire and food are vital for survival in the mountains in winter.",
+        "vocabulary_slugs": [
+          "fuyu",
+          "yama-v",
+          "v-seizon",
+          "v-hi",
+          "v-shokuryou",
+          "taisetsu"
+        ]
+      },
+      {
+        "japanese": "行方不明の猫の生存を、まだ信じている。",
+        "english": "I still believe that my missing cat is alive.",
+        "vocabulary_slugs": [
+          "v-yukuefumei",
+          "neko",
+          "v-seizon",
+          "mada",
+          "shinjiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seizonsha": {
+    "example_sentences": [
+      {
+        "japanese": "火事の生存者が、当時のことを話してくれました。",
+        "english": "A survivor of the fire told us about what happened back then.",
+        "vocabulary_slugs": [
+          "v-kaji-2",
+          "v-seizonsha",
+          "touji",
+          "koto",
+          "hanasu-v",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "生存者は三人しかいなかったそうだ。",
+        "english": "I heard there were only three survivors.",
+        "vocabulary_slugs": [
+          "v-seizonsha",
+          "san-v",
+          "nin-counter",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "ゲームの最後の生存者は、私の祖母だった。",
+        "english": "The last survivor in the game was my grandmother.",
+        "vocabulary_slugs": [
+          "geemu",
+          "saigo",
+          "v-seizonsha",
+          "watashi",
+          "sobo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tasuke": {
+    "example_sentences": [
+      {
+        "japanese": "机が重すぎて、隣の人に助けを頼みました。",
+        "english": "The desk was too heavy, so I asked my neighbor for help.",
+        "vocabulary_slugs": [
+          "tsukue",
+          "omoi",
+          "tonari",
+          "hito",
+          "v-tasuke",
+          "tanomu"
+        ]
+      },
+      {
+        "japanese": "辞書の助けを借りて、日本語の手紙を読んだ。",
+        "english": "I read a letter in Japanese with the help of a dictionary.",
+        "vocabulary_slugs": [
+          "jisho",
+          "v-tasuke",
+          "kariru",
+          "nihongo",
+          "tegami",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "車が動かなくなったので、電話で助けを呼んだ。",
+        "english": "The car stopped working, so I phoned for help.",
+        "vocabulary_slugs": [
+          "kuruma",
+          "ugoku",
+          "denwa",
+          "v-tasuke",
+          "yobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tasukete": {
+    "example_sentences": [
+      {
+        "japanese": "「助けて！」という声が、プールの方から聞こえました。",
+        "english": "I heard a voice shouting \"Help!\" from the direction of the pool.",
+        "vocabulary_slugs": [
+          "v-tasukete",
+          "iu-v",
+          "koe",
+          "v-puuru",
+          "hou",
+          "kikoeru"
+        ]
+      },
+      {
+        "japanese": "助けて！台所にネズミがいる！",
+        "english": "Help! There's a mouse in the kitchen!",
+        "vocabulary_slugs": [
+          "v-tasukete",
+          "daidokoro",
+          "v-nezumi",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "弟から「助けて」とだけメールが来た。",
+        "english": "I got an email from my little brother that just said \"Help.\"",
+        "vocabulary_slugs": [
+          "otouto",
+          "v-tasukete",
+          "meeru",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tedasuke": {
+    "example_sentences": [
+      {
+        "japanese": "母の手助けになるように、毎晩茶碗を洗っている。",
+        "english": "I wash the rice bowls every night to be of some help to my mother.",
+        "vocabulary_slugs": [
+          "haha",
+          "v-tedasuke",
+          "naru-become",
+          "maiban",
+          "chawan",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "手助けが要るときは、すぐ呼んでくださいね。",
+        "english": "If you need a hand, just call me right away.",
+        "vocabulary_slugs": [
+          "v-tedasuke",
+          "iru-need",
+          "v-toki",
+          "sugu",
+          "yobu"
+        ]
+      },
+      {
+        "japanese": "猫が手助けしてくれるので、宿題が終わらない。",
+        "english": "My cat is helping me, so my homework isn't getting finished.",
+        "vocabulary_slugs": [
+          "neko",
+          "v-tedasuke",
+          "suru",
+          "kureru",
+          "shukudai",
+          "owaru"
         ]
       }
     ],
