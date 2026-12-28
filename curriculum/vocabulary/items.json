@@ -225505,7 +225505,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -225553,52 +225553,52 @@
           "furigana": "スポーツの前[まえ]に、この動[どう]作[さ]を十[じゅう]回[かい]してください。"
         },
         {
-          "japanese": "子供が父親と同じ動作で顔を洗っている。",
-          "english": "The child is washing up with exactly the same motions as Dad.",
+          "japanese": "祖父は足が痛くて、立ち上がる動作が大変そうだ。",
+          "english": "My grandfather's legs hurt, and just the motion of standing up looks hard for him.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "sofu",
+            "ashi-v",
+            "itai",
+            "v-tachiagaru",
             "v-dousa",
-            "kodomo-v",
-            "v-chichioya",
-            "onaji",
-            "kao",
-            "arau"
+            "taihen"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kodomo-v",
+              "vocabulary_slug": "sofu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-chichioya",
+              "vocabulary_slug": "ashi-v",
               "start": 3,
-              "end": 5
+              "end": 4
             },
             {
-              "vocabulary_slug": "onaji",
-              "start": 6,
-              "end": 8
+              "vocabulary_slug": "itai",
+              "start": 5,
+              "end": 8,
+              "surface_form": "痛くて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-tachiagaru",
+              "start": 9,
+              "end": 14
             },
             {
               "vocabulary_slug": "v-dousa",
-              "start": 8,
-              "end": 10
+              "start": 14,
+              "end": 16
             },
             {
-              "vocabulary_slug": "kao",
-              "start": 11,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "arau",
-              "start": 13,
-              "end": 16,
-              "surface_form": "洗って",
-              "inflection": "te"
+              "vocabulary_slug": "taihen",
+              "start": 17,
+              "end": 19
             }
           ],
-          "furigana": "子[こ]供[ども]が父[ちち]親[おや]と同[おな]じ動[どう]作[さ]で顔[かお]を洗[あら]っている。"
+          "furigana": "祖[そ]父[ふ]は足[あし]が痛[いた]くて、立[た]ち上[あ]がる動[どう]作[さ]が大[たい]変[へん]そうだ。"
         },
         {
           "japanese": "寒い朝は、動作が遅くなる。",
@@ -226720,45 +226720,50 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "雨の日は、校庭で遊んではいけません。",
-          "english": "You mustn't play in the schoolyard on rainy days.",
+          "japanese": "今年のテニス大会には、十校のチームが出る。",
+          "english": "Teams from ten schools are playing in this year's tennis tournament.",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "kotoshi",
+            "tenisu",
+            "v-taikai",
             "v-kou-5",
-            "ame-v",
-            "hi-sun-v",
-            "koutei",
-            "asobu"
+            "v-chiimu",
+            "deru-v",
+            "juu-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ame-v",
+              "vocabulary_slug": "kotoshi",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "hi-sun-v",
-              "start": 2,
-              "end": 3
+              "vocabulary_slug": "tenisu",
+              "start": 3,
+              "end": 6
             },
             {
-              "vocabulary_slug": "koutei",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "v-taikai",
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "asobu",
-              "start": 8,
-              "end": 11,
-              "surface_form": "遊んで",
-              "inflection": "te"
+              "vocabulary_slug": "v-chiimu",
+              "start": 14,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "deru-v",
+              "start": 18,
+              "end": 20
             }
           ],
-          "furigana": "雨[あめ]の日[ひ]は、校[こう]庭[てい]で遊[あそ]んではいけません。"
+          "furigana": "今年[ことし]のテニス大[たい]会[かい]には、十[じゅう]校[こう]のチームが出[で]る。"
         },
         {
           "japanese": "家から高校まで、自転車で二十分ぐらいです。",
@@ -230652,20 +230657,20 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "両チームが校庭に並んで、大会が始まった。",
-          "english": "Both teams lined up in the schoolyard, and the tournament began.",
+          "japanese": "両空港の間を、無料のバスが走っている。",
+          "english": "A free bus runs between the two airports.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "v-ryou-7",
-            "v-chiimu",
-            "koutei",
-            "v-narabu",
-            "v-taikai",
-            "hajimaru"
+            "kuukou",
+            "aida",
+            "v-muryou",
+            "basu",
+            "hashiru"
           ],
           "word_spans": [
             {
@@ -230674,36 +230679,34 @@
               "end": 1
             },
             {
-              "vocabulary_slug": "v-chiimu",
+              "vocabulary_slug": "kuukou",
               "start": 1,
-              "end": 4
+              "end": 3
             },
             {
-              "vocabulary_slug": "koutei",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "aida",
+              "start": 4,
+              "end": 5
             },
             {
-              "vocabulary_slug": "v-narabu",
-              "start": 8,
-              "end": 11,
-              "surface_form": "並んで",
+              "vocabulary_slug": "v-muryou",
+              "start": 7,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "basu",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "hashiru",
+              "start": 13,
+              "end": 16,
+              "surface_form": "走って",
               "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "v-taikai",
-              "start": 12,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "hajimaru",
-              "start": 15,
-              "end": 19,
-              "surface_form": "始まった",
-              "inflection": "ta"
             }
           ],
-          "furigana": "両[りょう]チームが校[こう]庭[てい]に並[なら]んで、大[たい]会[かい]が始[はじ]まった。"
+          "furigana": "両[りょう]空[くう]港[こう]の間[あいだ]を、無[む]料[りょう]のバスが走[はし]っている。"
         },
         {
           "japanese": "このカードがあれば、両大学の図書館を使うことができる。",
@@ -231165,7 +231168,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -231209,51 +231212,53 @@
           "furigana": "夜[よる]に雪[ゆき]の山[やま]を歩[ある]くのは困[こん]難[なん]だ。"
         },
         {
-          "japanese": "困難なときに手伝ってくれた友達を忘れない。",
-          "english": "I won't forget the friends who helped me through hard times.",
+          "japanese": "彼女は困難の多い人生を、いつも明るく生きた。",
+          "english": "Her life was full of hardship, but she always lived it cheerfully.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "kanojo",
             "v-konnan",
-            "v-toki",
-            "tetsudau",
-            "kureru",
-            "tomodachi",
-            "wasureru"
+            "ooi",
+            "v-jinsei",
+            "itsumo",
+            "akarui",
+            "v-ikiru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-konnan",
+              "vocabulary_slug": "kanojo",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "tetsudau",
+              "vocabulary_slug": "v-konnan",
+              "start": 3,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "ooi",
               "start": 6,
-              "end": 10,
-              "surface_form": "手伝って",
-              "inflection": "te"
+              "end": 8
             },
             {
-              "vocabulary_slug": "kureru",
-              "start": 10,
-              "end": 13,
-              "surface_form": "くれた",
-              "inflection": "ta"
+              "vocabulary_slug": "v-jinsei",
+              "start": 8,
+              "end": 10
             },
             {
-              "vocabulary_slug": "tomodachi",
-              "start": 13,
+              "vocabulary_slug": "itsumo",
+              "start": 12,
               "end": 15
             },
             {
-              "vocabulary_slug": "wasureru",
-              "start": 16,
-              "end": 20,
-              "surface_form": "忘れない",
-              "inflection": "nai"
+              "vocabulary_slug": "v-ikiru",
+              "start": 18,
+              "end": 21,
+              "surface_form": "生きた",
+              "inflection": "ta"
             }
           ],
-          "furigana": "困[こん]難[なん]なときに手伝[てつだ]ってくれた友[とも]達[だち]を忘[わす]れない。"
+          "furigana": "彼[かの]女[じょ]は困[こん]難[なん]の多[おお]い人[じん]生[せい]を、いつも明[あか]るく生[い]きた。"
         },
         {
           "japanese": "困難な仕事なのに、部長は一週間で終えた。",
@@ -231656,137 +231661,142 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "外交官になるために、兄は語学を学んでいる。",
-          "english": "My older brother is studying languages to become a diplomat.",
+          "japanese": "この新聞は、官の間違いもはっきり書く。",
+          "english": "This newspaper writes plainly about the government's mistakes, too.",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "shinbun",
             "v-kan-2",
-            "v-gaikou",
-            "naru-become",
-            "ani",
-            "v-gogaku",
-            "v-manabu"
+            "v-machigai",
+            "v-hakkiri",
+            "kaku",
+            "kono"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-gaikou",
+              "vocabulary_slug": "kono",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "naru-become",
+              "vocabulary_slug": "shinbun",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-kan-2",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-machigai",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "v-hakkiri",
+              "start": 12,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "kaku",
+              "start": 16,
+              "end": 18
+            }
+          ],
+          "furigana": "この新[しん]聞[ぶん]は、官[かん]の間[ま]違[ちが]いもはっきり書[か]く。"
+        },
+        {
+          "japanese": "私の先祖は、官に仕える学者だったそうだ。",
+          "english": "I hear that my ancestor was a scholar who served the government.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "watashi",
+            "v-senzo",
+            "v-kan-2",
+            "v-tsukaeru",
+            "gakusha"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "watashi",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "v-senzo",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-kan-2",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-tsukaeru",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "gakusha",
+              "start": 11,
+              "end": 13
+            }
+          ],
+          "furigana": "私[わたし]の先[せん]祖[ぞ]は、官[かん]に仕[つか]える学[がく]者[しゃ]だったそうだ。"
+        },
+        {
+          "japanese": "橋を作るために、官からもお金が出た。",
+          "english": "Some of the money to build the bridge came from the government, too.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "hashi-bridge",
+            "tsukuru",
+            "v-tame",
+            "v-kan-2",
+            "okane",
+            "deru-v"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "hashi-bridge",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "tsukuru",
+              "start": 2,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-tame",
               "start": 4,
               "end": 6
             },
             {
-              "vocabulary_slug": "ani",
-              "start": 10,
-              "end": 11
+              "vocabulary_slug": "v-kan-2",
+              "start": 8,
+              "end": 9
             },
             {
-              "vocabulary_slug": "v-gogaku",
+              "vocabulary_slug": "okane",
               "start": 12,
               "end": 14
             },
             {
-              "vocabulary_slug": "v-manabu",
+              "vocabulary_slug": "deru-v",
               "start": 15,
-              "end": 18,
-              "surface_form": "学んで",
-              "inflection": "te"
-            }
-          ],
-          "furigana": "外[がい]交[こう]官[かん]になるために、兄[あに]は語[ご]学[がく]を学[まな]んでいる。"
-        },
-        {
-          "japanese": "外交官の友達から、アフリカの切手をもらった。",
-          "english": "I got some African stamps from a friend who's a diplomat.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "v-kan-2",
-            "v-gaikou",
-            "tomodachi",
-            "v-afurika",
-            "kitte",
-            "morau"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "v-gaikou",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "tomodachi",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "v-afurika",
-              "start": 9,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "kitte",
-              "start": 14,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "morau",
-              "start": 17,
-              "end": 21,
-              "surface_form": "もらった",
+              "end": 17,
+              "surface_form": "出た",
               "inflection": "ta"
             }
           ],
-          "furigana": "外[がい]交[こう]官[かん]の友[とも]達[だち]から、アフリカの切[きっ]手[て]をもらった。"
-        },
-        {
-          "japanese": "パーティーで会った外交官は、ピアノも上手だった。",
-          "english": "The diplomat I met at the party was good at the piano too.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "v-kan-2",
-            "v-paatii",
-            "au",
-            "v-gaikou",
-            "piano",
-            "jouzu"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "v-paatii",
-              "start": 0,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "au",
-              "start": 6,
-              "end": 9,
-              "surface_form": "会った",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "v-gaikou",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "piano",
-              "start": 14,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "jouzu",
-              "start": 18,
-              "end": 20
-            }
-          ],
-          "furigana": "パーティーで会[あ]った外[がい]交[こう]官[かん]は、ピアノも上手[じょうず]だった。"
+          "furigana": "橋[はし]を作[つく]るために、官[かん]からもお金[かね]が出[で]た。"
         }
       ],
       "level": 13
@@ -232967,7 +232977,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -233063,46 +233073,56 @@
           "furigana": "議[ぎ]員[いん]は議[ぎ]会[かい]で、市[し]長[ちょう]の考[かんが]えを問[と]うつもりだ。"
         },
         {
-          "japanese": "このアルバイトは、曜日も時間も問いません。",
-          "english": "For this part-time job, any day and any hours are fine.",
+          "japanese": "「本当にこの仕事でいいのか」と、毎晩自分に問う。",
+          "english": "Every night I ask myself, \"Is this really the right job for me?\"",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "hontou-ni",
+            "shigoto",
+            "maiban",
+            "jibun",
             "v-tou-2",
             "kono",
-            "v-arubaito",
-            "v-youbi",
-            "jikan"
+            "ii"
           ],
           "word_spans": [
             {
+              "vocabulary_slug": "hontou-ni",
+              "start": 1,
+              "end": 4
+            },
+            {
               "vocabulary_slug": "kono",
-              "start": 0,
-              "end": 2
+              "start": 4,
+              "end": 6
             },
             {
-              "vocabulary_slug": "v-arubaito",
-              "start": 2,
-              "end": 7
+              "vocabulary_slug": "shigoto",
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "v-youbi",
+              "vocabulary_slug": "ii",
               "start": 9,
               "end": 11
             },
             {
-              "vocabulary_slug": "jikan",
-              "start": 12,
-              "end": 14
+              "vocabulary_slug": "maiban",
+              "start": 16,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "jibun",
+              "start": 18,
+              "end": 20
             },
             {
               "vocabulary_slug": "v-tou-2",
-              "start": 15,
-              "end": 20,
-              "surface_form": "問いません",
-              "inflection": "masu"
+              "start": 21,
+              "end": 23
             }
           ],
-          "furigana": "このアルバイトは、曜[よう]日[び]も時[じ]間[かん]も問[と]いません。"
+          "furigana": "「本[ほん]当[とう]にこの仕[し]事[ごと]でいいのか」と、毎[まい]晩[ばん]自[じ]分[ぶん]に問[と]う。"
         }
       ],
       "level": 13
@@ -234640,7 +234660,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -234686,54 +234706,46 @@
           "furigana": "川[かわ]の水[みず]の勢[いきお]いが強[つよ]いから、近[ちか]づかないでください。"
         },
         {
-          "japanese": "勢いでギターを買ったのに、まだ一度も使っていない。",
-          "english": "I bought a guitar on impulse, but I still haven't used it even once.",
+          "japanese": "昼休みに、子供たちが勢いよく教室を飛び出した。",
+          "english": "At lunch break, the children came bursting out of the classroom.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "v-hiruyasumi",
+            "v-kodomotachi",
             "v-ikioi",
-            "gitaa",
-            "kau-v",
-            "mada",
-            "v-ichido",
-            "tsukau"
+            "kyoushitsu",
+            "v-tobidasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-ikioi",
+              "vocabulary_slug": "v-hiruyasumi",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
-              "vocabulary_slug": "gitaa",
-              "start": 3,
-              "end": 6
+              "vocabulary_slug": "v-kodomotachi",
+              "start": 5,
+              "end": 9
             },
             {
-              "vocabulary_slug": "kau-v",
-              "start": 7,
-              "end": 10,
-              "surface_form": "買った",
+              "vocabulary_slug": "v-ikioi",
+              "start": 10,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "kyoushitsu",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "v-tobidasu",
+              "start": 17,
+              "end": 22,
+              "surface_form": "飛び出した",
               "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "mada",
-              "start": 13,
-              "end": 15
-            },
-            {
-              "vocabulary_slug": "v-ichido",
-              "start": 15,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "tsukau",
-              "start": 18,
-              "end": 21,
-              "surface_form": "使って",
-              "inflection": "te"
             }
           ],
-          "furigana": "勢[いきお]いでギターを買[か]ったのに、まだ一[いち]度[ど]も使[つか]っていない。"
+          "furigana": "昼[ひる]休[やす]みに、子[こ]供[ども]たちが勢[いきお]いよく教[きょう]室[しつ]を飛[と]び出[だ]した。"
         },
         {
           "japanese": "犬はすごい勢いで晩ご飯を食べた。",
@@ -234803,43 +234815,56 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "この動物園では、夜の動物も見られる。",
-          "english": "At this zoo, you can see nighttime animals too.",
+          "japanese": "雨の日の動物園は、人が少なくて静かだ。",
+          "english": "On rainy days the zoo is quiet, with few people around.",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "ame-v",
+            "hi-sun-v",
             "v-doubutsuen",
-            "kono",
-            "yoru",
-            "doubutsu",
-            "miru-v"
+            "hito",
+            "v-sukunai",
+            "shizuka"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "ame-v",
               "start": 0,
-              "end": 2
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "hi-sun-v",
+              "start": 2,
+              "end": 3
             },
             {
               "vocabulary_slug": "v-doubutsuen",
-              "start": 2,
-              "end": 5
+              "start": 4,
+              "end": 7
             },
             {
-              "vocabulary_slug": "yoru",
-              "start": 8,
-              "end": 9
+              "vocabulary_slug": "hito",
+              "start": 9,
+              "end": 10
             },
             {
-              "vocabulary_slug": "doubutsu",
-              "start": 10,
-              "end": 12
+              "vocabulary_slug": "v-sukunai",
+              "start": 11,
+              "end": 15,
+              "surface_form": "少なくて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "shizuka",
+              "start": 15,
+              "end": 17
             }
           ],
-          "furigana": "この動[どう]物[ぶつ]園[えん]では、夜[よる]の動[どう]物[ぶつ]も見[み]られる。"
+          "furigana": "雨[あめ]の日[ひ]の動[どう]物[ぶつ]園[えん]は、人[ひと]が少[すく]なくて静[しず]かだ。"
         },
         {
           "japanese": "動物園に行ったのに、妹はずっと寝ていた。",
