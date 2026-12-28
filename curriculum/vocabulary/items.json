@@ -385616,56 +385616,50 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "記者が公園で、犬の持ち主にインタビューをしていた。",
-          "english": "A reporter was interviewing a dog owner in the park.",
+          "japanese": "あの歌手のインタビューが始まるよ。テレビをつけて！",
+          "english": "That singer's interview is about to start. Turn on the TV!",
           "sort_order": 0,
           "vocabulary_slugs": [
+            "v-kashu",
             "v-intabyuu",
-            "v-kisha",
-            "kouen",
-            "inu",
-            "v-mochinushi",
-            "suru"
+            "hajimaru",
+            "terebi",
+            "tsukeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-kisha",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kouen",
-              "start": 3,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "inu",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "v-mochinushi",
-              "start": 9,
-              "end": 12
+              "vocabulary_slug": "v-kashu",
+              "start": 2,
+              "end": 4
             },
             {
               "vocabulary_slug": "v-intabyuu",
-              "start": 13,
-              "end": 19
+              "start": 5,
+              "end": 11
             },
             {
-              "vocabulary_slug": "suru",
-              "start": 20,
-              "end": 22,
-              "surface_form": "して",
+              "vocabulary_slug": "hajimaru",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "terebi",
+              "start": 17,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "tsukeru",
+              "start": 21,
+              "end": 24,
+              "surface_form": "つけて",
               "inflection": "te"
             }
           ],
-          "furigana": "記[き]者[しゃ]が公[こう]園[えん]で、犬[いぬ]の持[も]ち主[ぬし]にインタビューをしていた。"
+          "furigana": "あの歌[か]手[しゅ]のインタビューが始[はじ]まるよ。テレビをつけて！"
         },
         {
           "japanese": "インタビューで好きな食べ物を聞かれて、女優は「おにぎり」と答えた。",
@@ -391531,7 +391525,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -391579,48 +391573,39 @@
           "furigana": "今朝[けさ]からインターネットがつながらないので、仕[し]事[ごと]ができません。"
         },
         {
-          "japanese": "分からない言葉は、辞書ではなくインターネットで探します。",
-          "english": "When I don't know a word, I look it up on the internet instead of in a dictionary.",
+          "japanese": "このホテルでは、無料でインターネットが使えます。",
+          "english": "You can use the internet for free at this hotel.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "wakaru",
-            "kotoba",
-            "jisho",
+            "kono",
+            "hoteru",
+            "v-muryou",
             "intaanetto",
-            "sagasu"
+            "tsukau"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "wakaru",
+              "vocabulary_slug": "kono",
               "start": 0,
-              "end": 5,
-              "surface_form": "分からない",
-              "inflection": "nai"
+              "end": 2
             },
             {
-              "vocabulary_slug": "kotoba",
-              "start": 5,
-              "end": 7
+              "vocabulary_slug": "hoteru",
+              "start": 2,
+              "end": 5
             },
             {
-              "vocabulary_slug": "jisho",
-              "start": 9,
-              "end": 11
+              "vocabulary_slug": "v-muryou",
+              "start": 8,
+              "end": 10
             },
             {
               "vocabulary_slug": "intaanetto",
-              "start": 15,
-              "end": 22
-            },
-            {
-              "vocabulary_slug": "sagasu",
-              "start": 23,
-              "end": 27,
-              "surface_form": "探します",
-              "inflection": "masu"
+              "start": 11,
+              "end": 18
             }
           ],
-          "furigana": "分[わ]からない言[こと]葉[ば]は、辞[じ]書[しょ]ではなくインターネットで探[さが]します。"
+          "furigana": "このホテルでは、無[む]料[りょう]でインターネットが使[つか]えます。"
         },
         {
           "japanese": "インターネットで買った靴が、小さすぎました。",
@@ -392189,36 +392174,55 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "一人で旅行するのは気楽です。",
-          "english": "Traveling alone is easygoing.",
+          "japanese": "パーティーに行くより、家で友達と飲むほうが気楽だ。",
+          "english": "Drinking at home with friends is more relaxed than going to a party.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "hitori-de",
-            "ryokou-suru",
+            "v-paatii",
+            "iku-v",
+            "ie",
+            "tomodachi",
+            "nomu-v",
+            "hou",
             "kiraku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "hitori-de",
+              "vocabulary_slug": "v-paatii",
               "start": 0,
-              "end": 3
+              "end": 5
             },
             {
-              "vocabulary_slug": "ryokou-suru",
-              "start": 3,
-              "end": 7
+              "vocabulary_slug": "iku-v",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "ie",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "tomodachi",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "nomu-v",
+              "start": 16,
+              "end": 18
             },
             {
               "vocabulary_slug": "kiraku",
-              "start": 9,
-              "end": 11
+              "start": 21,
+              "end": 23
             }
           ],
-          "furigana": "一人[ひとり]で旅[りょ]行[こう]するのは気[き]楽[らく]です。"
+          "furigana": "パーティーに行[い]くより、家[いえ]で友[とも]達[だち]と飲[の]むほうが気[き]楽[らく]だ。"
         },
         {
           "japanese": "気楽な仕事だと思ったのに、毎日とても忙しい。",
@@ -393685,7 +393689,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -393718,76 +393722,36 @@
           "furigana": "火[か]事[じ]だ！早[はや]く外[そと]に逃[に]げて！"
         },
         {
-          "japanese": "ドアを開けたら、黒い猫が逃げてしまいました。",
-          "english": "When I opened the door, the black cat ran away.",
+          "japanese": "危ない！後ろに熊がいるよ！逃げて！",
+          "english": "Look out! There's a bear behind you! Run!",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "doa",
-            "akeru",
-            "kuroi",
-            "neko",
-            "v-nigete"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "doa",
-              "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "kuroi",
-              "start": 8,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "neko",
-              "start": 10,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "v-nigete",
-              "start": 12,
-              "end": 15
-            }
-          ],
-          "furigana": "ドアを開[あ]けたら、黒[くろ]い猫[ねこ]が逃[に]げてしまいました。"
-        },
-        {
-          "japanese": "山で熊に会ったとき、走って逃げてはいけません。",
-          "english": "If you meet a bear in the mountains, you must not run away.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "yama-v",
+            "abunai",
+            "ushiro",
             "kuma",
-            "au",
-            "v-toki",
-            "hashiru",
+            "iru-exist",
             "v-nigete"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "yama-v",
+              "vocabulary_slug": "abunai",
               "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "kuma",
-              "start": 2,
               "end": 3
             },
             {
-              "vocabulary_slug": "au",
+              "vocabulary_slug": "ushiro",
               "start": 4,
-              "end": 7,
-              "surface_form": "会った",
-              "inflection": "ta"
+              "end": 6
             },
             {
-              "vocabulary_slug": "hashiru",
-              "start": 10,
-              "end": 13,
-              "surface_form": "走って",
-              "inflection": "te"
+              "vocabulary_slug": "kuma",
+              "start": 7,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "iru-exist",
+              "start": 9,
+              "end": 11
             },
             {
               "vocabulary_slug": "v-nigete",
@@ -393795,7 +393759,61 @@
               "end": 16
             }
           ],
-          "furigana": "山[やま]で熊[くま]に会[あ]ったとき、走[はし]って逃[に]げてはいけません。"
+          "furigana": "危[あぶ]ない！後[うし]ろに熊[くま]がいるよ！逃[に]げて！"
+        },
+        {
+          "japanese": "川の水が増えてきた！みんな、高い所に逃げて！",
+          "english": "The river is rising! Everyone, get to high ground!",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kawa-v",
+            "mizu",
+            "fueru-v",
+            "minna",
+            "takai-adj",
+            "tokoro",
+            "v-nigete"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kawa-v",
+              "start": 0,
+              "end": 1
+            },
+            {
+              "vocabulary_slug": "mizu",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "fueru-v",
+              "start": 4,
+              "end": 7,
+              "surface_form": "増えて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "minna",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "takai-adj",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "tokoro",
+              "start": 16,
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "v-nigete",
+              "start": 18,
+              "end": 21
+            }
+          ],
+          "furigana": "川[かわ]の水[みず]が増[ふ]えてきた！みんな、高[たか]い所[ところ]に逃[に]げて！"
         }
       ],
       "level": 20
@@ -393834,7 +393852,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -393922,50 +393940,40 @@
           "furigana": "部屋[へや]に入[はい]ってきた虫[むし]を、窓[まど]から外[そと]に逃[に]がした。"
         },
         {
-          "japanese": "このチャンスを逃がしたら、もう次はないかもしれない。",
-          "english": "If I let this chance slip away, there might not be another one.",
+          "japanese": "元気になった鳥を、森に逃がしてあげました。",
+          "english": "Once the bird was healthy again, I set it free in the forest.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "kono",
-            "v-chansu",
-            "v-nigasu",
-            "mou",
-            "tsugi",
-            "v-nai-2"
+            "genki",
+            "tori",
+            "mori",
+            "v-nigasu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "genki",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-chansu",
-              "start": 2,
-              "end": 6
+              "vocabulary_slug": "tori",
+              "start": 6,
+              "end": 7
             },
             {
-              "vocabulary_slug": "mou",
-              "start": 13,
-              "end": 15
+              "vocabulary_slug": "mori",
+              "start": 9,
+              "end": 10
             },
             {
-              "vocabulary_slug": "tsugi",
-              "start": 15,
-              "end": 16
-            },
-            {
-              "vocabulary_slug": "v-nai-2",
-              "start": 17,
-              "end": 19
-            },
-            {
-              "vocabulary_slug": "v-nai-2",
-              "start": 23,
-              "end": 25
+              "vocabulary_slug": "v-nigasu",
+              "start": 11,
+              "end": 15,
+              "surface_form": "逃がして",
+              "inflection": "te"
             }
           ],
-          "furigana": "このチャンスを逃[に]がしたら、もう次[つぎ]はないかもしれない。"
+          "furigana": "元[げん]気[き]になった鳥[とり]を、森[もり]に逃[に]がしてあげました。"
         }
       ],
       "level": 20
@@ -397997,50 +398005,59 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "母は私の仕事を心配すると思います。",
-          "english": "I think my mother worries about my job.",
+          "japanese": "祖母は、外国に住んでいる兄のことをいつも心配している。",
+          "english": "My grandmother is always worrying about my older brother, who lives abroad.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "haha",
-            "watashi",
-            "shigoto",
-            "omou",
+            "sobo",
+            "gaikoku",
+            "sumu",
+            "ani",
+            "koto",
+            "itsumo",
             "shinpai-suru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "haha",
+              "vocabulary_slug": "sobo",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "watashi",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "shigoto",
+              "vocabulary_slug": "gaikoku",
               "start": 4,
               "end": 6
             },
             {
-              "vocabulary_slug": "shinpai-suru",
+              "vocabulary_slug": "sumu",
               "start": 7,
-              "end": 11
+              "end": 10,
+              "surface_form": "住んで",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "omou",
+              "vocabulary_slug": "ani",
               "start": 12,
-              "end": 16,
-              "surface_form": "思います",
-              "inflection": "masu"
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "itsumo",
+              "start": 17,
+              "end": 20
+            },
+            {
+              "vocabulary_slug": "shinpai-suru",
+              "start": 20,
+              "end": 24,
+              "surface_form": "心配して",
+              "inflection": "te"
             }
           ],
-          "furigana": "母[はは]は私[わたし]の仕[し]事[ごと]を心[しん]配[ぱい]すると思[おも]います。"
+          "furigana": "祖[そ]母[ぼ]は、外[がい]国[こく]に住[す]んでいる兄[あに]のことをいつも心[しん]配[ぱい]している。"
         },
         {
           "japanese": "ちゃんと鍵を掛けたから、心配しなくてもいいよ。",
@@ -398087,46 +398104,38 @@
           "furigana": "ちゃんと鍵[かぎ]を掛[か]けたから、心[しん]配[ぱい]しなくてもいいよ。"
         },
         {
-          "japanese": "父は私の体を心配すると言いました。",
-          "english": "My father said he worries about my health.",
+          "japanese": "何回電話しても出ないから、心配したよ。",
+          "english": "I called and called, but you didn't pick up, so I was worried.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "chichi",
-            "watashi",
-            "karada",
-            "iu-v",
+            "nan",
+            "kai-times",
+            "denwa",
+            "deru-v",
             "shinpai-suru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "chichi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "watashi",
+              "vocabulary_slug": "denwa",
               "start": 2,
-              "end": 3
+              "end": 4
             },
             {
-              "vocabulary_slug": "karada",
-              "start": 4,
-              "end": 5
+              "vocabulary_slug": "deru-v",
+              "start": 7,
+              "end": 10,
+              "surface_form": "出ない",
+              "inflection": "nai"
             },
             {
               "vocabulary_slug": "shinpai-suru",
-              "start": 6,
-              "end": 10
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 11,
-              "end": 16,
-              "surface_form": "言いました",
-              "inflection": "masu"
+              "start": 13,
+              "end": 17,
+              "surface_form": "心配した",
+              "inflection": "ta"
             }
           ],
-          "furigana": "父[ちち]は私[わたし]の体[からだ]を心[しん]配[ぱい]すると言[い]いました。"
+          "furigana": "何[なん]回[かい]電[でん]話[わ]しても出[で]ないから、心[しん]配[ぱい]したよ。"
         }
       ],
       "level": 20
@@ -401284,7 +401293,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -401368,59 +401377,60 @@
           "furigana": "ここで魚[さかな]を釣[つ]ってはいけませんよ。"
         },
         {
-          "japanese": "朝から海にいるのに、まだ一匹も釣っていない。",
-          "english": "I've been at the sea since morning, and I still haven't caught a single one.",
+          "japanese": "湖で大きい魚を釣ったので、すぐに写真を撮りました。",
+          "english": "I caught a big fish at the lake, so I took a photo right away.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "mizuumi",
+            "ookii",
+            "sakana",
             "v-tsuru-3",
-            "asa",
-            "umi",
-            "iru-exist",
-            "mada",
-            "v-ippiki"
+            "v-suguni",
+            "shashin",
+            "v-toru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "asa",
+              "vocabulary_slug": "mizuumi",
               "start": 0,
               "end": 1
             },
             {
-              "vocabulary_slug": "umi",
-              "start": 3,
-              "end": 4
+              "vocabulary_slug": "ookii",
+              "start": 2,
+              "end": 5
             },
             {
-              "vocabulary_slug": "iru-exist",
+              "vocabulary_slug": "sakana",
               "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "mada",
-              "start": 10,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "v-ippiki",
-              "start": 12,
-              "end": 14
+              "end": 6
             },
             {
               "vocabulary_slug": "v-tsuru-3",
-              "start": 15,
-              "end": 18,
-              "surface_form": "釣って",
-              "inflection": "te"
+              "start": 7,
+              "end": 10,
+              "surface_form": "釣った",
+              "inflection": "ta"
             },
             {
-              "vocabulary_slug": "iru-exist",
-              "start": 18,
-              "end": 21,
-              "surface_form": "いない",
-              "inflection": "nai"
+              "vocabulary_slug": "v-suguni",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "shashin",
+              "start": 16,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "v-toru",
+              "start": 19,
+              "end": 24,
+              "surface_form": "撮りました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "朝[あさ]から海[うみ]にいるのに、まだ一[いっ]匹[ぴき]も釣[つ]っていない。"
+          "furigana": "湖[みずうみ]で大[おお]きい魚[さかな]を釣[つ]ったので、すぐに写[しゃ]真[しん]を撮[と]りました。"
         }
       ],
       "level": 20
