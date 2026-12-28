@@ -15798,21 +15798,21 @@
         ]
       },
       {
-        "japanese": "試験の結果で、入る大学が決まる。",
-        "english": "Your exam results decide which university you get into.",
+        "japanese": "クラブの新しいリーダーが、私に決まった。",
+        "english": "It was decided that I would be the club's new leader.",
         "vocabulary_slugs": [
-          "shiken",
-          "kekka",
-          "hairu-v",
-          "daigaku",
+          "v-kurabu-2",
+          "atarashii-adj",
+          "v-riidaa",
+          "watashi",
           "kimaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kimeru-v": {
@@ -17273,21 +17273,21 @@
         ]
       },
       {
-        "japanese": "暑い日だったので、氷がもう溶けてしまいました。",
-        "english": "It was a hot day, so the ice has already melted.",
+        "japanese": "転んで足を痛めたので、氷で冷やした。",
+        "english": "I fell and hurt my foot, so I cooled it with ice.",
         "vocabulary_slugs": [
-          "atsui-hot",
-          "hi-sun-v",
-          "koori",
-          "mou",
-          "tokeru"
+          "v-korobu",
+          "ashi-v",
+          "v-itameru",
+          "v-hiyasu",
+          "koori"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kooru": {
@@ -109214,6 +109214,700 @@
           "kuru-v",
           "hashiru",
           "v-zonbi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-denchi": {
+    "example_sentences": [
+      {
+        "japanese": "おもちゃの電池が切れて、娘が泣いた。",
+        "english": "The battery in her toy ran out, and my daughter cried.",
+        "vocabulary_slugs": [
+          "v-omocha",
+          "v-kireru",
+          "musume",
+          "naku",
+          "v-denchi"
+        ]
+      },
+      {
+        "japanese": "使った電池は、ここに入れてください。",
+        "english": "Please put used batteries in here.",
+        "vocabulary_slugs": [
+          "tsukau",
+          "koko",
+          "ireru-v",
+          "v-denchi"
+        ]
+      },
+      {
+        "japanese": "ごめん、スマホの電池が少ししかないから、後で電話する。",
+        "english": "Sorry, my phone battery is almost gone, so I'll call you later.",
+        "vocabulary_slugs": [
+          "v-gomen",
+          "v-sumaho",
+          "sukoshi",
+          "v-nai-2",
+          "v-ato",
+          "denwa",
+          "suru",
+          "v-denchi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fusei": {
+    "example_sentences": [
+      {
+        "japanese": "会計の不正が見つかって、社長が辞めた。",
+        "english": "Wrongdoing was found in the accounts, and the company president resigned.",
+        "vocabulary_slugs": [
+          "v-kaikei",
+          "mitsukaru",
+          "shachou",
+          "v-yameru-2",
+          "v-fusei"
+        ]
+      },
+      {
+        "japanese": "テストで不正をした生徒は、先生に叱られました。",
+        "english": "The student who cheated on the test was scolded by the teacher.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "suru",
+          "seito",
+          "sensei",
+          "shikaru",
+          "v-fusei"
+        ]
+      },
+      {
+        "japanese": "カードを不正に使われたら、すぐに電話してください。",
+        "english": "If your card is used fraudulently, please call us right away.",
+        "vocabulary_slugs": [
+          "v-kaado",
+          "tsukau",
+          "v-suguni",
+          "denwa",
+          "v-fusei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kesshin": {
+    "example_sentences": [
+      {
+        "japanese": "タバコをやめるという父の決心は、三日で終わった。",
+        "english": "My father's resolution to quit smoking was over in three days.",
+        "vocabulary_slugs": [
+          "v-tabako",
+          "v-yameru",
+          "chichi",
+          "mikka",
+          "owaru",
+          "v-kesshin"
+        ]
+      },
+      {
+        "japanese": "医者になると決心して、毎日勉強しています。",
+        "english": "I've made up my mind to become a doctor, and I study every day.",
+        "vocabulary_slugs": [
+          "isha",
+          "naru-become",
+          "mainichi",
+          "benkyou-suru",
+          "v-kesshin"
+        ]
+      },
+      {
+        "japanese": "まだ決心がつかないので、返事は来週でもいいですか。",
+        "english": "I still can't make up my mind, so may I give you my answer next week?",
+        "vocabulary_slugs": [
+          "mada",
+          "v-tsuku-4",
+          "v-henji",
+          "raishuu",
+          "ii",
+          "v-kesshin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kesshite": {
+    "example_sentences": [
+      {
+        "japanese": "この赤いボタンは、決して押さないでください。",
+        "english": "Please never press this red button.",
+        "vocabulary_slugs": [
+          "kono",
+          "akai",
+          "v-botan",
+          "v-osu-2",
+          "v-kesshite"
+        ]
+      },
+      {
+        "japanese": "うちの猫は、名前を呼んでも決して返事をしない。",
+        "english": "Our cat never answers, even when I call its name.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "namae",
+          "yobu",
+          "v-henji",
+          "suru",
+          "v-kesshite"
+        ]
+      },
+      {
+        "japanese": "あの日の皆さんの親切は、決して忘れません。",
+        "english": "I will never forget the kindness you all showed me that day.",
+        "vocabulary_slugs": [
+          "ano",
+          "hi-sun-v",
+          "v-minasan",
+          "shinsetsu",
+          "wasureru",
+          "v-kesshite"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ketsudan": {
+    "example_sentences": [
+      {
+        "japanese": "店を閉めるのは、つらい決断でした。",
+        "english": "Closing the shop was a painful decision.",
+        "vocabulary_slugs": [
+          "mise",
+          "shimeru",
+          "v-tsurai",
+          "v-ketsudan"
+        ]
+      },
+      {
+        "japanese": "早く決断しないと、いい席が無くなるよ。",
+        "english": "If you don't decide soon, the good seats will be gone.",
+        "vocabulary_slugs": [
+          "hayai-early",
+          "ii",
+          "seki-seat",
+          "nakunaru",
+          "v-ketsudan"
+        ]
+      },
+      {
+        "japanese": "嵐が近づいて、キャプテンは引き返す決断をした。",
+        "english": "A storm was approaching, and the captain made the decision to turn back.",
+        "vocabulary_slugs": [
+          "arashi",
+          "v-chikazuku",
+          "v-kyaputen",
+          "v-hikikaesu",
+          "suru",
+          "v-ketsudan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kimari": {
+    "example_sentences": [
+      {
+        "japanese": "図書館の決まりで、中で食べてはいけません。",
+        "english": "It's a library rule that you must not eat inside.",
+        "vocabulary_slugs": [
+          "toshokan",
+          "naka",
+          "taberu",
+          "v-kimari"
+        ]
+      },
+      {
+        "japanese": "家では、九時以降スマホを見ないという決まりがある。",
+        "english": "We have a rule at home: no looking at phones after nine.",
+        "vocabulary_slugs": [
+          "ie",
+          "kyuu-v",
+          "ji-oclock",
+          "v-ikou-3",
+          "v-sumaho",
+          "miru-v",
+          "aru",
+          "v-kimari"
+        ]
+      },
+      {
+        "japanese": "この学校の決まりは、ちょっと厳しすぎると思う。",
+        "english": "I think this school's rules are a little too strict.",
+        "vocabulary_slugs": [
+          "kono",
+          "gakkou-v",
+          "chotto",
+          "kibishii",
+          "omou",
+          "v-kimari"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kousei-3": {
+    "example_sentences": [
+      {
+        "japanese": "議長は公正な人で、全員の意見を聞きます。",
+        "english": "The chairperson is a fair person and listens to everyone's opinion.",
+        "vocabulary_slugs": [
+          "v-gichou",
+          "hito",
+          "v-zenin",
+          "iken",
+          "kiku-v",
+          "v-kousei-3"
+        ]
+      },
+      {
+        "japanese": "どのチームにも公正なルールを作りましょう。",
+        "english": "Let's make rules that are fair to every team.",
+        "vocabulary_slugs": [
+          "dono",
+          "v-chiimu",
+          "v-ruuru",
+          "tsukuru",
+          "v-kousei-3"
+        ]
+      },
+      {
+        "japanese": "この新聞は公正だと思う？",
+        "english": "Do you think this newspaper is fair?",
+        "vocabulary_slugs": [
+          "kono",
+          "shinbun",
+          "omou",
+          "v-kousei-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sei-2": {
+    "example_sentences": [
+      {
+        "japanese": "この図では、右が正の方向です。",
+        "english": "In this diagram, right is the positive direction.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-zu",
+          "migi-v",
+          "v-houkou",
+          "v-sei-2"
+        ]
+      },
+      {
+        "japanese": "答えは正になるはずなのに、ゼロになった。",
+        "english": "The answer should be positive, but I got zero.",
+        "vocabulary_slugs": [
+          "kotae",
+          "naru-become",
+          "zero",
+          "v-sei-2"
+        ]
+      },
+      {
+        "japanese": "正会員になると、プールを無料で使えます。",
+        "english": "When you become a full member, you can use the pool for free.",
+        "vocabulary_slugs": [
+          "v-kaiin",
+          "naru-become",
+          "v-puuru",
+          "v-muryou",
+          "tsukau",
+          "v-sei-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seitou-2": {
+    "example_sentences": [
+      {
+        "japanese": "部下の不平は正当だったので、部長はルールを変えた。",
+        "english": "The staff's complaints were justified, so the manager changed the rule.",
+        "vocabulary_slugs": [
+          "v-buka",
+          "v-fuhei",
+          "buchou",
+          "v-ruuru",
+          "kaeru-change",
+          "v-seitou-2"
+        ]
+      },
+      {
+        "japanese": "私の怒りは正当だよ。弟にケーキを全部食べられた。",
+        "english": "I have every right to be angry. My little brother ate all my cake.",
+        "vocabulary_slugs": [
+          "watashi",
+          "v-ikari",
+          "otouto",
+          "keeki",
+          "zenbu",
+          "taberu",
+          "v-seitou-2"
+        ]
+      },
+      {
+        "japanese": "彼は、正当な手段でお金を手に入れたと言っています。",
+        "english": "He says he got the money by legitimate means.",
+        "vocabulary_slugs": [
+          "kare",
+          "v-shudan",
+          "okane",
+          "te-v",
+          "ireru-v",
+          "iu-v",
+          "v-seitou-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shimatsu": {
+    "example_sentences": [
+      {
+        "japanese": "犬が散らしたごみの始末に、一時間かかった。",
+        "english": "It took me an hour to clean up the trash the dog had scattered.",
+        "vocabulary_slugs": [
+          "inu",
+          "v-chirasu",
+          "gomi",
+          "ichi-v",
+          "jikan",
+          "kakaru-v",
+          "v-shimatsu"
+        ]
+      },
+      {
+        "japanese": "古い服の始末に困っています。",
+        "english": "I don't know what to do with my old clothes.",
+        "vocabulary_slugs": [
+          "furui-adj",
+          "fuku",
+          "komaru",
+          "v-shimatsu"
+        ]
+      },
+      {
+        "japanese": "夫に洗濯を頼んだら、この始末だ。シャツが全部赤い。",
+        "english": "I asked my husband to do the laundry, and look how it turned out. All the shirts are red.",
+        "vocabulary_slugs": [
+          "otto",
+          "sentaku-suru",
+          "tanomu",
+          "kono",
+          "shatsu",
+          "zenbu",
+          "akai",
+          "v-shimatsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shougo": {
+    "example_sentences": [
+      {
+        "japanese": "正午を過ぎたのに、息子はまだ寝ている。",
+        "english": "It's past noon, but my son is still asleep.",
+        "vocabulary_slugs": [
+          "sugiru",
+          "musuko",
+          "mada",
+          "neru",
+          "v-shougo"
+        ]
+      },
+      {
+        "japanese": "飛行機は正午に出ますから、急いでください。",
+        "english": "The plane leaves at noon, so please hurry.",
+        "vocabulary_slugs": [
+          "hikouki",
+          "deru-v",
+          "isogu",
+          "v-shougo"
+        ]
+      },
+      {
+        "japanese": "正午ちょうどに、古い時計から小さな鳥が出てきた。",
+        "english": "At exactly noon, a little bird came out of the old clock.",
+        "vocabulary_slugs": [
+          "v-choudo",
+          "furui-adj",
+          "tokei",
+          "v-chiisana",
+          "tori",
+          "deru-v",
+          "v-shougo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shouki": {
+    "example_sentences": [
+      {
+        "japanese": "冬の海で泳ぐなんて、正気じゃないよ。",
+        "english": "Swimming in the sea in winter? You're out of your mind.",
+        "vocabulary_slugs": [
+          "fuyu",
+          "umi",
+          "oyogu",
+          "v-nante",
+          "v-shouki"
+        ]
+      },
+      {
+        "japanese": "私は正気です。本当に化け物を見たんです。",
+        "english": "I'm perfectly sane. I really did see a monster.",
+        "vocabulary_slugs": [
+          "watashi",
+          "hontou-ni",
+          "v-bakemono",
+          "miru-v",
+          "v-shouki"
+        ]
+      },
+      {
+        "japanese": "冷たい水を浴びて、やっと正気に返った。",
+        "english": "I doused myself with cold water and finally came to my senses.",
+        "vocabulary_slugs": [
+          "tsumetai",
+          "mizu",
+          "v-abiru",
+          "v-yatto",
+          "v-kaeru-2",
+          "v-shouki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoumen": {
+    "example_sentences": [
+      {
+        "japanese": "バスを降りると、正面に白い教会が見えた。",
+        "english": "When I got off the bus, I saw a white church right in front of me.",
+        "vocabulary_slugs": [
+          "basu",
+          "oriru",
+          "shiroi",
+          "v-kyoukai-2",
+          "mieru",
+          "v-shoumen"
+        ]
+      },
+      {
+        "japanese": "写真を撮りますから、正面を向いてください。",
+        "english": "I'm going to take the photo, so please face the front.",
+        "vocabulary_slugs": [
+          "shashin",
+          "v-toru",
+          "v-muku",
+          "v-shoumen"
+        ]
+      },
+      {
+        "japanese": "正面の席の人が、ずっと私を見ている。",
+        "english": "The person in the seat facing me has been looking at me the whole time.",
+        "vocabulary_slugs": [
+          "seki-seat",
+          "hito",
+          "v-zutto",
+          "watashi",
+          "miru-v",
+          "v-shoumen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoutai-2": {
+    "example_sentences": [
+      {
+        "japanese": "夜の物音の正体は、隣の猫だった。",
+        "english": "The noise in the night turned out to be the neighbor's cat.",
+        "vocabulary_slugs": [
+          "yoru",
+          "v-monooto",
+          "tonari",
+          "neko",
+          "v-shoutai-2"
+        ]
+      },
+      {
+        "japanese": "ヒーローは、家族にも正体を話していません。",
+        "english": "The hero hasn't told even his family who he really is.",
+        "vocabulary_slugs": [
+          "v-hiiroo",
+          "kazoku",
+          "hanasu-v",
+          "v-shoutai-2"
+        ]
+      },
+      {
+        "japanese": "「あの店員の正体はスパイだよ。」「まさか。」",
+        "english": "\"That shop clerk is really a spy.\" \"No way.\"",
+        "vocabulary_slugs": [
+          "ano",
+          "ten-in",
+          "v-supai",
+          "masaka",
+          "v-shoutai-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shuusei": {
+    "example_sentences": [
+      {
+        "japanese": "先生に言われて、レポートの題名を修正しました。",
+        "english": "My teacher told me to, so I revised the title of my report.",
+        "vocabulary_slugs": [
+          "sensei",
+          "iu-v",
+          "v-repooto",
+          "v-daimei",
+          "v-shuusei"
+        ]
+      },
+      {
+        "japanese": "プログラムのミスを修正したら、ちゃんと動いた。",
+        "english": "Once I fixed the mistake in the program, it ran properly.",
+        "vocabulary_slugs": [
+          "v-puroguramu",
+          "v-misu",
+          "v-chanto",
+          "ugoku",
+          "v-shuusei"
+        ]
+      },
+      {
+        "japanese": "計画の修正について、明日の会議で話し合いましょう。",
+        "english": "Let's discuss the changes to the plan at tomorrow's meeting.",
+        "vocabulary_slugs": [
+          "keikaku",
+          "ashita",
+          "kaigi",
+          "hanashiau",
+          "v-shuusei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sue": {
+    "example_sentences": [
+      {
+        "japanese": "八月の末になると、海は静かになります。",
+        "english": "At the end of August, the beach gets quiet.",
+        "vocabulary_slugs": [
+          "hachi-v",
+          "gatsu-month",
+          "naru-become",
+          "umi",
+          "shizuka",
+          "v-sue"
+        ]
+      },
+      {
+        "japanese": "今月の末まで、お金が足りないかもしれない。",
+        "english": "My money might not last until the end of this month.",
+        "vocabulary_slugs": [
+          "kongetsu",
+          "okane",
+          "v-tariru",
+          "v-sue"
+        ]
+      },
+      {
+        "japanese": "来年の末に、新しい橋が出来上がります。",
+        "english": "The new bridge will be finished at the end of next year.",
+        "vocabulary_slugs": [
+          "rainen",
+          "atarashii-adj",
+          "hashi-bridge",
+          "v-dekiagaru",
+          "v-sue"
         ]
       }
     ],
