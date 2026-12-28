@@ -7946,14 +7946,16 @@
   "hanashiau": {
     "example_sentences": [
       {
-        "japanese": "夫と来年の旅行の予定を話し合いました。",
-        "english": "My husband and I talked over our plans for next year's trip.",
+        "japanese": "隣の人とよく話し合ったら、夜は静かになりました。",
+        "english": "After I talked it over properly with my neighbor, the nights became quiet.",
         "vocabulary_slugs": [
-          "otto",
-          "rainen",
-          "ryokou-suru",
-          "yotei",
-          "hanashiau"
+          "hanashiau",
+          "tonari",
+          "hito",
+          "yoku",
+          "yoru",
+          "shizuka",
+          "naru-become"
         ]
       },
       {
@@ -7981,9 +7983,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hanasu-v": {
@@ -30157,21 +30159,21 @@
         ]
       },
       {
-        "japanese": "弟が皿を壊したので、父は弟を叱りました。",
-        "english": "Since my little brother broke a plate, my father scolded him.",
+        "japanese": "犬に靴を取られたのに、かわいすぎて叱れなかった。",
+        "english": "The dog took my shoe, but it was too cute to scold.",
         "vocabulary_slugs": [
-          "otouto",
-          "sara",
-          "kowasu",
-          "chichi",
-          "shikaru"
+          "shikaru",
+          "inu",
+          "kutsu",
+          "toru",
+          "kawaii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shikashi": {
@@ -43077,25 +43079,23 @@
   "kaigou": {
     "example_sentences": [
       {
-        "japanese": "町の会合で、公園の掃除について話し合いました。",
-        "english": "At the neighborhood meeting, we talked about cleaning the park.",
+        "japanese": "今夜の会合には、社長も来るらしいです。",
+        "english": "I hear the company president is coming to tonight's meeting too.",
         "vocabulary_slugs": [
-          "machi-v",
           "kaigou",
-          "kouen",
-          "souji-suru",
-          "hanashiau"
+          "v-konya",
+          "shachou",
+          "kuru-v"
         ]
       },
       {
-        "japanese": "会合は七時に始まるから、急ぎましょう。",
-        "english": "The meeting starts at seven, so let's hurry.",
+        "japanese": "会合の前に、椅子を並べておいてください。",
+        "english": "Please set out the chairs before the gathering.",
         "vocabulary_slugs": [
           "kaigou",
-          "nana-v",
-          "ji-oclock",
-          "hajimaru",
-          "isogu"
+          "mae",
+          "isu",
+          "naraberu"
         ]
       },
       {
@@ -43113,9 +43113,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shusseki-suru": {
@@ -100198,6 +100198,696 @@
           "v-igai-2",
           "itsumo",
           "v-zenryoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aizu": {
+    "example_sentences": [
+      {
+        "japanese": "私が手を上げたら、それが始まりの合図です。",
+        "english": "When I raise my hand, that's the signal to start.",
+        "vocabulary_slugs": [
+          "v-aizu",
+          "watashi",
+          "te-v",
+          "ageru-raise",
+          "sore",
+          "v-hajimari"
+        ]
+      },
+      {
+        "japanese": "友達が目で合図したので、静かに部屋を出た。",
+        "english": "My friend signaled to me with their eyes, so I quietly left the room.",
+        "vocabulary_slugs": [
+          "v-aizu",
+          "tomodachi",
+          "me-v",
+          "shizuka",
+          "heya",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "犬がドアの前に座るのは、散歩したいという合図だ。",
+        "english": "When the dog sits in front of the door, it's a sign that it wants a walk.",
+        "vocabulary_slugs": [
+          "v-aizu",
+          "inu",
+          "doa",
+          "mae",
+          "suwaru",
+          "sanpo-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-akka": {
+    "example_sentences": [
+      {
+        "japanese": "風邪が悪化して、声が出なくなりました。",
+        "english": "My cold got worse, and I lost my voice.",
+        "vocabulary_slugs": [
+          "v-akka",
+          "kaze-cold",
+          "koe",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "天気が悪化する前に、早く家に帰りましょう。",
+        "english": "Let's head home early, before the weather gets worse.",
+        "vocabulary_slugs": [
+          "v-akka",
+          "tenki",
+          "mae",
+          "hayai-early",
+          "ie",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "あの一言で、二人の仲が悪化してしまった。",
+        "english": "That one comment soured things between the two of them.",
+        "vocabulary_slugs": [
+          "v-akka",
+          "ano",
+          "v-hitokoto",
+          "v-futari",
+          "v-naka"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-au": {
+    "example_sentences": [
+      {
+        "japanese": "この靴は、私の足に合いません。",
+        "english": "These shoes don't fit my feet.",
+        "vocabulary_slugs": [
+          "v-au",
+          "kono",
+          "kutsu",
+          "watashi",
+          "ashi-v"
+        ]
+      },
+      {
+        "japanese": "甘いお菓子は、熱いお茶によく合いますね。",
+        "english": "Sweet treats go really well with hot tea, don't they?",
+        "vocabulary_slugs": [
+          "v-au",
+          "amai",
+          "okashi",
+          "atsui-obj",
+          "ocha",
+          "yoku"
+        ]
+      },
+      {
+        "japanese": "姉とは話が合うから、いつも電話が長くなる。",
+        "english": "My sister and I are on the same wavelength, so our phone calls always run long.",
+        "vocabulary_slugs": [
+          "v-au",
+          "ane",
+          "hanashi",
+          "itsumo",
+          "denwa",
+          "nagai-adj",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-awaseru": {
+    "example_sentences": [
+      {
+        "japanese": "手を合わせてから、ご飯を食べます。",
+        "english": "I put my hands together before I eat.",
+        "vocabulary_slugs": [
+          "v-awaseru",
+          "te-v",
+          "gohan",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "二人のお金を合わせれば、この自転車が買えるよ。",
+        "english": "If we put our money together, we can buy this bicycle.",
+        "vocabulary_slugs": [
+          "v-awaseru",
+          "v-futari",
+          "okane",
+          "kono",
+          "jitensha",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "音楽に合わせて、みんなで体を動かしましょう。",
+        "english": "Let's all move our bodies in time with the music.",
+        "vocabulary_slugs": [
+          "v-awaseru",
+          "ongaku",
+          "minna",
+          "karada",
+          "ugokasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bakemono": {
+    "example_sentences": [
+      {
+        "japanese": "夜中に化け物を見たと言って、弟が泣いている。",
+        "english": "My little brother is crying, saying he saw a monster in the middle of the night.",
+        "vocabulary_slugs": [
+          "v-bakemono",
+          "v-yonaka",
+          "miru-v",
+          "iu-v",
+          "otouto",
+          "naku"
+        ]
+      },
+      {
+        "japanese": "あの古い家には、化け物が出るらしいよ。",
+        "english": "I hear there's a ghost in that old house.",
+        "vocabulary_slugs": [
+          "v-bakemono",
+          "ano",
+          "furui-adj",
+          "ie",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "父が川で取った魚は、化け物みたいに大きかった。",
+        "english": "The fish my father caught in the river was as big as a monster.",
+        "vocabulary_slugs": [
+          "v-bakemono",
+          "chichi",
+          "kawa-v",
+          "toru",
+          "sakana",
+          "ookii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-goukei": {
+    "example_sentences": [
+      {
+        "japanese": "パンと牛乳で、合計四百円になります。",
+        "english": "With the bread and the milk, your total comes to 400 yen.",
+        "vocabulary_slugs": [
+          "v-goukei",
+          "pan",
+          "gyuunyuu",
+          "en-money",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "今年読んだ本は、合計で五十冊ぐらいだ。",
+        "english": "I've read about fifty books in total this year.",
+        "vocabulary_slugs": [
+          "v-goukei",
+          "kotoshi",
+          "yomu",
+          "hon",
+          "satsu-counter"
+        ]
+      },
+      {
+        "japanese": "合計が違うから、全部もう一度足してください。",
+        "english": "The total is wrong, so please add it all up again.",
+        "vocabulary_slugs": [
+          "v-goukei",
+          "v-chigau",
+          "zenbu",
+          "v-mouichido",
+          "v-tasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ka": {
+    "example_sentences": [
+      {
+        "japanese": "「加」には「足す」という意味があります。",
+        "english": "\"加\" has the meaning \"to add.\"",
+        "vocabulary_slugs": [
+          "v-ka",
+          "v-tasu",
+          "imi",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "「力」の隣に「口」を書けば、「加」になるよ。",
+        "english": "If you write \"口\" next to \"力,\" you get \"加.\"",
+        "vocabulary_slugs": [
+          "v-ka",
+          "chikara-v",
+          "tonari",
+          "kuchi-v",
+          "kaku",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "テストで「加」を忘れて、「力」だけ書いてしまった。",
+        "english": "I forgot \"加\" on the test and ended up writing just \"力.\"",
+        "vocabulary_slugs": [
+          "v-ka",
+          "tesuto",
+          "wasureru",
+          "chikara-v",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kagaku": {
+    "example_sentences": [
+      {
+        "japanese": "化学は高校で習ったのに、全然覚えていません。",
+        "english": "I took chemistry in high school, but I don't remember any of it.",
+        "vocabulary_slugs": [
+          "v-kagaku",
+          "v-koukou",
+          "naru",
+          "zenzen",
+          "oboeru"
+        ]
+      },
+      {
+        "japanese": "この薬は、化学の力で作られました。",
+        "english": "This medicine was made through the power of chemistry.",
+        "vocabulary_slugs": [
+          "v-kagaku",
+          "kono",
+          "kusuri",
+          "chikara-v",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "今夜は化学の宿題をしなければならない。",
+        "english": "I have to do my chemistry homework tonight.",
+        "vocabulary_slugs": [
+          "v-kagaku",
+          "v-konya",
+          "shukudai",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kami-2": {
+    "example_sentences": [
+      {
+        "japanese": "皆さんの意見を加味して、新しい計画を作りました。",
+        "english": "I took everyone's opinions into account and made a new plan.",
+        "vocabulary_slugs": [
+          "v-kami-2",
+          "v-minasan",
+          "iken",
+          "atarashii-adj",
+          "keikaku",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "天気も加味して、出かける日を変えたほうがいい。",
+        "english": "We should factor in the weather too and change the day we go out.",
+        "vocabulary_slugs": [
+          "v-kami-2",
+          "tenki",
+          "dekakeru",
+          "hi-sun-v",
+          "kaeru-change",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "値段も加味すれば、この旅館が一番いいと思います。",
+        "english": "If you take the price into account too, I think this inn is the best.",
+        "vocabulary_slugs": [
+          "v-kami-2",
+          "nedan",
+          "kono",
+          "ryokan",
+          "ichiban",
+          "ii",
+          "omou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kasoku": {
+    "example_sentences": [
+      {
+        "japanese": "バスが加速したので、立っていた子供が転んでしまった。",
+        "english": "The bus sped up, and a child who was standing fell over.",
+        "vocabulary_slugs": [
+          "v-kasoku",
+          "basu",
+          "tatsu-v",
+          "kodomo-v",
+          "v-korobu"
+        ]
+      },
+      {
+        "japanese": "この車は古いのに、加速がとてもいい。",
+        "english": "This car is old, but its acceleration is really good.",
+        "vocabulary_slugs": [
+          "v-kasoku",
+          "kono",
+          "kuruma",
+          "furui-adj",
+          "totemo",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "新しい駅ができてから、町の変化が加速しています。",
+        "english": "Since the new station was built, the changes in the town have been speeding up.",
+        "vocabulary_slugs": [
+          "v-kasoku",
+          "atarashii-adj",
+          "eki",
+          "dekiru",
+          "machi-v",
+          "v-henka"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuwaeru": {
+    "example_sentences": [
+      {
+        "japanese": "カレーに牛乳を加えたら、もっとおいしくなった。",
+        "english": "When I added milk to the curry, it got even tastier.",
+        "vocabulary_slugs": [
+          "v-kuwaeru",
+          "karee",
+          "gyuunyuu",
+          "motto",
+          "oishii",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "手紙の最後に、一言加えておきました。",
+        "english": "I added a short note at the end of the letter.",
+        "vocabulary_slugs": [
+          "v-kuwaeru",
+          "tegami",
+          "saigo",
+          "v-hitokoto"
+        ]
+      },
+      {
+        "japanese": "レポートに写真を加えたほうがいいと思う。",
+        "english": "I think you should add some photos to the report.",
+        "vocabulary_slugs": [
+          "v-kuwaeru",
+          "v-repooto",
+          "shashin",
+          "ii",
+          "omou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuwawaru": {
+    "example_sentences": [
+      {
+        "japanese": "来月から、新しい人がチームに加わります。",
+        "english": "A new person is joining the team starting next month.",
+        "vocabulary_slugs": [
+          "v-kuwawaru",
+          "raigetsu",
+          "atarashii-adj",
+          "hito",
+          "v-chiimu"
+        ]
+      },
+      {
+        "japanese": "私たちのゲームに加わりませんか。",
+        "english": "Would you like to join our game?",
+        "vocabulary_slugs": [
+          "v-kuwawaru",
+          "watashitachi",
+          "geemu"
+        ]
+      },
+      {
+        "japanese": "ピアノの音が加わって、歌がもっと楽しくなった。",
+        "english": "With the sound of the piano added, the song became even more fun.",
+        "vocabulary_slugs": [
+          "v-kuwawaru",
+          "piano",
+          "v-oto",
+          "uta",
+          "motto",
+          "tanoshii",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyouka": {
+    "example_sentences": [
+      {
+        "japanese": "古い橋を強化する工事が始まりました。",
+        "english": "Construction work to reinforce the old bridge has begun.",
+        "vocabulary_slugs": [
+          "v-kyouka",
+          "furui-adj",
+          "hashi-bridge",
+          "v-kouji",
+          "hajimaru"
+        ]
+      },
+      {
+        "japanese": "足を強化するために、毎朝山まで走っています。",
+        "english": "I run to the mountain every morning to strengthen my legs.",
+        "vocabulary_slugs": [
+          "v-kyouka",
+          "ashi-v",
+          "maiasa",
+          "yama-v",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "台風が来る前に、窓を強化しておいたほうがいいよ。",
+        "english": "You'd better reinforce the windows before the typhoon comes.",
+        "vocabulary_slugs": [
+          "v-kyouka",
+          "taifuu",
+          "kuru-v",
+          "mae",
+          "mado",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-maniau": {
+    "example_sentences": [
+      {
+        "japanese": "タクシーに乗ったので、映画の始まりに間に合いました。",
+        "english": "I took a taxi, so I made it in time for the start of the movie.",
+        "vocabulary_slugs": [
+          "v-maniau",
+          "takushii",
+          "noru",
+          "eiga",
+          "v-hajimari"
+        ]
+      },
+      {
+        "japanese": "レポートが金曜日に間に合わないかもしれない。",
+        "english": "I might not get my report done in time for Friday.",
+        "vocabulary_slugs": [
+          "v-maniau",
+          "v-repooto",
+          "kinyoubi"
+        ]
+      },
+      {
+        "japanese": "今起きれば、まだ朝ご飯に間に合うよ。",
+        "english": "If you get up now, you can still make it in time for breakfast.",
+        "vocabulary_slugs": [
+          "v-maniau",
+          "ima",
+          "okiru",
+          "mada",
+          "asagohan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiriai": {
+    "example_sentences": [
+      {
+        "japanese": "朝の電車で、会社の知り合いに会いました。",
+        "english": "I ran into an acquaintance from work on the morning train.",
+        "vocabulary_slugs": [
+          "v-shiriai",
+          "asa",
+          "densha",
+          "kaisha",
+          "au"
+        ]
+      },
+      {
+        "japanese": "パーティーに知り合いが一人もいなくて、すぐ帰ってしまった。",
+        "english": "I didn't know a single person at the party, so I ended up going straight home.",
+        "vocabulary_slugs": [
+          "v-shiriai",
+          "v-paatii",
+          "v-hitori",
+          "iru-exist",
+          "sugu",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "この店の人は母の知り合いだから、いつも安くしてくれる。",
+        "english": "The person at this shop knows my mother, so they always give us a discount.",
+        "vocabulary_slugs": [
+          "v-shiriai",
+          "kono",
+          "mise",
+          "hito",
+          "haha",
+          "itsumo",
+          "yasui-adj",
+          "suru",
+          "kureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shouka": {
+    "example_sentences": [
+      {
+        "japanese": "肉は野菜より消化に時間がかかります。",
+        "english": "Meat takes longer to digest than vegetables.",
+        "vocabulary_slugs": [
+          "v-shouka",
+          "niku",
+          "yasai",
+          "jikan",
+          "kakaru-v"
+        ]
+      },
+      {
+        "japanese": "病気のときは、消化のいい物を食べたほうがいいですよ。",
+        "english": "When you're sick, you should eat things that are easy to digest.",
+        "vocabulary_slugs": [
+          "v-shouka",
+          "byouki",
+          "ii",
+          "mono",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "寝る前に食べたパンが、まだ消化されていないようだ。",
+        "english": "The bread I ate before bed doesn't seem to have digested yet.",
+        "vocabulary_slugs": [
+          "v-shouka",
+          "neru",
+          "mae",
+          "taberu",
+          "pan",
+          "mada"
         ]
       }
     ],
