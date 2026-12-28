@@ -10879,14 +10879,15 @@
         ]
       },
       {
-        "japanese": "弟の試験の前に、家族みんなで祈りました。",
-        "english": "Before my little brother's exam, the whole family prayed together.",
+        "japanese": "嵐の中、山に登った友達の無事を祈った。",
+        "english": "As the storm raged, I prayed for the safety of my friend who had gone up the mountain.",
         "vocabulary_slugs": [
-          "otouto",
-          "shiken",
-          "mae",
-          "kazoku",
-          "minna",
+          "arashi",
+          "naka",
+          "yama-v",
+          "noboru",
+          "tomodachi",
+          "v-buji",
           "inoru"
         ]
       },
@@ -10902,9 +10903,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "inu": {
@@ -115466,6 +115467,736 @@
           "kagi",
           "tsukeru",
           "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aikawarazu": {
+    "example_sentences": [
+      {
+        "japanese": "十年ぶりに会った先生は、相変わらず話が長かった。",
+        "english": "I met my teacher for the first time in ten years, and they were as long-winded as ever.",
+        "vocabulary_slugs": [
+          "juu-v",
+          "nen-year",
+          "v-buri",
+          "au",
+          "sensei",
+          "v-aikawarazu",
+          "hanashi",
+          "nagai-adj"
+        ]
+      },
+      {
+        "japanese": "弟の部屋は相変わらず散らかっている。",
+        "english": "My little brother's room is a mess, as always.",
+        "vocabulary_slugs": [
+          "otouto",
+          "heya",
+          "v-aikawarazu",
+          "v-chirakaru"
+        ]
+      },
+      {
+        "japanese": "昼は相変わらず、あの店のカレーばかり食べているよ。",
+        "english": "For lunch I'm still eating nothing but that place's curry, same as ever.",
+        "vocabulary_slugs": [
+          "hiru",
+          "v-aikawarazu",
+          "ano",
+          "mise",
+          "karee",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-inori": {
+    "example_sentences": [
+      {
+        "japanese": "教会で祈りの時間が始まると、子供たちも静かになった。",
+        "english": "When prayer time began at the church, even the children went quiet.",
+        "vocabulary_slugs": [
+          "v-kyoukai-2",
+          "v-inori",
+          "jikan",
+          "hajimaru",
+          "v-kodomotachi",
+          "shizuka",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "この古い歌は、死んだ家族のための祈りだそうです。",
+        "english": "They say this old song is a prayer for family members who have died.",
+        "vocabulary_slugs": [
+          "kono",
+          "furui-adj",
+          "uta",
+          "shinu",
+          "kazoku",
+          "v-tame",
+          "v-inori"
+        ]
+      },
+      {
+        "japanese": "祈りが天に届いて、村にやっと雨が降った。",
+        "english": "Our prayers reached heaven, and rain finally fell on the village.",
+        "vocabulary_slugs": [
+          "v-inori",
+          "v-ten",
+          "todoku-v",
+          "v-mura",
+          "v-yatto",
+          "ame-v",
+          "furu-rain"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kai-5": {
+    "example_sentences": [
+      {
+        "japanese": "あのおじいさんは、医学界ではとても有名な人らしいよ。",
+        "english": "Apparently that old man is really famous in the medical world.",
+        "vocabulary_slugs": [
+          "ano",
+          "ojiisan",
+          "v-igaku",
+          "v-kai-5",
+          "totemo",
+          "yuumei",
+          "hito"
+        ]
+      },
+      {
+        "japanese": "彼女は若いのに、音楽界で大きな力を持っている。",
+        "english": "She's young, yet she has a lot of influence in the music world.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "wakai",
+          "ongaku",
+          "v-kai-5",
+          "v-ookina",
+          "chikara-v",
+          "motsu"
+        ]
+      },
+      {
+        "japanese": "スポーツ界のニュースなら、父が一番よく知っています。",
+        "english": "When it comes to news from the sports world, my dad knows the most.",
+        "vocabulary_slugs": [
+          "supootsu",
+          "v-kai-5",
+          "nyuusu",
+          "chichi",
+          "ichiban",
+          "yoku",
+          "shiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ku-3": {
+    "example_sentences": [
+      {
+        "japanese": "姉は大きな机を、苦もなく二階まで運んだ。",
+        "english": "My older sister carried a big desk upstairs without any trouble.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-ookina",
+          "tsukue",
+          "v-ku-3",
+          "v-nikai",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "音楽を聞きながらなら、長い掃除も苦にならない。",
+        "english": "As long as I'm listening to music, even a long cleaning session doesn't bother me.",
+        "vocabulary_slugs": [
+          "ongaku",
+          "kiku-v",
+          "nagai-adj",
+          "souji-suru",
+          "v-ku-3",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "兄は夜の仕事を少しも苦にしていない。",
+        "english": "My older brother doesn't mind working nights at all.",
+        "vocabulary_slugs": [
+          "ani",
+          "yoru",
+          "shigoto",
+          "v-sukoshimo",
+          "v-ku-3",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kujou": {
+    "example_sentences": [
+      {
+        "japanese": "夜中のピアノがうるさいと、隣の人から苦情が来た。",
+        "english": "I got a complaint from my neighbor that my piano playing in the middle of the night was too loud.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "piano",
+          "v-urusai",
+          "tonari",
+          "hito",
+          "v-kujou",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "苦情の電話が多くて、昼ご飯を食べる時間もなかった。",
+        "english": "There were so many complaint calls that I didn't even have time to eat lunch.",
+        "vocabulary_slugs": [
+          "v-kujou",
+          "denwa",
+          "ooi",
+          "hirugohan",
+          "taberu",
+          "jikan",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "エアコンが動かないので、ホテルに苦情を言った。",
+        "english": "The air conditioner wasn't working, so I complained to the hotel.",
+        "vocabulary_slugs": [
+          "v-eakon",
+          "ugoku",
+          "hoteru",
+          "v-kujou",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kurushii": {
+    "example_sentences": [
+      {
+        "japanese": "ネクタイがきつくて、首が苦しい。",
+        "english": "My tie is so tight that my neck hurts.",
+        "vocabulary_slugs": [
+          "nekutai",
+          "kitsui",
+          "kubi",
+          "v-kurushii"
+        ]
+      },
+      {
+        "japanese": "階段を走って上がったら、息が苦しくなった。",
+        "english": "I ran up the stairs and ended up struggling for breath.",
+        "vocabulary_slugs": [
+          "kaidan",
+          "hashiru",
+          "agaru",
+          "v-iki",
+          "v-kurushii",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "仕事がなくて苦しかったとき、友達がお金を貸してくれました。",
+        "english": "When I was out of work and having a tough time, a friend lent me money.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-nai-2",
+          "v-kurushii",
+          "v-toki",
+          "tomodachi",
+          "okane",
+          "kasu",
+          "kureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kurushimi": {
+    "example_sentences": [
+      {
+        "japanese": "友達に全部話したら、心の苦しみが少し軽くなった。",
+        "english": "Once I told my friend everything, the pain in my heart eased a little.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "zenbu",
+          "hanasu-v",
+          "v-kokoro",
+          "v-kurushimi",
+          "sukoshi",
+          "karui",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "自分も入院して、病気の人の苦しみがよく分かった。",
+        "english": "After being hospitalized myself, I really understood what sick people go through.",
+        "vocabulary_slugs": [
+          "jibun",
+          "nyuuin-suru",
+          "byouki",
+          "hito",
+          "v-kurushimi",
+          "yoku",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "この絵を見ると、画家の苦しみが伝わってくる。",
+        "english": "When you look at this painting, you can feel the artist's anguish.",
+        "vocabulary_slugs": [
+          "kono",
+          "e-picture",
+          "miru-v",
+          "v-gaka",
+          "v-kurushimi",
+          "tsutawaru",
+          "kuru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kurushimu": {
+    "example_sentences": [
+      {
+        "japanese": "祖父は長い間、重い病気に苦しんでいました。",
+        "english": "My grandfather suffered from a serious illness for a long time.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-nagaiaida",
+          "omoi",
+          "byouki",
+          "v-kurushimu"
+        ]
+      },
+      {
+        "japanese": "売上が減って、会社は借金に苦しんでいる。",
+        "english": "Sales have dropped, and the company is struggling with debt.",
+        "vocabulary_slugs": [
+          "uriage",
+          "heru-v",
+          "kaisha",
+          "shakkin",
+          "v-kurushimu"
+        ]
+      },
+      {
+        "japanese": "一人で苦しまないでください。いつでも話を聞きますよ。",
+        "english": "Please don't suffer alone. I'm always here to listen.",
+        "vocabulary_slugs": [
+          "hitori-de",
+          "v-kurushimu",
+          "itsu",
+          "hanashi",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kutsuu": {
+    "example_sentences": [
+      {
+        "japanese": "朝が弱い私には、六時に起きるのが苦痛だ。",
+        "english": "I'm not a morning person, so getting up at six is agony.",
+        "vocabulary_slugs": [
+          "asa",
+          "yowai",
+          "watashi",
+          "roku-v",
+          "ji-oclock",
+          "okiru",
+          "v-kutsuu"
+        ]
+      },
+      {
+        "japanese": "この薬を飲めば、苦痛はだいぶ減るはずです。",
+        "english": "If you take this medicine, the pain should ease quite a bit.",
+        "vocabulary_slugs": [
+          "kono",
+          "kusuri",
+          "nomu-v",
+          "v-kutsuu",
+          "v-daibu",
+          "heru-v"
+        ]
+      },
+      {
+        "japanese": "知らない人ばかりのパーティーは苦痛で、すぐに帰った。",
+        "english": "The party was full of strangers and pure misery, so I went straight home.",
+        "vocabulary_slugs": [
+          "shiru",
+          "hito",
+          "v-paatii",
+          "v-kutsuu",
+          "v-suguni",
+          "kaeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mushiba": {
+    "example_sentences": [
+      {
+        "japanese": "歯医者に虫歯が三本もあると言われて、びっくりした。",
+        "english": "The dentist told me I had three whole cavities, and I was shocked.",
+        "vocabulary_slugs": [
+          "v-haisha-2",
+          "v-mushiba",
+          "san-v",
+          "hon-counter",
+          "aru",
+          "iu-v",
+          "bikkuri-suru"
+        ]
+      },
+      {
+        "japanese": "虫歯が痛くて、冷たい水も飲めません。",
+        "english": "My bad tooth hurts so much I can't even drink cold water.",
+        "vocabulary_slugs": [
+          "v-mushiba",
+          "itai",
+          "tsumetai",
+          "mizu",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "甘い物ばかり食べていると、虫歯になるよ。",
+        "english": "If you eat nothing but sweets, you'll get cavities.",
+        "vocabulary_slugs": [
+          "amai",
+          "mono",
+          "taberu",
+          "v-mushiba",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-muyou": {
+    "example_sentences": [
+      {
+        "japanese": "車を売ってしまったので、この鍵はもう無用だ。",
+        "english": "I've sold the car, so I have no use for this key anymore.",
+        "vocabulary_slugs": [
+          "kuruma",
+          "uru",
+          "v-shimau",
+          "kono",
+          "kagi",
+          "mou",
+          "v-muyou"
+        ]
+      },
+      {
+        "japanese": "手伝いは無用です。一人で全部運べますから。",
+        "english": "No help needed. I can carry it all by myself.",
+        "vocabulary_slugs": [
+          "v-tetsudai",
+          "v-muyou",
+          "hitori-de",
+          "zenbu",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "会議で無用な質問をして、部長を怒らせてしまった。",
+        "english": "I asked a pointless question in the meeting and made the department manager angry.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "v-muyou",
+          "shitsumon-suru",
+          "buchou",
+          "okoru-angry",
+          "v-shimau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sekaijuu": {
+    "example_sentences": [
+      {
+        "japanese": "この大学には、世界中から学生が来ています。",
+        "english": "Students come to this university from all over the world.",
+        "vocabulary_slugs": [
+          "kono",
+          "daigaku",
+          "v-sekaijuu",
+          "gakusei",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "そのニュースは、一晩で世界中に広まった。",
+        "english": "The news spread around the world overnight.",
+        "vocabulary_slugs": [
+          "sono",
+          "nyuusu",
+          "v-hitoban",
+          "v-sekaijuu",
+          "v-hiromaru"
+        ]
+      },
+      {
+        "japanese": "世界中で一番好きな場所は、自分のベッドの上だ。",
+        "english": "My favorite place in the whole world is on top of my own bed.",
+        "vocabulary_slugs": [
+          "v-sekaijuu",
+          "ichiban",
+          "suki",
+          "basho",
+          "jibun",
+          "beddo",
+          "ue"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shushou": {
+    "example_sentences": [
+      {
+        "japanese": "首相は来週、中国へ行くことになりました。",
+        "english": "It's been decided that the prime minister will go to China next week.",
+        "vocabulary_slugs": [
+          "v-shushou",
+          "raishuu",
+          "v-chuugoku",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "新しい首相の名前、もう覚えた？",
+        "english": "Have you learned the new prime minister's name yet?",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "v-shushou",
+          "namae",
+          "mou",
+          "oboeru"
+        ]
+      },
+      {
+        "japanese": "駅の前に首相が来ていて、写真を撮る人がたくさんいた。",
+        "english": "The prime minister was in front of the station, and lots of people were taking photos.",
+        "vocabulary_slugs": [
+          "eki",
+          "mae",
+          "v-shushou",
+          "kuru-v",
+          "shashin",
+          "v-toru",
+          "hito",
+          "takusan",
+          "iru-exist"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sou-6": {
+    "example_sentences": [
+      {
+        "japanese": "あなたの顔には、お金持ちになる相が出ていますよ。",
+        "english": "Your face has the look of someone who will become rich.",
+        "vocabulary_slugs": [
+          "anata",
+          "kao",
+          "v-okanemochi",
+          "naru-become",
+          "v-sou-6",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "氷と水は、同じ物質の違う相です。",
+        "english": "Ice and water are different phases of the same substance.",
+        "vocabulary_slugs": [
+          "koori",
+          "mizu",
+          "onaji",
+          "v-busshitsu",
+          "v-chigau",
+          "v-sou-6"
+        ]
+      },
+      {
+        "japanese": "この物語は、社会の色々な相を見せてくれる。",
+        "english": "This story shows us many different aspects of society.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-monogatari",
+          "shakai",
+          "iroiro",
+          "v-sou-6",
+          "miseru",
+          "kureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-soui": {
+    "example_sentences": [
+      {
+        "japanese": "名前と住所に相違がなければ、ここにサインをお願いします。",
+        "english": "If there are no discrepancies in your name and address, please sign here.",
+        "vocabulary_slugs": [
+          "namae",
+          "juusho",
+          "v-soui",
+          "v-nai-2",
+          "koko",
+          "v-sain",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "二人は性格の相違で別れたそうだ。",
+        "english": "I heard the two of them broke up over differences in personality.",
+        "vocabulary_slugs": [
+          "v-futari",
+          "seikaku",
+          "v-soui",
+          "v-wakareru-2"
+        ]
+      },
+      {
+        "japanese": "警部は、男の昨日の話と今日の話の相違に気づいた。",
+        "english": "The inspector noticed a discrepancy between the man's story yesterday and his story today.",
+        "vocabulary_slugs": [
+          "v-keibu",
+          "v-otoko",
+          "kinou",
+          "hanashi",
+          "kyou",
+          "v-soui",
+          "v-kizuku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-soutou": {
+    "example_sentences": [
+      {
+        "japanese": "駅から相当歩いたので、足が痛い。",
+        "english": "I walked quite a way from the station, so my feet hurt.",
+        "vocabulary_slugs": [
+          "eki",
+          "v-soutou",
+          "aruku",
+          "ashi-v",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "この古い時計は、相当高い値段で売れたそうです。",
+        "english": "I hear this old clock sold for a considerable price.",
+        "vocabulary_slugs": [
+          "kono",
+          "furui-adj",
+          "tokei",
+          "v-soutou",
+          "takai-adj",
+          "nedan",
+          "v-ureru"
+        ]
+      },
+      {
+        "japanese": "このケーキ一個は、ご飯三杯に相当するらしい。",
+        "english": "Apparently one of these cakes is equivalent to three bowls of rice.",
+        "vocabulary_slugs": [
+          "kono",
+          "keeki",
+          "v-ikko",
+          "gohan",
+          "san-v",
+          "hai-counter",
+          "v-soutou",
+          "suru"
         ]
       }
     ],
