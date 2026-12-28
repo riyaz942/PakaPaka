@@ -268,13 +268,14 @@
   "aisukuriimu": {
     "example_sentences": [
       {
-        "japanese": "暑いので、アイスクリームがすぐ溶けてしまった。",
-        "english": "It was so hot that the ice cream melted right away.",
+        "japanese": "公園でアイスクリームを買ったら、鳥に取られてしまった。",
+        "english": "I bought an ice cream in the park, and a bird stole it.",
         "vocabulary_slugs": [
-          "atsui-hot",
           "aisukuriimu",
-          "sugu",
-          "tokeru"
+          "kouen",
+          "kau-v",
+          "tori",
+          "toru"
         ]
       },
       {
@@ -287,22 +288,22 @@
         ]
       },
       {
-        "japanese": "冷蔵庫にあった私のアイスクリーム、誰が食べたの？",
-        "english": "Who ate my ice cream that was in the fridge?",
+        "japanese": "寒い日に外で食べるアイスクリームも、おいしいですよ。",
+        "english": "Ice cream eaten outside on a cold day is delicious too.",
         "vocabulary_slugs": [
-          "reizouko",
-          "aru",
-          "watashi",
           "aisukuriimu",
-          "dare",
-          "taberu"
+          "samui",
+          "hi-sun-v",
+          "soto",
+          "taberu",
+          "oishii"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "aite": {
@@ -3302,13 +3303,14 @@
   "chokoreeto": {
     "example_sentences": [
       {
-        "japanese": "夏はチョコレートがすぐ溶けます。",
-        "english": "In summer, chocolate melts right away.",
+        "japanese": "チョコレートを半分あげるから、もう泣かないで。",
+        "english": "I'll give you half my chocolate, so don't cry anymore.",
         "vocabulary_slugs": [
-          "natsu",
           "chokoreeto",
-          "sugu",
-          "tokeru"
+          "hanbun",
+          "ageru",
+          "mou",
+          "naku"
         ]
       },
       {
@@ -3332,9 +3334,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chooku": {
@@ -40446,30 +40448,24 @@
   "sakkaa": {
     "example_sentences": [
       {
-        "japanese": "雨の日にサッカーをすると、服が泥で汚くなります。",
-        "english": "If you play soccer on a rainy day, your clothes get filthy with mud.",
+        "japanese": "昼休みに、校庭でサッカーをしませんか。",
+        "english": "Would you like to play soccer in the schoolyard at lunch break?",
         "vocabulary_slugs": [
-          "ame-v",
-          "hi-sun-v",
           "sakkaa",
-          "suru",
-          "fuku",
-          "doro",
-          "kitanai",
-          "naru-become"
+          "v-hiruyasumi",
+          "koutei",
+          "suru"
         ]
       },
       {
-        "japanese": "外国の友達は、野球よりサッカーのほうが好きだと言っていました。",
-        "english": "My friend from abroad said they like soccer more than baseball.",
+        "japanese": "サッカーのボールが、先生の車に当たってしまった。",
+        "english": "The soccer ball ended up hitting our teacher's car.",
         "vocabulary_slugs": [
-          "gaikoku",
-          "tomodachi",
-          "yakyuu",
           "sakkaa",
-          "hou",
-          "suki",
-          "iu-v"
+          "v-booru",
+          "sensei",
+          "kuruma",
+          "v-ataru"
         ]
       },
       {
@@ -40488,9 +40484,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "basukettobooru": {
@@ -40673,14 +40669,14 @@
   "sukii": {
     "example_sentences": [
       {
-        "japanese": "スキーに行くなら、暖かい手袋を持って行ったほうがいいですよ。",
-        "english": "If you're going skiing, you'd better take warm gloves.",
+        "japanese": "父のスキーは長すぎて、車に入りません。",
+        "english": "My dad's skis are too long to fit in the car.",
         "vocabulary_slugs": [
           "sukii",
-          "iku-v",
-          "atatakai",
-          "tebukuro",
-          "motteiku"
+          "chichi",
+          "nagai-adj",
+          "kuruma",
+          "hairu-v"
         ]
       },
       {
@@ -40714,9 +40710,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dansu": {
@@ -41297,15 +41293,14 @@
   "intaanetto": {
     "example_sentences": [
       {
-        "japanese": "山の上のホテルは、インターネットが使えなくて不便でした。",
-        "english": "The hotel up on the mountain had no internet, which was inconvenient.",
+        "japanese": "今朝からインターネットがつながらないので、仕事ができません。",
+        "english": "The internet has been down since this morning, so I can't work.",
         "vocabulary_slugs": [
-          "yama-v",
-          "ue",
-          "hoteru",
           "intaanetto",
-          "tsukaeru",
-          "fuben"
+          "v-konchou",
+          "v-tsunagaru",
+          "shigoto",
+          "dekiru"
         ]
       },
       {
@@ -41331,9 +41326,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "meeru": {
@@ -41393,14 +41388,15 @@
         ]
       },
       {
-        "japanese": "映画館のサイトで、土曜日の席を予約しました。",
-        "english": "I reserved seats for Saturday on the cinema's website.",
+        "japanese": "新しい店のサイトには、まだ地図がありません。",
+        "english": "The new shop's website doesn't have a map yet.",
         "vocabulary_slugs": [
-          "eigakan",
           "saito",
-          "doyoubi",
-          "seki-seat",
-          "yoyaku-suru"
+          "atarashii-adj",
+          "mise",
+          "mada",
+          "chizu",
+          "aru"
         ]
       },
       {
@@ -41416,9 +41412,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "apuri": {
@@ -45660,19 +45656,22 @@
         ]
       },
       {
-        "japanese": "給料が上がったって？おめでとう！",
-        "english": "Your salary went up? Congratulations!",
+        "japanese": "結婚おめでとう！今度、二人の写真を見せてね。",
+        "english": "Congratulations on getting married! Show me a photo of the two of you sometime.",
         "vocabulary_slugs": [
-          "kyuuryou",
-          "agaru",
-          "omedetou"
+          "omedetou",
+          "kekkon-suru",
+          "v-kondo",
+          "v-futari",
+          "shashin",
+          "miseru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ganbatte": {
@@ -45743,19 +45742,19 @@
         ]
       },
       {
-        "japanese": "足の怪我、お大事にしてください。",
-        "english": "Please take good care of that injured leg.",
+        "japanese": "お母さんに「お大事に」と伝えてください。",
+        "english": "Please tell your mother I hope she gets well soon.",
         "vocabulary_slugs": [
-          "ashi-v",
-          "kega",
-          "odaiji-ni"
+          "odaiji-ni",
+          "okaasan",
+          "tsutaeru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "yoroshiku": {
@@ -46546,14 +46545,15 @@
         ]
       },
       {
-        "japanese": "試験が終わって、気楽な週末を過ごしています。",
-        "english": "Exams are over, and I'm having a relaxed weekend.",
+        "japanese": "気楽な仕事だと思ったのに、毎日とても忙しい。",
+        "english": "I thought it would be a relaxed job, but I'm very busy every day.",
         "vocabulary_slugs": [
-          "shiken",
-          "owaru",
           "kiraku",
-          "shuumatsu",
-          "sugosu"
+          "shigoto",
+          "omou",
+          "mainichi",
+          "totemo",
+          "isogashii"
         ]
       },
       {
@@ -46569,9 +46569,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kankei": {
@@ -48035,15 +48035,13 @@
   "hanko": {
     "example_sentences": [
       {
-        "japanese": "はんこを家に置いてきたので、市役所で何もできませんでした。",
-        "english": "I left my seal at home, so I couldn't do anything at city hall.",
+        "japanese": "名前の横に、はんこを押してください。",
+        "english": "Please stamp your seal next to your name.",
         "vocabulary_slugs": [
           "hanko",
-          "ie",
-          "oku",
-          "shiyakusho",
-          "nani-mo",
-          "dekiru"
+          "namae",
+          "v-yoko",
+          "v-osu-2"
         ]
       },
       {
@@ -48058,19 +48056,20 @@
         ]
       },
       {
-        "japanese": "署名ではなくて、はんこでもいいですか。",
-        "english": "Can I use my seal, not a signature?",
+        "japanese": "荷物が届いたのに、はんこが見つからない。",
+        "english": "My package is here, but I can't find my seal.",
         "vocabulary_slugs": [
-          "shomei",
           "hanko",
-          "ii"
+          "nimotsu",
+          "todoku-v",
+          "mitsukaru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "bengoshi": {
@@ -118223,6 +118222,394 @@
           "kono",
           "mondai",
           "setsumei-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-eirian": {
+    "example_sentences": [
+      {
+        "japanese": "エイリアンの映画を見た後で、一人でトイレに行けなかった。",
+        "english": "After watching a movie about aliens, I couldn't go to the bathroom alone.",
+        "vocabulary_slugs": [
+          "v-eirian",
+          "eiga",
+          "miru-v",
+          "v-ato",
+          "hitori-de",
+          "toire",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "息子は、隣のおじさんがエイリアンだと信じています。",
+        "english": "My son believes that the man next door is an alien.",
+        "vocabulary_slugs": [
+          "v-eirian",
+          "musuko",
+          "tonari",
+          "v-ojisan",
+          "shinjiru"
+        ]
+      },
+      {
+        "japanese": "エイリアンに会ったら、まず何と言いますか。",
+        "english": "If you met an alien, what would you say first?",
+        "vocabulary_slugs": [
+          "v-eirian",
+          "au",
+          "mazu",
+          "nan",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gooru": {
+    "example_sentences": [
+      {
+        "japanese": "ゴールまであと百メートルだよ。止まらないで！",
+        "english": "It's only a hundred meters to the finish line. Don't stop!",
+        "vocabulary_slugs": [
+          "v-gooru",
+          "v-ato",
+          "hyaku-v",
+          "v-meetoru",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "最後の一分で、妹がゴールを決めました。",
+        "english": "My younger sister scored a goal in the last minute.",
+        "vocabulary_slugs": [
+          "v-gooru",
+          "saigo",
+          "ichi-v",
+          "fun",
+          "imouto",
+          "kimeru-v"
+        ]
+      },
+      {
+        "japanese": "今年のゴールは、日本語で小説を読むことです。",
+        "english": "My goal this year is to read a novel in Japanese.",
+        "vocabulary_slugs": [
+          "v-gooru",
+          "kotoshi",
+          "nihongo",
+          "shousetsu",
+          "yomu",
+          "koto"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hansamu": {
+    "example_sentences": [
+      {
+        "japanese": "姉は歯が痛くないのに歯医者へ行く。先生がハンサムだからだ。",
+        "english": "My older sister goes to the dentist even though her teeth don't hurt. It's because the dentist is handsome.",
+        "vocabulary_slugs": [
+          "v-hansamu",
+          "ane",
+          "ha-tooth",
+          "itai",
+          "v-haisha-2",
+          "iku-v",
+          "sensei"
+        ]
+      },
+      {
+        "japanese": "この写真のハンサムな人は、お父さんですか。",
+        "english": "Is the handsome man in this photo your father?",
+        "vocabulary_slugs": [
+          "v-hansamu",
+          "kono",
+          "shashin",
+          "hito",
+          "otousan"
+        ]
+      },
+      {
+        "japanese": "うちの犬は足が短いのに、顔はとてもハンサムだ。",
+        "english": "Our dog has short legs, but his face is very handsome.",
+        "vocabulary_slugs": [
+          "v-hansamu",
+          "uchi",
+          "inu",
+          "ashi-v",
+          "mijikai",
+          "kao",
+          "totemo"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-in-2": {
+    "example_sentences": [
+      {
+        "japanese": "姉は院で化学を勉強しています。",
+        "english": "My older sister is studying chemistry in grad school.",
+        "vocabulary_slugs": [
+          "v-in-2",
+          "ane",
+          "v-kagaku",
+          "benkyou-suru"
+        ]
+      },
+      {
+        "japanese": "院に行くかどうか、まだ決めていない。",
+        "english": "I haven't decided yet whether to go to grad school.",
+        "vocabulary_slugs": [
+          "v-in-2",
+          "iku-v",
+          "mada",
+          "kimeru-v"
+        ]
+      },
+      {
+        "japanese": "院に入ってから、毎日レポートを書いています。",
+        "english": "Ever since I started grad school, I've been writing papers every day.",
+        "vocabulary_slugs": [
+          "v-in-2",
+          "hairu-v",
+          "mainichi",
+          "v-repooto",
+          "kaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-itazura": {
+    "example_sentences": [
+      {
+        "japanese": "弟のいたずらで、靴の中に卵が入っていた。",
+        "english": "Thanks to my little brother's prank, there was an egg in my shoe.",
+        "vocabulary_slugs": [
+          "v-itazura",
+          "otouto",
+          "kutsu",
+          "naka",
+          "tamago",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "静かすぎるから、子供たちはいたずらをしているはずだ。",
+        "english": "It's too quiet, so the kids must be up to some mischief.",
+        "vocabulary_slugs": [
+          "v-itazura",
+          "shizuka",
+          "v-kodomotachi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "猫がいたずらをするので、花は高い所に置いています。",
+        "english": "Our cat gets into mischief, so I keep the flowers up high.",
+        "vocabulary_slugs": [
+          "v-itazura",
+          "neko",
+          "suru",
+          "hana-v",
+          "takai-adj",
+          "tokoro",
+          "oku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ketsu-2": {
+    "example_sentences": [
+      {
+        "japanese": "階段で転んで、けつが痛い。",
+        "english": "I fell on the stairs, and now my ass hurts.",
+        "vocabulary_slugs": [
+          "v-ketsu-2",
+          "kaidan",
+          "v-korobu",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "おい、お前のけつでテレビが見えないよ。",
+        "english": "Hey, I can't see the TV with your ass in the way.",
+        "vocabulary_slugs": [
+          "v-ketsu-2",
+          "v-oi-2",
+          "v-omae",
+          "terebi",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "このズボン、けつがきつくて座れないよ。",
+        "english": "These pants are so tight in the ass that I can't sit down.",
+        "vocabulary_slugs": [
+          "v-ketsu-2",
+          "kono",
+          "zubon",
+          "kitsui",
+          "suwaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-motarasu": {
+    "example_sentences": [
+      {
+        "japanese": "一本の電話が、家族に嬉しい知らせをもたらしました。",
+        "english": "A single phone call brought the family happy news.",
+        "vocabulary_slugs": [
+          "v-motarasu",
+          "v-ippon",
+          "denwa",
+          "kazoku",
+          "ureshii",
+          "v-shirase"
+        ]
+      },
+      {
+        "japanese": "新しい工場は、村に仕事だけでなく問題ももたらした。",
+        "english": "The new factory brought the village not only jobs but also problems.",
+        "vocabulary_slugs": [
+          "v-motarasu",
+          "atarashii-adj",
+          "koujou",
+          "v-mura",
+          "shigoto",
+          "mondai"
+        ]
+      },
+      {
+        "japanese": "母の一言が、長いけんかに終わりをもたらした。",
+        "english": "One word from my mother brought the long fight to an end.",
+        "vocabulary_slugs": [
+          "v-motarasu",
+          "haha",
+          "v-hitokoto",
+          "nagai-adj",
+          "v-kenka-2",
+          "owari"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-paatonaa": {
+    "example_sentences": [
+      {
+        "japanese": "ダンスのパートナーが遅れているので、一人で練習しています。",
+        "english": "My dance partner is running late, so I'm practicing alone.",
+        "vocabulary_slugs": [
+          "v-paatonaa",
+          "dansu",
+          "okureru",
+          "hitori-de",
+          "renshuu-suru"
+        ]
+      },
+      {
+        "japanese": "英語の授業で、隣の人とパートナーになりました。",
+        "english": "In English class, I was partnered with the person next to me.",
+        "vocabulary_slugs": [
+          "v-paatonaa",
+          "eigo",
+          "jugyou",
+          "tonari",
+          "hito",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "祖母は祖父を「人生のパートナー」と呼んでいる。",
+        "english": "My grandmother calls my grandfather her \"partner in life.\"",
+        "vocabulary_slugs": [
+          "v-paatonaa",
+          "sobo",
+          "sofu",
+          "v-jinsei",
+          "yobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taimu": {
+    "example_sentences": [
+      {
+        "japanese": "タイム！眼鏡を落としてしまった。",
+        "english": "Time out! I dropped my glasses.",
+        "vocabulary_slugs": [
+          "v-taimu",
+          "megane",
+          "otosu"
+        ]
+      },
+      {
+        "japanese": "去年よりタイムが三秒速くなりました。",
+        "english": "My time is three seconds faster than last year.",
+        "vocabulary_slugs": [
+          "v-taimu",
+          "kyonen",
+          "san-v",
+          "byou",
+          "hayai-fast",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "プールで友達にタイムを計ってもらった。",
+        "english": "I had a friend time me at the pool.",
+        "vocabulary_slugs": [
+          "v-taimu",
+          "v-puuru",
+          "tomodachi",
+          "v-hakaru-2",
+          "morau"
         ]
       }
     ],
