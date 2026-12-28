@@ -145,6 +145,10 @@ vocab_batch() {
 
 publish_batch() {
   local author sidecar=curriculum/vocabulary/$source_file.json items=curriculum/vocabulary/items.json
+  local files=("$sidecar" "$items")
+  if [ "$lane" = examples ]; then
+    files+=(curriculum/_build/reports/reference-draft.json)
+  fi
   [ "$head_before" = "$(git rev-parse HEAD)" ] && [ -z "$(dirty)" ] || stop "working tree changed during drafting"
   jq -er '.result | split("\n") | map(select(length > 0)) | last' "$log" | grep -qx BATCH_READY \
     || stop "the batch was not ready. Read $log"
@@ -155,11 +159,11 @@ publish_batch() {
     || stop "cannot identify a single author model in $log"
   vocab_batch apply --model "$author" || stop "could not validate and ingest $batch_dir"
   (cd curriculum/_build && .venv/bin/python generate.py) || stop "generate.py failed after $batch_dir"
-  [ -z "$(dirty | grep -Fvx -e " M $sidecar" -e " M $items" || true)" ] \
+  [ -z "$(dirty | grep -Fvx -f <(printf ' M %s\n' "${files[@]}") || true)" ] \
     || stop "unexpected changes after $batch_dir"
   left="$(remaining "$level")" || stop "could not verify the batch"
   [ "$left" -eq "$((before - batch))" ] || stop "expected $batch items to close, got $((before - left))"
-  git commit --only -m "feat(content): draft $batch vocabulary $source_file for level $level" -- "$sidecar" "$items" \
+  git commit --only -m "feat(content): draft $batch vocabulary $source_file for level $level" -- "${files[@]}" \
     || stop "local commit failed after $batch_dir"
   if [ "$left" = 0 ]; then status=done; else status=more; fi
 }

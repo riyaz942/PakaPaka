@@ -11,6 +11,7 @@ from pathlib import Path
 from generate_content import generate_examples as examples
 from generate_content import generate_mnemonics as stories
 from generate_content import reviews, worklist
+from wordlist import references as word_references
 
 LANES = {"examples": examples, "vocab": stories}
 MAX_TRIES = 4  # initial reply, two repairs and a final attempt, per slug
@@ -120,6 +121,20 @@ def validate(lane, slug, reply, stored):
     return draft, examples.entry_errors("vocab", slug, draft, ctx)
 
 
+def _clear_resolved_examples(passed):
+    """Retire a draft reference only when this batch removed its last dead link."""
+    report = read(word_references.DRAFT)
+    links = {f"vocabulary:{slug}": {link for s in draft["example_sentences"] for link in s.get("vocabulary_slugs", [])}
+             for slug, draft in passed.items()}
+    remaining = []
+    for row in report["references"]:
+        card = row["id"].split("#")[0]
+        if card not in links or row["old_slug"] in links[card]:
+            remaining.append(row)
+    if remaining != report["references"]:
+        write(word_references.DRAFT, {**report, "references": remaining})
+
+
 def check(folder, *, publish_as=None, expected=None):
     job = read(folder / "selection.json")
     lane, level, limit, slugs = (job[k] for k in ("lane", "level", "limit", "slugs"))
@@ -165,6 +180,8 @@ def check(folder, *, publish_as=None, expected=None):
                 record["attempts"].append({"attempt": len(record["attempts"]) + 1, "errors": attempt["errors"]})
             gen._save_draft(record)
         gen.write_sidecar("vocab", [level], only_slugs=slugs)
+        if lane == "examples":
+            _clear_resolved_examples(passed)
     print(f"PASS {len(slugs)} {lane} items, {sum(len(t) - 1 for t in history.values())} repairs")
 
 

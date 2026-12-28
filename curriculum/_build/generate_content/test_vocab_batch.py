@@ -9,6 +9,7 @@ from unittest import mock
 
 from generate_content import vocab_batch as batch
 from generate_content.test_examples_level import draft, sentence
+from wordlist import references
 
 ge, gm = batch.examples, batch.stories
 
@@ -95,6 +96,11 @@ class BatchTest(unittest.TestCase):
     def test_publish_rechecks_selection_and_links_and_preserves_other_cards(self):
         self.job(["hon"])
         target = self.root / "examples.json"
+        report = self.root / "reference-draft.json"
+        old = {"id": "vocabulary:hon#0", "old_slug": "gone"}
+        other = {"id": "vocabulary:hon-other#0", "old_slug": "gone"}
+        batch.write(report, {"references": [old, other]})
+        self.enterContext(mock.patch.object(references, "DRAFT", report))
         untouched = {"_meta": {"review_status": "reviewed"}}
         batch.write(target, {"other": untouched})
         good = draft(sentence("これは本です。", "kore", "hon"), sentence("本ですか。", "hon"),
@@ -118,8 +124,10 @@ class BatchTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "changed since check"):
                 batch.check(self.folder, **publish)
             self.assertEqual(batch.read(target), {"other": untouched})
+            self.assertEqual(batch.read(report)["references"], [old, other])
             batch.write(self.replies, {"hon": good})
             batch.check(self.folder, **publish)
+            self.assertEqual(batch.read(report)["references"], [other])
             saved = batch.read(target)
             self.assertEqual(saved["other"], untouched)
             self.assertEqual(saved["hon"]["_meta"], dict(review_status="draft", prompt_version=str(ge.PROMPT_VERSION),

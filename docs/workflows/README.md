@@ -84,7 +84,9 @@ keyed by slug. Each changed reply gets up to four attempts. A failed check
 leaves the replies and the per-word errors in the session folder. After a
 successful model exit and `BATCH_READY`, the runner checks the selection and
 every reply again, merges the drafts, runs `generate.py`, verifies the open
-count and commits locally. The AI review stays independent. Human approval
+count and commits locally. When an example drops its last link to a retired
+word, the same commit removes that entry from `reference-draft.json`.
+The AI review stays independent. Human approval
 remains a separate step in Studio.
 
 For the pilot, compare the logged elapsed time and cost per word, the first
