@@ -21,6 +21,7 @@ JPN_PATH = os.path.join(DATA_DIR, "jpn_sentences.tsv.bz2")
 ENG_PATH = os.path.join(DATA_DIR, "eng_sentences.tsv.bz2")
 LINKS_PATH = os.path.join(DATA_DIR, "jpn-eng_links.tsv.bz2")
 
+import furigana  # noqa: E402
 from generate_content import level_check  # noqa: E402
 
 
@@ -54,7 +55,7 @@ def _load():
 
 
 def style_anchors(accepted_forms, allowed_index, extra_allowed=(), limit=5,
-                  max_candidates=400, max_tokenized=80):
+                  max_candidates=400, max_tokenized=80, *, require_word=None):
     """Up to `limit` real JP/EN pairs containing one of `accepted_forms`,
     preferring sentences with no out-of-level content words. Deterministic
     (sorted by Tatoeba sentence id)."""
@@ -74,6 +75,10 @@ def style_anchors(accepted_forms, allowed_index, extra_allowed=(), limit=5,
 
     clean, loose = [], []
     for sid, text in candidates[:max_tokenized]:
+        # 緒 in 一緒 and 来 in 来た are not examples of the standalone words.
+        if require_word and not any(t.surface == require_word and t.feature.orthBase == require_word
+                                    for t in furigana.get_tagger()(text)):
+            continue
         violations = level_check.find_violations(text, allowed_index, extra_allowed)
         english = eng.get(links.get(sid, ""), "")
         entry = {"japanese": text, "english": english}

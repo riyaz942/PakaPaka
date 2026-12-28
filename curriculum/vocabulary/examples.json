@@ -92083,49 +92083,47 @@
   "v-o-2": {
     "example_sentences": [
       {
-        "japanese": "花火の帰りに右の緒が切れて、コンビニでサンダルを買った。",
-        "english": "On the way home from the fireworks, the strap on my right sandal snapped, so I bought a new pair at a convenience store.",
+        "japanese": "花火の帰りに、木のサンダルの緒が切れた。",
+        "english": "On the way home from the fireworks, the strap on my wooden sandal snapped.",
         "vocabulary_slugs": [
           "hanabi",
           "v-kaeri",
-          "migi-v",
-          "v-o-2",
-          "v-kireru",
-          "konbini",
+          "ki-tree-v",
           "v-sandaru",
-          "kau-v"
-        ]
-      },
-      {
-        "japanese": "すみません、足が痛いので、緒を少し広げてもらえますか。",
-        "english": "Excuse me, my foot hurts. Could you loosen the strap a little?",
-        "vocabulary_slugs": [
-          "sumimasen",
-          "ashi-v",
-          "itai",
           "v-o-2",
-          "sukoshi",
-          "v-hirogeru",
-          "morau"
+          "v-kireru"
         ]
       },
       {
-        "japanese": "祖母が古い着物の布で、赤い緒を作ってくれた。",
-        "english": "My grandmother made me red sandal straps out of cloth from an old kimono.",
+        "japanese": "この木のサンダルは、緒の色を変えることができますか。",
+        "english": "Can you change the color of the straps on these wooden sandals?",
         "vocabulary_slugs": [
-          "sobo",
-          "furui-adj",
-          "v-kimono",
-          "v-nuno",
+          "kono",
+          "ki-tree-v",
+          "v-sandaru",
+          "v-o-2",
+          "iro",
+          "kaeru-change"
+        ]
+      },
+      {
+        "japanese": "祖父は木の板に赤い緒をつけて、サンダルを作ってくれた。",
+        "english": "My grandfather made me sandals by attaching red straps to wooden boards.",
+        "vocabulary_slugs": [
+          "sofu",
+          "ki-tree-v",
+          "v-ita",
           "akai",
           "v-o-2",
+          "tsukeru",
+          "v-sandaru",
           "tsukuru",
           "kureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-6",
+      "generator_model": "gpt-6 (Codex)",
       "prompt_version": "1",
       "review_status": "draft"
     }

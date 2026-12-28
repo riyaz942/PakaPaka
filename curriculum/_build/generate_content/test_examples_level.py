@@ -1,5 +1,6 @@
 """The example gate: words and grammar at or below the level of the word, the starter cards, and the sentences that stay."""
 import unittest
+from unittest import mock
 
 from generate_content import context
 from generate_content import example_context as ec
@@ -29,6 +30,17 @@ def words(level):
 
 def word(slug):
     return next(w for w in context.load_vocab() if w["slug"] == slug)
+
+
+class StyleAnchorTest(unittest.TestCase):
+    def test_single_kanji_must_be_the_word_before_ranking(self):
+        # Five substring hits would fill the prompt before the real example.
+        sentences = {str(i): "一緒に行く。" for i in range(5)}
+        sentences["5"] = "木のサンダルの緒が切れた。"
+        with mock.patch.object(ec.tatoeba, "available", return_value=True), \
+                mock.patch.object(ec.tatoeba, "_load", return_value=(sentences, {}, {})):
+            anchors = ec.vocab_context("v-o-2")["anchors"]
+        self.assertEqual([a["japanese"] for a in anchors], [sentences["5"]])
 
 
 class LookAheadTest(unittest.TestCase):

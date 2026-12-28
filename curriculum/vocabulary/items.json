@@ -258377,22 +258377,20 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "花火の帰りに右の緒が切れて、コンビニでサンダルを買った。",
-          "english": "On the way home from the fireworks, the strap on my right sandal snapped, so I bought a new pair at a convenience store.",
+          "japanese": "花火の帰りに、木のサンダルの緒が切れた。",
+          "english": "On the way home from the fireworks, the strap on my wooden sandal snapped.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "hanabi",
             "v-kaeri",
-            "migi-v",
-            "v-o-2",
-            "v-kireru",
-            "konbini",
+            "ki-tree-v",
             "v-sandaru",
-            "kau-v"
+            "v-o-2",
+            "v-kireru"
           ],
           "word_spans": [
             {
@@ -258406,152 +258404,145 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "migi-v",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "v-o-2",
-              "start": 8,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "v-kireru",
-              "start": 10,
-              "end": 13,
-              "surface_form": "切れて",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "konbini",
-              "start": 14,
-              "end": 18
+              "vocabulary_slug": "ki-tree-v",
+              "start": 7,
+              "end": 8
             },
             {
               "vocabulary_slug": "v-sandaru",
-              "start": 19,
-              "end": 23
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 24,
-              "end": 27,
-              "surface_form": "買った",
-              "inflection": "ta"
-            }
-          ],
-          "furigana": "花[はな]火[び]の帰[かえ]りに右[みぎ]の緒[お]が切[き]れて、コンビニでサンダルを買[か]った。"
-        },
-        {
-          "japanese": "すみません、足が痛いので、緒を少し広げてもらえますか。",
-          "english": "Excuse me, my foot hurts. Could you loosen the strap a little?",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "sumimasen",
-            "ashi-v",
-            "itai",
-            "v-o-2",
-            "sukoshi",
-            "v-hirogeru",
-            "morau"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "sumimasen",
-              "start": 0,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "ashi-v",
-              "start": 6,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "itai",
-              "start": 8,
-              "end": 10
+              "start": 9,
+              "end": 13
             },
             {
               "vocabulary_slug": "v-o-2",
-              "start": 13,
-              "end": 14
+              "start": 14,
+              "end": 15
             },
             {
-              "vocabulary_slug": "sukoshi",
-              "start": 15,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "v-hirogeru",
-              "start": 17,
-              "end": 20,
-              "surface_form": "広げて",
-              "inflection": "te"
+              "vocabulary_slug": "v-kireru",
+              "start": 16,
+              "end": 19,
+              "surface_form": "切れた",
+              "inflection": "ta"
             }
           ],
-          "furigana": "すみません、足[あし]が痛[いた]いので、緒[お]を少[すこ]し広[ひろ]げてもらえますか。"
+          "furigana": "花[はな]火[び]の帰[かえ]りに、木[き]のサンダルの緒[お]が切[き]れた。"
         },
         {
-          "japanese": "祖母が古い着物の布で、赤い緒を作ってくれた。",
-          "english": "My grandmother made me red sandal straps out of cloth from an old kimono.",
+          "japanese": "この木のサンダルは、緒の色を変えることができますか。",
+          "english": "Can you change the color of the straps on these wooden sandals?",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "kono",
+            "ki-tree-v",
+            "v-sandaru",
+            "v-o-2",
+            "iro",
+            "kaeru-change"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kono",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "ki-tree-v",
+              "start": 2,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-sandaru",
+              "start": 4,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "v-o-2",
+              "start": 10,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "iro",
+              "start": 12,
+              "end": 13
+            },
+            {
+              "vocabulary_slug": "kaeru-change",
+              "start": 14,
+              "end": 17
+            }
+          ],
+          "furigana": "この木[き]のサンダルは、緒[お]の色[いろ]を変[か]えることができますか。"
+        },
+        {
+          "japanese": "祖父は木の板に赤い緒をつけて、サンダルを作ってくれた。",
+          "english": "My grandfather made me sandals by attaching red straps to wooden boards.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "sobo",
-            "furui-adj",
-            "v-kimono",
-            "v-nuno",
+            "sofu",
+            "ki-tree-v",
+            "v-ita",
             "akai",
             "v-o-2",
+            "tsukeru",
+            "v-sandaru",
             "tsukuru",
             "kureru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "sobo",
+              "vocabulary_slug": "sofu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "furui-adj",
+              "vocabulary_slug": "ki-tree-v",
               "start": 3,
-              "end": 5
+              "end": 4
             },
             {
-              "vocabulary_slug": "v-kimono",
+              "vocabulary_slug": "v-ita",
               "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "v-nuno",
-              "start": 8,
-              "end": 9
+              "end": 6
             },
             {
               "vocabulary_slug": "akai",
-              "start": 11,
-              "end": 13
+              "start": 7,
+              "end": 9
             },
             {
               "vocabulary_slug": "v-o-2",
-              "start": 13,
-              "end": 14
+              "start": 9,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "tsukeru",
+              "start": 11,
+              "end": 14,
+              "surface_form": "つけて",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-sandaru",
+              "start": 15,
+              "end": 19
             },
             {
               "vocabulary_slug": "tsukuru",
-              "start": 15,
-              "end": 18,
+              "start": 20,
+              "end": 23,
               "surface_form": "作って",
               "inflection": "te"
             },
             {
               "vocabulary_slug": "kureru",
-              "start": 18,
-              "end": 21,
+              "start": 23,
+              "end": 26,
               "surface_form": "くれた",
               "inflection": "ta"
             }
           ],
-          "furigana": "祖[そ]母[ぼ]が古[ふる]い着[き]物[もの]の布[ぬの]で、赤[あか]い緒[お]を作[つく]ってくれた。"
+          "furigana": "祖[そ]父[ふ]は木[き]の板[いた]に赤[あか]い緒[お]をつけて、サンダルを作[つく]ってくれた。"
         }
       ],
       "level": 14
