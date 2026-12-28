@@ -77,6 +77,31 @@ class GrammarTest(unittest.TestCase):
         self.assertTrue(any("potential" in x for x in ve.grammar_above(sentence("本が読めます。", "hon", "yomu"), 3)))
 
 
+class PlaceCounterTest(unittest.TestCase):
+    def test_counted_places_pass_ingest_and_stay_closed(self):
+        ctx = ec.vocab_context("v-sho", include_anchors=False)
+        examples = [
+            sentence("この公園には、トイレが何か所ありますか。", "kono", "kouen", "toire", "nan", "v-sho", "aru"),
+            sentence("作文の間違いを二か所直した。", "v-sakubun", "v-machigai", "ni-v", "v-sho", "naosu"),
+            sentence("病院を三か所回った。", "byouin", "san-v", "v-sho", "mawaru"),
+        ]
+        self.assertEqual(ve.validate_draft("vocab", "v-sho", draft(*examples), ctx), [])
+        self.assertEqual(ve.with_stored(ctx, draft(*examples))["kept"], examples)
+        for row, reading in zip(examples, ("何[なん]", "二[に]", "三[さん]")):
+            self.assertEqual(ve.stored_problems(row, word("v-sho")), [])
+            self.assertIn(reading + "か所[しょ]", ve.furigana_lib.annotate_sentence(row["japanese"], ve._known_readings()))
+
+    def test_counter_must_count_and_does_not_unlock_other_words(self):
+        ctx = ec.vocab_context("v-sho", include_anchors=False)
+        for text in ("作業所です。", "か所です。", "二か所とか所です。", "下駄を二か所で買った。"):
+            with self.subTest(text=text):
+                row = sentence(text, "v-sho")
+                self.assertTrue(ve.stored_problems(row, word("v-sho")))
+                self.assertTrue(ve.validate_draft("vocab", "v-sho", draft(row, sentence("二か所です。", "v-sho")), ctx))
+        # The level 5 homograph 所 (ところ) has no such allowance.
+        self.assertTrue(ve.stored_problems(sentence("二か所です。", "tokoro"), word("tokoro")))
+
+
 class CompoundReadingTest(unittest.TestCase):
     def test_round_trip_alone_cannot_catch_a_wrong_compound_reading(self):
         from unittest.mock import patch

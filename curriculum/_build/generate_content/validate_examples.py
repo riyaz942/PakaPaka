@@ -205,6 +205,17 @@ def grammar_above(sentence, level):
     return sorted(out)
 
 
+def _example_word_violations(jp, slug, index, extra):
+    # UniDic treats か所 as a single noun. Only the 所 (しょ) counter card
+    # teaches that token, and 作業所 alone does not demonstrate a count.
+    if slug == "v-sho":
+        counts = re.findall(r"[何〇一二三四五六七八九十百千万0-9０-９]か所", jp)
+        if not counts or len(counts) != jp.count("か所"):
+            return ["所 without a count (use a number or 何 directly before か所)"]
+        extra = extra | {"か所"}
+    return level_check.find_violations(jp, index, extra)
+
+
 def stored_problems(sentence, item, starters=()):
     """[(kind, why)] for one stored sentence of the word `item`; kind is "link", "word", "grammar" or "starter"."""
     jp, level = sentence["japanese"], item["level"]
@@ -216,7 +227,7 @@ def stored_problems(sentence, item, starters=()):
     slugs = sentence.get("vocabulary_slugs", [])
     late = list(dict.fromkeys([*(f"{everything[s]['primary_form']} (level {everything[s]['level']})" for s in slugs if s in everything and s not in forms),
                                *words_above(jp, item["primary_form"], level)]))
-    unlinked = [] if late else level_check.find_violations(jp, index, {item["primary_form"]} | patterns)
+    unlinked = [] if late else _example_word_violations(jp, item.get("slug"), index, {item["primary_form"]} | patterns)
     return ([("link", f"links {s}, which left the list") for s in slugs if s not in everything]
             + [("word", f"uses {', '.join(late or unlinked)}")] * bool(late or unlinked)
             + [("grammar", f"uses {', '.join(above)}") for above in [grammar_above(sentence, level)] if above])
@@ -242,7 +253,8 @@ def split_set(item, entry, findings=(), starters=()):
 def with_stored(ctx, entry, findings=()):
     """`ctx` with the sentences of today: `kept` stay, and `replace` go."""
     place, starters = ctx["starter"] or (None, ())
-    slots, replace = split_set({"primary_form": ctx["form"], "level": ctx["level"], "starter_order": place}, entry, findings, starters)
+    item = {"slug": ctx["slug"], "primary_form": ctx["form"], "level": ctx["level"], "starter_order": place}
+    slots, replace = split_set(item, entry, findings, starters)
     return {**ctx, "slots": slots, "kept": [s for s in slots if s], "replace": replace}
 
 
@@ -329,7 +341,7 @@ def validate_draft(kind, slug, draft, ctx=None):
         late = words_above(jp, ctx["form"], ctx["level"])
         if late:
             errors.append(f"example_sentences[{i}] ({jp}): words above level {ctx['level']}: {', '.join(late)}")
-        violations = level_check.find_violations(jp, ctx["allowed_index"], ctx["extra_allowed"])
+        violations = _example_word_violations(jp, slug, ctx["allowed_index"], ctx["extra_allowed"])
         if violations:
             errors.append(
                 f"example_sentences[{i}] ({jp}): out-of-level words: {', '.join(violations)}"
