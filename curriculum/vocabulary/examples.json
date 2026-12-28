@@ -17966,19 +17966,24 @@
         ]
       },
       {
-        "japanese": "公務員の試験は難しいです。",
-        "english": "The civil service exam is difficult.",
+        "japanese": "父は公務員として、三十年以上町のために働いた。",
+        "english": "My father worked for the town as a civil servant for over thirty years.",
         "vocabulary_slugs": [
-          "koumuin",
-          "shiken",
-          "muzukashii"
+          "chichi",
+          "san-v",
+          "juu-v",
+          "nen-year",
+          "v-ijou-3",
+          "machi-v",
+          "hataraku",
+          "koumuin"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "koutei": {
@@ -125326,6 +125331,692 @@
           "kami-paper",
           "kaku",
           "v-youten"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jimu": {
+    "example_sentences": [
+      {
+        "japanese": "母は学校で事務の仕事をしている。",
+        "english": "My mother does office work at a school.",
+        "vocabulary_slugs": [
+          "haha",
+          "gakkou-v",
+          "shigoto",
+          "suru",
+          "v-jimu"
+        ]
+      },
+      {
+        "japanese": "事務の人に聞いたら、すぐに書類を出してくれた。",
+        "english": "When I asked the person in administration, they got the documents out for me right away.",
+        "vocabulary_slugs": [
+          "hito",
+          "kiku-v",
+          "v-suguni",
+          "shorui",
+          "dasu",
+          "v-jimu"
+        ]
+      },
+      {
+        "japanese": "外で働くより、事務のほうが私に合っています。",
+        "english": "Office work suits me better than working outside.",
+        "vocabulary_slugs": [
+          "soto",
+          "hataraku",
+          "watashi",
+          "v-au",
+          "v-jimu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jimusho": {
+    "example_sentences": [
+      {
+        "japanese": "事務所は三階です。エレベーターを使ってください。",
+        "english": "The office is on the third floor. Please use the elevator.",
+        "vocabulary_slugs": [
+          "san-v",
+          "kai-floor",
+          "erebeetaa",
+          "tsukau",
+          "v-jimusho"
+        ]
+      },
+      {
+        "japanese": "夜十時なのに、事務所の電気がまだついている。",
+        "english": "It's ten at night, but the lights in the office are still on.",
+        "vocabulary_slugs": [
+          "yoru",
+          "juu-v",
+          "ji-oclock",
+          "denki",
+          "mada",
+          "v-tsuku-4",
+          "v-jimusho"
+        ]
+      },
+      {
+        "japanese": "部屋の鍵は、事務所でもらえますよ。",
+        "english": "You can get the room key at the office.",
+        "vocabulary_slugs": [
+          "heya",
+          "kagi",
+          "morau",
+          "v-jimusho"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-moushiwake": {
+    "example_sentences": [
+      {
+        "japanese": "返事が遅くなって、申し訳ありません。",
+        "english": "I apologize for the late reply.",
+        "vocabulary_slugs": [
+          "v-henji",
+          "osoi",
+          "naru-become",
+          "v-moushiwake"
+        ]
+      },
+      {
+        "japanese": "「注文した物と違います。」「申し訳ございません。すぐに取り替えます。」",
+        "english": "\"This isn't what I ordered.\" \"I'm very sorry. I'll exchange it right away.\"",
+        "vocabulary_slugs": [
+          "chuumon-suru",
+          "mono",
+          "v-chigau",
+          "v-gozaimasu",
+          "v-suguni",
+          "torikaeru",
+          "v-moushiwake"
+        ]
+      },
+      {
+        "japanese": "申し訳ありません。今日のパンは、もう全部売れてしまいました。",
+        "english": "I'm sorry. Today's bread has already sold out.",
+        "vocabulary_slugs": [
+          "kyou",
+          "pan",
+          "mou",
+          "zenbu",
+          "v-ureru",
+          "v-moushiwake"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-moushiwakenai": {
+    "example_sentences": [
+      {
+        "japanese": "手伝えなくて申し訳ない。来週なら時間があるよ。",
+        "english": "Sorry I can't help. I have time next week, though.",
+        "vocabulary_slugs": [
+          "tetsudau",
+          "raishuu",
+          "jikan",
+          "aru",
+          "v-moushiwakenai"
+        ]
+      },
+      {
+        "japanese": "忙しいのに来てもらって、申し訳ないです。",
+        "english": "I feel bad that you came when you're so busy.",
+        "vocabulary_slugs": [
+          "isogashii",
+          "kuru-v",
+          "morau",
+          "v-moushiwakenai"
+        ]
+      },
+      {
+        "japanese": "夜中に犬が鳴いて、隣の人に申し訳ない気持ちになった。",
+        "english": "My dog barked in the middle of the night, and I felt bad for the neighbors.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "inu",
+          "v-naku",
+          "tonari",
+          "hito",
+          "kimochi",
+          "naru-become",
+          "v-moushiwakenai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nemui": {
+    "example_sentences": [
+      {
+        "japanese": "眠そうだね。昨日、何時に寝たの？",
+        "english": "You look sleepy. What time did you go to bed last night?",
+        "vocabulary_slugs": [
+          "kinou",
+          "nannji",
+          "neru",
+          "v-nemui"
+        ]
+      },
+      {
+        "japanese": "昼ご飯を食べると、いつも眠くなります。",
+        "english": "I always get sleepy when I eat lunch.",
+        "vocabulary_slugs": [
+          "hirugohan",
+          "taberu",
+          "itsumo",
+          "naru-become",
+          "v-nemui"
+        ]
+      },
+      {
+        "japanese": "眠いのに、映画が面白くて最後まで見てしまった。",
+        "english": "I was sleepy, but the movie was so good that I watched it to the end.",
+        "vocabulary_slugs": [
+          "eiga",
+          "omoshiroi",
+          "saigo",
+          "miru-v",
+          "v-nemui"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nemuru": {
+    "example_sentences": [
+      {
+        "japanese": "赤ん坊が眠っているうちに、部屋を掃除した。",
+        "english": "I cleaned the room while the baby was asleep.",
+        "vocabulary_slugs": [
+          "v-akanbou",
+          "heya",
+          "souji-suru",
+          "v-nemuru"
+        ]
+      },
+      {
+        "japanese": "外がうるさくて、昨日は三時まで眠れなかった。",
+        "english": "It was noisy outside, so I couldn't sleep until three last night.",
+        "vocabulary_slugs": [
+          "soto",
+          "v-urusai",
+          "kinou",
+          "san-v",
+          "ji-oclock",
+          "v-nemuru"
+        ]
+      },
+      {
+        "japanese": "飛行機の中でよく眠ったので、もう元気です。",
+        "english": "I slept well on the plane, so I'm feeling fine now.",
+        "vocabulary_slugs": [
+          "hikouki",
+          "naka",
+          "yoku",
+          "mou",
+          "genki",
+          "v-nemuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omiyage": {
+    "example_sentences": [
+      {
+        "japanese": "京都のお土産に、お菓子を買ってきたよ。",
+        "english": "I bought you some sweets as a souvenir from Kyoto.",
+        "vocabulary_slugs": [
+          "okashi",
+          "kau-v",
+          "v-omiyage"
+        ]
+      },
+      {
+        "japanese": "空港でお土産を選んでいて、飛行機に遅れそうになった。",
+        "english": "I was choosing souvenirs at the airport and almost missed my flight.",
+        "vocabulary_slugs": [
+          "kuukou",
+          "erabu",
+          "hikouki",
+          "okureru",
+          "v-omiyage"
+        ]
+      },
+      {
+        "japanese": "「お土産は何がいい？」「何も要らないから、元気で帰ってきて。」",
+        "english": "\"What would you like as a souvenir?\" \"I don't need anything, just come home safe and well.\"",
+        "vocabulary_slugs": [
+          "nani",
+          "ii",
+          "nani-mo",
+          "iru-need",
+          "genki",
+          "kaeru-v",
+          "v-omiyage"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sangyou": {
+    "example_sentences": [
+      {
+        "japanese": "この村には産業がないので、若い人が出ていってしまう。",
+        "english": "This village has no industry, so the young people end up leaving.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-mura",
+          "aru",
+          "wakai",
+          "hito",
+          "deru-v",
+          "v-sangyou"
+        ]
+      },
+      {
+        "japanese": "社会の授業で、日本の産業についてレポートを書いた。",
+        "english": "I wrote a report on Japan's industries for social studies class.",
+        "vocabulary_slugs": [
+          "shakai",
+          "jugyou",
+          "nihon",
+          "v-repooto",
+          "kaku",
+          "v-sangyou"
+        ]
+      },
+      {
+        "japanese": "ロボット産業は、これからもっと大きくなるでしょう。",
+        "english": "The robot industry will probably keep growing from here.",
+        "vocabulary_slugs": [
+          "v-robotto",
+          "v-korekara",
+          "motto",
+          "ookii",
+          "naru-become",
+          "v-sangyou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seisan": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、このカメラはもう生産していません。",
+        "english": "I'm sorry, this camera is no longer made.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "kamera",
+          "mou",
+          "v-seisan"
+        ]
+      },
+      {
+        "japanese": "台風で工場が壊れて、生産が止まってしまった。",
+        "english": "The typhoon damaged the factory, and production came to a stop.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "koujou",
+          "kowareru",
+          "tomaru",
+          "v-seisan"
+        ]
+      },
+      {
+        "japanese": "雨が少なかったため、今年はお茶の生産が減った。",
+        "english": "Because there was little rain, tea production fell this year.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "v-sukunai",
+          "kotoshi",
+          "ocha",
+          "heru-v",
+          "v-seisan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shina": {
+    "example_sentences": [
+      {
+        "japanese": "安いのに、いい品だね。どこで買ったの？",
+        "english": "It's cheap, but it's a nice piece. Where did you buy it?",
+        "vocabulary_slugs": [
+          "yasui-adj",
+          "ii",
+          "doko",
+          "kau-v",
+          "v-shina"
+        ]
+      },
+      {
+        "japanese": "お祝いの品は、もう決まりましたか。",
+        "english": "Have you decided on a gift for the celebration yet?",
+        "vocabulary_slugs": [
+          "v-oiwai",
+          "mou",
+          "kimaru",
+          "v-shina"
+        ]
+      },
+      {
+        "japanese": "祖母が大切にしていた品を、母がもらった。",
+        "english": "My mother was given something my grandmother had treasured.",
+        "vocabulary_slugs": [
+          "sobo",
+          "taisetsu",
+          "haha",
+          "morau",
+          "v-shina"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shokuhin": {
+    "example_sentences": [
+      {
+        "japanese": "冷たい食品を買ったので、急いで帰った。",
+        "english": "I'd bought some chilled food, so I hurried home.",
+        "vocabulary_slugs": [
+          "tsumetai",
+          "kau-v",
+          "isogu",
+          "kaeru-v",
+          "v-shokuhin"
+        ]
+      },
+      {
+        "japanese": "このスーパーは、夜八時になると食品が安くなる。",
+        "english": "At this supermarket, food gets cheaper at eight in the evening.",
+        "vocabulary_slugs": [
+          "kono",
+          "suupaa",
+          "yoru",
+          "hachi-v",
+          "ji-oclock",
+          "naru-become",
+          "yasui-adj",
+          "v-shokuhin"
+        ]
+      },
+      {
+        "japanese": "母は食品の会社で、新しいお菓子を考えている。",
+        "english": "My mother comes up with new sweets at a food company.",
+        "vocabulary_slugs": [
+          "haha",
+          "kaisha",
+          "atarashii-adj",
+          "okashi",
+          "kangaeru",
+          "v-shokuhin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sumaseru": {
+    "example_sentences": [
+      {
+        "japanese": "宿題を済ませてから、友達とゲームをした。",
+        "english": "I finished my homework, then played a game with a friend.",
+        "vocabulary_slugs": [
+          "shukudai",
+          "tomodachi",
+          "geemu",
+          "suru",
+          "v-sumaseru"
+        ]
+      },
+      {
+        "japanese": "出発の前に、トイレを済ませておいてね。",
+        "english": "Make sure you go to the toilet before we leave, okay?",
+        "vocabulary_slugs": [
+          "v-shuppatsu",
+          "mae",
+          "toire",
+          "v-sumaseru"
+        ]
+      },
+      {
+        "japanese": "忙しい日は、昼ご飯をパンだけで済ませます。",
+        "english": "On busy days, I make do with just bread for lunch.",
+        "vocabulary_slugs": [
+          "isogashii",
+          "hi-sun-v",
+          "hirugohan",
+          "pan",
+          "v-sumaseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sumu": {
+    "example_sentences": [
+      {
+        "japanese": "仕事が済んだら、電話してください。",
+        "english": "Please call me when you're done with work.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "denwa",
+          "v-sumu"
+        ]
+      },
+      {
+        "japanese": "お食事はもう済みましたか。",
+        "english": "Have you finished your meal?",
+        "vocabulary_slugs": [
+          "shokuji",
+          "mou",
+          "v-sumu"
+        ]
+      },
+      {
+        "japanese": "用事が早く済んだので、喫茶店で本を読んだ。",
+        "english": "My errand was over early, so I read a book at a coffee shop.",
+        "vocabulary_slugs": [
+          "youji",
+          "hayai-early",
+          "kissaten",
+          "hon",
+          "yomu",
+          "v-sumu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tejina": {
+    "example_sentences": [
+      {
+        "japanese": "叔父は手品が上手で、いつも子供たちを笑わせる。",
+        "english": "My uncle is good at magic, and he always makes the children laugh.",
+        "vocabulary_slugs": [
+          "oji",
+          "jouzu",
+          "itsumo",
+          "v-kodomotachi",
+          "warau",
+          "v-tejina"
+        ]
+      },
+      {
+        "japanese": "手品をするから、カードを一枚選んで。",
+        "english": "I'm going to do a magic trick, so pick a card.",
+        "vocabulary_slugs": [
+          "suru",
+          "v-kaado",
+          "mai-counter",
+          "erabu",
+          "v-tejina"
+        ]
+      },
+      {
+        "japanese": "「今の手品、どうやったんですか。」「それは言えません。」",
+        "english": "\"How did you do that trick just now?\" \"I can't tell you that.\"",
+        "vocabulary_slugs": [
+          "ima",
+          "dou",
+          "v-yaru",
+          "sore",
+          "iu-v",
+          "v-tejina"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsuuyaku": {
+    "example_sentences": [
+      {
+        "japanese": "英語が分からない父のために、レストランで通訳をした。",
+        "english": "I interpreted at a restaurant for my father, who doesn't understand English.",
+        "vocabulary_slugs": [
+          "eigo",
+          "wakaru",
+          "chichi",
+          "resutoran",
+          "suru",
+          "v-tsuuyaku"
+        ]
+      },
+      {
+        "japanese": "通訳の人が来るまで、会議を始めることができません。",
+        "english": "We can't start the meeting until the interpreter comes.",
+        "vocabulary_slugs": [
+          "hito",
+          "kuru-v",
+          "kaigi",
+          "hajimeru",
+          "v-tsuuyaku"
+        ]
+      },
+      {
+        "japanese": "将来は通訳になりたいので、毎日発音を練習しています。",
+        "english": "I want to be an interpreter in the future, so I practice my pronunciation every day.",
+        "vocabulary_slugs": [
+          "shourai",
+          "naru-become",
+          "mainichi",
+          "v-hatsuon",
+          "renshuu-suru",
+          "v-tsuuyaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-wake-2": {
+    "example_sentences": [
+      {
+        "japanese": "彼が会社を辞めた訳を、誰も知らない。",
+        "english": "Nobody knows why he quit the company.",
+        "vocabulary_slugs": [
+          "kare",
+          "kaisha",
+          "v-yameru-2",
+          "dare",
+          "shiru",
+          "v-wake-2"
+        ]
+      },
+      {
+        "japanese": "どうして泣いているの？訳を話して。",
+        "english": "Why are you crying? Tell me the reason.",
+        "vocabulary_slugs": [
+          "doushite",
+          "naku",
+          "hanasu-v",
+          "v-wake-2"
+        ]
+      },
+      {
+        "japanese": "訳があって、今日は早く帰らなければなりません。",
+        "english": "For a certain reason, I have to go home early today.",
+        "vocabulary_slugs": [
+          "aru",
+          "kyou",
+          "hayai-early",
+          "kaeru-v",
+          "v-wake-2"
         ]
       }
     ],
