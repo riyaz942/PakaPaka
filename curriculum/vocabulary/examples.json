@@ -10020,13 +10020,16 @@
         ]
       },
       {
-        "japanese": "叔母の髪は細くて長いです。",
-        "english": "My aunt's hair is fine and long.",
+        "japanese": "その犬は足が細いのに、走るのがとても速い。",
+        "english": "That dog has skinny legs, but it runs really fast.",
         "vocabulary_slugs": [
-          "oba",
-          "kami-hair",
+          "sono",
+          "inu",
+          "ashi-v",
           "hosoi-adj",
-          "nagai-adj"
+          "hashiru",
+          "totemo",
+          "hayai-fast"
         ]
       },
       {
@@ -10041,9 +10044,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hoteru": {
@@ -33820,15 +33823,14 @@
   "tanomu": {
     "example_sentences": [
       {
-        "japanese": "母に駅まで迎えに来てくれるように頼みました。",
-        "english": "I asked my mother to come pick me up at the station.",
+        "japanese": "部長に頼まれた仕事がまだ終わっていません。",
+        "english": "I still haven't finished the work my manager asked me to do.",
         "vocabulary_slugs": [
-          "haha",
-          "eki",
-          "mukaeru",
-          "kuru-v",
-          "kureru",
-          "tanomu"
+          "buchou",
+          "tanomu",
+          "shigoto",
+          "mada",
+          "owaru"
         ]
       },
       {
@@ -33842,21 +33844,23 @@
         ]
       },
       {
-        "japanese": "引っ越すとき、友達に荷物を運ぶのを頼みました。",
-        "english": "When I moved, I asked my friends to help carry my things.",
+        "japanese": "旅行に行く前に、猫のことを母に頼んだ。",
+        "english": "Before I went on my trip, I asked my mom to look after the cat.",
         "vocabulary_slugs": [
-          "hikkosu",
-          "tomodachi",
-          "nimotsu",
-          "hakobu",
+          "ryokou-suru",
+          "iku-v",
+          "mae",
+          "neko",
+          "koto",
+          "haha",
           "tanomu"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tanoshii": {
@@ -92392,6 +92396,747 @@
           "do-degree",
           "mae",
           "v-yokogiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-aitsu": {
+    "example_sentences": [
+      {
+        "japanese": "あいつは、まだ僕に千円を返していない。",
+        "english": "That guy still hasn't paid me back my thousand yen.",
+        "vocabulary_slugs": [
+          "v-aitsu",
+          "mada",
+          "boku",
+          "sen-v",
+          "en-money",
+          "kaesu"
+        ]
+      },
+      {
+        "japanese": "いつも授業中に寝ているのに、テストはあいつが一番だった。",
+        "english": "He's always asleep in class, but he got the top score on the test.",
+        "vocabulary_slugs": [
+          "itsumo",
+          "jugyou",
+          "v-chuu-3",
+          "neru",
+          "tesuto",
+          "v-aitsu",
+          "ichiban"
+        ]
+      },
+      {
+        "japanese": "あいつは今日も休みか。病気かもしれないね。",
+        "english": "So he's out again today? Maybe he's sick.",
+        "vocabulary_slugs": [
+          "v-aitsu",
+          "kyou",
+          "v-yasumi",
+          "byouki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-anta": {
+    "example_sentences": [
+      {
+        "japanese": "あんた、右と左で靴が違うよ。",
+        "english": "Hey, your right and left shoes don't match.",
+        "vocabulary_slugs": [
+          "v-anta",
+          "migi-v",
+          "hidari-v",
+          "kutsu",
+          "v-chigau"
+        ]
+      },
+      {
+        "japanese": "あんたが生まれた日は、雪が降っていたよ。",
+        "english": "It was snowing the day you were born.",
+        "vocabulary_slugs": [
+          "v-anta",
+          "umareru",
+          "hi-sun-v",
+          "yuki",
+          "furu-rain"
+        ]
+      },
+      {
+        "japanese": "これはあんたのケーキだから、全部食べてもいいよ。",
+        "english": "This cake is yours, so you can eat all of it.",
+        "vocabulary_slugs": [
+          "kore",
+          "v-anta",
+          "keeki",
+          "zenbu",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-baka": {
+    "example_sentences": [
+      {
+        "japanese": "兄に「ばか」と言われて、妹が泣いている。",
+        "english": "My little sister is crying because our older brother called her an idiot.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-baka",
+          "iu-v",
+          "imouto",
+          "naku"
+        ]
+      },
+      {
+        "japanese": "夜中にラーメンを三杯も食べた。僕はばかだ。",
+        "english": "I ate three whole bowls of ramen in the middle of the night. I'm an idiot.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "raamen",
+          "san-v",
+          "hai-counter",
+          "taberu",
+          "boku",
+          "v-baka"
+        ]
+      },
+      {
+        "japanese": "ばか！それは砂糖じゃないよ。塩だよ。",
+        "english": "You idiot! That's not sugar. It's salt.",
+        "vocabulary_slugs": [
+          "v-baka",
+          "sore",
+          "satou",
+          "shio"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hen": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、この辺に郵便局はありますか。",
+        "english": "Excuse me, is there a post office around here?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "v-hen",
+          "yuubinkyoku",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "お腹のどの辺が痛いですか。",
+        "english": "Whereabouts in your stomach does it hurt?",
+        "vocabulary_slugs": [
+          "onaka",
+          "dono",
+          "v-hen",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "この辺は車が多いから、気をつけてね。",
+        "english": "There are a lot of cars around here, so be careful, okay?",
+        "vocabulary_slugs": [
+          "kono",
+          "v-hen",
+          "kuruma",
+          "ooi",
+          "v-kiwotsukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koitsu": {
+    "example_sentences": [
+      {
+        "japanese": "こいつとは小学校からの友達だ。",
+        "english": "This guy and I have been friends since elementary school.",
+        "vocabulary_slugs": [
+          "v-koitsu",
+          "v-shougakkou",
+          "tomodachi"
+        ]
+      },
+      {
+        "japanese": "こいつ、また僕の靴下で遊んでいる！",
+        "english": "This little guy is playing with my socks again!",
+        "vocabulary_slugs": [
+          "v-koitsu",
+          "mata",
+          "boku",
+          "kutsushita",
+          "asobu"
+        ]
+      },
+      {
+        "japanese": "僕の車は古い。寒い朝、こいつはなかなか動かない。",
+        "english": "My car is old. On cold mornings, this guy just won't start.",
+        "vocabulary_slugs": [
+          "boku",
+          "kuruma",
+          "furui-adj",
+          "samui",
+          "asa",
+          "v-koitsu",
+          "v-nakanaka",
+          "ugoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuso": {
+    "example_sentences": [
+      {
+        "japanese": "くそ、あと一分でバスに乗れたのに！",
+        "english": "Damn, one more minute and I could have caught the bus!",
+        "vocabulary_slugs": [
+          "v-kuso",
+          "v-ato",
+          "ichi-v",
+          "fun",
+          "basu",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "くそ、またパソコンが止まった。",
+        "english": "Damn, the computer froze again.",
+        "vocabulary_slugs": [
+          "v-kuso",
+          "mata",
+          "pasokon",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "くそ、鍵を部屋の中に忘れた。",
+        "english": "Damn, I left my key inside the room.",
+        "vocabulary_slugs": [
+          "v-kuso",
+          "kagi",
+          "heya",
+          "naka",
+          "wasureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuu": {
+    "example_sentences": [
+      {
+        "japanese": "兄は一人で卵を十個も食った。",
+        "english": "My older brother ate ten eggs all by himself.",
+        "vocabulary_slugs": [
+          "ani",
+          "hitori-de",
+          "tamago",
+          "juu-v",
+          "ko-counter",
+          "v-kuu"
+        ]
+      },
+      {
+        "japanese": "今夜、一緒にすしを食いに行かない？",
+        "english": "Want to go eat sushi together tonight?",
+        "vocabulary_slugs": [
+          "v-konya",
+          "v-issho",
+          "sushi",
+          "v-kuu",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "今日は忙しかったから、まだ何も食っていない。",
+        "english": "I was busy today, so I haven't eaten anything yet.",
+        "vocabulary_slugs": [
+          "kyou",
+          "isogashii",
+          "mada",
+          "nani-mo",
+          "v-kuu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-maji": {
+    "example_sentences": [
+      {
+        "japanese": "えっ、まじ？明日は学校が休みなの？",
+        "english": "Huh, seriously? There's no school tomorrow?",
+        "vocabulary_slugs": [
+          "v-e-2",
+          "v-maji",
+          "ashita",
+          "gakkou-v",
+          "v-yasumi"
+        ]
+      },
+      {
+        "japanese": "このカレー、まじで辛い！水をください。",
+        "english": "This curry is seriously spicy! Water, please.",
+        "vocabulary_slugs": [
+          "kono",
+          "karee",
+          "v-maji",
+          "karai",
+          "mizu",
+          "v-kudasai"
+        ]
+      },
+      {
+        "japanese": "今日は一日中働いたから、まじで疲れた。",
+        "english": "I worked all day today, so I'm seriously tired.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-ichinichijuu",
+          "hataraku",
+          "v-maji",
+          "v-tsukareru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mon": {
+    "example_sentences": [
+      {
+        "japanese": "三時に大学の門の前で会いましょう。",
+        "english": "Let's meet in front of the university gate at three.",
+        "vocabulary_slugs": [
+          "san-v",
+          "ji-oclock",
+          "daigaku",
+          "v-mon",
+          "mae",
+          "au"
+        ]
+      },
+      {
+        "japanese": "うちの猫は、よく門の上から外を見ている。",
+        "english": "Our cat often watches the street from on top of the gate.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "yoku",
+          "v-mon",
+          "ue",
+          "soto",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "学校の門が閉まる前に着くように、駅から走った。",
+        "english": "I ran from the station so I'd get there before the school gate closed.",
+        "vocabulary_slugs": [
+          "gakkou-v",
+          "v-mon",
+          "v-shimaru",
+          "mae",
+          "v-tsuku-2",
+          "eki",
+          "hashiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oi-2": {
+    "example_sentences": [
+      {
+        "japanese": "おい、もう八時だよ。早く起きて。",
+        "english": "Hey, it's already eight. Hurry and get up.",
+        "vocabulary_slugs": [
+          "v-oi-2",
+          "mou",
+          "hachi-v",
+          "ji-oclock",
+          "hayai-early",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "おい、僕のビールを飲んだのは誰だ。",
+        "english": "Hey, who drank my beer?",
+        "vocabulary_slugs": [
+          "v-oi-2",
+          "boku",
+          "biiru",
+          "nomu-v",
+          "dare"
+        ]
+      },
+      {
+        "japanese": "おい、そこの君！この川で泳いではいけないよ。",
+        "english": "Hey, you there! You can't swim in this river.",
+        "vocabulary_slugs": [
+          "v-oi-2",
+          "soko",
+          "kimi",
+          "kono",
+          "kawa-v",
+          "oyogu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omae": {
+    "example_sentences": [
+      {
+        "japanese": "お前、顔が真っ赤だよ。熱があるの？",
+        "english": "Hey, your face is bright red. Do you have a fever?",
+        "vocabulary_slugs": [
+          "v-omae",
+          "kao",
+          "v-makka",
+          "netsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "お前が作ったハンバーグ、本当にうまいね。",
+        "english": "The hamburger steak you made is really good.",
+        "vocabulary_slugs": [
+          "v-omae",
+          "tsukuru",
+          "v-hanbaagu",
+          "hontou-ni",
+          "v-umai"
+        ]
+      },
+      {
+        "japanese": "お前が困っているなら、僕も一緒に考えるよ。",
+        "english": "If you're in trouble, I'll help you think it through.",
+        "vocabulary_slugs": [
+          "v-omae",
+          "komaru",
+          "boku",
+          "v-issho",
+          "kangaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-omaetachi": {
+    "example_sentences": [
+      {
+        "japanese": "お前たち、宿題はもう終わったの？",
+        "english": "Have you kids finished your homework yet?",
+        "vocabulary_slugs": [
+          "v-omaetachi",
+          "shukudai",
+          "mou",
+          "owaru"
+        ]
+      },
+      {
+        "japanese": "お前たちに大事な話があるから、ここに座って。",
+        "english": "I have something important to tell you all, so sit down here.",
+        "vocabulary_slugs": [
+          "v-omaetachi",
+          "v-daiji",
+          "hanashi",
+          "aru",
+          "koko",
+          "suwaru"
+        ]
+      },
+      {
+        "japanese": "お前たちなら、きっといい歌が作れるはずだ。",
+        "english": "If it's you guys, I'm sure you can write a good song.",
+        "vocabulary_slugs": [
+          "v-omaetachi",
+          "kitto",
+          "ii",
+          "uta",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ra": {
+    "example_sentences": [
+      {
+        "japanese": "公園から子供らの声が聞こえる。",
+        "english": "I can hear the children's voices from the park.",
+        "vocabulary_slugs": [
+          "kouen",
+          "kodomo-v",
+          "v-ra",
+          "koe",
+          "kikoeru"
+        ]
+      },
+      {
+        "japanese": "社長ら五人が、今朝アメリカに着きました。",
+        "english": "The company president and four others arrived in America this morning.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-ra",
+          "go-v",
+          "nin-counter",
+          "v-konchou",
+          "v-amerika",
+          "v-tsuku-2"
+        ]
+      },
+      {
+        "japanese": "彼女らは毎週土曜日にテニスをしている。",
+        "english": "Those women play tennis every Saturday.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-ra",
+          "maishuu",
+          "doyoubi",
+          "tenisu",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sho": {
+    "example_sentences": [
+      {
+        "japanese": "父は小さな作業所で椅子を作っている。",
+        "english": "My father makes chairs in a small workshop.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-chiisana",
+          "v-sagyou",
+          "v-sho",
+          "isu",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "作業所の中は暑いから、水をたくさん飲んでください。",
+        "english": "It's hot inside the workshop, so please drink plenty of water.",
+        "vocabulary_slugs": [
+          "v-sagyou",
+          "v-sho",
+          "naka",
+          "atsui-hot",
+          "mizu",
+          "takusan",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "新しい作業所は、駅から歩いて五分です。",
+        "english": "The new workshop is a five-minute walk from the station.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "v-sagyou",
+          "v-sho",
+          "eki",
+          "aruku",
+          "go-v",
+          "fun"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-soitsu": {
+    "example_sentences": [
+      {
+        "japanese": "そいつは誰？君の新しい友達？",
+        "english": "Who's that guy? Your new friend?",
+        "vocabulary_slugs": [
+          "v-soitsu",
+          "dare",
+          "kimi",
+          "atarashii-adj",
+          "tomodachi"
+        ]
+      },
+      {
+        "japanese": "知らない男から電話が来た。そいつは僕の名前を知っていた。",
+        "english": "I got a call from a man I don't know. The guy knew my name.",
+        "vocabulary_slugs": [
+          "shiru",
+          "v-otoko",
+          "denwa",
+          "kuru-v",
+          "v-soitsu",
+          "boku",
+          "namae"
+        ]
+      },
+      {
+        "japanese": "そいつは重いから、一人で運ばないでください。",
+        "english": "That one's heavy, so please don't carry it by yourself.",
+        "vocabulary_slugs": [
+          "v-soitsu",
+          "omoi",
+          "hitori-de",
+          "hakobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sugi": {
+    "example_sentences": [
+      {
+        "japanese": "五時過ぎから雨が降るそうです。",
+        "english": "I hear it's going to rain from a little after five.",
+        "vocabulary_slugs": [
+          "go-v",
+          "ji-oclock",
+          "v-sugi",
+          "ame-v",
+          "furu-rain"
+        ]
+      },
+      {
+        "japanese": "もう十二時過ぎだから、テレビを消してね。",
+        "english": "It's already past twelve, so turn off the TV, okay?",
+        "vocabulary_slugs": [
+          "mou",
+          "juu-v",
+          "ni-v",
+          "ji-oclock",
+          "v-sugi",
+          "terebi",
+          "kesu"
+        ]
+      },
+      {
+        "japanese": "父が家に帰ったのは、九時過ぎでした。",
+        "english": "It was past nine when my father got home.",
+        "vocabulary_slugs": [
+          "chichi",
+          "ie",
+          "kaeru-v",
+          "kyuu-v",
+          "ji-oclock",
+          "v-sugi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yatsu": {
+    "example_sentences": [
+      {
+        "japanese": "このシャツ、もっと大きいやつはありますか。",
+        "english": "Do you have a bigger one of this shirt?",
+        "vocabulary_slugs": [
+          "kono",
+          "shatsu",
+          "motto",
+          "ookii",
+          "v-yatsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "クラスに、魚の名前を百も言えるやつがいる。",
+        "english": "There's a guy in my class who can name a hundred fish.",
+        "vocabulary_slugs": [
+          "v-kurasu",
+          "sakana",
+          "namae",
+          "hyaku-v",
+          "iu-v",
+          "v-yatsu",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "暑いから、何か冷たいやつを飲みたい。",
+        "english": "It's hot, so I want to drink something cold.",
+        "vocabulary_slugs": [
+          "atsui-hot",
+          "v-nanika",
+          "tsumetai",
+          "v-yatsu",
+          "nomu-v"
         ]
       }
     ],
