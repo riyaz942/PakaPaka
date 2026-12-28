@@ -951,6 +951,14 @@ def validate_radical(slug, draft, ctx=None, enforce_readability=False):
     return errors
 
 
+def redundant_identity_error(text):
+    """Catch the circular sentence previously supplied as a worked example."""
+    if "are exactly the same, so they mean the same thing" in " ".join(text.lower().split()):
+        return ("meaning_mnemonic repeats the same claim twice. Connect the two tagged meanings "
+                "once and show how the word is used. Keep any good reading hook and description.")
+    return None
+
+
 def validate_vocab(slug, draft, ctx=None, enforce_readability=False):
     ctx = ctx or mnemonic_context.vocab_context(slug)
     errors = []
@@ -1024,6 +1032,8 @@ def validate_vocab(slug, draft, ctx=None, enforce_readability=False):
         else:
             meaning_bounds = VOCAB_MEANING_FRESH_BOUNDS
         max_sentences = VOCAB_MEANING_MAX_SENTENCES
+        if problem := redundant_identity_error(meaning_text):
+            errors.append(problem)
     meaning_tag_errors = _field_errors(
         "vocab", "meaning_mnemonic", meaning_text,
         enforce_readability=enforce_readability, bounds=meaning_bounds,

@@ -215,6 +215,13 @@ class LaneTest(unittest.TestCase):
         self.assertEqual(gm._split_custom_id("level-06--kanji--pain--attempt2"),
                          (6, "kanji", "pain", 2))
 
+    def test_new_word_rejects_the_redundant_identity_template(self):
+        draft = {"meaning_mnemonic": 'The <kanji form="並">line up</kanji> kanji and the '
+                 '<vocabulary form="並ぶ">to line up</vocabulary> word are exactly the same, so they mean the same thing.'}
+        errors = validate_draft("vocab", "v-narabu", draft, enforce_readability=True)
+        self.assertTrue(any("repeats the same claim" in e for e in errors), errors)
+        self.assertFalse(any("repeats the same claim" in e for e in validate_draft("vocab", "v-narabu", draft)))
+
     def test_gate_accepts_a_valid_fresh_kanji_draft(self):
         self.assertEqual(validate_draft("kanji", "pain", PAIN_DRAFT, enforce_readability=True), [])
 

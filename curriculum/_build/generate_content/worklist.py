@@ -22,7 +22,7 @@ sys.path[:0] = [p for p in (str(BUILD), str(BUILD / "import")) if p not in sys.p
 import generate  # noqa: E402
 from generate_content import check_grammar_pool, context, reviews  # noqa: E402
 from generate_content.validate_examples import split_set  # noqa: E402
-from generate_content.validate_mnemonics import grammar_example_violations  # noqa: E402
+from generate_content.validate_mnemonics import grammar_example_violations, redundant_identity_error  # noqa: E402
 from reports import content_marks as cm  # noqa: E402
 
 #: lane -> the kind of its items. "note" is hand work on a word: a counting table, or a reading note that points to a later word.
@@ -93,6 +93,12 @@ def open_items(lane, levels) -> dict:
                 why = [f"a word above the level: {v}" for v in grammar_example_violations(slug, entry["mnemonic_text"])]
             else:
                 why = _marked(marks, f"{kind}:{slug}", cm.STORY_MARKS)
+                # An interrupted run can leave a draft written with the old prompt.
+                # Preserve existing reviews. Only repair drafts still awaiting review.
+                if (lane == "vocab" and reviews.stated(lane, entry) == "draft"
+                        and (problem := redundant_identity_error(entry["meaning_mnemonic"]))
+                        and not reviews.ai_read(lane, slug, entry) and not reviews.human_read(lane, slug, entry)):
+                    why.append(problem)
         elif lane == "examples":
             if not entry.get("example_sentences"):
                 why = ["no examples"]

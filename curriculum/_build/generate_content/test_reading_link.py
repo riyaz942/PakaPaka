@@ -266,6 +266,15 @@ class IdentityNoteTest(unittest.TestCase):
         self.assertIn("> " + ctx["identical_radical"]["image"], note)
         self.assertIn("continues the radical's own image", note)
 
+    def test_identity_note_shows_the_tags_without_a_sentence_to_copy(self):
+        from generate_content import mnemonic_context as mc
+        comp = dict(char="並", meaning_synonyms=["line up"], meaning="line up",
+                    meaning_mnemonic="The goats line up.")
+        note = mc.format_vocab_identity(comp, "to line up", "並ぶ")
+        self.assertNotIn("so they mean the same thing", note)
+        self.assertIn('<kanji form="並">line up</kanji>', note)
+        self.assertIn('<vocabulary form="並ぶ">to line up</vocabulary>', note)
+
     def test_identity_word_note_quotes_the_kanji_story(self):
         from generate_content import mnemonic_context as mc
         ctx = mc.vocab_context("watashi")

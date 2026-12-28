@@ -67,6 +67,9 @@ this word's own slug).
   fine: 食べました exemplifies 食べる).
 - Short, everyday, concrete — one situation per sentence, ≤ 40 characters of
   Japanese. Vary the situations and the grammatical shape across the three.
+- Let the situation guide how people speak. When the learner knows both styles,
+  mix polite speech in public or with strangers and plain speech between friends
+  or in a diary. Keep each speaker consistent. Use only endings on the lists.
 - Show the word doing its real job: if it is a verb, use it with a natural
   object or place; if a noun, in a scene where it matters; if an adjective,
   describing something a beginner would actually describe.

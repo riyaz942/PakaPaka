@@ -36,6 +36,16 @@ class WorklistTest(unittest.TestCase):
             with self.subTest(reason=reason):
                 self.assertEqual([r.split(":")[0] for r in got], [reason] if reason else [])
 
+    def test_only_unreviewed_word_drafts_reopen_for_redundant_wording(self):
+        lane, slug = "vocab", "watashi"
+        self.now[lane][slug] = {"meaning_mnemonic": "They are exactly the same, so they mean the same thing.",
+                                "_meta": {"review_status": "draft"}}
+        level = worklist.level_of(lane, slug)
+        self.assertTrue(any("repeats the same claim" in e for e in self.why(lane, slug, level)))
+        for who in ("ai", "human"):
+            self.reads(who, lane, slug, errors=[])
+            self.assertFalse(any("repeats the same claim" in e for e in self.why(lane, slug, level)))
+
     def test_an_error_of_the_review_opens_the_item_until_the_text_changes(self):
         self.now["radical"]["hito"], level = story(), worklist.level_of("radical", "hito")
         self.reads("ai", "radical", "hito", errors=[{"code": "M", "quote": "x", "fix": "y"}])
