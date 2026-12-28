@@ -313482,7 +313482,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -313517,44 +313517,56 @@
           "furigana": "明日[あした]は十[じゅう]時[じ]に、映[えい]画[が]館[かん]の入[いり]口[ぐち]で待[ま]ち合[あ]わせましょう。"
         },
         {
-          "japanese": "七時に友達と待ち合わせているので、お先に帰ります。",
-          "english": "I'm meeting a friend at seven, so I'll head home before you.",
+          "japanese": "祖父とは、いつも公園の大きい木の下で待ち合わせる。",
+          "english": "My grandfather and I always meet up under the big tree in the park.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "v-machiawaseru",
-            "nana-v",
-            "ji-oclock",
-            "tomodachi",
-            "v-osakini",
-            "kaeru-v"
+            "sofu",
+            "itsumo",
+            "kouen",
+            "ookii",
+            "ki-tree-v",
+            "shita-v",
+            "v-machiawaseru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tomodachi",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "sofu",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "itsumo",
+              "start": 5,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "kouen",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "ookii",
+              "start": 11,
+              "end": 14
+            },
+            {
+              "vocabulary_slug": "ki-tree-v",
+              "start": 14,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "shita-v",
+              "start": 16,
+              "end": 17
             },
             {
               "vocabulary_slug": "v-machiawaseru",
-              "start": 6,
-              "end": 12,
-              "surface_form": "待ち合わせて",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "v-osakini",
-              "start": 17,
-              "end": 20
-            },
-            {
-              "vocabulary_slug": "kaeru-v",
-              "start": 20,
-              "end": 24,
-              "surface_form": "帰ります",
-              "inflection": "masu"
+              "start": 18,
+              "end": 24
             }
           ],
-          "furigana": "七[しち]時[じ]に友[とも]達[だち]と待[ま]ち合[あ]わせているので、お先[さき]に帰[かえ]ります。"
+          "furigana": "祖[そ]父[ふ]とは、いつも公[こう]園[えん]の大[おお]きい木[き]の下[した]で待[ま]ち合[あ]わせる。"
         },
         {
           "japanese": "北の出口で待ち合わせたのに、彼はずっと南の出口にいた。",
@@ -318761,7 +318773,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -318808,46 +318820,42 @@
           "furigana": "この魚[さかな]は、大[おお]きくなってから性[せい]が変[か]わるそうだ。"
         },
         {
-          "japanese": "名前だけでは、その人の性は分かりません。",
-          "english": "You can't tell a person's gender from their name alone.",
+          "japanese": "子供に性のことを聞かれたら、どう答えますか。",
+          "english": "If your child asked you about sex, how would you answer?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "namae",
-            "sono",
-            "hito",
+            "kodomo-v",
             "v-sei-7",
-            "wakaru"
+            "koto",
+            "dou",
+            "kiku-v",
+            "kotaeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "namae",
+              "vocabulary_slug": "kodomo-v",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "sono",
-              "start": 7,
-              "end": 9
-            },
-            {
-              "vocabulary_slug": "hito",
-              "start": 9,
-              "end": 10
-            },
-            {
               "vocabulary_slug": "v-sei-7",
-              "start": 11,
-              "end": 12
+              "start": 3,
+              "end": 4
             },
             {
-              "vocabulary_slug": "wakaru",
-              "start": 13,
-              "end": 19,
-              "surface_form": "分かりません",
+              "vocabulary_slug": "dou",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "kotaeru",
+              "start": 16,
+              "end": 20,
+              "surface_form": "答えます",
               "inflection": "masu"
             }
           ],
-          "furigana": "名[な]前[まえ]だけでは、その人[ひと]の性[せい]は分[わ]かりません。"
+          "furigana": "子[こ]供[ども]に性[せい]のことを聞[き]かれたら、どう答[こた]えますか。"
         },
         {
           "japanese": "高校の授業で、性の話を真面目に聞いた。",
@@ -319064,7 +319072,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -319108,66 +319116,58 @@
           "furigana": "塩[しお]には水[すい]分[ぶん]を吸[す]う性[せい]質[しつ]がある。"
         },
         {
-          "japanese": "姉は明るい性質だから、転校してもすぐ友達ができた。",
-          "english": "My sister has a cheerful nature, so even after changing schools she made friends right away.",
+          "japanese": "この布は熱に弱い性質があるので、火の近くに置かないでください。",
+          "english": "This fabric is sensitive to heat, so please don't leave it near a flame.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "ane",
-            "akarui",
+            "v-nuno",
+            "netsu",
+            "yowai",
             "v-seishitsu",
-            "v-tenkou-2",
-            "suru",
-            "sugu",
-            "tomodachi",
-            "dekiru"
+            "v-hi",
+            "chikaku",
+            "oku"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ane",
-              "start": 0,
-              "end": 1
+              "vocabulary_slug": "v-nuno",
+              "start": 2,
+              "end": 3
             },
             {
-              "vocabulary_slug": "akarui",
-              "start": 2,
+              "vocabulary_slug": "netsu",
+              "start": 4,
               "end": 5
             },
             {
+              "vocabulary_slug": "yowai",
+              "start": 6,
+              "end": 8
+            },
+            {
               "vocabulary_slug": "v-seishitsu",
-              "start": 5,
-              "end": 7
+              "start": 8,
+              "end": 10
             },
             {
-              "vocabulary_slug": "v-tenkou-2",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "suru",
-              "start": 13,
-              "end": 15,
-              "surface_form": "して",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "sugu",
+              "vocabulary_slug": "v-hi",
               "start": 16,
-              "end": 18
+              "end": 17
             },
             {
-              "vocabulary_slug": "tomodachi",
+              "vocabulary_slug": "chikaku",
               "start": 18,
               "end": 20
             },
             {
-              "vocabulary_slug": "dekiru",
+              "vocabulary_slug": "oku",
               "start": 21,
-              "end": 24,
-              "surface_form": "できた",
-              "inflection": "ta"
+              "end": 26,
+              "surface_form": "置かないで",
+              "inflection": "nai"
             }
           ],
-          "furigana": "姉[あね]は明[あか]るい性[せい]質[しつ]だから、転[てん]校[こう]してもすぐ友[とも]達[だち]ができた。"
+          "furigana": "この布[ぬの]は熱[ねつ]に弱[よわ]い性[せい]質[しつ]があるので、火[ひ]の近[ちか]くに置[お]かないでください。"
         },
         {
           "japanese": "この二つの問題は性質が違うので、分けて考えましょう。",
@@ -324131,7 +324131,7 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -324195,54 +324195,44 @@
           "furigana": "隣[となり]の喫[きっ]茶[さ]店[てん]が急[きゅう]に閉[し]まった。きっと何[なに]か事[じ]情[じょう]があるのだろう。"
         },
         {
-          "japanese": "事情を話すと、店員さんは切符を取り替えてくれた。",
-          "english": "When I explained the situation, the clerk swapped my ticket.",
+          "japanese": "家の事情で、来月から大学を休むことになった。",
+          "english": "Because of family circumstances, I'll be taking time off from university starting next month.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "ie",
             "jijou",
-            "hanasu-v",
-            "ten-in",
-            "kippu",
-            "torikaeru",
-            "kureru"
+            "raigetsu",
+            "daigaku",
+            "yasumu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "jijou",
+              "vocabulary_slug": "ie",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "hanasu-v",
-              "start": 3,
-              "end": 5
+              "vocabulary_slug": "jijou",
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "ten-in",
-              "start": 7,
-              "end": 9
+              "vocabulary_slug": "raigetsu",
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "kippu",
-              "start": 12,
-              "end": 14
+              "vocabulary_slug": "daigaku",
+              "start": 10,
+              "end": 12
             },
             {
-              "vocabulary_slug": "torikaeru",
-              "start": 15,
-              "end": 20,
-              "surface_form": "取り替えて",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "kureru",
-              "start": 20,
-              "end": 23,
-              "surface_form": "くれた",
-              "inflection": "ta"
+              "vocabulary_slug": "yasumu",
+              "start": 13,
+              "end": 15
             }
           ],
-          "furigana": "事[じ]情[じょう]を話[はな]すと、店[てん]員[いん]さんは切[きっ]符[ぷ]を取[と]り替[か]えてくれた。"
+          "furigana": "家[いえ]の事[じ]情[じょう]で、来[らい]月[げつ]から大[だい]学[がく]を休[やす]むことになった。"
         },
         {
           "japanese": "彼が遅れた事情は、まだ誰も知らない。",
@@ -325378,7 +325368,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -325430,52 +325420,62 @@
           "furigana": "彼[かの]女[じょ]は新[しん]人[じん]なのに、仕[し]事[ごと]のやり方[かた]をよく心[こころ]得[え]ている。"
         },
         {
-          "japanese": "うちの猫は、誰が食べ物をくれるか心得ている。",
-          "english": "Our cat knows exactly who hands out the food.",
+          "japanese": "電車の中で大きい声を出してはいけないと、三歳の娘も心得ている。",
+          "english": "Even my three-year-old daughter knows you mustn't be loud on the train.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "uchi",
-            "neko",
-            "dare",
-            "tabemono",
-            "kureru",
+            "densha",
+            "naka",
+            "ookii",
+            "koe",
+            "dasu",
+            "san-v",
+            "sai-age",
+            "musume",
             "v-kokoroeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "uchi",
+              "vocabulary_slug": "densha",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "neko",
+              "vocabulary_slug": "naka",
               "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "dare",
-              "start": 6,
-              "end": 7
+              "vocabulary_slug": "ookii",
+              "start": 5,
+              "end": 8
             },
             {
-              "vocabulary_slug": "tabemono",
+              "vocabulary_slug": "koe",
               "start": 8,
-              "end": 11
+              "end": 9
             },
             {
-              "vocabulary_slug": "kureru",
-              "start": 12,
-              "end": 15
+              "vocabulary_slug": "dasu",
+              "start": 10,
+              "end": 13,
+              "surface_form": "出して",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "musume",
+              "start": 23,
+              "end": 24
             },
             {
               "vocabulary_slug": "v-kokoroeru",
-              "start": 16,
-              "end": 19,
+              "start": 25,
+              "end": 28,
               "surface_form": "心得て",
               "inflection": "te"
             }
           ],
-          "furigana": "うちの猫[ねこ]は、誰[だれ]が食[た]べ物[もの]をくれるか心[こころ]得[え]ている。"
+          "furigana": "電[でん]車[しゃ]の中[なか]で大[おお]きい声[こえ]を出[だ]してはいけないと、三[さん]歳[さい]の娘[むすめ]も心[こころ]得[え]ている。"
         },
         {
           "japanese": "「大使が着く前に、会場を掃除してください。」「はい、心得ました。」",
@@ -327863,46 +327863,77 @@
       "_meta": {
         "generator_model": "claude-sonnet-5",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "この若い女優には、映画会社も期待しているらしい。",
-          "english": "Apparently the film company has high hopes for this young actress too.",
+          "japanese": "私の料理には、あまり期待しないでください。",
+          "english": "Please don't expect too much from my cooking.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kono",
-            "wakai",
-            "v-joyuu",
-            "eiga",
-            "kaisha",
+            "watashi",
+            "ryouri",
+            "amari",
             "kitaisuru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "watashi",
               "start": 0,
-              "end": 2
+              "end": 1
             },
             {
-              "vocabulary_slug": "wakai",
+              "vocabulary_slug": "ryouri",
               "start": 2,
               "end": 4
             },
             {
-              "vocabulary_slug": "v-joyuu",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "amari",
+              "start": 7,
+              "end": 10
             },
             {
-              "vocabulary_slug": "eiga",
+              "vocabulary_slug": "kitaisuru",
+              "start": 10,
+              "end": 16,
+              "surface_form": "期待しないで",
+              "inflection": "nai"
+            }
+          ],
+          "furigana": "私[わたし]の料[りょう]理[り]には、あまり期[き]待[たい]しないでください。"
+        },
+        {
+          "japanese": "両親は、兄が医者になることを期待している。",
+          "english": "My parents are hoping my older brother will become a doctor.",
+          "sort_order": 1,
+          "vocabulary_slugs": [
+            "v-ryoushin",
+            "ani",
+            "isha",
+            "naru-become",
+            "koto",
+            "kitaisuru"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "v-ryoushin",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "ani",
+              "start": 4,
+              "end": 5
+            },
+            {
+              "vocabulary_slug": "isha",
+              "start": 6,
+              "end": 8
+            },
+            {
+              "vocabulary_slug": "naru-become",
               "start": 9,
               "end": 11
-            },
-            {
-              "vocabulary_slug": "kaisha",
-              "start": 11,
-              "end": 13
             },
             {
               "vocabulary_slug": "kitaisuru",
@@ -327912,44 +327943,7 @@
               "inflection": "te"
             }
           ],
-          "furigana": "この若[わか]い女[じょ]優[ゆう]には、映[えい]画[が]会[がい]社[しゃ]も期[き]待[たい]しているらしい。"
-        },
-        {
-          "japanese": "みんなが期待する旅行だったのに、毎日雨でした。",
-          "english": "Everyone was looking forward to the trip, but it rained every day.",
-          "sort_order": 1,
-          "vocabulary_slugs": [
-            "minna",
-            "kitaisuru",
-            "ryokou-suru",
-            "mainichi",
-            "ame-v"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "minna",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "kitaisuru",
-              "start": 4,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "ryokou-suru",
-              "start": 8,
-              "end": 10,
-              "surface_form": "旅行",
-              "inflection": "stem"
-            },
-            {
-              "vocabulary_slug": "mainichi",
-              "start": 16,
-              "end": 18
-            }
-          ],
-          "furigana": "みんなが期[き]待[たい]する旅[りょ]行[こう]だったのに、毎[まい]日[にち]雨[あめ]でした。"
+          "furigana": "両[りょう]親[しん]は、兄[あに]が医[い]者[しゃ]になることを期[き]待[たい]している。"
         },
         {
           "japanese": "誕生日のプレゼント、期待していてね。もう買ってあるから。",
