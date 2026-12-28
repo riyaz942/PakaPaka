@@ -26239,5 +26239,93 @@
       "prompt_version": "6",
       "review_status": "draft"
     }
+  },
+  "v-bunshou": {
+    "meaning_mnemonic": "Join one <kanji form=\"文\">sentence</kanji> to the next until they fill a <kanji form=\"章\">chapter</kanji>, and you have a piece of <vocabulary form=\"文章\">writing</vocabulary>.",
+    "description": "This is the finished text that people read. It does not mean handwriting or the act of writing.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-haizara": {
+    "meaning_mnemonic": "Most plates get a helping of food. A <kanji form=\"皿\">dish</kanji> that only ever gets a helping of <kanji form=\"灰\">ash</kanji> is an <vocabulary form=\"灰皿\">ashtray</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-hiku": {
+    "meaning_mnemonic": "One finger sends a <kanji form=\"弾\">bullet</kanji> flying, and one finger on a string or a key sends out a note. Making that note is what it means <vocabulary form=\"弾く\">to play (a stringed or keyboard instrument)</vocabulary>.",
+    "reading_mnemonic": "The archer who was tired of the bow puts its string on a guitar, which also needs only one finger. A loud <reading>hiccup</reading>, <reading>ひく</reading>, escapes each time the archer begins <vocabulary form=\"弾く\">to play (a stringed or keyboard instrument)</vocabulary>.",
+    "description": "Use this for instruments with strings or keys, such as the guitar, violin and piano. Wind instruments and drums take other verbs.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-kabin": {
+    "meaning_mnemonic": "Put a <kanji form=\"花\">flower</kanji> in an empty <kanji form=\"瓶\">bottle</kanji>, and nobody will drink from it again. It is a <vocabulary form=\"花瓶\">vase</vocabulary> now.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-koucha": {
+    "meaning_mnemonic": "English looks at the dark leaves, but Japanese looks into the cup, where the <kanji form=\"茶\">tea</kanji> is <kanji form=\"紅\">crimson</kanji>. That red drink is what English calls <vocabulary form=\"紅茶\">black tea</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-ofuro": {
+    "meaning_mnemonic": "The colder the <kanji form=\"風\">wind</kanji> outside, the longer you yawn in the hot water of the <kanji form=\"呂\">bath</kanji>. Getting warm again after that wind is what a <vocabulary form=\"お風呂\">bath</vocabulary> is for.",
+    "description": "The お at the front is a polite prefix, but in daily speech almost everyone keeps it. In Japanese you enter a bath; you do not take one.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-ryuugakusei": {
+    "meaning_mnemonic": "Someone who will <kanji form=\"留\">stay</kanji> in another country to <kanji form=\"学\">study</kanji> has to move their whole <kanji form=\"生\">life</kanji> there. That person is an <vocabulary form=\"留学生\">international student</vocabulary>.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-saku-3": {
+    "meaning_mnemonic": "Flowers <kanji form=\"咲\">blossom</kanji> without anyone's help. This verb keeps that idea, so the flower itself is the one that starts <vocabulary form=\"咲く\">to bloom</vocabulary>.",
+    "reading_mnemonic": "Sho the tiny magician hides the shut bud under a <reading>sack</reading> and shouts <reading>さく</reading>. He lifts it with his white gloves, but the warm morning came first and the flower had begun <vocabulary form=\"咲く\">to bloom</vocabulary> by itself.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-sei-5": {
+    "meaning_mnemonic": "Stand with your <kanji form=\"背\">back</kanji> against a wall and mark the top of your head. The length of that straight back and legs is your <vocabulary form=\"背\">height</vocabulary>.",
+    "reading_mnemonic": "<reading>Sei</reading> the star student faces the moon and keeps a very straight back, even when the north wind hits it. Sei shouts <reading>せい</reading> into the wind to report one more centimetre of <vocabulary form=\"背\">height</vocabulary>.",
+    "description": "Japanese does not call a person tall or short directly. It says that the person's height is high or low, and this is the word for height in that phrase.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
+  },
+  "v-to": {
+    "meaning_mnemonic": "You know this character as the <kanji form=\"戸\">door</kanji> that counts houses. Used alone as a word, it counts nothing and is just the <vocabulary form=\"戸\">door</vocabulary>, often one that slides.",
+    "reading_mnemonic": "Every house has a front one, so <reading>Toto</reading> the turtle visits them all with samples on his shell. He knocks once, <reading>と</reading>, and the old <vocabulary form=\"戸\">door</vocabulary> falls flat, so he sells a new one.",
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "6",
+      "review_status": "draft"
+    }
   }
 }
