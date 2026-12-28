@@ -16653,20 +16653,23 @@
         ]
       },
       {
-        "japanese": "恋人と湖の近くを散歩したいです。",
-        "english": "I want to take a walk by the lake with my partner.",
+        "japanese": "恋人の両親に初めて会うので、新しい服を買いました。",
+        "english": "I'm meeting my partner's parents for the first time, so I bought new clothes.",
         "vocabulary_slugs": [
           "koibito",
-          "mizuumi",
-          "chikaku",
-          "sanpo-suru"
+          "v-ryoushin",
+          "v-hajimete",
+          "au",
+          "atarashii-adj",
+          "fuku",
+          "kau-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kojin": {
@@ -17729,14 +17732,15 @@
   "kotowaru": {
     "example_sentences": [
       {
-        "japanese": "仕事が忙しいので、週末の旅行を断りました。",
-        "english": "I'm busy with work, so I turned down the weekend trip.",
+        "japanese": "断るつもりだったのに、部長の顔を見て「はい」と言ってしまった。",
+        "english": "I was planning to say no, but I saw my manager's face and ended up saying yes.",
         "vocabulary_slugs": [
-          "shigoto",
-          "isogashii",
-          "shuumatsu",
-          "ryokou-suru",
-          "kotowaru"
+          "kotowaru",
+          "buchou",
+          "kao",
+          "miru-v",
+          "hai",
+          "iu-v"
         ]
       },
       {
@@ -17763,9 +17767,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kouban": {
@@ -34999,22 +35003,23 @@
         ]
       },
       {
-        "japanese": "彼女は絵が得意なので、店の看板を作りました。",
-        "english": "She is good at drawing, so she made the sign for the shop.",
+        "japanese": "娘は初めて作ったケーキを得意そうに見せてくれた。",
+        "english": "My daughter proudly showed me the first cake she had ever made.",
         "vocabulary_slugs": [
-          "kanojo",
-          "e-picture",
+          "musume",
+          "v-hajimete",
+          "tsukuru",
+          "keeki",
           "tokui",
-          "mise",
-          "kanban",
-          "tsukuru"
+          "miseru",
+          "kureru"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "tomaru": {
@@ -46973,13 +46978,17 @@
   "jijou": {
     "example_sentences": [
       {
-        "japanese": "家族の事情で、来月引っ越すことになりました。",
-        "english": "Because of family circumstances, I'll be moving next month.",
+        "japanese": "隣の喫茶店が急に閉まった。きっと何か事情があるのだろう。",
+        "english": "The café next door suddenly closed. There must be some story behind it.",
         "vocabulary_slugs": [
-          "kazoku",
+          "tonari",
+          "kissaten",
+          "v-kyuuni",
+          "v-shimaru",
+          "kitto",
+          "v-nanika",
           "jijou",
-          "raigetsu",
-          "hikkosu"
+          "aru"
         ]
       },
       {
@@ -47008,9 +47017,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kanjou": {
@@ -105608,6 +105617,652 @@
           "v-chigau",
           "v-wakeru",
           "kangaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-arieru": {
+    "example_sentences": [
+      {
+        "japanese": "台風で電車が止まることもあり得るので、早く出ましょう。",
+        "english": "The typhoon could stop the trains, so let's leave early.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "densha",
+          "tomaru",
+          "koto",
+          "v-arieru",
+          "hayai-early",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "真面目な彼が宿題を忘れた？そんなことはあり得ないよ。",
+        "english": "He forgot his homework, as serious as he is? That's just not possible.",
+        "vocabulary_slugs": [
+          "majime",
+          "kare",
+          "shukudai",
+          "wasureru",
+          "sonna",
+          "koto",
+          "v-arieru"
+        ]
+      },
+      {
+        "japanese": "レシートの間違いもあり得るから、もう一度見たほうがいい。",
+        "english": "There could be a mistake on the receipt, so you should look at it again.",
+        "vocabulary_slugs": [
+          "v-reshiito",
+          "v-machigai",
+          "v-arieru",
+          "v-mouichido",
+          "miru-v",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-doujou": {
+    "example_sentences": [
+      {
+        "japanese": "お弁当を忘れた友達に同情して、おにぎりを半分あげた。",
+        "english": "I felt sorry for my friend who had forgotten their lunch, so I gave them half of my rice ball.",
+        "vocabulary_slugs": [
+          "v-obentou",
+          "wasureru",
+          "tomodachi",
+          "v-doujou",
+          "suru",
+          "v-onigiri",
+          "hanbun",
+          "ageru"
+        ]
+      },
+      {
+        "japanese": "同情なんて要らない。仕事がほしいだけだ。",
+        "english": "I don't need your pity. I just want a job.",
+        "vocabulary_slugs": [
+          "v-doujou",
+          "v-nante",
+          "iru-need",
+          "shigoto",
+          "hoshii"
+        ]
+      },
+      {
+        "japanese": "宿題が終わらない弟に、犬だけが同情しているみたいだ。",
+        "english": "My little brother can't get his homework finished, and the dog seems to be the only one who feels sorry for him.",
+        "vocabulary_slugs": [
+          "shukudai",
+          "owaru",
+          "otouto",
+          "inu",
+          "v-doujou",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-eru": {
+    "example_sentences": [
+      {
+        "japanese": "客の信頼を得るために、毎日店の前を掃除している。",
+        "english": "I clean the front of the shop every day to earn our customers' trust.",
+        "vocabulary_slugs": [
+          "kyaku",
+          "v-shinrai",
+          "v-eru",
+          "mainichi",
+          "mise",
+          "mae",
+          "souji-suru"
+        ]
+      },
+      {
+        "japanese": "親の同意を得てから、この紙に名前を書いてください。",
+        "english": "Please get your parents' consent before you write your name on this paper.",
+        "vocabulary_slugs": [
+          "oya",
+          "v-doui",
+          "v-eru",
+          "kono",
+          "kami-paper",
+          "namae",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "その歌手は、たった一曲で人気を得た。",
+        "english": "That singer became popular with just one song.",
+        "vocabulary_slugs": [
+          "sono",
+          "v-kashu",
+          "v-tatta",
+          "v-kyoku",
+          "v-ninki",
+          "v-eru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-haji": {
+    "example_sentences": [
+      {
+        "japanese": "間違えることは恥ではないと、先生が教えてくれた。",
+        "english": "My teacher taught me that making mistakes is nothing to be ashamed of.",
+        "vocabulary_slugs": [
+          "machigaeru",
+          "koto",
+          "v-haji",
+          "sensei",
+          "oshieru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "会議で社長の名前を間違えて、恥をかきました。",
+        "english": "I got the company president's name wrong in a meeting and embarrassed myself.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "shachou",
+          "namae",
+          "machigaeru",
+          "v-haji"
+        ]
+      },
+      {
+        "japanese": "お酒を飲みすぎて道で寝るなんて、家族の恥だ。",
+        "english": "Drinking too much and sleeping in the street? What a disgrace to the family.",
+        "vocabulary_slugs": [
+          "osake",
+          "nomu-v",
+          "michi-v",
+          "neru",
+          "v-nante",
+          "kazoku",
+          "v-haji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jou": {
+    "example_sentences": [
+      {
+        "japanese": "校長先生は厳しいが、情のある人だ。",
+        "english": "The principal is strict, but has a warm heart.",
+        "vocabulary_slugs": [
+          "v-kouchou-2",
+          "sensei",
+          "kibishii",
+          "v-jou",
+          "aru",
+          "hito"
+        ]
+      },
+      {
+        "japanese": "叱るのも親の情だと、今は分かる。",
+        "english": "Now I understand that scolding also comes from a parent's love.",
+        "vocabulary_slugs": [
+          "shikaru",
+          "oya",
+          "v-jou",
+          "ima",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "銀行の人に、情だけではお金を貸せないと言われた。",
+        "english": "The person at the bank told me they can't lend money on sentiment alone.",
+        "vocabulary_slugs": [
+          "ginkou",
+          "hito",
+          "v-jou",
+          "okane",
+          "kasu",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koi": {
+    "example_sentences": [
+      {
+        "japanese": "祖母が若いころの恋の話をしてくれた。",
+        "english": "My grandmother told me about a love from when she was young.",
+        "vocabulary_slugs": [
+          "sobo",
+          "wakai",
+          "v-koro",
+          "v-koi",
+          "hanashi",
+          "suru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "毎朝パンを買いに行くのは、店員さんに恋をしたからです。",
+        "english": "I go to buy bread every morning because I fell in love with the person at the counter.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "pan",
+          "kau-v",
+          "iku-v",
+          "ten-in",
+          "v-san-4",
+          "v-koi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "この映画は、二人の恋が始まるところで終わってしまう。",
+        "english": "This movie ends just as the two of them are starting to fall in love.",
+        "vocabulary_slugs": [
+          "kono",
+          "eiga",
+          "v-futari",
+          "v-koi",
+          "hajimaru",
+          "owaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koishii": {
+    "example_sentences": [
+      {
+        "japanese": "一人で海外にいるので、家族の声が恋しいです。",
+        "english": "I'm overseas on my own, so I miss hearing my family's voices.",
+        "vocabulary_slugs": [
+          "hitori-de",
+          "v-kaigai",
+          "iru-exist",
+          "kazoku",
+          "koe",
+          "v-koishii"
+        ]
+      },
+      {
+        "japanese": "冬の駅で電車を待ちながら、暖かい部屋が恋しくなった。",
+        "english": "Waiting for a train at the station in winter, I started longing for my warm room.",
+        "vocabulary_slugs": [
+          "fuyu",
+          "eki",
+          "densha",
+          "matsu",
+          "atatakai",
+          "heya",
+          "v-koishii",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "夏休みが終わったばかりなのに、もう海が恋しい。",
+        "english": "Summer vacation only just ended, and I already miss the sea.",
+        "vocabulary_slugs": [
+          "v-natsuyasumi",
+          "owaru",
+          "mou",
+          "umi",
+          "v-koishii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kokoroeru": {
+    "example_sentences": [
+      {
+        "japanese": "彼女は新人なのに、仕事のやり方をよく心得ている。",
+        "english": "She's new here, but she knows very well how the job is done.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-shinjin",
+          "shigoto",
+          "v-yarikata",
+          "yoku",
+          "v-kokoroeru"
+        ]
+      },
+      {
+        "japanese": "うちの猫は、誰が食べ物をくれるか心得ている。",
+        "english": "Our cat knows exactly who hands out the food.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "dare",
+          "tabemono",
+          "kureru",
+          "v-kokoroeru"
+        ]
+      },
+      {
+        "japanese": "「大使が着く前に、会場を掃除してください。」「はい、心得ました。」",
+        "english": "\"Please clean the venue before the ambassador arrives.\" \"Yes, understood.\"",
+        "vocabulary_slugs": [
+          "v-taishi",
+          "v-tsuku-2",
+          "mae",
+          "v-kaijou",
+          "souji-suru",
+          "hai",
+          "v-kokoroeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sagashidasu": {
+    "example_sentences": [
+      {
+        "japanese": "父は押入れの奥から、私が小さいころの写真を探し出した。",
+        "english": "My father dug out photos of me as a little kid from the back of the closet.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-oshiire",
+          "v-oku",
+          "watashi",
+          "chiisai",
+          "v-koro",
+          "shashin",
+          "v-sagashidasu"
+        ]
+      },
+      {
+        "japanese": "警官たちは、行方不明の子供を一晩で探し出しました。",
+        "english": "The police officers tracked down the missing child in a single night.",
+        "vocabulary_slugs": [
+          "keikan",
+          "v-tachi-2",
+          "v-yukuefumei",
+          "kodomo-v",
+          "v-hitoban",
+          "v-sagashidasu"
+        ]
+      },
+      {
+        "japanese": "祖母が好きだった古い歌を、ネットで探し出してあげたい。",
+        "english": "I want to go online and track down an old song my grandmother used to love.",
+        "vocabulary_slugs": [
+          "sobo",
+          "suki",
+          "furui-adj",
+          "uta",
+          "v-netto",
+          "v-sagashidasu",
+          "ageru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-saguru": {
+    "example_sentences": [
+      {
+        "japanese": "かばんの奥を手で探って、やっと鍵を見つけた。",
+        "english": "I felt around in the bottom of my bag and finally found the key.",
+        "vocabulary_slugs": [
+          "kaban",
+          "v-oku",
+          "te-v",
+          "v-saguru",
+          "v-yatto",
+          "kagi",
+          "mitsukeru"
+        ]
+      },
+      {
+        "japanese": "警官は、火事が起きた夜の男の行動を探っている。",
+        "english": "The police officer is looking into the man's movements on the night of the fire.",
+        "vocabulary_slugs": [
+          "keikan",
+          "v-kaji-2",
+          "okiru",
+          "yoru",
+          "v-otoko",
+          "v-koudou",
+          "v-saguru"
+        ]
+      },
+      {
+        "japanese": "プレゼントを買う前に、彼女の好みを少し探っておいた。",
+        "english": "Before buying the present, I did a little digging to find out what she likes.",
+        "vocabulary_slugs": [
+          "v-purezento",
+          "kau-v",
+          "mae",
+          "kanojo",
+          "v-konomi",
+          "sukoshi",
+          "v-saguru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shutoku": {
+    "example_sentences": [
+      {
+        "japanese": "父は来月、一週間の休暇を取得するつもりだ。",
+        "english": "My father plans to take a week's leave next month.",
+        "vocabulary_slugs": [
+          "chichi",
+          "raigetsu",
+          "v-isshuukan",
+          "kyuuka",
+          "v-shutoku",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "このアプリは、データの取得に時間がかかりすぎる。",
+        "english": "This app takes too long to fetch its data.",
+        "vocabulary_slugs": [
+          "kono",
+          "apuri",
+          "v-deeta",
+          "v-shutoku",
+          "jikan",
+          "kakaru-v"
+        ]
+      },
+      {
+        "japanese": "町は公園を広げるために、隣の土地を取得しました。",
+        "english": "The town acquired the land next door in order to expand the park.",
+        "vocabulary_slugs": [
+          "machi-v",
+          "kouen",
+          "v-hirogeru",
+          "tonari",
+          "v-tochi",
+          "v-shutoku",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tameiki": {
+    "example_sentences": [
+      {
+        "japanese": "財布の中を見て、父は長いため息をついた。",
+        "english": "My father looked inside his wallet and let out a long sigh.",
+        "vocabulary_slugs": [
+          "saifu",
+          "naka",
+          "miru-v",
+          "chichi",
+          "nagai-adj",
+          "v-tameiki"
+        ]
+      },
+      {
+        "japanese": "山の上から見た星がきれいで、思わずため息が出ました。",
+        "english": "The stars from the top of the mountain were so beautiful that I sighed without meaning to.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "ue",
+          "miru-v",
+          "hoshi",
+          "kirei",
+          "v-omowazu",
+          "v-tameiki",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "ため息ばかりだね。仕事で何かあったの？",
+        "english": "You keep sighing. Did something happen at work?",
+        "vocabulary_slugs": [
+          "v-tameiki",
+          "shigoto",
+          "v-nanika",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tatsu-3": {
+    "example_sentences": [
+      {
+        "japanese": "祖父は医者に言われて、お酒を断つことにした。",
+        "english": "My grandfather decided to give up alcohol after his doctor told him to.",
+        "vocabulary_slugs": [
+          "sofu",
+          "isha",
+          "iu-v",
+          "osake",
+          "v-tatsu-3"
+        ]
+      },
+      {
+        "japanese": "彼女への思いを断つために、兄は二人の写真を全部消した。",
+        "english": "To cut off his feelings for her, my older brother deleted every photo of the two of them.",
+        "vocabulary_slugs": [
+          "kanojo",
+          "v-omoi",
+          "v-tatsu-3",
+          "ani",
+          "v-futari",
+          "shashin",
+          "zenbu",
+          "kesu"
+        ]
+      },
+      {
+        "japanese": "夢のために、三年間テレビもゲームも断ちました。",
+        "english": "For the sake of my dream, I gave up both TV and games for three years.",
+        "vocabulary_slugs": [
+          "yume",
+          "v-nenkan",
+          "terebi",
+          "geemu",
+          "v-tatsu-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuujou": {
+    "example_sentences": [
+      {
+        "japanese": "大きなけんかをしても、二人の友情は変わらなかった。",
+        "english": "Even after a big fight, their friendship stayed the same.",
+        "vocabulary_slugs": [
+          "v-ookina",
+          "v-kenka-2",
+          "suru",
+          "v-futari",
+          "v-yuujou",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "この本は、少年とドラゴンの友情の物語です。",
+        "english": "This book is a story about the friendship between a boy and a dragon.",
+        "vocabulary_slugs": [
+          "kono",
+          "hon",
+          "shounen",
+          "v-doragon",
+          "v-yuujou",
+          "v-monogatari"
+        ]
+      },
+      {
+        "japanese": "チームの友情のおかげで、最後まで走ることができた。",
+        "english": "Thanks to the camaraderie on our team, I was able to run to the very end.",
+        "vocabulary_slugs": [
+          "v-chiimu",
+          "v-yuujou",
+          "v-okage",
+          "saigo",
+          "hashiru",
+          "dekiru"
         ]
       }
     ],
