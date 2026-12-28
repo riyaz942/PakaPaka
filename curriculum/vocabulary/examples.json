@@ -3419,25 +3419,29 @@
   "chou": {
     "example_sentences": [
       {
-        "japanese": "女の子が庭で黄色の蝶を追いかけています。",
-        "english": "A little girl is chasing a yellow butterfly around the garden.",
+        "japanese": "教室に白い蝶が入ってきて、みんな授業を忘れた。",
+        "english": "A white butterfly came into the classroom, and everyone forgot about the lesson.",
         "vocabulary_slugs": [
-          "onnanoko",
-          "niwa",
-          "kiiro",
           "chou",
-          "oikakeru"
+          "kyoushitsu",
+          "shiroi",
+          "hairu-v",
+          "minna",
+          "jugyou",
+          "wasureru"
         ]
       },
       {
-        "japanese": "春の山では、たくさんの蝶が見られます。",
-        "english": "In the mountains in spring, you can see lots of butterflies.",
+        "japanese": "葉だと思った物が急に飛んで、蝶だと分かった。",
+        "english": "What I'd taken for a leaf suddenly flew, and I realised it was a butterfly.",
         "vocabulary_slugs": [
-          "haru",
-          "yama-v",
-          "takusan",
           "chou",
-          "mirareru"
+          "v-ha",
+          "omou",
+          "mono",
+          "v-kyuuni",
+          "tobu",
+          "wakaru"
         ]
       },
       {
@@ -3454,9 +3458,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chuuka": {
@@ -8617,22 +8621,22 @@
         ]
       },
       {
-        "japanese": "蛇を見るたびに、姉は大きい声を出す。",
-        "english": "Every time she sees a snake, my big sister shrieks.",
+        "japanese": "動物園で、大きい蛇が卵を食べているところを見ました。",
+        "english": "At the zoo, I saw a big snake in the middle of eating an egg.",
         "vocabulary_slugs": [
           "hebi",
-          "miru-v",
-          "ane",
+          "v-doubutsuen",
           "ookii",
-          "koe",
-          "dasu"
+          "tamago",
+          "taberu",
+          "miru-v"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "heiki": {
@@ -25161,12 +25165,14 @@
   "ochiru": {
     "example_sentences": [
       {
-        "japanese": "机から鉛筆が落ちました。",
-        "english": "The pencil fell off the desk.",
+        "japanese": "弟はベッドから落ちたのに、まだ寝ている。",
+        "english": "My little brother fell out of bed, yet he's still asleep.",
         "vocabulary_slugs": [
-          "tsukue",
-          "enpitsu",
-          "ochiru"
+          "ochiru",
+          "otouto",
+          "beddo",
+          "mada",
+          "neru"
         ]
       },
       {
@@ -25189,9 +25195,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "odoroku": {
@@ -29658,13 +29664,13 @@
   "setsumei-suru": {
     "example_sentences": [
       {
-        "japanese": "先生は漢字を説明する人です。",
-        "english": "The teacher is someone who explains kanji.",
+        "japanese": "どうして遅れたのか、部長に説明しなければならない。",
+        "english": "I have to explain to the department manager why I was late.",
         "vocabulary_slugs": [
-          "sensei",
-          "kanji-word",
-          "hito",
-          "setsumei-suru"
+          "setsumei-suru",
+          "doushite",
+          "okureru",
+          "buchou"
         ]
       },
       {
@@ -29688,9 +29694,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "sonnet-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shakai": {
@@ -116832,6 +116838,584 @@
           "ii",
           "isha",
           "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bijutsukan": {
+    "example_sentences": [
+      {
+        "japanese": "雨だから、午後は美術館にでも行きませんか。",
+        "english": "It's raining, so how about going to an art museum or something this afternoon?",
+        "vocabulary_slugs": [
+          "v-bijutsukan",
+          "ame-v",
+          "gogo",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "美術館では、絵に近づきすぎないでください。",
+        "english": "In the art museum, please don't get too close to the paintings.",
+        "vocabulary_slugs": [
+          "v-bijutsukan",
+          "e-picture",
+          "v-chikazuku"
+        ]
+      },
+      {
+        "japanese": "美術館で一番人気があったのは、喫茶店のケーキだった。",
+        "english": "The most popular thing at the art museum was the cake in the café.",
+        "vocabulary_slugs": [
+          "v-bijutsukan",
+          "ichiban",
+          "v-ninki",
+          "aru",
+          "kissaten",
+          "keeki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-densetsu": {
+    "example_sentences": [
+      {
+        "japanese": "この山には、ドラゴンが寝ているという伝説があります。",
+        "english": "There's a legend that a dragon is sleeping in this mountain.",
+        "vocabulary_slugs": [
+          "v-densetsu",
+          "kono",
+          "yama-v",
+          "v-doragon",
+          "neru",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "伝説によると、この橋は一晩でできたそうだ。",
+        "english": "According to legend, this bridge was built in a single night.",
+        "vocabulary_slugs": [
+          "v-densetsu",
+          "kono",
+          "hashi-bridge",
+          "v-hitoban",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "父が学校で一番速かったというのは、家族の中だけの伝説だ。",
+        "english": "That my dad was the fastest in his school is a legend only within our family.",
+        "vocabulary_slugs": [
+          "v-densetsu",
+          "chichi",
+          "gakkou-v",
+          "ichiban",
+          "hayai-fast",
+          "kazoku",
+          "naka"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fuku": {
+    "example_sentences": [
+      {
+        "japanese": "「笑うと福が来る」と、祖母はいつも言っている。",
+        "english": "\"Laugh and good fortune will come,\" my grandmother always says.",
+        "vocabulary_slugs": [
+          "v-fuku",
+          "warau",
+          "kuru-v",
+          "sobo",
+          "itsumo",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "この店には、福を呼ぶ猫がいるそうだ。",
+        "english": "They say this shop has a cat that brings good fortune.",
+        "vocabulary_slugs": [
+          "v-fuku",
+          "kono",
+          "mise",
+          "yobu",
+          "neko",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "正月の朝、町のみんなの福を祈りました。",
+        "english": "On New Year's morning, I prayed for the happiness of everyone in town.",
+        "vocabulary_slugs": [
+          "v-fuku",
+          "v-shougatsu",
+          "asa",
+          "machi-v",
+          "minna",
+          "inoru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-heru": {
+    "example_sentences": [
+      {
+        "japanese": "この服は二人の姉を経て、私の物になった。",
+        "english": "These clothes went through two older sisters before they became mine.",
+        "vocabulary_slugs": [
+          "v-heru",
+          "kono",
+          "fuku",
+          "v-futari",
+          "ane",
+          "watashi",
+          "mono",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "十年を経て、二人はまた同じ駅で会った。",
+        "english": "After ten years, the two of them met again at the same station.",
+        "vocabulary_slugs": [
+          "v-heru",
+          "juu-v",
+          "nen-year",
+          "v-futari",
+          "mata",
+          "onaji",
+          "eki",
+          "au"
+        ]
+      },
+      {
+        "japanese": "長い話し合いを経て、犬の名前が決まった。",
+        "english": "After long discussions, the dog's name was decided.",
+        "vocabulary_slugs": [
+          "v-heru",
+          "nagai-adj",
+          "v-hanashiai",
+          "inu",
+          "namae",
+          "kimaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jutsu": {
+    "example_sentences": [
+      {
+        "japanese": "弟は「消える術だ」と言って、カーテンの後ろに入った。",
+        "english": "My little brother said, \"Behold, the art of vanishing,\" and went behind the curtain.",
+        "vocabulary_slugs": [
+          "v-jutsu",
+          "otouto",
+          "v-kieru",
+          "iu-v",
+          "v-kaaten",
+          "ushiro",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "仕事術の本を読んでいて、仕事に遅れた。",
+        "english": "I was reading a book on the art of working well, and I was late for work.",
+        "vocabulary_slugs": [
+          "v-jutsu",
+          "shigoto",
+          "hon",
+          "yomu",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "このゲームの猫は、火の術を使うことができる。",
+        "english": "The cat in this game can use fire arts.",
+        "vocabulary_slugs": [
+          "v-jutsu",
+          "kono",
+          "geemu",
+          "neko",
+          "v-hi",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-keiyu": {
+    "example_sentences": [
+      {
+        "japanese": "このバスは空港を経由して、駅まで行きますか。",
+        "english": "Does this bus go to the station by way of the airport?",
+        "vocabulary_slugs": [
+          "v-keiyu",
+          "kono",
+          "basu",
+          "kuukou",
+          "eki",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "安い切符を買ったら、三つの国を経由することになった。",
+        "english": "I bought a cheap ticket and ended up travelling through three countries.",
+        "vocabulary_slugs": [
+          "v-keiyu",
+          "yasui-adj",
+          "kippu",
+          "kau-v",
+          "mittsu",
+          "v-kuni"
+        ]
+      },
+      {
+        "japanese": "その話は、妹経由で母に伝わってしまった。",
+        "english": "That story got to my mum through my little sister.",
+        "vocabulary_slugs": [
+          "v-keiyu",
+          "sono",
+          "hanashi",
+          "imouto",
+          "haha",
+          "tsutawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ochitsukeru": {
+    "example_sentences": [
+      {
+        "japanese": "テストが始まる前に、目を閉じて心を落ち着けた。",
+        "english": "Before the test started, I closed my eyes and calmed my mind.",
+        "vocabulary_slugs": [
+          "v-ochitsukeru",
+          "tesuto",
+          "hajimaru",
+          "mae",
+          "me-v",
+          "v-tojiru",
+          "v-kokoro"
+        ]
+      },
+      {
+        "japanese": "怒っているときは、気を落ち着けてから返事を書いたほうがいい。",
+        "english": "When you're angry, you should calm yourself down before you write a reply.",
+        "vocabulary_slugs": [
+          "v-ochitsukeru",
+          "okoru-angry",
+          "v-ki",
+          "v-henji",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "手術が終わるのを待つ間、母は歌を歌って気持ちを落ち着けていた。",
+        "english": "While waiting for the surgery to finish, my mum sang songs to calm her nerves.",
+        "vocabulary_slugs": [
+          "v-ochitsukeru",
+          "shujutsu",
+          "owaru",
+          "matsu",
+          "aida",
+          "haha",
+          "uta",
+          "utau",
+          "kimochi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ochitsuku": {
+    "example_sentences": [
+      {
+        "japanese": "落ち着いて、最初からもう一度話してください。",
+        "english": "Please calm down and tell me once more from the beginning.",
+        "vocabulary_slugs": [
+          "v-ochitsuku",
+          "saisho",
+          "v-mouichido",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "立派なホテルより、自分の狭い部屋のほうが落ち着く。",
+        "english": "I feel more at ease in my own cramped room than in a fine hotel.",
+        "vocabulary_slugs": [
+          "v-ochitsuku",
+          "rippa",
+          "hoteru",
+          "jibun",
+          "semai",
+          "heya",
+          "hou"
+        ]
+      },
+      {
+        "japanese": "犬は花火が終わるまで、全然落ち着かなかった。",
+        "english": "The dog didn't settle down at all until the fireworks were over.",
+        "vocabulary_slugs": [
+          "v-ochitsuku",
+          "inu",
+          "hanabi",
+          "owaru",
+          "zenzen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-setsu-2": {
+    "example_sentences": [
+      {
+        "japanese": "その説が正しいかどうか、まだ誰も知らない。",
+        "english": "Nobody knows yet whether that theory is correct.",
+        "vocabulary_slugs": [
+          "v-setsu-2",
+          "sono",
+          "v-tadashii",
+          "mada",
+          "dare-mo",
+          "shiru"
+        ]
+      },
+      {
+        "japanese": "この町の名前については、二つの説があります。",
+        "english": "There are two theories about this town's name.",
+        "vocabulary_slugs": [
+          "v-setsu-2",
+          "kono",
+          "machi-v",
+          "namae",
+          "futatsu",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "靴下は洗濯機が食べているというのが、妹の説だ。",
+        "english": "My little sister's theory is that the washing machine eats the socks.",
+        "vocabulary_slugs": [
+          "v-setsu-2",
+          "kutsushita",
+          "v-sentakuki",
+          "taberu",
+          "imouto"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-settoku": {
+    "example_sentences": [
+      {
+        "japanese": "医者の説得で、父はやっとタバコをやめた。",
+        "english": "Thanks to the doctor's persuasion, my dad finally quit smoking.",
+        "vocabulary_slugs": [
+          "v-settoku",
+          "isha",
+          "chichi",
+          "v-yatto",
+          "v-tabako",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "母を説得して、猫を家に入れてもらった。",
+        "english": "I talked my mum round and got her to let the cat into the house.",
+        "vocabulary_slugs": [
+          "v-settoku",
+          "haha",
+          "neko",
+          "ie",
+          "ireru-v",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "もう決めたので、説得は無用です。",
+        "english": "I've already decided, so there's no use trying to persuade me.",
+        "vocabulary_slugs": [
+          "v-settoku",
+          "mou",
+          "kimeru-v",
+          "v-muyou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-souzoku": {
+    "example_sentences": [
+      {
+        "japanese": "叔父から相続した車は、全然動かなかった。",
+        "english": "The car I inherited from my uncle wouldn't move at all.",
+        "vocabulary_slugs": [
+          "v-souzoku",
+          "oji",
+          "kuruma",
+          "zenzen",
+          "ugoku"
+        ]
+      },
+      {
+        "japanese": "兄と姉は、土地の相続のことでけんかをしている。",
+        "english": "My older brother and sister are fighting over the inheritance of some land.",
+        "vocabulary_slugs": [
+          "v-souzoku",
+          "ani",
+          "ane",
+          "v-tochi",
+          "koto",
+          "v-kenka-2"
+        ]
+      },
+      {
+        "japanese": "母は祖母の小さな旅館を相続しました。",
+        "english": "My mother inherited my grandmother's little inn.",
+        "vocabulary_slugs": [
+          "v-souzoku",
+          "haha",
+          "sobo",
+          "v-chiisana",
+          "ryokan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tetsuzuki": {
+    "example_sentences": [
+      {
+        "japanese": "入院する前に、一階で手続きをしてください。",
+        "english": "Before you're admitted, please complete the paperwork on the first floor.",
+        "vocabulary_slugs": [
+          "v-tetsuzuki",
+          "nyuuin-suru",
+          "mae",
+          "kai-floor"
+        ]
+      },
+      {
+        "japanese": "アパートを借りる手続きで、名前を十回書いた。",
+        "english": "In the process of renting an apartment, I wrote my name ten times.",
+        "vocabulary_slugs": [
+          "v-tetsuzuki",
+          "v-apaato",
+          "kariru",
+          "namae",
+          "juu-v",
+          "kai-times",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "結婚の手続きは、五分で終わってしまった。",
+        "english": "The marriage paperwork was over in just five minutes.",
+        "vocabulary_slugs": [
+          "v-tetsuzuki",
+          "kekkon-suru",
+          "go-v",
+          "fun",
+          "owaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-toku-3": {
+    "example_sentences": [
+      {
+        "japanese": "先生は生徒たちに、自然の大切さを説いた。",
+        "english": "The teacher explained to the students how precious nature is.",
+        "vocabulary_slugs": [
+          "v-toku-3",
+          "sensei",
+          "seito",
+          "v-tachi-2",
+          "shizen",
+          "taisetsu"
+        ]
+      },
+      {
+        "japanese": "父は借金の怖さを説いてから、千円貸してくれた。",
+        "english": "My dad explained the horrors of debt, then lent me a thousand yen.",
+        "vocabulary_slugs": [
+          "v-toku-3",
+          "chichi",
+          "shakkin",
+          "kowai",
+          "sen-v",
+          "en-money",
+          "kasu",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "この本は、働きすぎてはいけないと説いている。",
+        "english": "This book explains that we mustn't work too much.",
+        "vocabulary_slugs": [
+          "v-toku-3",
+          "kono",
+          "hon",
+          "hataraku"
         ]
       }
     ],
