@@ -11832,12 +11832,14 @@
         ]
       },
       {
-        "japanese": "試験が終わったら、レストランで祝いましょう。",
-        "english": "Once the exam is over, let's celebrate at a restaurant.",
+        "japanese": "大会で一番になったら、大きなステーキで祝いましょう。",
+        "english": "If we come first in the tournament, let's celebrate with a big steak.",
         "vocabulary_slugs": [
-          "shiken",
-          "owaru",
-          "resutoran",
+          "v-taikai",
+          "ichiban",
+          "naru-become",
+          "v-ookina",
+          "v-suteeki",
           "iwau"
         ]
       },
@@ -11855,9 +11857,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "opus-5.5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "ji-oclock": {
@@ -12529,16 +12531,15 @@
         ]
       },
       {
-        "japanese": "足が痒いと思ったら、蚊が三匹もいた。",
-        "english": "I thought my leg felt itchy, and there were three mosquitoes on it.",
+        "japanese": "池の水が古くなると、蚊が増えますよ。",
+        "english": "When the pond water gets old, you get more mosquitoes.",
         "vocabulary_slugs": [
-          "ashi-v",
-          "kayui",
-          "omou",
+          "ike",
+          "mizu",
+          "furui-adj",
+          "naru-become",
           "ka-mosquito",
-          "san-v",
-          "hiki",
-          "iru-exist"
+          "fueru-v"
         ]
       },
       {
@@ -12554,9 +12555,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaban": {
@@ -41777,16 +41778,15 @@
         ]
       },
       {
-        "japanese": "雑誌の記事を書くために、毎日ラーメンを食べ続けました。",
-        "english": "To write a magazine article, I ate ramen every single day.",
+        "japanese": "好きな歌手の記事は、全部箱に入れてあります。",
+        "english": "I keep all the articles about my favorite singer in a box.",
         "vocabulary_slugs": [
-          "zasshi",
+          "suki",
+          "v-kashu",
           "kiji",
-          "kaku",
-          "mainichi",
-          "raamen",
-          "taberu",
-          "tsuzukeru-v"
+          "zenbu",
+          "hako",
+          "ireru-v"
         ]
       },
       {
@@ -41802,9 +41802,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "hon-yaku": {
@@ -116197,6 +116197,641 @@
           "hai-counter",
           "v-soutou",
           "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-anki": {
+    "example_sentences": [
+      {
+        "japanese": "毎朝、英語の言葉を十個ずつ暗記しています。",
+        "english": "Every morning, I memorize ten English words.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "eigo",
+          "kotoba",
+          "juu-v",
+          "ko-counter",
+          "v-zutsu",
+          "v-anki",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "歌を全部暗記しても、みんなの前では忘れてしまう。",
+        "english": "Even when I memorize a whole song, I forget it in front of everyone.",
+        "vocabulary_slugs": [
+          "uta",
+          "zenbu",
+          "v-anki",
+          "suru",
+          "minna",
+          "mae",
+          "wasureru",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "兄は暗記が苦手で、自分の車の番号も覚えていない。",
+        "english": "My older brother is bad at memorizing things and doesn't even remember his own car's number.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-anki",
+          "nigate",
+          "jibun",
+          "kuruma",
+          "bangou",
+          "oboeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bijin": {
+    "example_sentences": [
+      {
+        "japanese": "この写真の美人は、若いころの祖母だそうです。",
+        "english": "Apparently the beautiful woman in this photo is my grandmother when she was young.",
+        "vocabulary_slugs": [
+          "kono",
+          "shashin",
+          "v-bijin",
+          "wakai",
+          "v-koro",
+          "sobo"
+        ]
+      },
+      {
+        "japanese": "姉は美人なのに、寝ている顔はちょっと怖い。",
+        "english": "My older sister is a beauty, but her sleeping face is a little scary.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-bijin",
+          "neru",
+          "kao",
+          "chotto",
+          "kowai"
+        ]
+      },
+      {
+        "japanese": "うちの猫は、近所で有名な美人だ。",
+        "english": "Our cat is a famous beauty around the neighborhood.",
+        "vocabulary_slugs": [
+          "uchi",
+          "neko",
+          "v-kinjo",
+          "yuumei",
+          "v-bijin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-egao": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんの笑顔を見ると、仕事の疲れが消える。",
+        "english": "When I see the baby's smile, all my tiredness from work disappears.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-egao",
+          "miru-v",
+          "shigoto",
+          "v-tsukare",
+          "v-kieru"
+        ]
+      },
+      {
+        "japanese": "笑顔で「いらっしゃいませ」と言うのが、私の仕事です。",
+        "english": "My job is to say \"Welcome!\" with a smile.",
+        "vocabulary_slugs": [
+          "v-egao",
+          "v-irasshaimase",
+          "iu-v",
+          "watashi",
+          "shigoto"
+        ]
+      },
+      {
+        "japanese": "写真を撮りますよ。はい、笑顔でお願いします。",
+        "english": "I'm taking the photo now. Okay, big smiles, please.",
+        "vocabulary_slugs": [
+          "shashin",
+          "v-toru",
+          "hai",
+          "v-egao",
+          "onegaishimasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-fuusen": {
+    "example_sentences": [
+      {
+        "japanese": "部長が赤い風船を持って、会議に来た。",
+        "english": "The department manager came to the meeting holding a red balloon.",
+        "vocabulary_slugs": [
+          "buchou",
+          "akai",
+          "v-fuusen",
+          "motsu",
+          "kaigi",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "誕生日の朝、ドアを開けると、風船が百個もあった。",
+        "english": "On the morning of my birthday, I opened the door to find a hundred balloons.",
+        "vocabulary_slugs": [
+          "v-tanjoubi",
+          "asa",
+          "doa",
+          "akeru",
+          "v-fuusen",
+          "hyaku-v",
+          "ko-counter",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "犬が風船で遊んでいたら、急に大きな音がした。",
+        "english": "The dog was playing with a balloon when suddenly there was a loud bang.",
+        "vocabulary_slugs": [
+          "inu",
+          "v-fuusen",
+          "asobu",
+          "v-kyuuni",
+          "v-ookina",
+          "v-oto",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-icchi": {
+    "example_sentences": [
+      {
+        "japanese": "二人の答えは一致したのに、両方間違っていた。",
+        "english": "The two of them had matching answers, yet both were wrong.",
+        "vocabulary_slugs": [
+          "v-futari",
+          "kotae",
+          "v-icchi",
+          "suru",
+          "v-ryouhou",
+          "machigau"
+        ]
+      },
+      {
+        "japanese": "晩ご飯はカレーがいいと、家族の意見が一致しました。",
+        "english": "The whole family agreed that curry would be good for dinner.",
+        "vocabulary_slugs": [
+          "bangohan",
+          "karee",
+          "ii",
+          "kazoku",
+          "iken",
+          "v-icchi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "名前がカードと一致しないので、荷物は渡せません。",
+        "english": "The name doesn't match the card, so I can't hand over the package.",
+        "vocabulary_slugs": [
+          "namae",
+          "v-kaado",
+          "v-icchi",
+          "suru",
+          "nimotsu",
+          "watasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-iwai": {
+    "example_sentences": [
+      {
+        "japanese": "社長の祝いの言葉が長くて、料理が冷めた。",
+        "english": "The company president's congratulatory speech was so long that the food went cold.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-iwai",
+          "kotoba",
+          "nagai-adj",
+          "ryouri",
+          "v-sameru-2"
+        ]
+      },
+      {
+        "japanese": "村の祝いの席で、父は大きな声で歌った。",
+        "english": "At the village celebration, my father sang in a loud voice.",
+        "vocabulary_slugs": [
+          "v-mura",
+          "v-iwai",
+          "seki-seat",
+          "chichi",
+          "v-ookina",
+          "koe",
+          "utau"
+        ]
+      },
+      {
+        "japanese": "今日は祝いの日だから、赤いご飯を食べるんだよ。",
+        "english": "Today's a day of celebration, so we eat red rice.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-iwai",
+          "hi-sun-v",
+          "akai",
+          "gohan",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kinen": {
+    "example_sentences": [
+      {
+        "japanese": "旅行の記念に、小さな皿を買いました。",
+        "english": "I bought a small plate as a memento of the trip.",
+        "vocabulary_slugs": [
+          "ryokou-suru",
+          "v-kinen",
+          "v-chiisana",
+          "sara",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "今日は結婚記念日なのに、父は忘れているらしい。",
+        "english": "Today is their wedding anniversary, but Dad seems to have forgotten.",
+        "vocabulary_slugs": [
+          "kyou",
+          "kekkon-suru",
+          "v-kinen",
+          "hi-sun-v",
+          "chichi",
+          "wasureru"
+        ]
+      },
+      {
+        "japanese": "大切な記念の切手を、間違えて手紙に貼ってしまった。",
+        "english": "I stuck my precious commemorative stamp on a letter by mistake.",
+        "vocabulary_slugs": [
+          "taisetsu",
+          "v-kinen",
+          "kitte",
+          "machigaeru",
+          "tegami",
+          "haru-attach",
+          "v-shimau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kinyuu-2": {
+    "example_sentences": [
+      {
+        "japanese": "ここは黒いペンで記入してください。",
+        "english": "Please fill in this part with a black pen.",
+        "vocabulary_slugs": [
+          "koko",
+          "kuroi",
+          "pen",
+          "v-kinyuu-2",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "名前の所に、住所を記入してしまった。",
+        "english": "I went and wrote my address in the space for my name.",
+        "vocabulary_slugs": [
+          "namae",
+          "tokoro",
+          "juusho",
+          "v-kinyuu-2",
+          "suru",
+          "v-shimau"
+        ]
+      },
+      {
+        "japanese": "すみません、電話番号の記入がまだですよ。",
+        "english": "Excuse me, you haven't filled in your phone number yet.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "denwabangou",
+          "v-kinyuu-2",
+          "mada"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kisha": {
+    "example_sentences": [
+      {
+        "japanese": "記者の質問に、首相は何も答えなかった。",
+        "english": "The prime minister gave no answer to the reporter's question.",
+        "vocabulary_slugs": [
+          "v-kisha",
+          "shitsumon-suru",
+          "v-shushou",
+          "nani-mo",
+          "kotaeru"
+        ]
+      },
+      {
+        "japanese": "隣の奥さんは新聞記者で、いつもカメラを持っています。",
+        "english": "The woman next door is a newspaper reporter, and she always has a camera with her.",
+        "vocabulary_slugs": [
+          "tonari",
+          "okusan",
+          "shinbun",
+          "v-kisha",
+          "itsumo",
+          "kamera",
+          "motsu"
+        ]
+      },
+      {
+        "japanese": "記者になりたいなら、人の話をよく聞いたほうがいいよ。",
+        "english": "If you want to become a journalist, you should listen carefully to what people say.",
+        "vocabulary_slugs": [
+          "v-kisha",
+          "naru-become",
+          "hito",
+          "hanashi",
+          "yoku",
+          "kiku-v",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oiwai": {
+    "example_sentences": [
+      {
+        "japanese": "合格のお祝いに、両親が自転車を買ってくれた。",
+        "english": "My parents bought me a bicycle to celebrate my passing.",
+        "vocabulary_slugs": [
+          "goukaku-suru",
+          "v-oiwai",
+          "v-ryoushin",
+          "jitensha",
+          "kau-v",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "兄の仕事が決まったから、今夜はお祝いにすしを食べましょう。",
+        "english": "My older brother got a job, so let's have sushi tonight to celebrate.",
+        "vocabulary_slugs": [
+          "ani",
+          "shigoto",
+          "kimaru",
+          "v-konya",
+          "v-oiwai",
+          "sushi",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "店を開いた友達に、お祝いの花を送りました。",
+        "english": "I sent congratulatory flowers to a friend who had opened a shop.",
+        "vocabulary_slugs": [
+          "mise",
+          "v-hiraku",
+          "tomodachi",
+          "v-oiwai",
+          "hana-v",
+          "okuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-senchou": {
+    "example_sentences": [
+      {
+        "japanese": "船長は嵐が近いと言って、船を出さなかった。",
+        "english": "The captain said a storm was near and didn't take the ship out.",
+        "vocabulary_slugs": [
+          "v-senchou",
+          "arashi",
+          "chikai",
+          "iu-v",
+          "fune",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "紙の船を作った息子は、自分が船長だと言っている。",
+        "english": "My son made a paper boat, and he says he's the captain.",
+        "vocabulary_slugs": [
+          "kami-paper",
+          "fune",
+          "tsukuru",
+          "musuko",
+          "jibun",
+          "v-senchou",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "船長、港にはいつ着きますか。",
+        "english": "Captain, when will we reach the harbor?",
+        "vocabulary_slugs": [
+          "v-senchou",
+          "v-minato",
+          "itsu",
+          "v-tsuku-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-utsukushii": {
+    "example_sentences": [
+      {
+        "japanese": "庭に雪が降ると、古い家も美しく見える。",
+        "english": "When snow falls on the garden, even an old house looks beautiful.",
+        "vocabulary_slugs": [
+          "niwa",
+          "yuki",
+          "furu-rain",
+          "furui-adj",
+          "ie",
+          "v-utsukushii",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "この橋は、夜になるともっと美しいですよ。",
+        "english": "This bridge is even more beautiful at night.",
+        "vocabulary_slugs": [
+          "kono",
+          "hashi-bridge",
+          "yoru",
+          "naru-become",
+          "motto",
+          "v-utsukushii"
+        ]
+      },
+      {
+        "japanese": "山で美しい星を見ながら、お茶を飲みました。",
+        "english": "In the mountains, I drank tea while looking at the beautiful stars.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "v-utsukushii",
+          "hoshi",
+          "miru-v",
+          "ocha",
+          "nomu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-waraeru": {
+    "example_sentences": [
+      {
+        "japanese": "この本は笑えるから、電車の中で読まないほうがいいよ。",
+        "english": "This book is really funny, so you'd better not read it on the train.",
+        "vocabulary_slugs": [
+          "kono",
+          "hon",
+          "v-waraeru",
+          "densha",
+          "naka",
+          "yomu",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "歯が痛くて、楽しい話を聞いても笑えません。",
+        "english": "My tooth hurts so much that I can't laugh even at a fun story.",
+        "vocabulary_slugs": [
+          "ha-tooth",
+          "itai",
+          "tanoshii",
+          "hanashi",
+          "kiku-v",
+          "v-waraeru"
+        ]
+      },
+      {
+        "japanese": "駅で転んだ話も、今なら笑える。",
+        "english": "I can even laugh now about the time I fell over at the station.",
+        "vocabulary_slugs": [
+          "eki",
+          "v-korobu",
+          "hanashi",
+          "ima",
+          "v-waraeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-warai": {
+    "example_sentences": [
+      {
+        "japanese": "先生が帽子を二つかぶっていて、教室に笑いが起こった。",
+        "english": "The teacher was wearing two hats, and laughter broke out in the classroom.",
+        "vocabulary_slugs": [
+          "sensei",
+          "boushi",
+          "futatsu",
+          "v-kaburu",
+          "kyoushitsu",
+          "v-warai",
+          "v-okoru"
+        ]
+      },
+      {
+        "japanese": "弟の歌が変で、笑いが止まらない。",
+        "english": "My little brother's song is so weird that I can't stop laughing.",
+        "vocabulary_slugs": [
+          "otouto",
+          "uta",
+          "v-hen-2",
+          "v-warai",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "笑いは体にいいと、医者が言っていました。",
+        "english": "The doctor was saying that laughter is good for you.",
+        "vocabulary_slugs": [
+          "v-warai",
+          "karada",
+          "ii",
+          "isha",
+          "iu-v"
         ]
       }
     ],
