@@ -441595,7 +441595,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -441678,17 +441678,16 @@
           "furigana": "この図[と]書[しょ]館[かん]は、近[きん]代[だい]に建[た]てられた建[たて]物[もの]です。"
         },
         {
-          "japanese": "近代の写真を見ると、洋服の人はまだ少ないね。",
-          "english": "When you look at photos from the early modern era, there still aren't many people in Western clothes.",
+          "japanese": "近代の新聞は、漢字が難しくて全然読めない。",
+          "english": "The kanji in newspapers from the modern era are so hard that I can't read them at all.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "v-kindai",
-            "shashin",
-            "miru-v",
-            "v-youfuku",
-            "hito",
-            "mada",
-            "v-sukunai"
+            "shinbun",
+            "kanji-word",
+            "muzukashii",
+            "zenzen",
+            "yomu"
           ],
           "word_spans": [
             {
@@ -441697,37 +441696,29 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "shashin",
+              "vocabulary_slug": "shinbun",
               "start": 3,
               "end": 5
             },
             {
-              "vocabulary_slug": "miru-v",
-              "start": 6,
-              "end": 8
+              "vocabulary_slug": "kanji-word",
+              "start": 7,
+              "end": 9
             },
             {
-              "vocabulary_slug": "v-youfuku",
+              "vocabulary_slug": "muzukashii",
               "start": 10,
-              "end": 12
+              "end": 14,
+              "surface_form": "難しくて",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "hito",
-              "start": 13,
-              "end": 14
-            },
-            {
-              "vocabulary_slug": "mada",
-              "start": 15,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "v-sukunai",
-              "start": 17,
-              "end": 20
+              "vocabulary_slug": "zenzen",
+              "start": 14,
+              "end": 16
             }
           ],
-          "furigana": "近[きん]代[だい]の写[しゃ]真[しん]を見[み]ると、洋[よう]服[ふく]の人[ひと]はまだ少[すく]ないね。"
+          "furigana": "近[きん]代[だい]の新[しん]聞[ぶん]は、漢[かん]字[じ]が難[むずか]しくて全[ぜん]然[ぜん]読[よ]めない。"
         }
       ],
       "level": 22
@@ -443165,19 +443156,17 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "坊や、靴の右と左が違うよ。",
-          "english": "Hey, little guy, your shoes are on the wrong feet.",
+          "japanese": "坊や、切符を落としたよ。",
+          "english": "Hey, little guy, you dropped your ticket.",
           "sort_order": 0,
           "vocabulary_slugs": [
             "v-bouya",
-            "kutsu",
-            "migi-v",
-            "hidari-v",
-            "v-chigau"
+            "kippu",
+            "otosu"
           ],
           "word_spans": [
             {
@@ -443186,27 +443175,19 @@
               "end": 2
             },
             {
-              "vocabulary_slug": "kutsu",
+              "vocabulary_slug": "kippu",
               "start": 3,
-              "end": 4
+              "end": 5
             },
             {
-              "vocabulary_slug": "migi-v",
-              "start": 5,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hidari-v",
-              "start": 7,
-              "end": 8
-            },
-            {
-              "vocabulary_slug": "v-chigau",
-              "start": 9,
-              "end": 11
+              "vocabulary_slug": "otosu",
+              "start": 6,
+              "end": 10,
+              "surface_form": "落とした",
+              "inflection": "ta"
             }
           ],
-          "furigana": "坊[ぼう]や、靴[くつ]の右[みぎ]と左[ひだり]が違[ちが]うよ。"
+          "furigana": "坊[ぼう]や、切[きっ]符[ぷ]を落[お]としたよ。"
         },
         {
           "japanese": "隣の坊やは、転んでも泣かなくなった。",
@@ -447260,7 +447241,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -447374,20 +447355,22 @@
           "furigana": "家[か]族[ぞく]の写[しゃ]真[しん]をよく見[み]ると、背[はい]後[ご]に知[し]らない猫[ねこ]が写[うつ]っていた。"
         },
         {
-          "japanese": "自転車が背後から来ていますから、気をつけてください。",
-          "english": "There's a bicycle coming from behind, so please be careful.",
+          "japanese": "公園で、背後から飛んできたボールが頭に当たった。",
+          "english": "At the park, a ball came flying from behind and hit me on the head.",
           "sort_order": 2,
           "vocabulary_slugs": [
             "v-haigo",
-            "jitensha",
-            "kuru-v",
-            "v-kiwotsukeru"
+            "kouen",
+            "tobu",
+            "v-booru",
+            "atama",
+            "v-ataru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "jitensha",
+              "vocabulary_slug": "kouen",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
               "vocabulary_slug": "v-haigo",
@@ -447395,14 +447378,31 @@
               "end": 6
             },
             {
-              "vocabulary_slug": "kuru-v",
+              "vocabulary_slug": "tobu",
               "start": 8,
-              "end": 10,
-              "surface_form": "来て",
+              "end": 11,
+              "surface_form": "飛んで",
               "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "v-booru",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "atama",
+              "start": 17,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "v-ataru",
+              "start": 19,
+              "end": 23,
+              "surface_form": "当たった",
+              "inflection": "ta"
             }
           ],
-          "furigana": "自[じ]転[てん]車[しゃ]が背[はい]後[ご]から来[き]ていますから、気[き]をつけてください。"
+          "furigana": "公[こう]園[えん]で、背[はい]後[ご]から飛[と]んできたボールが頭[あたま]に当[あ]たった。"
         }
       ],
       "level": 22
