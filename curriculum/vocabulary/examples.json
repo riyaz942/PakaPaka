@@ -48263,21 +48263,21 @@
         ]
       },
       {
-        "japanese": "この海岸は波が高いので、泳いではいけません。",
-        "english": "The waves on this coast are high, so you mustn't swim here.",
+        "japanese": "夏の夜、友達と海岸で花火をした。",
+        "english": "One summer night, I set off fireworks on the beach with my friends.",
         "vocabulary_slugs": [
-          "kono",
-          "kaigan",
-          "nami",
-          "takai-adj",
-          "oyogu"
+          "natsu",
+          "yoru",
+          "tomodachi",
+          "hanabi",
+          "kaigan"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shima": {
@@ -141974,6 +141974,769 @@
           "kuruma",
           "dai-counter",
           "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hanareru-2": {
+    "example_sentences": [
+      {
+        "japanese": "ひもから放れた犬が、公園の中を走っている。",
+        "english": "A dog that got free from its leash is running around the park.",
+        "vocabulary_slugs": [
+          "v-himo",
+          "inu",
+          "kouen",
+          "naka",
+          "hashiru",
+          "v-hanareru-2"
+        ]
+      },
+      {
+        "japanese": "風船が子供の手から放れて、空に上がっていった。",
+        "english": "The balloon slipped free of the child's hand and rose into the sky.",
+        "vocabulary_slugs": [
+          "v-fuusen",
+          "kodomo-v",
+          "te-v",
+          "sora",
+          "agaru",
+          "v-hanareru-2"
+        ]
+      },
+      {
+        "japanese": "夜の間に牛が放れて、駅の前を歩いていたそうだ。",
+        "english": "I heard a cow got loose during the night and was walking around in front of the station.",
+        "vocabulary_slugs": [
+          "yoru",
+          "aida",
+          "ushi",
+          "eki",
+          "mae",
+          "aruku",
+          "v-hanareru-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hanasu-2": {
+    "example_sentences": [
+      {
+        "japanese": "人が多いから、お母さんの手を放さないでね。",
+        "english": "It's crowded, so don't let go of Mommy's hand, okay?",
+        "vocabulary_slugs": [
+          "hito",
+          "ooi",
+          "okaasan",
+          "te-v",
+          "v-hanasu-2"
+        ]
+      },
+      {
+        "japanese": "釣った魚が小さすぎたので、川に放した。",
+        "english": "The fish I caught was too small, so I released it into the river.",
+        "vocabulary_slugs": [
+          "v-tsuru-3",
+          "sakana",
+          "chiisai",
+          "kawa-v",
+          "v-hanasu-2"
+        ]
+      },
+      {
+        "japanese": "元気になった鳥を放すと、すぐ空へ飛んでいった。",
+        "english": "When I released the bird that had recovered, it flew straight off into the sky.",
+        "vocabulary_slugs": [
+          "genki",
+          "naru-become",
+          "tori",
+          "sugu",
+          "sora",
+          "tobu",
+          "v-hanasu-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hanatsu": {
+    "example_sentences": [
+      {
+        "japanese": "夜になると、この花は甘い匂いを放つ。",
+        "english": "At night, this flower gives off a sweet scent.",
+        "vocabulary_slugs": [
+          "yoru",
+          "naru-become",
+          "kono",
+          "hana-v",
+          "amai",
+          "v-nioi",
+          "v-hanatsu"
+        ]
+      },
+      {
+        "japanese": "暗い庭で、小さな虫が光を放っていた。",
+        "english": "In the dark garden, a tiny insect was giving off light.",
+        "vocabulary_slugs": [
+          "kurai",
+          "niwa",
+          "v-chiisana",
+          "mushi",
+          "v-hikari",
+          "v-hanatsu"
+        ]
+      },
+      {
+        "japanese": "冷蔵庫の奥で、古い牛乳がひどい匂いを放っている。",
+        "english": "At the back of the fridge, some old milk is giving off an awful smell.",
+        "vocabulary_slugs": [
+          "reizouko",
+          "v-oku",
+          "furui-adj",
+          "gyuunyuu",
+          "v-hidoi",
+          "v-nioi",
+          "v-hanatsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hirou-3": {
+    "example_sentences": [
+      {
+        "japanese": "道で財布を拾ったので、交番に届けた。",
+        "english": "I found a wallet on the street, so I took it to the police box.",
+        "vocabulary_slugs": [
+          "michi-v",
+          "saifu",
+          "kouban",
+          "todokeru",
+          "v-hirou-3"
+        ]
+      },
+      {
+        "japanese": "ペンを拾ってくれて、ありがとうございます。",
+        "english": "Thank you for picking up my pen.",
+        "vocabulary_slugs": [
+          "pen",
+          "kureru",
+          "v-arigatougozaimasu",
+          "v-hirou-3"
+        ]
+      },
+      {
+        "japanese": "秋になると、妹はいつも赤い葉を拾って帰ってくる。",
+        "english": "When autumn comes, my little sister always picks up red leaves and brings them home.",
+        "vocabulary_slugs": [
+          "aki",
+          "naru-become",
+          "imouto",
+          "itsumo",
+          "akai",
+          "v-ha",
+          "kaeru-v",
+          "v-hirou-3"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-houru": {
+    "example_sentences": [
+      {
+        "japanese": "娘は脱いだ靴下を、いつもベッドの下に放る。",
+        "english": "My daughter always tosses the socks she's taken off under the bed.",
+        "vocabulary_slugs": [
+          "musume",
+          "nugu",
+          "kutsushita",
+          "itsumo",
+          "beddo",
+          "shita-v",
+          "v-houru"
+        ]
+      },
+      {
+        "japanese": "祖父がボールを放るたびに、犬が走って取りに行く。",
+        "english": "Every time my grandfather tosses the ball, the dog runs to get it.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-booru",
+          "inu",
+          "hashiru",
+          "toru",
+          "iku-v",
+          "v-houru"
+        ]
+      },
+      {
+        "japanese": "疲れていても、仕事を途中で放ることはできない。",
+        "english": "Even if I'm tired, I can't just drop a job halfway through.",
+        "vocabulary_slugs": [
+          "v-tsukareru",
+          "shigoto",
+          "v-tochuu",
+          "v-houru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaihou": {
+    "example_sentences": [
+      {
+        "japanese": "夏休みの間、学校のプールは町の人に開放される。",
+        "english": "During summer vacation, the school pool is opened to the people of the town.",
+        "vocabulary_slugs": [
+          "v-natsuyasumi",
+          "aida",
+          "gakkou-v",
+          "v-puuru",
+          "machi-v",
+          "hito",
+          "v-kaihou"
+        ]
+      },
+      {
+        "japanese": "掃除をしている間は、二階の窓を開放しておいてください。",
+        "english": "Please leave the second-floor windows open while you're cleaning.",
+        "vocabulary_slugs": [
+          "souji-suru",
+          "aida",
+          "v-nikai",
+          "mado",
+          "v-kaihou"
+        ]
+      },
+      {
+        "japanese": "大学の図書館は、学生以外の人にも開放されていますか。",
+        "english": "Is the university library open to people who aren't students too?",
+        "vocabulary_slugs": [
+          "daigaku",
+          "toshokan",
+          "gakusei",
+          "hito",
+          "v-kaihou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kishi": {
+    "example_sentences": [
+      {
+        "japanese": "川の向こうの岸に、釣りをしている人が見える。",
+        "english": "I can see someone fishing on the far bank of the river.",
+        "vocabulary_slugs": [
+          "kawa-v",
+          "v-mukou-2",
+          "tsuri",
+          "hito",
+          "mieru",
+          "v-kishi"
+        ]
+      },
+      {
+        "japanese": "船が岸に着くまで、席を立たないでください。",
+        "english": "Please stay in your seats until the boat reaches the shore.",
+        "vocabulary_slugs": [
+          "fune",
+          "v-tsuku-2",
+          "seki-seat",
+          "tatsu-v",
+          "v-kishi"
+        ]
+      },
+      {
+        "japanese": "泳いで疲れたので、岸に上がって少し休んだ。",
+        "english": "I was tired from swimming, so I got out onto the shore and rested a little.",
+        "vocabulary_slugs": [
+          "oyogu",
+          "v-tsukareru",
+          "agaru",
+          "sukoshi",
+          "yasumu",
+          "v-kishi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-maneku": {
+    "example_sentences": [
+      {
+        "japanese": "祖父の誕生日に、近所の人を家に招いた。",
+        "english": "We invited the neighbors to our house for my grandfather's birthday.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-tanjoubi",
+          "v-kinjo",
+          "hito",
+          "ie",
+          "v-maneku"
+        ]
+      },
+      {
+        "japanese": "大学に有名な作家を招いて、話を聞くことになりました。",
+        "english": "It's been decided that we'll invite a famous author to the university to give a talk.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "yuumei",
+          "v-sakka",
+          "hanashi",
+          "kiku-v",
+          "v-maneku"
+        ]
+      },
+      {
+        "japanese": "新しい先生も晩ご飯に招きませんか。",
+        "english": "Why don't we invite the new teacher to dinner too?",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "sensei",
+          "bangohan",
+          "v-maneku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mawari": {
+    "example_sentences": [
+      {
+        "japanese": "駅の周りには安い店が多いから、いつも人がたくさんいる。",
+        "english": "There are a lot of cheap shops around the station, so it's always full of people.",
+        "vocabulary_slugs": [
+          "eki",
+          "yasui-adj",
+          "mise",
+          "ooi",
+          "itsumo",
+          "hito",
+          "takusan",
+          "iru-exist",
+          "v-mawari"
+        ]
+      },
+      {
+        "japanese": "周りの人がみんな笑っていたので、私も笑ってしまった。",
+        "english": "Everyone around me was laughing, so I ended up laughing too.",
+        "vocabulary_slugs": [
+          "hito",
+          "minna",
+          "warau",
+          "watashi",
+          "v-mawari"
+        ]
+      },
+      {
+        "japanese": "夜は周りが静かなので、小さな音でもよく聞こえます。",
+        "english": "It's quiet all around at night, so you can hear even small sounds clearly.",
+        "vocabulary_slugs": [
+          "yoru",
+          "shizuka",
+          "v-chiisana",
+          "v-oto",
+          "yoku",
+          "kikoeru",
+          "v-mawari"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nageru": {
+    "example_sentences": [
+      {
+        "japanese": "弟が投げたボールが、隣の家の窓に当たった。",
+        "english": "The ball my little brother threw hit the window of the house next door.",
+        "vocabulary_slugs": [
+          "otouto",
+          "v-booru",
+          "tonari",
+          "ie",
+          "mado",
+          "v-ataru",
+          "v-nageru"
+        ]
+      },
+      {
+        "japanese": "かばんをソファに投げないで、ちゃんと机に置いてください。",
+        "english": "Please don't throw your bag on the sofa. Put it on the desk properly.",
+        "vocabulary_slugs": [
+          "kaban",
+          "v-sofa",
+          "v-chanto",
+          "tsukue",
+          "oku",
+          "v-nageru"
+        ]
+      },
+      {
+        "japanese": "もっとゆっくり投げてくれたら、私も取れると思う。",
+        "english": "If you threw it more slowly, I think I could catch it too.",
+        "vocabulary_slugs": [
+          "motto",
+          "yukkuri",
+          "kureru",
+          "watashi",
+          "toru",
+          "v-nageru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-rei": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、もう少し易しい例はありませんか。",
+        "english": "Excuse me, do you have a slightly easier example?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-mousukoshi",
+          "yasashii",
+          "aru",
+          "v-rei"
+        ]
+      },
+      {
+        "japanese": "この言葉は、例がないと意味がよく分からない。",
+        "english": "Without an example, I can't really tell what this word means.",
+        "vocabulary_slugs": [
+          "kono",
+          "kotoba",
+          "v-nai-2",
+          "imi",
+          "yoku",
+          "wakaru",
+          "v-rei"
+        ]
+      },
+      {
+        "japanese": "悪い例として、兄の部屋の写真を見せられた。",
+        "english": "I was shown a photo of my big brother's room as a bad example.",
+        "vocabulary_slugs": [
+          "warui",
+          "ani",
+          "heya",
+          "shashin",
+          "miseru",
+          "v-rei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-reigai": {
+    "example_sentences": [
+      {
+        "japanese": "父は毎朝走る。雨の日も例外ではない。",
+        "english": "My father runs every morning. Rainy days are no exception.",
+        "vocabulary_slugs": [
+          "chichi",
+          "maiasa",
+          "hashiru",
+          "ame-v",
+          "hi-sun-v",
+          "v-reigai"
+        ]
+      },
+      {
+        "japanese": "「今回だけは例外ですよ」と言って、先生は遅れた宿題を受け取った。",
+        "english": "\"Just this once, I'll make an exception,\" said the teacher, and accepted the late homework.",
+        "vocabulary_slugs": [
+          "v-konkai",
+          "iu-v",
+          "sensei",
+          "okureru",
+          "shukudai",
+          "v-uketoru",
+          "v-reigai"
+        ]
+      },
+      {
+        "japanese": "ここにペットは入れません。でも、小さい鳥は例外です。",
+        "english": "Pets aren't allowed in here. Small birds are an exception, though.",
+        "vocabulary_slugs": [
+          "koko",
+          "v-petto",
+          "hairu-v",
+          "demo",
+          "chiisai",
+          "tori",
+          "v-reigai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-senmon": {
+    "example_sentences": [
+      {
+        "japanese": "「大学での専門は何ですか。」「経済です。」",
+        "english": "\"What's your major at university?\" \"Economics.\"",
+        "vocabulary_slugs": [
+          "daigaku",
+          "nan",
+          "keizai",
+          "v-senmon"
+        ]
+      },
+      {
+        "japanese": "目の病気は専門ではないので、別の医者に聞いてください。",
+        "english": "Eye diseases aren't my specialty, so please ask another doctor.",
+        "vocabulary_slugs": [
+          "me-v",
+          "byouki",
+          "betsu",
+          "isha",
+          "kiku-v",
+          "v-senmon"
+        ]
+      },
+      {
+        "japanese": "この店は、古い時計を専門に売っている。",
+        "english": "This shop specializes in selling old clocks.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "furui-adj",
+          "tokei",
+          "uru",
+          "v-senmon"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoutai": {
+    "example_sentences": [
+      {
+        "japanese": "友達の結婚式に招待されたので、新しい靴を買った。",
+        "english": "I was invited to a friend's wedding, so I bought new shoes.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "v-kekkonshiki",
+          "atarashii-adj",
+          "kutsu",
+          "kau-v",
+          "v-shoutai"
+        ]
+      },
+      {
+        "japanese": "ご招待ありがとうございます。土曜日を楽しみにしています。",
+        "english": "Thank you for the invitation. I'm looking forward to Saturday.",
+        "vocabulary_slugs": [
+          "v-arigatougozaimasu",
+          "doyoubi",
+          "v-tanoshimi",
+          "v-shoutai"
+        ]
+      },
+      {
+        "japanese": "会社の人を招待して、庭で肉を焼くことにした。",
+        "english": "I decided to invite some people from work and grill meat in the garden.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "hito",
+          "niwa",
+          "niku",
+          "v-yaku-2",
+          "v-shoutai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shuuhen": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、この周辺に喫茶店はありますか。",
+        "english": "Excuse me, is there a coffee shop in this area?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kono",
+          "kissaten",
+          "aru",
+          "v-shuuhen"
+        ]
+      },
+      {
+        "japanese": "お正月は人が多いため、神社の周辺に車を止めることができません。",
+        "english": "Because of the New Year crowds, you can't park in the area around the shrine.",
+        "vocabulary_slugs": [
+          "v-shougatsu",
+          "hito",
+          "ooi",
+          "v-jinja",
+          "kuruma",
+          "tomeru-stop",
+          "v-shuuhen"
+        ]
+      },
+      {
+        "japanese": "アパートを決める前に、周辺の道を一人で歩いておいた。",
+        "english": "Before deciding on the apartment, I walked the streets around it on my own.",
+        "vocabulary_slugs": [
+          "v-apaato",
+          "kimeru-v",
+          "mae",
+          "michi-v",
+          "hitori-de",
+          "aruku",
+          "v-shuuhen"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tatoe-2": {
+    "example_sentences": [
+      {
+        "japanese": "先生の例えは面白いから、難しい話もよく分かる。",
+        "english": "Our teacher's metaphors are fun, so even difficult topics make sense.",
+        "vocabulary_slugs": [
+          "sensei",
+          "omoshiroi",
+          "muzukashii",
+          "hanashi",
+          "yoku",
+          "wakaru",
+          "v-tatoe-2"
+        ]
+      },
+      {
+        "japanese": "父が何でもサッカーの例えで話すので、母は困っている。",
+        "english": "My father uses soccer metaphors for everything, and my mother is at a loss.",
+        "vocabulary_slugs": [
+          "chichi",
+          "nani-demo",
+          "sakkaa",
+          "hanasu-v",
+          "haha",
+          "komaru",
+          "v-tatoe-2"
+        ]
+      },
+      {
+        "japanese": "「人生は旅だ」という例えをよく聞きます。",
+        "english": "You often hear the metaphor \"life is a journey.\"",
+        "vocabulary_slugs": [
+          "v-jinsei",
+          "v-tabi",
+          "yoku",
+          "kiku-v",
+          "v-tatoe-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tatoeru": {
+    "example_sentences": [
+      {
+        "japanese": "自分を動物に例えるなら、何だと思いますか。",
+        "english": "If you had to compare yourself to an animal, which one would it be?",
+        "vocabulary_slugs": [
+          "jibun",
+          "doubutsu",
+          "nan",
+          "v-tatoeru"
+        ]
+      },
+      {
+        "japanese": "妹は、怒った姉を台風に例えた。",
+        "english": "My little sister compared our angry big sister to a typhoon.",
+        "vocabulary_slugs": [
+          "imouto",
+          "okoru-angry",
+          "ane",
+          "taifuu",
+          "v-tatoeru"
+        ]
+      },
+      {
+        "japanese": "この味を、ほかの料理に例えるのは難しい。",
+        "english": "It's hard to compare this flavor to any other dish.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-aji",
+          "hoka",
+          "ryouri",
+          "muzukashii",
+          "v-tatoeru"
         ]
       }
     ],
