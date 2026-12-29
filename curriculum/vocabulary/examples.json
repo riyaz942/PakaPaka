@@ -30061,12 +30061,15 @@
   "shiharau": {
     "example_sentences": [
       {
-        "japanese": "税金は来週までに支払わなければなりません。",
-        "english": "The tax has to be paid by next week.",
+        "japanese": "カードで支払う場合は、ここに名前を書いてください。",
+        "english": "If you're paying by card, please write your name here.",
         "vocabulary_slugs": [
-          "zeikin",
-          "raishuu",
-          "shiharau"
+          "v-kaado",
+          "shiharau",
+          "baai",
+          "koko",
+          "namae",
+          "kaku"
         ]
       },
       {
@@ -30091,9 +30094,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "shijou": {
@@ -147357,6 +147360,725 @@
           "kao",
           "suru",
           "yasashii-n4"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chiku": {
+    "example_sentences": [
+      {
+        "japanese": "この地区では、月曜日にごみを集めます。",
+        "english": "In this area, trash is collected on Mondays.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-chiku",
+          "getsuyoubi",
+          "gomi",
+          "v-atsumeru"
+        ]
+      },
+      {
+        "japanese": "町の古い地区には、狭い道が多い。",
+        "english": "There are a lot of narrow streets in the old district of town.",
+        "vocabulary_slugs": [
+          "machi-v",
+          "furui-adj",
+          "v-chiku",
+          "semai",
+          "michi-v",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "台風のときは、川に近い地区が一番危ないです。",
+        "english": "During a typhoon, the areas close to the river are the most dangerous.",
+        "vocabulary_slugs": [
+          "taifuu",
+          "kawa-v",
+          "chikai",
+          "v-chiku",
+          "abunai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-girigiri": {
+    "example_sentences": [
+      {
+        "japanese": "締め切りぎりぎりに、レポートを出した。",
+        "english": "I turned in my report right before the deadline.",
+        "vocabulary_slugs": [
+          "v-shimekiri",
+          "v-girigiri",
+          "v-repooto",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "大きいソファが、ぎりぎりドアを通りました。",
+        "english": "The big sofa just barely made it through the door.",
+        "vocabulary_slugs": [
+          "ookii",
+          "v-sofa",
+          "v-girigiri",
+          "doa",
+          "tooru"
+        ]
+      },
+      {
+        "japanese": "テストは六十点で、ぎりぎり合格したよ。",
+        "english": "I got sixty on the test, so I just scraped a pass.",
+        "vocabulary_slugs": [
+          "tesuto",
+          "roku-v",
+          "juu-v",
+          "v-ten-2",
+          "v-girigiri",
+          "goukaku-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaminoke": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、スープに髪の毛が入っています。",
+        "english": "Excuse me, there's a hair in my soup.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-suupu",
+          "v-kaminoke",
+          "hairu-v"
+        ]
+      },
+      {
+        "japanese": "長い髪の毛は、乾かすのが大変だ。",
+        "english": "Long hair is a pain to dry.",
+        "vocabulary_slugs": [
+          "nagai-adj",
+          "v-kaminoke",
+          "kawakasu",
+          "taihen"
+        ]
+      },
+      {
+        "japanese": "十年前の父は、今より髪の毛が多かった。",
+        "english": "Ten years ago, my dad had more hair than he does now.",
+        "vocabulary_slugs": [
+          "juu-v",
+          "mae",
+          "chichi",
+          "ima",
+          "v-kaminoke",
+          "ooi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ke": {
+    "example_sentences": [
+      {
+        "japanese": "黒いセーターに、猫の毛がたくさん付いている。",
+        "english": "There's cat hair all over my black sweater.",
+        "vocabulary_slugs": [
+          "kuroi",
+          "seetaa",
+          "neko",
+          "v-ke",
+          "takusan",
+          "v-tsuku-3"
+        ]
+      },
+      {
+        "japanese": "毛が長すぎて、犬の目が全然見えない。",
+        "english": "The dog's fur is so long that you can't see its eyes at all.",
+        "vocabulary_slugs": [
+          "v-ke",
+          "nagai-adj",
+          "inu",
+          "me-v",
+          "zenzen",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "毛の柔らかい歯ブラシを使っています。",
+        "english": "I use a toothbrush with soft bristles.",
+        "vocabulary_slugs": [
+          "v-ke",
+          "v-yawarakai",
+          "haburashi",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ku": {
+    "example_sentences": [
+      {
+        "japanese": "東京には、二十三の区があります。",
+        "english": "Tokyo has twenty-three wards.",
+        "vocabulary_slugs": [
+          "ni-v",
+          "juu-v",
+          "san-v",
+          "v-ku",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "姉は同じ区に住んでいるのに、あまり会えない。",
+        "english": "My older sister lives in the same ward, but I don't get to see her much.",
+        "vocabulary_slugs": [
+          "ane",
+          "onaji",
+          "v-ku",
+          "sumu",
+          "amari",
+          "au"
+        ]
+      },
+      {
+        "japanese": "この区のプールは、子供なら無料で使えます。",
+        "english": "The pools in this ward are free for children to use.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ku",
+          "v-puuru",
+          "kodomo-v",
+          "v-muryou",
+          "tsukau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kubetsu": {
+    "example_sentences": [
+      {
+        "japanese": "塩と砂糖は、見ただけでは区別できない。",
+        "english": "You can't tell salt and sugar apart just by looking.",
+        "vocabulary_slugs": [
+          "shio",
+          "satou",
+          "miru-v",
+          "v-kubetsu",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "カタカナの「シ」と「ツ」は、区別しにくいですね。",
+        "english": "The katakana シ and ツ are hard to tell apart, aren't they?",
+        "vocabulary_slugs": [
+          "katakana",
+          "v-kubetsu"
+        ]
+      },
+      {
+        "japanese": "仕事と休みの時間を、はっきり区別したほうがいいよ。",
+        "english": "You should keep a clear line between work time and time off.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-yasumi",
+          "jikan",
+          "v-hakkiri",
+          "v-kubetsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuraberu": {
+    "example_sentences": [
+      {
+        "japanese": "三つの店の値段を比べてから、冷蔵庫を買いました。",
+        "english": "I bought a fridge after comparing prices at three stores.",
+        "vocabulary_slugs": [
+          "mittsu",
+          "mise",
+          "nedan",
+          "v-kuraberu",
+          "reizouko",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "兄と背を比べたら、私のほうが少し高かった。",
+        "english": "When I compared heights with my older brother, I was a little taller.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-sei-5",
+          "v-kuraberu",
+          "watashi",
+          "sukoshi",
+          "takai-adj"
+        ]
+      },
+      {
+        "japanese": "去年と比べると、漢字が速く読めるようになりました。",
+        "english": "Compared to last year, I can read kanji faster now.",
+        "vocabulary_slugs": [
+          "kyonen",
+          "v-kuraberu",
+          "kanji-word",
+          "hayai-fast",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-moufu": {
+    "example_sentences": [
+      {
+        "japanese": "机で寝ている弟に、毛布を掛けてあげた。",
+        "english": "I put a blanket over my little brother, who was asleep at his desk.",
+        "vocabulary_slugs": [
+          "tsukue",
+          "neru",
+          "otouto",
+          "v-moufu",
+          "kakeru-hang",
+          "ageru"
+        ]
+      },
+      {
+        "japanese": "子供のとき、この毛布がないと眠れなかった。",
+        "english": "When I was a kid, I couldn't sleep without this blanket.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "kono",
+          "v-moufu",
+          "v-nai-2",
+          "v-nemuru"
+        ]
+      },
+      {
+        "japanese": "天気がいいから、毛布を洗いましょう。",
+        "english": "The weather's nice, so let's wash the blankets.",
+        "vocabulary_slugs": [
+          "tenki",
+          "ii",
+          "v-moufu",
+          "arau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sasaeru": {
+    "example_sentences": [
+      {
+        "japanese": "祖母の腕を支えながら、階段を降りた。",
+        "english": "I went down the stairs, holding my grandmother's arm to support her.",
+        "vocabulary_slugs": [
+          "sobo",
+          "v-ude",
+          "v-sasaeru",
+          "kaidan",
+          "oriru"
+        ]
+      },
+      {
+        "japanese": "仕事がなかったとき、家族が支えてくれました。",
+        "english": "My family supported me when I had no work.",
+        "vocabulary_slugs": [
+          "shigoto",
+          "v-nai-2",
+          "kazoku",
+          "v-sasaeru",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "二本の太い木が、古い橋を支えている。",
+        "english": "Two thick logs hold up the old bridge.",
+        "vocabulary_slugs": [
+          "ni-v",
+          "hon-counter",
+          "futoi-adj",
+          "ki-tree-v",
+          "furui-adj",
+          "hashi-bridge",
+          "v-sasaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shihai": {
+    "example_sentences": [
+      {
+        "japanese": "昔、この島は遠い国に支配されていました。",
+        "english": "Long ago, this island was ruled by a faraway country.",
+        "vocabulary_slugs": [
+          "v-mukashi",
+          "kono",
+          "shima",
+          "tooi",
+          "v-kuni",
+          "v-shihai"
+        ]
+      },
+      {
+        "japanese": "一つの会社が、スマホの市場を支配している。",
+        "english": "A single company dominates the smartphone market.",
+        "vocabulary_slugs": [
+          "hitotsu",
+          "kaisha",
+          "v-sumaho",
+          "shijou",
+          "v-shihai"
+        ]
+      },
+      {
+        "japanese": "うちの家族は、猫に支配されているみたいだ。",
+        "english": "My family seems to be under the control of the cat.",
+        "vocabulary_slugs": [
+          "uchi",
+          "kazoku",
+          "neko",
+          "v-shihai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiharai": {
+    "example_sentences": [
+      {
+        "japanese": "お支払いは、二階のレジでお願いします。",
+        "english": "Please pay at the register on the second floor.",
+        "vocabulary_slugs": [
+          "v-shiharai",
+          "v-nikai",
+          "v-reji",
+          "onegaishimasu"
+        ]
+      },
+      {
+        "japanese": "今月は車の支払いがあるから、飲みに行けない。",
+        "english": "I've got a car payment this month, so I can't go out drinking.",
+        "vocabulary_slugs": [
+          "kongetsu",
+          "kuruma",
+          "v-shiharai",
+          "aru",
+          "nomu-v",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "スマホで支払いができるので、財布を忘れても大丈夫だ。",
+        "english": "I can make payments with my phone, so it's fine even if I forget my wallet.",
+        "vocabulary_slugs": [
+          "v-sumaho",
+          "v-shiharai",
+          "dekiru",
+          "saifu",
+          "wasureru",
+          "daijoubu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiji": {
+    "example_sentences": [
+      {
+        "japanese": "あの市長は、特に若い人に支持されています。",
+        "english": "That mayor has especially strong support among young people.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-shichou",
+          "tokuni",
+          "wakai",
+          "hito",
+          "v-shiji"
+        ]
+      },
+      {
+        "japanese": "私の案を支持してくれたのは、部長だけだった。",
+        "english": "The only one who backed my idea was the department head.",
+        "vocabulary_slugs": [
+          "watashi",
+          "v-an",
+          "v-shiji",
+          "kureru",
+          "buchou"
+        ]
+      },
+      {
+        "japanese": "住民の支持がなければ、この計画は進められない。",
+        "english": "Without the residents' support, we can't move forward with this plan.",
+        "vocabulary_slugs": [
+          "v-juumin",
+          "v-shiji",
+          "v-nai-2",
+          "kono",
+          "keikaku",
+          "v-susumeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shishutsu": {
+    "example_sentences": [
+      {
+        "japanese": "支出を全部ノートに書くようにしています。",
+        "english": "I make a point of writing down all my expenses in a notebook.",
+        "vocabulary_slugs": [
+          "v-shishutsu",
+          "zenbu",
+          "nooto",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "エアコンを修理したので、先月は支出が多かった。",
+        "english": "I had the air conditioner repaired, so my expenses were high last month.",
+        "vocabulary_slugs": [
+          "v-eakon",
+          "shuuri-suru",
+          "sengetsu",
+          "v-shishutsu",
+          "ooi"
+        ]
+      },
+      {
+        "japanese": "支出を減らすために、家でコーヒーを入れて持っていく。",
+        "english": "To cut my spending, I make coffee at home and take it with me.",
+        "vocabulary_slugs": [
+          "v-shishutsu",
+          "herasu",
+          "ie",
+          "koohii",
+          "ireru-v",
+          "motsu",
+          "iku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shitaku": {
+    "example_sentences": [
+      {
+        "japanese": "早く支度をしないと、バスに遅れるよ。",
+        "english": "If you don't get ready soon, you'll be late for the bus.",
+        "vocabulary_slugs": [
+          "hayai-early",
+          "v-shitaku",
+          "suru",
+          "basu",
+          "okureru"
+        ]
+      },
+      {
+        "japanese": "妹は、出かける支度に一時間も掛かる。",
+        "english": "My little sister takes a whole hour to get ready to go out.",
+        "vocabulary_slugs": [
+          "imouto",
+          "dekakeru",
+          "v-shitaku",
+          "ichi-v",
+          "jikan",
+          "kakaru-v"
+        ]
+      },
+      {
+        "japanese": "旅行の支度は、もうできましたか。",
+        "english": "Are you all packed and ready for your trip?",
+        "vocabulary_slugs": [
+          "ryokou-suru",
+          "v-shitaku",
+          "mou",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiten": {
+    "example_sentences": [
+      {
+        "japanese": "来月から、京都の支店で働くことになりました。",
+        "english": "Starting next month, I'll be working at the Kyoto branch.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "v-shiten",
+          "hataraku"
+        ]
+      },
+      {
+        "japanese": "人気のレストランが、駅の近くに支店を出した。",
+        "english": "A popular restaurant opened a branch near the station.",
+        "vocabulary_slugs": [
+          "v-ninki",
+          "resutoran",
+          "eki",
+          "chikaku",
+          "v-shiten",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "大きいサイズは、他の支店にあるかもしれません。",
+        "english": "Another branch might have the larger size.",
+        "vocabulary_slugs": [
+          "ookii",
+          "saizu",
+          "hoka",
+          "v-shiten",
+          "aru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoshinsha": {
+    "example_sentences": [
+      {
+        "japanese": "スキーは初心者なので、ゆっくり教えてください。",
+        "english": "I'm a beginner at skiing, so please teach me slowly.",
+        "vocabulary_slugs": [
+          "sukii",
+          "v-shoshinsha",
+          "yukkuri",
+          "oshieru"
+        ]
+      },
+      {
+        "japanese": "このギターは、初心者にも弾きやすいです。",
+        "english": "This guitar is easy to play, even for beginners.",
+        "vocabulary_slugs": [
+          "kono",
+          "gitaa",
+          "v-shoshinsha",
+          "v-hiku"
+        ]
+      },
+      {
+        "japanese": "最初はみんな初心者だから、心配しなくてもいいよ。",
+        "english": "Everyone's a beginner at first, so you don't have to worry.",
+        "vocabulary_slugs": [
+          "saisho",
+          "minna",
+          "v-shoshinsha",
+          "shinpai-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tabehoudai": {
+    "example_sentences": [
+      {
+        "japanese": "この店は、二千円でケーキが食べ放題です。",
+        "english": "At this place, it's all-you-can-eat cake for two thousand yen.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "ni-v",
+          "sen-v",
+          "en-money",
+          "keeki",
+          "v-tabehoudai"
+        ]
+      },
+      {
+        "japanese": "食べ放題で食べすぎて、もう歩けない。",
+        "english": "I ate too much at the all-you-can-eat, and now I can't walk.",
+        "vocabulary_slugs": [
+          "v-tabehoudai",
+          "taberu",
+          "mou",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "今夜は食べ放題に行くから、昼ご飯は食べないつもりだ。",
+        "english": "I'm going to an all-you-can-eat place tonight, so I plan to skip lunch.",
+        "vocabulary_slugs": [
+          "v-konya",
+          "v-tabehoudai",
+          "iku-v",
+          "hirugohan",
+          "taberu"
         ]
       }
     ],
