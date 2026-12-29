@@ -532909,7 +532909,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -532961,45 +532961,45 @@
           "furigana": "十[じゅう]年[ねん]も一[いっ]緒[しょ]にいるこの犬[いぬ]は、いわば家[か]族[ぞく]の一[いち]員[いん]だ。"
         },
         {
-          "japanese": "いわば私のガソリンだから、朝のコーヒーはやめられない。",
-          "english": "Morning coffee is my gasoline, so to speak, so I can't give it up.",
+          "japanese": "朝のコーヒーは、いわば私のガソリンだから、やめられない。",
+          "english": "My morning coffee is my gasoline, so to speak, so I can't give it up.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "watashi",
-            "v-gasorin",
             "asa",
             "koohii",
-            "v-yameru",
-            "v-iwaba"
+            "v-iwaba",
+            "watashi",
+            "v-gasorin",
+            "v-yameru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-iwaba",
-              "start": 0,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "watashi",
-              "start": 3,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "v-gasorin",
-              "start": 5,
-              "end": 9
-            },
-            {
               "vocabulary_slug": "asa",
-              "start": 13,
-              "end": 14
+              "start": 0,
+              "end": 1
             },
             {
               "vocabulary_slug": "koohii",
-              "start": 15,
-              "end": 19
+              "start": 2,
+              "end": 6
+            },
+            {
+              "vocabulary_slug": "v-iwaba",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "watashi",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-gasorin",
+              "start": 13,
+              "end": 17
             }
           ],
-          "furigana": "いわば私[わたし]のガソリンだから、朝[あさ]のコーヒーはやめられない。"
+          "furigana": "朝[あさ]のコーヒーは、いわば私[わたし]のガソリンだから、やめられない。"
         },
         {
           "japanese": "何も決まらない会議は、いわば大人の昼寝です。",
@@ -533101,7 +533101,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -533142,16 +533142,16 @@
           "furigana": "今[こん]週[しゅう]は忙[いそが]しすぎて、まともな食[しょく]事[じ]をしていない。"
         },
         {
-          "japanese": "友達の結婚式は明日なのに、まともな靴が一つもない。",
-          "english": "My friend's wedding is tomorrow, and I don't have a single decent pair of shoes.",
+          "japanese": "友達の結婚式は明日なのに、まともな靴を持っていない。",
+          "english": "My friend's wedding is tomorrow, and I don't own a decent pair of shoes.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "tomodachi",
             "v-kekkonshiki",
             "ashita",
+            "v-matomo",
             "kutsu",
-            "hitotsu",
-            "v-matomo"
+            "motsu"
           ],
           "word_spans": [
             {
@@ -533180,12 +533180,14 @@
               "end": 18
             },
             {
-              "vocabulary_slug": "hitotsu",
+              "vocabulary_slug": "motsu",
               "start": 19,
-              "end": 21
+              "end": 22,
+              "surface_form": "持って",
+              "inflection": "te"
             }
           ],
-          "furigana": "友[とも]達[だち]の結[けっ]婚[こん]式[しき]は明日[あした]なのに、まともな靴[くつ]が一[ひと]つもない。"
+          "furigana": "友[とも]達[だち]の結[けっ]婚[こん]式[しき]は明日[あした]なのに、まともな靴[くつ]を持[も]っていない。"
         },
         {
           "japanese": "風邪で声が出なくて、電話でまともに話せませんでした。",
@@ -533602,68 +533604,70 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "紅茶には、砂糖の代わりにハニーを入れています。",
-          "english": "I put honey in my tea instead of sugar.",
+          "japanese": "喫茶店でハニーミルクを頼んだら、思ったより甘かった。",
+          "english": "I ordered a honey milk at the coffee shop, and it was sweeter than I expected.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "v-koucha",
-            "satou",
-            "v-kawari",
-            "ireru-v",
-            "v-hanii"
+            "kissaten",
+            "v-hanii",
+            "v-miruku",
+            "tanomu",
+            "omou",
+            "amai"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-koucha",
+              "vocabulary_slug": "kissaten",
               "start": 0,
-              "end": 2
-            },
-            {
-              "vocabulary_slug": "satou",
-              "start": 5,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "v-kawari",
-              "start": 8,
-              "end": 11
+              "end": 3
             },
             {
               "vocabulary_slug": "v-hanii",
-              "start": 12,
-              "end": 15
+              "start": 4,
+              "end": 7
             },
             {
-              "vocabulary_slug": "ireru-v",
+              "vocabulary_slug": "v-miruku",
+              "start": 7,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "omou",
               "start": 16,
               "end": 19,
-              "surface_form": "入れて",
-              "inflection": "te"
+              "surface_form": "思った",
+              "inflection": "ta"
+            },
+            {
+              "vocabulary_slug": "amai",
+              "start": 21,
+              "end": 25,
+              "surface_form": "甘かった",
+              "inflection": "ta"
             }
           ],
-          "furigana": "紅[こう]茶[ちゃ]には、砂[さ]糖[とう]の代[か]わりにハニーを入[い]れています。"
+          "furigana": "喫[きっ]茶[さ]店[てん]でハニーミルクを頼[たの]んだら、思[おも]ったより甘[あま]かった。"
         },
         {
-          "japanese": "パンにハニーを塗りすぎて、手まで甘くなった。",
-          "english": "I spread so much honey on my bread that even my hands got sweet.",
+          "japanese": "新しいハニー味のアイス、もう食べた？",
+          "english": "Have you tried the new honey-flavored ice cream yet?",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "pan",
-            "v-nuru",
-            "te-v",
-            "amai",
-            "naru-become",
-            "v-hanii"
+            "atarashii-adj",
+            "v-hanii",
+            "v-aji",
+            "v-aisu",
+            "taberu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "pan",
+              "vocabulary_slug": "atarashii-adj",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "v-hanii",
@@ -533671,14 +533675,24 @@
               "end": 6
             },
             {
-              "vocabulary_slug": "naru-become",
-              "start": 18,
-              "end": 21,
-              "surface_form": "なった",
+              "vocabulary_slug": "v-aji",
+              "start": 6,
+              "end": 7
+            },
+            {
+              "vocabulary_slug": "v-aisu",
+              "start": 8,
+              "end": 11
+            },
+            {
+              "vocabulary_slug": "taberu",
+              "start": 14,
+              "end": 17,
+              "surface_form": "食べた",
               "inflection": "ta"
             }
           ],
-          "furigana": "パンにハニーを塗[ぬ]りすぎて、手[て]まで甘[あま]くなった。"
+          "furigana": "新[あたら]しいハニー味[あじ]のアイス、もう食[た]べた？"
         },
         {
           "japanese": "「ハニー、朝ご飯ができたよ」と映画の男が妻に言った。",
@@ -543988,7 +544002,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -544034,17 +544048,17 @@
           "furigana": "クラスを代[だい]表[ひょう]して、先[せん]生[せい]にお礼[れい]を言[い]いました。"
         },
         {
-          "japanese": "兄は水泳の代表に選ばれて、毎日プールに通っている。",
-          "english": "My older brother was picked for the swim team, so he goes to the pool every day.",
+          "japanese": "兄は学校の代表に選ばれて、水泳の大会に出ることになった。",
+          "english": "My older brother was chosen to represent his school, so he'll be competing in a swim meet.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "ani",
-            "suiei",
+            "gakkou-v",
+            "v-daihyou",
             "erabu",
-            "mainichi",
-            "v-puuru",
-            "kayou",
-            "v-daihyou"
+            "suiei",
+            "v-taikai",
+            "deru-v"
           ],
           "word_spans": [
             {
@@ -544053,7 +544067,7 @@
               "end": 1
             },
             {
-              "vocabulary_slug": "suiei",
+              "vocabulary_slug": "gakkou-v",
               "start": 2,
               "end": 4
             },
@@ -544063,24 +544077,22 @@
               "end": 7
             },
             {
-              "vocabulary_slug": "mainichi",
+              "vocabulary_slug": "suiei",
               "start": 13,
               "end": 15
             },
             {
-              "vocabulary_slug": "v-puuru",
-              "start": 15,
+              "vocabulary_slug": "v-taikai",
+              "start": 16,
               "end": 18
             },
             {
-              "vocabulary_slug": "kayou",
+              "vocabulary_slug": "deru-v",
               "start": 19,
-              "end": 22,
-              "surface_form": "通って",
-              "inflection": "te"
+              "end": 21
             }
           ],
-          "furigana": "兄[あに]は水[すい]泳[えい]の代[だい]表[ひょう]に選[えら]ばれて、毎[まい]日[にち]プールに通[かよ]っている。"
+          "furigana": "兄[あに]は学[がっ]校[こう]の代[だい]表[ひょう]に選[えら]ばれて、水[すい]泳[えい]の大[たい]会[かい]に出[で]ることになった。"
         },
         {
           "japanese": "すしは、日本を代表する料理の一つです。",
@@ -545858,7 +545870,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -545960,34 +545972,29 @@
           "furigana": "この単[たん]語[ご]、さっきも調[しら]べたのに、もう意[い]味[み]を忘[わす]れた。"
         },
         {
-          "japanese": "娘が最初に書いた英語の単語は「ケーキ」でした。",
-          "english": "The first English word my daughter ever wrote was \"cake.\"",
+          "japanese": "三歳の娘は、もう英語の単語をいくつか言える。",
+          "english": "My three-year-old daughter can already say a few English words.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-tango",
+            "san-v",
+            "sai-age",
             "musume",
-            "saisho",
-            "kaku",
+            "mou",
             "eigo",
-            "keeki"
+            "v-tango",
+            "ikutsu",
+            "iu-v"
           ],
           "word_spans": [
             {
               "vocabulary_slug": "musume",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "saisho",
-              "start": 2,
+              "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "kaku",
-              "start": 5,
-              "end": 8,
-              "surface_form": "書いた",
-              "inflection": "ta"
+              "vocabulary_slug": "mou",
+              "start": 6,
+              "end": 8
             },
             {
               "vocabulary_slug": "eigo",
@@ -546000,12 +546007,12 @@
               "end": 13
             },
             {
-              "vocabulary_slug": "keeki",
-              "start": 15,
-              "end": 18
+              "vocabulary_slug": "ikutsu",
+              "start": 14,
+              "end": 17
             }
           ],
-          "furigana": "娘[むすめ]が最[さい]初[しょ]に書[か]いた英[えい]語[ご]の単[たん]語[ご]は「ケーキ」でした。"
+          "furigana": "三[さん]歳[さい]の娘[むすめ]は、もう英[えい]語[ご]の単[たん]語[ご]をいくつか言[い]える。"
         }
       ],
       "level": 26
@@ -554433,7 +554440,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -554480,7 +554487,7 @@
         },
         {
           "japanese": "冬の山に登るとき、姉は必ず絹の靴下を履く。",
-          "english": "When my big sister climbs mountains in winter, he always wears silk socks.",
+          "english": "When my big sister climbs mountains in winter, she always wears silk socks.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "fuyu",
