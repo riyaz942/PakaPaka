@@ -156596,5 +156596,926 @@
       "prompt_version": "1",
       "review_status": "draft"
     }
+  },
+  "v-byoudou": {
+    "example_sentences": [
+      {
+        "japanese": "けんかにならないように、母はお菓子を平等に分けた。",
+        "english": "My mom divided the sweets equally so that there wouldn't be a fight.",
+        "vocabulary_slugs": [
+          "v-kenka-2",
+          "naru-become",
+          "haha",
+          "okashi",
+          "v-byoudou",
+          "v-wakeru"
+        ]
+      },
+      {
+        "japanese": "コーチは、どの選手に対しても平等でなければなりません。",
+        "english": "A coach has to be impartial toward every player.",
+        "vocabulary_slugs": [
+          "v-koochi",
+          "dono",
+          "v-senshu",
+          "v-byoudou"
+        ]
+      },
+      {
+        "japanese": "男性と女性が平等な社会を作りたいと、市長は話した。",
+        "english": "The mayor talked about wanting to build a society where men and women are equal.",
+        "vocabulary_slugs": [
+          "dansei",
+          "josei",
+          "v-byoudou",
+          "shakai",
+          "tsukuru",
+          "v-shichou",
+          "hanasu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gakureki": {
+    "example_sentences": [
+      {
+        "japanese": "この仕事では、学歴より経験のほうが大切です。",
+        "english": "In this job, experience matters more than educational background.",
+        "vocabulary_slugs": [
+          "kono",
+          "shigoto",
+          "v-gakureki",
+          "v-keiken",
+          "taisetsu"
+        ]
+      },
+      {
+        "japanese": "祖父は学歴はないが、車のことなら何でも知っている。",
+        "english": "My grandfather doesn't have much schooling, but he knows everything about cars.",
+        "vocabulary_slugs": [
+          "sofu",
+          "v-gakureki",
+          "v-nai-2",
+          "kuruma",
+          "nani-demo",
+          "shiru"
+        ]
+      },
+      {
+        "japanese": "学歴を書くとき、大学の名前を間違えてしまった。",
+        "english": "When I filled in my educational background, I got the name of my university wrong.",
+        "vocabulary_slugs": [
+          "v-gakureki",
+          "kaku",
+          "daigaku",
+          "namae",
+          "machigaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hitoshii": {
+    "example_sentences": [
+      {
+        "japanese": "二つの箱は、大きさは違っても、重さは等しい。",
+        "english": "The two boxes are different sizes, but they weigh the same.",
+        "vocabulary_slugs": [
+          "futatsu",
+          "hako",
+          "ookii",
+          "v-chigau",
+          "omoi",
+          "v-hitoshii"
+        ]
+      },
+      {
+        "japanese": "この紙を、等しい大きさの四角に切ってください。",
+        "english": "Please cut this paper into squares of equal size.",
+        "vocabulary_slugs": [
+          "kono",
+          "kami-paper",
+          "v-hitoshii",
+          "ookii",
+          "v-shikaku-3",
+          "kiru-cut"
+        ]
+      },
+      {
+        "japanese": "駅まで歩いて二時間なら、駅がないに等しいよ。",
+        "english": "If it's a two-hour walk to the station, you might as well not have one.",
+        "vocabulary_slugs": [
+          "eki",
+          "aruku",
+          "ni-v",
+          "jikan",
+          "v-nai-2",
+          "v-hitoshii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-isshoukenmei": {
+    "example_sentences": [
+      {
+        "japanese": "小さな犬が、自分より長い枝を一生懸命運んでいる。",
+        "english": "A little dog is trying its hardest to carry a branch longer than itself.",
+        "vocabulary_slugs": [
+          "v-chiisana",
+          "inu",
+          "jibun",
+          "nagai-adj",
+          "v-eda",
+          "v-isshoukenmei",
+          "hakobu"
+        ]
+      },
+      {
+        "japanese": "今日からお世話になります。一生懸命頑張ります。",
+        "english": "I'm starting here today. I'll do my very best.",
+        "vocabulary_slugs": [
+          "kyou",
+          "v-osewa",
+          "naru-become",
+          "v-isshoukenmei",
+          "ganbaru"
+        ]
+      },
+      {
+        "japanese": "一生懸命作ったお弁当を、玄関に忘れてしまった。",
+        "english": "I left the lunch I'd worked so hard on in the entryway.",
+        "vocabulary_slugs": [
+          "v-isshoukenmei",
+          "tsukuru",
+          "v-obentou",
+          "v-genkan",
+          "wasureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-keiba": {
+    "example_sentences": [
+      {
+        "japanese": "父は競馬で勝った日だけ、すしを買って帰ってくる。",
+        "english": "My dad brings home sushi only on days he wins at the horse races.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-keiba",
+          "v-katsu",
+          "hi-sun-v",
+          "sushi",
+          "kau-v",
+          "kaeru-v",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "名前だけで馬を選んだら、競馬で五千円も負けた。",
+        "english": "I picked horses by name alone and lost five thousand yen at the races.",
+        "vocabulary_slugs": [
+          "namae",
+          "uma",
+          "erabu",
+          "v-keiba",
+          "en-money",
+          "v-makeru",
+          "go-v",
+          "sen-v"
+        ]
+      },
+      {
+        "japanese": "競馬の日は、この駅で降りる人がとても多いです。",
+        "english": "On horse racing days, a lot of people get off at this station.",
+        "vocabulary_slugs": [
+          "v-keiba",
+          "hi-sun-v",
+          "kono",
+          "eki",
+          "oriru",
+          "hito",
+          "totemo",
+          "ooi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kenmei": {
+    "example_sentences": [
+      {
+        "japanese": "会議の最中に笑わないように、懸命に窓の外を見ていた。",
+        "english": "I stared hard out the window so I wouldn't laugh in the middle of the meeting.",
+        "vocabulary_slugs": [
+          "kaigi",
+          "saichuu",
+          "warau",
+          "v-kenmei",
+          "mado",
+          "soto",
+          "miru-v"
+        ]
+      },
+      {
+        "japanese": "村の人たちは、いなくなった子供を懸命に探した。",
+        "english": "The villagers searched hard for the missing child.",
+        "vocabulary_slugs": [
+          "v-mura",
+          "v-hitotachi",
+          "kodomo-v",
+          "v-kenmei",
+          "sagasu",
+          "iru-exist"
+        ]
+      },
+      {
+        "japanese": "懸命な練習のおかげで、彼は泳げるようになりました。",
+        "english": "Thanks to his strenuous practice, he became able to swim.",
+        "vocabulary_slugs": [
+          "v-kenmei",
+          "v-okage",
+          "kare",
+          "renshuu-suru",
+          "oyogu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kinu": {
+    "example_sentences": [
+      {
+        "japanese": "この着物は絹ですから、家で洗わないでください。",
+        "english": "This kimono is silk, so please don't wash it at home.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kimono",
+          "v-kinu",
+          "ie",
+          "arau"
+        ]
+      },
+      {
+        "japanese": "冬の山に登るとき、姉は必ず絹の靴下を履く。",
+        "english": "When my big sister climbs mountains in winter, he always wears silk socks.",
+        "vocabulary_slugs": [
+          "fuyu",
+          "yama-v",
+          "noboru",
+          "ane",
+          "kanarazu",
+          "v-kinu",
+          "kutsushita",
+          "v-haku-2"
+        ]
+      },
+      {
+        "japanese": "赤ちゃんの髪は、絹のように柔らかい。",
+        "english": "The baby's hair is as soft as silk.",
+        "vocabulary_slugs": [
+          "akachan",
+          "kami-hair",
+          "v-kinu",
+          "v-yawarakai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyougi-2": {
+    "example_sentences": [
+      {
+        "japanese": "雨のため、午後の競技は中止になりました。",
+        "english": "Due to rain, the afternoon events have been canceled.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "v-tame",
+          "gogo",
+          "v-kyougi-2",
+          "v-chuushi",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "社長は運動会で三つの競技に出て、次の日は会社を休んだ。",
+        "english": "The company president competed in three events at the sports day and took the next day off work.",
+        "vocabulary_slugs": [
+          "shachou",
+          "v-undoukai",
+          "mittsu",
+          "v-kyougi-2",
+          "deru-v",
+          "tsugi",
+          "hi-sun-v",
+          "kaisha",
+          "yasumu"
+        ]
+      },
+      {
+        "japanese": "この競技では、手でボールに触ってはいけません。",
+        "english": "In this sport, you must not touch the ball with your hands.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kyougi-2",
+          "te-v",
+          "v-booru",
+          "v-sawaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kyousou": {
+    "example_sentences": [
+      {
+        "japanese": "公園まで競争して、負けたほうがジュースを買うことにした。",
+        "english": "We decided to race to the park, with the loser buying the juice.",
+        "vocabulary_slugs": [
+          "kouen",
+          "v-kyousou",
+          "suru",
+          "v-makeru",
+          "juusu",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "この通りは喫茶店が多いので、競争が厳しいです。",
+        "english": "There are a lot of coffee shops on this street, so competition is tough.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-toori",
+          "kissaten",
+          "ooi",
+          "v-kyousou",
+          "kibishii"
+        ]
+      },
+      {
+        "japanese": "うちの兄弟は、朝ご飯を食べる速さでも競争している。",
+        "english": "The brothers in our family even compete over how fast they eat breakfast.",
+        "vocabulary_slugs": [
+          "uchi",
+          "kyoudai",
+          "asagohan",
+          "taberu",
+          "hayai-fast",
+          "v-kyousou",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-men-2": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、綿のシャツはどこにありますか。",
+        "english": "Excuse me, where are the cotton shirts?",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "v-men-2",
+          "shatsu",
+          "doko",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "綿のタオルは、洗うたびに少しずつ小さくなる。",
+        "english": "Cotton towels shrink a little every time you wash them.",
+        "vocabulary_slugs": [
+          "v-men-2",
+          "taoru",
+          "arau",
+          "sukoshi",
+          "chiisai",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "毛だと思って買ったセーターは、綿だった。",
+        "english": "The sweater I bought thinking it was wool turned out to be cotton.",
+        "vocabulary_slugs": [
+          "v-ke",
+          "omou",
+          "kau-v",
+          "seetaa",
+          "v-men-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-momen": {
+    "example_sentences": [
+      {
+        "japanese": "赤ちゃんには、木綿の下着を選んだほうがいいですよ。",
+        "english": "For a baby, you're better off choosing cotton underwear.",
+        "vocabulary_slugs": [
+          "akachan",
+          "v-momen",
+          "v-shitagi",
+          "erabu",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "夏の布団は、軽い木綿のものが一番だ。",
+        "english": "For a summer futon, a light cotton one is best.",
+        "vocabulary_slugs": [
+          "natsu",
+          "v-futon-2",
+          "karui",
+          "v-momen",
+          "ichiban"
+        ]
+      },
+      {
+        "japanese": "母は、古い木綿のカーテンで私のスカートを作ってくれた。",
+        "english": "My mom made me a skirt out of an old cotton curtain.",
+        "vocabulary_slugs": [
+          "haha",
+          "furui-adj",
+          "v-momen",
+          "v-kaaten",
+          "watashi",
+          "sukaato",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oku-2": {
+    "example_sentences": [
+      {
+        "japanese": "一億円あったら、まず何を買いますか。",
+        "english": "If you had a hundred million yen, what would you buy first?",
+        "vocabulary_slugs": [
+          "ichi-v",
+          "v-oku-2",
+          "en-money",
+          "aru",
+          "mazu",
+          "nani",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "この皿は二億円もするから、触ってはいけないよ。",
+        "english": "This plate costs two hundred million yen, so you mustn't touch it.",
+        "vocabulary_slugs": [
+          "kono",
+          "sara",
+          "ni-v",
+          "v-oku-2",
+          "en-money",
+          "suru",
+          "v-sawaru"
+        ]
+      },
+      {
+        "japanese": "空には何億もの星があると聞いて、娘は数えるのをやめた。",
+        "english": "When she heard there are hundreds of millions of stars in the sky, my daughter stopped counting.",
+        "vocabulary_slugs": [
+          "sora",
+          "nan",
+          "v-oku-2",
+          "hoshi",
+          "aru",
+          "kiku-v",
+          "musume",
+          "v-kazoeru",
+          "v-yameru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sakusen": {
+    "example_sentences": [
+      {
+        "japanese": "カレーの匂いで兄を起こす作戦は、うまくいった。",
+        "english": "My plan to wake my brother up with the smell of curry worked.",
+        "vocabulary_slugs": [
+          "karee",
+          "v-nioi",
+          "ani",
+          "v-okosu",
+          "v-sakusen",
+          "v-umakuiku"
+        ]
+      },
+      {
+        "japanese": "相手は背が高いですから、低いボールを使う作戦にしましょう。",
+        "english": "The other team is tall, so let's go with a strategy of using low balls.",
+        "vocabulary_slugs": [
+          "aite",
+          "v-se-2",
+          "takai-adj",
+          "hikui",
+          "v-booru",
+          "tsukau",
+          "v-sakusen",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "妹と作戦を立ててから、父に犬がほしいと頼んだ。",
+        "english": "After working out a strategy with my little sister, I asked Dad for a dog.",
+        "vocabulary_slugs": [
+          "imouto",
+          "v-sakusen",
+          "v-tateru",
+          "chichi",
+          "inu",
+          "tanomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-senjou": {
+    "example_sentences": [
+      {
+        "japanese": "昼の十二時になると、この食堂の台所は戦場になる。",
+        "english": "At twelve noon, this diner's kitchen turns into a battlefield.",
+        "vocabulary_slugs": [
+          "hiru",
+          "juu-v",
+          "ni-v",
+          "naru-become",
+          "kono",
+          "v-shokudou",
+          "daidokoro",
+          "v-senjou",
+          "ji-oclock"
+        ]
+      },
+      {
+        "japanese": "この静かな森が、昔は戦場だったそうです。",
+        "english": "I hear this quiet forest was once a battlefield.",
+        "vocabulary_slugs": [
+          "kono",
+          "shizuka",
+          "mori",
+          "v-mukashi",
+          "v-senjou"
+        ]
+      },
+      {
+        "japanese": "彼は医者として戦場へ行って、多くの命を助けた。",
+        "english": "He went to the battlefield as a doctor and saved many lives.",
+        "vocabulary_slugs": [
+          "kare",
+          "isha",
+          "v-senjou",
+          "iku-v",
+          "v-ooku",
+          "v-inochi",
+          "tasukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-sensou": {
+    "example_sentences": [
+      {
+        "japanese": "戦争の話になると、祖父は急に静かになる。",
+        "english": "Whenever the war comes up, my grandfather suddenly goes quiet.",
+        "vocabulary_slugs": [
+          "v-sensou",
+          "hanashi",
+          "naru-become",
+          "sofu",
+          "v-kyuuni",
+          "shizuka"
+        ]
+      },
+      {
+        "japanese": "この橋は戦争で壊されましたが、十年後に直されました。",
+        "english": "This bridge was destroyed in the war, but it was repaired ten years later.",
+        "vocabulary_slugs": [
+          "kono",
+          "hashi-bridge",
+          "v-sensou",
+          "kowasu",
+          "juu-v",
+          "v-nengo",
+          "naosu"
+        ]
+      },
+      {
+        "japanese": "戦争のない世界を、子供たちに残したい。",
+        "english": "I want to leave our children a world without war.",
+        "vocabulary_slugs": [
+          "v-sensou",
+          "v-nai-2",
+          "sekai",
+          "v-kodomotachi",
+          "v-nokosu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suijun": {
+    "example_sentences": [
+      {
+        "japanese": "この国は、教育の水準が高いことで知られています。",
+        "english": "This country is known for its high standard of education.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kuni",
+          "v-kyouiku",
+          "v-suijun",
+          "takai-adj",
+          "shiru"
+        ]
+      },
+      {
+        "japanese": "妹のピアノは、もうプロの水準に近い。",
+        "english": "My little sister's piano playing is already close to a professional level.",
+        "vocabulary_slugs": [
+          "imouto",
+          "piano",
+          "mou",
+          "v-puro",
+          "v-suijun",
+          "chikai"
+        ]
+      },
+      {
+        "japanese": "家の値段が十年前の水準に戻ったと、新聞で読んだ。",
+        "english": "I read in the newspaper that house prices have returned to the level of ten years ago.",
+        "vocabulary_slugs": [
+          "ie",
+          "nedan",
+          "juu-v",
+          "mae",
+          "v-suijun",
+          "v-modoru",
+          "shinbun",
+          "yomu",
+          "nen-year"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taisen": {
+    "example_sentences": [
+      {
+        "japanese": "この工場では、大戦の間、飛行機が作られていました。",
+        "english": "During the great war, airplanes were made in this factory.",
+        "vocabulary_slugs": [
+          "kono",
+          "koujou",
+          "v-taisen",
+          "aida",
+          "hikouki",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "大戦の前の地図には、この駅はまだない。",
+        "english": "On maps from before the great war, this station isn't there yet.",
+        "vocabulary_slugs": [
+          "v-taisen",
+          "mae",
+          "chizu",
+          "kono",
+          "eki",
+          "mada",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "二つの大戦について、クラスで発表することになった。",
+        "english": "It's been decided that I'll give a class presentation on the two world wars.",
+        "vocabulary_slugs": [
+          "futatsu",
+          "v-taisen",
+          "v-kurasu",
+          "v-happyou",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tatakai": {
+    "example_sentences": [
+      {
+        "japanese": "病気との長い戦いが終わって、友達が学校に戻ってきた。",
+        "english": "Her long battle with illness over, my friend came back to school.",
+        "vocabulary_slugs": [
+          "byouki",
+          "nagai-adj",
+          "v-tatakai",
+          "owaru",
+          "tomodachi",
+          "gakkou-v",
+          "v-modoru",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "うちの子に薬を飲ませるのは、毎晩戦いです。",
+        "english": "Getting our kid to take medicine is a battle every night.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-ko",
+          "kusuri",
+          "nomu-v",
+          "maiban",
+          "v-tatakai"
+        ]
+      },
+      {
+        "japanese": "白い猫と黒い猫の戦いは、犬が来るとすぐに終わった。",
+        "english": "The battle between the white cat and the black cat ended as soon as a dog came along.",
+        "vocabulary_slugs": [
+          "shiroi",
+          "neko",
+          "kuroi",
+          "v-tatakai",
+          "inu",
+          "kuru-v",
+          "v-suguni",
+          "owaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tatakau": {
+    "example_sentences": [
+      {
+        "japanese": "夜中に、父は一匹の蚊と一時間も戦っていた。",
+        "english": "In the middle of the night, my dad battled a single mosquito for a whole hour.",
+        "vocabulary_slugs": [
+          "v-yonaka",
+          "chichi",
+          "v-ippiki",
+          "ka-mosquito",
+          "ichi-v",
+          "jikan",
+          "v-tatakau"
+        ]
+      },
+      {
+        "japanese": "明日の試合で、去年負けたチームともう一度戦います。",
+        "english": "In tomorrow's match, we'll face the team we lost to last year once again.",
+        "vocabulary_slugs": [
+          "ashita",
+          "v-shiai-2",
+          "kyonen",
+          "v-makeru",
+          "v-chiimu",
+          "v-mouichido",
+          "v-tatakau"
+        ]
+      },
+      {
+        "japanese": "寒さと戦いながら、朝まで店の前に並んだ。",
+        "english": "Battling the cold, I stood in line outside the store until morning.",
+        "vocabulary_slugs": [
+          "samui",
+          "v-tatakau",
+          "asa",
+          "mise",
+          "mae",
+          "v-narabu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tsukeru": {
+    "example_sentences": [
+      {
+        "japanese": "夏になると、祖母は庭のきゅうりを塩に漬ける。",
+        "english": "When summer comes, my grandmother pickles the cucumbers from her garden in salt.",
+        "vocabulary_slugs": [
+          "natsu",
+          "naru-become",
+          "sobo",
+          "niwa",
+          "v-kyuuri",
+          "shio",
+          "v-tsukeru"
+        ]
+      },
+      {
+        "japanese": "汚れたシャツは、洗う前にお湯に漬けておいてください。",
+        "english": "Please soak dirty shirts in hot water before washing them.",
+        "vocabulary_slugs": [
+          "v-yogoreru",
+          "shatsu",
+          "arau",
+          "mae",
+          "v-oyu",
+          "v-tsukeru"
+        ]
+      },
+      {
+        "japanese": "卵をしょうゆに漬けておいたのに、朝には一つも残っていなかった。",
+        "english": "I'd left some eggs soaking in soy sauce, but by morning there wasn't a single one left.",
+        "vocabulary_slugs": [
+          "tamago",
+          "v-shouyu",
+          "v-tsukeru",
+          "asa",
+          "hitotsu",
+          "nokoru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
   }
 }
