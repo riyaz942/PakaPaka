@@ -533604,7 +533604,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -533695,60 +533695,39 @@
           "furigana": "新[あたら]しいハニー味[あじ]のアイス、もう食[た]べた？"
         },
         {
-          "japanese": "「ハニー、朝ご飯ができたよ」と映画の男が妻に言った。",
-          "english": "\"Honey, breakfast is ready,\" the man in the movie said to his wife.",
+          "japanese": "朝ご飯のパンに、ハニーバターを塗りすぎてしまった。",
+          "english": "I put way too much honey butter on my bread at breakfast.",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "v-hanii",
             "asagohan",
-            "dekiru",
-            "eiga",
-            "v-otoko",
-            "tsuma",
-            "iu-v",
-            "v-hanii"
+            "pan",
+            "v-bataa",
+            "v-nuru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-hanii",
-              "start": 1,
-              "end": 4
-            },
-            {
               "vocabulary_slug": "asagohan",
-              "start": 5,
-              "end": 8
+              "start": 0,
+              "end": 3
             },
             {
-              "vocabulary_slug": "dekiru",
-              "start": 9,
-              "end": 12,
-              "surface_form": "できた",
-              "inflection": "ta"
+              "vocabulary_slug": "pan",
+              "start": 4,
+              "end": 6
             },
             {
-              "vocabulary_slug": "eiga",
-              "start": 15,
-              "end": 17
+              "vocabulary_slug": "v-hanii",
+              "start": 8,
+              "end": 11
             },
             {
-              "vocabulary_slug": "v-otoko",
-              "start": 18,
-              "end": 19
-            },
-            {
-              "vocabulary_slug": "tsuma",
-              "start": 20,
-              "end": 21
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 22,
-              "end": 25,
-              "surface_form": "言った",
-              "inflection": "ta"
+              "vocabulary_slug": "v-bataa",
+              "start": 11,
+              "end": 14
             }
           ],
-          "furigana": "「ハニー、朝[あさ]ご飯[はん]ができたよ」と映[えい]画[が]の男[おとこ]が妻[つま]に言[い]った。"
+          "furigana": "朝[あさ]ご飯[はん]のパンに、ハニーバターを塗[ぬ]りすぎてしまった。"
         }
       ],
       "level": 26
