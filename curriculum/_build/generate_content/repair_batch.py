@@ -58,11 +58,36 @@ def prepare(folder, spec):
     print("Repair requested for " + ", ".join(failed))
 
 
+def defer_grammar(folder, job, replies, history, failed):
+    level = job["level"]
+    path = batch.hold_file(level)
+    if job["lane"] != "examples" or not path or len(failed) != 1:
+        raise ValueError("repair agent could not resolve the issue")
+    slug, failure = next(iter(failed.items()))
+    if not all(re.match(rf"^example_sentences\[\d+\] \(.*\): grammar above level {level}: ", e)
+               for e in failure["errors"]):
+        raise ValueError("cannot defer errors outside the grammar level check")
+    remaining = [s for s in job["slugs"] if s != slug]
+    candidate = folder / "repaired"
+    candidate.mkdir()
+    batch.write(candidate / "selection.json", dict(job, slugs=remaining, limit=len(remaining)))
+    if remaining:
+        batch.write(candidate / "replies.json", {s: replies[s] for s in remaining})
+        batch.write(candidate / "checks.json", {s: history[s] for s in remaining})
+        batch.check(candidate)
+    # One hold per level. Never overwrite a prior hold or publish a failed card.
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("x", encoding="utf-8") as out:
+        json.dump(dict(slug=slug, errors=failure["errors"], session=str(folder.resolve())),
+                  out, ensure_ascii=False, indent=2)
+    print(f"DEFERRED level {level} examples: {slug} remains open. See {path}")
+
+
 def merge(folder, spec, result):
     job, replies, history, failed = inspect(folder, spec)
     text = result.strip()
-    if text.startswith("BLOCKED"):
-        raise ValueError("repair agent could not resolve the issue")
+    if re.match(r"^BLOCKED\b", text):
+        return defer_grammar(folder, job, replies, history, failed)
     fence = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", text, re.S)
     fixes = json.loads(fence[1] if fence else text, object_pairs_hook=batch._unique)
     if not isinstance(fixes, dict) or set(fixes) != set(failed):

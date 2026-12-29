@@ -6,6 +6,7 @@ selection again and publishes just those slugs through the existing draft writer
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 
 from generate_content import generate_examples as examples
@@ -34,10 +35,28 @@ def write(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def hold_file(level):
+    # Only the opted-in compact generator sees holds. Reviews, the normal
+    # worklist and release checks must still see the unfinished card.
+    directory = os.environ.get("PAKA_GRAMMAR_HOLDS")
+    return Path(directory) / f"level-{level}.json" if directory else None
+
+
+def held_example(level):
+    path = hold_file(level)
+    if path and path.exists():
+        return read(path)["slug"]
+
+
+def pending(lane, level):
+    held = held_example(level) if lane == "examples" else None
+    return [s for s in worklist.open_slugs(lane, [level]) if s != held]
+
+
 def selected(lane, level, limit):
     if limit < 1:
         raise ValueError("the batch must have at least one item")
-    slugs = worklist.open_slugs(lane, [level])[:limit]
+    slugs = pending(lane, level)[:limit]
     if not slugs:
         raise ValueError("no open items in this lane")
     if lane == "vocab":

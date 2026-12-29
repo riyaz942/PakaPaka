@@ -56,6 +56,9 @@ def reading_passages(level, _kind):
 
 
 def example_sentences(level, _kind):
+    if os.environ.get("PAKA_GRAMMAR_HOLDS"):
+        from generate_content import vocab_batch
+        return len(vocab_batch.pending("examples", level))
     from generate_content import worklist
     return len(worklist.open_slugs("examples", [level]))
 

@@ -7,7 +7,7 @@ set -euo pipefail
 usage() {
   cat <<'EOF'
 Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
-         [--type <type>] [--prompt "<values>"] [--model <model>] [--effort <level>] [--compact] [--repair-once]
+         [--type <type>] [--prompt "<values>"] [--model <model>] [--effort <level>] [--compact] [--repair-once] [--defer-grammar]
 
   --workflow  radical-kanji-vocab-mnemonic | grammar-pool | build-answers |
               reading-passages | example-sentences | content-review
@@ -23,6 +23,8 @@ Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
               Validate before publishing and respect the batch maximum.
   --repair-once  one extra tool-free session for failed compact vocabulary
                  drafts. Only the failed cards can change. Includes model cost.
+  --defer-grammar  keep one blocked example card per level open for manual
+                   review if only above-level grammar prevents repair.
 
 Before each session, the script counts the items left at the level
 (generate_content/lane_remaining.py) and skips the level when there are none.
@@ -38,7 +40,8 @@ uncommitted changes, gives no status line, or says "more" with no new commit or 
 EOF
 }
 
-workflow="" levels="" kind="" extra="" model="" effort="" compact=0 repair_once=0
+unset PAKA_GRAMMAR_HOLDS
+workflow="" levels="" kind="" extra="" model="" effort="" compact=0 repair_once=0 defer_grammar=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --workflow) workflow="${2:-}"; shift 2 ;;
@@ -49,6 +52,7 @@ while [ $# -gt 0 ]; do
     --effort)   effort="${2:-}";   shift 2 ;;
     --compact)  compact=1; shift ;;
     --repair-once) repair_once=1; shift ;;
+    --defer-grammar) defer_grammar=1; shift ;;
     -h|--help)  usage; exit 0 ;;
     *) echo "Unknown argument: $1" >&2; usage >&2; exit 2 ;;
   esac
@@ -67,6 +71,12 @@ else
 fi
 
 cd "$(git rev-parse --show-toplevel)"
+if [ "$defer_grammar" = 1 ]; then
+  if [ "$workflow" != example-sentences ] || [ "$repair_once" != 1 ]; then
+    echo "--defer-grammar requires example-sentences with --repair-once" >&2; exit 2
+  fi
+  export PAKA_GRAMMAR_HOLDS="$PWD/.content-runs/grammar-holds"
+fi
 prompt_file="docs/workflows/${workflow}-single-session-workflow-automation-prompt.md"
 [ -f "$prompt_file" ] || { echo "No workflow prompt: $prompt_file" >&2; exit 2; }
 command -v jq >/dev/null || { echo "jq is required" >&2; exit 2; }
@@ -123,6 +133,7 @@ dirty() { git status --porcelain | grep -v '\.DS_Store$' || true; }
 stop() { echo; echo "STOPPED: $*" >&2; echo "Total cost so far: \$$total_cost" >&2; exit 1; }
 
 total_cost=0
+summary="All levels done"
 [ -z "$(dirty)" ] || stop "the working tree has uncommitted changes. Commit or stash them first."
 
 run_dir=".content-runs/$(date +%Y%m%d-%H%M%S)-$workflow"
@@ -182,9 +193,19 @@ repair_batch() {
   [ "$head_before" = "$(git rev-parse HEAD)" ] && [ -z "$(dirty)" ] || stop "working tree changed during repair"
   (cd curriculum/_build && .venv/bin/python -m generate_content.repair_batch merge "${args[@]}" --log "../../$repair_log") \
     || stop "repair failed. Read $repair_log"
-  echo "   validated repair, cost: \$$cost"
+  echo "   repair session cost: \$$cost"
   cost="$(awk -v a="$author_cost" -v b="$cost" 'BEGIN { printf "%.4f", a + b }')"
   batch_dir="$batch_dir/repaired"
+  if [ "$defer_grammar" = 1 ]; then
+    local kept
+    kept="$(jq -er '.slugs | length' "$batch_dir/selection.json")" || stop "missing repair selection"
+    if [ "$kept" != "$batch" ]; then
+      [ "$kept" -eq "$((batch - 1))" ] && [ -f "$PAKA_GRAMMAR_HOLDS/level-$level.json" ] \
+        || stop "unexpected repair selection"
+      batch="$kept"
+      subject="feat(content): draft $batch vocabulary $source_file for level $level"
+    fi
+  fi
 }
 
 publish_batch() {
@@ -204,18 +225,28 @@ publish_batch() {
     [ "$repair_once" = 1 ] || stop "the batch was not ready. Read $log"
     repair_batch
   fi
+  if [ "$batch" = 0 ]; then
+    left="$(remaining "$level")" || stop "could not verify the held example"
+    [ "$left" = 0 ] && [ "$before" = 1 ] || stop "unexpected remaining work after deferral"
+    status=done
+    return
+  fi
   run_batch apply --model "$author" || stop "could not validate and ingest $batch_dir"
   (cd curriculum/_build && .venv/bin/python generate.py) || stop "generate.py failed after $batch_dir"
   [ -z "$(dirty | grep -Fvx -f <(printf ' M %s\n' "${files[@]}") || true)" ] \
     || stop "unexpected changes after $batch_dir"
   left="$(remaining "$level")" || stop "could not verify the batch"
-  [ "$left" -eq "$((before - batch))" ] || stop "expected $batch items to close, got $((before - left))"
+  [ "$left" -eq "$((before - requested))" ] || stop "unexpected remaining count after $batch_dir"
   git commit --only -m "$subject" -- "${files[@]}" \
     || stop "local commit failed after $batch_dir"
   if [ "$left" = 0 ]; then status=done; else status=more; fi
 }
 
 for ((level = first; level <= last; level++)); do
+  if [ "$defer_grammar" = 1 ] && [ -f "$PAKA_GRAMMAR_HOLDS/level-$level.json" ]; then
+    summary="Runnable batches done (check grammar holds)"
+    echo "Grammar hold recorded for level $level: $(jq -r .slug "$PAKA_GRAMMAR_HOLDS/level-$level.json")"
+  fi
   left="$(remaining "$level")" || stop "could not count the items left at level $level (see the error above)"
   if [ "$left" = 0 ]; then
     echo; echo "== Level $level: nothing left, skipped"
@@ -227,6 +258,7 @@ for ((level = first; level <= last; level++)); do
     session=$((session + 1))
     sessions="$(sessions_for "$left")"
     batch=$(( (left + sessions - 1) / sessions ))
+    requested=$batch
     name="level-$(printf %02d "$level")-session-$session"
     started=$SECONDS
     prompt_path="$run_dir/$name.prompt.md"
@@ -273,7 +305,14 @@ for ((level = first; level <= last; level++)); do
     [ -z "$(dirty)" ] || stop "level $level session $session left uncommitted changes (it found issues). Run git status and read $log"
 
     case "$status" in
-      done) echo "   level $level is done"; break ;;
+      done)
+        if [ "$defer_grammar" = 1 ] && [ -f "$PAKA_GRAMMAR_HOLDS/level-$level.json" ]; then
+          summary="Runnable batches done (check grammar holds)"
+          echo "   level $level has a grammar hold"
+        else
+          echo "   level $level is done"
+        fi
+        break ;;
       more) [ "$head_before" != "$(git rev-parse HEAD)" ] \
               || stop "level $level session $session said more but made no commit. Read $log"
             if [ "$compact" = 0 ]; then
@@ -289,4 +328,4 @@ for ((level = first; level <= last; level++)); do
 done
 
 echo
-echo "All levels done: $first-$last. Total cost: \$$total_cost"
+echo "$summary: $first-$last. Total cost: \$$total_cost"

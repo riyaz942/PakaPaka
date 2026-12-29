@@ -2,6 +2,7 @@
 import contextlib
 import io
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -128,6 +129,35 @@ class BatchTest(unittest.TestCase):
         batch.write(self.replies, {"hon": self.good, "watashi": self.fix})
         with self.assertRaisesRegex(ValueError, "stale"):
             repair_batch.prepare(self.folder, spec)
+
+    def test_grammar_hold_keeps_only_checked_siblings_and_leaves_the_worklist_open(self):
+        spec = self.repair_job()
+        failure = {"errors": ["example_sentences[1] (私ですか。): grammar above level 1: test"]}
+        job = batch.read(self.folder / "selection.json")
+        self.enterContext(mock.patch.dict(os.environ, PAKA_GRAMMAR_HOLDS=str(self.root / "holds")))
+        self.enterContext(mock.patch.object(batch.worklist, "open_slugs", return_value=job["slugs"]))
+        with mock.patch.object(repair_batch, "inspect", return_value=(
+                job, batch.read(self.replies), batch.read(self.history), {"watashi": failure})):
+            repair_batch.merge(self.folder, spec, "BLOCKED: no natural repair")
+        candidate = self.folder / "repaired"
+        self.assertEqual(batch.read(candidate / "replies.json"), {"hon": self.good})
+        self.assertEqual(batch.read(candidate / "selection.json")["limit"], 1)
+        self.assertEqual(batch.pending("examples", 1), ["hon"])
+        self.assertEqual(batch.pending("vocab", 1), job["slugs"])
+        self.assertEqual(batch.pending("examples", 2), job["slugs"])
+        self.assertEqual(batch.worklist.open_slugs("examples", [1]), job["slugs"])
+        with mock.patch.dict(os.environ, PAKA_GRAMMAR_HOLDS=""):
+            self.assertEqual(batch.pending("examples", 1), job["slugs"])
+
+    def test_grammar_hold_refuses_other_errors_and_multiple_cards(self):
+        spec = self.repair_job()
+        self.enterContext(mock.patch.dict(os.environ, PAKA_GRAMMAR_HOLDS=str(self.root / "holds")))
+        with self.assertRaisesRegex(ValueError, "cannot defer"):
+            repair_batch.merge(self.folder, spec, "BLOCKED")
+        for lane, failed in [("vocab", {"hon": {}}), ("examples", {"hon": {}, "watashi": {}})]:
+            with self.assertRaisesRegex(ValueError, "could not resolve"):
+                repair_batch.defer_grammar(self.folder, dict(level=1, lane=lane), {}, {}, failed)
+        self.assertFalse(batch.hold_file(1).exists())
 
     def test_retries_count_only_changed_answers_and_stop_at_four(self):
         self.job(["hon", "watashi"])

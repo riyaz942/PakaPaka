@@ -99,9 +99,20 @@ cannot finish a batch, the runner reproduces the last validation failures.
 One fresh session with tools disabled can propose replacements for those
 cards only. The runner adds its cost to the total and stores the original
 batch alongside a `repaired/` candidate. A valid candidate goes through the
-same checks, publication and independent review. A second failure, stale
-check, changed selection or unrelated edit stops the run. This option
+same checks, publication and independent review. A stale check, changed
+selection or unrelated edit stops the run. This option
 does not authorize changes to code, levels or review decisions.
+
+With `--defer-grammar` on compact example generation, the runner can set
+aside one card per level if the repair session explicitly replies `BLOCKED`
+and the only remaining errors on that one card concern above-level grammar.
+It rechecks the other replies before saving them. The local record at
+`.content-runs/grammar-holds/level-N.json` names the card and the session.
+The overnight launcher reports unfinished cards separately on restart and
+at the end. Normal worklists and release checks still include them. After
+resolving the conflict, run the example lane without `--defer-grammar` to
+retry the card and archive its local hold file. Other repair failures stop
+the run.
 
 For the pilot, compare the logged elapsed time and cost per word, the first
 review's findings and the attempts in `checks.json`. Use `selection.json` to
