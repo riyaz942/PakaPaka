@@ -505998,40 +505998,43 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "このジュースには、果物が十パーセントしか入っていない。",
-          "english": "This juice is only ten percent fruit.",
+          "japanese": "大人の体の約六十パーセントは、水だそうです。",
+          "english": "Apparently, about sixty percent of an adult's body is water.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "juusu",
-            "kudamono",
-            "juu-v",
-            "hairu-v",
-            "v-paasento"
+            "otona",
+            "karada",
+            "v-yaku-3",
+            "v-paasento",
+            "mizu"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "juusu",
-              "start": 2,
+              "vocabulary_slug": "otona",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "karada",
+              "start": 3,
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "v-yaku-3",
+              "start": 5,
               "end": 6
             },
             {
-              "vocabulary_slug": "kudamono",
-              "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "hairu-v",
-              "start": 20,
-              "end": 23,
-              "surface_form": "入って",
-              "inflection": "te"
+              "vocabulary_slug": "mizu",
+              "start": 15,
+              "end": 16
             }
           ],
-          "furigana": "このジュースには、果物[くだもの]が十[じゅう]パーセントしか入[はい]っていない。"
+          "furigana": "大人[おとな]の体[からだ]の約[やく]六[ろく]十[じゅう]パーセントは、水[みず]だそうです。"
         },
         {
           "japanese": "スマホの電池が残り五パーセントだから、後で電話するね。",
@@ -506153,56 +506156,61 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
-          "japanese": "今日はデートだから、姉は朝からおしゃれをしている。",
-          "english": "My sister has a date today, so she's been getting dressed up since this morning.",
+          "japanese": "祖父はおしゃれな人で、出かけるときはいつも帽子をかぶる。",
+          "english": "My grandfather is a stylish man who always wears a hat when he goes out.",
           "sort_order": 0,
           "vocabulary_slugs": [
-            "kyou",
-            "v-deeto",
-            "ane",
-            "asa",
-            "suru",
-            "v-oshare"
+            "sofu",
+            "v-oshare",
+            "hito",
+            "dekakeru",
+            "itsumo",
+            "boushi",
+            "v-kaburu",
+            "v-toki"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kyou",
+              "vocabulary_slug": "sofu",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "v-deeto",
-              "start": 3,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "ane",
-              "start": 10,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "asa",
-              "start": 12,
-              "end": 13
-            },
-            {
               "vocabulary_slug": "v-oshare",
-              "start": 15,
-              "end": 19
+              "start": 3,
+              "end": 7
             },
             {
-              "vocabulary_slug": "suru",
-              "start": 20,
-              "end": 22,
-              "surface_form": "して",
-              "inflection": "te"
+              "vocabulary_slug": "hito",
+              "start": 8,
+              "end": 9
+            },
+            {
+              "vocabulary_slug": "dekakeru",
+              "start": 11,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "itsumo",
+              "start": 18,
+              "end": 21
+            },
+            {
+              "vocabulary_slug": "boushi",
+              "start": 21,
+              "end": 23
+            },
+            {
+              "vocabulary_slug": "v-kaburu",
+              "start": 24,
+              "end": 27
             }
           ],
-          "furigana": "今日[きょう]はデートだから、姉[あね]は朝[あさ]からおしゃれをしている。"
+          "furigana": "祖[そ]父[ふ]はおしゃれな人[ひと]で、出[で]かけるときはいつも帽[ぼう]子[し]をかぶる。"
         },
         {
           "japanese": "おしゃれなかばんですね。どこで買ったんですか。",
@@ -511592,7 +511600,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -511636,47 +511644,48 @@
           "furigana": "新[あたら]しいゲームの発[はつ]売[ばい]は、来[らい]週[しゅう]の金[きん]曜[よう]日[び]だよ。"
         },
         {
-          "japanese": "コンサートの切符は、発売から一時間で全部売れた。",
-          "english": "The concert tickets all sold out within an hour of going on sale.",
+          "japanese": "先月発売されたばかりのカメラが、もう安くなっている。",
+          "english": "That camera only came out last month, and it's already gotten cheaper.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "sengetsu",
             "v-hatsubai",
-            "v-konsaato",
-            "kippu",
-            "jikan",
-            "zenbu",
-            "v-ureru"
+            "kamera",
+            "mou",
+            "yasui-adj",
+            "suru",
+            "naru-become"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-konsaato",
+              "vocabulary_slug": "sengetsu",
               "start": 0,
-              "end": 5
-            },
-            {
-              "vocabulary_slug": "kippu",
-              "start": 6,
-              "end": 8
+              "end": 2
             },
             {
               "vocabulary_slug": "v-hatsubai",
-              "start": 10,
-              "end": 12
+              "start": 2,
+              "end": 4
             },
             {
-              "vocabulary_slug": "zenbu",
-              "start": 18,
-              "end": 20
+              "vocabulary_slug": "kamera",
+              "start": 11,
+              "end": 14
             },
             {
-              "vocabulary_slug": "v-ureru",
+              "vocabulary_slug": "mou",
+              "start": 16,
+              "end": 18
+            },
+            {
+              "vocabulary_slug": "naru-become",
               "start": 20,
               "end": 23,
-              "surface_form": "売れた",
-              "inflection": "ta"
+              "surface_form": "なって",
+              "inflection": "te"
             }
           ],
-          "furigana": "コンサートの切[きっ]符[ぷ]は、発[はつ]売[ばい]から一[いち]時[じ]間[かん]で全[ぜん]部[ぶ]売[う]れた。"
+          "furigana": "先[せん]月[げつ]発[はつ]売[ばい]されたばかりのカメラが、もう安[やす]くなっている。"
         },
         {
           "japanese": "この雑誌は、毎月十日に発売されます。",
@@ -526891,7 +526900,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -526918,60 +526927,39 @@
           "furigana": "かばんの飾[かざ]りが取[と]れそうだよ。"
         },
         {
-          "japanese": "猫がクリスマスの木の飾りで遊んで、全部落とした。",
-          "english": "The cat played with the Christmas tree decorations and knocked them all down.",
+          "japanese": "このケーキの飾りは、全部食べられますよ。",
+          "english": "You can eat all the decorations on this cake.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "neko",
-            "v-kurisumasu",
-            "ki-tree-v",
-            "asobu",
+            "keeki",
+            "v-kazari",
             "zenbu",
-            "otosu",
-            "v-kazari"
+            "taberu",
+            "kono"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "neko",
+              "vocabulary_slug": "kono",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "v-kurisumasu",
+              "vocabulary_slug": "keeki",
               "start": 2,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "ki-tree-v",
-              "start": 8,
-              "end": 9
+              "end": 5
             },
             {
               "vocabulary_slug": "v-kazari",
-              "start": 10,
-              "end": 12
-            },
-            {
-              "vocabulary_slug": "asobu",
-              "start": 13,
-              "end": 16,
-              "surface_form": "遊んで",
-              "inflection": "te"
+              "start": 6,
+              "end": 8
             },
             {
               "vocabulary_slug": "zenbu",
-              "start": 17,
-              "end": 19
-            },
-            {
-              "vocabulary_slug": "otosu",
-              "start": 19,
-              "end": 23,
-              "surface_form": "落とした",
-              "inflection": "ta"
+              "start": 10,
+              "end": 12
             }
           ],
-          "furigana": "猫[ねこ]がクリスマスの木[き]の飾[かざ]りで遊[あそ]んで、全[ぜん]部[ぶ]落[お]とした。"
+          "furigana": "このケーキの飾[かざ]りは、全[ぜん]部[ぶ]食[た]べられますよ。"
         },
         {
           "japanese": "正月の飾りは、いつまで玄関に置いておきますか。",
