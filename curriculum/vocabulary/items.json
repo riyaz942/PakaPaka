@@ -485716,7 +485716,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -485815,60 +485815,49 @@
           "furigana": "祖[そ]父[ふ]は病[びょう]院[いん]から逃[に]げ出[だ]した。ところが、すぐに連[つ]れ戻[もど]された。"
         },
         {
-          "japanese": "弟がまだ池で遊んでいるの。晩ご飯の前に連れ戻してきて。",
-          "english": "Your brother is still playing at the pond. Go bring him back before dinner.",
+          "japanese": "先生は、教室から出ていった生徒を連れ戻しに行きました。",
+          "english": "The teacher went to bring back the student who had walked out of the classroom.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "otouto",
-            "mada",
-            "ike",
-            "asobu",
-            "bangohan",
-            "mae",
-            "v-tsuremodosu"
+            "sensei",
+            "kyoushitsu",
+            "deru-v",
+            "seito",
+            "v-tsuremodosu",
+            "iku-v"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "otouto",
+              "vocabulary_slug": "sensei",
               "start": 0,
-              "end": 1
+              "end": 2
             },
             {
-              "vocabulary_slug": "mada",
-              "start": 2,
-              "end": 4
-            },
-            {
-              "vocabulary_slug": "ike",
+              "vocabulary_slug": "kyoushitsu",
               "start": 4,
-              "end": 5
+              "end": 6
             },
             {
-              "vocabulary_slug": "asobu",
-              "start": 6,
-              "end": 9,
-              "surface_form": "遊んで",
+              "vocabulary_slug": "deru-v",
+              "start": 8,
+              "end": 10,
+              "surface_form": "出て",
               "inflection": "te"
             },
             {
-              "vocabulary_slug": "bangohan",
+              "vocabulary_slug": "seito",
               "start": 13,
-              "end": 16
+              "end": 15
             },
             {
-              "vocabulary_slug": "mae",
-              "start": 17,
-              "end": 18
-            },
-            {
-              "vocabulary_slug": "v-tsuremodosu",
-              "start": 19,
-              "end": 24,
-              "surface_form": "連れ戻して",
-              "inflection": "te"
+              "vocabulary_slug": "iku-v",
+              "start": 21,
+              "end": 26,
+              "surface_form": "行きました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "弟[おとうと]がまだ池[いけ]で遊[あそ]んでいるの。晩[ばん]ご飯[はん]の前[まえ]に連[つ]れ戻[もど]してきて。"
+          "furigana": "先[せん]生[せい]は、教[きょう]室[しつ]から出[で]ていった生[せい]徒[と]を連[つ]れ戻[もど]しに行[い]きました。"
         }
       ],
       "level": 24
@@ -490085,7 +490074,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -490195,42 +490184,41 @@
           "furigana": "冬[ふゆ]の服[ふく]を箱[はこ]に片[かた]付[づ]けて、棚[たな]の上[うえ]に置[お]いた。"
         },
         {
-          "japanese": "使ったおもちゃは、自分で片付けてね。",
-          "english": "Put away the toys you used by yourself, okay?",
+          "japanese": "会議が終わったら、机と椅子を片付けてください。",
+          "english": "When the meeting is over, please put away the desks and chairs.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "tsukau",
-            "v-omocha",
-            "jibun",
+            "kaigi",
+            "owaru",
+            "tsukue",
+            "isu",
             "v-katazukeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "tsukau",
+              "vocabulary_slug": "kaigi",
               "start": 0,
-              "end": 3,
-              "surface_form": "使った",
-              "inflection": "ta"
+              "end": 2
             },
             {
-              "vocabulary_slug": "v-omocha",
-              "start": 3,
-              "end": 7
-            },
-            {
-              "vocabulary_slug": "jibun",
+              "vocabulary_slug": "tsukue",
               "start": 9,
-              "end": 11
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "isu",
+              "start": 11,
+              "end": 13
             },
             {
               "vocabulary_slug": "v-katazukeru",
-              "start": 12,
-              "end": 16,
+              "start": 14,
+              "end": 18,
               "surface_form": "片付けて",
               "inflection": "te"
             }
           ],
-          "furigana": "使[つか]ったおもちゃは、自[じ]分[ぶん]で片[かた]付[づ]けてね。"
+          "furigana": "会[かい]議[ぎ]が終[お]わったら、机[つくえ]と椅[い]子[す]を片[かた]付[づ]けてください。"
         }
       ],
       "level": 24
@@ -496857,7 +496845,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -496903,68 +496891,40 @@
           "furigana": "雨[あめ]の日[ひ]は、買[か]い物[もの]に行[い]くのが面[めん]倒[どう]だ。"
         },
         {
-          "japanese": "旅行の間、隣の人が猫の面倒を見てくれました。",
-          "english": "My neighbor looked after my cat while I was away on a trip.",
+          "japanese": "引っ越しの手続きは、思ったより面倒でした。",
+          "english": "The paperwork for moving was more of a hassle than I expected.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "ryokou-suru",
-            "aida",
-            "tonari",
-            "hito",
-            "neko",
-            "miru-v",
-            "kureru",
+            "hikkoshi",
+            "v-tetsuzuki",
+            "omou",
             "v-mendou-2"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ryokou-suru",
+              "vocabulary_slug": "hikkoshi",
               "start": 0,
-              "end": 2,
-              "surface_form": "旅行",
-              "inflection": "stem"
-            },
-            {
-              "vocabulary_slug": "aida",
-              "start": 3,
               "end": 4
             },
             {
-              "vocabulary_slug": "tonari",
+              "vocabulary_slug": "v-tetsuzuki",
               "start": 5,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "hito",
-              "start": 7,
               "end": 8
             },
             {
-              "vocabulary_slug": "neko",
-              "start": 9,
-              "end": 10
+              "vocabulary_slug": "omou",
+              "start": 10,
+              "end": 13,
+              "surface_form": "思った",
+              "inflection": "ta"
             },
             {
               "vocabulary_slug": "v-mendou-2",
-              "start": 11,
-              "end": 13
-            },
-            {
-              "vocabulary_slug": "miru-v",
-              "start": 14,
-              "end": 16,
-              "surface_form": "見て",
-              "inflection": "te"
-            },
-            {
-              "vocabulary_slug": "kureru",
-              "start": 16,
-              "end": 21,
-              "surface_form": "くれました",
-              "inflection": "masu"
+              "start": 15,
+              "end": 17
             }
           ],
-          "furigana": "旅[りょ]行[こう]の間[あいだ]、隣[となり]の人[ひと]が猫[ねこ]の面[めん]倒[どう]を見[み]てくれました。"
+          "furigana": "引[ひ]っ越[こ]しの手[て]続[つづ]きは、思[おも]ったより面[めん]倒[どう]でした。"
         },
         {
           "japanese": "面倒な仕事こそ、先にやったほうがいいよ。",
