@@ -7,7 +7,7 @@ set -euo pipefail
 usage() {
   cat <<'EOF'
 Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
-         [--type <type>] [--prompt "<values>"] [--model <model>] [--effort <level>] [--compact]
+         [--type <type>] [--prompt "<values>"] [--model <model>] [--effort <level>] [--compact] [--repair-once]
 
   --workflow  radical-kanji-vocab-mnemonic | grammar-pool | build-answers |
               reading-passages | example-sentences | content-review
@@ -21,6 +21,8 @@ Usage: scripts/run-content-lane.sh --workflow <name> --levels <N|A-B>
   --effort    claude --effort: low | medium | high | xhigh | max
   --compact   vocabulary mnemonics, examples and their independent reviews.
               Validate before publishing and respect the batch maximum.
+  --repair-once  one extra tool-free session for failed compact vocabulary
+                 drafts. Only the failed cards can change. Includes model cost.
 
 Before each session, the script counts the items left at the level
 (generate_content/lane_remaining.py) and skips the level when there are none.
@@ -36,7 +38,7 @@ uncommitted changes, gives no status line, or says "more" with no new commit or 
 EOF
 }
 
-workflow="" levels="" kind="" extra="" model="" effort="" compact=0
+workflow="" levels="" kind="" extra="" model="" effort="" compact=0 repair_once=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --workflow) workflow="${2:-}"; shift 2 ;;
@@ -46,11 +48,15 @@ while [ $# -gt 0 ]; do
     --model)    model="${2:-}";    shift 2 ;;
     --effort)   effort="${2:-}";   shift 2 ;;
     --compact)  compact=1; shift ;;
+    --repair-once) repair_once=1; shift ;;
     -h|--help)  usage; exit 0 ;;
     *) echo "Unknown argument: $1" >&2; usage >&2; exit 2 ;;
   esac
 done
 [ -n "$workflow" ] && [ -n "$levels" ] || { usage >&2; exit 2; }
+if [ "$repair_once" = 1 ] && { [ "$compact" != 1 ] || [ "$workflow" = content-review ]; }; then
+  echo "--repair-once requires compact vocabulary generation" >&2; exit 2
+fi
 
 if [[ "$levels" =~ ^([0-9]+)-([0-9]+)$ ]]; then
   first="${BASH_REMATCH[1]}" last="${BASH_REMATCH[2]}"
@@ -149,6 +155,38 @@ run_batch() {
      --dir "../../$batch_dir" --lane "$lane" --level "$level" --limit "$batch")
 }
 
+run_model() {
+  local prompt=$1 output=$2 claude_ok=1
+  shift 2
+  claude "${claude_args[@]}" "$@" < "$prompt" > "$output" || claude_ok=0
+  cost="$(jq -r '.total_cost_usd // 0' "$output" 2>/dev/null || echo 0)"
+  total_cost="$(awk -v a="$total_cost" -v b="$cost" 'BEGIN { printf "%.4f", a + b }')"
+  [ "$claude_ok" = 1 ] || stop "claude exited with an error. Read $output"
+  [ "$(jq -r '.is_error // false' "$output")" = false ] || stop "the session ended with an error. Read $output"
+}
+
+author_model() {
+  jq -er --arg model "$model" '.modelUsage | keys |
+    if length > 1 then map(select(. == $model or startswith("claude-" + $model + "-"))) else . end |
+    select(length == 1) | .[0]' "$1"
+}
+
+repair_batch() {
+  local repair_log="$run_dir/$name-repair.json" author_cost=$cost
+  local args=(--dir "../../$batch_dir" --lane "$lane" --level "$level" --limit "$batch")
+  (cd curriculum/_build && .venv/bin/python -m generate_content.repair_batch prepare "${args[@]}") \
+    || stop "batch is not eligible for automatic repair. Read $log"
+  echo "   starting one repair session for level $level. Log: $repair_log"
+  run_model "$batch_dir/repair.prompt.md" "$repair_log" --tools ""
+  [ "$(author_model "$repair_log")" = "$author" ] || stop "repair model changed. Read $repair_log"
+  [ "$head_before" = "$(git rev-parse HEAD)" ] && [ -z "$(dirty)" ] || stop "working tree changed during repair"
+  (cd curriculum/_build && .venv/bin/python -m generate_content.repair_batch merge "${args[@]}" --log "../../$repair_log") \
+    || stop "repair failed. Read $repair_log"
+  echo "   validated repair, cost: \$$cost"
+  cost="$(awk -v a="$author_cost" -v b="$cost" 'BEGIN { printf "%.4f", a + b }')"
+  batch_dir="$batch_dir/repaired"
+}
+
 publish_batch() {
   local author subject
   local files=(curriculum/vocabulary/items.json)
@@ -161,13 +199,11 @@ publish_batch() {
     if [ "$lane" = examples ]; then files+=(curriculum/_build/reports/reference-draft.json); fi
   fi
   [ "$head_before" = "$(git rev-parse HEAD)" ] && [ -z "$(dirty)" ] || stop "working tree changed during drafting"
-  jq -er '.result | split("\n") | map(select(length > 0)) | last' "$log" | grep -qx BATCH_READY \
-    || stop "the batch was not ready. Read $log"
-  # Some sessions also report a helper model. Match the requested family in that case.
-  author="$(jq -er --arg model "$model" '.modelUsage | keys |
-    if length > 1 then map(select(. == $model or startswith("claude-" + $model + "-"))) else . end |
-    select(length == 1) | .[0]' "$log")" \
-    || stop "cannot identify a single author model in $log"
+  author="$(author_model "$log")" || stop "cannot identify a single author model in $log"
+  if ! jq -er '.result | split("\n") | map(select(length > 0)) | last' "$log" | grep -qx BATCH_READY; then
+    [ "$repair_once" = 1 ] || stop "the batch was not ready. Read $log"
+    repair_batch
+  fi
   run_batch apply --model "$author" || stop "could not validate and ingest $batch_dir"
   (cd curriculum/_build && .venv/bin/python generate.py) || stop "generate.py failed after $batch_dir"
   [ -z "$(dirty | grep -Fvx -f <(printf ' M %s\n' "${files[@]}") || true)" ] \
@@ -228,15 +264,9 @@ for ((level = first; level <= last; level++)); do
       } > "$prompt_path"
     fi
     echo "-- level $level, session $session: $batch of $left item(s), running..."
-    claude_ok=1
-    claude "${claude_args[@]}" < "$prompt_path" > "$log" || claude_ok=0
-
-    cost="$(jq -r '.total_cost_usd // 0' "$log" 2>/dev/null || echo 0)"
-    total_cost="$(awk -v a="$total_cost" -v b="$cost" 'BEGIN { printf "%.4f", a + b }')"
+    run_model "$prompt_path" "$log"
     status="$(jq -r '.result // ""' "$log" 2>/dev/null \
       | grep -oE 'LEVEL_STATUS: (done|more)' | tail -1 | sed 's/LEVEL_STATUS: //' || true)"
-    [ "$claude_ok" = 1 ] || stop "claude exited with an error. Read $log"
-    [ "$(jq -r '.is_error // false' "$log")" = false ] || stop "the session ended with an error. Read $log"
     before="$left"
     if [ "$compact" = 1 ]; then publish_batch; fi
     echo "   status: ${status:-none} | cost: \$$cost | log: $log | elapsed: $((SECONDS - started))s"

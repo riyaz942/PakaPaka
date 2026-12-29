@@ -135,6 +135,12 @@ def _clear_resolved_examples(passed):
         write(word_references.DRAFT, {**report, "references": remaining})
 
 
+def attempt(reply, errors):
+    # Include every link. Review fingerprints intentionally ignore vocabulary_slugs.
+    fingerprint = hashlib.sha256(json.dumps(reply, sort_keys=True).encode()).hexdigest()
+    return {"text": fingerprint, "errors": errors}
+
+
 def check(folder, *, publish_as=None, expected=None):
     job = read(folder / "selection.json")
     lane, level, limit, slugs = (job[k] for k in ("lane", "level", "limit", "slugs"))
@@ -151,15 +157,13 @@ def check(folder, *, publish_as=None, expected=None):
     for slug in slugs:
         draft, errors = validate(lane, slug, replies[slug], entries.get(slug, {}))
         tries = history.setdefault(slug, [])
-        # Include every link. Review fingerprints intentionally ignore vocabulary_slugs.
-        fingerprint = hashlib.sha256(json.dumps(replies[slug], sort_keys=True).encode()).hexdigest()
-        attempt = {"text": fingerprint, "errors": errors}
-        if not tries or tries[-1] != attempt:
+        result = attempt(replies[slug], errors)
+        if not tries or tries[-1] != result:
             if publish_as is not None:
                 raise ValueError(f"{slug} changed since check")
             if len(tries) >= MAX_TRIES:
                 raise ValueError(f"{slug} exhausted its {MAX_TRIES} attempts")
-            tries.append(attempt)
+            tries.append(result)
         if errors:
             failed[slug] = errors
         else:
@@ -176,8 +180,8 @@ def check(folder, *, publish_as=None, expected=None):
         for slug, draft in passed.items():
             record = gen._load_draft(level, "vocab", slug)
             record.update(tool_input=draft, generator_model=publish_as, prompt_version=version, status="draft")
-            for attempt in history[slug]:
-                record["attempts"].append({"attempt": len(record["attempts"]) + 1, "errors": attempt["errors"]})
+            for past in history[slug]:
+                record["attempts"].append({"attempt": len(record["attempts"]) + 1, "errors": past["errors"]})
             gen._save_draft(record)
         gen.write_sidecar("vocab", [level], only_slugs=slugs)
         if lane == "examples":

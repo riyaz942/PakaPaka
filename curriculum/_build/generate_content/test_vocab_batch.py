@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from generate_content import vocab_batch as batch
+from generate_content import repair_batch, vocab_batch as batch
 from generate_content.test_examples_level import draft, sentence
 from wordlist import references
 
@@ -83,6 +83,51 @@ class BatchTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 batch.check(self.folder)
         self.assertFalse(self.history.exists())
+
+    def repair_job(self):
+        self.job(["hon", "watashi"])
+        self.enterContext(mock.patch.object(batch, "selected", return_value=["hon", "watashi"]))
+        self.enterContext(mock.patch.object(batch.reviews, "entries", return_value={}))
+        self.good = draft(sentence("これは本です。", "kore", "hon"), sentence("本ですか。", "hon"),
+                          sentence("私の本です。", "watashi", "hon"))
+        self.fix = draft(sentence("これは私の本です。", "kore", "watashi", "hon"), sentence("私です。", "watashi"),
+                         sentence("私の本ですか。", "watashi", "hon"))
+        batch.write(self.replies, {"hon": self.good, "watashi": {}})
+        with self.assertRaisesRegex(ValueError, "1 items need repair"):
+            batch.check(self.folder)
+        (self.folder / "brief.md").write_text(
+            "rules\n# Cards in teaching order\n\n## hon\npassing card\n\n## watashi\nfailed card\n"
+            "## The set of today\nkeep these\n\n# Grammar reference\npatterns")
+        (self.folder / "vocabulary.md").write_text("words")
+        return ("examples", 1, 2)
+
+    def test_fresh_session_only_repairs_the_failed_card(self):
+        spec = self.repair_job()
+        repair_batch.prepare(self.folder, spec)
+        prompt = (self.folder / "repair.prompt.md").read_text()
+        self.assertNotIn("passing card", prompt)
+        for fragment in ("rules", "failed card", "keep these", "patterns", "words", "example_sentences"):
+            self.assertIn(fragment, prompt)
+        original = self.replies.read_bytes()
+        repair_batch.merge(self.folder, spec, json.dumps({"watashi": self.fix}))
+        repaired = self.folder / "repaired"
+        self.assertEqual(self.replies.read_bytes(), original)
+        self.assertEqual(batch.read(repaired / "replies.json"), {"hon": self.good, "watashi": self.fix})
+        self.assertEqual(len(batch.read(repaired / "checks.json")["watashi"]), 2)
+        with self.assertRaises(FileExistsError):
+            repair_batch.merge(self.folder, spec, json.dumps({"watashi": self.fix}))
+
+    def test_repair_refuses_extras_bad_drafts_and_stale_checks(self):
+        spec = self.repair_job()
+        for result in ("BLOCKED", "{}", '{"watashi": {}, "watashi": {}}',
+                       json.dumps({"watashi": self.fix, "hon": self.good})):
+            with self.subTest(result=result), self.assertRaises(ValueError):
+                repair_batch.merge(self.folder, spec, result)
+        with self.assertRaisesRegex(ValueError, "need repair"):
+            repair_batch.merge(self.folder, spec, '{"watashi": {}}')
+        batch.write(self.replies, {"hon": self.good, "watashi": self.fix})
+        with self.assertRaisesRegex(ValueError, "stale"):
+            repair_batch.prepare(self.folder, spec)
 
     def test_retries_count_only_changed_answers_and_stop_at_four(self):
         self.job(["hon", "watashi"])

@@ -93,6 +93,16 @@ findings again before recording the AI review. A quota interruption leaves
 the unfinished batch in the queue. Completed batches stay committed.
 Human approval remains a separate step in Studio.
 
+The local overnight launcher also passes `--repair-once` for compact
+vocabulary and example generation. If the author exits successfully but
+cannot finish a batch, the runner reproduces the last validation failures.
+One fresh session with tools disabled can propose replacements for those
+cards only. The runner adds its cost to the total and stores the original
+batch alongside a `repaired/` candidate. A valid candidate goes through the
+same checks, publication and independent review. A second failure, stale
+check, changed selection or unrelated edit stops the run. This option
+does not authorize changes to code, levels or review decisions.
+
 For the pilot, compare the logged elapsed time and cost per word, the first
 review's findings and the attempts in `checks.json`. Use `selection.json` to
 sample the last cards of each batch for repetition, natural Japanese and
