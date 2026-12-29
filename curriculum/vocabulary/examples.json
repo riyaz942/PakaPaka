@@ -41877,14 +41877,16 @@
   "shiyakusho": {
     "example_sentences": [
       {
-        "japanese": "引っ越したら、市役所に新しい住所を届け出なければなりません。",
-        "english": "When you move, you have to report your new address to city hall.",
+        "japanese": "市役所の食堂は安くておいしいから、昼は人が多いよ。",
+        "english": "The city hall cafeteria is cheap and good, so it's crowded at lunchtime.",
         "vocabulary_slugs": [
-          "hikkosu",
-          "shiyakusho",
-          "atarashii-adj",
-          "juusho",
-          "todokederu"
+          "v-shokudou",
+          "yasui-adj",
+          "oishii",
+          "hiru",
+          "hito",
+          "ooi",
+          "shiyakusho"
         ]
       },
       {
@@ -41910,9 +41912,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "daigakuin": {
@@ -134643,6 +134645,828 @@
           "neko",
           "kuru-v",
           "v-yakitori"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-antei": {
+    "example_sentences": [
+      {
+        "japanese": "この机は安定していないので、字が書きにくいです。",
+        "english": "This desk is wobbly, so it's hard to write on.",
+        "vocabulary_slugs": [
+          "kono",
+          "tsukue",
+          "suru",
+          "v-ji",
+          "kaku",
+          "v-antei"
+        ]
+      },
+      {
+        "japanese": "薬を変えてから、母の病気は安定している。",
+        "english": "My mother's illness has been stable since she changed medicines.",
+        "vocabulary_slugs": [
+          "kusuri",
+          "kaeru-change",
+          "haha",
+          "byouki",
+          "suru",
+          "v-antei"
+        ]
+      },
+      {
+        "japanese": "友達は安定した仕事を辞めて、パンの店を始めた。",
+        "english": "My friend quit a steady job and opened a bread shop.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "suru",
+          "shigoto",
+          "v-yameru-2",
+          "pan",
+          "mise",
+          "hajimeru",
+          "v-antei"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kekkonshiki": {
+    "example_sentences": [
+      {
+        "japanese": "友達の結婚式で、歌を歌うことになった。",
+        "english": "It's been decided that I'll sing a song at my friend's wedding.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "uta",
+          "utau",
+          "v-kekkonshiki"
+        ]
+      },
+      {
+        "japanese": "結婚式には、白い服を着ないほうがいいですよ。",
+        "english": "You'd better not wear white clothes to a wedding.",
+        "vocabulary_slugs": [
+          "shiroi",
+          "fuku",
+          "kiru-wear",
+          "v-kekkonshiki"
+        ]
+      },
+      {
+        "japanese": "雨が降っても、結婚式は庭でするつもりだ。",
+        "english": "Even if it rains, we plan to hold the wedding in the garden.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "furu-rain",
+          "niwa",
+          "suru",
+          "v-kekkonshiki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koushiki": {
+    "example_sentences": [
+      {
+        "japanese": "昨日覚えた数学の公式を、もう忘れてしまった。",
+        "english": "I've already forgotten the math formula I memorized yesterday.",
+        "vocabulary_slugs": [
+          "kinou",
+          "oboeru",
+          "suugaku",
+          "mou",
+          "wasureru",
+          "v-koushiki"
+        ]
+      },
+      {
+        "japanese": "公式サイトによると、今日の試合は中止だそうです。",
+        "english": "According to the official website, today's game is canceled.",
+        "vocabulary_slugs": [
+          "saito",
+          "kyou",
+          "v-shiai-2",
+          "v-chuushi",
+          "v-koushiki"
+        ]
+      },
+      {
+        "japanese": "首相が公式にこの町へ来るのは、初めてだ。",
+        "english": "This is the first time the prime minister is making an official visit to this town.",
+        "vocabulary_slugs": [
+          "v-shushou",
+          "kono",
+          "machi-v",
+          "kuru-v",
+          "v-hajimete",
+          "v-koushiki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mane": {
+    "example_sentences": [
+      {
+        "japanese": "妹は、いつも私の真似ばかりしている。",
+        "english": "My little sister is always copying me.",
+        "vocabulary_slugs": [
+          "imouto",
+          "itsumo",
+          "watashi",
+          "suru",
+          "v-mane"
+        ]
+      },
+      {
+        "japanese": "先生の発音を真似しながら、ゆっくり読んでください。",
+        "english": "Please read slowly, copying the teacher's pronunciation as you go.",
+        "vocabulary_slugs": [
+          "sensei",
+          "v-hatsuon",
+          "suru",
+          "yukkuri",
+          "yomu",
+          "v-mane"
+        ]
+      },
+      {
+        "japanese": "猫の真似をしていたら、本物の猫が来た。",
+        "english": "I was pretending to be a cat when a real cat showed up.",
+        "vocabulary_slugs": [
+          "neko",
+          "suru",
+          "v-honmono",
+          "kuru-v",
+          "v-mane"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mukashi": {
+    "example_sentences": [
+      {
+        "japanese": "この映画館は、昔は銀行だったそうです。",
+        "english": "I hear this movie theater used to be a bank.",
+        "vocabulary_slugs": [
+          "kono",
+          "eigakan",
+          "ginkou",
+          "v-mukashi"
+        ]
+      },
+      {
+        "japanese": "祖母は昔の話を始めると、なかなか止まらない。",
+        "english": "Once my grandmother starts talking about the old days, she doesn't stop easily.",
+        "vocabulary_slugs": [
+          "sobo",
+          "hanashi",
+          "hajimeru",
+          "v-nakanaka",
+          "tomaru",
+          "v-mukashi"
+        ]
+      },
+      {
+        "japanese": "昔はよく、この川で泳いだものだ。",
+        "english": "In the old days, I used to swim in this river a lot.",
+        "vocabulary_slugs": [
+          "yoku",
+          "kono",
+          "kawa-v",
+          "oyogu",
+          "v-mukashi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-niau": {
+    "example_sentences": [
+      {
+        "japanese": "短い髪もよく似合うね。",
+        "english": "Short hair looks good on you too.",
+        "vocabulary_slugs": [
+          "mijikai",
+          "kami-hair",
+          "yoku",
+          "v-niau"
+        ]
+      },
+      {
+        "japanese": "父には、赤いネクタイが意外に似合っていた。",
+        "english": "The red tie looked surprisingly good on my father.",
+        "vocabulary_slugs": [
+          "chichi",
+          "akai",
+          "nekutai",
+          "v-igai",
+          "v-niau"
+        ]
+      },
+      {
+        "japanese": "この眼鏡が私に似合うかどうか、見てくれませんか。",
+        "english": "Could you take a look and tell me whether these glasses suit me?",
+        "vocabulary_slugs": [
+          "kono",
+          "megane",
+          "watashi",
+          "miru-v",
+          "v-niau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-niru-2": {
+    "example_sentences": [
+      {
+        "japanese": "母と声が似ているので、電話でよく間違えられます。",
+        "english": "My voice is like my mother's, so people often mix us up on the phone.",
+        "vocabulary_slugs": [
+          "haha",
+          "koe",
+          "denwa",
+          "yoku",
+          "machigaeru",
+          "v-niru-2"
+        ]
+      },
+      {
+        "japanese": "この犬、おじいちゃんに似てきたね。",
+        "english": "This dog is starting to look like Grandpa, isn't it?",
+        "vocabulary_slugs": [
+          "kono",
+          "inu",
+          "v-ojiichan",
+          "v-niru-2"
+        ]
+      },
+      {
+        "japanese": "兄弟なのに、性格は全然似ていない。",
+        "english": "They're brothers, but their personalities aren't alike at all.",
+        "vocabulary_slugs": [
+          "kyoudai",
+          "seikaku",
+          "zenzen",
+          "v-niru-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seishiki": {
+    "example_sentences": [
+      {
+        "japanese": "会社から、まだ正式な返事をもらっていません。",
+        "english": "I haven't received a formal reply from the company yet.",
+        "vocabulary_slugs": [
+          "kaisha",
+          "mada",
+          "v-henji",
+          "morau",
+          "v-seishiki"
+        ]
+      },
+      {
+        "japanese": "この店の正式な名前は長すぎて、誰も覚えていない。",
+        "english": "This shop's official name is so long that nobody remembers it.",
+        "vocabulary_slugs": [
+          "kono",
+          "mise",
+          "namae",
+          "nagai-adj",
+          "dare-mo",
+          "oboeru",
+          "v-seishiki"
+        ]
+      },
+      {
+        "japanese": "来月から、正式にこのチームの選手になります。",
+        "english": "From next month, I'll officially be a player on this team.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "kono",
+          "v-chiimu",
+          "v-senshu",
+          "naru-become",
+          "v-seishiki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shiki-4": {
+    "example_sentences": [
+      {
+        "japanese": "ねえ、式は何時に始まるんだっけ。",
+        "english": "Hey, what time does the ceremony start again?",
+        "vocabulary_slugs": [
+          "nannji",
+          "hajimaru",
+          "v-shiki-4"
+        ]
+      },
+      {
+        "japanese": "式の間、弟はずっと眠そうだった。",
+        "english": "My little brother looked sleepy all through the ceremony.",
+        "vocabulary_slugs": [
+          "aida",
+          "otouto",
+          "v-zutto",
+          "v-nemui",
+          "v-shiki-4"
+        ]
+      },
+      {
+        "japanese": "式は正しいのに、答えが合わない。",
+        "english": "The formula is right, but the answer doesn't match.",
+        "vocabulary_slugs": [
+          "v-tadashii",
+          "kotae",
+          "v-au",
+          "v-shiki-4"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shuyaku": {
+    "example_sentences": [
+      {
+        "japanese": "今日の主役は、八十歳になったおばあちゃんです。",
+        "english": "The star of the day is Grandma, who has just turned eighty.",
+        "vocabulary_slugs": [
+          "kyou",
+          "hachi-v",
+          "juu-v",
+          "sai-age",
+          "naru-become",
+          "v-obaachan",
+          "v-shuyaku"
+        ]
+      },
+      {
+        "japanese": "主役の声が小さくて、後ろの席では聞こえなかった。",
+        "english": "The lead actor's voice was so quiet that we couldn't hear it from the back seats.",
+        "vocabulary_slugs": [
+          "koe",
+          "chiisai",
+          "ushiro",
+          "seki-seat",
+          "kikoeru",
+          "v-shuyaku"
+        ]
+      },
+      {
+        "japanese": "このスープの主役は、肉より野菜だと思う。",
+        "english": "I think the real star of this soup is the vegetables, more than the meat.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-suupu",
+          "niku",
+          "yasai",
+          "v-shuyaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taba": {
+    "example_sentences": [
+      {
+        "japanese": "祖母の引き出しから、古い手紙の束が出てきた。",
+        "english": "A bundle of old letters turned up in my grandmother's drawer.",
+        "vocabulary_slugs": [
+          "sobo",
+          "hikidashi",
+          "furui-adj",
+          "tegami",
+          "deru-v",
+          "v-taba"
+        ]
+      },
+      {
+        "japanese": "庭の花を束にして、母にあげました。",
+        "english": "I made a bunch of flowers from the garden and gave it to my mother.",
+        "vocabulary_slugs": [
+          "niwa",
+          "hana-v",
+          "suru",
+          "haha",
+          "ageru",
+          "v-taba"
+        ]
+      },
+      {
+        "japanese": "この新聞の束、重すぎて一人では運べないよ。",
+        "english": "This bundle of newspapers is too heavy for me to carry alone.",
+        "vocabulary_slugs": [
+          "kono",
+          "shinbun",
+          "omoi",
+          "v-hitori",
+          "hakobu",
+          "v-taba"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yaku": {
+    "example_sentences": [
+      {
+        "japanese": "私は木の役だから、ずっと立っているだけだ。",
+        "english": "I'm playing a tree, so all I do is stand there the whole time.",
+        "vocabulary_slugs": [
+          "watashi",
+          "ki-tree-v",
+          "v-zutto",
+          "tatsu-v",
+          "v-yaku"
+        ]
+      },
+      {
+        "japanese": "今日の会議で、メモを取る役になりました。",
+        "english": "I've been given the job of taking notes at today's meeting.",
+        "vocabulary_slugs": [
+          "kyou",
+          "kaigi",
+          "v-memo",
+          "toru",
+          "naru-become",
+          "v-yaku"
+        ]
+      },
+      {
+        "japanese": "二人のけんかを止める役は、もう嫌だ。",
+        "english": "I'm sick of being the one who breaks up those two's fights.",
+        "vocabulary_slugs": [
+          "v-futari",
+          "v-kenka-2",
+          "tomeru-stop",
+          "mou",
+          "v-iya",
+          "v-yaku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakudatsu": {
+    "example_sentences": [
+      {
+        "japanese": "毎朝新聞を読む習慣が、仕事に役立っている。",
+        "english": "My habit of reading the newspaper every morning is useful for my job.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "shinbun",
+          "yomu",
+          "shuukan-custom",
+          "shigoto",
+          "v-yakudatsu"
+        ]
+      },
+      {
+        "japanese": "友達が、料理に役立つアプリを教えてくれた。",
+        "english": "A friend told me about an app that's useful for cooking.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "ryouri",
+          "apuri",
+          "oshieru",
+          "v-yakudatsu"
+        ]
+      },
+      {
+        "japanese": "地震のときに役立つ情報が、ここに書いてあります。",
+        "english": "Useful information for when there's an earthquake is written here.",
+        "vocabulary_slugs": [
+          "jishin",
+          "v-toki",
+          "v-jouhou",
+          "koko",
+          "kaku",
+          "v-yakudatsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakume": {
+    "example_sentences": [
+      {
+        "japanese": "毎朝、犬を連れて歩くのは僕の役目だ。",
+        "english": "Walking the dog every morning is my job.",
+        "vocabulary_slugs": [
+          "maiasa",
+          "inu",
+          "v-tsureru",
+          "aruku",
+          "boku",
+          "v-yakume"
+        ]
+      },
+      {
+        "japanese": "十年使ったかばんが、ついに役目を終えた。",
+        "english": "The bag I used for ten years has finally done its duty.",
+        "vocabulary_slugs": [
+          "juu-v",
+          "nen-year",
+          "tsukau",
+          "kaban",
+          "tsuini",
+          "v-oeru",
+          "v-yakume"
+        ]
+      },
+      {
+        "japanese": "子供を守ることは、親の大切な役目です。",
+        "english": "Protecting their children is an important duty for parents.",
+        "vocabulary_slugs": [
+          "kodomo-v",
+          "v-mamoru",
+          "koto",
+          "oya",
+          "taisetsu",
+          "v-yakume"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakunin": {
+    "example_sentences": [
+      {
+        "japanese": "祖父は若いとき、国の役人でした。",
+        "english": "My grandfather was a government official when he was young.",
+        "vocabulary_slugs": [
+          "sofu",
+          "wakai",
+          "v-toki",
+          "v-kuni",
+          "v-yakunin"
+        ]
+      },
+      {
+        "japanese": "役人が村に来て、川の写真をたくさん撮っていった。",
+        "english": "An official came to the village, took a lot of photos of the river, and left.",
+        "vocabulary_slugs": [
+          "v-mura",
+          "kuru-v",
+          "kawa-v",
+          "shashin",
+          "takusan",
+          "v-toru",
+          "v-yakunin"
+        ]
+      },
+      {
+        "japanese": "役人に聞いても、本当の理由は分からなかった。",
+        "english": "Even after I asked an official, I couldn't find out the real reason.",
+        "vocabulary_slugs": [
+          "kiku-v",
+          "v-hontou",
+          "riyuu",
+          "wakaru",
+          "v-yakunin"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakunitatsu": {
+    "example_sentences": [
+      {
+        "japanese": "留学のとき、この辞書がとても役に立った。",
+        "english": "This dictionary was a great help when I studied abroad.",
+        "vocabulary_slugs": [
+          "v-ryuugaku",
+          "v-toki",
+          "kono",
+          "jisho",
+          "totemo",
+          "v-yakunitatsu"
+        ]
+      },
+      {
+        "japanese": "こんな小さい傘が役に立つわけがない。",
+        "english": "There's no way a tiny umbrella like this will be any use.",
+        "vocabulary_slugs": [
+          "konna",
+          "chiisai",
+          "kasa",
+          "v-yakunitatsu"
+        ]
+      },
+      {
+        "japanese": "私で役に立つことがあったら、いつでも言ってください。",
+        "english": "If there's anything I can help with, please tell me anytime.",
+        "vocabulary_slugs": [
+          "watashi",
+          "koto",
+          "aru",
+          "itsu-demo",
+          "iu-v",
+          "v-yakunitatsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakusha": {
+    "example_sentences": [
+      {
+        "japanese": "兄は役者を目指して、東京へ行った。",
+        "english": "My older brother went to Tokyo to try to become an actor.",
+        "vocabulary_slugs": [
+          "ani",
+          "v-mezasu",
+          "iku-v",
+          "v-yakusha"
+        ]
+      },
+      {
+        "japanese": "好きな役者の映画は、必ず映画館で見る。",
+        "english": "I always see my favorite actors' movies at the movie theater.",
+        "vocabulary_slugs": [
+          "suki",
+          "eiga",
+          "kanarazu",
+          "eigakan",
+          "miru-v",
+          "v-yakusha"
+        ]
+      },
+      {
+        "japanese": "あの役者さん、本当に泣いているみたいだね。",
+        "english": "That actor looks like they're really crying, don't they?",
+        "vocabulary_slugs": [
+          "ano",
+          "hontou-ni",
+          "naku",
+          "v-yakusha"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakusho": {
+    "example_sentences": [
+      {
+        "japanese": "役所は五時に閉まるから、急いだほうがいいよ。",
+        "english": "The government office closes at five, so you'd better hurry.",
+        "vocabulary_slugs": [
+          "go-v",
+          "ji-oclock",
+          "v-shimaru",
+          "isogu",
+          "v-yakusho"
+        ]
+      },
+      {
+        "japanese": "役所で二時間も待ったあげく、はんこを忘れたことに気づいた。",
+        "english": "After waiting two whole hours at the public office, I realized I'd forgotten my seal.",
+        "vocabulary_slugs": [
+          "ni-v",
+          "jikan",
+          "matsu",
+          "hanko",
+          "wasureru",
+          "koto",
+          "v-kizuku",
+          "v-yakusho"
+        ]
+      },
+      {
+        "japanese": "父の代わりに、役所へ書類を出しに行きました。",
+        "english": "I went to the public office to hand in some documents for my father.",
+        "vocabulary_slugs": [
+          "chichi",
+          "shorui",
+          "dasu",
+          "iku-v",
+          "v-yakusho"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yakuwari": {
+    "example_sentences": [
+      {
+        "japanese": "キャンプでは、火を起こすのが父の役割だ。",
+        "english": "When we go camping, starting the fire is my father's role.",
+        "vocabulary_slugs": [
+          "v-kyanpu",
+          "v-hi",
+          "v-okosu",
+          "chichi",
+          "v-yakuwari"
+        ]
+      },
+      {
+        "japanese": "まず、チームの中の役割を決めましょう。",
+        "english": "First, let's decide everyone's roles within the team.",
+        "vocabulary_slugs": [
+          "mazu",
+          "v-chiimu",
+          "naka",
+          "kimeru-v",
+          "v-yakuwari"
+        ]
+      },
+      {
+        "japanese": "血には、体に熱を運ぶ役割もあるそうだ。",
+        "english": "I hear that blood also has the role of carrying heat around the body.",
+        "vocabulary_slugs": [
+          "v-chi",
+          "karada",
+          "netsu",
+          "hakobu",
+          "aru",
+          "v-yakuwari"
         ]
       }
     ],
