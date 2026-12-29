@@ -147,10 +147,25 @@ class WordItemTest(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, "参"):
                 generate.apply_kanji_cards([])
 
-    def test_a_kept_word_keeps_its_content_and_a_new_word_has_none(self):
+    def test_a_kept_word_keeps_its_content_and_a_new_word_uses_only_its_own(self):
         self.assertTrue(self.items["taberu"]["meaning_mnemonic"] and self.items["watashi"]["mnemonic_text"])
-        new = next(s for s, w in self.words.items() if not w["kept"])
-        self.assertFalse({"mnemonic_text", "meaning_mnemonic", "example_sentences"} & set(self.items[new]))
+        # Both cards spell 私. Only material authored for わたくし belongs on its new card.
+        new = self.words["v-watakushi"]
+        self.assertFalse(new["kept"])
+        self.assertEqual(new["form"], self.words["watashi"]["form"])
+        item = self.items[new["slug"]]
+        self.assertEqual(item["meaning_mnemonic"], self.read("vocabulary/mnemonics.json")[new["slug"]]["meaning_mnemonic"])
+        examples = self.read("vocabulary/examples.json")[new["slug"]]["example_sentences"]
+        self.assertEqual([s["japanese"] for s in item["example_sentences"]], [s["japanese"] for s in examples])
+
+        # Simulate the skeleton before the new card received any content.
+        load = generate._load_sidecar
+        def without_new(path):
+            return {s: entry for s, entry in load(path).items() if s != new["slug"]}
+
+        with mock.patch.object(generate, "_load_sidecar", side_effect=without_new):
+            empty = generate._build_vocab_level("level 20", [new])["items"][0]
+        self.assertFalse({"mnemonic_text", "meaning_mnemonic", "example_sentences"} & set(empty))
 
     def test_readings_and_cards(self):
         self.assertEqual((self.items["yon-v"]["meaning"], self.answers("yon-v", "reading")), ("four", ["よん", "し"]))

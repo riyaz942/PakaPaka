@@ -185,6 +185,8 @@ def _inline_examples(item, entry, known_readings, vocab_forms, label, errors, dr
     Furigana comes from the tokenizer at build time (never the LLM); the 2c
     gate already rejected drafts the tokenizer can't annotate, so a failure
     here means a hand edit needs fixing and is only warned about."""
+    reading = next((a["answer_text"] for a in item["accepted_answers"] if a["answer_type"] == "reading"), None)
+    known_readings = furigana_lib.example_readings(known_readings, item["primary_form"], reading)
     target_suffix = furigana_lib.example_suffix(item)
     target_compound = furigana_lib.example_compound(item)
     sentences = []
@@ -468,9 +470,7 @@ def _build_vocab_level(label, vocab_entries, known_readings=None,
             _merge_sidecar_meta(item, _sidecar_meta(mnemonic, "vocab", item["slug"]))
         example_entry = examples.get(v["slug"])
         if example_entry:
-            # Not for one kanji: 人 (にん) counts people in 人が五人いる, and the first 人 is ひと.
-            own = {**(known_readings or {}), v["form"]: v["reading"]} if v["reading"] and len(v["form"]) > 1 else known_readings
-            _inline_examples(item, example_entry, own, vocab_forms,
+            _inline_examples(item, example_entry, known_readings, vocab_forms,
                              f"vocabulary {v['slug']}", errors, draft)
         items.append(item)
     if errors:

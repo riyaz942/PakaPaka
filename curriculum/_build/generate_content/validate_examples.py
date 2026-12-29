@@ -179,9 +179,16 @@ def words_above(text, form, level):
     lets a pronoun and its allowlist (もう, よく) through at every level, because a passage needs them for its grammar."""
     _, index, patterns, _ = _at_level(level)
     first, out = _first_level(context.version("vocabulary")), {}
-    for t in spans_lib.tokens_with_offsets(text):
+    tokens = spans_lib.tokens_with_offsets(text)
+    for t in tokens:
         base = t["orth_base"] or t["surface"]
         if t["pos1"] in WORD_POS and t["pos2"] != "固有名詞" and first.get(base, 0) > level and base != form and base not in index and base not in patterns:
+            # UniDic can split the target differently in a sentence. Only
+            # exempt the 万年 inside 万年筆, never another 万年 in the sentence.
+            if len(t["surface"]) < len(form) and any(
+                    s["start"] <= t["start"] and t["end"] <= s["end"]
+                    for s in spans_lib.build_word_spans(text, {form: form}, tokens)):
+                continue
             out[f"{base} (level {first[base]})"] = True
     return list(out)
 
@@ -300,8 +307,8 @@ def validate_draft(kind, slug, draft, ctx=None):
     if not lo <= len(sentences) <= hi:
         errors.append(f"expected {lo}-{hi} example sentences, got {len(sentences)}")
 
-    known_readings = _known_readings()
     target_label = ctx["form"]
+    known_readings = furigana_lib.example_readings(_known_readings(), target_label, ctx.get("reading"))
 
     texts = [s.get("japanese") for s in sentences if isinstance(s, dict)]
     errors += [f"the set has this sentence twice: {t}" for t in dict.fromkeys(texts) if texts.count(t) > 1]

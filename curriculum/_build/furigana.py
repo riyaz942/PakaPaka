@@ -343,7 +343,7 @@ def _solid_compound(text):
     return all(is_kanji(ch) or ch == "ヶ" for ch in text)
 
 
-def _split_compound_notation(tokens, i, primary_by_word, target_compound=None):
+def _split_compound_notation(tokens, i, primary_by_word, target_compound=None, known_readings=None):
     """Notation for a compound the tokenizer broke and then misread.
 
     `_suffix_compound_notation` handles this failure when unidic tags the
@@ -395,8 +395,12 @@ def _split_compound_notation(tokens, i, primary_by_word, target_compound=None):
             if span[-1].feature.pos1 == "接頭辞" or (i and tokens[i - 1].feature.pos2 == "数詞"):
                 continue
             if target_compound and compound == target_compound[0]:
-                if "".join(_token_reading(t) or "" for t in span) == target_compound[1]:
-                    continue  # Keep the existing segmentation when it already reads correctly.
+                # Even if the tokens agree now, annotating them one by one
+                # can replace the 筆 of 万年筆 with its standalone reading ふで.
+                parts = [_known_reading(tokens, i + j, known_readings or {}, primary_by_word)
+                         or _token_reading(t) or "" for j, t in enumerate(span)]
+                if "".join(parts) == target_compound[1]:
+                    continue  # Preserve the existing segmentation, e.g. 二十[はつ]日[か].
                 return target_compound[2], span_len
             if compound == "一日中" and span[-1].feature.pos1 == "接尾辞":
                 return primary_by_word[compound], span_len
@@ -547,6 +551,14 @@ def _fallback_annotate_token(surface, reading):
     )
 
 
+def example_readings(known_readings, form, reading):
+    """Use the card's reading in its examples. 背 has separate noun cards for
+    せ and せい. Other single kanji can be counters (人 in 人が五人いる)."""
+    if reading and (len(form) > 1 or form == "背"):
+        return {**(known_readings or {}), form: reading}
+    return known_readings
+
+
 def example_suffix(item):
     """The single-kanji suffix taught by this card, in bracket notation."""
     form = item.get("primary_form", "")
@@ -607,7 +619,7 @@ def annotate_sentence(text, known_readings=None, *, target_suffix=None, target_c
 
         # The same repair where both halves are plain nouns and unidic read
         # the second from its own lemma: 月曜 + 日[ひ] for げつようび.
-        rendaku, span_len = _split_compound_notation(tokens, i, primary_by_word, target_compound)
+        rendaku, span_len = _split_compound_notation(tokens, i, primary_by_word, target_compound, known_readings)
         if rendaku is not None:
             pieces.append(rendaku)
             i += span_len

@@ -103,6 +103,37 @@ class PlaceCounterTest(unittest.TestCase):
 
 
 class CompoundReadingTest(unittest.TestCase):
+    def test_fountain_pen_passes_both_token_splits_without_allowing_a_separate_word(self):
+        import generate
+        slug = "v-mannenhitsu"
+        item = dict(word(slug))
+        ctx = ec.vocab_context(slug, include_anchors=False)
+        examples = [
+            sentence("この万年筆は、祖父が若いときから使っている物です。", slug),
+            sentence("大切な手紙は万年筆で書くようにしている。", slug),
+        ]
+        self.assertEqual(ve.validate_draft("vocab", slug, draft(*examples), ctx), [])
+        self.assertEqual(ve.with_stored(ctx, draft(*examples))["kept"], examples)
+        generate._inline_examples(item, draft(*examples), ve._known_readings(), {slug: "万年筆"}, slug, [], ())
+        for row in item["example_sentences"]:
+            self.assertIn("万[まん]年[ねん]筆[ひつ]", row["furigana"])
+        self.assertIn("万年 (level 58)", ve.words_above("万年筆と万年。", "万年筆", 22))
+
+    def test_height_reading_is_local_to_the_card(self):
+        import generate
+        known = ve._known_readings()
+        for slug, expected in (("v-sei-5", "背[せい]"), ("v-se-2", "背[せ]")):
+            item = dict(word(slug))
+            generate._inline_examples(item, draft(sentence("背が高い。")), known, {}, slug, [], ())
+            self.assertIn(expected, item["example_sentences"][0]["furigana"])
+        self.assertEqual(known["背"], "せ")
+
+    def test_correct_compound_keeps_its_segmentation(self):
+        ctx = ec.vocab_context("hatsuka", include_anchors=False)
+        result = ve.furigana_lib.annotate_sentence("今日は二十日です。", ve._known_readings(),
+                                                   target_compound=ctx["target_compound"])
+        self.assertIn("二十[はつ]日[か]", result)
+
     def test_round_trip_alone_cannot_catch_a_wrong_compound_reading(self):
         from unittest.mock import patch
         text = "一日中、雨です。"
