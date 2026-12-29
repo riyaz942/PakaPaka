@@ -140427,5 +140427,785 @@
       "prompt_version": "1",
       "review_status": "draft"
     }
+  },
+  "v-chokusen": {
+    "example_sentences": [
+      {
+        "japanese": "まず、紙の真ん中に直線を引いてください。",
+        "english": "First, please draw a straight line down the middle of the paper.",
+        "vocabulary_slugs": [
+          "mazu",
+          "kami-paper",
+          "mannaka",
+          "v-chokusen",
+          "v-hiku-3"
+        ]
+      },
+      {
+        "japanese": "駅まで直線なら一キロなのに、歩くと三キロもある。",
+        "english": "The station is one kilometer away in a straight line, but it's a full three on foot.",
+        "vocabulary_slugs": [
+          "eki",
+          "v-chokusen",
+          "ichi-v",
+          "v-kiro",
+          "aruku",
+          "san-v",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "長い直線の道を運転していると、眠くなる。",
+        "english": "Driving along a long, straight road makes me sleepy.",
+        "vocabulary_slugs": [
+          "nagai-adj",
+          "v-chokusen",
+          "michi-v",
+          "unten-suru",
+          "v-nemui",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chouten": {
+    "example_sentences": [
+      {
+        "japanese": "「四角の頂点はいくつ？」「四つ！」",
+        "english": "\"How many corners does a square have?\" \"Four!\"",
+        "vocabulary_slugs": [
+          "v-shikaku-3",
+          "v-chouten",
+          "ikutsu",
+          "yottsu"
+        ]
+      },
+      {
+        "japanese": "そのテニス選手は、二十歳で世界の頂点に立った。",
+        "english": "That tennis player reached the top of the world at twenty.",
+        "vocabulary_slugs": [
+          "sono",
+          "tenisu",
+          "v-senshu",
+          "v-hatachi",
+          "sekai",
+          "v-chouten",
+          "tatsu-v"
+        ]
+      },
+      {
+        "japanese": "あの歌手の人気は、今が頂点かもしれない。",
+        "english": "That singer's popularity may be at its peak right now.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-kashu",
+          "v-ninki",
+          "ima",
+          "v-chouten"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-gehin": {
+    "example_sentences": [
+      {
+        "japanese": "食事のときに下品な話をするのは、やめてください。",
+        "english": "Please stop telling vulgar stories at mealtimes.",
+        "vocabulary_slugs": [
+          "shokuji",
+          "v-toki",
+          "v-gehin",
+          "hanashi",
+          "suru",
+          "v-yameru"
+        ]
+      },
+      {
+        "japanese": "この映画は下品すぎて、子供には見せられない。",
+        "english": "This movie is too crude to show to children.",
+        "vocabulary_slugs": [
+          "kono",
+          "eiga",
+          "v-gehin",
+          "kodomo-v",
+          "miseru"
+        ]
+      },
+      {
+        "japanese": "大きな声で笑ったら、祖母に下品だと言われた。",
+        "english": "When I laughed out loud, my grandmother told me it was vulgar.",
+        "vocabulary_slugs": [
+          "v-ookina",
+          "koe",
+          "warau",
+          "sobo",
+          "v-gehin",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hamigaki": {
+    "example_sentences": [
+      {
+        "japanese": "歯磨きをしたばかりなのに、ケーキを食べてしまった。",
+        "english": "I'd only just brushed my teeth, and then I went and ate cake.",
+        "vocabulary_slugs": [
+          "v-hamigaki",
+          "suru",
+          "keeki",
+          "taberu"
+        ]
+      },
+      {
+        "japanese": "かばんに歯磨きを入れるのを忘れて、ホテルで買った。",
+        "english": "I forgot to pack toothpaste in my bag, so I bought some at the hotel.",
+        "vocabulary_slugs": [
+          "kaban",
+          "v-hamigaki",
+          "ireru-v",
+          "wasureru",
+          "hoteru",
+          "kau-v"
+        ]
+      },
+      {
+        "japanese": "歯磨きの時間になると、息子はいつも逃げる。",
+        "english": "Whenever it's time to brush his teeth, my son runs away.",
+        "vocabulary_slugs": [
+          "v-hamigaki",
+          "jikan",
+          "naru-become",
+          "musuko",
+          "itsumo",
+          "nigeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jushin": {
+    "example_sentences": [
+      {
+        "japanese": "山の中に入ると、ラジオの受信が悪くなる。",
+        "english": "Radio reception gets worse once you're in the mountains.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "naka",
+          "hairu-v",
+          "rajio",
+          "v-jushin",
+          "warui"
+        ]
+      },
+      {
+        "japanese": "昨日からメールの受信ができなくて、困っています。",
+        "english": "I haven't been able to receive email since yesterday, and it's causing me trouble.",
+        "vocabulary_slugs": [
+          "kinou",
+          "meeru",
+          "v-jushin",
+          "dekiru",
+          "komaru"
+        ]
+      },
+      {
+        "japanese": "古いスマホでも、受信した写真は見られるよ。",
+        "english": "Even on an old smartphone, you can look at the photos you've received.",
+        "vocabulary_slugs": [
+          "furui-adj",
+          "v-sumaho",
+          "v-jushin",
+          "shashin",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kaiyou": {
+    "example_sentences": [
+      {
+        "japanese": "姉は海洋の生き物を調べるために、船に乗っている。",
+        "english": "My older sister is working aboard a ship to study ocean life.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-kaiyou",
+          "v-ikimono",
+          "v-shiraberu",
+          "fune",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "海洋に流れたごみを集めるロボットが作られた。",
+        "english": "A robot has been built to collect trash that has drifted out into the ocean.",
+        "vocabulary_slugs": [
+          "v-kaiyou",
+          "nagareru",
+          "gomi",
+          "v-atsumeru",
+          "v-robotto",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "海洋を守るために、私たちは何ができますか。",
+        "english": "What can we do to protect the ocean?",
+        "vocabulary_slugs": [
+          "v-kaiyou",
+          "v-mamoru",
+          "watashi",
+          "v-tachi-2",
+          "nani",
+          "dekiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-keishiki": {
+    "example_sentences": [
+      {
+        "japanese": "来年から、試験の形式が変わるらしい。",
+        "english": "Apparently the exam format is changing starting next year.",
+        "vocabulary_slugs": [
+          "rainen",
+          "shiken",
+          "v-keishiki",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "この書類は形式が違うので、もう一度書いてください。",
+        "english": "This document isn't in the right format, so please fill it out again.",
+        "vocabulary_slugs": [
+          "kono",
+          "shorui",
+          "v-keishiki",
+          "v-chigau",
+          "v-mouichido",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "形式だけのお礼なら、言わなくてもいいよ。",
+        "english": "If you're only thanking me as a formality, you don't have to say it.",
+        "vocabulary_slugs": [
+          "v-keishiki",
+          "v-orei",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kodai": {
+    "example_sentences": [
+      {
+        "japanese": "古代の人は、星を見て方角を調べた。",
+        "english": "People in ancient times looked at the stars to find their direction.",
+        "vocabulary_slugs": [
+          "v-kodai",
+          "hito",
+          "hoshi",
+          "miru-v",
+          "v-hougaku-3",
+          "v-shiraberu"
+        ]
+      },
+      {
+        "japanese": "地下鉄の工事をしていたら、古代の町が見つかった。",
+        "english": "While they were building the subway, an ancient town was discovered.",
+        "vocabulary_slugs": [
+          "chikatetsu",
+          "v-kouji",
+          "suru",
+          "v-kodai",
+          "machi-v",
+          "mitsukaru"
+        ]
+      },
+      {
+        "japanese": "この石の文字は古代のもので、まだ誰も読めません。",
+        "english": "The writing on this stone is from ancient times, and no one can read it yet.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-ishi-5",
+          "v-moji",
+          "v-kodai",
+          "mono",
+          "mada",
+          "dare-mo",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kuchibeni": {
+    "example_sentences": [
+      {
+        "japanese": "姉は鏡を見ながら、赤い口紅をつけている。",
+        "english": "My older sister is putting on red lipstick in the mirror.",
+        "vocabulary_slugs": [
+          "ane",
+          "v-kagami",
+          "miru-v",
+          "akai",
+          "v-kuchibeni",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "コップに口紅が付いていたので、店員に新しいのをもらった。",
+        "english": "There was lipstick on my glass, so I got a new one from the server.",
+        "vocabulary_slugs": [
+          "koppu",
+          "v-kuchibeni",
+          "v-tsuku-3",
+          "ten-in",
+          "atarashii-adj",
+          "morau"
+        ]
+      },
+      {
+        "japanese": "この口紅は明るすぎるので、もう少し暗い色を見せてください。",
+        "english": "This lipstick is too bright, so please show me a slightly darker color.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kuchibeni",
+          "akarui",
+          "v-mousukoshi",
+          "kurai",
+          "iro",
+          "miseru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ojamashimasu": {
+    "example_sentences": [
+      {
+        "japanese": "「お邪魔します」と言って、玄関で靴を脱いだ。",
+        "english": "I said, \"Excuse me for intruding,\" and took off my shoes in the entryway.",
+        "vocabulary_slugs": [
+          "v-ojamashimasu",
+          "iu-v",
+          "v-genkan",
+          "kutsu",
+          "nugu"
+        ]
+      },
+      {
+        "japanese": "「どうぞ、入って。」「お邪魔します。広い部屋だね。」",
+        "english": "\"Come on in.\" \"Thanks for having me. What a big room!\"",
+        "vocabulary_slugs": [
+          "douzo",
+          "hairu-v",
+          "v-ojamashimasu",
+          "hiroi",
+          "heya"
+        ]
+      },
+      {
+        "japanese": "お邪魔します。これ、京都のお土産です。",
+        "english": "Thank you for having me. Here, this is a little something from Kyoto.",
+        "vocabulary_slugs": [
+          "v-ojamashimasu",
+          "kore",
+          "v-omiyage"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oodoori": {
+    "example_sentences": [
+      {
+        "japanese": "大通りに出ると、右に銀行が見えます。",
+        "english": "When you come out onto the main street, you'll see a bank on your right.",
+        "vocabulary_slugs": [
+          "v-oodoori",
+          "deru-v",
+          "migi-v",
+          "ginkou",
+          "mieru"
+        ]
+      },
+      {
+        "japanese": "日曜日は大通りに車が入れないので、歩きやすい。",
+        "english": "Cars can't enter the main street on Sundays, so it's easy to walk around.",
+        "vocabulary_slugs": [
+          "nichiyoubi",
+          "v-oodoori",
+          "kuruma",
+          "hairu-v",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "うちは大通りに近いから、夜もうるさいんです。",
+        "english": "My place is near the main street, so it's noisy even at night.",
+        "vocabulary_slugs": [
+          "uchi",
+          "v-oodoori",
+          "chikai",
+          "yoru",
+          "v-urusai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shako": {
+    "example_sentences": [
+      {
+        "japanese": "雨が降りそうだから、自転車を車庫に入れておいて。",
+        "english": "It looks like rain, so put your bike in the garage.",
+        "vocabulary_slugs": [
+          "ame-v",
+          "furu-rain",
+          "jitensha",
+          "v-shako",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "この電車は車庫に入りますから、乗らないでください。",
+        "english": "This train is going to the depot, so please do not board.",
+        "vocabulary_slugs": [
+          "kono",
+          "densha",
+          "v-shako",
+          "hairu-v",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "父は休みの日に、いつも車庫で古い車を直している。",
+        "english": "On his days off, my father is always in the garage fixing up his old car.",
+        "vocabulary_slugs": [
+          "chichi",
+          "v-yasumi",
+          "hi-sun-v",
+          "itsumo",
+          "v-shako",
+          "furui-adj",
+          "kuruma",
+          "naosu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-suiso": {
+    "example_sentences": [
+      {
+        "japanese": "水素は空気よりずっと軽い。",
+        "english": "Hydrogen is much lighter than air.",
+        "vocabulary_slugs": [
+          "v-suiso",
+          "v-kuuki",
+          "v-zutto",
+          "karui"
+        ]
+      },
+      {
+        "japanese": "このバスは水素で走るので、空気を汚しません。",
+        "english": "This bus runs on hydrogen, so it doesn't pollute the air.",
+        "vocabulary_slugs": [
+          "kono",
+          "basu",
+          "v-suiso",
+          "hashiru",
+          "v-kuuki",
+          "v-yogosu"
+        ]
+      },
+      {
+        "japanese": "水素が燃えると水ができるって、知っていた？",
+        "english": "Did you know that water forms when hydrogen burns?",
+        "vocabulary_slugs": [
+          "v-suiso",
+          "moeru",
+          "mizu",
+          "dekiru",
+          "shiru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taichou": {
+    "example_sentences": [
+      {
+        "japanese": "体調が悪いなら、早く帰ったほうがいいよ。",
+        "english": "If you're not feeling well, you should go home early.",
+        "vocabulary_slugs": [
+          "v-taichou",
+          "warui",
+          "hayai-early",
+          "kaeru-v"
+        ]
+      },
+      {
+        "japanese": "毎晩十時に寝るようにしてから、体調がいい。",
+        "english": "I've been in good shape ever since I started going to bed at ten every night.",
+        "vocabulary_slugs": [
+          "maiban",
+          "juu-v",
+          "ji-oclock",
+          "neru",
+          "v-taichou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "先生は毎朝、みんなの体調を聞きます。",
+        "english": "Every morning, the teacher asks how everyone is feeling.",
+        "vocabulary_slugs": [
+          "sensei",
+          "maiasa",
+          "minna",
+          "v-taichou",
+          "kiku-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-tousou-2": {
+    "example_sentences": [
+      {
+        "japanese": "銀行に入った強盗は、自転車で逃走したそうだ。",
+        "english": "I heard the robber who broke into the bank escaped on a bicycle.",
+        "vocabulary_slugs": [
+          "ginkou",
+          "hairu-v",
+          "v-goutou",
+          "jitensha",
+          "v-tousou-2"
+        ]
+      },
+      {
+        "japanese": "動物園から逃走した猿が、駅で見つかりました。",
+        "english": "The monkey that escaped from the zoo has been found at a train station.",
+        "vocabulary_slugs": [
+          "v-doubutsuen",
+          "v-tousou-2",
+          "saru",
+          "eki",
+          "mitsukaru"
+        ]
+      },
+      {
+        "japanese": "男は逃走に使った車を、川に捨てた。",
+        "english": "The man dumped the car he had used for his escape in the river.",
+        "vocabulary_slugs": [
+          "v-otoko",
+          "v-tousou-2",
+          "tsukau",
+          "kuruma",
+          "kawa-v",
+          "v-suteru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-uketori": {
+    "example_sentences": [
+      {
+        "japanese": "荷物の受け取りには、はんこが必要です。",
+        "english": "You need a personal seal to receive the package.",
+        "vocabulary_slugs": [
+          "nimotsu",
+          "v-uketori",
+          "hanko",
+          "v-hitsuyou"
+        ]
+      },
+      {
+        "japanese": "薬の受け取りは、三番の窓口です。",
+        "english": "You can pick up your medicine at window number three.",
+        "vocabulary_slugs": [
+          "kusuri",
+          "v-uketori",
+          "san-v",
+          "ban-order",
+          "madoguchi"
+        ]
+      },
+      {
+        "japanese": "お金を払ったのに、受け取りをもらうのを忘れた。",
+        "english": "I paid the money but forgot to get a receipt.",
+        "vocabulary_slugs": [
+          "okane",
+          "harau",
+          "v-uketori",
+          "morau",
+          "wasureru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-undoukai": {
+    "example_sentences": [
+      {
+        "japanese": "明日雨が降ったら、運動会は来週になります。",
+        "english": "If it rains tomorrow, sports day will be moved to next week.",
+        "vocabulary_slugs": [
+          "ashita",
+          "ame-v",
+          "furu-rain",
+          "v-undoukai",
+          "raishuu",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "運動会で転んだのに、娘は笑いながら走っていた。",
+        "english": "My daughter fell at sports day, but she kept running with a smile on her face.",
+        "vocabulary_slugs": [
+          "v-undoukai",
+          "v-korobu",
+          "musume",
+          "warau",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "運動会の朝、父は五時に起きてお弁当を作った。",
+        "english": "On the morning of sports day, my father got up at five and made our lunches.",
+        "vocabulary_slugs": [
+          "v-undoukai",
+          "asa",
+          "chichi",
+          "go-v",
+          "ji-oclock",
+          "okiru",
+          "v-obentou",
+          "tsukuru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuketsu": {
+    "example_sentences": [
+      {
+        "japanese": "手術の前に、医者が輸血について説明してくれた。",
+        "english": "Before the surgery, the doctor explained blood transfusions to me.",
+        "vocabulary_slugs": [
+          "shujutsu",
+          "mae",
+          "isha",
+          "v-yuketsu",
+          "setsumei-suru"
+        ]
+      },
+      {
+        "japanese": "血が足りないので、すぐに輸血をしなければなりません。",
+        "english": "There isn't enough blood, so we have to do a transfusion right away.",
+        "vocabulary_slugs": [
+          "v-chi",
+          "v-tariru",
+          "v-suguni",
+          "v-yuketsu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "輸血の後で、祖父は少し元気になった。",
+        "english": "After the blood transfusion, my grandfather perked up a little.",
+        "vocabulary_slugs": [
+          "v-yuketsu",
+          "v-ato",
+          "sofu",
+          "sukoshi",
+          "genki",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
   }
 }
