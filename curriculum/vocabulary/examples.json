@@ -47970,15 +47970,14 @@
         ]
       },
       {
-        "japanese": "旅行の前に、外国でも使える保険を探しました。",
-        "english": "Before the trip, I looked for insurance that also works abroad.",
+        "japanese": "雨で壊れたカメラを、保険で直してもらいました。",
+        "english": "My camera broke in the rain, and I got it repaired through my insurance.",
         "vocabulary_slugs": [
-          "ryokou-suru",
-          "mae",
-          "gaikoku",
-          "tsukaeru",
           "hoken",
-          "sagasu"
+          "ame-v",
+          "kowareru",
+          "kamera",
+          "naosu"
         ]
       },
       {
@@ -47993,9 +47992,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "keiyaku": {
@@ -160651,6 +160650,830 @@
           "v-tsutsumu",
           "totemo",
           "yorokobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-chinou": {
+    "example_sentences": [
+      {
+        "japanese": "この知能テストは、小さい子供でも受けられます。",
+        "english": "Even small children can take this intelligence test.",
+        "vocabulary_slugs": [
+          "v-chinou",
+          "kono",
+          "tesuto",
+          "chiisai",
+          "kodomo-v",
+          "v-ukeru"
+        ]
+      },
+      {
+        "japanese": "人工知能に、夕飯の料理を考えてもらった。",
+        "english": "I had an AI come up with what to cook for dinner.",
+        "vocabulary_slugs": [
+          "v-chinou",
+          "v-jinkou-2",
+          "v-yuuhan",
+          "ryouri",
+          "kangaeru"
+        ]
+      },
+      {
+        "japanese": "知能が高い動物ほど、よく遊ぶそうだ。",
+        "english": "I hear that the more intelligent an animal is, the more it plays.",
+        "vocabulary_slugs": [
+          "v-chinou",
+          "takai-adj",
+          "doubutsu",
+          "yoku",
+          "asobu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-funou": {
+    "example_sentences": [
+      {
+        "japanese": "この古いテレビは、もう修理不能です。",
+        "english": "This old TV is beyond repair.",
+        "vocabulary_slugs": [
+          "v-funou",
+          "kono",
+          "furui-adj",
+          "terebi",
+          "mou",
+          "shuuri-suru"
+        ]
+      },
+      {
+        "japanese": "山の中で雪がたくさん降って、バスが運転不能になった。",
+        "english": "It snowed heavily up in the mountains, and the bus couldn't be driven any farther.",
+        "vocabulary_slugs": [
+          "v-funou",
+          "yama-v",
+          "naka",
+          "yuki",
+          "takusan",
+          "furu-rain",
+          "basu",
+          "unten-suru",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "靴を冷蔵庫に入れる弟の行動は、理解不能だ。",
+        "english": "My little brother puts his shoes in the fridge. His behavior is beyond comprehension.",
+        "vocabulary_slugs": [
+          "v-funou",
+          "kutsu",
+          "reizouko",
+          "ireru-v",
+          "otouto",
+          "v-koudou",
+          "v-rikai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-genkai": {
+    "example_sentences": [
+      {
+        "japanese": "もう限界だ。足が痛くて、一歩も歩けない。",
+        "english": "I've hit my limit. My feet hurt so much I can't walk another step.",
+        "vocabulary_slugs": [
+          "v-genkai",
+          "mou",
+          "ashi-v",
+          "itai",
+          "v-ippo",
+          "aruku"
+        ]
+      },
+      {
+        "japanese": "一人でできることには限界があるから、手伝ってもらったほうがいいよ。",
+        "english": "There's a limit to what you can do alone, so you should get someone to help.",
+        "vocabulary_slugs": [
+          "v-genkai",
+          "v-hitori",
+          "dekiru",
+          "koto",
+          "aru",
+          "tetsudau",
+          "hou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "限界まで息を止めたら、顔が真っ赤になりました。",
+        "english": "I held my breath as long as I possibly could, and my face turned bright red.",
+        "vocabulary_slugs": [
+          "v-genkai",
+          "v-iki",
+          "tomeru-stop",
+          "kao",
+          "v-makka",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hoan": {
+    "example_sentences": [
+      {
+        "japanese": "保安のため、夜は入口に鍵をかけています。",
+        "english": "For security, we keep the entrance locked at night.",
+        "vocabulary_slugs": [
+          "v-hoan",
+          "v-tame",
+          "yoru",
+          "iriguchi",
+          "kagi",
+          "kakeru-hang"
+        ]
+      },
+      {
+        "japanese": "兄は空港で、保安の仕事をしている。",
+        "english": "My older brother works in security at the airport.",
+        "vocabulary_slugs": [
+          "v-hoan",
+          "ani",
+          "kuukou",
+          "shigoto",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "工場の保安について、社長に報告しました。",
+        "english": "I reported to the company president about safety at the factory.",
+        "vocabulary_slugs": [
+          "v-hoan",
+          "koujou",
+          "shachou",
+          "houkoku",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hoankan": {
+    "example_sentences": [
+      {
+        "japanese": "この映画の保安官は、馬に乗って一人で町を守る。",
+        "english": "The sheriff in this movie rides a horse and protects the town all by himself.",
+        "vocabulary_slugs": [
+          "v-hoankan",
+          "kono",
+          "eiga",
+          "uma",
+          "noru",
+          "hitori-de",
+          "machi-v",
+          "v-mamoru"
+        ]
+      },
+      {
+        "japanese": "保安官の帽子をかぶった弟が、猫を追いかけている。",
+        "english": "My little brother is chasing the cat with a sheriff's hat on.",
+        "vocabulary_slugs": [
+          "v-hoankan",
+          "boushi",
+          "v-kaburu",
+          "otouto",
+          "neko",
+          "oikakeru"
+        ]
+      },
+      {
+        "japanese": "アメリカの田舎で車が止まって、保安官に助けてもらいました。",
+        "english": "My car broke down in the American countryside, and a sheriff helped me out.",
+        "vocabulary_slugs": [
+          "v-hoankan",
+          "v-amerika",
+          "inaka",
+          "kuruma",
+          "tomaru",
+          "tasukeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hozon": {
+    "example_sentences": [
+      {
+        "japanese": "このジャムは、開けたら冷蔵庫で保存してください。",
+        "english": "Once you open this jam, please keep it in the refrigerator.",
+        "vocabulary_slugs": [
+          "v-hozon",
+          "kono",
+          "v-jamu",
+          "akeru",
+          "reizouko",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "レポートを保存する前に、パソコンが止まってしまった。",
+        "english": "My computer froze before I could save my report.",
+        "vocabulary_slugs": [
+          "v-hozon",
+          "v-repooto",
+          "suru",
+          "mae",
+          "pasokon",
+          "tomaru"
+        ]
+      },
+      {
+        "japanese": "この村では、二百年前の家が大切に保存されている。",
+        "english": "In this village, houses from two hundred years ago are carefully preserved.",
+        "vocabulary_slugs": [
+          "v-hozon",
+          "kono",
+          "v-mura",
+          "ni-v",
+          "hyaku-v",
+          "nen-year",
+          "mae",
+          "ie",
+          "taisetsu",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kagiri": {
+    "example_sentences": [
+      {
+        "japanese": "私の覚えている限り、祖父が怒ったことは一度もない。",
+        "english": "As far as I can remember, my grandfather has never once gotten angry.",
+        "vocabulary_slugs": [
+          "v-kagiri",
+          "watashi",
+          "oboeru",
+          "sofu",
+          "okoru-angry",
+          "koto",
+          "v-ichido"
+        ]
+      },
+      {
+        "japanese": "雨が降らない限り、毎朝走っています。",
+        "english": "As long as it isn't raining, I go running every morning.",
+        "vocabulary_slugs": [
+          "v-kagiri",
+          "ame-v",
+          "furu-rain",
+          "maiasa",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "できる限り早く、返事をください。",
+        "english": "Please give me an answer as soon as you possibly can.",
+        "vocabulary_slugs": [
+          "v-kagiri",
+          "dekiru",
+          "hayai-early",
+          "v-henji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kagiru": {
+    "example_sentences": [
+      {
+        "japanese": "この割引は、学生に限ります。",
+        "english": "This discount is limited to students.",
+        "vocabulary_slugs": [
+          "v-kagiru",
+          "kono",
+          "waribiki",
+          "gakusei"
+        ]
+      },
+      {
+        "japanese": "一度に借りられる本は、五冊に限られている。",
+        "english": "You can only borrow up to five books at a time.",
+        "vocabulary_slugs": [
+          "v-kagiru",
+          "v-ichidoni",
+          "kariru",
+          "hon",
+          "go-v",
+          "satsu-counter"
+        ]
+      },
+      {
+        "japanese": "風邪のときは、早く寝るに限るよ。",
+        "english": "When you've got a cold, nothing beats going to bed early.",
+        "vocabulary_slugs": [
+          "v-kagiru",
+          "kaze-cold",
+          "v-toki",
+          "hayai-early",
+          "neru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kakuho": {
+    "example_sentences": [
+      {
+        "japanese": "花見の場所を確保するために、朝五時に家を出た。",
+        "english": "I left home at five in the morning to secure a spot for cherry blossom viewing.",
+        "vocabulary_slugs": [
+          "v-kakuho",
+          "v-hanami",
+          "basho",
+          "suru",
+          "v-tame",
+          "asa",
+          "go-v",
+          "ji-oclock",
+          "ie",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "駐車場の確保が難しいので、電車で来てください。",
+        "english": "It's hard to get a parking space, so please come by train.",
+        "vocabulary_slugs": [
+          "v-kakuho",
+          "v-chuushajou",
+          "muzukashii",
+          "densha",
+          "kuru-v"
+        ]
+      },
+      {
+        "japanese": "どんなに忙しくても、寝る時間は確保するようにしている。",
+        "english": "No matter how busy I am, I make sure I get time to sleep.",
+        "vocabulary_slugs": [
+          "v-kakuho",
+          "donna",
+          "isogashii",
+          "neru",
+          "jikan",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kengen": {
+    "example_sentences": [
+      {
+        "japanese": "私には値段を決める権限がないので、部長に聞いてください。",
+        "english": "I don't have the authority to set prices, so please ask the department manager.",
+        "vocabulary_slugs": [
+          "v-kengen",
+          "watashi",
+          "nedan",
+          "kimeru-v",
+          "buchou",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "社長の権限で、今日の会議は中止になった。",
+        "english": "Today's meeting was canceled on the president's authority.",
+        "vocabulary_slugs": [
+          "v-kengen",
+          "shachou",
+          "kyou",
+          "kaigi",
+          "v-chuushi",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "母は、テレビを消す権限は自分だけにあると思っている。",
+        "english": "My mom believes that she alone has the authority to turn off the TV.",
+        "vocabulary_slugs": [
+          "v-kengen",
+          "haha",
+          "terebi",
+          "kesu",
+          "jibun",
+          "aru",
+          "omou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kigen": {
+    "example_sentences": [
+      {
+        "japanese": "この本を返す期限は明日だから、今夜全部読まなければならない。",
+        "english": "This book is due back tomorrow, so I have to read the whole thing tonight.",
+        "vocabulary_slugs": [
+          "v-kigen",
+          "kono",
+          "hon",
+          "kaesu",
+          "ashita",
+          "v-konya",
+          "zenbu",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "この牛乳、期限が三日も過ぎているよ。",
+        "english": "This milk is three whole days past its date.",
+        "vocabulary_slugs": [
+          "v-kigen",
+          "kono",
+          "gyuunyuu",
+          "mikka",
+          "sugiru"
+        ]
+      },
+      {
+        "japanese": "パスポートの期限が切れていて、飛行機に乗れませんでした。",
+        "english": "My passport had expired, so I couldn't board the plane.",
+        "vocabulary_slugs": [
+          "v-kigen",
+          "v-pasupooto",
+          "v-kireru",
+          "hikouki",
+          "noru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kinou": {
+    "example_sentences": [
+      {
+        "japanese": "この時計には、泳いだ時間を計る機能があります。",
+        "english": "This watch has a function that measures how long you've been swimming.",
+        "vocabulary_slugs": [
+          "v-kinou",
+          "kono",
+          "tokei",
+          "oyogu",
+          "jikan",
+          "v-hakaru-2",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "新しい電話は機能が多すぎて、祖母には使いにくいらしい。",
+        "english": "Apparently the new phone has too many features, and my grandmother finds it hard to use.",
+        "vocabulary_slugs": [
+          "v-kinou",
+          "atarashii-adj",
+          "denwa",
+          "ooi",
+          "sobo",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "すみません、このエアコンの一番便利な機能は何ですか。",
+        "english": "Excuse me, what's the most useful feature of this air conditioner?",
+        "vocabulary_slugs": [
+          "v-kinou",
+          "sumimasen",
+          "kono",
+          "v-eakon",
+          "ichiban",
+          "benri",
+          "nan"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kisei": {
+    "example_sentences": [
+      {
+        "japanese": "祭りの日は、駅の前の道で車の規制があります。",
+        "english": "On the day of the festival, there are traffic restrictions on the road in front of the station.",
+        "vocabulary_slugs": [
+          "v-kisei",
+          "matsuri",
+          "hi-sun-v",
+          "eki",
+          "mae",
+          "michi-v",
+          "kuruma",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "規制が厳しくなって、この公園では花火ができなくなった。",
+        "english": "The rules got stricter, and now we can't do fireworks in this park anymore.",
+        "vocabulary_slugs": [
+          "v-kisei",
+          "kibishii",
+          "naru-become",
+          "kono",
+          "kouen",
+          "hanabi",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "薬の広告は、法律で規制されている。",
+        "english": "Advertising for medicine is regulated by law.",
+        "vocabulary_slugs": [
+          "v-kisei",
+          "kusuri",
+          "v-koukoku",
+          "houritsu",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nou-2": {
+    "example_sentences": [
+      {
+        "japanese": "京都で初めて能を見たとき、途中で寝てしまった。",
+        "english": "The first time I saw Noh, in Kyoto, I fell asleep partway through.",
+        "vocabulary_slugs": [
+          "v-nou-2",
+          "v-hajimete",
+          "miru-v",
+          "v-toki",
+          "v-tochuu",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "能の面は、見る角度によって顔が変わります。",
+        "english": "The face of a Noh mask changes depending on the angle you look at it from.",
+        "vocabulary_slugs": [
+          "v-nou-2",
+          "v-men",
+          "miru-v",
+          "v-kakudo",
+          "kao",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "働くだけが能じゃないよ。たまには休んだら？",
+        "english": "There's more to life than just working. Why not take a break once in a while?",
+        "vocabulary_slugs": [
+          "v-nou-2",
+          "hataraku",
+          "tama-ni",
+          "yasumu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nouryoku": {
+    "example_sentences": [
+      {
+        "japanese": "この鳥には、人の言葉を覚える能力がある。",
+        "english": "This bird has the ability to learn human words.",
+        "vocabulary_slugs": [
+          "v-nouryoku",
+          "kono",
+          "tori",
+          "hito",
+          "kotoba",
+          "oboeru",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "どこでもすぐに寝られる能力がほしい。",
+        "english": "I wish I had the ability to fall asleep anywhere, right away.",
+        "vocabulary_slugs": [
+          "v-nouryoku",
+          "doko-demo",
+          "v-suguni",
+          "neru",
+          "hoshii"
+        ]
+      },
+      {
+        "japanese": "この仕事には、英語で電話をする能力が必要です。",
+        "english": "This job requires the ability to make phone calls in English.",
+        "vocabulary_slugs": [
+          "v-nouryoku",
+          "kono",
+          "shigoto",
+          "eigo",
+          "denwa",
+          "suru",
+          "v-hitsuyou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seido": {
+    "example_sentences": [
+      {
+        "japanese": "うちの会社には、父親も長く休むことができる制度がある。",
+        "english": "My company has a system that lets fathers take long leave too.",
+        "vocabulary_slugs": [
+          "v-seido",
+          "uchi",
+          "kaisha",
+          "v-chichioya",
+          "nagai-adj",
+          "yasumu",
+          "koto",
+          "dekiru",
+          "aru"
+        ]
+      },
+      {
+        "japanese": "新しい制度のおかげで、年寄りは安くバスに乗れるようになりました。",
+        "english": "Thanks to the new system, elderly people can now ride the bus cheaply.",
+        "vocabulary_slugs": [
+          "v-seido",
+          "atarashii-adj",
+          "v-okage",
+          "v-toshiyori",
+          "yasui-adj",
+          "basu",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "留学したいなら、この制度を使うといいですよ。",
+        "english": "If you want to study abroad, you should use this program.",
+        "vocabulary_slugs": [
+          "v-seido",
+          "v-ryuugaku",
+          "suru",
+          "kono",
+          "tsukau",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seigen": {
+    "example_sentences": [
+      {
+        "japanese": "この食べ放題の制限時間は、九十分です。",
+        "english": "The time limit for this all-you-can-eat is ninety minutes.",
+        "vocabulary_slugs": [
+          "v-seigen",
+          "kono",
+          "v-tabehoudai",
+          "jikan",
+          "fun"
+        ]
+      },
+      {
+        "japanese": "母に、ゲームは一日一時間までと制限された。",
+        "english": "My mom limited me to one hour of video games a day.",
+        "vocabulary_slugs": [
+          "v-seigen",
+          "haha",
+          "geemu",
+          "v-ichinichi",
+          "jikan",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "飛行機の荷物には重さの制限があるので、お土産を減らしました。",
+        "english": "There's a weight limit on airplane luggage, so I cut down on souvenirs.",
+        "vocabulary_slugs": [
+          "v-seigen",
+          "hikouki",
+          "nimotsu",
+          "omoi",
+          "aru",
+          "v-omiyage",
+          "herasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-yuunou": {
+    "example_sentences": [
+      {
+        "japanese": "有能な部下が三人も辞めて、部長は困っている。",
+        "english": "Three capable members of the manager's team have quit, and the manager is in a bind.",
+        "vocabulary_slugs": [
+          "v-yuunou",
+          "v-buka",
+          "san-v",
+          "v-yameru-2",
+          "buchou",
+          "komaru"
+        ]
+      },
+      {
+        "japanese": "うちの犬は有能で、毎朝新聞を持ってきてくれます。",
+        "english": "Our dog is very capable and brings us the newspaper every morning.",
+        "vocabulary_slugs": [
+          "v-yuunou",
+          "uchi",
+          "inu",
+          "maiasa",
+          "shinbun",
+          "mottekuru"
+        ]
+      },
+      {
+        "japanese": "姉は有能な店員なのに、家では何もしない。",
+        "english": "My older sister is a very competent shop clerk, yet at home she doesn't do a thing.",
+        "vocabulary_slugs": [
+          "v-yuunou",
+          "ane",
+          "ten-in",
+          "ie",
+          "nani-mo",
+          "suru"
         ]
       }
     ],
