@@ -47482,13 +47482,14 @@
   "houkoku": {
     "example_sentences": [
       {
-        "japanese": "部長に、取引先との話を報告した。",
-        "english": "I reported my talk with the client to the department manager.",
+        "japanese": "皆さんにご報告があります。来月、結婚します。",
+        "english": "I have some news for you all. I'm getting married next month.",
         "vocabulary_slugs": [
-          "buchou",
-          "torihikisaki",
-          "hanashi",
-          "houkoku"
+          "v-minasan",
+          "houkoku",
+          "aru",
+          "raigetsu",
+          "kekkon-suru"
         ]
       },
       {
@@ -47516,9 +47517,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "kaigi-shitsu": {
@@ -159144,6 +159145,788 @@
           "mizu",
           "arau",
           "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hannou": {
+    "example_sentences": [
+      {
+        "japanese": "髪を短く切ったのに、誰も反応してくれなかった。",
+        "english": "I cut my hair short, but nobody reacted.",
+        "vocabulary_slugs": [
+          "kami-hair",
+          "mijikai",
+          "kiru-cut",
+          "dare-mo",
+          "v-hannou",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "このドアは、手の動きに反応して開きます。",
+        "english": "This door opens in response to the movement of your hand.",
+        "vocabulary_slugs": [
+          "kono",
+          "doa",
+          "te-v",
+          "v-ugoki",
+          "v-hannou",
+          "v-aku-2"
+        ]
+      },
+      {
+        "japanese": "新しい歌を聞いた客の反応は、とてもよかった。",
+        "english": "The audience's reaction to the new song was very good.",
+        "vocabulary_slugs": [
+          "atarashii-adj",
+          "uta",
+          "kiku-v",
+          "kyaku",
+          "v-hannou",
+          "totemo",
+          "yoi"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-houkokusho": {
+    "example_sentences": [
+      {
+        "japanese": "報告書は、金曜日までに出してください。",
+        "english": "Please hand in the report by Friday.",
+        "vocabulary_slugs": [
+          "v-houkokusho",
+          "kinyoubi",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "やっと書き終わった報告書に、コーヒーをこぼしてしまった。",
+        "english": "I spilled coffee on the report I had finally finished writing.",
+        "vocabulary_slugs": [
+          "v-yatto",
+          "kaku",
+          "owaru",
+          "v-houkokusho",
+          "koohii",
+          "v-kobosu"
+        ]
+      },
+      {
+        "japanese": "事故の報告書を読んで、初めて原因が分かった。",
+        "english": "I only understood the cause when I read the accident report.",
+        "vocabulary_slugs": [
+          "v-jiko",
+          "v-houkokusho",
+          "yomu",
+          "v-hajimete",
+          "genin",
+          "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jibunjishin": {
+    "example_sentences": [
+      {
+        "japanese": "うちの犬は、鏡の中の自分自身を怖がっている。",
+        "english": "Our dog is afraid of itself in the mirror.",
+        "vocabulary_slugs": [
+          "uchi",
+          "inu",
+          "v-kagami",
+          "naka",
+          "v-jibunjishin",
+          "v-kowagaru"
+        ]
+      },
+      {
+        "japanese": "誰かのためではなく、自分自身のために走っています。",
+        "english": "I run for myself, not for anyone else.",
+        "vocabulary_slugs": [
+          "v-dareka",
+          "v-jibunjishin",
+          "hashiru"
+        ]
+      },
+      {
+        "japanese": "また鍵を忘れた自分自身に、腹が立った。",
+        "english": "I was angry at myself for forgetting my key again.",
+        "vocabulary_slugs": [
+          "mata",
+          "kagi",
+          "wasureru",
+          "v-jibunjishin",
+          "v-hara",
+          "tatsu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jishin": {
+    "example_sentences": [
+      {
+        "japanese": "すみません、私自身もまだ答えが分かりません。",
+        "english": "I'm sorry, I don't know the answer yet myself.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "watashi",
+          "v-jishin",
+          "mada",
+          "kotae",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "この会社では、社長自身がトイレを掃除している。",
+        "english": "At this company, the president personally cleans the toilets.",
+        "vocabulary_slugs": [
+          "kono",
+          "kaisha",
+          "shachou",
+          "v-jishin",
+          "toire",
+          "souji-suru"
+        ]
+      },
+      {
+        "japanese": "結婚するかどうかは、彼女自身が決めることだ。",
+        "english": "Whether she gets married is for her to decide herself.",
+        "vocabulary_slugs": [
+          "kekkon-suru",
+          "kanojo",
+          "v-jishin",
+          "kimeru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-keikoku": {
+    "example_sentences": [
+      {
+        "japanese": "警告の音が鳴ったら、すぐに外へ出てください。",
+        "english": "If the warning alarm sounds, please go outside right away.",
+        "vocabulary_slugs": [
+          "v-keikoku",
+          "v-oto",
+          "naru-ring",
+          "v-suguni",
+          "soto",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "医者に警告されたのに、父はまだ毎晩お酒を飲んでいる。",
+        "english": "Even though the doctor warned him, Dad still drinks every night.",
+        "vocabulary_slugs": [
+          "isha",
+          "v-keikoku",
+          "chichi",
+          "mada",
+          "maiban",
+          "osake",
+          "nomu-v"
+        ]
+      },
+      {
+        "japanese": "猫が低い声を出して、隣の犬に警告している。",
+        "english": "The cat is making a low sound, warning the dog next door.",
+        "vocabulary_slugs": [
+          "neko",
+          "hikui",
+          "koe",
+          "dasu",
+          "tonari",
+          "inu",
+          "v-keikoku"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kokuhaku": {
+    "example_sentences": [
+      {
+        "japanese": "卒業式の日、先輩に告白するつもりだ。",
+        "english": "I'm going to confess my feelings to an older classmate on graduation day.",
+        "vocabulary_slugs": [
+          "v-shiki-4",
+          "hi-sun-v",
+          "v-senpai",
+          "v-kokuhaku",
+          "sotsugyou-suru"
+        ]
+      },
+      {
+        "japanese": "料理の先生は、トマトが食べられないと告白した。",
+        "english": "The cooking teacher confessed that they can't eat tomatoes.",
+        "vocabulary_slugs": [
+          "ryouri",
+          "sensei",
+          "v-tomato",
+          "taberu",
+          "v-kokuhaku"
+        ]
+      },
+      {
+        "japanese": "「昨日、公園で告白されたの。」「えっ、誰に？」",
+        "english": "\"Someone told me they like me at the park yesterday.\" \"What? Who?\"",
+        "vocabulary_slugs": [
+          "kinou",
+          "kouen",
+          "v-kokuhaku",
+          "v-e-2",
+          "dare"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-koukoku": {
+    "example_sentences": [
+      {
+        "japanese": "電車の中は、旅行の広告でいっぱいだ。",
+        "english": "The inside of the train is full of travel ads.",
+        "vocabulary_slugs": [
+          "densha",
+          "naka",
+          "v-koukoku",
+          "ryokou-suru",
+          "v-ippai-2"
+        ]
+      },
+      {
+        "japanese": "広告の写真より、本物のハンバーガーはずっと小さかった。",
+        "english": "The real hamburger was much smaller than the photo in the ad.",
+        "vocabulary_slugs": [
+          "v-koukoku",
+          "shashin",
+          "v-honmono",
+          "v-hanbaagaa",
+          "v-zutto",
+          "chiisai"
+        ]
+      },
+      {
+        "japanese": "駅に大きな広告を出したら、客が増えました。",
+        "english": "When we put up a big ad at the station, we got more customers.",
+        "vocabulary_slugs": [
+          "eki",
+          "v-ookina",
+          "v-koukoku",
+          "dasu",
+          "kyaku",
+          "fueru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mi": {
+    "example_sentences": [
+      {
+        "japanese": "地震のときは、机の下で身を守ってください。",
+        "english": "In an earthquake, please protect yourself under a desk.",
+        "vocabulary_slugs": [
+          "jishin",
+          "tsukue",
+          "shita-v",
+          "v-mi",
+          "v-mamoru",
+          "v-toki"
+        ]
+      },
+      {
+        "japanese": "母は、祖母にもらった指輪をいつも身につけている。",
+        "english": "Mom always wears the ring she got from Grandma.",
+        "vocabulary_slugs": [
+          "haha",
+          "sobo",
+          "morau",
+          "yubiwa",
+          "itsumo",
+          "v-mi",
+          "tsukeru"
+        ]
+      },
+      {
+        "japanese": "怒る前に、相手の身になって考えたほうがいいよ。",
+        "english": "Before you get angry, you should put yourself in the other person's place.",
+        "vocabulary_slugs": [
+          "okoru-angry",
+          "mae",
+          "aite",
+          "v-mi",
+          "kangaeru",
+          "ii",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mimoto": {
+    "example_sentences": [
+      {
+        "japanese": "警察は、駅で倒れていた男の身元を調べている。",
+        "english": "The police are looking into the identity of the man found collapsed at the station.",
+        "vocabulary_slugs": [
+          "v-keisatsu",
+          "eki",
+          "v-taoreru",
+          "v-otoko",
+          "v-mimoto",
+          "v-shiraberu"
+        ]
+      },
+      {
+        "japanese": "身元がはっきりしない人を、家に入れてはいけないよ。",
+        "english": "You mustn't let anyone into the house if you don't know who they are.",
+        "vocabulary_slugs": [
+          "v-mimoto",
+          "v-hakkiri",
+          "hito",
+          "ie",
+          "ireru-v"
+        ]
+      },
+      {
+        "japanese": "身元が分かるカードか何か、持っていますか。",
+        "english": "Do you have a card or something that shows who you are?",
+        "vocabulary_slugs": [
+          "v-mimoto",
+          "wakaru",
+          "v-kaado",
+          "v-nanika",
+          "motsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-nakami": {
+    "example_sentences": [
+      {
+        "japanese": "冷蔵庫の中身を見てから、晩ご飯を決めよう。",
+        "english": "Let's look at what's in the fridge, then decide on dinner.",
+        "vocabulary_slugs": [
+          "reizouko",
+          "v-nakami",
+          "miru-v",
+          "bangohan",
+          "kimeru-v"
+        ]
+      },
+      {
+        "japanese": "すみませんが、かばんの中身を見せてください。",
+        "english": "Excuse me, but please show me what's in your bag.",
+        "vocabulary_slugs": [
+          "sumimasen",
+          "kaban",
+          "v-nakami",
+          "miseru"
+        ]
+      },
+      {
+        "japanese": "あの映画は、音楽はいいけど中身がない。",
+        "english": "That movie has good music, but no substance.",
+        "vocabulary_slugs": [
+          "ano",
+          "eiga",
+          "ongaku",
+          "ii",
+          "v-nakami",
+          "v-nai-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-oujiru": {
+    "example_sentences": [
+      {
+        "japanese": "あの店は、客のどんな注文にも応じるそうだ。",
+        "english": "I hear that shop will accept any order a customer makes.",
+        "vocabulary_slugs": [
+          "ano",
+          "mise",
+          "kyaku",
+          "donna",
+          "v-oujiru",
+          "chuumon-suru"
+        ]
+      },
+      {
+        "japanese": "値段の相談にも応じることができますよ。",
+        "english": "We can also discuss the price with you.",
+        "vocabulary_slugs": [
+          "nedan",
+          "v-soudan",
+          "v-oujiru",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "社長は、テレビのインタビューに応じるつもりはないと言った。",
+        "english": "The company president said they had no intention of agreeing to a TV interview.",
+        "vocabulary_slugs": [
+          "shachou",
+          "terebi",
+          "v-intabyuu",
+          "v-oujiru",
+          "iu-v",
+          "v-tsumori"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-outou": {
+    "example_sentences": [
+      {
+        "japanese": "無線で何度呼んでも、船から応答がない。",
+        "english": "No matter how many times we call by radio, there is no answer from the ship.",
+        "vocabulary_slugs": [
+          "v-musen",
+          "nan",
+          "do-degree",
+          "yobu",
+          "fune",
+          "v-outou",
+          "v-nai-2"
+        ]
+      },
+      {
+        "japanese": "急にパソコンが応答しなくなりました。",
+        "english": "My computer suddenly stopped responding.",
+        "vocabulary_slugs": [
+          "v-kyuuni",
+          "pasokon",
+          "v-outou"
+        ]
+      },
+      {
+        "japanese": "受付のロボットは、簡単な質問にすぐ応答する。",
+        "english": "The robot at reception answers simple questions right away.",
+        "vocabulary_slugs": [
+          "uketsuke",
+          "v-robotto",
+          "kantan-n4",
+          "sugu",
+          "v-outou",
+          "shitsumon-suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-seinen": {
+    "example_sentences": [
+      {
+        "japanese": "日本では、十八歳で成年になる。",
+        "english": "In Japan, you become a legal adult at eighteen.",
+        "vocabulary_slugs": [
+          "nihon",
+          "juu-v",
+          "hachi-v",
+          "sai-age",
+          "v-seinen",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "成年の方なら、親のサインは要りません。",
+        "english": "If you're a legal adult, you don't need a parent's signature.",
+        "vocabulary_slugs": [
+          "v-seinen",
+          "kata-person",
+          "oya",
+          "v-sain",
+          "iru-need"
+        ]
+      },
+      {
+        "japanese": "来月成年になるので、自分のカードを申し込むつもりだ。",
+        "english": "I come of age next month, so I plan to apply for my own credit card.",
+        "vocabulary_slugs": [
+          "raigetsu",
+          "v-seinen",
+          "naru-become",
+          "jibun",
+          "v-kaado",
+          "moushikomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shinkoku-2": {
+    "example_sentences": [
+      {
+        "japanese": "果物を持っている方は、ここで申告してください。",
+        "english": "If you are carrying fruit, please declare it here.",
+        "vocabulary_slugs": [
+          "kudamono",
+          "motsu",
+          "kata-person",
+          "koko",
+          "v-shinkoku-2"
+        ]
+      },
+      {
+        "japanese": "申告の書類を書くのに、三時間もかかった。",
+        "english": "It took me three whole hours to fill in my tax return.",
+        "vocabulary_slugs": [
+          "v-shinkoku-2",
+          "shorui",
+          "kaku",
+          "san-v",
+          "jikan"
+        ]
+      },
+      {
+        "japanese": "病院で、体重を少し軽く申告してしまった。",
+        "english": "At the hospital, I gave my weight as a little less than it is.",
+        "vocabulary_slugs": [
+          "byouin",
+          "taiju",
+          "sukoshi",
+          "karui",
+          "v-shinkoku-2"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shintai-3": {
+    "example_sentences": [
+      {
+        "japanese": "この本には、子供の身体の成長について書いてある。",
+        "english": "This book is about how children's bodies grow.",
+        "vocabulary_slugs": [
+          "kono",
+          "hon",
+          "kodomo-v",
+          "v-shintai-3",
+          "v-seichou",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "大学で、スポーツ選手の身体の動きを研究しています。",
+        "english": "At university, I research how athletes' bodies move.",
+        "vocabulary_slugs": [
+          "daigaku",
+          "supootsu",
+          "v-senshu",
+          "v-shintai-3",
+          "v-ugoki",
+          "kenkyuu"
+        ]
+      },
+      {
+        "japanese": "あの選手は、身体能力がとても高い。",
+        "english": "That player has great physical ability.",
+        "vocabulary_slugs": [
+          "ano",
+          "v-senshu",
+          "v-shintai-3",
+          "v-nouryoku",
+          "totemo",
+          "takai-adj"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shusshin": {
+    "example_sentences": [
+      {
+        "japanese": "この歌手は、私と同じ高校の出身です。",
+        "english": "This singer went to the same high school as me.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kashu",
+          "watashi",
+          "onaji",
+          "v-koukou",
+          "v-shusshin"
+        ]
+      },
+      {
+        "japanese": "友達は沖縄出身なのに、海で泳いだことがない。",
+        "english": "My friend is from Okinawa, but has never swum in the sea.",
+        "vocabulary_slugs": [
+          "tomodachi",
+          "v-shusshin",
+          "umi",
+          "oyogu"
+        ]
+      },
+      {
+        "japanese": "このクラスには、いろいろな国の出身の学生がいます。",
+        "english": "There are students from many different countries in this class.",
+        "vocabulary_slugs": [
+          "kono",
+          "v-kurasu",
+          "v-kuni",
+          "v-shusshin",
+          "gakusei",
+          "iru-exist",
+          "iroiro"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-taiou": {
+    "example_sentences": [
+      {
+        "japanese": "店員の対応が親切だったので、また行きたい。",
+        "english": "The staff were so kind in the way they helped me that I want to go again.",
+        "vocabulary_slugs": [
+          "ten-in",
+          "v-taiou",
+          "shinsetsu",
+          "mata",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "このアプリは、古いスマホには対応していません。",
+        "english": "This app doesn't support old smartphones.",
+        "vocabulary_slugs": [
+          "kono",
+          "apuri",
+          "furui-adj",
+          "v-sumaho",
+          "v-taiou"
+        ]
+      },
+      {
+        "japanese": "朝から電話の対応で忙しくて、昼ご飯を食べられなかった。",
+        "english": "I was so busy dealing with phone calls all morning that I couldn't eat lunch.",
+        "vocabulary_slugs": [
+          "asa",
+          "denwa",
+          "v-taiou",
+          "isogashii",
+          "hirugohan",
+          "taberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-zenshin-2": {
+    "example_sentences": [
+      {
+        "japanese": "傘がなくて、全身が濡れてしまった。",
+        "english": "I had no umbrella and got wet from head to toe.",
+        "vocabulary_slugs": [
+          "kasa",
+          "v-zenshin-2",
+          "nureru"
+        ]
+      },
+      {
+        "japanese": "山に登った次の日は、全身が痛かった。",
+        "english": "The day after I climbed the mountain, my whole body hurt.",
+        "vocabulary_slugs": [
+          "yama-v",
+          "noboru",
+          "tsugi",
+          "hi-sun-v",
+          "v-zenshin-2",
+          "itai"
+        ]
+      },
+      {
+        "japanese": "こちらの鏡なら、全身が見えますよ。",
+        "english": "You can see your whole body in this mirror.",
+        "vocabulary_slugs": [
+          "kochira",
+          "v-kagami",
+          "v-zenshin-2",
+          "mieru"
         ]
       }
     ],
