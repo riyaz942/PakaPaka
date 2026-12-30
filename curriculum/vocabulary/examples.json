@@ -4801,22 +4801,21 @@
         ]
       },
       {
-        "japanese": "農家の人は毎日泥の中で働いています。",
-        "english": "Farmers work in the mud every day.",
+        "japanese": "車が泥の中に入って、動かなくなりました。",
+        "english": "The car went into the mud and got stuck.",
         "vocabulary_slugs": [
-          "nouka",
-          "hito",
-          "mainichi",
           "doro",
+          "kuruma",
           "naka",
-          "hataraku"
+          "hairu-v",
+          "ugoku"
         ]
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "dou": {
@@ -37675,12 +37674,14 @@
         ]
       },
       {
-        "japanese": "明日は洋食ではなくて、和食にしましょう。",
-        "english": "Tomorrow, let's have Japanese food, not Western.",
+        "japanese": "体のために、夜は和食を食べるようにしています。",
+        "english": "For my health, I try to eat Japanese food in the evenings.",
         "vocabulary_slugs": [
-          "ashita",
-          "youshoku",
-          "washoku"
+          "washoku",
+          "karada",
+          "v-tame",
+          "yoru",
+          "taberu"
         ]
       },
       {
@@ -37696,9 +37697,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "wasureru": {
@@ -47399,13 +47400,15 @@
   "jikken": {
     "example_sentences": [
       {
-        "japanese": "実験が成功して、みんな喜んだ。",
-        "english": "The experiment worked, and everyone was delighted.",
+        "japanese": "実験で、水の色が赤から青に変わりました。",
+        "english": "In the experiment, the water changed from red to blue.",
         "vocabulary_slugs": [
           "jikken",
-          "seikou-suru",
-          "minna",
-          "yorokobu"
+          "mizu",
+          "iro",
+          "aka-color",
+          "ao-color",
+          "kawaru"
         ]
       },
       {
@@ -47432,9 +47435,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "chousa": {
@@ -159927,6 +159930,727 @@
           "v-kagami",
           "v-zenshin-2",
           "mieru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-genjitsu": {
+    "example_sentences": [
+      {
+        "japanese": "夢では空を飛べるのに、現実では泳ぐこともできない。",
+        "english": "In my dreams I can fly, but in reality I can't even swim.",
+        "vocabulary_slugs": [
+          "v-genjitsu",
+          "yume",
+          "sora",
+          "tobu",
+          "oyogu",
+          "koto",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "宿題の山を見て、楽しい夏休みから現実に戻った。",
+        "english": "One look at my mountain of homework brought me back from a fun summer break to reality.",
+        "vocabulary_slugs": [
+          "v-genjitsu",
+          "shukudai",
+          "yama-v",
+          "miru-v",
+          "tanoshii",
+          "v-natsuyasumi",
+          "v-modoru"
+        ]
+      },
+      {
+        "japanese": "財布には百円しかない。これが現実だ。",
+        "english": "There's only a hundred yen in my wallet. That's the hard reality.",
+        "vocabulary_slugs": [
+          "v-genjitsu",
+          "saifu",
+          "hyaku-v",
+          "en-money",
+          "kore"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-heiwa": {
+    "example_sentences": [
+      {
+        "japanese": "祖父は、戦争の話をするたびに「平和が一番だ」と言う。",
+        "english": "Every time my grandfather talks about the war, he says, \"Nothing beats peace.\"",
+        "vocabulary_slugs": [
+          "v-heiwa",
+          "sofu",
+          "v-sensou",
+          "hanashi",
+          "suru",
+          "ichiban",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "世界が平和になるように、子供たちが歌を歌った。",
+        "english": "The children sang a song for world peace.",
+        "vocabulary_slugs": [
+          "v-heiwa",
+          "sekai",
+          "naru-become",
+          "kodomo-v",
+          "v-tachi-2",
+          "uta",
+          "utau"
+        ]
+      },
+      {
+        "japanese": "弟が出かけると、家の中が急に平和になる。",
+        "english": "When my little brother goes out, the house is suddenly at peace.",
+        "vocabulary_slugs": [
+          "v-heiwa",
+          "otouto",
+          "dekakeru",
+          "ie",
+          "naka",
+          "v-kyuuni",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hi-5": {
+    "example_sentences": [
+      {
+        "japanese": "この会場は、非会員でも入ることができます。",
+        "english": "Non-members can enter this venue too.",
+        "vocabulary_slugs": [
+          "v-hi-5",
+          "kono",
+          "v-kaijou",
+          "v-kaiin",
+          "hairu-v",
+          "koto",
+          "dekiru"
+        ]
+      },
+      {
+        "japanese": "二つの国の首相が、非公式に会ったそうだ。",
+        "english": "I hear the prime ministers of the two countries met unofficially.",
+        "vocabulary_slugs": [
+          "v-hi-5",
+          "futatsu",
+          "v-kuni",
+          "v-shushou",
+          "v-koushiki",
+          "au"
+        ]
+      },
+      {
+        "japanese": "昨日の会議は非公開だったから、話の中身は言えないよ。",
+        "english": "Yesterday's meeting was closed to the public, so I can't tell you what was said.",
+        "vocabulary_slugs": [
+          "v-hi-5",
+          "kinou",
+          "kaigi",
+          "v-koukai",
+          "hanashi",
+          "v-nakami",
+          "iu-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hinan-2": {
+    "example_sentences": [
+      {
+        "japanese": "約束を守らなかった市長は、強く非難された。",
+        "english": "The mayor, who had broken a promise, was strongly criticized.",
+        "vocabulary_slugs": [
+          "v-hinan-2",
+          "yakusoku",
+          "v-mamoru",
+          "v-shichou",
+          "tsuyoi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "試合に負けた選手を、非難しないでください。",
+        "english": "Please don't blame the players who lost the match.",
+        "vocabulary_slugs": [
+          "v-hinan-2",
+          "v-shiai-2",
+          "v-makeru",
+          "v-senshu",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "電車の中で大きな声で話したら、非難の目で見られた。",
+        "english": "When I talked in a loud voice on the train, people gave me disapproving looks.",
+        "vocabulary_slugs": [
+          "v-hinan-2",
+          "densha",
+          "naka",
+          "v-ookina",
+          "koe",
+          "hanasu-v",
+          "me-v",
+          "miru-v"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jijitsu": {
+    "example_sentences": [
+      {
+        "japanese": "記事には、事実だけを書いてください。",
+        "english": "Please write only facts in the article.",
+        "vocabulary_slugs": [
+          "v-jijitsu",
+          "kiji",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "社長が昔、歌手だったという話は事実ですか。",
+        "english": "Is it a fact that the company president used to be a singer?",
+        "vocabulary_slugs": [
+          "v-jijitsu",
+          "shachou",
+          "v-mukashi",
+          "v-kashu",
+          "hanashi"
+        ]
+      },
+      {
+        "japanese": "遅れたのは事実だから、素直に謝ったほうがいいよ。",
+        "english": "You were late, and that's a fact, so you'd better just own up and apologize.",
+        "vocabulary_slugs": [
+          "v-jijitsu",
+          "okureru",
+          "v-sunao",
+          "ayamaru",
+          "hou",
+          "ii"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jikkou": {
+    "example_sentences": [
+      {
+        "japanese": "私は、計画を立てるより実行するほうが苦手だ。",
+        "english": "I'm worse at carrying out plans than at making them.",
+        "vocabulary_slugs": [
+          "v-jikkou",
+          "watashi",
+          "keikaku",
+          "v-tateru",
+          "suru",
+          "hou",
+          "nigate"
+        ]
+      },
+      {
+        "japanese": "夜十時に寝るという約束を、今日から実行します。",
+        "english": "Starting today, I'm going to keep my promise to go to bed at ten.",
+        "vocabulary_slugs": [
+          "v-jikkou",
+          "yoru",
+          "ji-oclock",
+          "neru",
+          "yakusoku",
+          "kyou",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "部長に案を見せたら、来月から実行することになった。",
+        "english": "I showed my idea to the department manager, and now we're putting it into practice next month.",
+        "vocabulary_slugs": [
+          "v-jikkou",
+          "buchou",
+          "v-an",
+          "miseru",
+          "raigetsu",
+          "suru",
+          "koto",
+          "naru-become"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jissai": {
+    "example_sentences": [
+      {
+        "japanese": "部屋は写真より、実際のほうが狭かったです。",
+        "english": "The room was smaller in real life than in the photo.",
+        "vocabulary_slugs": [
+          "v-jissai",
+          "heya",
+          "shashin",
+          "hou",
+          "semai"
+        ]
+      },
+      {
+        "japanese": "靴は、実際に履いてから買ったほうがいいですよ。",
+        "english": "With shoes, it's better to actually put them on before you buy.",
+        "vocabulary_slugs": [
+          "v-jissai",
+          "kutsu",
+          "v-haku-2",
+          "kau-v",
+          "hou",
+          "ii"
+        ]
+      },
+      {
+        "japanese": "このカレーは辛そうなのに、実際はとても甘いよ。",
+        "english": "This curry looks spicy, but it's actually really sweet.",
+        "vocabulary_slugs": [
+          "v-jissai",
+          "kono",
+          "karee",
+          "karai",
+          "totemo",
+          "amai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jitsugen": {
+    "example_sentences": [
+      {
+        "japanese": "パイロットになるという姉の夢が、やっと実現した。",
+        "english": "My older sister's dream of becoming a pilot has finally come true.",
+        "vocabulary_slugs": [
+          "v-jitsugen",
+          "v-pairotto",
+          "naru-become",
+          "ane",
+          "yume",
+          "v-yatto",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "新しい公園を作る話は、お金が足りなくて実現しなかった。",
+        "english": "The talk of building a new park came to nothing because there wasn't enough money.",
+        "vocabulary_slugs": [
+          "v-jitsugen",
+          "atarashii-adj",
+          "kouen",
+          "tsukuru",
+          "hanashi",
+          "okane",
+          "v-tariru",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "月に町を作る計画が、いつか実現するかもしれません。",
+        "english": "The plan to build a town on the moon might become a reality someday.",
+        "vocabulary_slugs": [
+          "v-jitsugen",
+          "tsuki-v",
+          "machi-v",
+          "tsukuru",
+          "keikaku",
+          "v-itsuka",
+          "suru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jitsuha": {
+    "example_sentences": [
+      {
+        "japanese": "実は、この料理は全部兄が作ったんだ。",
+        "english": "Actually, my older brother made all of this food.",
+        "vocabulary_slugs": [
+          "v-jitsuha",
+          "kono",
+          "ryouri",
+          "zenbu",
+          "ani",
+          "tsukuru"
+        ]
+      },
+      {
+        "japanese": "実は、来月引っ越すことになりました。",
+        "english": "To tell you the truth, I'm going to be moving next month.",
+        "vocabulary_slugs": [
+          "v-jitsuha",
+          "raigetsu",
+          "hikkosu",
+          "koto",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "あの大きな選手は、実は注射が怖いらしい。",
+        "english": "That huge athlete is actually scared of injections, apparently.",
+        "vocabulary_slugs": [
+          "v-jitsuha",
+          "ano",
+          "v-ookina",
+          "v-senshu",
+          "chuusha",
+          "kowai"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jitsuni": {
+    "example_sentences": [
+      {
+        "japanese": "山の上で飲むコーヒーは、実にうまい。",
+        "english": "Coffee on top of a mountain is truly delicious.",
+        "vocabulary_slugs": [
+          "v-jitsuni",
+          "yama-v",
+          "ue",
+          "nomu-v",
+          "koohii",
+          "v-umai"
+        ]
+      },
+      {
+        "japanese": "この赤ちゃんは、実によく寝ますね。",
+        "english": "This baby really does sleep a lot, doesn't it?",
+        "vocabulary_slugs": [
+          "v-jitsuni",
+          "kono",
+          "akachan",
+          "yoku",
+          "neru"
+        ]
+      },
+      {
+        "japanese": "この町に雪が降ったのは、実に二十年ぶりです。",
+        "english": "It's the first time it has snowed in this town in fully twenty years.",
+        "vocabulary_slugs": [
+          "v-jitsuni",
+          "kono",
+          "machi-v",
+          "yuki",
+          "furu-rain",
+          "nen-year",
+          "v-buri"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-jitsuryoku": {
+    "example_sentences": [
+      {
+        "japanese": "今回選ばれなかったのは、実力が足りないからだ。",
+        "english": "I wasn't picked this time because I'm not good enough yet.",
+        "vocabulary_slugs": [
+          "v-jitsuryoku",
+          "v-konkai",
+          "erabu",
+          "v-tariru"
+        ]
+      },
+      {
+        "japanese": "試験の日は頭が痛くて、実力を出せませんでした。",
+        "english": "I had a headache on the day of the exam and couldn't show what I can really do.",
+        "vocabulary_slugs": [
+          "v-jitsuryoku",
+          "shiken",
+          "hi-sun-v",
+          "atama",
+          "itai",
+          "dasu"
+        ]
+      },
+      {
+        "japanese": "この会社では、学歴より実力が大事です。",
+        "english": "At this company, real ability matters more than where you went to school.",
+        "vocabulary_slugs": [
+          "v-jitsuryoku",
+          "kono",
+          "kaisha",
+          "v-gakureki",
+          "v-daiji"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kakujitsu": {
+    "example_sentences": [
+      {
+        "japanese": "朝の道は車が多いので、バスより地下鉄のほうが確実です。",
+        "english": "The roads are full of cars in the morning, so the subway is a surer bet than the bus.",
+        "vocabulary_slugs": [
+          "v-kakujitsu",
+          "asa",
+          "michi-v",
+          "kuruma",
+          "ooi",
+          "basu",
+          "chikatetsu",
+          "hou"
+        ]
+      },
+      {
+        "japanese": "大事な書類なので、確実に届く方法で送ってください。",
+        "english": "These are important documents, so please send them in a way that's certain to arrive.",
+        "vocabulary_slugs": [
+          "v-kakujitsu",
+          "v-daiji",
+          "shorui",
+          "todoku-v",
+          "houhou",
+          "okuru"
+        ]
+      },
+      {
+        "japanese": "次の試合に勝てば、優勝は確実だ。",
+        "english": "If we win the next match, the championship is ours for sure.",
+        "vocabulary_slugs": [
+          "v-kakujitsu",
+          "tsugi",
+          "v-shiai-2",
+          "v-katsu",
+          "v-yuushou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kojinteki": {
+    "example_sentences": [
+      {
+        "japanese": "会社の電話で、個人的な話をしてはいけません。",
+        "english": "You mustn't have personal conversations on the company phone.",
+        "vocabulary_slugs": [
+          "v-kojinteki",
+          "kaisha",
+          "denwa",
+          "hanashi",
+          "suru"
+        ]
+      },
+      {
+        "japanese": "個人的には、赤より青のほうが好きだよ。",
+        "english": "Personally, I like blue better than red.",
+        "vocabulary_slugs": [
+          "v-kojinteki",
+          "aka-color",
+          "ao-color",
+          "hou",
+          "suki"
+        ]
+      },
+      {
+        "japanese": "これは個人的な手紙なので、読まないでください。",
+        "english": "This is a private letter, so please don't read it.",
+        "vocabulary_slugs": [
+          "v-kojinteki",
+          "kore",
+          "tegami",
+          "yomu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-mujitsu": {
+    "example_sentences": [
+      {
+        "japanese": "調べた結果、その学生は無実だと分かりました。",
+        "english": "The investigation showed that the student was innocent.",
+        "vocabulary_slugs": [
+          "v-mujitsu",
+          "v-shiraberu",
+          "kekka",
+          "sono",
+          "gakusei",
+          "wakaru"
+        ]
+      },
+      {
+        "japanese": "魚を盗んだのは隣の犬で、うちの猫は無実だった。",
+        "english": "It was the dog next door that stole the fish. Our cat was innocent.",
+        "vocabulary_slugs": [
+          "v-mujitsu",
+          "sakana",
+          "v-nusumu",
+          "tonari",
+          "inu",
+          "uchi",
+          "neko"
+        ]
+      },
+      {
+        "japanese": "警察は、無実の人を捕まえてしまったと謝った。",
+        "english": "The police apologized for having arrested an innocent person.",
+        "vocabulary_slugs": [
+          "v-mujitsu",
+          "v-keisatsu",
+          "hito",
+          "v-tsukamaeru",
+          "ayamaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shinjitsu": {
+    "example_sentences": [
+      {
+        "japanese": "ケーキを食べたのは誰か。真実を知っているのは猫だけだ。",
+        "english": "Who ate the cake? Only the cat knows the truth.",
+        "vocabulary_slugs": [
+          "v-shinjitsu",
+          "keeki",
+          "taberu",
+          "dare",
+          "shiru",
+          "neko"
+        ]
+      },
+      {
+        "japanese": "友達に真実を話したら、心が軽くなりました。",
+        "english": "Once I told my friend the truth, I felt a weight lift off me.",
+        "vocabulary_slugs": [
+          "v-shinjitsu",
+          "tomodachi",
+          "hanasu-v",
+          "v-kokoro",
+          "karui",
+          "naru-become"
+        ]
+      },
+      {
+        "japanese": "真実を知るために、古い新聞を調べています。",
+        "english": "I'm going through old newspapers to find out the truth.",
+        "vocabulary_slugs": [
+          "v-shinjitsu",
+          "shiru",
+          "v-tame",
+          "furui-adj",
+          "shinbun",
+          "v-shiraberu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-washi": {
+    "example_sentences": [
+      {
+        "japanese": "和紙は薄くても丈夫なので、長く使えます。",
+        "english": "Washi is strong even though it's thin, so it lasts a long time.",
+        "vocabulary_slugs": [
+          "v-washi",
+          "v-usui",
+          "v-joubu-2",
+          "nagai-adj",
+          "tsukau"
+        ]
+      },
+      {
+        "japanese": "妹は、和紙で小さな人形を作るのが上手だ。",
+        "english": "My younger sister is good at making little dolls out of washi.",
+        "vocabulary_slugs": [
+          "v-washi",
+          "imouto",
+          "v-chiisana",
+          "v-ningyou",
+          "tsukuru",
+          "jouzu"
+        ]
+      },
+      {
+        "japanese": "贈り物を和紙で包んだら、とても喜ばれました。",
+        "english": "I wrapped the gift in Japanese paper, and it went down really well.",
+        "vocabulary_slugs": [
+          "v-washi",
+          "v-okurimono",
+          "v-tsutsumu",
+          "totemo",
+          "yorokobu"
         ]
       }
     ],
