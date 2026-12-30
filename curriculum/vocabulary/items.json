@@ -556867,7 +556867,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -556952,44 +556952,52 @@
           "furigana": "すみません、車[くるま]のナンバーを教[おし]えてもらえますか。"
         },
         {
-          "japanese": "あのナンバー7の選手は、足が速いね。",
-          "english": "That number 7 player is a fast runner, huh?",
+          "japanese": "見て、あの車のナンバー、私の誕生日と同じだよ。",
+          "english": "Look, the number on that car's plate is the same as my birthday!",
           "sort_order": 2,
           "vocabulary_slugs": [
+            "miru-v",
+            "kuruma",
             "v-nanbaa",
-            "ano",
-            "v-senshu",
-            "ashi-v",
-            "hayai-fast"
+            "watashi",
+            "v-tanjoubi",
+            "onaji"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "ano",
+              "vocabulary_slug": "miru-v",
               "start": 0,
-              "end": 2
+              "end": 2,
+              "surface_form": "見て",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "v-nanbaa",
-              "start": 2,
+              "vocabulary_slug": "kuruma",
+              "start": 5,
               "end": 6
             },
             {
-              "vocabulary_slug": "v-senshu",
-              "start": 8,
-              "end": 10
+              "vocabulary_slug": "v-nanbaa",
+              "start": 7,
+              "end": 11
             },
             {
-              "vocabulary_slug": "ashi-v",
+              "vocabulary_slug": "watashi",
               "start": 12,
               "end": 13
             },
             {
-              "vocabulary_slug": "hayai-fast",
+              "vocabulary_slug": "v-tanjoubi",
               "start": 14,
-              "end": 16
+              "end": 17
+            },
+            {
+              "vocabulary_slug": "onaji",
+              "start": 18,
+              "end": 20
             }
           ],
-          "furigana": "あのナンバー7の選[せん]手[しゅ]は、足[あし]が速[はや]いね。"
+          "furigana": "見[み]て、あの車[くるま]のナンバー、私[わたし]の誕[たん]生[じょう]日[び]と同[おな]じだよ。"
         }
       ],
       "level": 27
@@ -559449,7 +559457,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -559495,52 +559503,44 @@
           "furigana": "庭[にわ]の木[き]に、りんごがたくさんなった。"
         },
         {
-          "japanese": "この木は古いので、もう何もなりません。",
-          "english": "This tree is old, so it doesn't bear any fruit anymore.",
+          "japanese": "植えてから三年で、やっとぶどうがなった。",
+          "english": "Three years after we planted it, the vine finally bore grapes.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "v-naru",
-            "kono",
-            "ki-tree-v",
-            "furui-adj",
-            "mou",
-            "nani"
+            "v-ueru",
+            "san-v",
+            "nen-year",
+            "v-yatto",
+            "v-budou-2",
+            "v-naru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kono",
+              "vocabulary_slug": "v-ueru",
               "start": 0,
-              "end": 2
+              "end": 3,
+              "surface_form": "植えて",
+              "inflection": "te"
             },
             {
-              "vocabulary_slug": "ki-tree-v",
-              "start": 2,
-              "end": 3
-            },
-            {
-              "vocabulary_slug": "furui-adj",
-              "start": 4,
-              "end": 6
-            },
-            {
-              "vocabulary_slug": "mou",
+              "vocabulary_slug": "v-yatto",
               "start": 9,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "nani",
-              "start": 11,
               "end": 12
             },
             {
+              "vocabulary_slug": "v-budou-2",
+              "start": 12,
+              "end": 15
+            },
+            {
               "vocabulary_slug": "v-naru",
-              "start": 13,
-              "end": 18,
-              "surface_form": "なりません",
-              "inflection": "masu"
+              "start": 16,
+              "end": 19,
+              "surface_form": "なった",
+              "inflection": "ta"
             }
           ],
-          "furigana": "この木[き]は古[ふる]いので、もう何[なに]もなりません。"
+          "furigana": "植[う]えてから三[さん]年[ねん]で、やっとぶどうがなった。"
         },
         {
           "japanese": "今年はみかんがなりすぎて、枝が折れそうだ。",
@@ -560333,7 +560333,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -560373,72 +560373,81 @@
           "furigana": "この野[や]菜[さい]は、春[はる]にまけば夏[なつ]には食[た]べられます。"
         },
         {
-          "japanese": "庭にまいた花が、やっと咲いた。",
-          "english": "The flowers I sowed in the garden have finally bloomed.",
+          "japanese": "きゅうりは、いつまくのがいいですか。",
+          "english": "When is the best time to sow cucumbers?",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "v-kyuuri",
+            "itsu",
             "v-maku-5",
-            "niwa",
-            "hana-v",
-            "v-yatto",
-            "v-saku-3"
+            "ii"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "niwa",
+              "vocabulary_slug": "v-kyuuri",
               "start": 0,
-              "end": 1
+              "end": 4
+            },
+            {
+              "vocabulary_slug": "itsu",
+              "start": 6,
+              "end": 8
             },
             {
               "vocabulary_slug": "v-maku-5",
+              "start": 8,
+              "end": 10
+            },
+            {
+              "vocabulary_slug": "ii",
+              "start": 12,
+              "end": 14
+            }
+          ],
+          "furigana": "きゅうりは、いつまくのがいいですか。"
+        },
+        {
+          "japanese": "昨日庭にまいたばかりなのに、もう鳥に食べられてしまった。",
+          "english": "I only sowed the seeds in the garden yesterday, and the birds have already eaten them.",
+          "sort_order": 2,
+          "vocabulary_slugs": [
+            "kinou",
+            "niwa",
+            "v-maku-5",
+            "mou",
+            "tori",
+            "taberu"
+          ],
+          "word_spans": [
+            {
+              "vocabulary_slug": "kinou",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "vocabulary_slug": "niwa",
               "start": 2,
-              "end": 5,
+              "end": 3
+            },
+            {
+              "vocabulary_slug": "v-maku-5",
+              "start": 4,
+              "end": 7,
               "surface_form": "まいた",
               "inflection": "ta"
             },
             {
-              "vocabulary_slug": "hana-v",
-              "start": 5,
-              "end": 6
+              "vocabulary_slug": "mou",
+              "start": 14,
+              "end": 16
             },
             {
-              "vocabulary_slug": "v-yatto",
-              "start": 8,
-              "end": 11
-            },
-            {
-              "vocabulary_slug": "v-saku-3",
-              "start": 11,
-              "end": 14,
-              "surface_form": "咲いた",
-              "inflection": "ta"
+              "vocabulary_slug": "tori",
+              "start": 16,
+              "end": 17
             }
           ],
-          "furigana": "庭[にわ]にまいた花[はな]が、やっと咲[さ]いた。"
-        },
-        {
-          "japanese": "土を柔らかくしてから、トマトをまきましょう。",
-          "english": "Let's soften the soil first, and then sow the tomatoes.",
-          "sort_order": 2,
-          "vocabulary_slugs": [
-            "v-maku-5",
-            "v-tsuchi",
-            "v-yawarakai",
-            "v-tomato"
-          ],
-          "word_spans": [
-            {
-              "vocabulary_slug": "v-tsuchi",
-              "start": 0,
-              "end": 1
-            },
-            {
-              "vocabulary_slug": "v-tomato",
-              "start": 11,
-              "end": 14
-            }
-          ],
-          "furigana": "土[つち]を柔[やわ]らかくしてから、トマトをまきましょう。"
+          "furigana": "昨日[きのう]庭[にわ]にまいたばかりなのに、もう鳥[とり]に食[た]べられてしまった。"
         }
       ],
       "level": 27
@@ -570336,7 +570345,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -570402,34 +570411,56 @@
           "furigana": "一[いち]度[ど]に借[か]りられる本[ほん]は、五[ご]冊[さつ]に限[かぎ]られている。"
         },
         {
-          "japanese": "風邪のときは、早く寝るに限るよ。",
-          "english": "When you've got a cold, nothing beats going to bed early.",
+          "japanese": "今日は込んでいるので、席の利用は一人一時間に限ります。",
+          "english": "We're busy today, so seating is limited to one hour per person.",
           "sort_order": 2,
           "vocabulary_slugs": [
-            "v-kagiru",
-            "kaze-cold",
-            "v-toki",
-            "hayai-early",
-            "neru"
+            "kyou",
+            "v-komu",
+            "seki-seat",
+            "v-riyou",
+            "v-hitori",
+            "ichi-v",
+            "jikan",
+            "v-kagiru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "kaze-cold",
+              "vocabulary_slug": "kyou",
               "start": 0,
               "end": 2
             },
             {
-              "vocabulary_slug": "neru",
-              "start": 9,
-              "end": 11
+              "vocabulary_slug": "v-komu",
+              "start": 3,
+              "end": 6,
+              "surface_form": "込んで",
+              "inflection": "te"
+            },
+            {
+              "vocabulary_slug": "seki-seat",
+              "start": 11,
+              "end": 12
+            },
+            {
+              "vocabulary_slug": "v-riyou",
+              "start": 13,
+              "end": 15
+            },
+            {
+              "vocabulary_slug": "v-hitori",
+              "start": 16,
+              "end": 18
             },
             {
               "vocabulary_slug": "v-kagiru",
-              "start": 12,
-              "end": 14
+              "start": 22,
+              "end": 26,
+              "surface_form": "限ります",
+              "inflection": "masu"
             }
           ],
-          "furigana": "風邪[かぜ]のときは、早[はや]く寝[ね]るに限[かぎ]るよ。"
+          "furigana": "今日[きょう]は込[こ]んでいるので、席[せき]の利[り]用[よう]は一人[ひとり]一[いち]時[じ]間[かん]に限[かぎ]ります。"
         }
       ],
       "level": 27
@@ -574763,7 +574794,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -574807,21 +574838,23 @@
           "furigana": "まだ五[ご]分[ふん]あるから、勝[か]つ望[のぞ]みはある。"
         },
         {
-          "japanese": "神社で望みを一つだけ言うつもりだったのに、五つも言ってしまった。",
-          "english": "I meant to make just one wish at the shrine, but I ended up making five.",
+          "japanese": "何でも望みを聞くと言ったら、娘は犬がほしいと答えた。",
+          "english": "When I said I'd grant her any wish, my daughter answered that she wanted a dog.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "nani-demo",
             "v-nozomi",
-            "v-jinja",
-            "hitotsu",
+            "kiku-v",
             "iu-v",
-            "itsutsu"
+            "musume",
+            "inu",
+            "kotaeru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-jinja",
+              "vocabulary_slug": "nani-demo",
               "start": 0,
-              "end": 2
+              "end": 3
             },
             {
               "vocabulary_slug": "v-nozomi",
@@ -574829,29 +574862,29 @@
               "end": 5
             },
             {
-              "vocabulary_slug": "hitotsu",
+              "vocabulary_slug": "kiku-v",
               "start": 6,
               "end": 8
             },
             {
-              "vocabulary_slug": "iu-v",
-              "start": 10,
-              "end": 12
+              "vocabulary_slug": "musume",
+              "start": 14,
+              "end": 15
             },
             {
-              "vocabulary_slug": "itsutsu",
-              "start": 21,
-              "end": 23
+              "vocabulary_slug": "inu",
+              "start": 16,
+              "end": 17
             },
             {
-              "vocabulary_slug": "iu-v",
-              "start": 24,
-              "end": 27,
-              "surface_form": "言って",
-              "inflection": "te"
+              "vocabulary_slug": "kotaeru",
+              "start": 22,
+              "end": 25,
+              "surface_form": "答えた",
+              "inflection": "ta"
             }
           ],
-          "furigana": "神[じん]社[じゃ]で望[のぞ]みを一[ひと]つだけ言[い]うつもりだったのに、五[いつ]つも言[い]ってしまった。"
+          "furigana": "何[なん]でも望[のぞ]みを聞[き]くと言[い]ったら、娘[むすめ]は犬[いぬ]がほしいと答[こた]えた。"
         },
         {
           "japanese": "医者は、また歩けるようになる望みは十分にあると言いました。",
@@ -579332,7 +579365,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -579383,49 +579416,36 @@
           "furigana": "魚[さかな]を焼[や]いていたら、警[けい]報[ほう]器[き]が鳴[な]って驚[おどろ]いた。"
         },
         {
-          "japanese": "お風呂の洗面器が割れたので、新しいのを買ってきました。",
-          "english": "The washbasin in the bathroom cracked, so I went and bought a new one.",
+          "japanese": "今日は学校で、消火器の使い方を習いました。",
+          "english": "Today at school, we learned how to use a fire extinguisher.",
           "sort_order": 1,
           "vocabulary_slugs": [
+            "kyou",
+            "gakkou-v",
             "v-ki-3",
-            "v-ofuro",
-            "v-senmen",
-            "v-wareru",
-            "atarashii-adj",
-            "kau-v"
+            "tsukau",
+            "naru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "v-ofuro",
+              "vocabulary_slug": "kyou",
               "start": 0,
-              "end": 3
+              "end": 2
             },
             {
-              "vocabulary_slug": "v-senmen",
-              "start": 4,
-              "end": 6
+              "vocabulary_slug": "gakkou-v",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "v-wareru",
-              "start": 8,
-              "end": 11,
-              "surface_form": "割れた",
-              "inflection": "ta"
-            },
-            {
-              "vocabulary_slug": "atarashii-adj",
-              "start": 14,
-              "end": 17
-            },
-            {
-              "vocabulary_slug": "kau-v",
-              "start": 19,
-              "end": 22,
-              "surface_form": "買って",
-              "inflection": "te"
+              "vocabulary_slug": "naru",
+              "start": 15,
+              "end": 20,
+              "surface_form": "習いました",
+              "inflection": "masu"
             }
           ],
-          "furigana": "お風[ふ]呂[ろ]の洗[せん]面[めん]器[き]が割[わ]れたので、新[あたら]しいのを買[か]ってきました。"
+          "furigana": "今日[きょう]は学[がっ]校[こう]で、消[しょう]火[か]器[き]の使[つか]い方[かた]を習[なら]いました。"
         },
         {
           "japanese": "注射器を見ただけで、息子は病院から逃げ出した。",
@@ -581367,7 +581387,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -581416,39 +581436,46 @@
           "furigana": "大[おお]きな病[びょう]気[き]をしてから、人[じん]生[せい]観[かん]が変[か]わりました。"
         },
         {
-          "japanese": "このゲームは、暗い世界観が人気だ。",
-          "english": "This game is popular for its dark vision of the world.",
+          "japanese": "海外で一年暮らして、世界観が大きく広がった。",
+          "english": "Living abroad for a year really broadened my view of the world.",
           "sort_order": 1,
           "vocabulary_slugs": [
-            "v-kan-10",
-            "geemu",
-            "kurai",
+            "v-kaigai",
+            "ichi-v",
+            "nen-year",
+            "v-kurasu-2",
             "sekai",
-            "v-ninki"
+            "v-kan-10",
+            "ookii",
+            "v-hirogaru"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "geemu",
-              "start": 2,
-              "end": 5
+              "vocabulary_slug": "v-kaigai",
+              "start": 0,
+              "end": 2
             },
             {
-              "vocabulary_slug": "kurai",
-              "start": 7,
-              "end": 9
+              "vocabulary_slug": "v-kurasu-2",
+              "start": 5,
+              "end": 9,
+              "surface_form": "暮らして",
+              "inflection": "te"
             },
             {
               "vocabulary_slug": "sekai",
-              "start": 9,
-              "end": 11
+              "start": 10,
+              "end": 12
             },
             {
-              "vocabulary_slug": "v-ninki",
-              "start": 13,
-              "end": 15
+              "vocabulary_slug": "v-hirogaru",
+              "start": 17,
+              "end": 21,
+              "surface_form": "広がった",
+              "inflection": "ta"
             }
           ],
-          "furigana": "このゲームは、暗[くら]い世[せ]界[かい]観[かん]が人[にん]気[き]だ。"
+          "furigana": "海[かい]外[がい]で一[いち]年[ねん]暮[く]らして、世[せ]界[かい]観[かん]が大[おお]きく広[ひろ]がった。"
         },
         {
           "japanese": "祖父と私では、結婚観が全然違う。",
@@ -582541,7 +582568,7 @@
       "_meta": {
         "generator_model": "claude-opus-5-6",
         "prompt_version": "6",
-        "review_status": "flagged_for_rewrite"
+        "review_status": "draft"
       },
       "example_sentences": [
         {
@@ -582593,57 +582620,44 @@
           "furigana": "看[かん]護[ご]を学[まな]ぶために、春[はる]から東[とう]京[きょう]の大[だい]学[がく]に行[い]きます。"
         },
         {
-          "japanese": "寝ないで看護してくれた母に、何度もお礼を言った。",
-          "english": "I thanked my mother again and again for staying up to nurse me.",
+          "japanese": "看護が丁寧な病院だったので、祖母も安心していました。",
+          "english": "The nursing care at the hospital was very attentive, so my grandmother felt at ease too.",
           "sort_order": 1,
           "vocabulary_slugs": [
             "v-kango",
-            "neru",
-            "kureru",
-            "haha",
-            "do-degree",
-            "v-orei",
-            "iu-v"
+            "teinei",
+            "byouin",
+            "sobo",
+            "v-anshin"
           ],
           "word_spans": [
             {
-              "vocabulary_slug": "neru",
-              "start": 0,
-              "end": 4,
-              "surface_form": "寝ないで",
-              "inflection": "nai"
-            },
-            {
               "vocabulary_slug": "v-kango",
-              "start": 4,
-              "end": 6
+              "start": 0,
+              "end": 2
             },
             {
-              "vocabulary_slug": "kureru",
-              "start": 8,
-              "end": 11,
-              "surface_form": "くれた",
-              "inflection": "ta"
+              "vocabulary_slug": "teinei",
+              "start": 3,
+              "end": 5
             },
             {
-              "vocabulary_slug": "haha",
-              "start": 11,
-              "end": 12
+              "vocabulary_slug": "byouin",
+              "start": 6,
+              "end": 8
             },
             {
-              "vocabulary_slug": "v-orei",
+              "vocabulary_slug": "sobo",
+              "start": 14,
+              "end": 16
+            },
+            {
+              "vocabulary_slug": "v-anshin",
               "start": 17,
               "end": 19
-            },
-            {
-              "vocabulary_slug": "iu-v",
-              "start": 20,
-              "end": 23,
-              "surface_form": "言った",
-              "inflection": "ta"
             }
           ],
-          "furigana": "寝[ね]ないで看[かん]護[ご]してくれた母[はは]に、何[なん]度[ど]もお礼[れい]を言[い]った。"
+          "furigana": "看[かん]護[ご]が丁[てい]寧[ねい]な病[びょう]院[いん]だったので、祖[そ]母[ぼ]も安[あん]心[しん]していました。"
         },
         {
           "japanese": "看護の仕事をしている友達は、歩くのがとても速い。",
