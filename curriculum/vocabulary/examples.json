@@ -48136,14 +48136,15 @@
         ]
       },
       {
-        "japanese": "契約について分からないことは、弁護士に聞きましょう。",
-        "english": "Let's ask a lawyer about anything in the contract we don't understand.",
+        "japanese": "隣の家とのトラブルが続いて、弁護士に相談するほかない。",
+        "english": "The trouble with the house next door keeps going on, so I have no choice but to talk to a lawyer.",
         "vocabulary_slugs": [
-          "keiyaku",
-          "wakaru",
-          "koto",
           "bengoshi",
-          "kiku-v"
+          "tonari",
+          "ie",
+          "v-toraburu",
+          "tsuzuku",
+          "v-soudan"
         ]
       },
       {
@@ -48158,9 +48159,9 @@
       }
     ],
     "_meta": {
-      "generator_model": "claude-opus-5-5",
+      "generator_model": "claude-opus-5-6",
       "prompt_version": "1",
-      "review_status": "reviewed"
+      "review_status": "draft"
     }
   },
   "keisatsukan": {
@@ -163075,6 +163076,763 @@
           "v-kinko",
           "bangou",
           "wakaru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-bengo": {
+    "example_sentences": [
+      {
+        "japanese": "誰も彼の話を信じなかったので、私が弁護した。",
+        "english": "Nobody believed his story, so I spoke up in his defense.",
+        "vocabulary_slugs": [
+          "v-bengo",
+          "dare-mo",
+          "kare",
+          "hanashi",
+          "shinjiru",
+          "watashi"
+        ]
+      },
+      {
+        "japanese": "強盗の弁護を引き受けるのは、簡単ではありませんでした。",
+        "english": "Taking on the robber's defense was not easy.",
+        "vocabulary_slugs": [
+          "v-bengo",
+          "v-goutou",
+          "v-hikiukeru",
+          "kantan-n4"
+        ]
+      },
+      {
+        "japanese": "犬が靴を噛んでも、母は必ず犬を弁護する。",
+        "english": "Even when the dog chews up our shoes, my mother always defends him.",
+        "vocabulary_slugs": [
+          "v-bengo",
+          "inu",
+          "kutsu",
+          "v-kamu",
+          "haha",
+          "kanarazu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-giron": {
+    "example_sentences": [
+      {
+        "japanese": "店を決める議論が長すぎて、昼休みが終わってしまった。",
+        "english": "The discussion about which restaurant to pick went on so long that our lunch break ended.",
+        "vocabulary_slugs": [
+          "v-giron",
+          "mise",
+          "kimeru-v",
+          "nagai-adj",
+          "v-hiruyasumi",
+          "owaru"
+        ]
+      },
+      {
+        "japanese": "国会では、新しい法律に関する議論が続いています。",
+        "english": "In the Diet, discussion about the new law is continuing.",
+        "vocabulary_slugs": [
+          "v-giron",
+          "v-kokkai",
+          "atarashii-adj",
+          "houritsu",
+          "v-kansuru",
+          "tsuzuku"
+        ]
+      },
+      {
+        "japanese": "父と兄が議論すると、いつも母が勝つ。",
+        "english": "Whenever my father and older brother argue, my mother wins.",
+        "vocabulary_slugs": [
+          "v-giron",
+          "chichi",
+          "ani",
+          "itsumo",
+          "haha",
+          "v-katsu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-hogo": {
+    "example_sentences": [
+      {
+        "japanese": "夜中に駅で泣いていた子供が、警察に保護されました。",
+        "english": "A child who was crying at the station in the middle of the night was taken into police care.",
+        "vocabulary_slugs": [
+          "v-hogo",
+          "v-yonaka",
+          "eki",
+          "naku",
+          "kodomo-v",
+          "v-keisatsu"
+        ]
+      },
+      {
+        "japanese": "この島の鳥は、法律によって保護されています。",
+        "english": "The birds on this island are protected by law.",
+        "vocabulary_slugs": [
+          "v-hogo",
+          "shima",
+          "tori",
+          "houritsu"
+        ]
+      },
+      {
+        "japanese": "新しいスマホの画面に、保護フィルムを貼った。",
+        "english": "I put a protective film on the screen of my new smartphone.",
+        "vocabulary_slugs": [
+          "v-hogo",
+          "atarashii-adj",
+          "v-sumaho",
+          "gamen",
+          "v-firumu",
+          "haru-attach"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kan-10": {
+    "example_sentences": [
+      {
+        "japanese": "大きな病気をしてから、人生観が変わりました。",
+        "english": "My outlook on life changed after I had a serious illness.",
+        "vocabulary_slugs": [
+          "v-kan-10",
+          "v-ookina",
+          "byouki",
+          "suru",
+          "v-jinsei",
+          "kawaru"
+        ]
+      },
+      {
+        "japanese": "このゲームは、暗い世界観が人気だ。",
+        "english": "This game is popular for its dark vision of the world.",
+        "vocabulary_slugs": [
+          "v-kan-10",
+          "geemu",
+          "kurai",
+          "sekai",
+          "v-ninki"
+        ]
+      },
+      {
+        "japanese": "祖父と私では、結婚観が全然違う。",
+        "english": "My grandfather and I have completely different views on marriage.",
+        "vocabulary_slugs": [
+          "v-kan-10",
+          "sofu",
+          "watashi",
+          "kekkon-suru",
+          "zenzen",
+          "v-chigau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kango": {
+    "example_sentences": [
+      {
+        "japanese": "看護を学ぶために、春から東京の大学に行きます。",
+        "english": "I'm going to a university in Tokyo from this spring to study nursing.",
+        "vocabulary_slugs": [
+          "v-kango",
+          "v-manabu",
+          "v-tame",
+          "haru",
+          "daigaku",
+          "iku-v"
+        ]
+      },
+      {
+        "japanese": "寝ないで看護してくれた母に、何度もお礼を言った。",
+        "english": "I thanked my mother again and again for staying up to nurse me.",
+        "vocabulary_slugs": [
+          "v-kango",
+          "neru",
+          "kureru",
+          "haha",
+          "do-degree",
+          "v-orei",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "看護の仕事をしている友達は、歩くのがとても速い。",
+        "english": "My friend who works in nursing walks really fast.",
+        "vocabulary_slugs": [
+          "v-kango",
+          "shigoto",
+          "suru",
+          "tomodachi",
+          "aruku",
+          "totemo",
+          "hayai-fast"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kangofu": {
+    "example_sentences": [
+      {
+        "japanese": "祖母は戦争のとき、看護婦だったそうです。",
+        "english": "I hear that my grandmother was a nurse during the war.",
+        "vocabulary_slugs": [
+          "v-kangofu",
+          "sobo",
+          "v-sensou",
+          "v-toki"
+        ]
+      },
+      {
+        "japanese": "看護婦は「少し痛いですよ」と言って、注射を打った。",
+        "english": "\"This will hurt a little,\" said the nurse, and gave me the injection.",
+        "vocabulary_slugs": [
+          "v-kangofu",
+          "sukoshi",
+          "itai",
+          "iu-v",
+          "chuusha",
+          "v-utsu"
+        ]
+      },
+      {
+        "japanese": "この古い写真の看護婦は、みんな白い帽子をかぶっている。",
+        "english": "The nurses in this old photo are all wearing white caps.",
+        "vocabulary_slugs": [
+          "v-kangofu",
+          "furui-adj",
+          "shashin",
+          "minna",
+          "shiroi",
+          "boushi",
+          "v-kaburu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kankou": {
+    "example_sentences": [
+      {
+        "japanese": "仕事のついでに、京都を観光してきました。",
+        "english": "While I was in Kyoto for work, I did some sightseeing too.",
+        "vocabulary_slugs": [
+          "v-kankou",
+          "shigoto"
+        ]
+      },
+      {
+        "japanese": "この村では、観光が一番大きな産業だ。",
+        "english": "In this village, tourism is the biggest industry.",
+        "vocabulary_slugs": [
+          "v-kankou",
+          "v-mura",
+          "ichiban",
+          "v-ookina",
+          "v-sangyou"
+        ]
+      },
+      {
+        "japanese": "空港で旅行の目的を聞かれて、「観光です」と答えた。",
+        "english": "At the airport they asked the purpose of my trip, and I answered, \"Sightseeing.\"",
+        "vocabulary_slugs": [
+          "v-kankou",
+          "kuukou",
+          "ryokou-suru",
+          "mokuteki",
+          "kiku-v",
+          "kotaeru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kankyaku": {
+    "example_sentences": [
+      {
+        "japanese": "手品は失敗したのに、観客は喜んでいた。",
+        "english": "The magic trick failed, but the audience was delighted.",
+        "vocabulary_slugs": [
+          "v-kankyaku",
+          "v-tejina",
+          "shippai-suru",
+          "yorokobu"
+        ]
+      },
+      {
+        "japanese": "ゴールが決まると、観客が全員立ち上がった。",
+        "english": "When the goal went in, all the spectators stood up.",
+        "vocabulary_slugs": [
+          "v-kankyaku",
+          "v-gooru",
+          "kimaru",
+          "v-zenin",
+          "v-tachiagaru"
+        ]
+      },
+      {
+        "japanese": "初めてのコンサートの観客は、両親と犬だけでした。",
+        "english": "The audience at my first concert was just my parents and the dog.",
+        "vocabulary_slugs": [
+          "v-kankyaku",
+          "v-hajimete",
+          "v-konsaato",
+          "v-ryoushin",
+          "inu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kansatsu": {
+    "example_sentences": [
+      {
+        "japanese": "夏休みの宿題で、毎日きゅうりの成長を観察した。",
+        "english": "For my summer homework, I observed how a cucumber grew every day.",
+        "vocabulary_slugs": [
+          "v-kansatsu",
+          "v-natsuyasumi",
+          "shukudai",
+          "mainichi",
+          "v-kyuuri",
+          "v-seichou"
+        ]
+      },
+      {
+        "japanese": "医者は私の歩き方を観察して、「靴が悪いですね」と言った。",
+        "english": "The doctor watched how I walked and said, \"The problem is your shoes.\"",
+        "vocabulary_slugs": [
+          "v-kansatsu",
+          "isha",
+          "watashi",
+          "aruku",
+          "kutsu",
+          "warui",
+          "iu-v"
+        ]
+      },
+      {
+        "japanese": "鳥を観察するときは、大きな声を出さないでください。",
+        "english": "Please don't speak loudly when you are watching the birds.",
+        "vocabulary_slugs": [
+          "v-kansatsu",
+          "tori",
+          "v-toki",
+          "v-ookina",
+          "koe",
+          "dasu"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ketsuron": {
+    "example_sentences": [
+      {
+        "japanese": "三時間も話し合ったのに、結論が出ませんでした。",
+        "english": "We talked it over for three whole hours, but we didn't reach a conclusion.",
+        "vocabulary_slugs": [
+          "v-ketsuron",
+          "san-v",
+          "jikan",
+          "hanashiau",
+          "deru-v"
+        ]
+      },
+      {
+        "japanese": "先に結論を言ってください。理由は後で聞きます。",
+        "english": "Please tell me your conclusion first. I'll hear the reasons later.",
+        "vocabulary_slugs": [
+          "v-ketsuron",
+          "v-sakini",
+          "iu-v",
+          "riyuu",
+          "v-ato",
+          "kiku-v"
+        ]
+      },
+      {
+        "japanese": "色々なラーメンを食べた上で、最初の店が一番だという結論になった。",
+        "english": "After eating all kinds of ramen, I came to the conclusion that the first shop was the best.",
+        "vocabulary_slugs": [
+          "v-ketsuron",
+          "iroiro",
+          "raamen",
+          "taberu",
+          "saisho",
+          "mise",
+          "ichiban"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kikan-5": {
+    "example_sentences": [
+      {
+        "japanese": "耳は、音を聞くためだけの器官ではありません。",
+        "english": "The ear is not an organ just for hearing sounds.",
+        "vocabulary_slugs": [
+          "v-kikan-5",
+          "mimi-v",
+          "v-oto",
+          "kiku-v",
+          "v-tame"
+        ]
+      },
+      {
+        "japanese": "蝶は、足に味が分かる器官を持っている。",
+        "english": "Butterflies have organs on their feet that can taste.",
+        "vocabulary_slugs": [
+          "v-kikan-5",
+          "chou",
+          "ashi-v",
+          "v-aji",
+          "wakaru",
+          "motsu"
+        ]
+      },
+      {
+        "japanese": "明日のテストに出るので、体の器官の名前を暗記しています。",
+        "english": "I'm memorizing the names of the body's organs because they'll be on tomorrow's test.",
+        "vocabulary_slugs": [
+          "v-kikan-5",
+          "ashita",
+          "tesuto",
+          "deru-v",
+          "karada",
+          "namae",
+          "v-anki"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-kiyou-2": {
+    "example_sentences": [
+      {
+        "japanese": "弟は足の指で、器用にテレビを消した。",
+        "english": "My little brother skillfully turned off the TV with his toes.",
+        "vocabulary_slugs": [
+          "v-kiyou-2",
+          "otouto",
+          "ashi-v",
+          "v-yubi",
+          "terebi",
+          "kesu"
+        ]
+      },
+      {
+        "japanese": "器用な友達が、私の髪を切ってくれました。",
+        "english": "A friend who is good with their hands cut my hair for me.",
+        "vocabulary_slugs": [
+          "v-kiyou-2",
+          "tomodachi",
+          "watashi",
+          "kami-hair",
+          "kiru-cut",
+          "kureru"
+        ]
+      },
+      {
+        "japanese": "私は器用じゃないので、プレゼントは店で包んでもらう。",
+        "english": "I'm not good with my hands, so I have the shop wrap my presents.",
+        "vocabulary_slugs": [
+          "v-kiyou-2",
+          "watashi",
+          "v-purezento",
+          "mise",
+          "v-tsutsumu",
+          "morau"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-riron": {
+    "example_sentences": [
+      {
+        "japanese": "学生たちは実験をして、理論が正しいことを確かめた。",
+        "english": "The students did an experiment and confirmed that the theory was correct.",
+        "vocabulary_slugs": [
+          "v-riron",
+          "gakusei",
+          "jikken",
+          "suru",
+          "v-tadashii",
+          "v-tashikameru"
+        ]
+      },
+      {
+        "japanese": "理論は分かったのに、自転車にはまだ乗れない。",
+        "english": "I understand the theory, but I still can't ride a bicycle.",
+        "vocabulary_slugs": [
+          "v-riron",
+          "wakaru",
+          "jitensha",
+          "mada",
+          "noru"
+        ]
+      },
+      {
+        "japanese": "百年前の理論が、新しいロケットの開発に利用されました。",
+        "english": "A theory from a hundred years ago was used to develop the new rocket.",
+        "vocabulary_slugs": [
+          "v-riron",
+          "hyaku-v",
+          "nen-year",
+          "mae",
+          "atarashii-adj",
+          "v-roketto",
+          "v-kaihatsu",
+          "v-riyou"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ronbun": {
+    "example_sentences": [
+      {
+        "japanese": "論文の締め切りは明日なのに、まだ題名しか書いていない。",
+        "english": "My thesis is due tomorrow, and I've still only written the title.",
+        "vocabulary_slugs": [
+          "v-ronbun",
+          "v-shimekiri",
+          "ashita",
+          "mada",
+          "v-daimei",
+          "kaku"
+        ]
+      },
+      {
+        "japanese": "この論文は英語に翻訳されて、世界中で読まれています。",
+        "english": "This paper has been translated into English and is read all over the world.",
+        "vocabulary_slugs": [
+          "v-ronbun",
+          "eigo",
+          "hon-yaku",
+          "v-sekaijuu",
+          "yomu"
+        ]
+      },
+      {
+        "japanese": "教授に論文を見せたら、赤いペンで直されて戻ってきた。",
+        "english": "When I showed my paper to the professor, it came back corrected in red pen.",
+        "vocabulary_slugs": [
+          "v-ronbun",
+          "v-kyouju",
+          "miseru",
+          "akai",
+          "pen",
+          "naosu",
+          "v-modoru"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-ronsou": {
+    "example_sentences": [
+      {
+        "japanese": "新しい工場に関して、市民の間で論争が起きています。",
+        "english": "A dispute has broken out among the citizens over the new factory.",
+        "vocabulary_slugs": [
+          "v-ronsou",
+          "atarashii-adj",
+          "koujou",
+          "v-kansuru",
+          "v-shimin",
+          "aida",
+          "okiru"
+        ]
+      },
+      {
+        "japanese": "その絵が本物かどうか、専門家の論争は今も続いている。",
+        "english": "Experts are still debating whether that painting is genuine.",
+        "vocabulary_slugs": [
+          "v-ronsou",
+          "e-picture",
+          "v-honmono",
+          "senmonka",
+          "ima",
+          "tsuzuku"
+        ]
+      },
+      {
+        "japanese": "「卵には塩だ」と夫が言って、朝から論争になった。",
+        "english": "\"Salt is what goes on eggs,\" said my husband, and we had a debate first thing in the morning.",
+        "vocabulary_slugs": [
+          "v-ronsou",
+          "tamago",
+          "shio",
+          "otto",
+          "iu-v",
+          "asa"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shoku": {
+    "example_sentences": [
+      {
+        "japanese": "父は先月、三十年勤めた工場の職を失った。",
+        "english": "Last month my father lost the factory job he had held for thirty years.",
+        "vocabulary_slugs": [
+          "v-shoku",
+          "chichi",
+          "sengetsu",
+          "san-v",
+          "juu-v",
+          "nen-year",
+          "v-tsutomeru-3",
+          "koujou",
+          "v-ushinau"
+        ]
+      },
+      {
+        "japanese": "手に職をつけたくて、夜の学校に通っています。",
+        "english": "I want to learn a trade, so I'm going to night school.",
+        "vocabulary_slugs": [
+          "v-shoku",
+          "te-v",
+          "tsukeru",
+          "yoru",
+          "gakkou-v",
+          "kayou"
+        ]
+      },
+      {
+        "japanese": "新しい職が決まるまで、友達がうちに泊まっている。",
+        "english": "A friend is staying at my place until they get a new job.",
+        "vocabulary_slugs": [
+          "v-shoku",
+          "atarashii-adj",
+          "kimaru",
+          "tomodachi",
+          "uchi",
+          "tomaru-stay"
+        ]
+      }
+    ],
+    "_meta": {
+      "generator_model": "claude-opus-5-6",
+      "prompt_version": "1",
+      "review_status": "draft"
+    }
+  },
+  "v-shokugyou": {
+    "example_sentences": [
+      {
+        "japanese": "この紙に、名前と職業を記入してください。",
+        "english": "Please write your name and occupation on this form.",
+        "vocabulary_slugs": [
+          "v-shokugyou",
+          "kami-paper",
+          "namae",
+          "v-kinyuu-2"
+        ]
+      },
+      {
+        "japanese": "娘の学校で、親が自分の職業について話しました。",
+        "english": "At my daughter's school, parents talked about their own professions.",
+        "vocabulary_slugs": [
+          "v-shokugyou",
+          "musume",
+          "gakkou-v",
+          "oya",
+          "jibun",
+          "hanasu-v"
+        ]
+      },
+      {
+        "japanese": "チョコレートを食べる職業があるなら、すぐに会社を辞めるよ。",
+        "english": "If there's a job where you eat chocolate, I'll quit my company right away.",
+        "vocabulary_slugs": [
+          "v-shokugyou",
+          "chokoreeto",
+          "taberu",
+          "aru",
+          "v-suguni",
+          "kaisha",
+          "v-yameru-2"
         ]
       }
     ],
